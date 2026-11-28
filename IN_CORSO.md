@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-0-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
 
 </div>
 
@@ -13,5 +13,20 @@
 
 ---
 
-### ⏳ La nuova giornata è appena iniziata!
-_La prima ricerca oraria di oggi apparirà a breve sia qui sia in [`README.md`](./README.md)._
+## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
+_Aggiornamento registrato il `2026-11-28 21:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Giuli all'inaugurazione della Fiera Internazionale del Libro di Guadalajara](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/28/giuli-allinaugurazione-della-fiera-internazionale-del-libro-di-guadalajara_db29c47e-9937-46c5-a8b2-dccf9bc43c57.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Italia è il Paese ospite d'onore alla 40esima edizione della rassegna in Messico
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Decine di morti negli attacchi militari del Myanmar contro la sede del matrimonio e la scuola](https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Negli ultimi giorni gli attacchi aerei del governo militare del Myanmar hanno ucciso dozzine di civili in tutta la nazione del sud-est asiatico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Google richiederà che gli agenti AI utilizzino i server MCP, non l'API REST, per accedere alle app Workspace a partire da febbraio, attirando la reazione degli sviluppatori (Le informazioni)](https://www.techmeme.com/261128/p9#a261128p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** L'informazione: Google richiederà che gli agenti AI utilizzino i server MCP, non l'API REST, per accedere alle app Workspace a partire da febbraio, suscitando reazioni negative da parte degli sviluppatori: due giorni prima del Ringraziamento, Google ha svelato nuovi controlli su come gli assistenti AI accedono a Gmail e ad altre applicazioni di produttività gestite da Google.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [Gli scienziati creano vernici straordinarie e resistenti allo sbiadimento, senza un singolo pigmento](https://www.sciencedaily.com/releases/2026/11/261127203630.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I ricercatori hanno sviluppato un rivestimento privo di pigmenti che offre l'aspetto ricco e lucido della vernice automobilistica senza il problema dello sbiadimento. Ispirata alla natura, la tecnologia utilizza microscopiche sfere di silicio per produrre colori durevoli che rimangono uniformi da diversi angoli di visione. Il rivestimento è così leggero che lo strato di colore per un intero...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
