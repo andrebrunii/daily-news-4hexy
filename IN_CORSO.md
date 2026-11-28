@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-11-29 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Cuba, tessera annonaria ridotta a 883.000 persone vulnerabili](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/28/cuba-tessera-annonaria-ridotta-a-883.000-persone-vulnerabili_42483969-1f43-4c85-949d-4c629421b41b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La 'libreta' introdotta nel 1962 lascia oramai fuori il 91% della popolazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🏦 Mercati Globali` [Zelenskyj esorta gli Stati Uniti a fare pressione su Putin e mette in dubbio che Trump definisca il presidente russo un "amico"](https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** "Non può essere un amico", ha detto Zelenskyy all'emittente britannica a Kiev, paragonando la dichiarazione di Trump a qualcuno che chiamava Adolf Hitler un amico durante la seconda guerra mondiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🔭 Ricerca & Spazio` [Dormire 9 ore a notte dopo i 50 può essere un sorprendente segnale di allarme](https://www.sciencedaily.com/releases/2026/11/261127203617.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Un ampio studio finlandese suggerisce che la qualità e la durata del sonno dopo i 50 anni possono influenzare la durata della carriera lavorativa. Sia il sonno gravemente interrotto che il dormire nove o più ore a notte erano associati al trascorrere meno tempo nel mondo del lavoro.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `🌍 Geopolitica & Mondo` [Eisenkot, 'se Likud è pronto all'unità, invito Netanyahu a negoziati stasera stessa'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/28/eisenkot-se-likud-e-pronto-allunita-invito-netanyahu-a-negoziati-stasera-stessa_8beda724-2660-430a-b2ba-c3800255df67.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Valuterò nelle prossime 24 ore il grado di serietà di tale richiesta'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-11-28 23:00 CET`_
