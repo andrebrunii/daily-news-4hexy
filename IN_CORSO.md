@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 28 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
+_Aggiornamento registrato il `2026-11-28 15:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Quello crudo è sano e i microorganismi fanno male: i tanti luoghi comuni sul latte](https://www.ilsole24ore.com/art/quello-crudo-e-sano-e-microorganismi-fanno-male-tanti-luoghi-comuni-latte-AJQLvlVC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Pensano che il latte crudo sia il più sano, anche se va bollito per legge prima di essere bevuto, temono i microrganismi dello yogurt, che invece fanno bene. E sono...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Perù, morto nello schianto di un elicottero il pilota che aveva trasportato il Papa](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/28/peru-morto-nello-schianto-di-un-elicottero-il-pilota-che-aveva-trasportato-il-papa_802da883-4142-4634-a426-53524125f4ae.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Rivas era tra i membri dell'equipaggio che aveva accompagnato Leone XIV a Santa Cruz
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🔭 Ricerca & Spazio` [La nuova pillola da assumere una volta al giorno riduce il colesterolo “cattivo” fino al 65%](https://www.sciencedaily.com/releases/2026/11/261128014259.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Una pillola monogiornaliera recentemente approvata può ridurre il colesterolo “cattivo” fino al 65%, offrendo i benefici di potenti farmaci iniettabili per abbassare il colesterolo senza l’uso degli aghi. Con relativamente pochi effetti collaterali, l’enlicitide potrebbe aprire nuove possibilità di trattamento per le persone che lottano per controllare il colesterolo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🏦 Mercati Globali` [La guerra con l’Iran potrebbe mandare in frantumi le crescenti aspettative di un surplus di offerta di petrolio nei prossimi mesi](https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I prezzi del petrolio sono crollati a novembre poiché gli investitori vedono una ripresa delle esportazioni del Medio Oriente che porta a surplus per la prima volta dall’inizio della guerra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
 _Aggiornamento registrato il `2026-11-28 14:00 CET`_
