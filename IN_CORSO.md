@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 28 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-23-2ea043?style=for-the-badge)
 
 </div>
 
@@ -15,7 +15,23 @@
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
 
-### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/22)
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-11-28 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Scala, il sindacato Cub proclama sciopero per il 4 e 7 dicembre](https://www.ilsole24ore.com/art/scala-sindacato-cub-proclama-sciopero-il-4-e-7-dicembre-AJ5yMwVC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Agitazione per la Primina e la Prima del teatro milanese. Non hanno aderito Cgil, Cisl, Uil e Fials ma potrebbero comunque verificarsi problemi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Katy Perry e Justin Trudeau, suite da 105.000 dollari sull'Orient Express](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/katy-perry-e-justin-trudeau-suite-da-105.000-dollari-sullorient-express_b8a03228-7040-4b9b-85db-ea1613037196.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Vasca da bagno dorata e maggiordomo personale per l'ex premier canadese e la popstar
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Sindacati base proclamano sciopero generale il 4 dicembre](https://www.ansa.it/sito/notizie/economia/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_50c79259-b7c8-4e3f-a828-e138f8c72af4.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Cortei a Milano Bergamo Torino Genova Bologna Trento Firenze Roma Napoli Catania Palermo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [Il token WLFI di World Liberty, sostenuto da Trump, crolla del 50% circa da un giorno all'altro; la società afferma che Binance ha chiuso automaticamente le posizioni futures perpetue ad esso legate (Robin Respaut/Reuters)](https://www.techmeme.com/261128/p8#a261128p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Robin Respaut/Reuters: il token WLFI di World Liberty, sostenuto da Trump, crolla del 50% circa da un giorno all'altro; la società afferma che Binance ha chiuso automaticamente le posizioni future perpetue ad esso legate — Il token di criptovaluta di World Liberty Financial, sostenuta dalla famiglia Trump, ha perso circa il 50% del suo valore da un giorno all'altro, evidenziando la volatilità delle criptovalute politicamente legate.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-11-28 18:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Netanyahu, 'accetto che Eisenkot sia primo premier in governo di unità a rotazione'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/28/netanyahu-accetto-che-eisenkot-sia-primo-premier-in-governo-di-unita-a-rotazione_222aa7d3-7ad2-40e4-acbb-21b5555dd807.html)** — *(ANSA Mondo)*
@@ -31,7 +47,7 @@ _Aggiornamento registrato il `2026-11-28 18:00 CET`_
   - 📌 **Sintesi:** Per gli esperti è una candidata 'più solida' del marito
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
-### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/22)
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-11-28 17:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Il candidato del Primo Ministro spagnolo Feijóo visita Ceuta durante il giorno del blackout elettorale](https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -47,7 +63,7 @@ _Aggiornamento registrato il `2026-11-28 17:00 CET`_
   - 📌 **Sintesi:** Centcom ha negato l'affermazione del capo della marina iraniana secondo cui le forze del suo paese avrebbero colpito la portaerei USS Abraham Lincoln il primo giorno di guerra.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
-### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/22)
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-11-28 16:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Milei, 'la sentenza sulle Malvinas (Falkland) non è l'ultima parola'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/28/milei-la-sentenza-sulle-malvinas-falkland-non-e-lultima-parola_d5a1a6d7-cbd3-4473-b816-640cd51bbff0.html)** — *(ANSA Mondo)*
@@ -63,7 +79,7 @@ _Aggiornamento registrato il `2026-11-28 16:00 CET`_
   - 📌 **Sintesi:** Sole 24 Ore, 'investimento senza impatto sui conti ma ingresso formale nella Difesa'
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
-### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/22)
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-11-28 15:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Quello crudo è sano e i microorganismi fanno male: i tanti luoghi comuni sul latte](https://www.ilsole24ore.com/art/quello-crudo-e-sano-e-microorganismi-fanno-male-tanti-luoghi-comuni-latte-AJQLvlVC)** — *(Il Sole 24 Ore)*
@@ -79,7 +95,7 @@ _Aggiornamento registrato il `2026-11-28 15:00 CET`_
   - 📌 **Sintesi:** I prezzi del petrolio sono crollati a novembre poiché gli investitori vedono una ripresa delle esportazioni del Medio Oriente che porta a surplus per la prima volta dall’inizio della guerra.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
-### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/22)
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-11-28 14:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` [Respinta la proposta dell'Argentina di fermare le trivellazioni petrolifere delle Falkland](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -95,7 +111,7 @@ _Aggiornamento registrato il `2026-11-28 14:00 CET`_
   - 📌 **Sintesi:** I Kindle stanno diventando più costosi più velocemente di quanto stiano migliorando.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/22)
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-11-28 13:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Il racconto della principessa Kate sul cancro, intimo e commovente](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/28/il-racconto-della-principessa-kate-sul-cancro-intimo-e-commovente_2fb80134-984c-41de-8b24-88d83f62ebcf.html)** — *(ANSA Mondo)*
@@ -111,7 +127,7 @@ _Aggiornamento registrato il `2026-11-28 13:00 CET`_
   - 📌 **Sintesi:** Taipei, '33 aerei e 12 navi cinesi attorno all'isola prima del voto'
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
-### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/22)
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-11-28 12:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` [Sette studenti uccisi e quasi 100 feriti in un'esplosione in Afghanistan, dice un funzionario](https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -127,7 +143,7 @@ _Aggiornamento registrato il `2026-11-28 12:00 CET`_
   - 📌 **Sintesi:** L'esercito israeliano afferma di aver preso di mira i "terroristi di Hamas" nell'attacco che è stato condannato dall'Organizzazione Mondiale della Sanità.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
-### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/22)
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-11-28 11:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Sardegna, potere d’acquisto inferiore al 2008](https://www.ilsole24ore.com/art/sardegna-potere-d-acquisto-inferiore-2008-AJICTGVC)** — *(Il Sole 24 Ore)*
@@ -143,7 +159,7 @@ _Aggiornamento registrato il `2026-11-28 11:00 CET`_
   - 📌 **Sintesi:** La Regione Lombardia e la Catalogna non solo continueranno a essere alleate per rafforzare la competitività della loro economia e per cogliere nuove opportunità, ma da ieri hanno deciso di...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
-### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/22)
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-11-28 10:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Veronafiere rileva Forum Risk Management in Sanità ed entra nel settore salute](https://www.ilsole24ore.com/art/veronafiere-rileva-forum-risk-management-sanita-ed-entra-settore-salute-AJgMluTC)** — *(Il Sole 24 Ore)*
@@ -159,7 +175,7 @@ _Aggiornamento registrato il `2026-11-28 10:00 CET`_
   - 📌 **Sintesi:** Il giornale, citando persone che hanno familiarità con la questione, ha affermato che gli Stati Uniti hanno utilizzato la tecnologia anti-drone per respingere i sistemi aerei senza pilota.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
-### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/22)
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-11-28 09:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Per le Pmi produttività al palo, giù il costo del lavoro](https://www.ilsole24ore.com/art/per-pmi-produttivita-palo-giu-costo-lavoro-AJcc0Y5B)** — *(Il Sole 24 Ore)*
@@ -175,7 +191,7 @@ _Aggiornamento registrato il `2026-11-28 09:00 CET`_
   - 📌 **Sintesi:** L’IPO della raffineria di Dangote potrebbe valutare la società a circa 47 miliardi di dollari, in quella che si prevede sarà la più grande quotazione sul mercato azionario dell’Africa.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
-### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/22)
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-11-28 08:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Scienze della vita, la Lombardia traina lo sviluppo in Italia e Ue](https://www.ilsole24ore.com/art/scienze-vita-lombardia-traina-sviluppo-italia-e-ue-AJxmeFVC)** — *(Il Sole 24 Ore)*
@@ -191,7 +207,7 @@ _Aggiornamento registrato il `2026-11-28 08:00 CET`_
   - 📌 **Sintesi:** Il Regno si sta muovendo da “spesa e consegna ad ogni costo” a “spesa e consegna al giusto costo”, ha detto alla CNBC il ministro dell’Economia Faisal Alibrahim.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
-### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/22)
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-11-28 07:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Orte: con il nuovo terminal merci treni per Torino, Verona e Gioia Tauro](https://www.ilsole24ore.com/art/orte-il-nuovo-terminal-merci-treni-torino-verona-e-gioia-tauro-AJE16FVC)** — *(Il Sole 24 Ore)*
@@ -207,7 +223,7 @@ _Aggiornamento registrato il `2026-11-28 07:00 CET`_
   - 📌 **Sintesi:** Il boom dell’intelligenza artificiale sta lanciando segnali di allarme di eccessi speculativi che rivaleggiano con quelli visti al culmine della bolla delle dot-com.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/22)
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-11-28 06:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Uno spazio spaziale con Markus Frohnmaier](https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-markus-frohnmaier/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -224,7 +240,7 @@ _Aggiornamento registrato il `2026-11-28 06:00 CET`_
   - 📌 **Sintesi:** La rete commerciale come punto di riferimento e informazione
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/22)
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-11-28 05:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [9 cose da leggere prima delle elezioni spagnole](https://www.politico.eu/article/nine-things-you-need-to-read-spanish-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -240,7 +256,7 @@ _Aggiornamento registrato il `2026-11-28 05:00 CET`_
   - 📌 **Sintesi:** Un integratore alimentare di derivazione naturale chiamato urolitina A può aiutare il cervello a ottenere più ossigeno e sostanze nutritive quando ne ha più bisogno. In uno studio clinico randomizzato che ha coinvolto 50 adulti di mezza età affetti da obesità, i ricercatori hanno scoperto che l'assunzione giornaliera dell'integratore per quattro settimane aumentava il flusso sanguigno al cervello durante un compito di memoria impegnativo, in particolare...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
-### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/22)
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-11-28 04:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` [La massima corte canadese conferma in gran parte il divieto del Quebec di utilizzare simboli religiosi per i dipendenti pubblici](https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -256,7 +272,7 @@ _Aggiornamento registrato il `2026-11-28 04:00 CET`_
   - 📌 **Sintesi:** Alexander Weber/Bloomberg: Sondaggio della Banca Centrale Europea: il 44% dei consumatori europei occupati ha riferito di utilizzare l'intelligenza artificiale settimanalmente al lavoro in agosto, alla pari con i colleghi statunitensi; Il 18% la usa quotidianamente, al di sopra dei livelli statunitensi: i lavoratori dell’area euro si stanno rivolgendo all’intelligenza artificiale a un ritmo simile a quello dei loro coetanei negli Stati Uniti, anche se permangono degli ostacoli…
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
-### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/22)
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-11-28 03:00 CET`_
 
 - **[1] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Zelensky ritratta: nessun partner europeo sapeva dell'attacco in Libia. Italia contraria a estendere la guerra](https://it.euronews.com/2026/11/27/zelensky-ritratta-nessun-partner-europeo-sapeva-dellattacco-in-libia-italia-contraria-a-es)** — *(Euronews Italia)*
@@ -274,7 +290,7 @@ _Aggiornamento registrato il `2026-11-28 03:00 CET`_
   - 📌 **Sintesi:** Le startup Atoco e Ahbstra stanno spostando le macchine che utilizzano acqua dall’aria verso un uso commerciale, anche per data center e comunità colpite dalla siccità.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/22)
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-11-28 02:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Il "venditore di veleni" Kenneth Law si scusa in tribunale con le famiglie delle sue vittime](https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -293,7 +309,7 @@ _Aggiornamento registrato il `2026-11-28 02:00 CET`_
   - 📌 **Sintesi:** Natura, Pubblicato online: 27 novembre 2026; doi:10.1038/s41586-026-11411-9 Correzione dell'autore: fenotipizzazione clinica del grasso bruno umano abilitata dall'intelligenza artificiale
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/22)
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-11-28 01:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` [Autocisterna capovolta che trasportava 7.000 tonnellate di diesel da rimorchiare lontano da Ibiza](https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -309,7 +325,7 @@ _Aggiornamento registrato il `2026-11-28 01:00 CET`_
   - 📌 **Sintesi:** Natura, Pubblicato online: 27 novembre 2026; doi:10.1038/d41586-026-03900-8 Neuroni rari prelevati da esseri umani viventi stanno aiutando i ricercatori a testare come si comportano le cellule cerebrali nel loro ambiente naturale.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
-### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/22)
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-11-28 00:00 CET`_
 
 - **[1] `📈 Economia & Mercati` `🔄 AGGIORNAMENTO` [I brand nella macchina del tempo. L’AI riprogramma le storie vintage](https://www.ilsole24ore.com/art/i-brand-macchina-tempo-l-ai-riprogramma-storie-vintage-AJR7OzKC)** — *(Il Sole 24 Ore)*
@@ -326,7 +342,7 @@ _Aggiornamento registrato il `2026-11-28 00:00 CET`_
   - 📌 **Sintesi:** Gli scienziati della Virginia Tech hanno scoperto come trasformare una delle materie plastiche più difficili da riciclare al mondo in un ingrediente prezioso per l'olio motore ad alte prestazioni. Il loro processo innovativo converte il PVC di scarto in un utile materiale lubrificante in sole tre ore. La svolta potrebbe trasformare una delle principali fonti di inquinamento da plastica in un prezioso...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
-### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/22)
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-11-27 23:00 CET`_
 
 - **[1] `🇪🇺 Cronaca Europea` [Uganda avvia il primo studio clinico africano con vaccino mRNA contro Ebola](https://it.euronews.com/2026/11/27/uganda-avvia-il-primo-studio-clinico-africano-con-vaccino-mrna-contro-ebola)** — *(Euronews Italia)*
@@ -342,7 +358,7 @@ _Aggiornamento registrato il `2026-11-27 23:00 CET`_
   - 📌 **Sintesi:** L’iconica zanna a spirale del narvalo, un tempo apprezzata in Europa come il corno di un mitico unicorno, nasconde una straordinaria impresa di ingegneria naturale. Utilizzando una tecnologia avanzata a raggi X, un team internazionale di scienziati ha scoperto che la zanna contiene due spirali microscopiche intrecciate che si torcono in direzioni opposte.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
-### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/22)
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-11-27 22:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [“Un sostenitore della Russia”: i commenti di Kushner su Putin suscitano indignazione in Europa](https://www.politico.eu/article/an-advocate-for-russia-jared-kushner-vladimir-putin-comments-spark-outrage-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -359,7 +375,7 @@ _Aggiornamento registrato il `2026-11-27 22:00 CET`_
   - 📌 **Sintesi:** Ogni anno, i redattori del MIT Technology Review selezionano 35 tra i migliori giovani scienziati, imprenditori e inventori del mondo per onorarli come la nostra nuova classe di innovatori Under 35. E a partire da oggi, il nostro concorso 2027 è ufficialmente aperto per le candidature. Siamo alla ricerca di ricercatori e fondatori che stiano progettando soluzioni per alcuni di...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/22)
+### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-11-27 21:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Transizione 5.0, in cinque mesi investimenti per 1,3 miliardi in Veneto](https://www.ilsole24ore.com/art/transizione-50-cinque-mesi-investimenti-13-miliardi-veneto-AJL7PFVC)** — *(Il Sole 24 Ore)*

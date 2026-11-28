@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 28 Novembre 2026
 ### «“Un sostenitore della Russia”: i commenti di Kushner su Putin suscitano; Elettricità, l’Italia al test accumulo · Domande e risposte con i ricercatori sull'intelligenza artificiale»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--28_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--28_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-11-28 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Scala, il sindacato Cub proclama sciopero per il 4 e 7 dicembre](https://www.ilsole24ore.com/art/scala-sindacato-cub-proclama-sciopero-il-4-e-7-dicembre-AJ5yMwVC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Agitazione per la Primina e la Prima del teatro milanese. Non hanno aderito Cgil, Cisl, Uil e Fials ma potrebbero comunque verificarsi problemi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Katy Perry e Justin Trudeau, suite da 105.000 dollari sull'Orient Express](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/katy-perry-e-justin-trudeau-suite-da-105.000-dollari-sullorient-express_b8a03228-7040-4b9b-85db-ea1613037196.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Vasca da bagno dorata e maggiordomo personale per l'ex premier canadese e la popstar
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Sindacati base proclamano sciopero generale il 4 dicembre](https://www.ansa.it/sito/notizie/economia/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_50c79259-b7c8-4e3f-a828-e138f8c72af4.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Cortei a Milano Bergamo Torino Genova Bologna Trento Firenze Roma Napoli Catania Palermo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [Il token WLFI di World Liberty, sostenuto da Trump, crolla del 50% circa da un giorno all'altro; la società afferma che Binance ha chiuso automaticamente le posizioni futures perpetue ad esso legate (Robin Respaut/Reuters)](https://www.techmeme.com/261128/p8#a261128p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Robin Respaut/Reuters: il token WLFI di World Liberty, sostenuto da Trump, crolla del 50% circa da un giorno all'altro; la società afferma che Binance ha chiuso automaticamente le posizioni future perpetue ad esso legate — Il token di criptovaluta di World Liberty Financial, sostenuta dalla famiglia Trump, ha perso circa il 50% del suo valore da un giorno all'altro, evidenziando la volatilità delle criptovalute politicamente legate.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-11-28 18:00 CET`_
