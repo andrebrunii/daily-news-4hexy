@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-11-28 23:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Israele, Netanyahu propone governo di unità con premier a rotazione lasciando inziare a Eisenkot](https://it.euronews.com/2026/11/28/israele-netanyahu-propone-governo-di-unita-con-premier-a-rotazione-lasciando-inziare-a-eis)** — *(Euronews Italia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-28 18:00 CET).
+  - 📌 **Sintesi:** La proposta di accordo per la condivisione del potere arriva mentre Israele fatica a formare un nuovo governo dopo le elezioni di ottobre senza un chiaro vincitore, con i negoziati di coalizione vicini alla scadenza del 6 dicembre. "Vediamoci subito", ha replicato Eisenkot
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Kiev, 'colpita unità di élite russa a Berdyansk, 30 morti e 70 feriti'](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/28/kiev-colpita-unita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_fd3e5659-c176-4a75-9070-591d11d2e29d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il Gruppo di Forze Sud ucraino rivendica un 'attacco riuscito'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: l’Iran ha utilizzato Starlink per contribuire a condurre attacchi contro le forze statunitensi all’inizio della guerra; SpaceX ha successivamente imposto nuove restrizioni e sospeso il suo programma di rivendita indiretta (Washington Post)](https://www.techmeme.com/261128/p10#a261128p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Washington Post: Fonti: l’Iran ha utilizzato Starlink per contribuire a condurre attacchi contro le forze statunitensi all’inizio della guerra; SpaceX ha successivamente imposto nuove restrizioni e sospeso il suo programma di rivendita indiretta. Nei primi giorni della guerra in Iran, Musk era furioso nell'apprendere delle violazioni del suo servizio Internet via satellite sia da parte di Teheran che del Pentagono.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `🔭 Ricerca & Spazio` [A rischio di estinzione, la tartaruga marina più grande del mondo sta facendo una mossa sorprendente](https://www.sciencedaily.com/releases/2026/11/261127203623.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** La tartaruga marina più grande del mondo potrebbe adattarsi ai cambiamenti climatici stabilendo nuovi terreni di nidificazione lungo la costa più fresca dell’Ecuador, dove i ricercatori hanno registrato un’attività di nidificazione senza precedenti e tassi di schiusa promettenti. La scoperta offre un raro barlume di speranza per una popolazione in grave pericolo di estinzione che è diminuita di oltre il 90% dal...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-11-28 22:00 CET`_
