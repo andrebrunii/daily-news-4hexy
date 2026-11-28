@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-11-28 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Mamdani si è operato al tendine di Achille, si era infortunato giocando a calcio](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/mamdani-si-e-operato-al-tendine-di-achille-si-era-infortunato-giocando-a-calcio_410a0606-74ec-41b0-b4d1-b9e754ff4081.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Intervento riuscito'. Il sindaco di Ny dimesso il giorno stesso
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Due aerei dell'American Airlines tagliano le ali prima del decollo all'aeroporto Reagan](https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Non sono stati segnalati feriti e la FAA intende indagare sull'incidente, avvenuto durante il rullaggio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🔭 Ricerca & Spazio` [Due “sostanze chimiche eterne” trascurate sono collegate a un rischio fino a 2,5 volte maggiore di cancro al fegato](https://www.sciencedaily.com/releases/2026/11/261127203625.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno collegato due “sostanze chimiche per sempre” meno conosciute con una probabilità fino a 2,5 volte maggiore di sviluppare il cancro al fegato. I risultati rivelano un’interazione potenzialmente pericolosa tra l’esposizione chimica e la predisposizione genetica alla malattia del fegato grasso.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `🏛️ Filosofia & Idee` [Camera delle meraviglie](https://aeon.co/videos/how-curiosity-cabinets-paved-the-way-for-modern-museums)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Conchiglie di Nautilus, automi e corni di unicorno: le collezioni eclettiche che incarnavano il mondo in espansione dell'Europa della prima età moderna - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-11-28 21:00 CET`_
