@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 28 Novembre 2026
 ### «“Un sostenitore della Russia”: i commenti di Kushner su Putin suscitano; Elettricità, l’Italia al test accumulo · Domande e risposte con i ricercatori sull'intelligenza artificiale»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--28_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--28_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-11-28 17:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Il candidato del Primo Ministro spagnolo Feijóo visita Ceuta durante il giorno del blackout elettorale](https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il leader del centrodestra ha affermato di "adempiere a un impegno personale" nei confronti dell'enclave e del suo sindaco in un giorno in cui è vietata la campagna elettorale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Cronaca Europea` [L'Italia affronta la Spagna nella finale di Davis domenica: a Bologna a caccia della quarta Coppa consecutiva](https://it.euronews.com/2026/11/28/litalia-affronta-la-spagna-nella-finale-di-davis-domenica-a-bologna-a-caccia-della-quarta-)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Alcaraz e Jodar hanno battuto la Gran Bretagna sabato, portando la Spagna in finale domenica alle 15 contro gli azzurri. L'Italia cerca il quarto titolo consecutivo, ancora una volta senza Jannik Sinner
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Da Monorchio a Tardelli, al via celebrazioni per 25 anni di passaggio all'euro](https://www.ansa.it/sito/notizie/economia/2026/11/28/da-monorchio-a-tardelli-al-via-celebrazioni-per-25-anni-di-passaggio-alleuro_4197b7e2-c457-4397-8462-671f89aae8df.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Domani a Montecitorio il programma e il racconto di una trasformazione epocale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🏦 Mercati Globali` [Gli Stati Uniti negano le affermazioni dell’Iran sull’attacco alla USS Abraham Lincoln e sui pedaggi di Hormuz](https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Centcom ha negato l'affermazione del capo della marina iraniana secondo cui le forze del suo paese avrebbero colpito la portaerei USS Abraham Lincoln il primo giorno di guerra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-11-28 16:00 CET`_
