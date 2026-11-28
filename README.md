@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 28 Novembre 2026
 ### «“Un sostenitore della Russia”: i commenti di Kushner su Putin suscitano; Elettricità, l’Italia al test accumulo · Domande e risposte con i ricercatori sull'intelligenza artificiale»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--28_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--28_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-11-28 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Milei, 'la sentenza sulle Malvinas (Falkland) non è l'ultima parola'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/28/milei-la-sentenza-sulle-malvinas-falkland-non-e-lultima-parola_d5a1a6d7-cbd3-4473-b816-640cd51bbff0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'Argentina annuncia un arbitrato e chiede di approvare una legge sulla sovranità
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il sottosegretario greco si dimette tra le polemiche sugli appalti pubblici](https://www.politico.eu/article/greek-junior-minister-vangelis-liakos-forced-to-resign-over-corruption-allegations/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Vangelis Liakos è stato nominato due settimane fa dopo che un altro scandalo aveva portato alle dimissioni di un ministro dal governo di Kyriakos Mitsotakis.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Domande e risposte con Michael Förtsch, CEO di Q.ANT, sulla realizzazione di processori fotonici AI che potrebbero essere costruiti con nodi da 90 nm, sulla loro efficienza della memoria, sulle sfide di adozione e altro ancora (Joel Khalili/Wired)](https://www.techmeme.com/261128/p6#a261128p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Joel Khalili / Wired: domande e risposte con Michael Förtsch, CEO di Q.ANT, sulla realizzazione di processori fotonici AI che potrebbero essere costruiti con nodi da 90 nm, sulla loro efficienza della memoria, sulle sfide di adozione e altro ancora: l'azienda tedesca Q.ANT sta cercando di ridurre la quantità di energia richiesta per eseguire modelli AI utilizzando la luce per eseguire i calcoli più difficili.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[4] `💶 Macro & Finanza UE` [Pirelli e Abet Hts, dall'accordo sulle tecnologie all'ipotesi quota di minoranza](https://www.ansa.it/sito/notizie/economia/2026/11/28/pirelli-e-abet-hts-dallaccordo-sulle-tecnologie-allipotesi-quota-di-minoranza_8dad0a92-9125-4701-9ca3-3d4cc63d6531.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Sole 24 Ore, 'investimento senza impatto sui conti ma ingresso formale nella Difesa'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-11-28 15:00 CET`_
