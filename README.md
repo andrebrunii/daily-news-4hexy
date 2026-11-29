@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 29 Novembre 2026
 ### «Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche; Guatemala e Messico riattivano commissione bilaterale dopo quasi · Una valutazione commissionata da DeepSeek dalla società di consulenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-81-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-85-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-11-29 19:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Cile, arrestati 14 sportivi francesi per danni a un geoglifo preispanico](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/29/cile-arrestati-14-sportivi-francesi-per-danni-a-un-geoglifo-preispanico_5a2b98c5-c72a-4065-8b6b-634c61051aeb.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Violato il Gigante di Tarapacá, figura antropomorfa di 86 metri nel deserto di Atacama
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Circa 2.000 migranti arrivano a Creta via mare da venerdì, dicono le autorità greche](https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il grande afflusso di migranti durante il fine settimana è stato il più difficile dell'anno, afferma il ministro greco dell'Immigrazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [La lettera trapelata del terzo trimestre di Leopold Aschenbrenner diventa virale: Gavin Baker la elogia mentre Musk e altri dubitano delle sue scadenze, della sua affermazione che l'intelligenza artificiale cancella i fossati e altro ancora (Truman Dickerson/Business Insider)](https://www.techmeme.com/261129/p10#a261129p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Truman Dickerson / Business Insider: La lettera trapelata del terzo trimestre di Leopold Aschenbrenner diventa virale: Gavin Baker la elogia mentre Musk e altri dubitano delle sue scadenze, della sua affermazione che l'intelligenza artificiale cancella i fossati e altro ancora: la lettera del terzo trimestre di Leopold Aschenbrenner agli investitori, trapelata su X, sta agitando la comunità tecnologica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🔭 Ricerca & Spazio` [La perdita di memoria potrebbe non essere il primo segnale di allarme dell’Alzheimer](https://www.sciencedaily.com/releases/2026/11/261127203635.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** La malattia di Alzheimer può iniziare a minare la capacità del cervello di adattarsi molto prima che influisca sulla memoria. I ricercatori hanno scoperto che i modelli animali hanno lottato con il cambiamento delle regole mesi prima di mostrare segni di deterioramento della memoria. Calmare un circuito cerebrale iperattivo ha ripristinato la flessibilità cognitiva e ridotto l’accumulo di beta-amiloide correlata all’Alzheimer.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-11-29 18:00 CET`_
