@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+_Aggiornamento registrato il `2026-11-29 07:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Nissan importerà per la prima volta plug-in hybrid cinesi in Giappone](https://www.ansa.it/sito/notizie/mondo/asia/2026/11/29/nissan-importera-per-la-prima-volta-plug-in-hybrid-cinesi-in-giappone_8dbd4525-676f-4b40-9eb4-746a307ffb90.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** In valutazione per i modelli NV200 e Suv Terrano dal 2027
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [La Costa Rica impedisce al Relatore Speciale delle Nazioni Unite di entrare nel paese per ricevere il premio](https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Francesca Albanese, aperta critica alla condotta di Israele a Gaza, avrebbe dovuto ricevere un dottorato universitario onorario, ma è stata fermata all'aeroporto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Koray Kavukcuoglu, vicepresidente senior di Google DeepMind, attribuisce ai progressi della RSI il recente salto di capacità del laboratorio di intelligenza artificiale, che ha rilasciato quattro modelli Gemini negli ultimi mesi (Stephen Morris/Financial Times)](https://www.techmeme.com/261129/p2#a261129p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Stephen Morris / Financial Times: Koray Kavukcuoglu, vicepresidente senior di Google DeepMind, attribuisce ai progressi di RSI il recente salto di capacità del laboratorio di intelligenza artificiale, che ha rilasciato quattro modelli Gemini negli ultimi mesi - Kavukcuoglu dice al FT che il successo dei suoi ultimi modelli ha riportato il gruppo sulla mappa come leader nell'intelligenza artificiale di frontiera
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🔭 Ricerca & Spazio` [Il motivo per cui i nervi danneggiati lottano per guarire potrebbe dipendere da una singola proteina](https://www.sciencedaily.com/releases/2026/11/261128005831.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati del Monte Sinai hanno scoperto un freno molecolare nascosto che limita la rigenerazione delle fibre nervose danneggiate. Il rilascio di questo freno ha migliorato il movimento e il recupero sensoriale nei topi feriti, alimentando le speranze di nuovi trattamenti per le lesioni del midollo spinale e altre condizioni neurologiche.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
 _Aggiornamento registrato il `2026-11-29 06:00 CET`_
