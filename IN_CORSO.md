@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
+_Aggiornamento registrato il `2026-11-29 09:00 CET`_
+
+- **[1] `🤖 IA & Frontiera Tech` [Alla conferenza Russia AI Journey, Putin ha spinto per l’intelligenza artificiale in “tutte le sfere dell’economia e della vita delle persone”, ma la carenza di manodopera e la guerra minano gli obiettivi dell’IA della Russia (Ivan Nechepurenko/New York Times)](https://www.techmeme.com/261129/p7#a261129p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ivan Nechepurenko / New York Times: Alla conferenza Russia AI Journey, Putin ha spinto per l’intelligenza artificiale in “tutte le sfere dell’economia e della vita delle persone”, ma la carenza di manodopera e la guerra minano gli obiettivi dell’IA della Russia: i funzionari russi vedono l’intelligenza artificiale come un modo per risolvere i problemi urgenti del paese.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `💶 Macro & Finanza UE` [Da dicembre è possibile cambiare il fornitore elettrico con procedura rapida](https://www.ansa.it/sito/notizie/economia/2026/11/28/da-dicembre-e-possibile-cambiare-il-fornitore-elettrico-con-procedura-rapida_a62941c5-8f60-4842-a7c1-cbaf6db85c56.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Esclusi da misura partite Iva. Assium, è gratis ma si rischia di pagare di più
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [L’intelligenza artificiale sta affrontando uno dei problemi meno affascinanti del settore sanitario: la rotazione del personale](https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le aziende di tecnologia sanitaria e gli ospedali utilizzano l’intelligenza artificiale per creare orari del personale e ridurre il tempo che i medici dedicano alle pratiche burocratiche.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: il ministro della Cultura del Regno Unito prevede di annunciare prima di Natale che gli abbonati allo streaming dovranno pagare il canone della BBC in aggiunta ai loro abbonamenti (The Times)](https://www.techmeme.com/261129/p3#a261129p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** The Times: Fonti: il Segretario alla Cultura del Regno Unito prevede di annunciare prima di Natale che gli abbonati allo streaming dovranno pagare il canone della BBC in aggiunta ai loro abbonamenti - “Gli spettatori di Netflix saranno costretti a pagare il canone della BBC anche se non guardano i suoi programmi secondo i piani dei giganti dello streaming per aiutare a finanziare la società.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
 _Aggiornamento registrato il `2026-11-29 08:00 CET`_
