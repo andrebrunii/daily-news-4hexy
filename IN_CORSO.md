@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,13 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+_Aggiornamento registrato il `2026-11-29 12:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Dalla pianura padana alla Val d’Agri: il petrolio che potremmo ancora estrarre](https://www.ilsole24ore.com/art/dalla-pianura-padana-val-d-agri-petrolio-che-potremmo-ancora-estrarre-AJcDgKWC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il prezzo del greggio Brent è debole in questi giorni sotto i 100 dollari, circa il 20 in meno dei picchi di un mese fa, ma 30 in più di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
 _Aggiornamento registrato il `2026-11-29 11:00 CET`_

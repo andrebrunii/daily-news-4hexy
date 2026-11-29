@@ -734,7 +734,8 @@
     "689dee2d2845614e": "2026-11-29",
     "217d026f028e05f8": "2026-11-29",
     "195ee7557cef14a0": "2026-11-29",
-    "e183b7804eae2302": "2026-11-29"
+    "e183b7804eae2302": "2026-11-29",
+    "88123216ecb696f9": "2026-11-29"
   },
   "stories": [
     {
@@ -47220,6 +47221,45 @@
         "venomous",
         "winged",
         "without"
+      ],
+      "update_count": 0
+    },
+    {
+      "key": "88123216ecb696f9",
+      "url_norm": "https://www.ilsole24ore.com/art/dalla-pianura-padana-val-d-agri-petrolio-che-potremmo-ancora-estrarre-ajcdgkwc",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29 12:00 CET",
+      "published_iso": "2026-11-29T12:00:00",
+      "title_orig": "Dalla pianura padana alla Val d’Agri: il petrolio che potremmo ancora estrarre",
+      "title_it": "Dalla pianura padana alla Val d’Agri: il petrolio che potremmo ancora estrarre",
+      "content_hash": "b0857e8f1396c9a1",
+      "title_tokens": [
+        "agri",
+        "estrarre",
+        "padana",
+        "petrolio",
+        "pianura",
+        "potremmo",
+        "val"
+      ],
+      "all_tokens": [
+        "100",
+        "agri",
+        "brent",
+        "circa",
+        "debole",
+        "dollari",
+        "estrarre",
+        "greggio",
+        "meno",
+        "mese",
+        "padana",
+        "petrolio",
+        "pianura",
+        "picchi",
+        "potremmo",
+        "prezzo",
+        "val"
       ],
       "update_count": 0
     }
