@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Domenica 29 Novembre 2026
-### «Decine di morti negli attacchi militari del Myanmar contro la sede; Israele, Netanyahu propone governo di unità con premier a rotazione · Google richiederà che gli agenti AI utilizzino i server MCP»
+### «Decine di morti negli attacchi militari del Myanmar contro la sede; Israele, Netanyahu propone governo di unità con premier a rotazione · Le illustrazioni AI basate su codice di Frontier LLM sono più utili»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-11-29 04:00 CET`_
+
+- **[1] `🤖 IA & Frontiera Tech` [Le illustrazioni AI basate su codice di Frontier LLM sono più utili delle immagini di modelli come ChatGPT Images e possono essere esteticamente impressionanti (Weblog di Simon Willison/Simon Willison)](https://www.techmeme.com/261128/p11#a261128p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Simon Willison / Weblog di Simon Willison: le illustrazioni AI basate su codice dei LLM di frontiera sono più utili delle immagini di modelli come ChatGPT Images e possono essere esteticamente impressionanti - Una tendenza interessante nei LLM di frontiera rilasciati nella seconda metà del 2026 è che tendono ad essere molto più bravi nel ragionamento visivo e nel "design" creativo rispetto ai loro...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `💻 Tecnologia & Cyber` [La FCC ha autorizzato SpaceX a schierare 1 milione di satelliti](https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Questa costellazione aumenterebbe il numero di satelliti in orbita di circa 50 volte.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[3] `🔭 Ricerca & Spazio` [Il tuo caffè quotidiano potrebbe cambiare il tuo intestino in modi sorprendenti](https://www.sciencedaily.com/releases/2026/11/261126063321.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Una nuova ricerca suggerisce che bere caffè regolarmente può cambiare il funzionamento del sistema digestivo in modi sorprendenti. I bevitori abituali di caffè presentavano batteri intestinali più diversificati, una maggiore acidità nell’intestino tenue e più contrazioni nel colon. Queste contrazioni potrebbero favorire una sana digestione e aiutare a prevenire la stitichezza. Gli scienziati sperano che i risultati...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `🏛️ Filosofia & Idee` [Sfilate e repressioni](https://aeon.co/essays/its-not-political-the-young-fashionistas-of-tehran)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Le donne a Teheran stanno cambiando la società vestendosi come scelgono, in numero troppo grande per essere fermato. Questa è l'arte della presenza - di Parisa Khoshnami Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-11-29 03:00 CET`_
