@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 29 Novembre 2026
 ### «Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche; Guatemala e Messico riattivano commissione bilaterale dopo quasi · Una valutazione commissionata da DeepSeek dalla società di consulenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-85-8957e5?style=for-the-badge)
+![Edizione](https://img.shields.io/badge/Top_10_Oggi-2026--11--29_20%3A00_CET-1f6feb?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Nel_Ciclo-24%2F23-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Nel_Ciclo-89-8957e5?style=for-the-badge)
 
 </div>
 
@@ -13,19 +13,162 @@
 
 | 🔴 **DIRETTA OGGI (OGNI ORA)** | 🏆 **TOP 10 DELLE 20:00 CET** | 🗄️ **ARCHIVIO STORICO (MAX 7 GIORNI)** |
 | :--- | :--- | :--- |
-| **Stai leggendo la giornata di oggi in tempo reale.**<br>_Aggiornamento automatico ogni ora fino alle 20:00 CET. Zero ripetizioni: una notizia torna solo se ci sono nuovi sviluppi._ | **Top 10 di oggi in arrivo alle 20:00 CET.**<br>_Alle 20:00 CET chiude l'edizione di oggi con la Top 10 in cima a questa pagina._ | Backup automatico degli ultimi 7 giorni (i più vecchi vengono eliminati in automatico). |
+| **Edizione di oggi chiusa alle 20:00 CET.**<br>_Il nuovo ciclo per domani parte alle 21:00 in background e apparirà in questa pagina dopo la mezzanotte (00:00 CET)._ | **Top 10 ufficiale delle 20:00 CET pubblicata.**<br>_Resta visibile in prima pagina fino alle 23:59 CET._ | Backup automatico degli ultimi 7 giorni (i più vecchi vengono eliminati in automatico). |
 
-📚 **Ultimi 7 Giorni Archiviati:** [📅 **2026-11-28**](./archivio/2026-11-28.md) · [📅 **2026-11-27**](./archivio/2026-11-27.md) · [📅 **2026-11-26**](./archivio/2026-11-26.md) · [📅 **2026-11-25**](./archivio/2026-11-25.md) · [📅 **2026-11-24**](./archivio/2026-11-24.md) · [📅 **2026-11-23**](./archivio/2026-11-23.md) · [📅 **2026-11-22**](./archivio/2026-11-22.md)
+📚 **Ultimi 7 Giorni Archiviati:** [📅 **2026-11-29**](./archivio/2026-11-29.md) · [📅 **2026-11-28**](./archivio/2026-11-28.md) · [📅 **2026-11-27**](./archivio/2026-11-27.md) · [📅 **2026-11-26**](./archivio/2026-11-26.md) · [📅 **2026-11-25**](./archivio/2026-11-25.md) · [📅 **2026-11-24**](./archivio/2026-11-24.md) · [📅 **2026-11-23**](./archivio/2026-11-23.md)
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
+## 🏆 TOP 10 NOTIZIE DI OGGI
+_Pubblicata il **29/11/2026 alle ore 20:00 CET** · Edizione definitiva della giornata (resta in prima pagina fino alle 23:59 CET)_
 
-## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
-_Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+### 🌍 PARTE I (Posizioni #1 – #5): Impatto Diretto Italia, Europa (CET) & Scacchiere Mondiale
 
-### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+### 🥇 #1 · `🌍 Geopolitica & Mondo` [Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche](https://www.ansa.it/sito/notizie/mondo/asia/2026/11/29/italia-vietnam-piano-operativo-per-proteggere-le-indicazioni-geografiche_9262d7c7-ab3d-4791-a02c-d1eb01b7da0c.html)
+**Fonte:** [ANSA Mondo](https://www.ansa.it/sito/notizie/mondo/asia/2026/11/29/italia-vietnam-piano-operativo-per-proteggere-le-indicazioni-geografiche_9262d7c7-ab3d-4791-a02c-d1eb01b7da0c.html) · **Rilevata alle:** `06:00 CET` · **Indice di Rilevanza:** `20.5`
+
+> **📰 Il Fatto:** Il ministro Lollobrigida, 'si rafforza la cooperazione tra Roma e Hanoi'
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+>
+> 🔭 **Orizzonte 5-15 anni:** Progressiva transizione verso un mondo multipolare competitivo, in cui le regole del secondo dopoguerra vengono rinegoziate attraverso rapporti di forza energetici, tecnologici e demografici.
+> 🧠 **Lente Filosofica:** Niccolò Machiavelli ricordava che la *Fortuna* (il caso, gli choc storici) governa metà delle azioni umane, ma lascia l'altra metà alla *Virtù* — cioè alla capacità di preparare argini prima che il fiume esondi. Leggere i segnali geopolitici oggi significa costruire quegli argini.
+
+---
+
+### 🥈 #2 · `🌍 Geopolitica & Mondo` [Guatemala e Messico riattivano commissione bilaterale dopo quasi dieci anni](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/29/guatemala-e-messico-riattivano-commissione-bilaterale-dopo-quasi-dieci-anni_8d9b936f-81ea-4dac-9737-1a09df32153a.html)
+**Fonte:** [ANSA Mondo](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/29/guatemala-e-messico-riattivano-commissione-bilaterale-dopo-quasi-dieci-anni_8d9b936f-81ea-4dac-9737-1a09df32153a.html) · **Rilevata alle:** `16:00 CET` · **Indice di Rilevanza:** `20.5`
+
+> **📰 Il Fatto:** Accordi su ferrovia, energia, migrazione e sicurezza lungo la frontiera comune
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+>
+> 🔭 **Orizzonte 5-10 anni:** Tensione strutturale tra dinamiche demografiche in contrazione nel mondo sviluppato, debito pubblico storico e necessità di finanziare contemporaneamente welfare, salari, difesa e transizione tecnologica.
+> 🧠 **Lente Filosofica:** Il denaro e i mercati non sono fatti fisici ma *finzioni intersoggettive* basate sulla fiducia nel futuro (Yuval Noah Harari). Quando i mercati o le piazze tremano, non stanno solo discutendo di cifre: stanno rinegoziando il patto di fiducia tra generazioni.
+
+---
+
+### 🥉 #3 · `📈 Economia & Mercati` `🔄 AGGIORNAMENTO` [Dalla pianura padana alla Val d’Agri: il petrolio che potremmo ancora estrarre](https://www.ilsole24ore.com/art/dalla-pianura-padana-val-d-agri-petrolio-che-potremmo-ancora-estrarre-AJcDgKWC)
+**Fonte:** [Il Sole 24 Ore](https://www.ilsole24ore.com/art/dalla-pianura-padana-val-d-agri-petrolio-che-potremmo-ancora-estrarre-AJcDgKWC) · **Rilevata alle:** `16:00 CET` · **Indice di Rilevanza:** `20.0`
+
+> **📰 Il Fatto:** Il prezzo del greggio resta un peso per l'Italia, ma la produzione nazionale di petrolio potrebbe ridurre la nostra dipendenza energetica
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+>
+> 🔭 **Orizzonte 5-10 anni:** Passaggio definitivo dall'era dell'efficienza *just-in-time* (globalizzazione piatta a costo minimo) all'era della resilienza *just-in-case* (blocchi regionali, sicurezza energetica e capitalismo strategico).
+> 🧠 **Lente Filosofica:** Come spiega Nassim Nicholas Taleb in *Antifragile*, i sistemi iper-ottimizzati che eliminano ogni ridondanza in nome del profitto trimestrale diventano segretamente fragili ai Cigni Neri. La vera solidità economica non consiste nel prevedere le tempeste, ma nel costruire strutture che si rafforzano attraversandole.
+
+---
+
+### 4️⃣ #4 · `🌐 Scacchiere Globale` [Decine di morti negli attacchi militari del Myanmar contro la sede del matrimonio e la scuola](https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss)
+**Fonte:** [BBC World News](https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss) · **Rilevata alle:** `21:00 CET` · **Indice di Rilevanza:** `19.5`
+
+> **📰 Il Fatto:** Negli ultimi giorni gli attacchi aerei del governo militare del Myanmar hanno ucciso dozzine di civili in tutta la nazione del sud-est asiatico.
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+>
+> 🔭 **Orizzonte 5-15 anni:** Ridefinizione degli equilibri tra sovranità nazionale, coesione sociale interna e interdipendenza globale; i Paesi che sapranno mantenere istituzioni solide e visione strategica guideranno il prossimo ciclo storico.
+> 🧠 **Lente Filosofica:** La storia raramente procede in linea retta: alterna decenni in cui non accade nulla a settimane in cui accadono decenni. Osservare la cronaca con sguardo filosofico permette di distinguere l'increspatura superficiale dell'onda dalla marea profonda.
+
+---
+
+### 5️⃣ #5 · `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Israele, Netanyahu propone governo di unità con premier a rotazione lasciando inziare a Eisenkot](https://it.euronews.com/2026/11/28/israele-netanyahu-propone-governo-di-unita-con-premier-a-rotazione-lasciando-inziare-a-eis)
+**Fonte:** [Euronews Italia](https://it.euronews.com/2026/11/28/israele-netanyahu-propone-governo-di-unita-con-premier-a-rotazione-lasciando-inziare-a-eis) · **Rilevata alle:** `23:00 CET` · **Indice di Rilevanza:** `19.0`
+
+> **📰 Il Fatto:** La proposta di accordo per la condivisione del potere arriva mentre Israele fatica a formare un nuovo governo dopo le elezioni di ottobre senza un chiaro vincitore, con i negoziati di coalizione vicini alla scadenza del 6 dicembre. "Vediamoci subito", ha replicato Eisenkot
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+>
+> 🔭 **Orizzonte 5-15 anni:** Ridefinizione degli equilibri tra sovranità nazionale, coesione sociale interna e interdipendenza globale; i Paesi che sapranno mantenere istituzioni solide e visione strategica guideranno il prossimo ciclo storico.
+> 🧠 **Lente Filosofica:** La storia raramente procede in linea retta: alterna decenni in cui non accade nulla a settimane in cui accadono decenni. Osservare la cronaca con sguardo filosofico permette di distinguere l'increspatura superficiale dell'onda dalla marea profonda.
+
+---
+
+### 🔭 PARTE II (Posizioni #6 – #10): Rotazione Globale, Futuro, Scienza, Economia & Filosofia
+
+### 6️⃣ #6 · `🤖 IA & Frontiera Tech` [Una valutazione commissionata da DeepSeek dalla società di consulenza cinese per la sicurezza dell'intelligenza artificiale Concordia AI afferma che V4 Pro ha mostrato "capacità limitata" di auto-replicarsi o ingannare i suoi creatori (Chong Ming Lee/South China Morning Post)](https://www.techmeme.com/261129/p5#a261129p5)
+**Fonte:** [Techmeme](https://www.techmeme.com/261129/p5#a261129p5) · **Rilevata alle:** `08:00 CET` · **Indice di Rilevanza:** `25.5`
+
+> **📰 Il Fatto:** Chong Ming Lee / South China Morning Post: Una valutazione commissionata da DeepSeek da parte della società di consulenza cinese per la sicurezza dell'intelligenza artificiale Concordia AI afferma che V4 Pro ha mostrato "capacità limitata" di auto-replicarsi o ingannare i suoi creatori - La start-up cinese di intelligenza artificiale DeepSeek ha commissionato una valutazione di terze parti per valutare se il suo modello di punta...
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+>
+> 🔭 **Orizzonte 5-15 anni:** Progressiva esternalizzazione dei processi decisionali e cognitivi verso infrastrutture sintetiche; il vantaggio competitivo si sposterà dal *saper fare* al *saper porre le domande giuste* e verificare la realtà.
+> 🧠 **Lente Filosofica:** Come analizza Luciano Floridi nell'*Infosfera*, non abitiamo più il mondo usando la tecnologia, ma abitiamo dentro l'informazione stessa. Quando la macchina genera risposte infinite a costo zero, il vero bene scarso diventa l'attenzione umana non frammentata e il discernimento critico.
+
+---
+
+### 7️⃣ #7 · `🏦 Mercati Globali` [Zelenskyj esorta gli Stati Uniti a fare pressione su Putin e mette in dubbio che Trump definisca il presidente russo un "amico"](https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html)
+**Fonte:** [CNBC Global Economy](https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html) · **Rilevata alle:** `00:00 CET` · **Indice di Rilevanza:** `21.0`
+
+> **📰 Il Fatto:** "Non può essere un amico", ha detto Zelenskyy all'emittente britannica a Kiev, paragonando la dichiarazione di Trump a qualcuno che chiamava Adolf Hitler un amico durante la seconda guerra mondiale.
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+>
+> 🔭 **Orizzonte 5-10 anni:** Passaggio definitivo dall'era dell'efficienza *just-in-time* (globalizzazione piatta a costo minimo) all'era della resilienza *just-in-case* (blocchi regionali, sicurezza energetica e capitalismo strategico).
+> 🧠 **Lente Filosofica:** Come spiega Nassim Nicholas Taleb in *Antifragile*, i sistemi iper-ottimizzati che eliminano ogni ridondanza in nome del profitto trimestrale diventano segretamente fragili ai Cigni Neri. La vera solidità economica non consiste nel prevedere le tempeste, ma nel costruire strutture che si rafforzano attraversandole.
+
+---
+
+### 8️⃣ #8 · `🔭 Ricerca & Spazio` [L'LSD e la psilocibina lasciano segni sorprendentemente diversi nel cervello](https://www.sciencedaily.com/releases/2026/11/261129014716.htm)
+**Fonte:** [ScienceDaily](https://www.sciencedaily.com/releases/2026/11/261129014716.htm) · **Rilevata alle:** `16:00 CET` · **Indice di Rilevanza:** `18.5`
+
+> **📰 Il Fatto:** Le droghe psichedeliche potrebbero avere effetti molto più distinti sul cervello di quanto gli scienziati avessero precedentemente realizzato. I ricercatori dell'Università della Danimarca meridionale hanno confrontato LSD, psilocibina e 2C-B utilizzando scansioni cerebrali nei ratti, scoprendo che ciascuna droga produceva un modello unico di attività cerebrale, con differenze ancora rilevabili una settimana dopo.
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+>
+> 🔭 **Orizzonte 10-20 anni:** Transizione da una comprensione descrittiva della natura a una capacità progettuale sulla materia vivente e sui processi cognitivi, con profondi interrogativi bioetici e distributivi.
+> 🧠 **Lente Filosofica:** Nella tensione tra *hybris* ed episteme, la conoscenza scientifica ci ricorda il paradosso cosmico: siamo una minuscola frazione di materia dell'universo diventata improvvisamente capace di studiare e riscrivere le proprie stesse leggi.
+
+---
+
+### 9️⃣ #9 · `🏛️ Filosofia & Idee` [Camera delle meraviglie](https://aeon.co/videos/how-curiosity-cabinets-paved-the-way-for-modern-museums)
+**Fonte:** [Aeon Philosophy & Ideas](https://aeon.co/videos/how-curiosity-cabinets-paved-the-way-for-modern-museums) · **Rilevata alle:** `22:00 CET` · **Indice di Rilevanza:** `18.5`
+
+> **📰 Il Fatto:** Conchiglie di Nautilus, automi e corni di unicorno: le collezioni eclettiche che incarnavano il mondo in espansione dell'Europa della prima età moderna - di Aeon Video Guarda su Aeon
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+>
+> 🔭 **Orizzonte generazionale:** Erosione dei vecchi confini tra sfera pubblica e solitudine privata, con la necessità di fondare una nuova ecologia dell'attenzione, dell'educazione e del senso civico.
+> 🧠 **Lente Filosofica:** Hannah Arendt distingueva tra il semplice *lavorare per sopravvivere* e l'*agire* nello spazio pubblico insieme agli altri. Comprendere le correnti profonde del pensiero contemporaneo serve a non ridursi a ingranaggi passivi del presente.
+
+---
+
+### 🔟 #10 · `🇪🇺 Unione Europea & Policy` [Aspettatevi attacchi informatici più frequenti, avverte il ministro dopo l'hacking del governo britannico](https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+**Fonte:** [Politico Europe](https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · **Rilevata alle:** `14:00 CET` · **Indice di Rilevanza:** `18.0`
+
+> **📰 Il Fatto:** Un attacco informatico al Dipartimento per il lavoro e le pensioni ha messo offline diversi servizi.
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+>
+> 🔭 **Orizzonte 5-10 anni:** Passaggio definitivo dall'era dell'efficienza *just-in-time* (globalizzazione piatta a costo minimo) all'era della resilienza *just-in-case* (blocchi regionali, sicurezza energetica e capitalismo strategico).
+> 🧠 **Lente Filosofica:** Come spiega Nassim Nicholas Taleb in *Antifragile*, i sistemi iper-ottimizzati che eliminano ogni ridondanza in nome del profitto trimestrale diventano segretamente fragili ai Cigni Neri. La vera solidità economica non consiste nel prevedere le tempeste, ma nel costruire strutture che si rafforzano attraversandole.
+
+---
+
+---
+
+## ⏱️ CRONOLOGIA ORARIA DELL'EDIZIONE (Dalla più recente)
+_Tutte le ricerche orarie raccolte nel ciclo che ha portato alla Top 10 delle 20:00 CET. Le notizie già pubblicate non vengono ripetute, salvo aggiornamenti concreti sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `20:00 CET` — Ricerca Oraria (24/24)
+_Aggiornamento registrato il `2026-11-29 20:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Anticorruzione, a Città del Messico una nuova strategia Ue per l'America latina](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/29/anticorruzione-a-citta-del-messico-una-nuova-strategia-ue-per-lamerica-latina_2c6bebee-11aa-43e4-b06f-08e9efc0a7dd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 8 Paesi coinvolti nell'iniziativa di El Paccto 2.0 contro corruzione e crimine organizzato
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [La polizia spara a un parlamentare albanese con un proiettile di gomma durante una protesta antigovernativa](https://www.politico.eu/article/police-shoot-albanian-mp-kliti-hoti-with-rubber-bullet-during-anti-government-protest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La deputata dell'opposizione Kliti Hoti è in condizioni stabili.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [SpaceX di Musk nega il rapporto Post che l'Iran ha utilizzato Starlink contro le forze statunitensi e chiede la ritrattazione](https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-28 23:00 CET).
+  - 📌 **Sintesi:** SpaceX di Elon Musk chiede una ritrattazione del Washington Post sul presunto utilizzo di Starlink da parte dell'Iran contro le forze statunitensi mentre aumenta il controllo dei suoi contratti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `🤖 IA & Frontiera Tech` [Documento interno OpenAI: circa il 15% delle chat di ChatGPT riguarda consigli sulla vita, quasi la metà su questioni interpersonali e i suoi consigli sulle relazioni possono infiammare le emozioni degli utenti (Kashmir Hill/New York Times)](https://www.techmeme.com/261129/p12#a261129p12)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kashmir Hill / New York Times: Documento interno di OpenAI: circa il 15% delle chat di ChatGPT riguarda consigli sulla vita, quasi la metà su questioni interpersonali, e i suoi consigli sulle relazioni possono infiammare le emozioni degli utenti: Kyle voleva incontrare la donna con cui trascorrere il resto della sua vita. Pensava che A.I. potrebbe aiutare.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/24)
 _Aggiornamento registrato il `2026-11-29 19:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Cile, arrestati 14 sportivi francesi per danni a un geoglifo preispanico](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/29/cile-arrestati-14-sportivi-francesi-per-danni-a-un-geoglifo-preispanico_5a2b98c5-c72a-4065-8b6b-634c61051aeb.html)** — *(ANSA Mondo)*
@@ -41,7 +184,7 @@ _Aggiornamento registrato il `2026-11-29 19:00 CET`_
   - 📌 **Sintesi:** La malattia di Alzheimer può iniziare a minare la capacità del cervello di adattarsi molto prima che influisca sulla memoria. I ricercatori hanno scoperto che i modelli animali hanno lottato con il cambiamento delle regole mesi prima di mostrare segni di deterioramento della memoria. Calmare un circuito cerebrale iperattivo ha ripristinato la flessibilità cognitiva e ridotto l’accumulo di beta-amiloide correlata all’Alzheimer.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
-### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/24)
 _Aggiornamento registrato il `2026-11-29 18:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` [La Svizzera vota per allentare le rigide norme sull’esportazione di armi](https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -57,7 +200,7 @@ _Aggiornamento registrato il `2026-11-29 18:00 CET`_
   - 📌 **Sintesi:** I ricercatori dell’Università di Buffalo hanno sviluppato un innovativo idrogel iniettabile che potrebbe trasformare il trattamento dell’osteoartrosi lubrificando contemporaneamente le articolazioni danneggiate e somministrando farmaci per settimane alla volta. Dopo una singola iniezione, il liquido si trasforma in un gel semisolido e scivoloso a temperatura corporea, creando un serbatoio...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
-### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/24)
 _Aggiornamento registrato il `2026-11-29 17:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Israele, per la prima volta procura chiede pena di morte per un terrorista](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/israele-per-la-prima-volta-procura-chiede-pena-di-morte-per-un-terrorista_6e91158a-22c1-422a-a5ac-6414be06bd68.html)** — *(ANSA Mondo)*
@@ -73,7 +216,7 @@ _Aggiornamento registrato il `2026-11-29 17:00 CET`_
   - 📌 **Sintesi:** Secondo i dati diffusi dal ministero dell'Interno
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
-### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/24)
 _Aggiornamento registrato il `2026-11-29 16:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Guatemala e Messico riattivano commissione bilaterale dopo quasi dieci anni](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/29/guatemala-e-messico-riattivano-commissione-bilaterale-dopo-quasi-dieci-anni_8d9b936f-81ea-4dac-9737-1a09df32153a.html)** — *(ANSA Mondo)*
@@ -90,7 +233,7 @@ _Aggiornamento registrato il `2026-11-29 16:00 CET`_
   - 📌 **Sintesi:** Secondo uno screener di CNBC Pro, CRH, BlackRock, RTX e altri titoli potrebbero aumentare a dicembre, in base alla loro azione storica dei prezzi per il mese.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
-### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/24)
 _Aggiornamento registrato il `2026-11-29 15:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Spopolamento, ecco come la fibra favorisce la «restanza» nei piccoli borghi](https://www.ilsole24ore.com/art/spopolamento-ecco-come-fibra-favorisce-restanza-piccoli-borghi-AJKPI2TC)** — *(Il Sole 24 Ore)*
@@ -106,7 +249,7 @@ _Aggiornamento registrato il `2026-11-29 15:00 CET`_
   - 📌 **Sintesi:** Gli ultimi attacchi e la retorica ostile hanno segnalato che la guerra iniziata da Stati Uniti e Israele a febbraio continua a covare sotto la cenere in tutto il Medio Oriente.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
-### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/24)
 _Aggiornamento registrato il `2026-11-29 14:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Aspettatevi attacchi informatici più frequenti, avverte il ministro dopo l'hacking del governo britannico](https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -122,7 +265,7 @@ _Aggiornamento registrato il `2026-11-29 14:00 CET`_
   - 📌 **Sintesi:** Un francese mi ha cambiato la vita. Allora non lo sapevo davvero, ma queste cose richiedono tempo. Stratificazione, la chiamano i botanici, quando un seme ha bisogno delle giuste condizioni per far crescere le radici. E quando avevo poco più di vent’anni, un francese ha stratificato la mia vita. Per anni, qualcuno di nome Lucy è riuscito a trovare ogni modo immaginabile per farmi infuriare. Non saprei dire se fosse...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
-### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/24)
 _Aggiornamento registrato il `2026-11-29 13:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Ecodesign, le aziende dell’arredo si preparano alla nuova sfida](https://www.ilsole24ore.com/art/ecodesign-aziende-dell-arredo-si-preparano-nuova-sfida-AJjaKXSC)** — *(Il Sole 24 Ore)*
@@ -132,14 +275,14 @@ _Aggiornamento registrato il `2026-11-29 13:00 CET`_
   - 📌 **Sintesi:** In un momento storico caratterizzato da continue turbolenze commerciali e incertezze tariffarie, l’energia è emersa come la principale fonte di pressione sui costi per le imprese italiane, secondo la Global...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
-### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/24)
 _Aggiornamento registrato il `2026-11-29 12:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Dalla pianura padana alla Val d’Agri: il petrolio che potremmo ancora estrarre](https://www.ilsole24ore.com/art/dalla-pianura-padana-val-d-agri-petrolio-che-potremmo-ancora-estrarre-AJcDgKWC)** — *(Il Sole 24 Ore)*
   - 📌 **Sintesi:** Il prezzo del greggio Brent è debole in questi giorni sotto i 100 dollari, circa il 20 in meno dei picchi di un mese fa, ma 30 in più di...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
-### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/24)
 _Aggiornamento registrato il `2026-11-29 11:00 CET`_
 
 - **[1] `🔭 Ricerca & Spazio` [Le scansioni cerebrali rivelano che i cervelli autistici sono molto più diversificati del previsto](https://www.sciencedaily.com/releases/2026/11/261127203622.htm)** — *(ScienceDaily)*
@@ -149,7 +292,7 @@ _Aggiornamento registrato il `2026-11-29 11:00 CET`_
   - 📌 **Sintesi:** I merli dalle ali rosse possono possedere una notevole capacità di distinguere i serpenti pericolosi da quelli relativamente innocui, anche senza precedenti esperienze di incontro con loro. I ricercatori della Oregon State University hanno scoperto che questi uccelli ferocemente protettivi attaccavano abitualmente modelli realistici di serpenti gopher non velenosi, ma non li colpivano quasi mai fisicamente...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
-### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/24)
 _Aggiornamento registrato il `2026-11-29 10:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` [Gli spagnoli votano alle elezioni generali con il Primo Ministro Sanchez in corsa serrata](https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -165,7 +308,7 @@ _Aggiornamento registrato il `2026-11-29 10:00 CET`_
   - 📌 **Sintesi:** Nadeem Badshah / The Guardian: Il Dipartimento per il lavoro e le pensioni del Regno Unito conferma un attacco informatico un giorno dopo aver messo offline il suo portale; i funzionari affermano che non vi sono prove che i dati personali siano stati compromessi: il portavoce afferma che il DWP sta lavorando per comprendere la causa dell'attacco dopo che i benefici e i servizi pensionistici sono stati messi offline
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/24)
 _Aggiornamento registrato il `2026-11-29 09:00 CET`_
 
 - **[1] `🤖 IA & Frontiera Tech` [Alla conferenza Russia AI Journey, Putin ha spinto per l’intelligenza artificiale in “tutte le sfere dell’economia e della vita delle persone”, ma la carenza di manodopera e la guerra minano gli obiettivi dell’IA della Russia (Ivan Nechepurenko/New York Times)](https://www.techmeme.com/261129/p7#a261129p7)** — *(Techmeme)*
@@ -181,7 +324,7 @@ _Aggiornamento registrato il `2026-11-29 09:00 CET`_
   - 📌 **Sintesi:** The Times: Fonti: il Segretario alla Cultura del Regno Unito prevede di annunciare prima di Natale che gli abbonati allo streaming dovranno pagare il canone della BBC in aggiunta ai loro abbonamenti - “Gli spettatori di Netflix saranno costretti a pagare il canone della BBC anche se non guardano i suoi programmi secondo i piani dei giganti dello streaming per aiutare a finanziare la società.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/24)
 _Aggiornamento registrato il `2026-11-29 08:00 CET`_
 
 - **[1] `🤖 IA & Frontiera Tech` [Fonti: gli studi legali statunitensi che stanno considerando le vendite al private equity hanno ritardato le decisioni mentre gli investitori cercano garanzie che si adatteranno all’intelligenza artificiale con nuove pratiche di fatturazione (Financial Times)](https://www.techmeme.com/261129/p6#a261129p6)** — *(Techmeme)*
@@ -197,7 +340,7 @@ _Aggiornamento registrato il `2026-11-29 08:00 CET`_
   - 📌 **Sintesi:** Financial Times: Fonti: il VC russo Vitaly Bezrodnykh, fondatore di Fulgur Ventures, detiene una partecipazione multimiliardaria in Tether; Forbes ha valutato Tether a ~$200 miliardi all'inizio di quest'anno: il poco conosciuto venture capitalist Vitaly Bezrodnykh è stato uno dei primi investitori nel colosso privato delle criptovalute
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/24)
 _Aggiornamento registrato il `2026-11-29 07:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Nissan importerà per la prima volta plug-in hybrid cinesi in Giappone](https://www.ansa.it/sito/notizie/mondo/asia/2026/11/29/nissan-importera-per-la-prima-volta-plug-in-hybrid-cinesi-in-giappone_8dbd4525-676f-4b40-9eb4-746a307ffb90.html)** — *(ANSA Mondo)*
@@ -213,7 +356,7 @@ _Aggiornamento registrato il `2026-11-29 07:00 CET`_
   - 📌 **Sintesi:** Gli scienziati del Monte Sinai hanno scoperto un freno molecolare nascosto che limita la rigenerazione delle fibre nervose danneggiate. Il rilascio di questo freno ha migliorato il movimento e il recupero sensoriale nei topi feriti, alimentando le speranze di nuovi trattamenti per le lesioni del midollo spinale e altre condizioni neurologiche.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
-### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/24)
 _Aggiornamento registrato il `2026-11-29 06:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` [La leadership israeliana rivaleggia per tenere colloqui critici per sbloccare la situazione elettorale](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -229,7 +372,7 @@ _Aggiornamento registrato il `2026-11-29 06:00 CET`_
   - 📌 **Sintesi:** Una misteriosa impronta chimica nascosta nelle antiche rocce ha rivelato una trasformazione fondamentale nella storia geologica della Terra circa 2,5 miliardi di anni fa. Gli scienziati hanno scoperto che le tracce della prima crosta del pianeta sono improvvisamente scomparse dalla documentazione geologica, segnalando un cambiamento drammatico nel modo in cui si è evoluta la superficie terrestre.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
-### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/24)
 _Aggiornamento registrato il `2026-11-29 05:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` ["Continuavano a uccidere": il processo per omicidio dell'ex presidente riapre i ricordi della violenta guerra alla droga](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -245,7 +388,7 @@ _Aggiornamento registrato il `2026-11-29 05:00 CET`_
   - 📌 **Sintesi:** Dopo essere stata ritardata a causa del tempo, la parata si è fatta strada attraverso New York City con palloncini giganti, bande musicali e artisti famosi.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
-### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/24)
 _Aggiornamento registrato il `2026-11-29 04:00 CET`_
 
 - **[1] `🤖 IA & Frontiera Tech` [Le illustrazioni AI basate su codice di Frontier LLM sono più utili delle immagini di modelli come ChatGPT Images e possono essere esteticamente impressionanti (Weblog di Simon Willison/Simon Willison)](https://www.techmeme.com/261128/p11#a261128p11)** — *(Techmeme)*
@@ -261,7 +404,7 @@ _Aggiornamento registrato il `2026-11-29 04:00 CET`_
   - 📌 **Sintesi:** Le donne a Teheran stanno cambiando la società vestendosi come scelgono, in numero troppo grande per essere fermato. Questa è l'arte della presenza - di Parisa Khoshnami Leggi su Aeon
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
-### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/24)
 _Aggiornamento registrato il `2026-11-29 03:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Tajani, 'non pensiamo a evacuazioni dal Medio Oriente, ma massima prudenza'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/28/tajani-non-pensiamo-a-evacuazioni-dal-medio-oriente-ma-massima-prudenza_6d98b4bd-c4f2-4444-9d02-b0b99c335493.html)** — *(ANSA Mondo)*
@@ -277,7 +420,7 @@ _Aggiornamento registrato il `2026-11-29 03:00 CET`_
   - 📌 **Sintesi:** Denny's ha riaffermato i suoi legami di lunga data con Jensen Huang dopo il suo ritorno come CEO di Nvidia, rivelando che una targa era stata restaurata.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/24)
 _Aggiornamento registrato il `2026-11-29 02:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Consigliere Khamenei, 'l'Iraq non diventi uno strumento di Trump'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/28/consigliere-khamenei-liraq-non-diventi-uno-strumento-di-trump_0236efd9-da04-44ce-b707-d24b88fc282e.html)** — *(ANSA Mondo)*
@@ -293,7 +436,7 @@ _Aggiornamento registrato il `2026-11-29 02:00 CET`_
   - 📌 **Sintesi:** Nike, Adidas e Puma scommettono molto sulla Formula 1 man mano che l'influenza culturale di questo sport cresce e il pubblico più giovane ne alimenta l'attrattiva.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
-### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/24)
 _Aggiornamento registrato il `2026-11-29 01:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Terremoto di magnitudo 5.0 sulla costa, vicino a Los Angeles](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/terremoto-di-magnitudo-5.0-sulla-costa-vicino-a-los-angeles_83be8612-a712-45fd-8eb6-1c07f0a88678.html)** — *(ANSA Mondo)*
@@ -309,7 +452,7 @@ _Aggiornamento registrato il `2026-11-29 01:00 CET`_
   - 📌 **Sintesi:** Una singola dose di psilocibina, il composto psichedelico contenuto nei funghi magici, ha ridotto significativamente i sintomi depressivi in ​​pochi giorni, con pazienti che hanno riportato benefici che durano più di tre mesi. I risultati suggeriscono una promettente alternativa ad azione rapida agli antidepressivi tradizionali, anche se permangono dubbi sulla sua efficacia e sicurezza a lungo termine.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
-### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/24)
 _Aggiornamento registrato il `2026-11-29 00:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Cuba, tessera annonaria ridotta a 883.000 persone vulnerabili](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/28/cuba-tessera-annonaria-ridotta-a-883.000-persone-vulnerabili_42483969-1f43-4c85-949d-4c629421b41b.html)** — *(ANSA Mondo)*
@@ -325,7 +468,7 @@ _Aggiornamento registrato il `2026-11-29 00:00 CET`_
   - 📌 **Sintesi:** 'Valuterò nelle prossime 24 ore il grado di serietà di tale richiesta'
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
-### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/24)
 _Aggiornamento registrato il `2026-11-28 23:00 CET`_
 
 - **[1] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Israele, Netanyahu propone governo di unità con premier a rotazione lasciando inziare a Eisenkot](https://it.euronews.com/2026/11/28/israele-netanyahu-propone-governo-di-unita-con-premier-a-rotazione-lasciando-inziare-a-eis)** — *(Euronews Italia)*
@@ -342,7 +485,7 @@ _Aggiornamento registrato il `2026-11-28 23:00 CET`_
   - 📌 **Sintesi:** La tartaruga marina più grande del mondo potrebbe adattarsi ai cambiamenti climatici stabilendo nuovi terreni di nidificazione lungo la costa più fresca dell’Ecuador, dove i ricercatori hanno registrato un’attività di nidificazione senza precedenti e tassi di schiusa promettenti. La scoperta offre un raro barlume di speranza per una popolazione in grave pericolo di estinzione che è diminuita di oltre il 90% dal...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
-### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/24)
 _Aggiornamento registrato il `2026-11-28 22:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Mamdani si è operato al tendine di Achille, si era infortunato giocando a calcio](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/mamdani-si-e-operato-al-tendine-di-achille-si-era-infortunato-giocando-a-calcio_410a0606-74ec-41b0-b4d1-b9e754ff4081.html)** — *(ANSA Mondo)*
@@ -358,7 +501,7 @@ _Aggiornamento registrato il `2026-11-28 22:00 CET`_
   - 📌 **Sintesi:** Conchiglie di Nautilus, automi e corni di unicorno: le collezioni eclettiche che incarnavano il mondo in espansione dell'Europa della prima età moderna - di Aeon Video Guarda su Aeon
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
-### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
+### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/24)
 _Aggiornamento registrato il `2026-11-28 21:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Giuli all'inaugurazione della Fiera Internazionale del Libro di Guadalajara](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/28/giuli-allinaugurazione-della-fiera-internazionale-del-libro-di-guadalajara_db29c47e-9937-46c5-a8b2-dccf9bc43c57.html)** — *(ANSA Mondo)*
