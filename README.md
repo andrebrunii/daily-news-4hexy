@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Domenica 29 Novembre 2026
-### «Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche; Decine di morti negli attacchi militari del Myanmar contro la sede · Una valutazione commissionata da DeepSeek dalla società di consulenza»
+### «Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche; Guatemala e Messico riattivano commissione bilaterale dopo quasi · Una valutazione commissionata da DeepSeek dalla società di consulenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-69-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-73-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-11-29 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Guatemala e Messico riattivano commissione bilaterale dopo quasi dieci anni](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/29/guatemala-e-messico-riattivano-commissione-bilaterale-dopo-quasi-dieci-anni_8d9b936f-81ea-4dac-9737-1a09df32153a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Accordi su ferrovia, energia, migrazione e sicurezza lungo la frontiera comune
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[2] `📈 Economia & Mercati` `🔄 AGGIORNAMENTO` [Dalla pianura padana alla Val d’Agri: il petrolio che potremmo ancora estrarre](https://www.ilsole24ore.com/art/dalla-pianura-padana-val-d-agri-petrolio-che-potremmo-ancora-estrarre-AJcDgKWC)** — *(Il Sole 24 Ore)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-29 12:00 CET).
+  - 📌 **Sintesi:** Il prezzo del greggio resta un peso per l'Italia, ma la produzione nazionale di petrolio potrebbe ridurre la nostra dipendenza energetica
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[3] `🔭 Ricerca & Spazio` [L'LSD e la psilocibina lasciano segni sorprendentemente diversi nel cervello](https://www.sciencedaily.com/releases/2026/11/261129014716.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Le droghe psichedeliche potrebbero avere effetti molto più distinti sul cervello di quanto gli scienziati avessero precedentemente realizzato. I ricercatori dell'Università della Danimarca meridionale hanno confrontato LSD, psilocibina e 2C-B utilizzando scansioni cerebrali nei ratti, scoprendo che ciascuna droga produceva un modello unico di attività cerebrale, con differenze ancora rilevabili una settimana dopo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `🏦 Mercati Globali` [Le azioni hanno faticato a novembre. La storia dimostra che questi nomi potrebbero andare bene a dicembre](https://www.cnbc.com/2026/11/29/stocks-have-struggled-in-november-history-shows-these-names-could-do-well-in-december.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Secondo uno screener di CNBC Pro, CRH, BlackRock, RTX e altri titoli potrebbero aumentare a dicembre, in base alla loro azione storica dei prezzi per il mese.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-11-29 15:00 CET`_
