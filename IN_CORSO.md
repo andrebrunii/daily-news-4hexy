@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
+_Aggiornamento registrato il `2026-11-29 14:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Aspettatevi attacchi informatici più frequenti, avverte il ministro dopo l'hacking del governo britannico](https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Un attacco informatico al Dipartimento per il lavoro e le pensioni ha messo offline diversi servizi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Ecuador, 13,8 milioni di elettori al voto per 5.749 cariche locali](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/29/ecuador-138-milioni-di-elettori-al-voto-per-5.749-cariche-locali_a34f3994-c2b1-460d-9dbb-d3367526104a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Si eleggono 222 sindaci e 23 governatori, El Niño ha imposto lo spostamento di 29 seggi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [L’adozione dell’intelligenza artificiale da parte del settore petrolifero e del gas sta accelerando l’automazione, aiutando le aziende a ridurre le dimensioni dei team e a sostituire i lavoratori in alcuni dei lavori più pericolosi (Stephanie Findlay/Financial Times)](https://www.techmeme.com/261129/p8#a261129p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Stephanie Findlay / Financial Times: L'adozione dell'intelligenza artificiale da parte dell'industria petrolifera e del gas sta accelerando l'automazione, aiutando le aziende a ridurre le dimensioni dei team e a sostituire i lavoratori in alcuni dei lavori più pericolosi. L'intelligenza artificiale sta aiutando a perforare pozzi più velocemente e a sostituire i lavoratori in alcuni dei lavori più pericolosi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Sii più simile a "Fat Philippe"](https://bigthink.com/mini-philosophy/be-more-like-fat-philippe/)** — *(Big Think)*
+  - 📌 **Sintesi:** Un francese mi ha cambiato la vita. Allora non lo sapevo davvero, ma queste cose richiedono tempo. Stratificazione, la chiamano i botanici, quando un seme ha bisogno delle giuste condizioni per far crescere le radici. E quando avevo poco più di vent’anni, un francese ha stratificato la mia vita. Per anni, qualcuno di nome Lucy è riuscito a trovare ogni modo immaginabile per farmi infuriare. Non saprei dire se fosse...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
 _Aggiornamento registrato il `2026-11-29 13:00 CET`_
