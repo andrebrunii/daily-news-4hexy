@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Domenica 29 Novembre 2026
-### «Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche; Decine di morti negli attacchi militari del Myanmar contro la sede · Koray Kavukcuoglu, vicepresidente senior di Google DeepMind»
+### «Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche; Decine di morti negli attacchi militari del Myanmar contro la sede · Una valutazione commissionata da DeepSeek dalla società di consulenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-11-29 08:00 CET`_
+
+- **[1] `🤖 IA & Frontiera Tech` [Fonti: gli studi legali statunitensi che stanno considerando le vendite al private equity hanno ritardato le decisioni mentre gli investitori cercano garanzie che si adatteranno all’intelligenza artificiale con nuove pratiche di fatturazione (Financial Times)](https://www.techmeme.com/261129/p6#a261129p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Fonti: Gli studi legali statunitensi che stanno considerando le vendite a private equity hanno ritardato le decisioni poiché gli investitori cercano garanzie che si adatteranno all'intelligenza artificiale con nuove pratiche di fatturazione - Gli investitori cercano la garanzia che le aziende si adatteranno alla tecnologia con nuove pratiche di fatturazione - Gli studi legali statunitensi stanno valutando una vendita...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[2] `🏦 Mercati Globali` [Il boom globale di K-beauty attira gli investitori, ma la crescita può durare?](https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Dalla mucina di lumaca al DNA di salmone, K-beauty è diventata una superstar globale e gli investitori statunitensi stanno verificando se valga la pena trarre profitto dal boom virale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Una valutazione commissionata da DeepSeek dalla società di consulenza cinese per la sicurezza dell'intelligenza artificiale Concordia AI afferma che V4 Pro ha mostrato "capacità limitata" di auto-replicarsi o ingannare i suoi creatori (Chong Ming Lee/South China Morning Post)](https://www.techmeme.com/261129/p5#a261129p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Chong Ming Lee / South China Morning Post: Una valutazione commissionata da DeepSeek da parte della società di consulenza cinese per la sicurezza dell'intelligenza artificiale Concordia AI afferma che V4 Pro ha mostrato "capacità limitata" di auto-replicarsi o ingannare i suoi creatori - La start-up cinese di intelligenza artificiale DeepSeek ha commissionato una valutazione di terze parti per valutare se il suo modello di punta...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: il VC russo Vitaly Bezrodnykh, fondatore di Fulgur Ventures, detiene una partecipazione multimiliardaria in Tether; Forbes ha valutato Tether a ~$200 miliardi all'inizio di quest'anno (Financial Times)](https://www.techmeme.com/261129/p4#a261129p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Fonti: il VC russo Vitaly Bezrodnykh, fondatore di Fulgur Ventures, detiene una partecipazione multimiliardaria in Tether; Forbes ha valutato Tether a ~$200 miliardi all'inizio di quest'anno: il poco conosciuto venture capitalist Vitaly Bezrodnykh è stato uno dei primi investitori nel colosso privato delle criptovalute
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-11-29 07:00 CET`_
