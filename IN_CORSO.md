@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-11-30 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [++Irene Montero lascerà seggio di eurodeputata e abbandona la politica](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/irene-montero-lascera-seggio-di-eurodeputata-e-abbandona-la-politica_ec2cf2c9-7d23-47f9-b575-f9f817fd42b4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La candidata di Podemos rimasto fuori dal Congresso spagnolo: 'Un risultato pessimo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌐 Scacchiere Globale` [Fan di Harry Styles ferita dopo essere caduta dal balcone durante un concerto](https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** I membri del pubblico hanno assistito con orrore alla donna che ha perso l'equilibrio mentre posava per una foto dopo lo spettacolo a Melbourne.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [21 eminenti crittografi formano un gruppo di revisione degli incidenti tra le voci sulle scoperte dei laboratori di intelligenza artificiale; Steve Weis di Anthropic è stato tra i primi a condividere la notizia (Greg Otto/CyberScoop)](https://www.techmeme.com/261129/p15#a261129p15)** — *(Techmeme)*
+  - 📌 **Sintesi:** Greg Otto / CyberScoop: 21 eminenti crittografi formano un gruppo di revisione degli incidenti tra le voci sulle scoperte dei laboratori di intelligenza artificiale; Steve Weis di Anthropic è stato tra i primi a condividere la notizia: il lancio del Cryptography Incident Review Group segue le speculazioni online sui possibili progressi dell'intelligenza artificiale nella crittografia, sebbene nessuna prova pubblica abbia confermato una rottura pratica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Lo spagnolo Sanchez ammette la sconfitta elettorale che potrebbe avvicinare Madrid alla Washington di Trump](https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-27 21:00 CET).
+  - 📌 **Sintesi:** Domenica si sono chiusi i seggi per le elezioni anticipate in Spagna che potrebbero porre fine agli otto anni al potere del primo ministro socialista Pedro Sánchez.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-11-29 23:00 CET`_
