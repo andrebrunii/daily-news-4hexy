@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+_Aggiornamento registrato il `2026-11-29 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Tajani, 'non pensiamo a evacuazioni dal Medio Oriente, ma massima prudenza'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/28/tajani-non-pensiamo-a-evacuazioni-dal-medio-oriente-ma-massima-prudenza_6d98b4bd-c4f2-4444-9d02-b0b99c335493.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ministro cita attacco a base Kuwait, 'lavoriamo per de-escalation'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🔭 Ricerca & Spazio` [James Webb scopre una galassia quasi incontaminata di 13 miliardi di anni fa](https://www.sciencedaily.com/releases/2026/11/261126063322.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli astronomi hanno scoperto una galassia straordinariamente primitiva di 13 miliardi di anni fa che potrebbe portare le impronte chimiche delle prime stelle dell’universo. La scoperta potrebbe risolvere un mistero vecchio di decenni che circonda le antiche galassie vicino alla Via Lattea e rivelare come gli elementi costitutivi della vita si sono diffusi per la prima volta nel cosmo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[3] `🏛️ Filosofia & Idee` [Sogni di uccelli](https://aeon.co/videos/a-physicists-audacious-plan-to-teach-birds-long-lost-songs)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Quando le popolazioni di uccelli diminuiscono, alcuni canti potrebbero andare perduti per sempre. La missione di un fisico è far rivivere melodie perdute - di Aeon Video Watch su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🏦 Mercati Globali` ["Il tuo stand sta aspettando": Denny's dà il benvenuto a Jensen Huang come CEO di Nvidia](https://www.cnbc.com/2026/11/26/dennys-jensen-huang-nvidia.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Denny's ha riaffermato i suoi legami di lunga data con Jensen Huang dopo il suo ritorno come CEO di Nvidia, rivelando che una targa era stata restaurata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
 _Aggiornamento registrato il `2026-11-29 02:00 CET`_
