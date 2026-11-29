@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
+_Aggiornamento registrato il `2026-11-29 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Terremoto di magnitudo 5.0 sulla costa, vicino a Los Angeles](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/terremoto-di-magnitudo-5.0-sulla-costa-vicino-a-los-angeles_83be8612-a712-45fd-8eb6-1c07f0a88678.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Vigili del fuoco, al momento non registrati feriti o danni strutturali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🔭 Ricerca & Spazio` [Gli scienziati del MIT scoprono un interruttore nascosto che aiuta la diffusione del cancro al colon](https://www.sciencedaily.com/releases/2026/11/261126063326.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto un percorso biologico nascosto che consente al cancro del colon di diffondersi e hanno scoperto che una dieta ricca di grassi può amplificare la sua attività nei topi. Il blocco di questo percorso potrebbe offrire una nuova potente strategia per prevenire metastasi potenzialmente mortali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[3] `🏛️ Filosofia & Idee` [Almeno ricorda](https://aeon.co/essays/what-would-parenting-by-ai-look-like)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** I genitori temono ciò che l’intelligenza artificiale farà ai bambini. Ma per alcuni è l'unica presenza stabile che hanno - e questa è la vera preoccupazione - di Tom Wooldridge Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🔭 Ricerca & Spazio` [Una singola dose psichedelica può alleviare la depressione in sole 48 ore](https://www.sciencedaily.com/releases/2026/11/261126063324.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Una singola dose di psilocibina, il composto psichedelico contenuto nei funghi magici, ha ridotto significativamente i sintomi depressivi in ​​pochi giorni, con pazienti che hanno riportato benefici che durano più di tre mesi. I risultati suggeriscono una promettente alternativa ad azione rapida agli antidepressivi tradizionali, anche se permangono dubbi sulla sua efficacia e sicurezza a lungo termine.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
 _Aggiornamento registrato il `2026-11-29 00:00 CET`_
