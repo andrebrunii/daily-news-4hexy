@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
+_Aggiornamento registrato il `2026-11-29 15:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Spopolamento, ecco come la fibra favorisce la «restanza» nei piccoli borghi](https://www.ilsole24ore.com/art/spopolamento-ecco-come-fibra-favorisce-restanza-piccoli-borghi-AJKPI2TC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Aree interne
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Colombia, De la Espriella mostra il ritiro del ritratto di Petro dalla Casa di Nariño](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/29/colombia-de-la-espriella-mostra-il-ritiro-del-ritratto-di-petro-dalla-casa-di-narino_3bc7a7d8-1cf7-4751-a951-24c9fa71f0ae.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente pubblica il video, l'ex capo di Stato denuncia un atto di censura
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Black Friday positivo negli Usa, stime in rialzo anche per Cyber Monday](https://www.ansa.it/sito/notizie/economia/2026/11/29/black-friday-positivo-negli-usa-stime-in-rialzo-anche-per-cyber_a978dcbb-fcf7-4d4f-ad55-505aba3df49b.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Meglio le vendite on line. I prodotti elettronici traino per acquisti pre natalizi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🏦 Mercati Globali` [La coalizione guidata dall’Arabia Saudita colpisce obiettivi Houthi mentre il gruppo sostenuto dall’Iran promette di colpire i porti chiave](https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Gli ultimi attacchi e la retorica ostile hanno segnalato che la guerra iniziata da Stati Uniti e Israele a febbraio continua a covare sotto la cenere in tutto il Medio Oriente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
 _Aggiornamento registrato il `2026-11-29 14:00 CET`_

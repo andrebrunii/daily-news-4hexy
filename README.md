@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 29 Novembre 2026
 ### «Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche; Decine di morti negli attacchi militari del Myanmar contro la sede · Una valutazione commissionata da DeepSeek dalla società di consulenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-65-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-69-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-11-29 15:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Spopolamento, ecco come la fibra favorisce la «restanza» nei piccoli borghi](https://www.ilsole24ore.com/art/spopolamento-ecco-come-fibra-favorisce-restanza-piccoli-borghi-AJKPI2TC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Aree interne
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Colombia, De la Espriella mostra il ritiro del ritratto di Petro dalla Casa di Nariño](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/29/colombia-de-la-espriella-mostra-il-ritiro-del-ritratto-di-petro-dalla-casa-di-narino_3bc7a7d8-1cf7-4751-a951-24c9fa71f0ae.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente pubblica il video, l'ex capo di Stato denuncia un atto di censura
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Black Friday positivo negli Usa, stime in rialzo anche per Cyber Monday](https://www.ansa.it/sito/notizie/economia/2026/11/29/black-friday-positivo-negli-usa-stime-in-rialzo-anche-per-cyber_a978dcbb-fcf7-4d4f-ad55-505aba3df49b.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Meglio le vendite on line. I prodotti elettronici traino per acquisti pre natalizi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🏦 Mercati Globali` [La coalizione guidata dall’Arabia Saudita colpisce obiettivi Houthi mentre il gruppo sostenuto dall’Iran promette di colpire i porti chiave](https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Gli ultimi attacchi e la retorica ostile hanno segnalato che la guerra iniziata da Stati Uniti e Israele a febbraio continua a covare sotto la cenere in tutto il Medio Oriente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-11-29 14:00 CET`_
