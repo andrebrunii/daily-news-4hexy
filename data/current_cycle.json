@@ -2,7 +2,7 @@
   "current_date": "2026-11-29",
   "target_edition_date": "2026-11-29",
   "last_published_edition_date": "2026-11-28",
-  "last_slot_iso": "2026-11-29T10:00:00",
+  "last_slot_iso": "2026-11-29T11:00:00",
   "top10_published_date": "2026-11-28",
   "top10_published_at_str": "28/11/2026 alle ore 20:00 CET",
   "top_5_core": [],
@@ -1210,6 +1210,52 @@
           "long_term_philosophy": "**Orizzonte 5-15 anni:** Riconfigurazione della divisione tra lavoro umano e calcolo automatico, con la nascita di nuove asimmetrie geopolitiche tra chi possiede l'infrastruttura dei semiconduttori e chi la affitta.\n> 🧠 **Lente Filosofica:** Da Prometeo al *Golem*, ogni protesi tecnica amplifica il potere d'azione ma riduce la frizione dell'esperienza. Come ammoniva Hans Jonas con il *Principio Responsabilità*, quando la nostra potenza tecnologica supera la nostra capacità di prevederne gli effetti ultimi, la prudenza cessa di essere debolezza e diventa la prima virtù politica.",
           "score": 15.0,
           "hour_slot": "10:00 CET",
+          "is_update": false
+        }
+      ]
+    },
+    {
+      "hour_label": "11:00 CET",
+      "timestamp_str": "2026-11-29 11:00 CET",
+      "items": [
+        {
+          "title_orig": "Brain scans reveal that autistic brains are far more diverse than expected",
+          "summary_orig": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+          "published": "Sat, 28 Nov 2026 18:51:04 EST",
+          "source_id": "sciencedaily",
+          "source_name": "ScienceDaily",
+          "category": "scienza",
+          "badge": "🔭 Ricerca & Spazio",
+          "lang": "en",
+          "is_core": false,
+          "source_weight": 1.15,
+          "title_it": "Le scansioni cerebrali rivelano che i cervelli autistici sono molto più diversificati del previsto",
+          "summary_it": "Le scansioni cerebrali effettuate durante la visione di un film hanno rivelato che le persone con e senza autismo elaborano le stesse scene in media in modo sorprendentemente simile, ma le risposte individuali variano molto di più tra quelle con autismo. I risultati suggeriscono che la chiave per comprendere meglio l’autismo potrebbe risiedere nelle differenze cerebrali individuali piuttosto che nei confronti di ampi gruppi.",
+          "impact_eu_it": "Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.",
+          "long_term_philosophy": "**Orizzonte 10-20 anni:** Transizione da una comprensione descrittiva della natura a una capacità progettuale sulla materia vivente e sui processi cognitivi, con profondi interrogativi bioetici e distributivi.\n> 🧠 **Lente Filosofica:** Nella tensione tra *hybris* ed episteme, la conoscenza scientifica ci ricorda il paradosso cosmico: siamo una minuscola frazione di materia dell'universo diventata improvvisamente capace di studiare e riscrivere le proprie stesse leggi.",
+          "score": 16.0,
+          "hour_slot": "11:00 CET",
+          "is_update": false
+        },
+        {
+          "title_orig": "Blackbirds may recognize venomous snakes without ever encountering them",
+          "summary_orig": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds routinely attacked lifelike models of nonvenomous gopher snakes but almost never physically struck...",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+          "published": "Sat, 28 Nov 2026 22:18:11 EST",
+          "source_id": "sciencedaily",
+          "source_name": "ScienceDaily",
+          "category": "scienza",
+          "badge": "🔭 Ricerca & Spazio",
+          "lang": "en",
+          "is_core": false,
+          "source_weight": 1.15,
+          "title_it": "I merli possono riconoscere i serpenti velenosi senza mai incontrarli",
+          "summary_it": "I merli dalle ali rosse possono possedere una notevole capacità di distinguere i serpenti pericolosi da quelli relativamente innocui, anche senza precedenti esperienze di incontro con loro. I ricercatori della Oregon State University hanno scoperto che questi uccelli ferocemente protettivi attaccavano abitualmente modelli realistici di serpenti gopher non velenosi, ma non li colpivano quasi mai fisicamente...",
+          "impact_eu_it": "Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.",
+          "long_term_philosophy": "**Orizzonte 10-20 anni:** Ciò che oggi nasce nei laboratori come scoperta sperimentale diventerà infrastruttura invisibile della medicina e dell'industria di domani, ridefinendo i limiti biologici ed energetici della specie.\n> 🧠 **Lente Filosofica:** Karl Popper ricordava che la scienza avanza per congetture e confutazioni, mai per dogmi definitivi. Ogni scoperta che allarga il cerchio della luce ingrandisce contemporaneamente il perimetro dell'ignoto con cui l'umanità deve fare i conti.",
+          "score": 13.5,
+          "hour_slot": "11:00 CET",
           "is_update": false
         }
       ]

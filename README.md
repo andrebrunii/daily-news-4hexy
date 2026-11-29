@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 29 Novembre 2026
 ### «Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche; Decine di morti negli attacchi militari del Myanmar contro la sede · Una valutazione commissionata da DeepSeek dalla società di consulenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-58-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,21 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-11-29 11:00 CET`_
+
+- **[1] `🔭 Ricerca & Spazio` [Le scansioni cerebrali rivelano che i cervelli autistici sono molto più diversificati del previsto](https://www.sciencedaily.com/releases/2026/11/261127203622.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Le scansioni cerebrali effettuate durante la visione di un film hanno rivelato che le persone con e senza autismo elaborano le stesse scene in media in modo sorprendentemente simile, ma le risposte individuali variano molto di più tra quelle con autismo. I risultati suggeriscono che la chiave per comprendere meglio l’autismo potrebbe risiedere nelle differenze cerebrali individuali piuttosto che nei confronti di ampi gruppi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[2] `🔭 Ricerca & Spazio` [I merli possono riconoscere i serpenti velenosi senza mai incontrarli](https://www.sciencedaily.com/releases/2026/11/261126063328.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I merli dalle ali rosse possono possedere una notevole capacità di distinguere i serpenti pericolosi da quelli relativamente innocui, anche senza precedenti esperienze di incontro con loro. I ricercatori della Oregon State University hanno scoperto che questi uccelli ferocemente protettivi attaccavano abitualmente modelli realistici di serpenti gopher non velenosi, ma non li colpivano quasi mai fisicamente...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-11-29 10:00 CET`_
