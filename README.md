@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Domenica 29 Novembre 2026
-### «Decine di morti negli attacchi militari del Myanmar contro la sede; Israele, Netanyahu propone governo di unità con premier a rotazione · Le illustrazioni AI basate su codice di Frontier LLM sono più utili»
+### «Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche; Decine di morti negli attacchi militari del Myanmar contro la sede · Le illustrazioni AI basate su codice di Frontier LLM sono più utili»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-11-29 06:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [La leadership israeliana rivaleggia per tenere colloqui critici per sbloccare la situazione elettorale](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il primo ministro ad interim Benjamin Netanyahu incontrerà Gadi Eisenkot, che ha una settimana per formare un'amministrazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche](https://www.ansa.it/sito/notizie/mondo/asia/2026/11/29/italia-vietnam-piano-operativo-per-proteggere-le-indicazioni-geografiche_9262d7c7-ab3d-4791-a02c-d1eb01b7da0c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il ministro Lollobrigida, 'si rafforza la cooperazione tra Roma e Hanoi'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [DIGIT, la piattaforma gratuita di e-government indiana, che serve fino a 2 miliardi di persone in 10 paesi, ha un bug critico di SQL injection; oltre 1.000 implementazioni live devono essere patchate (Simon Sharwood/The Register)](https://www.techmeme.com/261128/p13#a261128p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Simon Sharwood / The Register: DIGIT, la piattaforma di e-government gratuita indiana, che serve fino a 2 miliardi di persone in 10 paesi, ha un bug critico di SQL injection; oltre 1.000 implementazioni live devono essere patchate: lo strumento dell'infrastruttura digitale per l'impatto e la trasformazione della governance dell'India può far trapelare dati: la piattaforma di e-government gratuita dell'India...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🔭 Ricerca & Spazio` [Il motore tettonico della Terra potrebbe essersi attivato 2,5 miliardi di anni fa](https://www.sciencedaily.com/releases/2026/11/261128193114.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Una misteriosa impronta chimica nascosta nelle antiche rocce ha rivelato una trasformazione fondamentale nella storia geologica della Terra circa 2,5 miliardi di anni fa. Gli scienziati hanno scoperto che le tracce della prima crosta del pianeta sono improvvisamente scomparse dalla documentazione geologica, segnalando un cambiamento drammatico nel modo in cui si è evoluta la superficie terrestre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-11-29 05:00 CET`_
