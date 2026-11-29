@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 29 Novembre 2026
 ### «Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche; Guatemala e Messico riattivano commissione bilaterale dopo quasi · Una valutazione commissionata da DeepSeek dalla società di consulenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-73-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--29_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-77-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-11-29 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Israele, per la prima volta procura chiede pena di morte per un terrorista](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/israele-per-la-prima-volta-procura-chiede-pena-di-morte-per-un-terrorista_6e91158a-22c1-422a-a5ac-6414be06bd68.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Media, 'applicata la nuova legge'. In attentato fu ucciso cittadino franco-israeliano
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’affluenza alle urne alle elezioni spagnole raggiunge livelli record: aggiornamenti in tempo reale](https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il Partito popolare di centrodestra è intenzionato a detronizzare il primo ministro socialista Pedro Sánchez, ma potrebbe aver bisogno di formare una coalizione con l’estrema destra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🔭 Ricerca & Spazio` [I primi esseri umani raccoglievano strane pietre 500.000 anni fa. Gli scienziati potrebbero sapere perché](https://www.sciencedaily.com/releases/2026/11/261128014244.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli esseri umani preistorici potrebbero aver raccolto pietre colorate, fossili e strumenti antichi come ricordi personali già 500.000 anni fa. Gli scienziati suggeriscono che questo comportamento apparentemente ordinario abbia contribuito a modellare l’evoluzione della memoria umana, delle relazioni sociali e del nostro senso di identità.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🌍 Geopolitica & Mondo` [Affluenza in Spagna al 45,5% alle 14, oltre 5 punti in più rispetto al 2023](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/affluenza-in-spagna-al-455-alle-14-oltre-5-punti-in-piu-rispetto-al-2023_24abaf63-9d8c-4607-b290-e51f52616617.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Secondo i dati diffusi dal ministero dell'Interno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-11-29 16:00 CET`_
