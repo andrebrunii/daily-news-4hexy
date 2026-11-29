@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-11-29 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [In Spagna al 30% dello spoglio il Pp vince, con Vox ha maggioranza assoluta](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-al-30-dello-spoglio-il-pp-vince-con-vox-ha-maggioranza-assoluta_2f59ab59-4a6a-4ab4-96be-20c268cc830a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il blocco delle destre con almeno 179 seggi. Il Psoe fermo a 116
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🤖 IA & Frontiera Tech` [Uno sguardo ai limiti sugli occhiali intelligenti come quelli di Meta, dalle scuole australiane e dello Utah ai tribunali, cinema e piscine del Regno Unito e di New York, come alcuni paesi considerano divieti (Matt Burgess/Wired)](https://www.techmeme.com/261129/p13#a261129p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Matt Burgess / Wired: Uno sguardo ai limiti sugli occhiali intelligenti come quelli di Meta, dalle scuole australiane e dello Utah ai tribunali, cinema e piscine del Regno Unito e di New York, come alcuni paesi considerano divieti - Non vuoi che qualche mostro ti filmi con gli occhiali intelligenti? Non sei solo. Dagli Stati Uniti all’Australia, imprese e altre istituzioni…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🏦 Mercati Globali` [L’OPEC+ non riesce a fare progressi sulle decisioni chiave per il 2027 poiché emergono spaccature](https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La guerra con l’Iran e i disaccordi sulla capacità produttiva minacciano un altro anno difficile per l’OPEC+, poiché i rivali Stati Uniti continuano a guadagnare quote di mercato.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🌍 Geopolitica & Mondo` [In Spagna affluenza finale oltre il 78%, la più alta in 40 anni](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-affluenza-finale-oltre-il-78-la-piu-alta-in-40-anni_e3d756c0-8d06-46d6-a5c2-d678583c81b9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Calcolo definitivo ancora in corso, livelli vicini a quelli del 1982
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-11-29 21:00 CET`_
