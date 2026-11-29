@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,16 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
+_Aggiornamento registrato il `2026-11-29 13:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Ecodesign, le aziende dell’arredo si preparano alla nuova sfida](https://www.ilsole24ore.com/art/ecodesign-aziende-dell-arredo-si-preparano-nuova-sfida-AJjaKXSC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Un gioco per sensibilizzare le imprese sul nuovo regolamento approvato nel 2024: l’iniziativa di FederlegnoArredo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `📈 Economia & Mercati` [Imprese, per il 53% l’energia è il fattore di costo più incisivo](https://www.ilsole24ore.com/art/imprese-il-53percento-l-energia-e-fattore-costo-piu-incisivo-AJUzZrUC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** In un momento storico caratterizzato da continue turbolenze commerciali e incertezze tariffarie, l’energia è emersa come la principale fonte di pressione sui costi per le imprese italiane, secondo la Global...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
 _Aggiornamento registrato il `2026-11-29 12:00 CET`_

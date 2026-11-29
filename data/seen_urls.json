@@ -735,7 +735,9 @@
     "217d026f028e05f8": "2026-11-29",
     "195ee7557cef14a0": "2026-11-29",
     "e183b7804eae2302": "2026-11-29",
-    "88123216ecb696f9": "2026-11-29"
+    "88123216ecb696f9": "2026-11-29",
+    "39dcb53135391fc6": "2026-11-29",
+    "b6ed3ac04f9131ba": "2026-11-29"
   },
   "stories": [
     {
@@ -47260,6 +47262,80 @@
         "potremmo",
         "prezzo",
         "val"
+      ],
+      "update_count": 0
+    },
+    {
+      "key": "39dcb53135391fc6",
+      "url_norm": "https://www.ilsole24ore.com/art/ecodesign-aziende-dell-arredo-si-preparano-nuova-sfida-ajjakxsc",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29 13:00 CET",
+      "published_iso": "2026-11-29T13:00:00",
+      "title_orig": "Ecodesign, le aziende dell’arredo si preparano alla nuova sfida",
+      "title_it": "Ecodesign, le aziende dell’arredo si preparano alla nuova sfida",
+      "content_hash": "3d55430dda6cfca9",
+      "title_tokens": [
+        "arredo",
+        "aziende",
+        "dell",
+        "ecodesign",
+        "preparano",
+        "sfida"
+      ],
+      "all_tokens": [
+        "2024",
+        "approvato",
+        "arredo",
+        "aziende",
+        "dell",
+        "ecodesign",
+        "federlegnoarredo",
+        "gioco",
+        "imprese",
+        "iniziativa",
+        "preparano",
+        "regolamento",
+        "sensibilizzare",
+        "sfida"
+      ],
+      "update_count": 0
+    },
+    {
+      "key": "b6ed3ac04f9131ba",
+      "url_norm": "https://www.ilsole24ore.com/art/imprese-il-53percento-l-energia-e-fattore-costo-piu-incisivo-ajuzzruc",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29 13:00 CET",
+      "published_iso": "2026-11-29T13:00:00",
+      "title_orig": "Imprese, per il 53% l’energia è il fattore di costo più incisivo",
+      "title_it": "Imprese, per il 53% l’energia è il fattore di costo più incisivo",
+      "content_hash": "170d0db09c23de37",
+      "title_tokens": [
+        "costo",
+        "energia",
+        "fattore",
+        "imprese",
+        "incisivo"
+      ],
+      "all_tokens": [
+        "caratterizzato",
+        "commerciali",
+        "continue",
+        "costi",
+        "costo",
+        "emersa",
+        "energia",
+        "fattore",
+        "global",
+        "imprese",
+        "incertezze",
+        "incisivo",
+        "italiane",
+        "momento",
+        "pressione",
+        "principale",
+        "storico",
+        "tariffarie",
+        "turbolenze"
       ],
       "update_count": 0
     }
