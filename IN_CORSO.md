@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-11-29 23:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump commenta le elezioni in Spagna, 'una grande notizia'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-commenta-le-elezioni-in-spagna-una-grande-notizia_62540c94-7f09-4bd2-9286-229ba30293a9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'La sconfitta del socialista Pedro Sanchez'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇪🇺 Unione Europea & Policy` [La destra spagnola spazza via Sánchez dal potere](https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il leader di centrodestra Alberto Núñez Feijóo sarà il prossimo primo ministro, ma avrà bisogno del sostegno del partito di estrema destra Vox.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` `🔄 AGGIORNAMENTO` [Documento interno OpenAI: circa il 15% delle chat ChatGPT cerca consigli sulla vita, di cui circa il 50% riguarda "sfide interpersonali" e i consigli sulle relazioni possono infiammare le emozioni degli utenti (Kashmir Hill/New York Times)](https://www.techmeme.com/261129/p12#a261129p12)** — *(Techmeme)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-29 20:00 CET).
+  - 📌 **Sintesi:** Kashmir Hill / New York Times: Documento interno OpenAI: circa il 15% delle chat di ChatGPT cerca consigli sulla vita, di cui circa il 50% riguarda "sfide interpersonali" e i consigli sulle relazioni possono infiammare le emozioni degli utenti: Kyle voleva incontrare la donna con cui avrebbe potuto trascorrere il resto della sua vita. Pensava che A.I. potrebbe aiutare.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [Israele afferma che consentirà l'ingresso a Gaza di un primo pilota della Forza internazionale di stabilizzazione](https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il governo israeliano ha approvato l'ingresso a Gaza di un primo pilota della Forza internazionale di stabilizzazione per disarmare il gruppo militante palestinese Hamas.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-11-29 22:00 CET`_
