@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 29 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
+_Aggiornamento registrato il `2026-11-29 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Consigliere Khamenei, 'l'Iraq non diventi uno strumento di Trump'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/28/consigliere-khamenei-liraq-non-diventi-uno-strumento-di-trump_0236efd9-da04-44ce-b707-d24b88fc282e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo che Baghdad ha preso il controllo di valichi di frontiera nella regione del Kurdistan
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🏦 Mercati Globali` [Voti Spagna: la grande scommessa di Sanchez sarà ripagata?](https://www.cnbc.com/video/2026/11/27/spain-election-preview-sanchez-feijoo-vox.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La Spagna si dirige alle urne questa domenica in elezioni generali anticipate che potrebbero porre fine a otto anni di governo a guida socialista e potenzialmente portare l’estrema destra al potere per la prima volta nella storia democratica moderna del paese. Lo riferisce Charlotte Reed della CNBC.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💻 Tecnologia & Cyber` [Backblaze spiega perché condivide le informazioni sui clienti con gli inserzionisti](https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Backblaze dice ad Ars che non condividerà i file di backup e di archiviazione degli utenti con gli inserzionisti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Auto veloci, tanti soldi: perché l’abbigliamento sportivo entra in Formula 1 mentre la spesa per le sponsorizzazioni aumenta del 75%](https://www.cnbc.com/2026/11/27/nike-formula-1-sportswear-brands-sponsorship-adidas-puma.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Nike, Adidas e Puma scommettono molto sulla Formula 1 man mano che l'influenza culturale di questo sport cresce e il pubblico più giovane ne alimenta l'attrattiva.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
 _Aggiornamento registrato il `2026-11-29 01:00 CET`_
