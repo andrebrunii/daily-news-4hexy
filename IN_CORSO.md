@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
+_Aggiornamento registrato il `2026-11-30 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [SONDAGE EXCLUSIF 2027. Lisnard plus fort que Philippe](https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Nel sondaggio del Cluster 17 per POLITICO, il sindaco di Cannes David Lisnard conferma di essere stato percée automnale e di sembrare mordre sull'elettorato RN.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Kim Jong Un visiterà la Cina, dicono i media statali](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-25 00:00 CET).
+  - 📌 **Sintesi:** Questo viaggio segnerebbe il secondo incontro di Kim con Xi quest'anno, dopo la visita di Xi a Pyongyang a giugno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🤖 IA & Frontiera Tech` [Il presidente della Corea del Sud Lee difende il sostegno statale all'industria dei chip dopo che gli Stati Uniti hanno citato i rischi di un eccesso di offerta di chip e hanno avvertito che le tariffe potrebbero aumentare dal 15% al ​​25% (Yi Whan-woo/The Korea Times)](https://www.techmeme.com/261129/p20#a261129p20)** — *(Techmeme)*
+  - 📌 **Sintesi:** Yi Whan-woo / The Korea Times: Il presidente della Corea del Sud Lee difende il sostegno statale all'industria dei chip dopo che gli Stati Uniti hanno citato i rischi di un eccesso di offerta di chip e hanno avvertito che le tariffe potrebbero aumentare dal 15% al ​​25% — Il presidente Lee Jae Myung ha difeso domenica un maggiore ruolo del governo nello sviluppo industriale, dopo che gli Stati Uniti hanno citato i piani della Corea...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Trump e Meloni salutano la sconfitta di Sánchez mentre il partito conservatore spagnolo vince le elezioni](https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le elezioni spagnole hanno rovesciato Sánchez, uno dei principali esponenti della sinistra e critico di Trump, attirando il plauso dei leader di destra, incluso Trump.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
 _Aggiornamento registrato il `2026-11-30 05:00 CET`_
