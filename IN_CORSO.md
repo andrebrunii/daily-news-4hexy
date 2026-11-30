@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+_Aggiornamento registrato il `2026-11-30 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Messico, il record di raffinazione di Pemex frena le pressioni inflazionistiche](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/messico-il-record-di-raffinazione-di-pemex-frena-le-pressioni-inflazionistiche_5daad124-24fa-4f20-b72e-36d9e89e62c7.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Carburanti calmierati a tutela dell'economia, Sheinbaum avvia tre piattaforme
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Il boom del barbecue in Corea del Nord indica l’afflusso di denaro derivante dalla guerra e dalla criminalità informatica](https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Una serie di nuovi e costosi ristoranti barbecue è vista come un segno di una fiorente classe di consumi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🏦 Mercati Globali` [Secondo la Banca del Giappone, l’inflazione core mensile potrebbe superare il 3% nel 2027](https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Se il parametro dovesse raggiungere il 3%, si tratterebbe dell’inflazione core più alta che il Giappone abbia mai registrato da novembre 2025.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [La crescita dei ricavi di Substack sta rallentando e il 2026 ha visto la partenza del CFO, del responsabile del prodotto e di altri; nota per gli investitori: Beehiiv ha mancato l'obiettivo di vendita del terzo trimestre e le iscrizioni sono scese di oltre il 20% (Wall Street Journal)](https://www.techmeme.com/261129/p9#a261129p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Wall Street Journal: la crescita dei ricavi di Substack sta rallentando e il 2026 ha visto la partenza del CFO, del responsabile del prodotto e di altri; nota per gli investitori: Beehiiv ha mancato l'obiettivo di vendita del terzo trimestre e le iscrizioni sono scese di oltre il 20% — Substack sta perdendo dirigenti e talenti di punta, mentre Beehiiv ha mancato l'obiettivo di fatturato del terzo trimestre — Il boom delle newsletter sta perdendo slancio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
 _Aggiornamento registrato il `2026-11-30 02:00 CET`_
