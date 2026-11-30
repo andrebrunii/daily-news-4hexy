@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+_Aggiornamento registrato il `2026-11-30 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Sanchez si dimette da segretario del Partito socialista](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-si-dimette-da-segretario-del-partito-socialista_fb27705d-7c88-400f-9d8f-815e374c78a0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo aver perso le elezioni e aver annunciato che continuerà alla guida dell'opposizione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [Lo spagnolo Sánchez lascia la carica di leader socialista dopo la sconfitta elettorale](https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Le dimissioni fanno seguito alla sconfitta del partito di centrosinistra alle elezioni generali di domenica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Riverlane, startup britannica di correzione degli errori quantistici, ha raccolto una serie D da 140 milioni di dollari guidata da Planet First con una valutazione di oltre 1,2 miliardi di dollari, portando il suo finanziamento totale a oltre 250 milioni di dollari (Mike Wheatley/SiliconANGLE)](https://www.techmeme.com/261130/p9#a261130p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mike Wheatley / SiliconANGLE: Riverlane, startup britannica per la correzione degli errori quantistici, ha raccolto una serie D da 140 milioni di dollari guidata da Planet First con una valutazione di oltre 1,2 miliardi di dollari, portando il suo finanziamento totale a oltre 250 milioni di dollari: i computer quantistici sono una delle poche tecnologie con il potenziale per eguagliare l'impatto dell'intelligenza artificiale sull'economia globale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `⚡ Futuro & Deep Tech` [L'intelligenza artificiale impara da noi. Come possiamo imparare dall’intelligenza artificiale?](https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** “I dati ci stanno deludendo?” Questa era la domanda a cui la giornalista di intelligenza artificiale Grace Huckins si proponeva di rispondere nella sua proposta di libro pluripremiato, che esplorava come l’intelligenza artificiale stava cambiando radicalmente la scienza. Il libro risultante, The Prediction Revolution: AI and the Future of Science, uscirà il 3 dicembre negli Stati Uniti. In questo estratto, Huckins esplora...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
 _Aggiornamento registrato il `2026-11-30 11:00 CET`_

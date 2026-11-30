@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 30 Novembre 2026
 ### «Kim Jong Un visiterà la Cina, dicono i media statali; Rapporto, '38.000 bambini trasferiti dall'Ucraina in Russia durante · Il presidente della Corea del Sud Lee difende il sostegno statale»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-11-30 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Sanchez si dimette da segretario del Partito socialista](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-si-dimette-da-segretario-del-partito-socialista_fb27705d-7c88-400f-9d8f-815e374c78a0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo aver perso le elezioni e aver annunciato che continuerà alla guida dell'opposizione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [Lo spagnolo Sánchez lascia la carica di leader socialista dopo la sconfitta elettorale](https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Le dimissioni fanno seguito alla sconfitta del partito di centrosinistra alle elezioni generali di domenica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Riverlane, startup britannica di correzione degli errori quantistici, ha raccolto una serie D da 140 milioni di dollari guidata da Planet First con una valutazione di oltre 1,2 miliardi di dollari, portando il suo finanziamento totale a oltre 250 milioni di dollari (Mike Wheatley/SiliconANGLE)](https://www.techmeme.com/261130/p9#a261130p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mike Wheatley / SiliconANGLE: Riverlane, startup britannica per la correzione degli errori quantistici, ha raccolto una serie D da 140 milioni di dollari guidata da Planet First con una valutazione di oltre 1,2 miliardi di dollari, portando il suo finanziamento totale a oltre 250 milioni di dollari: i computer quantistici sono una delle poche tecnologie con il potenziale per eguagliare l'impatto dell'intelligenza artificiale sull'economia globale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `⚡ Futuro & Deep Tech` [L'intelligenza artificiale impara da noi. Come possiamo imparare dall’intelligenza artificiale?](https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** “I dati ci stanno deludendo?” Questa era la domanda a cui la giornalista di intelligenza artificiale Grace Huckins si proponeva di rispondere nella sua proposta di libro pluripremiato, che esplorava come l’intelligenza artificiale stava cambiando radicalmente la scienza. Il libro risultante, The Prediction Revolution: AI and the Future of Science, uscirà il 3 dicembre negli Stati Uniti. In questo estratto, Huckins esplora...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-11-30 11:00 CET`_
