@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
+_Aggiornamento registrato il `2026-11-30 05:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Terremoto di magnitudo 7 nell'arcipelago delle Aleutine](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/30/terremoto-di-magnitudo-7-nellarcipelago-delle-aleutine_b0957c81-5315-48d0-956f-94d295a68c5e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Scatta l'allarme tsunami
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [I più grandi vincitori e vinti della notte delle elezioni spagnole](https://www.politico.eu/article/spain-election-2026-winners-losers-alberto-nunez-feijoo-santiago-abascal-pedro-sanchez/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Facciamo il punto su chi è in rialzo e chi in ribasso dopo che il Paese ha assistito a uno storico spostamento a destra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: Mercor è in trattative con aziende cinesi di intelligenza artificiale per valutare la domanda di dati e servizi di formazione sull’intelligenza artificiale, in vista dei piani per l’apertura di un ufficio in Asia nel 2027 (Juro Osawa/The Information)](https://www.techmeme.com/261129/p19#a261129p19)** — *(Techmeme)*
+  - 📌 **Sintesi:** Juro Osawa / L'informazione: Fonti: Mercor è in trattative con aziende cinesi di intelligenza artificiale per valutare la domanda per i suoi dati e servizi di formazione sull'intelligenza artificiale, in vista dei piani di aprire un ufficio in Asia nel 2027 - La startup di dati AI Mercor sta pianificando di aprire un ufficio in Asia il prossimo anno mentre cerca di espandere la sua clientela nella regione...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🔭 Ricerca & Spazio` [I nottambuli corrono un rischio maggiore del 70% di andare in pensione anticipatamente a causa delle cattive condizioni di salute](https://www.sciencedaily.com/releases/2026/11/261128014308.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I nottambuli possono correre un rischio significativamente più elevato di essere costretti al pensionamento anticipato a causa delle cattive condizioni di salute. Uno studio finlandese durato 12 anni ha rilevato che le persone che per natura preferiscono restare alzate fino a tardi avevano il 70% in più di probabilità di ricevere una pensione di invalidità rispetto alle persone mattiniere. I ricercatori sospettano che i disturbi dell'orologio interno del corpo, i problemi del sonno e...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
 _Aggiornamento registrato il `2026-11-30 04:00 CET`_
