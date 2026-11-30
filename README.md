@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Lunedì 30 Novembre 2026
-### «Kim Jong Un visiterà la Cina, dicono i media statali; Rapporto, '38.000 bambini trasferiti dall'Ucraina in Russia durante · Il presidente della Corea del Sud Lee difende il sostegno statale»
+### «L’UE deve guidare la robotica, afferma l’inviato della Commissione; Kim Jong Un visiterà la Cina, dicono i media statali · Il presidente della Corea del Sud Lee difende il sostegno statale»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-11-30 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Sanchez, 'mi dimetto da leader e da deputato, sarò un semplice militante'](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-mi-dimetto-da-leader-e-da-deputato-saro-un-semplice-militante_88836b5a-0ace-4da9-8429-49c5aae9fc69.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Rinuncio anche alla presidenza dell'Internazionale socialista'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’UE deve guidare la robotica, afferma l’inviato della Commissione per l’intelligenza artificiale](https://www.politico.eu/article/eu-must-lead-on-robotics-commission-ai-envoy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Jim Hagemann Snabe ha svelato le sue raccomandazioni preliminari per l’implementazione dell’intelligenza artificiale per ottenere il massimo valore per l’Europa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[3] `🏛️ Filosofia & Idee` [Salti di grilli, cavallette e scarabei](https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Rallentato e ingrandito, l'abbagliante movimento delle cavallette e dei grilli crea un'uscita meravigliosamente efficiente - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `💶 Macro & Finanza UE` [Unioncamere, 5,93 milioni entrate programmate da imprese nel 2026, +2,1%](https://www.ansa.it/sito/notizie/economia/2026/11/30/unioncamere-593-milioni-entrate-programmate-da-imprese-nel-2026-21_ced48179-d343-48ef-befe-30acfc03d44e.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Difficoltà reperimento totale scende dal 47% al 44,3% ma resta alta soprattutto per Its
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-11-30 12:00 CET`_
