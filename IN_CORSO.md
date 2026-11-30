@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
+_Aggiornamento registrato il `2026-11-30 15:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Youtube terzo dopo Mediaset e Rai, la battaglia si sposta sullo schermo connesso](https://www.ilsole24ore.com/art/youtube-terzo-mediaset-e-rai-battaglia-si-sposta-schermo-connesso-AJDHnDXC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Youtube è diventato il terzo protagonista del mercato video italiano. Alle spalle di Mediaset e Rai, ma davanti a Warner Bros Discovery, Sky, Netflix e La7. La piattaforma di Google...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Kristersson confermato premier in Svezia grazie all'astensione della destra](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/kristersson-confermato-premier-in-svezia-grazie-allastensione-della-destra_6571dee3-3bb6-4239-b537-159ac1aee555.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Nasce un governo di minoranza. Nessun sostegno dai Socialdemocratici
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Il 5 dicembre a Roma anche i Comuni Sostenibili in piazza per il clima](https://www.ansa.it/sito/notizie/economia/2026/11/30/il-5-dicembre-a-roma-anche-i-comuni-sostenibili-in-piazza-per-il-clima_92cb2bc5-8a61-4219-ad64-42eef0802f78.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il presidente De Vincenzi, 'servono più risorse per le amministrazioni locali'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[4] `🤖 IA & Frontiera Tech` [Dario Amodei pubblica un nuovo saggio "percorriamo la frontiera", sollecitando il Congresso ad approvare leggi sulla valutazione del rischio e sulla prevenzione della RSI completa, e descrive nei dettagli le mosse di Anthropic (Dario Amodei)](https://www.techmeme.com/261130/p20#a261130p20)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dario Amodei: Dario Amodei pubblica un nuovo saggio "percorriamo la frontiera", sollecitando il Congresso ad approvare leggi sulla valutazione del rischio e sulla prevenzione della RSI completa, e descrive dettagliatamente le mosse di Anthropic: ho iniziato la mia carriera come biologo, sperando di trovare trattamenti migliori per le principali malattie, comprese quelle che avevano colpito me e la mia famiglia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
 _Aggiornamento registrato il `2026-11-30 14:00 CET`_
