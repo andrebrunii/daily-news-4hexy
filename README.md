@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 30 Novembre 2026
 ### «L’UE deve guidare la robotica, afferma l’inviato della Commissione; Merz avverte l'Ucraina di non ampliare la guerra con attacchi · Il presidente della Corea del Sud Lee difende il sostegno statale»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-11-30 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [StM, firmato l’accordo al Mimit: piano da 9,7 miliardi fino al 2034](https://www.ilsole24ore.com/art/stm-firmato-l-accordo-mimit-piano-97-miliardi-fino-2034-AJWUmTXC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Nessun licenziamento, investimenti confermati e un orizzonte che arriva al 2034. STMicroelectronics ha firmato a Palazzo Piacentini l’accordo quadro che ridisegna la sua presenza industriale in Italia: secondo il ministero...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [>>>ANSA/Eni, al via maxiprogetto da 50 miliardi per l'export di gas dall'Argentina](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/ansaeni-al-via-maxiprogetto-da-50-miliardi-per-lexport-di-gas-dallargentina_bd602552-2225-4dcf-953d-8687415caf6e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Descalzi: 'Insieme a Ypf e Xrg, contribuiremo alla sicurezza energetica globale'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Google fa marcia indietro sulla sua politica di formazione sull'intelligenza artificiale, offrendo agli utenti controlli granulari per disaccoppiare la cronologia delle ricerche dai dati utilizzati per la formazione sull'intelligenza artificiale (Sarah Perez/TechCrunch)](https://www.techmeme.com/261130/p34#a261130p34)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sarah Perez / TechCrunch: Google fa marcia indietro sulla sua politica di formazione sull'intelligenza artificiale, offrendo agli utenti controlli granulari per disaccoppiare la cronologia delle ricerche dai dati utilizzati per la formazione sull'intelligenza artificiale: Google si sta allontanando da un controverso cambiamento di politica annunciato all'inizio di quest'anno che ha consentito al colosso della tecnologia di addestrare i suoi modelli di intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Google annuncia l'espansione della verifica via SMS per sbloccare gli account sospesi](https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** L'account di qualcuno è stato sospeso. Google si è mossa rapidamente per cancellare il buon nome di Antigravity.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-11-30 18:00 CET`_

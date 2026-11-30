@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-23-2ea043?style=for-the-badge)
 
 </div>
 
@@ -15,7 +15,23 @@
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
 
-### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/22)
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-11-30 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [StM, firmato l’accordo al Mimit: piano da 9,7 miliardi fino al 2034](https://www.ilsole24ore.com/art/stm-firmato-l-accordo-mimit-piano-97-miliardi-fino-2034-AJWUmTXC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Nessun licenziamento, investimenti confermati e un orizzonte che arriva al 2034. STMicroelectronics ha firmato a Palazzo Piacentini l’accordo quadro che ridisegna la sua presenza industriale in Italia: secondo il ministero...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [>>>ANSA/Eni, al via maxiprogetto da 50 miliardi per l'export di gas dall'Argentina](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/ansaeni-al-via-maxiprogetto-da-50-miliardi-per-lexport-di-gas-dallargentina_bd602552-2225-4dcf-953d-8687415caf6e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Descalzi: 'Insieme a Ypf e Xrg, contribuiremo alla sicurezza energetica globale'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Google fa marcia indietro sulla sua politica di formazione sull'intelligenza artificiale, offrendo agli utenti controlli granulari per disaccoppiare la cronologia delle ricerche dai dati utilizzati per la formazione sull'intelligenza artificiale (Sarah Perez/TechCrunch)](https://www.techmeme.com/261130/p34#a261130p34)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sarah Perez / TechCrunch: Google fa marcia indietro sulla sua politica di formazione sull'intelligenza artificiale, offrendo agli utenti controlli granulari per disaccoppiare la cronologia delle ricerche dai dati utilizzati per la formazione sull'intelligenza artificiale: Google si sta allontanando da un controverso cambiamento di politica annunciato all'inizio di quest'anno che ha consentito al colosso della tecnologia di addestrare i suoi modelli di intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Google annuncia l'espansione della verifica via SMS per sbloccare gli account sospesi](https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** L'account di qualcuno è stato sospeso. Google si è mossa rapidamente per cancellare il buon nome di Antigravity.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-11-30 18:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Libia, Haftar rafforza la flotta militare con tre nuovi pattugliatori](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/libia-haftar-rafforza-la-flotta-militare-con-tre-nuovi-pattugliatori_4e3d7f01-6c89-4c0e-986a-d751f5464060.html)** — *(ANSA Mondo)*
@@ -31,7 +47,7 @@ _Aggiornamento registrato il `2026-11-30 18:00 CET`_
   - 📌 **Sintesi:** Nvidia sta espandendo le misure di sicurezza per i chip IA mentre cresce il controllo sull’accesso cinese.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
-### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/22)
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-11-30 17:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Merz avverte l'Ucraina di non ampliare la guerra con attacchi alle navi russe](https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -47,7 +63,7 @@ _Aggiornamento registrato il `2026-11-30 17:00 CET`_
   - 📌 **Sintesi:** Non è inaudito che un santo cattolico venga ucciso per il suo credo. L’elenco dei martiri cristiani è tragicamente lungo. Ciò che è insolito è quando i propri compagni monaci tentano di compiere l’atto. Due volte . Ancor prima di diventare santo, Benedetto da Norcia era già molto stimato per i suoi insegnamenti e la sua devozione. Un giorno, una comunità di monaci gli chiese di...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
-### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/22)
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-11-30 16:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Re Carlo dedica a Camilla una corsa del Royal Ascot per i suoi 80 anni](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/re-carlo-dedica-a-camilla-una-corsa-del-royal-ascot-per-i-suoi_9c1d2429-4f00-4ea9-8528-8fccfe809705.html)** — *(ANSA Mondo)*
@@ -63,7 +79,7 @@ _Aggiornamento registrato il `2026-11-30 16:00 CET`_
   - 📌 **Sintesi:** Gli ex partner dell’IA si scambiano accuse mentre si preparano a competere nell’hardware.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/22)
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-11-30 15:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Youtube terzo dopo Mediaset e Rai, la battaglia si sposta sullo schermo connesso](https://www.ilsole24ore.com/art/youtube-terzo-mediaset-e-rai-battaglia-si-sposta-schermo-connesso-AJDHnDXC)** — *(Il Sole 24 Ore)*
@@ -79,7 +95,7 @@ _Aggiornamento registrato il `2026-11-30 15:00 CET`_
   - 📌 **Sintesi:** Dario Amodei: Dario Amodei pubblica un nuovo saggio "percorriamo la frontiera", sollecitando il Congresso ad approvare leggi sulla valutazione del rischio e sulla prevenzione della RSI completa, e descrive dettagliatamente le mosse di Anthropic: ho iniziato la mia carriera come biologo, sperando di trovare trattamenti migliori per le principali malattie, comprese quelle che avevano colpito me e la mia famiglia.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
-### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/22)
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-11-30 14:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` [Il New Mexico riprende una detenuta incinta che ha preso il controllo del veicolo della polizia](https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -95,7 +111,7 @@ _Aggiornamento registrato il `2026-11-30 14:00 CET`_
   - 📌 **Sintesi:** Il Brent e il WTI sono saliti lunedì, ma erano sulla buona strada per scendere di circa il 20% a novembre, ponendo fine a una serie di guadagni mensili durata quattro mesi.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
-### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/22)
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-11-30 13:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Sanchez, 'mi dimetto da leader e da deputato, sarò un semplice militante'](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-mi-dimetto-da-leader-e-da-deputato-saro-un-semplice-militante_88836b5a-0ace-4da9-8429-49c5aae9fc69.html)** — *(ANSA Mondo)*
@@ -111,7 +127,7 @@ _Aggiornamento registrato il `2026-11-30 13:00 CET`_
   - 📌 **Sintesi:** Difficoltà reperimento totale scende dal 47% al 44,3% ma resta alta soprattutto per Its
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
-### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/22)
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-11-30 12:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Sanchez si dimette da segretario del Partito socialista](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-si-dimette-da-segretario-del-partito-socialista_fb27705d-7c88-400f-9d8f-815e374c78a0.html)** — *(ANSA Mondo)*
@@ -127,7 +143,7 @@ _Aggiornamento registrato il `2026-11-30 12:00 CET`_
   - 📌 **Sintesi:** “I dati ci stanno deludendo?” Questa era la domanda a cui la giornalista di intelligenza artificiale Grace Huckins si proponeva di rispondere nella sua proposta di libro pluripremiato, che esplorava come l’intelligenza artificiale stava cambiando radicalmente la scienza. Il libro risultante, The Prediction Revolution: AI and the Future of Science, uscirà il 3 dicembre negli Stati Uniti. In questo estratto, Huckins esplora...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/22)
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-11-30 11:00 CET`_
 
 - **[1] `🇪🇺 Cronaca Europea` [Ibex 35 apre in rialzo dopo la vittoria di PP e Vox alle elezioni](https://it.euronews.com/2026/11/30/ibex-35-apre-in-rialzo-dopo-la-vittoria-di-pp-e-vox-alle-elezioni)** — *(Euronews Italia)*
@@ -143,7 +159,7 @@ _Aggiornamento registrato il `2026-11-30 11:00 CET`_
   - 📌 **Sintesi:** Matt Day / Bloomberg: Uno sguardo alla decennale spinta di Amazon per sviluppare e affittare i suoi chip AI, mentre si prepara a venderli direttamente entro il 2027 in un business che potrebbe raggiungere i 100 miliardi di dollari. Il gigante del cloud computing si sta preparando a vendere chip ad altre società, ma deve convincerle che il suo silicio è abbastanza buono.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/22)
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-11-30 10:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Rivelato: Burnham si dirige verso la sua più grande battaglia del 2027](https://www.politico.eu/podcast/politics-at-sam-and-annes/revealed-burnham-heading-for-his-biggest-battle-of-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -160,7 +176,7 @@ _Aggiornamento registrato il `2026-11-30 10:00 CET`_
   - 📌 **Sintesi:** Financial Times: Analisi: Il Giappone supera gli Stati Uniti negli attacchi informatici pro capite in un contesto di aumento degli attacchi assistiti dall'intelligenza artificiale, con oltre 600 milioni di record personali potenzialmente violati quest'anno. Centinaia di violazioni di dati potenziate dall'intelligenza artificiale mettono offline app e siti Web popolari mentre il tasso pro capite eclissa gli Stati Uniti
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/22)
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-11-30 09:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Teheran, 'se Usa riprendono la guerra scateneremo la più grande crisi economica'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/teheran-se-usa-riprendono-la-guerra-scateneremo-la-piu-grande-crisi-economica_01dc75c4-54ee-41e8-a481-96d089a46abe.html)** — *(ANSA Mondo)*
@@ -177,7 +193,7 @@ _Aggiornamento registrato il `2026-11-30 09:00 CET`_
   - 📌 **Sintesi:** Ad Amsterdam le quotazioni in aumento del 3,1%
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
-### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/22)
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-11-30 08:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` [I conservatori spagnoli festeggiano la vittoria, ma riusciranno a raggiungere un accordo per governare con Vox?](https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -193,7 +209,7 @@ _Aggiornamento registrato il `2026-11-30 08:00 CET`_
   - 📌 **Sintesi:** Antichi semi di melone recuperati da un porto cinese medievale rivelano che i meloni coltivati ​​secoli fa erano probabilmente molto meno dolci delle varietà moderne e provenivano dall’Asia meridionale. La loro polpa verde giada suggerisce anche una notevole connessione tra l'evoluzione delle colture e le antiche tradizioni artistiche cinesi.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
-### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/22)
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-11-30 07:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [La Spagna si sposta a destra: cosa significa questo per l’Europa?](https://www.politico.eu/podcast/brussels-playbook-podcast/spain-shifts-to-the-right-what-does-that-mean-for-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -209,7 +225,7 @@ _Aggiornamento registrato il `2026-11-30 07:00 CET`_
   - 📌 **Sintesi:** Nel luglio dello scorso anno, Trump aveva definito l’economia indiana “morta” in un post su Truth Social e aveva aumentato le tariffe sui beni indiani al 50%.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
-### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/22)
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-11-30 06:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [SONDAGE EXCLUSIF 2027. Lisnard plus fort que Philippe](https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -226,7 +242,7 @@ _Aggiornamento registrato il `2026-11-30 06:00 CET`_
   - 📌 **Sintesi:** Le elezioni spagnole hanno rovesciato Sánchez, uno dei principali esponenti della sinistra e critico di Trump, attirando il plauso dei leader di destra, incluso Trump.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
-### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/22)
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-11-30 05:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Terremoto di magnitudo 7 nell'arcipelago delle Aleutine](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/30/terremoto-di-magnitudo-7-nellarcipelago-delle-aleutine_b0957c81-5315-48d0-956f-94d295a68c5e.html)** — *(ANSA Mondo)*
@@ -242,7 +258,7 @@ _Aggiornamento registrato il `2026-11-30 05:00 CET`_
   - 📌 **Sintesi:** I nottambuli possono correre un rischio significativamente più elevato di essere costretti al pensionamento anticipato a causa delle cattive condizioni di salute. Uno studio finlandese durato 12 anni ha rilevato che le persone che per natura preferiscono restare alzate fino a tardi avevano il 70% in più di probabilità di ricevere una pensione di invalidità rispetto alle persone mattiniere. I ricercatori sospettano che i disturbi dell'orologio interno del corpo, i problemi del sonno e...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
-### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/22)
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-11-30 04:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Usa, 'distrutta nave iraniana che stava posando mine nello stretto di Hormuz'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/usa-distrutta-nave-iraniana-che-stava-posando-mine-nello-stretto_5b309c89-a87a-4228-83c9-1fb0d2bedf8b.html)** — *(ANSA Mondo)*
@@ -258,7 +274,7 @@ _Aggiornamento registrato il `2026-11-30 04:00 CET`_
   - 📌 **Sintesi:** La Guardia rivoluzionaria iraniana ha affermato che una terza nave cisterna ha colpito una mina navale nello Stretto di Hormuz, poiché il traffico marittimo è rimasto al di sotto dei livelli prebellici.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
-### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/22)
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-11-30 03:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Messico, il record di raffinazione di Pemex frena le pressioni inflazionistiche](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/messico-il-record-di-raffinazione-di-pemex-frena-le-pressioni-inflazionistiche_5daad124-24fa-4f20-b72e-36d9e89e62c7.html)** — *(ANSA Mondo)*
@@ -274,7 +290,7 @@ _Aggiornamento registrato il `2026-11-30 03:00 CET`_
   - 📌 **Sintesi:** Wall Street Journal: la crescita dei ricavi di Substack sta rallentando e il 2026 ha visto la partenza del CFO, del responsabile del prodotto e di altri; nota per gli investitori: Beehiiv ha mancato l'obiettivo di vendita del terzo trimestre e le iscrizioni sono scese di oltre il 20% — Substack sta perdendo dirigenti e talenti di punta, mentre Beehiiv ha mancato l'obiettivo di fatturato del terzo trimestre — Il boom delle newsletter sta perdendo slancio.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/22)
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-11-30 02:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [La giornata più intensa di viaggi negli Stati Uniti, oltre 5.400 voli in ritardo](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/30/la-giornata-piu-intensa-di-viaggi-negli-stati-uniti-oltre-5.400-voli_3ee73d2d-a5ef-4ed3-9a72-c6bf3dacca77.html)** — *(ANSA Mondo)*
@@ -290,7 +306,7 @@ _Aggiornamento registrato il `2026-11-30 02:00 CET`_
   - 📌 **Sintesi:** Le restrizioni, insieme agli sforzi per frenare la distillazione dei modelli, potrebbero ampliare il divario tra i principali modelli di intelligenza artificiale statunitensi e cinesi fino al 2027.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
-### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/22)
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-11-30 01:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Feijoo, 'governerò per tutti gli spagnoli, per chiunque abbiano votato](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/feijoo-governero-per-tutti-gli-spagnoli-per-chiunque-abbiano-votato_b67c5849-381d-4394-8a78-7220437fd07c.html)** — *(ANSA Mondo)*
@@ -307,7 +323,7 @@ _Aggiornamento registrato il `2026-11-30 01:00 CET`_
   - 📌 **Sintesi:** Le informazioni: Fonti: Nvidia chiede a neocloud gli elenchi dei propri clienti e le esigenze di capacità di ciascuno prima di assegnare i chip e può ritirare i chip se un data center è in ritardo: buongiorno! Phoebe e Qianer sono qui. In qualità di CEO di Nvidia, Jensen Huang ha sempre tenuto d'occhio il modo in cui vengono distribuiti i chip Nvidia...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/22)
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-11-30 00:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [++Irene Montero lascerà seggio di eurodeputata e abbandona la politica](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/irene-montero-lascera-seggio-di-eurodeputata-e-abbandona-la-politica_ec2cf2c9-7d23-47f9-b575-f9f817fd42b4.html)** — *(ANSA Mondo)*
@@ -324,7 +340,7 @@ _Aggiornamento registrato il `2026-11-30 00:00 CET`_
   - 📌 **Sintesi:** Domenica si sono chiusi i seggi per le elezioni anticipate in Spagna che potrebbero porre fine agli otto anni al potere del primo ministro socialista Pedro Sánchez.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
-### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/22)
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-11-29 23:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Trump commenta le elezioni in Spagna, 'una grande notizia'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-commenta-le-elezioni-in-spagna-una-grande-notizia_62540c94-7f09-4bd2-9286-229ba30293a9.html)** — *(ANSA Mondo)*
@@ -341,7 +357,7 @@ _Aggiornamento registrato il `2026-11-29 23:00 CET`_
   - 📌 **Sintesi:** Il governo israeliano ha approvato l'ingresso a Gaza di un primo pilota della Forza internazionale di stabilizzazione per disarmare il gruppo militante palestinese Hamas.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
-### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/22)
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-11-29 22:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [In Spagna al 30% dello spoglio il Pp vince, con Vox ha maggioranza assoluta](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-al-30-dello-spoglio-il-pp-vince-con-vox-ha-maggioranza-assoluta_2f59ab59-4a6a-4ab4-96be-20c268cc830a.html)** — *(ANSA Mondo)*
@@ -357,7 +373,7 @@ _Aggiornamento registrato il `2026-11-29 22:00 CET`_
   - 📌 **Sintesi:** Calcolo definitivo ancora in corso, livelli vicini a quelli del 1982
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
-### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/22)
+### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-11-29 21:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Anp si dice aperta a tenere elezioni nel primo semestre del 2027](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/anp-si-dice-aperta-a-tenere-elezioni-nel-primo-semestre-del-2027_a12992f9-d164-43a3-9d3f-0966452b1989.html)** — *(ANSA Mondo)*
