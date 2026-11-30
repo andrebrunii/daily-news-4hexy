@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 30 Novembre 2026
 ### «Kim Jong Un visiterà la Cina, dicono i media statali; La Spagna si sposta a destra: cosa significa questo per l’Europa? · Il presidente della Corea del Sud Lee difende il sostegno statale»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-11-30 09:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Teheran, 'se Usa riprendono la guerra scateneremo la più grande crisi economica'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/teheran-se-usa-riprendono-la-guerra-scateneremo-la-piu-grande-crisi-economica_01dc75c4-54ee-41e8-a481-96d089a46abe.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Rezaei alla Cnn: 'Per gli americani sarà peggiore di quella del 1929'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [I ristoranti barbecue sono un segno di nuova ricchezza in Corea del Nord, ma da dove vengono i soldi?](https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-30 03:00 CET).
+  - 📌 **Sintesi:** Una serie di nuovi e costosi ristoranti barbecue è vista come un segno di una fiorente classe di consumi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Con un tempo sufficiente, anche i dilettanti possono vedere l’evoluzione dell’Universo](https://bigthink.com/starts-with-a-bang/time-amateurs-see-universe-evolve/)** — *(Big Think)*
+  - 📌 **Sintesi:** Fin dall’antichità si parla di “stelle fisse” come se fossero immutabili. La Variable Star RS Puppis, con i suoi echi di luce che brillano attraverso le nubi interstellari. Le stelle variabili sono disponibili in molte varietà; una di queste, le variabili Cefeidi, può essere misurata sia all'interno della nostra galassia che in galassie fino a 50-60 milioni di anni luce di distanza, con tutte...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💶 Macro & Finanza UE` [Il prezzo del gas apre in rialzo a 85,64 euro al megawattora](https://www.ansa.it/sito/notizie/economia/2026/11/30/il-prezzo-del-gas-apre-in-rialzo-a-8564-euro-al-megawattora_57b3bc2c-57a1-4efe-aada-0ddde7e30e72.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Ad Amsterdam le quotazioni in aumento del 3,1%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-11-30 08:00 CET`_
