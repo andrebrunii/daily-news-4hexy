@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
+_Aggiornamento registrato il `2026-11-30 10:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Rivelato: Burnham si dirige verso la sua più grande battaglia del 2027](https://www.politico.eu/podcast/politics-at-sam-and-annes/revealed-burnham-heading-for-his-biggest-battle-of-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presentato da TikTok
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Rapporto, '38.000 bambini trasferiti dall'Ucraina in Russia durante la guerra'](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/rapporto-38.000-bambini-trasferiti-dallucraina-in-russia-durante-la-guerra_9fcde1f7-eabd-4859-9a15-3631d2b159a1.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La maggior parte provenida dal Donbass secondo lo Yale Humanitarian Research Lab
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Borsa: Milano in rialzo, in luce Stm e Prysmian](https://www.ansa.it/sito/notizie/economia/2026/11/30/borsa-milano-in-rialzo-in-luce-stm-e-prysmian_f45b0bf0-1255-4d2e-a92b-9d4ec2e1be35.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-23 23:00 CET).
+  - 📌 **Sintesi:** In fondo Stellantis e Moncler. Lo spread tra Btp e Bund scende a 102 punti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🤖 IA & Frontiera Tech` [Analisi: il Giappone supera gli Stati Uniti in termini di attacchi informatici pro capite in un contesto di aumento degli attacchi assistiti dall'intelligenza artificiale, con oltre 600 milioni di record personali potenzialmente violati quest'anno (Financial Times)](https://www.techmeme.com/261130/p4#a261130p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Analisi: Il Giappone supera gli Stati Uniti negli attacchi informatici pro capite in un contesto di aumento degli attacchi assistiti dall'intelligenza artificiale, con oltre 600 milioni di record personali potenzialmente violati quest'anno. Centinaia di violazioni di dati potenziate dall'intelligenza artificiale mettono offline app e siti Web popolari mentre il tasso pro capite eclissa gli Stati Uniti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
 _Aggiornamento registrato il `2026-11-30 09:00 CET`_
