@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
+_Aggiornamento registrato il `2026-11-30 08:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [I conservatori spagnoli festeggiano la vittoria, ma riusciranno a raggiungere un accordo per governare con Vox?](https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il PP collabora già con il partito di estrema destra in quattro regioni, ma governare a livello nazionale sarebbe molto diverso.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [Perché investire nelle malattie rare fa la differenza](https://www.politico.eu/sponsored-content/why-investing-in-rare-diseases-makes-a-difference/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La scienza si sta muovendo più velocemente della politica sulle malattie rare. I pazienti stanno pagando il prezzo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[3] `🤖 IA & Frontiera Tech` [Rapporto: le società di intelligenza artificiale hanno rappresentato oltre l'8% dei nuovi uffici in locazione a Manhattan nel primo semestre del 2026, poiché il mercato degli uffici della città è sulla buona strada per il suo anno più forte dal 2000 (Jane Margolies/New York Times)](https://www.techmeme.com/261130/p3#a261130p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jane Margolies / New York Times: Rapporto: le società di intelligenza artificiale hanno rappresentato oltre l'8% dei nuovi uffici in locazione a Manhattan nel primo semestre del 2026, poiché il mercato degli uffici della città è sulla buona strada per il suo anno più forte dal 2000. Il boom dell'intelligenza artificiale è sulla buona strada per contribuire a portare il mercato degli uffici di Manhattan all'anno più forte dal 2000.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🔭 Ricerca & Spazio` [Gli scienziati scoprono qualcosa di inaspettato nei semi di melone di 1.000 anni](https://www.sciencedaily.com/releases/2026/11/261128014306.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Antichi semi di melone recuperati da un porto cinese medievale rivelano che i meloni coltivati ​​secoli fa erano probabilmente molto meno dolci delle varietà moderne e provenivano dall’Asia meridionale. La loro polpa verde giada suggerisce anche una notevole connessione tra l'evoluzione delle colture e le antiche tradizioni artistiche cinesi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
 _Aggiornamento registrato il `2026-11-30 07:00 CET`_
