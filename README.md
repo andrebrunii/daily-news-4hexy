@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Lunedì 30 Novembre 2026
-### «L’UE deve guidare la robotica, afferma l’inviato della Commissione; Kim Jong Un visiterà la Cina, dicono i media statali · Il presidente della Corea del Sud Lee difende il sostegno statale»
+### «L’UE deve guidare la robotica, afferma l’inviato della Commissione; Merz avverte l'Ucraina di non ampliare la guerra con attacchi · Il presidente della Corea del Sud Lee difende il sostegno statale»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-11-30 17:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Merz avverte l'Ucraina di non ampliare la guerra con attacchi alle navi russe](https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il cancelliere tedesco ha affermato che gli attacchi ucraini alle navi russe nel Mediterraneo e nel Baltico possono essere "legittimi", ma tuttavia "noi non lo vogliamo".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Descalzi, 'Argentina Lng può diventare un attore di primo piano del mercato globale'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/descalzi-argentina-lng-puo-diventare-un-attore-di-primo-piano-del-mercato_73e6e136-05d4-48be-9c3f-a4a8ab31e8bd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Offriamo ai mercati internazionali una nuova fonte di approvvigionamento'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[3] `🔭 Ricerca & Spazio` [600 anni di ricerca sulla felicità collettiva evidenziano un segreto sorprendentemente semplice](https://www.sciencedaily.com/releases/2026/11/261130004241.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Basandosi su 600 anni di ricerca collettiva, i principali scienziati della felicità hanno identificato forti relazioni personali come uno degli ingredienti più potenti di una vita felice. I loro risultati suggeriscono che la felicità può essere coltivata attraverso attività significative, gratitudine, generosità e scelte quotidiane consapevoli.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [5 libri per aiutarti a essere fedele a te stesso (anche se il mondo ti spinge a conformarti)](https://bigthink.com/books/5-books-to-help-you-be-true-to-yourself/)** — *(Big Think)*
+  - 📌 **Sintesi:** Non è inaudito che un santo cattolico venga ucciso per il suo credo. L’elenco dei martiri cristiani è tragicamente lungo. Ciò che è insolito è quando i propri compagni monaci tentano di compiere l’atto. Due volte . Ancor prima di diventare santo, Benedetto da Norcia era già molto stimato per i suoi insegnamenti e la sua devozione. Un giorno, una comunità di monaci gli chiese di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-11-30 16:00 CET`_
