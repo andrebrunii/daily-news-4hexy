@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 30 Novembre 2026
 ### «L’UE deve guidare la robotica, afferma l’inviato della Commissione; Kim Jong Un visiterà la Cina, dicono i media statali · Il presidente della Corea del Sud Lee difende il sostegno statale»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-11-30 14:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Il New Mexico riprende una detenuta incinta che ha preso il controllo del veicolo della polizia](https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Rebecca Taylor è scappata la settimana scorsa mentre veniva riportata in prigione dopo un appuntamento prenatale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [«Energia troppo cara, la siderurgia italiana si ferma»](https://www.ilsole24ore.com/art/energia-troppo-cara-siderurgia-italiana-si-ferma-AJeDCAXC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** La siderurgia italiana si ferma per i rincari energetici da dicembre fino a metà gennaio 2027. Lo ha annunciato il presidente di Federacciai Antonio Gozzi nel corso del convegno “Nucleare,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[3] `💶 Macro & Finanza UE` [Salini, 'la casa di Trevi rimane a Cesena, con Webuild grande famiglia'](https://www.ansa.it/sito/notizie/economia/2026/11/30/salini-la-casa-di-trevi-rimane-a-cesena-con-webuild-grande-famiglia_c41af38e-256c-4a96-8d33-cba6cc859afb.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Caselli, 'si apre una prospettiva unica che riunisce competenze e visione strategica'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` [I prezzi del petrolio sono destinati al primo calo mensile da giugno mentre emergono spaccature alla riunione dell’OPEC+](https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il Brent e il WTI sono saliti lunedì, ma erano sulla buona strada per scendere di circa il 20% a novembre, ponendo fine a una serie di guadagni mensili durata quattro mesi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-11-30 13:00 CET`_
