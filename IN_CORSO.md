@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+_Aggiornamento registrato il `2026-11-30 07:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [La Spagna si sposta a destra: cosa significa questo per l’Europa?](https://www.politico.eu/podcast/brussels-playbook-podcast/spain-shifts-to-the-right-what-does-that-mean-for-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presentato da TikTok.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Cuba, il musicista Silvio Rodríguez riceve l'Ordine José Martí a 80 anni](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/cuba-il-musicista-silvio-rodriguez-riceve-lordine-jose-marti-a-80-anni_3e345947-f83a-4fbf-ae50-a36096e1f7ae.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente Díaz-Canel consegna l'onorificenza, l'artista la dedica alla trova
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Una potenziale fusione SpaceX-Tesla sarà probabilmente oggetto di esame nell'UE e in Cina, un importante mercato Tesla in cui lo status di appaltatore militare di SpaceX potrebbe sollevare preoccupazioni (Wall Street Journal)](https://www.techmeme.com/261130/p1#a261130p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Wall Street Journal: Una potenziale fusione SpaceX-Tesla sarà probabilmente oggetto di esame nell'UE e in Cina, un importante mercato Tesla dove lo status di appaltatore militare di SpaceX potrebbe sollevare preoccupazioni — L'accordo, che sarebbe il più grande mai realizzato, potrebbe arrivare prima della fine dell'anno — SpaceX e Tesla si stanno avvicinando...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🏦 Mercati Globali` [“Grande fan di Modi”: Trump elogia il primo ministro indiano per l’economia dopo averlo definito “morto” l’anno scorso](https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Nel luglio dello scorso anno, Trump aveva definito l’economia indiana “morta” in un post su Truth Social e aveva aumentato le tariffe sui beni indiani al 50%.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
 _Aggiornamento registrato il `2026-11-30 06:00 CET`_
