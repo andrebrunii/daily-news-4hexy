@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 1 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-11-30 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Appello di Netanyahu a manifestare davanti alla Knesset contro i leader arabi](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/appello-di-netanyahu-a-manifestare-davanti-alla-knesset-contro-i-leader-arabi_9c672c18-b0a4-4f0e-b1f6-209288f1a001.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Domani saranno padroni del governo e dello Stato, questa follia deve finire'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [Non c’è mai un buon momento per andarsene, dice Lagarde agli eurodeputati](https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il successore di Christine Lagarde erediterà la Banca Centrale Europea in un momento di incertezza economica in Europa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: Blackstone e il neocloud Crux AI di Alphabet, che acquista chip per affittare computer, si è rivolto alle banche per aumentare un prestito esistente da $ 22 miliardi fino a $ 29 miliardi (Bloomberg)](https://www.techmeme.com/261130/p44#a261130p44)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Fonti: Crux AI, il neocloud di Blackstone e Alphabet, che acquista chip per affittare i computer, ha contattato le banche chiedendo di aumentare un prestito esistente da 22 miliardi di dollari fino a 29 miliardi di dollari: Crux AI, l'impresa cloud sostenuta da Blackstone Inc. e Alphabet Inc., sta chiedendo alle banche di aumentare l'entità di un prestito di circa il 30%...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `💻 Tecnologia & Cyber` [Amazon fa un altro tentativo con il software di produttività, questa volta con agenti AI](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Gli agenti AI possono apportare modifiche, lasciare commenti su documenti, fogli di calcolo, presentazioni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-11-30 21:00 CET`_
