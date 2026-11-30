@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+_Aggiornamento registrato il `2026-11-30 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Usa, 'distrutta nave iraniana che stava posando mine nello stretto di Hormuz'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/usa-distrutta-nave-iraniana-che-stava-posando-mine-nello-stretto_5b309c89-a87a-4228-83c9-1fb0d2bedf8b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Centcom: 'Imbarcazione senza equipaggio intercettata prima che posasse esplosivo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [Quello che c’è da sapere sullo storico processo della Corte penale internazionale contro Rodrigo Duterte](https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Jonathan Head della BBC spiega perché l'ex presidente filippino è sotto processo per presunti crimini contro l'umanità davanti alla Corte penale internazionale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [La spesa aziendale orientata all’intelligenza artificiale per il software, insieme alla costruzione di data center, sta stimolando gli investimenti delle imprese nel Regno Unito, ponendo fine alla stagnazione dopo il voto sulla Brexit del 2016 (Financial Times)](https://www.techmeme.com/261129/p17#a261129p17)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: La spesa aziendale in software basata sull'intelligenza artificiale, insieme alla costruzione di data center, sta stimolando gli investimenti delle imprese nel Regno Unito, ponendo fine alla stagnazione dopo il voto sulla Brexit del 2016 — La spesa in software e ricerca è parte di un più ampio balzo negli investimenti aziendali che ha spiazzato gli economisti e alimentato le speranze a lungo termine di una ripresa della produttività
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [La terza petroliera colpisce una mina navale nello Stretto di Hormuz, sostiene l'IRGC](https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La Guardia rivoluzionaria iraniana ha affermato che una terza nave cisterna ha colpito una mina navale nello Stretto di Hormuz, poiché il traffico marittimo è rimasto al di sotto dei livelli prebellici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
 _Aggiornamento registrato il `2026-11-30 03:00 CET`_
