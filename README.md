@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 30 Novembre 2026
 ### «L’UE deve guidare la robotica, afferma l’inviato della Commissione; Merz avverte l'Ucraina di non ampliare la guerra con attacchi · Il presidente della Corea del Sud Lee difende il sostegno statale»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-11-30 18:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Libia, Haftar rafforza la flotta militare con tre nuovi pattugliatori](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/libia-haftar-rafforza-la-flotta-militare-con-tre-nuovi-pattugliatori_4e3d7f01-6c89-4c0e-986a-d751f5464060.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A Bengasi cerimonia con Saddam e Khaled Haftar
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [I paesi dell’UE si schierano dietro l’Olanda nell’opporsi alla legge statunitense sull’esportazione di chip](https://www.politico.eu/article/eu-countries-rally-behind-dutch-in-opposing-us-chip-export-bill/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I Paesi Bassi hanno raccolto sostegno contro un disegno di legge statunitense che potrebbe estendere i controlli sulle esportazioni di attrezzature per la produzione di chip di Washington alle aziende europee.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `💶 Macro & Finanza UE` [Borsa: in Europa si esaurisce il rimbalzo, indici in rosso](https://www.ansa.it/sito/notizie/economia/2026/11/30/borsa-in-europa-si-esaurisce-il-rimbalzo-indici-in-rosso_b3986a7a-d284-4378-8e2e-cdda5ebc2f4e.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Londra -0,03%, Parigi -0,07%, Francoforte -0,27%, Milano -0,04%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🏦 Mercati Globali` [Nvidia rafforza i controlli sulle esportazioni di chip IA mentre Jensen Huang si dirige al Congresso](https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Nvidia sta espandendo le misure di sicurezza per i chip IA mentre cresce il controllo sull’accesso cinese.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-11-30 17:00 CET`_
