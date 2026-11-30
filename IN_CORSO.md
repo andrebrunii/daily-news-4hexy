@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 30 Novembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--11--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
+_Aggiornamento registrato il `2026-11-30 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Feijoo, 'governerò per tutti gli spagnoli, per chiunque abbiano votato](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/feijoo-governero-per-tutti-gli-spagnoli-per-chiunque-abbiano-votato_b67c5849-381d-4394-8a78-7220437fd07c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il leader del Partito popolare dal balcone di Calle Genova ha celebrato la vittoria
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Gli Houthi affermano di aver preso di mira gli impianti di gas sauditi e il porto di Jeddah](https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L’attacco arriva mentre le forze della coalizione guidata dall’Arabia Saudita affermano di aver preso di mira il porto yemenita di Ras Isa, controllato dagli Houthi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[3] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [I futures del Nasdaq aumentano leggermente mentre Wall Street cerca di sfruttare il rimbalzo della scorsa settimana: aggiornamenti in tempo reale](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-25 21:00 CET).
+  - 📌 **Sintesi:** La scorsa settimana il Nasdaq Composite è salito del 6,7%.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: Nvidia chiede a neocloud gli elenchi dei propri clienti e le esigenze di capacità di ciascuno prima di assegnare i chip e può ritirare i chip se un data center è in ritardo (The Information)](https://www.techmeme.com/261129/p11#a261129p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Le informazioni: Fonti: Nvidia chiede a neocloud gli elenchi dei propri clienti e le esigenze di capacità di ciascuno prima di assegnare i chip e può ritirare i chip se un data center è in ritardo: buongiorno! Phoebe e Qianer sono qui. In qualità di CEO di Nvidia, Jensen Huang ha sempre tenuto d'occhio il modo in cui vengono distribuiti i chip Nvidia...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
 _Aggiornamento registrato il `2026-11-30 00:00 CET`_
