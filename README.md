@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 30 Novembre 2026
 ### «Gli Houthi affermano di aver preso di mira gli impianti di gas sauditi; Trump commenta le elezioni in Spagna, 'una grande notizia · 21 eminenti crittografi formano un gruppo di revisione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-11-30 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [La giornata più intensa di viaggi negli Stati Uniti, oltre 5.400 voli in ritardo](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/30/la-giornata-piu-intensa-di-viaggi-negli-stati-uniti-oltre-5.400-voli_3ee73d2d-a5ef-4ed3-9a72-c6bf3dacca77.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Tre milioni di persone in movimento dopo le vacaneze per il Ringraziamento
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [Domenica sulla sicurezza: Europas Milliardenproblem bei der Verteidigung – mit Moritz Schularick](https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-europas-milliardenproblem-bei-der-verteidigung-mit-moritz-schularick/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presente da YouTube.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [La startup indiana Rocket.new chiuderà il 31 dicembre, affermando che la malattia del suo CEO ha portato gli investitori ad annullare un round; un rapporto cita discrepanze nelle entrate (Jagmeet Singh/TechCrunch)](https://www.techmeme.com/261129/p16#a261129p16)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jagmeet Singh / TechCrunch: Rocket.new, startup indiana di codifica delle vibrazioni, chiuderà il 31 dicembre, affermando che la malattia del suo CEO ha portato gli investitori ad annullare un round; un rapporto cita discrepanze nelle entrate: Rocket, una startup indiana di intelligenza artificiale che cercava di competere con aziende del calibro di Lovable e Replit nel mercato degli strumenti di codifica delle vibrazioni...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [Cina-USA Il divario nell’intelligenza artificiale potrebbe ampliarsi man mano che Washington reprime l’accesso ai chip](https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le restrizioni, insieme agli sforzi per frenare la distillazione dei modelli, potrebbero ampliare il divario tra i principali modelli di intelligenza artificiale statunitensi e cinesi fino al 2027.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-11-30 01:00 CET`_
