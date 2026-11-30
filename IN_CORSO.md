@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 1 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-11-30 23:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra tra Italia e Germania](https://it.euronews.com/2026/11/30/difesa-mediterraneo-e-ucraina-si-profila-un-nuova-intesa-a-destra-tra-italia-e-germania)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** La visita del cancelliere tedesco Merz a Roma ha evidenziato una crescente convergenza con la premier Giorgia Meloni su difesa, sicurezza e politica estera. Al centro il possibile ingresso della Germania nel programma Gcap, il sostegno all'Ucraina e la gestione delle minaccia russa sul fronte sud
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `📈 Economia & Mercati` [Da Modena i taxi robot per il gruppo Amazon](https://www.ilsole24ore.com/art/da-modena-taxi-robot-il-gruppo-amazon-AJLmOkXC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** La fabbrica dei taxi senza conducente di Amazon parla modenese. Cpc Group ha inaugurato il 30 novembre «Forma Futura», il nuovo stabilimento che porterà la produzione delle strutture in fibra...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Lagarde saluta il Pe, Pil sopra le stime e incognita rialzo tassi](https://www.ansa.it/sito/notizie/economia/2026/11/30/lagarde-saluta-il-pe-pil-sopra-le-stime-e-incognita-rialzo-tassi_bb334552-64a5-4905-a594-1070bbfb950d.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il 7 dicembre l'audizione di de Cos. Nel 2027 stress test estesi a tutta la finanza
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🏦 Mercati Globali` [I democratici criticano l'esclusione della leadership del comitato di intelligence della Camera dall'intervista a Huang](https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il CEO di Nvidia Jensen Huang e il consigliere generale dell'azienda Tim Teter sono attesi per le interviste trascritte davanti ai panel della Camera questa settimana.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-11-30 22:00 CET`_
