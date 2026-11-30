@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 30 Novembre 2026
 ### «Kim Jong Un visiterà la Cina, dicono i media statali; Rapporto, '38.000 bambini trasferiti dall'Ucraina in Russia durante · Il presidente della Corea del Sud Lee difende il sostegno statale»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-11-30 11:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Ibex 35 apre in rialzo dopo la vittoria di PP e Vox alle elezioni](https://it.euronews.com/2026/11/30/ibex-35-apre-in-rialzo-dopo-la-vittoria-di-pp-e-vox-alle-elezioni)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** L'IBEX 35 spagnolo è salito di oltre l'1% all'apertura di lunedì, dopo che il Partito Popolare conservatore e Vox, di estrema destra, hanno ottenuto insieme la maggioranza nelle elezioni anticipate di domenica. Poco dopo, l'indice ha perso i guadagni ed è tornato piatto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [L’adozione dell’Ai raddoppia e guida un’assunzione su tre](https://www.ilsole24ore.com/art/l-adozione-dell-ai-raddoppia-e-guida-un-assunzione-tre-AJDLguWC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** In un terzo dei casi, secondo il report della Fondazione Randstad AI & Humanities manca una finalità strutturata. Tra i limiti principali le competenze specialistiche
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `💶 Macro & Finanza UE` [Istat, a novembre sale fiducia consumatori, cala per imprese](https://www.ansa.it/sito/notizie/economia/2026/11/30/istat-a-novembre-sale-fiducia-consumatori-cala-per-imprese_019bda31-b785-4afc-8edf-d8ce0cf4a066.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Da 90,3 a 91,3 fiducia consumatori, per imprese giù da 96,5 a 93,9
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [Uno sguardo alla decennale spinta di Amazon per sviluppare e affittare i suoi chip IA, mentre si prepara a venderli direttamente entro il 2027 in un business che potrebbe raggiungere i 100 miliardi di dollari (Matt Day/Bloomberg)](https://www.techmeme.com/261130/p7#a261130p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Matt Day / Bloomberg: Uno sguardo alla decennale spinta di Amazon per sviluppare e affittare i suoi chip AI, mentre si prepara a venderli direttamente entro il 2027 in un business che potrebbe raggiungere i 100 miliardi di dollari. Il gigante del cloud computing si sta preparando a vendere chip ad altre società, ma deve convincerle che il suo silicio è abbastanza buono.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-11-30 10:00 CET`_
