@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 30 Novembre 2026
 ### «L’UE deve guidare la robotica, afferma l’inviato della Commissione; Kim Jong Un visiterà la Cina, dicono i media statali · Il presidente della Corea del Sud Lee difende il sostegno statale»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--11--30_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-11-30 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Re Carlo dedica a Camilla una corsa del Royal Ascot per i suoi 80 anni](https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/re-carlo-dedica-a-camilla-una-corsa-del-royal-ascot-per-i-suoi_9c1d2429-4f00-4ea9-8528-8fccfe809705.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La Duke of Cambridge Stakes intitolata alla consorte appassionata di cavalli
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [Come ha vinto la destra in Spagna, nelle mappe e nei grafici](https://www.politico.eu/article/spain-general-election-results-2026-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La vittoria di domenica sera del partito conservatore è meno impressionante di quanto possa sembrare a prima vista.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Bitcoin è sceso del 23% a novembre, scambiato a ~59.600$ e spazzando via oltre 350 miliardi di dollari in valore di mercato, il calo più ripido da giugno 2022, mentre il sentiment istituzionale si inasprisce (Sidhartha Shukla/Bloomberg)](https://www.techmeme.com/261130/p24#a261130p24)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sidhartha Shukla / Bloomberg: Bitcoin è sceso del 23% a novembre, scambiato a ~59.600 dollari e spazzando via oltre 350 miliardi di dollari di valore di mercato, il calo più ripido da giugno 2022, mentre il sentiment istituzionale si inasprisce: Bitcoin si è diretto verso il suo più grande calo mensile in quattro anni, spazzando via più di 350 miliardi di dollari di valore di mercato a novembre...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [OpenAI afferma che Apple sta cercando di schiacciare le sue ambizioni hardware](https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Gli ex partner dell’IA si scambiano accuse mentre si preparano a competere nell’hardware.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-11-30 15:00 CET`_
