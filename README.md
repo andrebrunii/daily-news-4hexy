@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 1 Dicembre 2026
-### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; Cosa significano per l'Europa le elezioni spagnole · Le esportazioni di novembre della Corea del Sud sono raddoppiate»
+### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; Le norme sulle vendite allo scoperto minano i mercati dei capitali · Le esportazioni di novembre della Corea del Sud sono raddoppiate»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-01 10:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Le norme sulle vendite allo scoperto minano i mercati dei capitali dell’UE](https://www.politico.eu/sponsored-content/short-selling-rules-undermine-eu-capital-markets/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La vendita allo scoperto è un meccanismo prezioso per i mercati. La soluzione alle norme dell’UE è semplice, conserva i dati per le autorità di regolamentazione e ha già dimostrato di funzionare altrove.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `🌐 Scacchiere Globale` [Los Angeles si prepara a tempeste “pericolose per la vita” e inondazioni improvvise](https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Los Angeles si sta preparando a una potente tempesta invernale pochi giorni dopo che la California è stata scossa da un potente terremoto e da maremoti di altezza record.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Borsa: l'Europa apre in rialzo, Francoforte +0,73%](https://www.ansa.it/sito/notizie/economia/2026/12/01/borsa-leuropa-apre-in-rialzo-francoforte-073_6afc741f-2499-4a6d-8739-e7dd387beb42.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-26 10:00 CET).
+  - 📌 **Sintesi:** Parigi sale dello 0,68% e Londra dello 0,64% in attesa dei dati sull'inflazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [L'indice MSCI dei metalli e delle attività minerarie è sceso di circa il 25% rispetto al picco di agosto, perdendo 500 miliardi di dollari, poiché gli investitori temono per la domanda di metalli nei data center in un contesto di boom dell'intelligenza artificiale in declino (Daniel Thomas/Financial Times)](https://www.techmeme.com/261201/p6#a261201p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Daniel Thomas / Financial Times: L'indice MSCI dei metalli e dell'attività mineraria è sceso di circa il 25% rispetto al picco di agosto, perdendo 500 miliardi di dollari, poiché gli investitori temono per la domanda di metalli nei data center in un contesto di boom dell'intelligenza artificiale in declino - L'indice MSCI dei metalli e dell'attività mineraria è sceso di oltre un quarto dal picco di agosto - Quasi mezzo trilione di dollari...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-01 09:00 CET`_
