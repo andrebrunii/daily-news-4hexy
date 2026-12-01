@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 1 Dicembre 2026
-### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; Cosa significano per l'Europa le elezioni spagnole · OpenAI propone principi per mantenere il controllo umano»
+### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; Cosa significano per l'Europa le elezioni spagnole · La svolta di Anthropic prevede un algoritmo che risolve alcuni»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-01 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Diplomazia e commercio, vertice tra i ministri degli Esteri di Brasile e Venezuela](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/01/diplomazia-e-commercio-vertice-tra-i-ministri-degli-esteri-di-brasile-e-venezuela_d4a78913-f9e1-48e1-9025-f7dd318609e5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Vieira e Blanco discutono anche di energia e rilancio delle relazioni bilaterali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il polacco Nawrocki pone il veto a due progetti di legge sulle restrizioni all’aborto](https://www.politico.eu/article/poland-karol-nawrocki-vetoes-two-bills-easing-abortion-restrictions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il primo ministro Donald Tusk ha condotto una forte campagna sulle questioni relative al diritto all’aborto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [La svolta di Anthropic prevede un algoritmo che risolve alcuni problemi del reticolo dei moduli più velocemente in teoria, ma più lentamente della forza bruta alle dimensioni delle chiavi del mondo reale (Peter Hall/Scientific American)](https://www.techmeme.com/261130/p50#a261130p50)** — *(Techmeme)*
+  - 📌 **Sintesi:** Peter Hall / Scientific American: La svolta di Anthropic prevede un algoritmo che risolve alcuni problemi del reticolo dei moduli più velocemente in teoria, ma più lentamente della forza bruta alle dimensioni delle chiavi del mondo reale — Dopo giorni di speculazioni sulla violazione della crittografia da parte dell'intelligenza artificiale, Anthropic ha rivelato una svolta, anche se le cui implicazioni sono più teoriche che pratiche
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💻 Tecnologia & Cyber` [La migrazione a VMware riduce i costi IT di Romanoff Renovations del 40%.](https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** "Abbiamo reso i nostri addetti alla contabilità estremamente entusiasti."
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-01 00:00 CET`_
