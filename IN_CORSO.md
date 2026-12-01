@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 1 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+_Aggiornamento registrato il `2026-12-01 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [L'Avana, le riforme economiche non producono ancora risultati concreti](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/01/lavana-le-riforme-economiche-non-producono-ancora-risultati-concreti_1a5e120c-0177-4443-b16e-eefab93940fd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il governo cubano ammette effetti limitati su valuta, deficit e inflazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🇪🇺 Unione Europea & Policy` [Cipro è pronta ad aderire allo spazio Schengen, lo annuncia la Commissione europea](https://www.politico.eu/article/cyprus-ready-to-join-schengen-european-commission/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L'isola, divisa dal 1974, non fa parte della zona senza passaporti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[3] `🤖 IA & Frontiera Tech` [YouTube lancia il suo riepilogo del 2026 a livello globale, con una sequenza temporale "scrapbook" delle visualizzazioni degli utenti dal 2020 e nuove statistiche su podcast, generi di film e argomenti di Short (Jess Weatherbed/The Verge)](https://www.techmeme.com/261201/p23#a261201p23)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jess Weatherbed / The Verge: YouTube lancia il suo riepilogo del 2026 a livello globale, con una cronologia "scrapbook" delle visualizzazioni degli utenti dal 2020 e nuove statistiche su podcast, generi di film e argomenti di Shorts. Gli approfondimenti annuali includono una sequenza temporale visiva di sei anni e domande trivia in stile gratta e vinci.﻿
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [La Terra ha appena trascorso per la prima volta un’intera settimana al di sopra dei 2° C di riscaldamento](https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Un pianeta in via di riscaldamento supera un nuovo preoccupante traguardo relativo alla temperatura.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
 _Aggiornamento registrato il `2026-12-01 15:00 CET`_
