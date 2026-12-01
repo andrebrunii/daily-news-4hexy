@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-01 23:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Un ritorno nel 2032? Emmanuel Macron lascia la porta aperta](https://www.politico.eu/article/un-retour-en-2032-emmanuel-macron-laisse-la-porte-ouverte/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** In un incontro concordato con POLITICO, lo chef dello Stato confida di non aver preso la decisione quanto a un'eventuale candidatura all'Eliseo in cinque anni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Mauritania, naufragio di un'imbarcazione: almeno 150 migranti morti, 300 a bordo](https://it.euronews.com/2026/12/01/mauritania-naufragio-di-unimbarcazione-almeno-150-migranti-morti-300-a-bordo)** — *(Euronews Italia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-01 15:00 CET).
+  - 📌 **Sintesi:** Un cayuco partito dal Senegal con circa 300 persone a bordo si è capovolto al largo della Mauritania. Il bilancio è ancora incerto: decine di morti e dispersi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: Kimberly Powell, vicepresidente sanitario di Nvidia, che secondo quanto riferito ha avuto una relazione con Jensen Huang, è in ferie e non è stata attiva su Slack nelle ultime settimane (Bloomberg)](https://www.techmeme.com/261201/p50#a261201p50)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Fonti: Kimberly Powell, vicepresidente sanitario di Nvidia, che secondo quanto riferito ha avuto una relazione con Jensen Huang, è in congedo e non è stata attiva su Slack nelle ultime settimane - Un dirigente di Nvidia Corp. che secondo quanto riferito ha avuto una relazione con l'amministratore delegato Jensen Huang è in congedo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [L'azienda tedesca punta sul razzo super pesante dopo un lancio storico](https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Le società europee di VC devono liberarsi dalle restrizioni affinché lo Spectrum Super Heavy di Isar raggiunga la rampa di lancio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-01 22:00 CET`_
