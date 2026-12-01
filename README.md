@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 1 Dicembre 2026
-### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; Cosa significano per l'Europa le elezioni spagnole · La svolta di Anthropic prevede un algoritmo che risolve alcuni»
+### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; Cosa significano per l'Europa le elezioni spagnole · Le esportazioni di novembre della Corea del Sud sono raddoppiate»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-01 08:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Eisenkot parla per la prima volta con Trump, auspica di lavorare presto insieme](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/01/eisenkot-parla-per-la-prima-volta-con-trump-auspica-di-lavorare-presto_f0fdac01-ceba-48ec-933e-1665b6b420cc.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo comunica il suo partito, dicusso anche di Iran e Hamas
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇪🇺 Unione Europea & Policy` [Anthropic invia un “colpo di avvertimento” in caso di crepe nella crittografia avanzata](https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Le scoperte fatte dall’intelligenza artificiale di Anthropic potrebbero prefigurare future vulnerabilità negli standard di crittografia post-quantistica, ma non hanno conseguenze nel mondo reale oggi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🤖 IA & Frontiera Tech` [Le esportazioni di novembre della Corea del Sud sono raddoppiate su base annua a 121,6 miliardi di dollari sulla domanda di chip basata sull'intelligenza artificiale, con i chip che rappresentano il 51,8%; le esportazioni hanno raggiunto 1,05 trilioni di dollari da inizio anno con previsioni di 1,17 trilioni di dollari per il 2026 (Daniel Tudor/Financial Times)](https://www.techmeme.com/261201/p3#a261201p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Daniel Tudor / Financial Times: Le esportazioni di novembre della Corea del Sud sono raddoppiate su base annua a 121,6 miliardi di dollari grazie alla domanda di chip basata sull'intelligenza artificiale, con i chip che rappresentano il 51,8%; le esportazioni hanno raggiunto 1,05 trilioni di dollari da inizio anno con previsioni di 1,17 trilioni di dollari per il 2026: la crescente domanda di chip di Samsung e SK Hynix aiuta il paese a unirsi ai ranghi di Stati Uniti, Cina e Germania
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [5 “Ci sono altri...” Domande per farti riflettere davvero](https://bigthink.com/starts-with-a-bang/5-are-there-more-questions/)** — *(Big Think)*
+  - 📌 **Sintesi:** Qui sulla Terra, gli esseri umani sviluppano facilmente un’intuizione per le cose – distanze, pesi, quantità, ecc. – che incontriamo nelle nostre esperienze quotidiane. Se vedi una collina o una montagna, puoi stimare quanto è alta e quanto è lontana in base alla tua esperienza. Se vedi un barattolo pieno di palline di gomma, puoi stimare quante ce ne sono al suo interno; se vedi una folla dentro...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-01 07:00 CET`_
