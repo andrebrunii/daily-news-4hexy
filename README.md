@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 1 Dicembre 2026
 ### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; I ministri dell’UE chiedono un patto globale per la sicurezza dell’IA · Le esportazioni di novembre della Corea del Sud sono raddoppiate»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-01 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Leonardo e Dac alleati per favorire la decarbonizzazione della filiera](https://www.ilsole24ore.com/art/leonardo-e-dac-alleati-favorire-decarbonizzazione-filiera-AJjsDbYC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Leonardo e Dac (Distretto aerospaziale della Campania) alleati nel progetto che punta a promuovere la decarbonizzazione nelle imprese della filiera campana. Alle imprese e alle loro esperienze è dedicato “Delivering...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Allerta meteo a Los Angeles, in arrivo una tempesta con rischio inondazioni](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/01/allerta-meteo-a-los-angeles-in-arrivo-una-tempesta-con-rischio-inondazioni_1efd1754-2bcb-4216-a794-56052812a9bb.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Interessati oltre 13 milioni di residenti. Dichiarato lo stato di emergenza
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Recensione Muse Charm di Meta: bravo con le attività degli agenti e i social media, ma non può effettuare chiamate, necessita di una connessione forte e aggiunge poco rispetto all'app Watch di Muse (Mark Gurman/Bloomberg)](https://www.techmeme.com/261201/p36#a261201p36)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mark Gurman / Bloomberg: recensione di Meta's Muse Charm: bravo con le attività di agente e i social media, ma non può effettuare chiamate, ha bisogno di una connessione forte e aggiunge poco rispetto all'app orologio di Muse - Il nuovo gadget da $ 299 sarà in vendita tramite l'app Muse, verrà lanciato nei negozi giovedì. — Le più grandi aziende tecnologiche stanno correndo per costruire...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💻 Tecnologia & Cyber` [RFK Jr. annuncia che la mamma MAHA subentrerà alla FDA come commissario ad interim](https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Sara Brenner ha esperienza presso la FDA ma condivide le opinioni anti-vaccini di Kennedy.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-01 18:00 CET`_
