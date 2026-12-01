@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-01 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [In El Salvador il maxi-processo contro i membri della gang Barrio 18](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/01/in-el-salvador-il-maxi-processo-contro-i-membri-della-gang-barrio-18_4e1ac5a3-e78a-40e4-a618-6db9ddc48e36.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Sul banco degli imputati 563 detenuti per i quali è stato chiesto il carcere a vita
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’impennata dell’ala destra Lisnard scavalca Mélenchon dell’estrema sinistra nel nuovo sondaggio presidenziale francese](https://www.politico.eu/article/surging-right-wing-lisnard-leapfrogs-far-lefts-melenchon-in-new-french-presidential-poll/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Potrebbe emergere una strada verso il ballottaggio per il sindaco di Cannes, ma avrà bisogno che centristi e conservatori si uniscano dietro di lui.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Kernel, che costruisce un'infrastruttura browser cloud per consentire agli agenti di intelligenza artificiale di navigare nei siti Web, mantenere gli accessi e altro ancora, ha raccolto una serie B di 60 milioni di dollari con una valutazione di 600 milioni di dollari (J.D. Capelouto/Semafor)](https://www.techmeme.com/261201/p46#a261201p46)** — *(Techmeme)*
+  - 📌 **Sintesi:** J.D. Capelouto / Semafor: Kernel, che costruisce un'infrastruttura browser cloud per consentire agli agenti AI di navigare nei siti Web, mantenere gli accessi e altro ancora, ha raccolto una serie B di 60 milioni di dollari con una valutazione di 600 milioni di dollari - La startup AI Kernel, che produce browser basati su cloud per consentire agli agenti AI di navigare nei siti Web e completare attività, si è assicurata 60 milioni di dollari...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Dimentica l'iperbole. Ecco cosa significa realmente il documento di crittografia di Anthropic.](https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Il nuovo algoritmo è assolutamente poco pratico. Ecco perché è importante comunque.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-01 21:00 CET`_
