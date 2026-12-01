@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 1 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
+_Aggiornamento registrato il `2026-12-01 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Venezuela, 29 militari detenuti sospendono lo sciopero della fame dopo 21 giorni](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/01/venezuela-29-militari-detenuti-sospendono-lo-sciopero-della-fame-dopo-21-giorni_51eeb02f-f6a5-4d3a-a847-3e760b024543.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Stop per condizioni fisico-mentali deteriorate, appello delle famiglie alla Croce Rossa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [L'ex presidente Duterte si dichiara non colpevole mentre si apre il processo per crimini contro l'umanità](https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L'ex presidente delle Filippine è accusato di tre capi d'accusa di omicidio e tentato omicidio, presumibilmente commessi durante la sua campagna antidroga.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Messaggio interno: Mark Chen di OpenAI ha detto ai ricercatori di smettere di usare la sua intelligenza artificiale in matematica che potrebbe violare la crittografia, poiché una svolta potrebbe "sciogliere Internet" (The Information)](https://www.techmeme.com/261130/p52#a261130p52)** — *(Techmeme)*
+  - 📌 **Sintesi:** L'informazione: Messaggio interno: Mark Chen di OpenAI ha detto ai ricercatori di smettere di usare la sua intelligenza artificiale in matematica che potrebbe violare la crittografia, poiché una svolta potrebbe "sciogliere Internet" - Il responsabile della ricerca di OpenAI Mark Chen ha recentemente detto ai ricercatori del produttore ChatGPT di smettere di usare l'intelligenza artificiale dell'azienda...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `⚡ Futuro & Deep Tech` [L’intelligenza artificiale ha contribuito a risolvere il problema numero 1 in matematica. E adesso?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa storia è apparsa originariamente su The Algorithm, la nostra newsletter settimanale sull'intelligenza artificiale. Per ricevere prima storie come questa nella tua casella di posta, iscriviti qui. In una conferenza tenutasi al Parlamento britannico la scorsa settimana, Timothy Gowers, un matematico dell'Università di Cambridge che ha vinto la medaglia Fields (il premio più prestigioso in matematica) in...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
 _Aggiornamento registrato il `2026-12-01 01:00 CET`_
