@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 1 Dicembre 2026
 ### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; Le norme sulle vendite allo scoperto minano i mercati dei capitali · Le esportazioni di novembre della Corea del Sud sono raddoppiate»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-01 11:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Pfizer, accordo sui 330 esuberi di Catania: isopensione per 120 dipendenti](https://www.ilsole24ore.com/art/pfizer-accordo-330-esuberi-catania-isopensione-120-dipendenti-AJBTECYC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Fino a 120 lavoratori potranno lasciare lo stabilimento Pfizer di Catania nel 2027 con l’isopensione, che consente di anticipare l’uscita dal lavoro fino a sette anni rispetto alla maturazione dei...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Save the Children, aumentano del 70% i bambini feriti e traumatizzati nello Yemen](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/01/save-the-children-aumentano-del-70-i-bambini-feriti-e-traumatizzati-nello-yemen_0e244a2d-3a25-48a5-99f9-df548f02874f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'Ong: 'Da quando, a settembre, le violenze si sono intensificate'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Assoutenti, con lo switch in 24 ore per le bollette della luce aumentano i rischi](https://www.ansa.it/sito/notizie/economia/2026/12/01/assoutenti-con-lo-switch-in-24-ore-per-le-bollette-della-luce-aumentano-i-rischi_7ffe451b-ecb1-46ee-b24c-89afb980b6cd.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Possibili scelte affrettate e telefonate aggressive
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[4] `🤖 IA & Frontiera Tech` [Reonic, con sede a Berlino, che utilizza l'intelligenza artificiale per aiutare gli installatori di impianti solari e di pompe di calore a quotare, progettare e gestire progetti, ha raccolto una serie B da oltre 40 milioni di euro guidata da Lazard Elaia (John Reynolds/Tech.eu)](https://www.techmeme.com/261201/p8#a261201p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** John Reynolds / Tech.eu: Reonic, con sede a Berlino, che utilizza l'intelligenza artificiale per aiutare gli installatori di impianti solari e di pompe di calore a quotare, progettare e gestire progetti, ha raccolto una serie B da oltre 40 milioni di euro guidata da Lazard Elaia: la piattaforma di Reonic è pensata per gli installatori in modo che i team possano dedicare meno tempo all'amministrazione e più tempo alla realizzazione dei progetti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-01 10:00 CET`_
