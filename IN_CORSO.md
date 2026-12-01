@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 1 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+_Aggiornamento registrato il `2026-12-01 07:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [«Fondazione Fiera Milano, investimenti per 283 milioni»](https://www.ilsole24ore.com/art/fondazione-fiera-milano-investimenti-283-milioni-AJ7Z6IXC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Intervista al presidente Giovanni Bozzetti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Canada, 'siamo stati vittime di un cyberattacco con l'IA'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/01/canada-siamo-stati-vittime-di-un-cyberattacco-con-lia_c9f55a46-fd4e-477b-9eb2-28fb0bec8711.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Colpito un sito federale che gestisce le licenza per l'export militare'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: OpenAI ha faticato a chiudere un round da 20 miliardi di dollari con una valutazione di 1,25 trilioni di dollari, dopo aver tagliato il suo obiettivo di 30 miliardi di dollari a 1,4 trilioni di dollari e oltre e prorogato la scadenza per gli investitori (Financial Times)](https://www.techmeme.com/261201/p1#a261201p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Fonti: OpenAI ha faticato a chiudere un round da 20 miliardi di dollari con una valutazione di 1,25 trilioni di dollari, dopo aver tagliato il suo obiettivo di 30 miliardi di dollari a 1,4 trilioni di dollari e oltre e prorogato la scadenza per gli investitori: il produttore di ChatGPT ha faticato a completare il round di finanziamento anche dopo aver ridotto il prezzo e l'obiettivo di raccolta fondi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Gli Houthi, sostenuti dall’Iran, lanciano missili da crociera verso Riad, afferma la coalizione guidata dall’Arabia Saudita, mentre i combattimenti si intensificano](https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La guerra, iniziata da Stati Uniti e Israele contro l’Iran alla fine di febbraio, ha coinvolto gli stati del Golfo in un conflitto sempre più ampio, interrompendo le forniture energetiche globali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
 _Aggiornamento registrato il `2026-12-01 06:00 CET`_
