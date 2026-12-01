@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-02 00:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Nucleo: Emmanuel Macron conferma la costruzione di nuovi reattori](https://www.politico.eu/article/nucleaire-emmanuel-macron-confirme-la-construction-de-huit-nouveaux-reacteurs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** PARIGI — Emmanuel Macron ha preso in considerazione la costruzione di reattori nucleari supplementari per alcuni mesi del suo secondo mandato, confermando lo chef dello Stato in un incontro con POLITICO. “Je vais annoncer huit nouveaux [EPR] dans quelques jours”, ha assicurato il presidente della Repubblica. “Noi abbiamo bisogno del nucleo per […]
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Gli estremisti israeliani hanno dato fuoco alle chiese della Cisgiordania mentre l'inviato americano condanna "atti disgustosi"](https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-01 14:00 CET).
+  - 📌 **Sintesi:** Due chiese sono danneggiate, una gravemente, con gli aggressori che lasciano graffiti che dicono "guerra santa".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [Google svela i Preferiti, combinando le Sorgenti preferite in Ricerca e Segui in Discover, e inizia a mostrare i clic dalle funzionalità di Ricerca AI in Search Console (Sarah Perez/TechCrunch)](https://www.techmeme.com/261201/p53#a261201p53)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sarah Perez / TechCrunch: Google svela i Preferiti, combinando le Sorgenti preferite in Ricerca e Segui in Scopri, e inizia a mostrare i clic dalle funzionalità di Ricerca AI in Search Console — All'inizio di questa estate, Google ha offerto agli editori online quello che sperava fosse un nuovo modo per combattere le perdite di traffico guidate dall'intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [Il piano statunitense per risolvere la causa principale degli scali mancati nel traffico aereo a terra necessita di supervisione](https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Il capo della FAA ha segnalato un problema tecnico senza impegnarsi in un processo migliore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-01 23:00 CET`_
