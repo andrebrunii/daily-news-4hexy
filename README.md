@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 1 Dicembre 2026
 ### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; I ministri dell’UE chiedono un patto globale per la sicurezza dell’IA · Le esportazioni di novembre della Corea del Sud sono raddoppiate»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-01 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Israele stanzia 281 mila euro per riparare la chiesa di Taybeh incendiata da coloni](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/01/israele-stanzia-281-mila-euro-per-riparare-la-chiesa-di-taybeh-incendiata_2274ed97-9d0f-4805-9baa-a61ecd80bca8.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Non ci limiteremo a condannare, responsabili saranno assicurati alla giustizia'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’ONU ritiene che Israele possa aver commesso crimini contro l’umanità in Libano](https://www.politico.eu/article/un-finds-likely-israel-war-crimes-against-humanity-lebanon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L'Ufficio delle Nazioni Unite per i diritti umani ha anche accusato Hezbollah di crimini di guerra per gli attacchi missilistici contro i civili nel nord di Israele.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🏛️ Filosofia & Idee` [Cos'era la codifica?](https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** L’intelligenza artificiale ora scrive gran parte del nostro software. Alcuni sviluppatori piangono; altri gioiscono. Ma il coding era solo una stagione di programmazione: di Samuel Arbesman Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` [Il gruppo Prada cambia nome in '1913 Group'](https://www.ansa.it/sito/notizie/economia/2026/12/01/il-gruppo-prada-cambia-nome-in-1913-group_282dcb3f-45e8-4335-a779-9910a6f39e98.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Torna alla data di apertura del primo negozio e raggruppa i vari brand
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-01 12:00 CET`_
