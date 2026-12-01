@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 1 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+_Aggiornamento registrato il `2026-12-01 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Estonia, scattata la chiusura del confine terrestre con la Russia](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/01/estonia-scattata-la-chiusura-del-confine-terrestre-con-la-russia_a872990d-7562-4ebc-b4ba-b7010d6b2020.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il ministro degli Esteri Tsahkna: 'la misura finché la minaccia non sarà cessata'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` [I ministri dell’UE chiedono un patto globale per la sicurezza dell’IA dopo il nuovo allarme antropico](https://www.politico.eu/article/eu-ministers-call-for-global-ai-safety-pact-after-new-anthropic-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** "L'Europa ha un ruolo importante da svolgere" nella sicurezza globale dell'intelligenza artificiale, afferma il ministro francese.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [Indagine: Nvidia ha preferito il business as usual alle regole statunitensi per limitare la Cina; Oltre 800 milioni di dollari di chip sono andati a Megaspeed dopo che Nvidia lo ha aggiunto a una "lista di blocco" nel 2025 (New York Times)](https://www.techmeme.com/261201/p13#a261201p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: Indagine: Nvidia ha preferito il business as usual alle regole statunitensi per limitare la Cina; Oltre 800 milioni di dollari di chip sono andati a Megaspeed dopo che Nvidia lo ha aggiunto a una "lista di blocchi" nel 2025: The Silicon Valley A.I. Secondo un’analisi del New York Times, il produttore di chip ha preferito il business as usual alle politiche statunitensi volte a limitare la Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `⚡ Futuro & Deep Tech` [La svolta esplosiva della crittografia di Anthropic va abbastanza bene, in realtà](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Anthropic ha pubblicato nuove scoperte in una forma di crittografia che ha potenziali implicazioni per gli algoritmi progettati per proteggere i dati dagli attacchi eseguiti sui computer quantistici. La notizia arriva dopo giorni di speculazioni tra i ricercatori di intelligenza artificiale e sicurezza su una svolta "bomba" nella crittografia, e sarà una sorta di sollievo per coloro che...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
 _Aggiornamento registrato il `2026-12-01 11:00 CET`_
