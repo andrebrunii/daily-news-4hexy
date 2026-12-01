@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 1 Dicembre 2026
 ### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; I ministri dell’UE chiedono un patto globale per la sicurezza dell’IA · Le esportazioni di novembre della Corea del Sud sono raddoppiate»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-01 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Pizzaballa al nuovo governo: 'Porti i violenti davanti alla legge'](https://www.ansa.it/sito/notizie/mondo/africa/2026/12/01/pizzaballa-al-nuovo-governo-porti-i-violenti-davanti-alla-legge_81b10255-6ad9-4585-908d-4d9c883210d9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Serve una visione politica che restituisca serenità ma prima la giustizia. La Cisgiordania è ormai un territorio senza legge'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [Attacchi russi uccidono almeno 5 persone a Kiev](https://www.politico.eu/article/russia-strikes-kill-at-least-5-kyiv-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Anche l'ambasciata britannica nella capitale ucraina è stata danneggiata, ha detto martedì ai giornalisti il ​​primo ministro britannico Andy Burnham.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🔭 Ricerca & Spazio` [Il nuovo farmaco brucia i grassi anche con una dieta ricca di grassi e zuccheri](https://www.sciencedaily.com/releases/2026/11/261130230713.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I ricercatori hanno sviluppato un farmaco sperimentale che mantiene i topi magri e sani nonostante una dieta per tutta la vita ricca di zuccheri e grassi. Il farmaco agisce limitando il trasporto del magnesio nei mitocondri, rilasciando efficacemente un freno nascosto sul metabolismo e consentendo alle cellule di elaborare grassi e zuccheri in modo più efficiente. La scoperta potrebbe portare a nuove cure per...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Le promesse dell’AGI somigliano moltissimo alla teologia medievale](https://bigthink.com/books/the-promises-of-agi-look-like-medieval-theology/)** — *(Big Think)*
+  - 📌 **Sintesi:** Che ci vorranno cinque o cinquant’anni, mi sembra probabile che otterremo macchine intelligenti che eguaglieranno e poi supereranno rapidamente l’intelligenza umana. Sarebbe un’ultima presunzione dell’umanità immaginare che ci sia qualcosa di unico nell’intelligenza umana. Anche noi siamo macchine: macchine biologiche. E i computer hanno molti vantaggi rispetto a noi, come...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-01 16:00 CET`_
