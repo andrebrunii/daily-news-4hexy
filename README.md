@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 1 Dicembre 2026
 ### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; I ministri dell’UE chiedono un patto globale per la sicurezza dell’IA · Le esportazioni di novembre della Corea del Sud sono raddoppiate»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-01 18:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Tondelier se range derrière Mélenchon](https://www.politico.eu/podcast/playbook-paris-podcast/tondelier-se-range-derriere-melenchon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Marine Tondelier voulait être sur la ligne de départ de la présidentielle et stima che Jean-Luc Mélenchon était le plus mauvais candidat de la gauche au second tour. Mais après douze jours de negociations avec La France insoumise, la cheffe des Ecologistes s’est ralliée à celui qui a le vent en poupe. Un testo programmatico […]
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Jensen Huang dice al Congresso degli Stati Uniti che non crede di aver fornito informazioni sensibili alla presunta spia cinese](https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il CEO di Nvidia affronterà oggi le domande dei membri di due comitati del Congresso a Capitol Hill.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Google aggiorna i ToS di Antigravity dopo che il ban dell'account Google di uno sviluppatore è diventato virale, affermando che le violazioni di Antigravity non attiveranno divieti più ampi dell'account Google (Ben Schoon/9to5Google)](https://www.techmeme.com/261201/p30#a261201p30)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ben Schoon / 9to5Google: Google aggiorna i ToS di Antigravity dopo che il ban di un account Google di uno sviluppatore è diventato virale, affermando che le violazioni di Antigravity non attiveranno divieti più ampi di account Google - A seguito di un caso virale in cui l'account di un utente è stato bannato, Google ha aggiornato i termini di servizio di Antigravity...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💻 Tecnologia & Cyber` [Stanno arrivando le responsabilità per la guerra dell’amministrazione Trump alla scienza?](https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Ars parla con la deputata Zoe Lofgren, che è candidata a presiedere il comitato scientifico della Camera.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-01 17:00 CET`_
