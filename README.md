@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 1 Dicembre 2026
 ### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; Cosa significano per l'Europa le elezioni spagnole · La svolta di Anthropic prevede un algoritmo che risolve alcuni»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,29 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-01 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Media, 'Kim in treno per la Cina, prima visita di Stato dal 1982'](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/01/media-kim-in-treno-per-la-cina-prima-visita-di-stato-dal-1982_17748e02-0634-4c25-a1e0-3f239a70298c.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-30 06:00 CET).
+  - 📌 **Sintesi:** Con lui la moglie Ri Sol-ju e diversi alti funzionari del Partito e del governo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `📈 Economia & Mercati` `🔄 AGGIORNAMENTO` [Youtube terzo dopo Mediaset e Rai, la battaglia si sposta sullo schermo connesso](https://www.ilsole24ore.com/art/youtube-terzo-mediaset-e-rai-battaglia-si-sposta-schermo-connesso-AJDHnDXC)** — *(Il Sole 24 Ore)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-30 15:00 CET).
+  - 📌 **Sintesi:** Presentato l’Annuario della Tv all’Università della Cattolica. Sono 23,7 milioni di televisori collegati a Internet. Auditel propone un’alleanza europea per misurare gli ascolti delle piattaforme globali con regole comuni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Presentazione: Apple afferma di aver identificato oltre 481 segreti commerciali rubati da OpenAI in un talent raid, definendoli "la punta dell'iceberg", e cerca di modificare la sua causa (Madlin Mekelburg/Bloomberg)](https://www.techmeme.com/261130/p53#a261130p53)** — *(Techmeme)*
+  - 📌 **Sintesi:** Madlin Mekelburg / Bloomberg: Documento: Apple afferma di aver identificato oltre 481 segreti commerciali rubati da OpenAI in un talent raid, definendoli "la punta dell'iceberg", e cerca di modificare la sua causa - Apple Inc. ha identificato almeno 481 segreti commerciali che sostiene siano stati rubati in un talent raid da OpenAI...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `⚡ Futuro & Deep Tech` [Ecco cosa devi sapere sulla potenziale minaccia dell’intelligenza artificiale alla crittografia](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** MIT Technology Review spiega: lascia che i nostri scrittori districhino il mondo complesso e disordinato della scienza e della tecnologia per aiutarti a capire cosa verrà dopo. Puoi leggere di più dalla serie qui. Si dice che un laboratorio di frontiera stia lavorando su una svolta matematica che rende la fattorizzazione di grandi numeri molto più semplice di quanto si pensasse in precedenza. Se fosse vero, questo avrebbe potuto...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-01 03:00 CET`_
