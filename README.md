@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 1 Dicembre 2026
 ### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; Cosa significano per l'Europa le elezioni spagnole · La svolta di Anthropic prevede un algoritmo che risolve alcuni»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-01 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [AfD-Wahl: Bekommt Ulrich Siegmund Stimmen aus der CDU?](https://www.politico.eu/podcast/berlin-playbook-podcast/afd-wahl-bekommt-ulrich-siegmund-stimmen-aus-der-cdu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presente da YouTube.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `📈 Economia & Mercati` [Scala, bilancio in pareggio per il 2027. Ortombina: «Più privati per assicurare il futuro»](https://www.ilsole24ore.com/art/scala-bilancio-pareggio-il-2027-ortombina-piu-privati-assicurare-futuro-AJt8ZEVC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Valore della produzione in aumento a 141, 2 milioni. In arrivo nuovi partner. Il sovrintendente: «Servono risorse per gli investimenti»
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[3] `🤖 IA & Frontiera Tech` [Presentazione: SpaceX prevede di utilizzare le celle a combustibile alimentate a gas naturale di Bloom Energy per distribuire circa 4,3 GW di capacità per alimentare una struttura di supercalcolo a Starbase, Texas (Bloomberg)](https://www.techmeme.com/261130/p59#a261130p59)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Presentazione: SpaceX prevede di utilizzare le celle a combustibile alimentate a gas naturale di Bloom Energy per distribuire circa 4,3 GW di capacità per alimentare un impianto di supercalcolo a Starbase, Texas — SpaceX prevede di utilizzare i sistemi Bloom Energy Corp. per alimentare un impianto di supercalcolo da 24 miliardi di dollari presso l'hub principale della compagnia missilistica in Texas...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[4] `💶 Macro & Finanza UE` [Affondo della Bce sulla manovra: 'Con la stretta sulle banche rischi per l'economia'](https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Alert anche sullo spalma-crediti. Interlocuzioni in corso fra il governo e l'Abi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-01 05:00 CET`_
