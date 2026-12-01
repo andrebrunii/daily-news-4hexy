@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 1 Dicembre 2026
 ### «Difesa, Mediterraneo e Ucraina: si profila un nuova intesa a destra; Cosa significano per l'Europa le elezioni spagnole · La svolta di Anthropic prevede un algoritmo che risolve alcuni»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--01_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-01 05:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Il giudice americano sospende l'esecuzione pianificata dell'aggressore di Fort Hood](https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-01 03:00 CET).
+  - 📌 **Sintesi:** Nidal Hasan avrebbe dovuto essere giustiziato il 3 dicembre per l'attacco del 2009, durante il quale sparò e uccise 13 soldati disarmati e ne ferì decine di altri.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [Legno-arredo, nei primi otto mesi export in calo del 3,4%](https://www.ilsole24ore.com/art/legno-arredo-primi-otto-mesi-export-calo-34percento-AJKiYhXC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Pesa la debolezza dei principali mercati di sbocco, Qualche segnale di miglioramento per il mobile in settembre
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🤖 IA & Frontiera Tech` [Kepler Communications, che sta costruendo una rete di relè orbitale per satelliti utilizzando la connettività ottica, ha raccolto una serie D da 430 milioni di dollari guidata da Georgian (Maria Deutscher/SiliconANGLE)](https://www.techmeme.com/261130/p56#a261130p56)** — *(Techmeme)*
+  - 📌 **Sintesi:** Maria Deutscher / SiliconANGLE: Kepler Communications, che sta costruendo una rete di relè orbitale per satelliti utilizzando la connettività ottica, ha raccolto un round di finanziamento da 430 milioni di dollari guidato da Georgian — Kepler Communications Inc. ha annunciato oggi di aver chiuso un round di finanziamento da 430 milioni di dollari guidato da Georgian.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [La vitamina B12 potrebbe essere molto più importante di quanto pensassimo per un invecchiamento sano](https://www.sciencedaily.com/releases/2026/11/261130004236.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati della Cornell University hanno scoperto ruoli precedentemente sconosciuti della vitamina B12 che potrebbero avere implicazioni significative per il metabolismo, la salute muscolare e l’invecchiamento. La loro ricerca rivela che la carenza di vitamina B12 interrompe la produzione di energia nelle cellule muscolari, mentre l’integrazione migliora questa funzione nei topi più anziani. Livelli anche marginalmente bassi di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-01 04:00 CET`_
