@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 1 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
+_Aggiornamento registrato il `2026-12-01 09:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Fonti militari yemenite, 60 morti in raid degli Houthi oltre il confine saudita](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/01/fonti-militari-yemenite-60-morti-in-raid-degli-houthi-oltre-il-confine-saudita_722a5336-51ba-4840-8dc9-dbc7353dccd1.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** I feriti sono 150
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [I generali israeliani in pensione che proteggono i palestinesi dagli attacchi dei coloni in Cisgiordania](https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Stanno cercando di prevenire gli attacchi contro i palestinesi che raccolgono le olive dopo un’ondata di violenza da parte dei coloni quest’anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Lo spread Btp-Bund sotto i 100 punti in avvio di sessione](https://www.ansa.it/sito/notizie/economia/2026/12/01/lo-spread-btp-bund-sotto-i-100-punti-in-avvio-di-sessione_79fedd3e-6243-441b-a197-3e94c303c729.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-26 19:00 CET).
+  - 📌 **Sintesi:** E' la prima volta da fine settembre. Il differenziale di rendimento scende a 99,5,
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🤖 IA & Frontiera Tech` [Oltre 40 aziende di intelligenza artificiale hanno aperto o annunciato uffici a Singapore nel 2026, di cui circa il 50% dagli Stati Uniti e circa il 20% dall’Europa; la maggior parte delle aziende statunitensi lo hanno scelto come primo ufficio asiatico (Bloomberg)](https://www.techmeme.com/261201/p4#a261201p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: oltre 40 aziende di intelligenza artificiale hanno aperto o annunciato uffici a Singapore nel 2026, di cui circa il 50% dagli Stati Uniti e circa il 20% dall’Europa; la maggior parte delle aziende statunitensi lo hanno scelto come primo ufficio asiatico: decine di aziende di intelligenza artificiale hanno aperto o ampliato uffici nella città-stato nel 2026. Quando la Formula 1 è arrivata a Singapore in ottobre, non è stata solo una spinta per il turismo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
 _Aggiornamento registrato il `2026-12-01 08:00 CET`_
