@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 1 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+_Aggiornamento registrato il `2026-12-01 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [La macchina da scrivere e il Nobel di García Márquez diventano patrimonio culturale](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/01/la-macchina-da-scrivere-e-il-nobel-di-garcia-marquez-diventano-patrimonio-culturale_22a699b9-070c-4ad4-b574-a3fd7fdfc72e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Iniziativa della Colombia, sono parte di 423 oggetti della Biblioteca nazionale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Il giudice americano sospende l'esecuzione pianificata dell'aggressore di Fort Hood](https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Nidal Hasan ha ammesso l'attacco del 2009, durante il quale uccise 13 soldati disarmati e ne ferì dozzine.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [L'FBI lancia Countershift, una campagna di 90 giorni nei suoi 55 uffici sul campo per aiutare le organizzazioni di tutte le dimensioni a difendersi dagli attacchi informatici più rapidi guidati dall'intelligenza artificiale (Marc Caputo/Axios)](https://www.techmeme.com/261130/p54#a261130p54)** — *(Techmeme)*
+  - 📌 **Sintesi:** Marc Caputo / Axios: L’FBI lancia Countershift, una campagna di 90 giorni nei suoi 55 uffici sul campo per aiutare le organizzazioni di tutte le dimensioni a difendersi dagli attacchi informatici più rapidi e guidati dall’intelligenza artificiale. L’FBI sta lanciando un programma per aiutare le aziende, i governi locali e i servizi pubblici a difendersi dal ritmo e dalla portata degli attacchi informatici in rapida intensificazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` `🔄 AGGIORNAMENTO` [Correzione dell'autore: Un cambio di identità cellulare consente al BCC residuo di sopravvivere all'inibizione del percorso Hedgehog](https://www.nature.com/articles/s41586-026-11468-6)** — *(Nature Research)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-28 02:00 CET).
+  - 📌 **Sintesi:** Natura, Pubblicato online: 30 novembre 2026; doi:10.1038/s41586-026-11468-6 Correzione dell'autore: un cambio di identità cellulare consente al BCC residuo di sopravvivere all'inibizione del percorso Hedgehog
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
 _Aggiornamento registrato il `2026-12-01 02:00 CET`_
