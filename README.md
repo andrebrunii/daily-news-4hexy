@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026
-### «L’Europa dell’Est non è pronta per le vittime di massa, avverte il capo; Dem, 'Trump chiese una donazione a Nvidia per la ballroom · Il presidente della Camera degli Affari Esteri, Brian Mast, ha»
+### «L’Europa dell’Est non è pronta per le vittime di massa, avverte il capo; Il divieto europeo di “nudificazione” mette alla prova i limiti · Il presidente della Camera degli Affari Esteri, Brian Mast, ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-02 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Mamdani punta a trasformare oltre 10 mila km di strade inspirandosi all'Europa](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/02/mamdani-punta-a-trasformare-oltre-10-mila-km-di-strade-inspirandosi-alleuropa_1fca3e02-42a9-484e-a9ef-c09529f5e10a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Un progetto quinquennale imitando i modelli di Parigi, Helsinki, Londra, Amsterdam
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il divieto europeo di “nudificazione” mette alla prova i limiti del controllo di Internet basato sull’intelligenza artificiale](https://www.politico.eu/article/europes-ban-on-nudifier-apps-tests-limits-of-policing-ai-powered-internet/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La mossa minaccia di mettere in luce le lacune a Bruxelles e con i regolatori nazionali nel modo in cui vengono applicate le norme dell’UE sull’IA.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [L’aspra rivalità che ha posto le basi per la fisica moderna](https://bigthink.com/books/the-great-atom-debate/)** — *(Big Think)*
+  - 📌 **Sintesi:** È solo relativamente di recente nella saga della scienza che siamo stati in grado di “vedere” gli atomi. I primi esperimenti che ne hanno delineato la struttura e il comportamento sono avvenuti all’inizio del XX secolo. I singoli atomi non furono fotografati direttamente fino al 1970, quando il fisico dell'Università di Chicago Albert Crewe usò un microscopio elettronico ad alta risoluzione per scattare foto sfocate...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `💶 Macro & Finanza UE` [Lubetkin su Accordo Ue-Mercosur, 'dai primi sei mesi segnali molto positivi'](https://www.ansa.it/sito/notizie/economia/2026/12/02/lubetkin-su-accordo-ue-mercosur-dai-primi-sei-mesi-segnali-molto-positivi_b082fdab-69a8-4875-a8bc-8d7b87225e4e.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Min.degli Esteri dell'Uruguay all'ANSA, 'da maggio a oggi scambi cresciuti del 24%'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-02 16:00 CET`_
