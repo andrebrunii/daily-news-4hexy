@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
+_Aggiornamento registrato il `2026-12-02 09:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Rutte, 'dalla Russia azioni sempre più pericolose contro di noi'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/02/rutte-dalla-russia-azioni-sempre-piu-pericolose-contro-di-noi_0e81253c-4f9d-44b3-beb3-98ab1a600adf.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Le nostre opzioni di risposta sono chiare: a volte visibili, a volte no'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `📈 Economia & Mercati` [Ferrovie, IronLev sperimenta la levitazione magnetica su rotaia](https://www.ilsole24ore.com/art/ferrovie-ironlev-sperimenta-levitazione-magnetica-rotaia-AJ7r1tYC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** L’azienda veneta accelera le attività con l’obiettivo di avvicinarsi alla produzione industriale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Quale “mappa cosmica” potrebbe condurre con successo gli alieni da noi?](https://bigthink.com/starts-with-a-bang/cosmic-map-lead-aliens-to-us/)** — *(Big Think)*
+  - 📌 **Sintesi:** Una delle maggiori sfide nel realizzare qualsiasi tipo di mappa cosmica è che l’Universo, e tutto ciò che contiene, è in costante stato di evoluzione. Il cielo notturno che vediamo oggi è radicalmente diverso dal cielo notturno della Terra anche qualche migliaio di anni fa. Le stelle nascono, vivono e muoiono in rapida successione e ogni singolo oggetto nell'Universo ha il suo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💶 Macro & Finanza UE` [Borsa: Asia in ordine sparso, nuovi dubbi sull'Ia, Tokyo +0,46%](https://www.ansa.it/sito/notizie/economia/2026/12/02/borsa-asia-in-ordine-sparso-nuovi-dubbi-sullia-tokyo-046_172df983-6b45-4bef-ae88-11f90a6e15ed.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Future negativi sull'Europa e su Wall Street, greggio e gas contrastati
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
 _Aggiornamento registrato il `2026-12-02 08:00 CET`_
