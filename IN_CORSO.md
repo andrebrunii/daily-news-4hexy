@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,24 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-02 23:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Eisenkot, 'prosegue dialogo per formare il nuovo governo, è il mio impegno'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/02/eisenkot-prosegue-dialogo-per-formare-il-nuovo-governo-e-il-mio-impegno_28e2d17b-78aa-4228-be01-ef77a65edead.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Invito alla 'pazienza' dopo le parole di Bennett
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Danneggiata l'ambasciata tedesca a Kiev, 25 morti negli attacchi russi in tutta l'Ucraina, dicono i funzionari](https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-02 22:00 CET).
+  - 📌 **Sintesi:** Il presidente ucraino Volodymyr Zelenskyj descrive gli attacchi dei droni come “un terrore russo assolutamente deliberato, sfacciato e vile”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` `🔄 AGGIORNAMENTO` [Salesforce riporta che i ricavi del terzo trimestre sono aumentati del 13% su base annua a 11,6 miliardi di dollari, rispetto agli 11,5 miliardi di dollari stimati, e prevede un fatturato del quarto trimestre compreso tra 12,14 e 12,29 miliardi di dollari, rispetto ai 12,3 miliardi di dollari stimati; Il CRM crolla oltre il 9% fuori orario (Brody Ford/Bloomberg)](https://www.techmeme.com/261202/p39#a261202p39)** — *(Techmeme)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-30 21:00 CET).
+  - 📌 **Sintesi:** Brody Ford/Bloomberg: Salesforce riporta che i ricavi del terzo trimestre sono aumentati del 13% su base annua a 11,6 miliardi di dollari, rispetto agli 11,5 miliardi di dollari stimati, e prevede ricavi del quarto trimestre pari a 12,14-12,29 miliardi di dollari, rispetto ai 12,3 miliardi di dollari stimati; Il CRM scende di oltre il 9% fuori orario: Salesforce Inc. ha fornito una prospettiva di vendita nel trimestre in corso che non ha rispettato le stime, alimentando i timori degli investitori che la società di software...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [Test indipendenti mostrano che la detonazione dell’esercito non ha diffuso il piombo attraverso l’Iowa](https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** L'EPA ha affermato che tutti i suoi dati non mostrano alcuna prova di deposizione di piombo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-02 22:00 CET`_
