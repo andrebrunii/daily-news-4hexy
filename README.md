@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026
 ### «Dem, 'Trump chiese una donazione a Nvidia per la ballroom; Deputato Usa, Huang ha ammesso che alcuni chip Nvidia sono stati · Il presidente della Camera degli Affari Esteri, Brian Mast, ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-02 13:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Nord, il capitale si apre ai fondi. E il Triveneto è secondo solo a Milano](https://www.ilsole24ore.com/art/nord-capitale-si-apre-fondi-e-triveneto-e-secondo-solo-milano-AJeGhqYC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Ricerca Cuoa su 13.685 imprese con oltre 20 milioni di ricavi: il cda è la regola anche tra le familiari (81%), ma nei board pesano gli over 60
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `🌍 Geopolitica & Mondo` [Rubio, non vedo problemi se Polonia intercetta missili russi sull'Ucraina](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/02/rubio-non-vedo-problemi-se-polonia-intercetta-missili-russi-sullucraina_61226d7a-ce19-45bc-8e3f-c5e925c91c8d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Ogni Paese attaccato ha diritto di difendersi'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🏛️ Filosofia & Idee` [Uomo d'oro](https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Alcuni giorni nella vita dell'"Uomo d'oro del Bihar" offrono uno sguardo satirico sulla nostra fascinazione per l'opulenza e lo status - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💶 Macro & Finanza UE` [Confedilizia, l'IA può migliorare la gestione degli immobili](https://www.ansa.it/sito/notizie/economia/2026/12/02/confedilizia-lia-puo-migliorare-la-gestione-degli-immobili_e8c9836b-84b6-432c-87bb-0b881bb2c4f0.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Per anticipare i problemi e decidere e programmare gli interventi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-02 12:00 CET`_

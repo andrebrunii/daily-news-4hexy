@@ -712,7 +712,11 @@
     "9821709718533058": "2026-12-02",
     "6c30e669a1c3be31": "2026-12-02",
     "c767680ba1f4d038": "2026-12-02",
-    "cf8e143b41420504": "2026-12-02"
+    "cf8e143b41420504": "2026-12-02",
+    "6b6bd0b38f671b44": "2026-12-02",
+    "4825084120abb290": "2026-12-02",
+    "b065f44f2ac9b7aa": "2026-12-02",
+    "5c007ac7a7e69b27": "2026-12-02"
   },
   "stories": [
     {
@@ -46557,6 +46561,154 @@
         "unisciti",
         "volge",
         "working"
+      ],
+      "update_count": 0
+    },
+    {
+      "key": "6b6bd0b38f671b44",
+      "url_norm": "https://www.ilsole24ore.com/art/nord-capitale-si-apre-fondi-e-triveneto-e-secondo-solo-milano-ajeghqyc",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02 13:00 CET",
+      "published_iso": "2026-12-02T13:00:00",
+      "title_orig": "Nord, il capitale si apre ai fondi. E il Triveneto è secondo solo a Milano",
+      "title_it": "Nord, il capitale si apre ai fondi. E il Triveneto è secondo solo a Milano",
+      "content_hash": "cee32ff25d50f409",
+      "title_tokens": [
+        "apre",
+        "capitale",
+        "fondi",
+        "milano",
+        "nord",
+        "triveneto"
+      ],
+      "all_tokens": [
+        "685",
+        "apre",
+        "board",
+        "capitale",
+        "cda",
+        "cuoa",
+        "familiari",
+        "fondi",
+        "imprese",
+        "milano",
+        "milioni",
+        "nord",
+        "pesano",
+        "regola",
+        "ricavi",
+        "ricerca",
+        "triveneto"
+      ],
+      "update_count": 0
+    },
+    {
+      "key": "4825084120abb290",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/02/rubio-non-vedo-problemi-se-polonia-intercetta-missili-russi-sullucraina_61226d7a-ce19-45bc-8e3f-c5e925c91c8d.html",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02 13:00 CET",
+      "published_iso": "2026-12-02T13:00:00",
+      "title_orig": "Rubio, non vedo problemi se Polonia intercetta missili russi sull'Ucraina",
+      "title_it": "Rubio, non vedo problemi se Polonia intercetta missili russi sull'Ucraina",
+      "content_hash": "fbf6ccf378a42ee4",
+      "title_tokens": [
+        "intercetta",
+        "missili",
+        "polonia",
+        "problemi",
+        "rubio",
+        "russi",
+        "sull",
+        "ucraina",
+        "vedo"
+      ],
+      "all_tokens": [
+        "attaccato",
+        "difendersi",
+        "diritto",
+        "intercetta",
+        "missili",
+        "paese",
+        "polonia",
+        "problemi",
+        "rubio",
+        "russi",
+        "sull",
+        "ucraina",
+        "vedo"
+      ],
+      "update_count": 0
+    },
+    {
+      "key": "b065f44f2ac9b7aa",
+      "url_norm": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02 13:00 CET",
+      "published_iso": "2026-12-02T13:00:00",
+      "title_orig": "Gold man",
+      "title_it": "Uomo d'oro",
+      "content_hash": "caee43cec830e403",
+      "title_tokens": [
+        "gold",
+        "man",
+        "oro",
+        "uomo"
+      ],
+      "all_tokens": [
+        "aeon",
+        "alcuni",
+        "bihar",
+        "days",
+        "dell",
+        "fascination",
+        "fascinazione",
+        "few",
+        "gold",
+        "guarda",
+        "life",
+        "look",
+        "man",
+        "nostra",
+        "offrono",
+        "opulence",
+        "opulenza",
+        "oro",
+        "satirical",
+        "satirico",
+        "sguardo",
+        "status",
+        "uomo",
+        "video",
+        "vita",
+        "watch"
+      ],
+      "update_count": 0
+    },
+    {
+      "key": "5c007ac7a7e69b27",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/02/confedilizia-lia-puo-migliorare-la-gestione-degli-immobili_e8c9836b-84b6-432c-87bb-0b881bb2c4f0.html",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02 13:00 CET",
+      "published_iso": "2026-12-02T13:00:00",
+      "title_orig": "Confedilizia, l'IA può migliorare la gestione degli immobili",
+      "title_it": "Confedilizia, l'IA può migliorare la gestione degli immobili",
+      "content_hash": "7f005cb2fc546471",
+      "title_tokens": [
+        "confedilizia",
+        "gestione",
+        "immobili",
+        "migliorare"
+      ],
+      "all_tokens": [
+        "anticipare",
+        "confedilizia",
+        "decidere",
+        "gestione",
+        "immobili",
+        "interventi",
+        "migliorare",
+        "problemi",
+        "programmare"
       ],
       "update_count": 0
     }
