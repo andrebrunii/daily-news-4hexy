@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
+_Aggiornamento registrato il `2026-12-02 08:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Idf lancia operazione contro coloni violenti in Cisgiordania, 12 arresti](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/02/idf-lancia-operazione-contro-coloni-violenti-in-cisgiordania-12-arresti_1e51c883-e66e-4c2c-a897-de70437c8de6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** I fermati non sono sospettati di essere coinvolti negli attacchi alle chiese avvenuti ieri
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [I repubblicani affermano che Jensen Huang era evasivo nell'udire e aveva una "cecità intenzionale" nello scandalo delle spie cinesi](https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il CEO di Nvidia è stato interrogato dai legislatori per circa 12 ore sugli eventi che hanno causato la sua breve partenza dall'azienda.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: La catena di fornitura di Nvidia si trova ad affrontare interruzioni peggiori del previsto a causa dei nuovi controlli sulle esportazioni statunitensi, poiché i controlli per chip e server diretti in Cina bloccano le spedizioni (Nikkei Asia)](https://www.techmeme.com/261202/p3#a261202p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Nikkei Asia: Fonti: La catena di fornitura di Nvidia deve affrontare interruzioni peggiori del previsto a causa dei nuovi controlli sulle esportazioni statunitensi, poiché i controlli per chip e server diretti in Cina bloccano le spedizioni - TAIPEI - Una catena di fornitura di Nvidia già sotto forte pressione finanziaria sta subendo interruzioni peggiori del previsto...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `💻 Tecnologia & Cyber` [I codici QR delle stampanti Xerox indirizzano gli utenti del Regno Unito al porno cinese](https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Xerox sta realizzando nuovi adesivi con codice QR per i dispositivi interessati nel Regno Unito.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
 _Aggiornamento registrato il `2026-12-02 07:00 CET`_
