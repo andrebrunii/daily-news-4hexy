@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026
-### «Mauritania, naufragio di un'imbarcazione: almeno 150 migranti morti, 300; Flotta cinese usa il Cile come hub logistico per la pesca illegale · Il presidente della Camera degli Affari Esteri, Brian Mast, ha»
+### «Dem, 'Trump chiese una donazione a Nvidia per la ballroom; Mauritania, naufragio di un'imbarcazione: almeno 150 migranti morti · Il presidente della Camera degli Affari Esteri, Brian Mast, ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-02 05:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Dem, 'Trump chiese una donazione a Nvidia per la ballroom'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/02/dem-trump-chiese-una-donazione-a-nvidia-per-la-ballroom_2862f993-6c77-467f-b373-5075d1f86d7d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Dopo l'elargizione di 25 milioni, via libera alla vendita di chip alla Cina'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇪🇺 Unione Europea & Policy` [La Gran Bretagna tiene d’occhio Vox sulle rivendicazioni di sovranità di Gibilterra](https://www.politico.eu/article/spain-uk-relations-vox-party-gibraltar-sovereignty-claims/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Funzionari ed esperti di politica estera hanno avvertito che il partito di estrema destra probabilmente aumenterà la retorica sul territorio britannico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Rappresentante Ro Khanna: Jensen Huang ha detto ai legislatori durante la sua testimonianza di 12 ore di martedì che JD Vance ha chiamato il consiglio di amministrazione di Nvidia per convincerli a reintegrare Huang (Avery Lotz/Axios)](https://www.techmeme.com/261201/p62#a261201p62)** — *(Techmeme)*
+  - 📌 **Sintesi:** Avery Lotz / Axios: Rep. Ro Khanna: Jensen Huang ha detto ai legislatori durante la sua testimonianza di 12 ore di martedì che JD Vance ha chiamato il consiglio di amministrazione di Nvidia per convincerli a reintegrare Huang — Il CEO di Nvidia Jensen Huang ha detto ai legislatori in una lunga intervista trascritta martedì che il vicepresidente Vance ha chiamato il consiglio di amministrazione del colosso tecnologico...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [68 modi per definire la vita](https://bigthink.com/science-tech/68-ways-to-define-life/)** — *(Big Think)*
+  - 📌 **Sintesi:** Le SpudCells, entità sintetiche simili a cellule dal nome strano realizzate in un laboratorio dell'Università del Minnesota, possono crescere, replicare i propri geni e dividersi in qualcosa di simile a copie di se stesse. Eppure nessuno pensa davvero che gli SpudCells siano vivi: non rappresentano la creazione della vita da zero. Ma perché no? Cos'altro devi fare per essere considerato un...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-02 04:00 CET`_

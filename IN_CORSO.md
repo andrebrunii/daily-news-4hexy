@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
+_Aggiornamento registrato il `2026-12-02 05:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Dem, 'Trump chiese una donazione a Nvidia per la ballroom'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/02/dem-trump-chiese-una-donazione-a-nvidia-per-la-ballroom_2862f993-6c77-467f-b373-5075d1f86d7d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Dopo l'elargizione di 25 milioni, via libera alla vendita di chip alla Cina'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇪🇺 Unione Europea & Policy` [La Gran Bretagna tiene d’occhio Vox sulle rivendicazioni di sovranità di Gibilterra](https://www.politico.eu/article/spain-uk-relations-vox-party-gibraltar-sovereignty-claims/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Funzionari ed esperti di politica estera hanno avvertito che il partito di estrema destra probabilmente aumenterà la retorica sul territorio britannico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Rappresentante Ro Khanna: Jensen Huang ha detto ai legislatori durante la sua testimonianza di 12 ore di martedì che JD Vance ha chiamato il consiglio di amministrazione di Nvidia per convincerli a reintegrare Huang (Avery Lotz/Axios)](https://www.techmeme.com/261201/p62#a261201p62)** — *(Techmeme)*
+  - 📌 **Sintesi:** Avery Lotz / Axios: Rep. Ro Khanna: Jensen Huang ha detto ai legislatori durante la sua testimonianza di 12 ore di martedì che JD Vance ha chiamato il consiglio di amministrazione di Nvidia per convincerli a reintegrare Huang — Il CEO di Nvidia Jensen Huang ha detto ai legislatori in una lunga intervista trascritta martedì che il vicepresidente Vance ha chiamato il consiglio di amministrazione del colosso tecnologico...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [68 modi per definire la vita](https://bigthink.com/science-tech/68-ways-to-define-life/)** — *(Big Think)*
+  - 📌 **Sintesi:** Le SpudCells, entità sintetiche simili a cellule dal nome strano realizzate in un laboratorio dell'Università del Minnesota, possono crescere, replicare i propri geni e dividersi in qualcosa di simile a copie di se stesse. Eppure nessuno pensa davvero che gli SpudCells siano vivi: non rappresentano la creazione della vita da zero. Ma perché no? Cos'altro devi fare per essere considerato un...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
 _Aggiornamento registrato il `2026-12-02 04:00 CET`_
