@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
+_Aggiornamento registrato il `2026-12-02 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Klingbeils letzter Kampf](https://www.politico.eu/podcast/berlin-playbook-podcast/klingbeils-letzter-kampf/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presente da YouTube.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [Ikea, parte da Milano il progetto dedicato a pmi e professionisti](https://www.ilsole24ore.com/art/ikea-parte-milano-progetto-dedicato-pmi-e-professionisti-AJOGhSYC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Italia apripista del servizio e spazio B2B: un mercato che nel nostro Paese vale 6 miliardi di euro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[3] `🤖 IA & Frontiera Tech` [I legislatori della Camera erano insoddisfatti delle risposte del CEO di Nvidia Jensen Huang dopo oltre 11 ore di interrogatori sotto giuramento; Huang non ha invocato il Quinto Emendamento (Ayah Ali-Ahmad/The Washington Sun)](https://www.techmeme.com/261201/p64#a261201p64)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ayah Ali-Ahmad / The Washington Sun: I legislatori della Camera erano insoddisfatti delle risposte del CEO di Nvidia Jensen Huang dopo oltre 11 ore di interrogatori sotto giuramento; Huang non ha invocato il quinto emendamento: il CEO di Nvidia Jensen Huang ha affermato di non ricordare i dettagli sulla società di Singapore al centro delle preoccupazioni relative al contrabbando di chip, hanno detto i legislatori.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [Warren Buffett scommise sul Giappone quando pochi altri avrebbero fatto. È diventato un trionfo da 20 miliardi di dollari](https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Berkshire ha accumulato guadagni cartacei di quasi il 130%, dividendi esclusi, dai suoi investimenti in cinque società commerciali giapponesi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
 _Aggiornamento registrato il `2026-12-02 05:00 CET`_
