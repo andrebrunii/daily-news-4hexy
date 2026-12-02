@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
+_Aggiornamento registrato il `2026-12-02 01:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [5 scelte da conservare con il nostro impegno con Emmanuel Macron sull'IA e la tecnologia](https://www.politico.eu/article/5-choses-a-retenir-de-notre-entretien-avec-emmanuel-macron-sur-lia-et-la-tech/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Le président réafferme, dans un entretien accordé à POLITICO, la nécessaire indépendance stratégique de la France en matière d’intelligence artificielle.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[2] `🌐 Scacchiere Globale` [Il vincitore del voto spagnolo promette di governare ma di non aggrapparsi al potere a tutti i costi](https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** I conservatori hanno vinto le elezioni di domenica ma non possono formare la maggioranza senza il sostegno del partito anti-immigrazione Vox.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [Warren Buffett, il miliardario saggio degli investimenti, muore all’età di 96 anni](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Affabile magnate e filantropo, Warren Buffett divenne uno degli investitori più ricchi e rispettati del mondo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Il senatore repubblicano John Kennedy afferma che Howard Lutnick "non è più disposto a comparire" davanti alla commissione bancaria del Senato la prossima settimana per discutere delle esportazioni di chip statunitensi (Joey Garrison/USA Today)](https://www.techmeme.com/261201/p56#a261201p56)** — *(Techmeme)*
+  - 📌 **Sintesi:** Joey Garrison / USA Today: Il senatore repubblicano John Kennedy afferma che Howard Lutnick "non è più disposto a comparire" davanti alla commissione bancaria del Senato la prossima settimana per discutere delle esportazioni di chip statunitensi - Qual è il collegamento di Alice Huang con Jensen Huang e Megaspeed? - Quali potenziali conseguenze ha messo in guardia il senatore Kennedy dall'assenza di Lutnick?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
 _Aggiornamento registrato il `2026-12-02 00:00 CET`_
