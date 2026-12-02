@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+_Aggiornamento registrato il `2026-12-02 12:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Tusk afferma che la società di spyware israeliana aveva “pieno accesso” ai dati di sorveglianza polacca](https://www.politico.eu/article/poland-donald-tusk-israel-spyware-firm-full-access-surveillance-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il primo ministro polacco ha affermato che un'indagine sullo spyware Pegasus conferma i suoi "peggiori sospetti" sulla sorveglianza durante il suo periodo come presidente del Consiglio UE.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `🌍 Geopolitica & Mondo` [Rubio, 'segnali pericolosi che la guerra in Ucraina si sta espandendo'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/02/rubio-segnali-pericolosi-che-la-guerra-in-ucraina-si-sta-espandendo_f61fcc70-f5e6-48a3-8736-c58540145fb1.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Vediamo lo sconfinamento di missili e droni, ma anche i sabotaggi, ne parliamo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [La Corte Suprema del Regno Unito annulla la sentenza che imponeva ad Apple di pagare a Optis, con sede in Texas, una somma forfettaria di 502 milioni di dollari per una licenza di brevetto 4G che coprirà il periodo dal 2013 al 2027 (Sam Tobin/Reuters)](https://www.techmeme.com/261202/p7#a261202p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sam Tobin / Reuters: La Corte Suprema del Regno Unito annulla una sentenza che impone ad Apple di pagare a Optis, con sede in Texas, una somma forfettaria di 502 milioni di dollari per una licenza di brevetto 4G dal 2013 al 2027 — Mercoledì Apple ha annullato l'ordine che doveva pagare al proprietario del brevetto statunitense Optis 502 milioni di dollari più interessi per una licenza di brevetto...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `⚡ Futuro & Deep Tech` [Tavole rotonde: cosa funziona, cosa sta cambiando, cosa accadrà nel 2027](https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Giovedì 10 dicembre 2026 Mentre il 2026 volge al termine, quali sono state le trame più importanti che si sono sviluppate nell'intelligenza artificiale e nella tecnologia climatica? E cosa accadrà nel 2027? Unisciti al direttore esecutivo del MIT Technology Review Niall Firth in una conversazione con il giornalista senior sul clima Casey Crownhart e la giornalista di intelligenza artificiale Grace Huckins mentre analizzano cosa è successo e guardano...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
 _Aggiornamento registrato il `2026-12-02 11:00 CET`_
