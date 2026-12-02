@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-02 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Von der Leyen vola da Meloni, prove di dialogo sul bilancio Ue](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/02/von-der-leyen-vola-da-meloni-prove-di-dialogo-sul-bilancio-ue_f99749cf-a18f-42e7-b9ae-ad24b9a8623a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Roma non cambia linea: 'Intesa solo se rispettati nostri interessi'. Il nodo dei 'rebates'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Ambasciata tedesca a Kiev danneggiata e otto morti in attacchi di droni russi, dice l'Ucraina](https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-02 21:00 CET).
+  - 📌 **Sintesi:** Altri sei sono stati uccisi in un attacco aereo russo sul terminal principale degli autobus nella seconda città più grande dell'Ucraina, Kharkiv, dicono i funzionari locali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: i negozi Apple si trovano ad affrontare la carenza di schermi di iPhone Duo e altre parti di riparazione poiché continuano ad arrivare unità rotte; è migliorata l'offerta di nuove unità per l'acquisto (Mark Gurman/Bloomberg)](https://www.techmeme.com/261202/p36#a261202p36)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mark Gurman / Bloomberg: Fonti: i negozi Apple si trovano ad affrontare la carenza di schermi di iPhone Duo e altre parti di riparazione poiché continuano ad arrivare unità rotte; l’offerta di nuove unità per l’acquisto è migliorata: i negozi al dettaglio di Apple Inc. si trovano ad affrontare la carenza di schermi sostitutivi e altre parti per il nuovo iPhone Duo…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [Il tribunale costringe Kalshi a smettere di offrire giochi d'azzardo sportivi a minorenni a New York](https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Secondo quanto riferito, i residenti di New York di età compresa tra 18 e 20 anni hanno perso circa 9 milioni di dollari su Kalshi quest'anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-02 21:00 CET`_
