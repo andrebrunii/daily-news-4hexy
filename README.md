@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026
 ### «Mauritania, naufragio di un'imbarcazione: almeno 150 migranti morti, 300; Flotta cinese usa il Cile come hub logistico per la pesca illegale · Il senatore repubblicano John Kennedy afferma che Howard Lutnick»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-02 02:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [[Documento] Trascrizione integrale dell’intervista d’Emmanuel Macron à Politico](https://www.politico.eu/article/document-transcription-integrale-de-linterview-demmanuel-macron-a-politico/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** POLITICO ha tradotto l'intervista di Emmanuel Macron par Alex Burns, direttore della redazione, in occasione del sommet DECODED organizzato a San Francisco il 1° dicembre. Le chef de l'Etat y parle IA, souveraineté européenne mais aussi politique.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[2] `🌍 Geopolitica & Mondo` [Video shock di un arresto in Colorado, una bambina cerca di difendere la madre](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/02/video-shock-di-un-arresto-in-colorado-una-bambina-cerca-di-difendere-la-madre_8f25f49b-888c-4f98-aae9-d78a63c9c0e8.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La donna tenuta a terra da un agente: 'Non riesco a respirare'. Disputa per un parcheggio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Il ministro degli Esteri canadese Anita Anand afferma che gli hacker hanno rubato oltre 125.000 file da un sistema di permessi di esportazione militare, come parte di una sospetta violazione abilitata all'intelligenza artificiale (Christopher Nardi/National Post)](https://www.techmeme.com/261201/p58#a261201p58)** — *(Techmeme)*
+  - 📌 **Sintesi:** Christopher Nardi / National Post: Il Ministro degli Esteri canadese Anita Anand afferma che gli hacker hanno rubato oltre 125.000 file da un sistema di permessi di esportazione militare, come parte di una sospetta violazione abilitata all'intelligenza artificiale - OTTAWA - Gli hacker sono riusciti a rubare almeno 125.000 file da un sistema di permessi di esportazione pieno di dati commerciali e militari sensibili...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` `🔄 AGGIORNAMENTO` [L'analisi delle cause profonde da parte della FAA degli arresti a terra a livello nazionale potrebbe trascurare un problema più grande](https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/)** — *(Ars Technica)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-02 00:00 CET).
+  - 📌 **Sintesi:** Il capo della FAA ha segnalato un problema tecnico senza impegnarsi in un processo migliore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-02 01:00 CET`_
