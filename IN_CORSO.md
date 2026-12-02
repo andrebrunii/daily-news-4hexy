@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+_Aggiornamento registrato il `2026-12-02 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Brasile, El Nino potrebbe costare fino a 23,6 miliardi in un anno all'economia](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/02/brasile-el-nino-potrebbe-costare-fino-a-236-miliardi-in-un-anno-alleconomia_0ed4a750-a0e0-44c7-a49e-e20dc5b2a6ba.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Studio Firjan: a rischio produzione, consumi e occupazione nel Paese
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[2] `🇪🇺 Unione Europea & Policy` [La vista dal basso](https://www.politico.eu/sponsored-content/view-from-below/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [OpenAI offre l'accesso Dots agli abbonati ChatGPT Plus senza costi aggiuntivi negli Stati Uniti, nel Regno Unito, nel SEE e in Svizzera; Gli utenti statunitensi ora possono utilizzare Wallet per gli acquisti (Sabrina Ortiz/The Deep View)](https://www.techmeme.com/261202/p22#a261202p22)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sabrina Ortiz / The Deep View: OpenAI offre l'accesso Dots agli abbonati ChatGPT Plus senza costi aggiuntivi negli Stati Uniti, nel Regno Unito, nel SEE e in Svizzera; Gli utenti statunitensi possono ora utilizzare Wallet per gli acquisti: gli agenti IA proattivi sono al centro della discussione nel mondo della tecnologia in questo momento e OpenAI vuole che più utenti sperimentino di cosa si tratta.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Il professore afferma che West Point lo ha licenziato per aver sfidato la censura della scienza del clima](https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** La sua causa sostiene che l'accademia ha censurato la scienza del clima e ha violato il suo diritto di parola.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
 _Aggiornamento registrato il `2026-12-02 15:00 CET`_
