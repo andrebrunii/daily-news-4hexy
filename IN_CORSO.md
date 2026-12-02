@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
+_Aggiornamento registrato il `2026-12-02 14:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Siegmunds Team per la Regierung](https://www.politico.eu/podcast/inside-afd/siegmunds-team-fur-die-regierung/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** In Sachsen-Anhalt greift die AfD nach der Macht: Ulrich Siegmund will der erste Ministerpräsident seiner Partei in Deutschland werden. Doch für die Mehrheit im Magdeburger Landtag fehlen drei Stimmen. Warum die CDU Angst vor heimlichen Abweichlern in den eigenen Reihen hat und welche Rolle das BSW bei der Wahl spielt, beleuchten Pauline von Pezold und […]
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [Riciclo chimico, Res inaugura il primo impianto industriale in Italia](https://www.ilsole24ore.com/art/riciclo-chimico-res-inaugura-primo-impianto-industriale-italia-AJaKmqYC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Riciclo chimico delle plastiche tramite pirolisi: è partito il primo impianto su scala industriale in Italia. Lo ha inaugurato il 2 dicembre Res (Recupero Etico Sostenibile), società quotata all’Euronext Growth...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Terna, da Bei e UniCredit 1,05 miliardi per interconnessione Toscana-Corsica-Sardegna](https://www.ansa.it/sito/notizie/economia/2026/12/02/terna-da-bei-e-unicredit-105-miliardi-per-interconnessione-toscana-corsica-sardegna_56a17235-6bd3-48b8-8d06-9cae0864c52e.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** La firma per il Sa.Co.I.3 a Bruxelles con Monti, Vigliotti, Corti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Il combattivo "risollevatore" di Nvidia, Tim Teter, è sotto pesante esame a Washington per quanto riguarda le vendite in Cina; ore prima che Huang ammettesse la sua relazione, Teter lo definì "pettegolezzi salaci" (Financial Times)](https://www.techmeme.com/261202/p12#a261202p12)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Tim Teter, il combattivo "risollevatore" di Nvidia, è sotto pesante esame a Washington per quanto riguarda le vendite in Cina; ore prima che Huang ammettesse la sua relazione, Teter lo definì "pettegolezzi salaci": il consulente legale generale del gruppo Chip deve affrontare domande sugli affari di Jensen Huang e sul sospetto contrabbando di chip da parte dei clienti Nvidia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
 _Aggiornamento registrato il `2026-12-02 13:00 CET`_
