@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026
-### «Dem, 'Trump chiese una donazione a Nvidia per la ballroom; Deputato Usa, Huang ha ammesso che alcuni chip Nvidia sono stati · Il presidente della Camera degli Affari Esteri, Brian Mast, ha»
+### «L’Europa dell’Est non è pronta per le vittime di massa, avverte il capo; Dem, 'Trump chiese una donazione a Nvidia per la ballroom · Il presidente della Camera degli Affari Esteri, Brian Mast, ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-02 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [La Guardia Civil chiede di indagare su Sanchez](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/02/la-guardia-civil-chiede-di-indagare-su-sanchez_11ca7b37-f982-4996-94d3-860692abf5e2.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Per legami con l'ex funzionaria Psoe che tentò di interferire in inchieste sui socialisti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’Europa dell’Est non è pronta per le vittime di massa, avverte il capo della sanità estone](https://www.politico.eu/article/europe-mass-casualty-preparedness-birgit-lao/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il segretario di Stato americano Marco Rubio ha avvertito mercoledì che la minaccia di ricadute dalla guerra Russia-Ucraina è cresciuta in modo “allarmante”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Il prezzo del gas cambia passo e allunga a 85 euro al megawattora](https://www.ansa.it/sito/notizie/economia/2026/12/02/il-prezzo-del-gas-cambia-passo-e-allunga-a-85-euro-al-megawattora_73a0254a-1815-4178-afe2-bcf2d199c540.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-30 09:00 CET).
+  - 📌 **Sintesi:** Ad Amsterdam i contratti Ttf salgono dell'1,5 per cento
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[4] `🤖 IA & Frontiera Tech` [Ora, che aiuta i siti Web a ottimizzare la propria infrastruttura per gli agenti IA, esce dall'ombra con 75 milioni di dollari tra seed e serie A con una valutazione post-money di 435 milioni di dollari (Jagmeet Singh/TechCrunch)](https://www.techmeme.com/261202/p18#a261202p18)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jagmeet Singh / TechCrunch: Ora, che aiuta i siti web a ottimizzare la propria infrastruttura per gli agenti IA, esce dall'ombra con 75 milioni di dollari tra seed e serie A con una valutazione post-money di 435 milioni di dollari. Mentre la Silicon Valley corre per costruire agenti IA più capaci, Internet stessa deve adattarsi per consentire loro di completare le attività per conto degli utenti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-02 14:00 CET`_
