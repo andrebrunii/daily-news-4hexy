@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026
-### «Dem, 'Trump chiese una donazione a Nvidia per la ballroom; Mauritania, naufragio di un'imbarcazione: almeno 150 migranti morti · Il presidente della Camera degli Affari Esteri, Brian Mast, ha»
+### «Dem, 'Trump chiese una donazione a Nvidia per la ballroom; Deputato Usa, Huang ha ammesso che alcuni chip Nvidia sono stati · Il presidente della Camera degli Affari Esteri, Brian Mast, ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-02 10:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Andy Burnham annacquerà i suoi piani?](https://www.politico.eu/podcast/politics-at-sam-and-annes/will-andy-burnham-water-down-his-plans/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presentato da TikTok
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Deputato Usa, Huang ha ammesso che alcuni chip Nvidia sono stati dirottati su Cina](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/02/deputato-usa-huang-ha-ammesso-che-alcuni-chip-nvidia-sono-stati_e8ac8bf8-8ec8-4159-b0aa-649f1abc7c63.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Meeks: 'In precedenza negava tale dirottamento'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `💶 Macro & Finanza UE` [Recidiva Zero: studio, formazione e lavoro in carcere e fuori dal carcere](https://www.ansa.it/sito/notizie/economia/2026/12/02/recidiva-zero-studio-formazione-e-lavoro-in-carcere-e-fuori-dal-carcere_fd306e44-37c2-4894-b6ee-0b85bd6ae88a.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Lo streaming
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🤖 IA & Frontiera Tech` `🔄 AGGIORNAMENTO` [Stripe: gli ordini degli agenti AI tramite Link hanno totalizzato solo ~$20 milioni dal Black Friday al Cyber ​​Monday; Shopify afferma che gli ordini che coinvolgono la scoperta di prodotti assistita dall'intelligenza artificiale sono aumentati del 560% su base annua (New York Times)](https://www.techmeme.com/261202/p5#a261202p5)** — *(Techmeme)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-29 15:00 CET).
+  - 📌 **Sintesi:** New York Times: Stripe: gli ordini degli agenti AI tramite Link hanno totalizzato solo ~$20 milioni dal Black Friday al Cyber ​​Monday; Shopify afferma che gli ordini che coinvolgono la scoperta di prodotti assistita dall'intelligenza artificiale sono aumentati del 560% su base annua - A.I. Secondo nuovi dati, gli agenti hanno acquistato circa 20 milioni di dollari di articoli per i loro proprietari umani durante la settimana di shopping più impegnativa dell’anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-02 09:00 CET`_
