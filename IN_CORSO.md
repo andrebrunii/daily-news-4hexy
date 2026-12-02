@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+_Aggiornamento registrato il `2026-12-02 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Baricco in Messico lancia 'Waterloo' su Substack](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/02/baricco-in-messico-lancia-waterloo-su-substack_f4321f4b-1204-4c34-b08b-ca7ada91ed03.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Progetto saggistico in italiano e spagnolo, 'un laboratorio aperto ai lettori'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[2] `📈 Economia & Mercati` [Pappalardo (Ingv): «Per le indagini nei Campi Flegrei servono risorse ingenti»](https://www.ilsole24ore.com/art/pappalardo-ingv-per-indagini-campi-flegrei-servono-risorse-ingenti-AJfa3lTC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** «L’Ingv può programmare per i prossimi anni indagini geofisiche avanzate per meglio conoscere nel dettaglio la struttura profonda della caldera e monitorare il fenomeno del Bradisismo nei Campi Flegrei, ma...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `⚡ Futuro & Deep Tech` [Costruire la prossima rete cognitiva](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Per decenni, il calcolo binario classico ha costituito la base della moderna tecnologia digitale. Questo sistema deterministico e basato su regole è estremamente preciso e prevedibile, perfetto per la logica matematica, i fogli di calcolo e la gestione dei database. Ma i carichi di lavoro di oggi sono molto più ambigui e di natura probabilistica. IA agentica, robotica avanzata e...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [Warren Buffett è stato il miglior investitore della storia. Ci ha insegnato tutte le meraviglie del mercato azionario](https://www.cnbc.com/2026/12/01/warren-buffett-dies-jim-cramer-tribute.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Warren Buffett ha insegnato a generazioni come seguire "i propri sogni verso una grande ricchezza attraverso il mercato azionario", ha scritto martedì Jim Cramer della CNBC.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
 _Aggiornamento registrato il `2026-12-02 02:00 CET`_
