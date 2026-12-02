@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-03 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Corte d'appello Usa dà il via libera alla fucilazione domani del killer di Fort Hood](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/02/corte-dappello-usa-da-il-via-libera-alla-fucilazione-domani-del-killer_ccc3d5a0-7100-4063-b337-ada737845db6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il timore di un’escalation da parte della NATO divide gli alleati nella risposta alla Russia](https://www.politico.eu/article/nato-allies-escalation-fear-russia-response-ukraine-conflict-mark-rutte/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I ministri degli Esteri dell’Alleanza non sono riusciti a concordare alcuna misura per scoraggiare la Russia durante il loro incontro di mercoledì.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: Databricks è in trattative per raccogliere tra $ 2 e $ 3 miliardi in un round guidato da TPG con una valutazione pre-money di $ 232 miliardi, in aumento rispetto alla sua valutazione di $ 190 miliardi in agosto (Bloomberg)](https://www.techmeme.com/261202/p40#a261202p40)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Fonti: Databricks è in trattative per raccogliere tra $ 2 e $ 3 miliardi in un round guidato da TPG con una valutazione pre-money di $ 232 miliardi, in aumento rispetto alla sua valutazione di $ 190 miliardi in agosto - Databricks Inc. è in trattative per un nuovo round di finanziamento con una valutazione di $ 232 miliardi, escluso il denaro raccolto...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Le nostre 24 performance preferite di Michael Caine](https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** L'amato attore e due volte vincitore dell'Oscar è morto all'età di 93 anni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-02 23:00 CET`_
