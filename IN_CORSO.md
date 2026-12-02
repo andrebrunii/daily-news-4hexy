@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
+_Aggiornamento registrato il `2026-12-02 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Per la prima volta la regina Camilla su una moneta, Zecca Gb le rende omaggio](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/02/per-la-prima-volta-la-regina-camilla-su-una-moneta-zecca-gb-le-rende-omaggio_0fece088-b063-45df-b714-77457c6d69a8.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Sarà emessa per i suoi 80 anni nel 2027 assieme a quelle che celebrano Newton e Wimbledon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [La NATO “allungata” fatica a colmare le lacune della difesa aerea orientale](https://www.politico.eu/article/nato-struggles-plug-eastern-air-defense-gaps/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Molti alleati della NATO hanno resistito alle richieste di trasferire attrezzature da campo di battaglia agli stati in prima linea e sono in ritardo nei loro impegni di difesa aerea.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🔭 Ricerca & Spazio` [Il popolare dolcificante artificiale contiene una sostanza chimica che può rompere il DNA umano](https://www.sciencedaily.com/releases/2026/12/261202040211.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Una sostanza chimica presente nel popolare dolcificante artificiale sucralosio e prodotta durante la sua digestione può danneggiare il DNA nelle cellule umane, rivelano esperimenti di laboratorio. I ricercatori hanno anche scoperto effetti preoccupanti sulla salute dell’intestino e sull’attività genetica, sollevando nuove domande sulla sicurezza del dolcificante.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `💶 Macro & Finanza UE` [A ottobre +14mila occupati sul mese, ma per donne -42mila](https://www.ansa.it/sito/notizie/economia/2026/12/02/a-ottobre-14mila-occupati-sul-mese-ma-per-donne-42mila_110e072a-3ebb-4c84-a751-8db2518a2c86.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Istat, il tasso di occupazione stabile al 63%, disoccupazione sale al 6,5%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
 _Aggiornamento registrato il `2026-12-02 10:00 CET`_
