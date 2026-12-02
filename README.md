@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026
 ### «L’Europa dell’Est non è pronta per le vittime di massa, avverte il capo; Il divieto europeo di “nudificazione” mette alla prova i limiti · Il presidente della Camera degli Affari Esteri, Brian Mast, ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--02_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-02 18:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Dall’innovazione all’impatto: la sfida dell’accesso all’HIV in Europa](https://www.politico.eu/sponsored-content/from-innovation-to-impact-europes-hiv-access-challenge/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L’Europa ha la scienza e gli strumenti per cambiare la traiettoria dell’HIV. Il raggiungimento degli obiettivi fissati per il 2030 dipenderà dalla capacità dei sistemi sanitari di tradurre l’innovazione in un’assistenza tempestiva e centrata sulla persona.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[2] `🌐 Scacchiere Globale` [Rubio avverte che la guerra in Ucraina rischia di estendersi ad altri paesi](https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il Segretario di Stato americano è intervenuto al vertice della NATO a Bruxelles, mentre tra gli alleati cresce la preoccupazione che azioni ostili possano diffondersi sul territorio della NATO.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🏦 Mercati Globali` [Ricordando Warren Buffett: Kevin Warsh, Jamie Dimon e altri leader piangono la leggenda degli investimenti: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Segui gli aggiornamenti in tempo reale sulla morte di Warren Buffett all'età di 96 anni, gli omaggi al leggendario investitore e ciò che verrà dopo per Berkshire Hathaway e Wall Street.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Meta espande i requisiti di etichettatura dell'IA per includere immagini fotorealistiche generate dall'intelligenza artificiale e vieta i "contenuti realistici dell'IA senza etichetta" dalle raccomandazioni (Jess Weatherbed/The Verge)](https://www.techmeme.com/261202/p27#a261202p27)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jess Weatherbed / The Verge: Meta espande i requisiti di etichettatura dell'IA per includere immagini fotorealistiche generate dall'intelligenza artificiale e vieta i "contenuti realistici dell'IA senza etichetta" dai consigli - Ma Meta può rilevare la falsità dell'IA senza etichetta abbastanza bene da rimuoverla effettivamente dal tuo feed? ﻿
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-02 17:00 CET`_
