@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 2 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,24 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+_Aggiornamento registrato il `2026-12-02 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Nvidia, 'continueremo a collaborare con il nuovo Congresso'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/02/nvidia-continueremo-a-collaborare-con-il-nuovo-congresso_389ab01d-599f-4bf9-9752-dab365dfe867.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Terminata dopo 11 ore l'audizione fiume al Ceo Jensen Huang
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Le Nazioni Unite affermano che Israele e Hezbollah potrebbero aver commesso crimini di guerra nel conflitto in Libano](https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-01 13:00 CET).
+  - 📌 **Sintesi:** Israele respinge il rapporto in quanto parziale, affermando che il messaggio dell’ufficio per i diritti umani delle Nazioni Unite è che “il terrorismo paga”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [Il presidente della Camera degli Affari Esteri, Brian Mast, ha accusato Jensen Huang di "cecità intenzionale" sulla sicurezza nazionale degli Stati Uniti e sui chip Nvidia durante la sua testimonianza di martedì (Dan Mangan/CNBC)](https://www.techmeme.com/261201/p61#a261201p61)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dan Mangan / CNBC: Il presidente della Camera degli Affari Esteri, Brian Mast, ha accusato Jensen Huang di "cecità intenzionale" sulla sicurezza nazionale degli Stati Uniti e sui chip Nvidia durante la sua testimonianza di martedì - Il CEO di Nvidia Jensen Huang ha mostrato "cecità intenzionale" sulla sicurezza nazionale degli Stati Uniti e sui semiconduttori avanzati della sua azienda durante...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `🧬 Scienza & Scoperte` `🔄 AGGIORNAMENTO` [I ricercatori hanno bisogno di maggiore trasparenza sugli impegni filantropici](https://www.nature.com/articles/d41586-026-03911-5)** — *(Nature Research)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-25 08:00 CET).
+  - 📌 **Sintesi:** Natura, Pubblicato online: 01 dicembre 2026; doi:10.1038/d41586-026-03911-5 I ricercatori hanno bisogno di maggiore trasparenza sugli impegni filantropici
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
 _Aggiornamento registrato il `2026-12-02 03:00 CET`_
