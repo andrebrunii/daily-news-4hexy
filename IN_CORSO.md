@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+_Aggiornamento registrato il `2026-12-03 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Messico, presentata l'allerta sui cellulari per uragani e tsunami](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/03/messico-presentata-lallerta-sui-cellulari-per-uragani-e-tsunami_08dd48f5-6f5f-4865-af7e-207fcd5273c1.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Esteso il modello per i sismi, prova sonora nazionale il 19 marzo 2027
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Gli Stati Uniti stanno valutando una nuova strategia per l’Artico che spingerebbe gli alleati ad aumentare le spese per la sicurezza](https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Secondo una bozza del piano ottenuta dalla BBC, ciò farebbe pressione sul Canada, sul Regno Unito e su altri paesi affinché aumentino la spesa nella regione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` `🔄 AGGIORNAMENTO` [Il rappresentante Brian Mast sostiene che Jeff Kessler di Commerce abbia aiutato Nvidia a eludere i controlli sulle esportazioni e afferma che Jensen Huang ha molti legami problematici con i laboratori di ricerca cinesi (Axios)](https://www.techmeme.com/261202/p48#a261202p48)** — *(Techmeme)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-30 18:00 CET).
+  - 📌 **Sintesi:** Axios: Il rappresentante Brian Mast sostiene che Jeff Kessler di Commerce abbia aiutato Nvidia a eludere i controlli sulle esportazioni e afferma che Jensen Huang ha molti legami problematici con i laboratori di ricerca cinesi - Lo scandalo Nvidia è molto più grande e profondo della vicenda del CEO Jensen Huang - e raggiunge l'amministrazione Trump...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🏦 Mercati Globali` [L'avvocato di Nvidia Teter ha testimoniato che una sospetta spia cinese ha chiesto al CEO Jensen Huang un lavoro: Meeks](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Huang, l’amministratore delegato della società in prima linea nella corsa globale all’intelligenza artificiale, dovrebbe testimoniare pubblicamente davanti alla commissione bancaria del Senato giovedì.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
 _Aggiornamento registrato il `2026-12-03 03:00 CET`_
