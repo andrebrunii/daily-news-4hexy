@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+_Aggiornamento registrato il `2026-12-03 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Cuba, Díaz-Canel ammette che 'i prezzi resteranno alti' per mancanza di offerta](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/03/cuba-diaz-canel-ammette-che-i-prezzi-resteranno-alti-per-mancanza_eff15b1b-8adf-4f1f-b830-a7cdfd254d47.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente riconosce il fallimento iniziale dei mercati di quartiere
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `📈 Economia & Mercati` [Gas, fondazione Ecco: l’inverno 2026/27 si prospetta il più caro di sempre](https://www.ilsole24ore.com/art/gas-fondazione-ecco-l-inverno-202627-si-prospetta-piu-caro-sempre-AJ9bCtZC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Nonostante Arera (l’Autorità di regolazione per energia reti e ambiente) abbia aumentato del 1,2% la componente del prezzo del gas a copertura dei costi di rifornimento applicata ai clienti nel...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: le aziende cinesi di intelligenza artificiale si affrettano a distillare Gemini 4 Carbon e Neon di Google dopo le repressioni di Anthropic e OpenAI; Google vieta gli account sospetti (L'informazione)](https://www.techmeme.com/261202/p47#a261202p47)** — *(Techmeme)*
+  - 📌 **Sintesi:** L'informazione: Fonti: le aziende cinesi di intelligenza artificiale si affrettano a distillare Gemini 4 Carbon e Neon di Google dopo le misure repressive di Anthropic e OpenAI; Google sta vietando gli account sospetti: gli sviluppatori cinesi di intelligenza artificiale si stanno affrettando a estrarre funzionalità dagli ultimi modelli Gemini di Google attraverso la distillazione dopo Anthropic...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💻 Tecnologia & Cyber` `🔄 AGGIORNAMENTO` [Ecco cosa sappiamo del recente test cinese di un'arma spaziale](https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/)** — *(Ars Technica)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-03 02:00 CET).
+  - 📌 **Sintesi:** Il test si è svolto a diverse centinaia di miglia sopra la Terra alla fine di ottobre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
 _Aggiornamento registrato il `2026-12-03 02:00 CET`_
