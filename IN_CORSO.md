@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
+_Aggiornamento registrato il `2026-12-03 14:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Le Pen afferma che lei e Meloni “condividono la stessa visione” per l’Europa in vista di un raro incontro](https://www.politico.eu/article/we-share-the-same-vision-le-pen-makes-eyes-at-meloni/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il candidato presidenziale francese di estrema destra si recherà a Roma questo fine settimana per partecipare al festival Atreju del leader italiano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Le aziende tecnologiche lanciano un appello urgente per una sicurezza avanzata contro le minacce dell’intelligenza artificiale](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-03 12:00 CET).
+  - 📌 **Sintesi:** Aziende come OpenAI e Anthropic chiedono aggiornamenti alla crittografia a seguito di un avvertimento da parte della NSA.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🏦 Mercati Globali` [Bitcoin crolla del 13% mentre crescono le preoccupazioni sulla sicurezza quantistica](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le criptovalute si basano sulla crittografia. L’industria è preoccupata per i progressi nell’intelligenza artificiale o nell’informatica quantistica che potrebbero comprometterlo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `🤖 IA & Frontiera Tech` [Roger Healthcare, la cui app per infermieri utilizza l'intelligenza artificiale per registrare le visite a domicilio, prendere appunti e segnalare problemi che un medico potrebbe non notare, ha raccolto una serie A da 30 milioni di dollari guidata da M13 (Morgan Chittum/Fortune)](https://www.techmeme.com/261203/p26#a261203p26)** — *(Techmeme)*
+  - 📌 **Sintesi:** Morgan Chittum / Fortune: Roger Healthcare, la cui app per infermieri utilizza l'intelligenza artificiale per registrare le visite a domicilio, prendere appunti e segnalare problemi che un medico potrebbe non notare, ha raccolto una serie A da 30 milioni di dollari guidata da M13 - Morgan Chittum qui. Con i soldi di rischio che si riversano nelle startup AI della Bay Area, quasi tutti i fondatori nella fase iniziale hanno una storia di origine "questa è personale".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
 _Aggiornamento registrato il `2026-12-03 13:00 CET`_
