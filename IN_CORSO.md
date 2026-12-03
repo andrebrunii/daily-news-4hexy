@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
+_Aggiornamento registrato il `2026-12-03 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Terzo giorno di sciopero trasporti in Bolivia, nessun accordo tra governo e sindacati](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/03/terzo-giorno-di-sciopero-trasporti-in-bolivia-nessun-accordo-tra-governo-e-sindacati_fb6ac003-6cde-40df-bd98-0ea1cc0b1cb8.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'esercito dispiegato a tutela dei servizi essenziali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🇪🇺 Unione Europea & Policy` [I socialisti vengono messi alle strette mentre i conservatori dell’UE si rifiutano di evitare l’estrema destra](https://www.politico.eu/article/eu-socialists-cornered-deadlock-far-right-manfred-weber-iratxe-garcia-valerie-hayer/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Nonostante la situazione di stallo, i Socialisti e Democratici continueranno i negoziati anche se il gruppo "sta considerando uno scenario senza accordo", ha detto un funzionario.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Narrative, che crea agenti di intelligenza artificiale per aiutare le banche a gestire le revisioni di conformità, esce di nascosto con 30 milioni di dollari di finanziamenti, tra cui una serie A da 25 milioni di dollari guidata da Threshold (Ryan Lawler/Axios)](https://www.techmeme.com/261202/p42#a261202p42)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ryan Lawler / Axios: Narrative, che crea agenti AI per aiutare le banche a gestire le revisioni di conformità, esce allo scoperto con 30 milioni di dollari di finanziamenti, inclusa una serie A da 25 milioni di dollari guidata da Threshold — Narrative, che crea agenti AI per aiutare a gestire le revisioni di conformità, sta uscendo allo scoperto con 30 milioni di dollari di finanziamento totale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🔭 Ricerca & Spazio` [Gli scienziati coltivano patate nel suolo lunare simulato con risultati notevoli](https://www.sciencedaily.com/releases/2026/12/261201005903.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I futuri astronauti potrebbero coltivare le proprie patate sulla Luna utilizzando poco più che suolo lunare e rifiuti organici riciclati. I ricercatori finanziati dalla NASA hanno scoperto che l’aggiunta del 30% di vermicompost al suolo lunare simulato ha permesso alle patate di crescere con lo stesso successo di quelle coltivate sul suolo terrestre. Le patate hanno mantenuto le loro qualità nutrizionali e non hanno mostrato...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
 _Aggiornamento registrato il `2026-12-03 00:00 CET`_
