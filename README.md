@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026
 ### «Far sì che l’ETS dell’UE funzioni per un’energia a prezzi accessibili; Le Pen afferma che lei e Meloni “condividono la stessa visione” · Le scoperte di Anthropic e gli avvertimenti della NSA suscitano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-03 18:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Usa propongono definizione dei cibi ultraprocessati, l'Ue prepara le sue regole](https://it.euronews.com/2026/12/03/usa-propongono-definizione-dei-cibi-ultraprocessati-lue-prepara-le-sue-regole)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Finora sono stati gli scienziati, non i politici, a guidare gli sforzi per definire i cibi ultraprocessati. Gli Stati Uniti stanno per cambiare questo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `📈 Economia & Mercati` [Fiducia e coraggio restano i pilastri dei marchi più forti](https://www.ilsole24ore.com/art/fiducia-e-coraggio-restano-pilastri-marchi-piu-forti-AJjRjVWC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Quando tutti potranno personalizzare, prevedere e ottimizzare, queste capacità diventeranno la normalità, non più un vantaggio competitivo». Giovanni Ghelardi, ceo di Serviceplan Group Italia, legge così uno dei risultati del...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏦 Mercati Globali` [La testimonianza di Jensen Huang si concentra sugli affari, sulla deviazione dei chip in Cina: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Segui la testimonianza del CEO di Nvidia Jensen Huang oggi davanti al Senato sui controlli sulle esportazioni di chip AI, le domande sulla Cina e la reazione delle azioni Nvidia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: Howard Lutnick e i suoi vice hanno impedito dozzine di indagini sul contrabbando di chip Nvidia, portando gli investigatori del commercio frustrati a inviare casi all'FBI (Josh Boswell/CBS News)](https://www.techmeme.com/261203/p43#a261203p43)** — *(Techmeme)*
+  - 📌 **Sintesi:** Josh Boswell / CBS News: Fonti: Howard Lutnick e i suoi vice hanno impedito dozzine di indagini sul contrabbando di chip Nvidia, portando gli investigatori del commercio frustrati a inviare casi all'FBI - Gli investigatori del Dipartimento del Commercio che esaminavano le esportazioni sospette di chip Nvidia l'anno scorso sono diventati così frustrati dalle interferenze...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-03 17:00 CET`_
