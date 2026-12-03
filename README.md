@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026
 ### «Far sì che l’ETS dell’UE funzioni per un’energia a prezzi accessibili; Le Pen afferma che lei e Meloni “condividono la stessa visione” · Le scoperte di Anthropic e gli avvertimenti della NSA suscitano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-03 15:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Comau apre un nuovo polo di ingegneria e produzione in Thailandia](https://www.ilsole24ore.com/art/comau-apre-nuovo-polo-ingegneria-e-produzione-thailandia-AJ4z5yZC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il Gruppo controllato dal fondo americano One Equity Partners investe nell’area del Sud Est asiatico, al servizio di una domanda crescente di automazione, dall’automotive alla logistica
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌍 Geopolitica & Mondo` [Tajani a Saddam Haftar, 'Libia strategica per sicurezza e migranti'](https://www.ansa.it/sito/notizie/mondo/africa/2026/12/03/tajani-a-saddam-haftar-libia-strategica-per-sicurezza-e-migranti_6eddbf24-2dd3-4d36-9bf9-d264e5f7e654.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Sostegno del ministro a iniziative di dialogo per favorire quadro istituzionale unitario
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` [Cimmino (Confindustria), 'cresce l'export nel Mercosur, puntare su partnership solide'](https://www.ansa.it/sito/notizie/economia/2026/12/03/cimmino-confindustria-cresce-lexport-nel-mercosur-puntare-su-partnership-solide_07c4f21a-1a85-4ec6-b14e-fc8aa5d1bb5f.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Prima missione europea nell'area dal trattato, dopo la missione imprenditoriale italiana
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🤖 IA & Frontiera Tech` [La startup di hardware AI Majestic Labs afferma di essersi assicurata oltre 600 milioni di dollari in ordini per i suoi server AI Prometheus, la cui spedizione è prevista per la seconda metà del 2027, mentre cerca di sfidare Nvidia (Dina Bass/Bloomberg)](https://www.techmeme.com/261203/p28#a261203p28)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dina Bass / Bloomberg: La startup di hardware AI Majestic Labs afferma di essersi assicurata oltre 600 milioni di dollari in ordini per i suoi server AI Prometheus, la cui spedizione è prevista per la seconda metà del 2027, mentre cerca di sfidare Nvidia - Majestic Labs, uno sviluppatore di computer server ricchi di memoria che cerca di sfidare Nvidia Corp. nella gestione delle attività di intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-03 14:00 CET`_
