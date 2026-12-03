@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026
 ### «Far sì che l’ETS dell’UE funzioni per un’energia a prezzi accessibili; Le Pen afferma che lei e Meloni “condividono la stessa visione” · Le scoperte di Anthropic e gli avvertimenti della NSA suscitano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-03 19:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Meno di 11mila ricollocamenti di migranti nel 2027: l'Ue riduce il sostegno a Italia, Spagna, Grecia e Cipro](https://it.euronews.com/2026/12/03/ue-riduce-gli-impegni-sui-ricollocamenti-nel-2027-meno-sostegno-a-italia-spagna-grecia-e-c)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Italia, Spagna, Grecia e Cipro riceveranno meno sostegno rispetto a quanto proposto inizialmente dalla Commissione europea, mentre cinque Stati membri hanno ottenuto deroghe alle loro quote
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Brasile, in un solo anno il numero dei miliardari cresce da 47 a 61](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/03/brasile-in-un-solo-anno-il-numero-dei-miliardari-cresce-da-47-a-61_0d6fede7-0c9a-434d-a34a-21c08cb41352.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ubs, la ricchezza dei 'paperoni' sale a 195,9 miliardi di dollari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Isfort-Conftrasporto, Ncc risorsa per la mobilità ma regole da aggiornare](https://www.ansa.it/sito/notizie/economia/2026/12/03/isfort-conftrasporto-ncc-risorsa-per-la-mobilita-ma-regole-da-aggiornare_f3b16d33-2377-4460-a4ed-cc1434113d95.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Russo, 'turismo esploso nelle grandi città, le auto bianche non bastano'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🤖 IA & Frontiera Tech` [Il CTO di Meta, Andrew Bosworth, afferma che Meta immagina una "costellazione" di dispositivi come parte di una revisione incentrata su Muse ed è aperto allo sviluppo di un dispositivo simile a un telefono (Mark Gurman/Bloomberg)](https://www.techmeme.com/261203/p50#a261203p50)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mark Gurman / Bloomberg: Andrew Bosworth, CTO di Meta, afferma che Meta immagina una "costellazione" di dispositivi come parte di una revisione incentrata su Muse ed è aperta allo sviluppo di un dispositivo simile a un telefono — Meta Platforms Inc. è aperta allo sviluppo di un dispositivo simile a uno smartphone e sta rilanciando progetti hardware precedentemente accantonati...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-03 18:00 CET`_
