@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026
 ### «Far sì che l’ETS dell’UE funzioni per un’energia a prezzi accessibili; Le Pen afferma che lei e Meloni “condividono la stessa visione” · Le scoperte di Anthropic e gli avvertimenti della NSA suscitano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-03 17:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` `🔄 AGGIORNAMENTO` [Presidente: commentare le autorità se preparenti affrontano la disinformazione e gli attacchi informatici](https://www.politico.eu/article/presidentielle-le-gouvernement-se-prepare-a-faire-face-a-la-desinformation-et-aux-ingerences-dans-la-campagne/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-03 05:00 CET).
+  - 📌 **Sintesi:** Esperti e responsabili politici si impegnano a contrastare il rischio di interferenze durante la campagna.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [Psa Italy, crescono i container nei terminal del gruppo](https://www.ilsole24ore.com/art/psa-italy-crescono-container-terminal-gruppo-AJBDgzaC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Psa Italy, la società italiana del terminalista internazionale Port of Singapore Authority, si prepara a chiudere il 2026 con una movimentazione complessiva prevista, sulle banchine che gestisce negli scali Genova...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [5 libri per aiutarti a trovare la direzione in tempi sconcertanti](https://bigthink.com/books/5-books-to-help-you-find-direction-in-bewildering-times/)** — *(Big Think)*
+  - 📌 **Sintesi:** Potremo mai veramente controllare la nostra vita? Le probabilità sembrano essere contro di noi fin dal primo giorno. Non possiamo scegliere i nostri genitori, i geni che codificano i nostri corpi, il luogo che chiamiamo casa. Diamine, non abbiamo scelto affatto di nascere. La traiettoria dei nostri primi anni è completamente fuori dal nostro controllo. Poi cresciamo e sentiamo un forte bisogno di prendere quel controllo....
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💶 Macro & Finanza UE` [Unicredit a Commerz, voto sfiducia unico modo per cessazione board](https://www.ansa.it/sito/notizie/economia/2026/12/03/unicredit-a-commerz-voto-sfiducia-unico-modo-per-cessazione-board_a47b81b7-cefd-44cd-9268-d8147d0408d7.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il gruppo italiano, 'non è detto che si intenda votare contro tutti i membri'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-03 16:00 CET`_
