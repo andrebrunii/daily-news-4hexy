@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-04 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Google condannata in Brasile a pagare 330.000 euro per falsi medici creati con Ia](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/03/google-condannata-in-brasile-a-pagare-330.000-euro-per-falsi-medici-creati_7ebc8e13-6951-4966-a310-41905f47c5f5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Le associazioni promotrici della causa chiedevano oltre 16 milioni e faranno ricorso
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `🇪🇺 Cronaca Europea` [Guatemala, scoperte due tombe reali maya e un pozzo rituale con oltre 100 resti umani](https://it.euronews.com/2026/12/03/guatemala-scoperte-due-tombe-reali-maya-e-un-pozzo-rituale-con-oltre-100-resti-umani)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Gli archeologi hanno individuato resti di oltre cento persone con tracce di decapitazione, scarnificazione e cremazione, oltre a gioielli e offerte funerarie di oltre 1.500 anni fa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: Nvidia sta emettendo RSU una tantum ad alcuni dipendenti che maturano in due anni, rispetto ai soliti quattro, dopo che le sue azioni sono scese di oltre il 30% dal picco di ottobre (Bloomberg)](https://www.techmeme.com/261203/p64#a261203p64)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Fonti: Nvidia sta emettendo RSU una tantum ad alcuni dipendenti che maturano in due anni, rispetto ai soliti quattro, dopo che le sue azioni sono scese di oltre il 30% dal picco di ottobre - Nvidia Corp. sta emettendo stock Grant una tantum ad alcuni dipendenti che maturano in due anni, un periodo insolitamente breve per tali programmi...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [I sei passaggi della NSA per prepararsi alla crittografia post-quantistica](https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Prepararsi alla crittografia quantistica sicura significa proteggere i sistemi odierni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-03 23:00 CET`_
