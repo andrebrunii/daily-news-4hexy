@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026
 ### «Far sì che l’ETS dell’UE funzioni per un’energia a prezzi accessibili; L’industria dei chip paga il prezzo mentre le ricadute di Nvidia · Fonti: le aziende cinesi di intelligenza artificiale si affrettano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-03 11:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Da Leonardo 160 milioni sui siti di Pomigliano e Nola](https://www.ilsole24ore.com/art/da-leonardo-160-milioni-siti-pomigliano-e-nola-AJeBcpZC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Oltre 160 milioni di euro di investimenti e più di 300 assunzioni entro il 2030. Leonardo rilancia gli stabilimenti aeronautici di Pomigliano d’Arco e Nola con un piano che ridistribuisce...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Un bambino di 5 anni annega a Gaza nell'acqua alta per i temporali](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/03/un-bambino-di-5-anni-annega-a-gaza-nellacqua-alta-per-i-temporali_2e54561b-9118-4d57-8f7a-9854ec607251.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** E' successo nella zona orientale di Khan Yunis
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Antitrust apre istruttoria su Atm Milano, sovrapprezzo su pagamenti contactless](https://www.ansa.it/sito/notizie/economia/2026/12/03/antitrust-apre-istruttoria-su-atm-milano-sovrapprezzo-su-pagamenti-contactless_25d63dfe-76b3-4330-8c74-2a92dc732267.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Possibile pratica commerciale scorretta su mancata validazione in entrata e uscita
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Metodi di dettaglio antropici per l'utilizzo dei LLM per identificare i bug logici, affermando che le revisioni del codice degli agenti funzionano meglio e che i LLM possono trovare bug senza guida o strumenti umani (Anthropic)](https://www.techmeme.com/261203/p10#a261203p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Antropico: metodi dettagliati antropici per l'utilizzo di LLM per identificare bug logici, affermando che le revisioni del codice agenti funzionano meglio e che gli LLM possono trovare bug senza guida o strumenti umani — I bug logici si verificano quando il software si comporta in conflitto con le regole implicite che governano il modo in cui dovrebbe funzionare (ovvero, i suoi invarianti).
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-03 10:00 CET`_
