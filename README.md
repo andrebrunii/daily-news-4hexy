@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026
-### «Von der Leyen vola da Meloni, prove di dialogo sul bilancio Ue; Il timore di un’escalation da parte della NATO divide gli alleati · Fonti: le aziende cinesi di intelligenza artificiale si affrettano»
+### «Far sì che l’ETS dell’UE funzioni per un’energia a prezzi accessibili; Von der Leyen vola da Meloni, prove di dialogo sul bilancio Ue · Fonti: le aziende cinesi di intelligenza artificiale si affrettano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-03 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Far sì che l’ETS dell’UE funzioni per un’energia a prezzi accessibili](https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La revisione dell’EU ETS dovrebbe proteggere le famiglie dall’aumento delle bollette del riscaldamento, mantenere l’elettricità a prezzi accessibili per l’industria e garantire finanziamenti prevedibili per gli investimenti in energia più pulita.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[2] `🌐 Scacchiere Globale` [Confusione: si teme che centinaia di persone siano morte in un incidente in barca al largo della Mauritania](https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Secondo quanto riferito, la barca ha lasciato la piccola città di pescatori di Bargny in Senegal trasportando circa 300 persone.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Meta aggiorna la sua piattaforma di appuntamenti su Facebook aggiungendo quiz e altro per aiutare la sua intelligenza artificiale a creare abbinamenti migliori e consentendo agli utenti di importare direttamente le foto di Instagram (Samantha Kelly/Bloomberg)](https://www.techmeme.com/261202/p53#a261202p53)** — *(Techmeme)*
+  - 📌 **Sintesi:** Samantha Kelly / Bloomberg: Meta aggiorna la sua piattaforma di appuntamenti su Facebook aggiungendo quiz e altro per aiutare la sua intelligenza artificiale a creare abbinamenti migliori e consentendo agli utenti di importare direttamente le foto di Instagram: Facebook di Meta Platforms Inc. sta aggiornando la sua piattaforma di matchmaking con nuove funzionalità di intelligenza artificiale e una migliore integrazione con Instagram...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [I legislatori statunitensi voteranno per escludere le case automobilistiche cinesi dal mercato americano](https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il disegno di legge, se adottato, impedirebbe alle case automobilistiche cinesi di entrare nel secondo mercato automobilistico più grande del mondo, mentre aumentano le tensioni con Pechino.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-03 05:00 CET`_
