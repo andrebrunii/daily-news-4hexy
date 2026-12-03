@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
+_Aggiornamento registrato il `2026-12-03 02:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Incendio di Crans-Montana: Jessica Moretti nuovamente interrogata](https://it.euronews.com/2026/12/02/incendio-di-crans-montana-jessica-moretti-nuovamente-interrogata)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Diciassette persone, tra cui funzionari locali in carica ed ex, sono accusate di negligenza per l’incendio di Capodanno, dopo che è emerso che il bar non era stato sottoposto a controlli di sicurezza dal 2019
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌐 Scacchiere Globale` [La polizia sudafricana indaga sulle frodi delle pompe funebri dopo il ritrovamento di 122 corpi a Città del Capo](https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gli investigatori ritengono che alcuni dei corpi siano stati cremati due anni fa, ma siano stati successivamente ritrovati nella struttura.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Il deputato Brian Mast afferma che la testimonianza del consigliere generale di Nvidia Tim Teter contraddice "assolutamente" ciò che i leader della commissione della Camera hanno sentito da Jensen Huang il giorno prima (Kevin Breuninger/CNBC)](https://www.techmeme.com/261202/p45#a261202p45)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kevin Breuninger / CNBC: Il rappresentante Brian Mast afferma che la testimonianza del consigliere generale di Nvidia Tim Teter "assolutamente" contraddice ciò che i leader del comitato della Camera hanno sentito da Jensen Huang il giorno prima - Il consigliere generale di Nvidia Tim Teter ha testimoniato mercoledì che il dirigente di Megaspeed Alice Huang ha chiesto al CEO di Nvidia Jensen Huang...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Funzionario del Pentagono conferma il rapporto della demo di armi spaziali cinesi](https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Il test si è svolto a diverse centinaia di miglia sopra la Terra alla fine di ottobre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
 _Aggiornamento registrato il `2026-12-03 01:00 CET`_
