@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
+_Aggiornamento registrato il `2026-12-03 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Il Consiglio Ue fissa a 30mila la quota dei ricollocamenti per il 2027](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/03/il-consiglio-ue-fissa-a-30mila-la-quota-dei-ricollocamenti-per-il-2027_19674c92-31e7-4d88-b71b-69a4f20271e9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'Italia esentata dalla sua quota in virtù della solidarietà sulla migrazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’UE cerca di ridurre i visti russi “al minimo”](https://www.politico.eu/article/eu-seeks-reduce-russia-shengen-visas-minimum/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L’Unione deve “dimostrare politicamente che facciamo di tutto per evitare che i russi costituiscano una minaccia alla sicurezza dell’Unione europea”, ha affermato il commissario per la migrazione Magnus Brunner.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🏛️ Filosofia & Idee` [Una storia popolare di cemento](https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Polvere magica? Ossa di cemento? I filmati d'archivio si mescolano alle leggende locali in questa storia del boom del cemento di Davenport, California - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `💶 Macro & Finanza UE` [Zecca dello Stato, due monete della Repubblica Italiana celebrano Valentino Garavani](https://www.ansa.it/sito/notizie/economia/2026/12/03/zecca-dello-stato-due-monete-della-repubblica-italiana-celebrano-valentino_899a2de3-41df-488b-b50f-ff2be6462b7f.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Freni: "omaggiamo uno straordinario protagonista della creatività italiana"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
 _Aggiornamento registrato il `2026-12-03 12:00 CET`_
