@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-03 23:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [La falsa telefonata tra Macron e Burnham alimenta la pantomima propagandistica di Putin](https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Diversi alti funzionari russi hanno amplificato una trascrizione che Parigi e Londra sostengono essere inventata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Il Salone del Mobile.Milano torna a Miami per Art Basel](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/03/il-salone-del-mobile.milano-torna-a-miami-per-art-basel_ab6ff21f-579d-4a6b-aa68-66f4e58c0d4a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** E' uno dei principali appuntamenti mondiali dell'arte moderna e contemporanea
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Il cosmo sta per rispondere alla nostra domanda più importante](https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations/)** — *(Big Think)*
+  - 📌 **Sintesi:** Nell'estate del 1950, Enrico Fermi interruppe un dibattito all'ora di pranzo sui dischi volanti a Los Alamos con una domanda: dove sono tutti? La Via Lattea contiene centinaia di miliardi di stelle, la maggior parte con pianeti, e ha avuto dieci miliardi di anni per produrre civiltà. Non ne abbiamo ancora trovato uno. In questa raccolta, astronomi e scienziati coprono il Fermi...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` [Jensen Huang ascolta le conclusioni: l'interrogatorio del CEO di Nvidia mostra che l'indagine si sta intensificando](https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Huang ha ricevuto un duro trattamento dai senatori di entrambi i partiti, anche se Trump è intervenuto da Truth Social per lodare il CEO di Nvidia e respingere i democratici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-03 22:00 CET`_
