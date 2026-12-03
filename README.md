@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026
 ### «Far sì che l’ETS dell’UE funzioni per un’energia a prezzi accessibili; L’industria dei chip paga il prezzo mentre le ricadute di Nvidia · Fonti: le aziende cinesi di intelligenza artificiale si affrettano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-03 10:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Big Tech sollecita la revisione della crittografia rispetto alle minacce dell’intelligenza artificiale](https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Amazon, Apple, Google, Microsoft e altri hanno sollecitato un passaggio più rapido alla crittografia post-quantistica, che anche l’UE vuole adottare entro il 2030.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `📈 Economia & Mercati` [L’Artigiano in Fiera torna con 2.700 espositori. Focus sulle nuove generazioni](https://www.ilsole24ore.com/art/l-artigiano-fiera-torna-2700-espositori-focus-nuove-generazioni-AJlsUnZC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Dal 5 al 13 dicembre la 31esima edizione. Debuttano gli «AF Stand Awards»
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Milano fiacca con Stellantis e Unipol, corre Fincantieri](https://www.ansa.it/sito/notizie/economia/2026/12/03/borsa-milano-fiacca-con-stellantis-e-unipol-corre-fincantieri_007ae783-72a7-4551-b4aa-9ac50214981d.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Bene i tecnologici con Technoprobe e Stm, vendite su Amplifon e Moncler
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Un'analisi dell'avviso della NSA: le curve ellittiche a 256 bit sono probabilmente interrotte, RSA e P-384 sono un ripiego e le organizzazioni devono dare priorità al passaggio a PQC (Filippo Valsorda)](https://www.techmeme.com/261203/p8#a261203p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Filippo Valsorda: Un'analisi dell'avviso della NSA: le curve ellittiche a 256 bit sono probabilmente interrotte, RSA e P-384 sono un ripiego e le organizzazioni devono dare priorità al passaggio a PQC — L'NSA ha appena pubblicato un avviso che raccomanda una "transizione immediata alla crittografia post-quantistica".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-03 09:00 CET`_
