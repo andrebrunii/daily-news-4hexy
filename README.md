@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026
-### «Far sì che l’ETS dell’UE funzioni per un’energia a prezzi accessibili; L’industria dei chip paga il prezzo mentre le ricadute di Nvidia · Fonti: le aziende cinesi di intelligenza artificiale si affrettano»
+### «Far sì che l’ETS dell’UE funzioni per un’energia a prezzi accessibili; Le aziende tecnologiche lanciano un appello urgente per una sicurezza · Le scoperte di Anthropic e gli avvertimenti della NSA suscitano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-03 12:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Le aziende tecnologiche lanciano un appello urgente per una sicurezza avanzata contro le minacce dell’intelligenza artificiale](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** OpenAI, Anthropic, Microsoft e Google fanno parte di un gruppo di giganti della tecnologia che chiedono alle organizzazioni di rafforzare gli standard di crittografia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Niente scorta a Harry, 'si è fatto di tutto per negarla e poco per proteggerlo'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/03/niente-scorta-a-harry-si-e-fatto-di-tutto-per-negarla-e-poco-per-proteggerlo_8d7017a6-2ddd-4852-b577-e68e74061dea.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ai Sussex solo il numero della polizia Gb da chiamare in caso di pericolo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[3] `🤖 IA & Frontiera Tech` [Le scoperte di Anthropic e gli avvertimenti della NSA suscitano nel settore delle criptovalute il timore che l'intelligenza artificiale possa rompere i sistemi crittografici; Vitalik Buterin chiede nuove tecniche (Alexander Osipovich/Wall Street Journal)](https://www.techmeme.com/261203/p12#a261203p12)** — *(Techmeme)*
+  - 📌 **Sintesi:** Alexander Osipovich / Wall Street Journal: Le scoperte di Anthropic e gli avvertimenti della NSA scatenano i timori dell'industria delle criptovalute che l'intelligenza artificiale possa rompere i sistemi crittografici; Vitalik Buterin chiede nuove tecniche: figure di spicco nel campo delle criptovalute e della sicurezza informatica temono che le scoperte alimentate dall'intelligenza artificiale possano minare gli strumenti di crittografia utilizzati dalle valute digitali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `💻 Tecnologia & Cyber` [Amazon ha appena battuto il proprio record per il più grande contratto di lancio della storia](https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Blue Origin sostituirà United Launch Alliance come principale fornitore di lancio di Amazon Leo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-03 11:00 CET`_
