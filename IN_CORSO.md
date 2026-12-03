@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-03 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Uruguay, Orsi vedrà Milei prima del vertice del Mercosur](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/03/uruguay-orsi-vedra-milei-prima-del-vertice-del-mercosur_322a097a-fc90-489e-bd2a-dc9c34f583d5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Sarà il terzo incontro tra i due leader, il secondo bilaterale da capi di Stato
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [I conservatori dell’UE formalizzeranno la rottura con il centrosinistra sull’immigrazione](https://www.politico.eu/article/eu-conservatives-break-socialists-epp-sd/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I guadagni registrati dall’estrema destra nelle elezioni del 2024 hanno consentito al Partito popolare europeo di formare una maggioranza alternativa sulla migrazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Flipkart, di proprietà di Walmart, nomina l'ex dirigente di BlackRock Rohit Bhagat come CEO; Kalyan Krishnamurthy se ne va in mezzo alle segnalazioni di spaccature con Walmart sui piani IPO (Priyanka Salve/CNBC)](https://www.techmeme.com/261203/p59#a261203p59)** — *(Techmeme)*
+  - 📌 **Sintesi:** Priyanka Salve / CNBC: Flipkart, di proprietà di Walmart, nomina l'ex dirigente di BlackRock Rohit Bhagat come CEO; Kalyan Krishnamurthy se ne va in mezzo alle presunte spaccature con Walmart sui piani di IPO: Flipkart, di proprietà di Walmart, giovedì ha nominato l'ex presidente di BlackRock per l'Asia Pacifico, Rohit Bhagat, come nuovo leader...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [Due tombe reali intatte scoperte nella giungla guatemalteca](https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** La scoperta potrebbe aiutare a risolvere un dibattito di lunga data su un periodo cruciale della storia Maya.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-03 21:00 CET`_
