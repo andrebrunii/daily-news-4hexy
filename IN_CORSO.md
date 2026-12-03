@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
+_Aggiornamento registrato il `2026-12-03 09:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [L’industria dei chip paga il prezzo mentre le ricadute di Nvidia aumentano](https://www.politico.com/news/2026/12/02/jerked-around-chip-industry-frozen-out-of-capitol-hill-debate-01190846?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Lo scandalo di Jensen Huang mette in difficoltà politica l'intero settore dei semiconduttori.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `📈 Economia & Mercati` [Con il Progetto Ghana Eusider forma e assume dodici giovani lavoratori](https://www.ilsole24ore.com/art/con-progetto-ghana-eusider-forma-e-assume-dodici-giovani-lavoratori-AJ91GDaC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Dalla formazione in Ghana a un posto di lavoro nel cuore della manifattura emiliana. È il percorso di dodici giovani africani che dal 9 novembre sono entrati a far parte...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Lo spread Btp-Bund apre in lieve calo a 97 punti base](https://www.ansa.it/sito/notizie/economia/2026/12/03/lo-spread-btp-bund-apre-in-lieve-calo-a-97-punti-base_32c3cde0-1e9f-4f9c-b9aa-41afd1132391.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-01 09:00 CET).
+  - 📌 **Sintesi:** Il rendimento del decennale italiano flette al 4,283%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Presentazione: un ramo investimenti del produttore cinese di chip di memoria CXMT prevede di investire circa 135 milioni di dollari per una partecipazione del 20% nella filiale di progettazione di chip AI custom edge di ASR Microelectronics (Howard Liu/South China Morning Post)](https://www.techmeme.com/261203/p6#a261203p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Howard Liu / South China Morning Post: Presentazione: un ramo investimenti del produttore cinese di chip di memoria CXMT prevede di investire circa 135 milioni di dollari per una quota del 20% nella filiale di progettazione di chip AI custom edge di ASR Microelectronics - Il colosso cinese dei chip di memoria ChangXin Memory Technologies (CXMT) si sta espandendo oltre il suo core business con una previsione di 900 milioni di yuan...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
 _Aggiornamento registrato il `2026-12-03 08:00 CET`_
