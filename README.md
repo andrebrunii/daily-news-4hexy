@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026
 ### «Von der Leyen vola da Meloni, prove di dialogo sul bilancio Ue; Il timore di un’escalation da parte della NATO divide gli alleati · Fonti: le aziende cinesi di intelligenza artificiale si affrettano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-03 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Presidente: il governo si prepara a far fronte alla disinformazione e alle risorse nella campagna](https://www.politico.eu/article/presidentielle-le-gouvernement-se-prepare-a-faire-face-a-la-desinformation-et-aux-ingerences-dans-la-campagne/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I responsabili e i responsabili politici si mettono in guardia contro il rischio di attacchi informatici durante la campagna.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Venezuela, Edmundo González rientra dopo oltre due anni di esilio](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/03/venezuela-edmundo-gonzalez-rientra-dopo-oltre-due-anni-di-esilio_945e71b6-b0d2-4a8d-ad01-201fe7239889.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'ex candidato presidenziale torna dalla Spagna e ritroverà Machado
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` ["Non credevo che Megaspeed stesse dirottando i chip verso la Cina", dice Jensen Huang prima dell'audizione pubblica](https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Jensen Huang ha contestato le affermazioni dei legislatori sulla deviazione di chip da parte di Megaspeed e ha negato di aver condiviso informazioni sensibili con Alice Huang.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: la settimana scorsa DayOne ha comunicato agli istituti di credito che taglierà i rapporti con l'unità malese di Megaspeed, dopo che Megaspeed e le sue filiali sono state aggiunte all'elenco delle entità statunitensi (Kari Soo Lindberg/Bloomberg)](https://www.techmeme.com/261202/p50#a261202p50)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kari Soo Lindberg / Bloomberg : Fonti: DayOne ha detto agli istituti di credito la scorsa settimana che sta tagliando i legami con l'unità malese di Megaspeed, dopo che Megaspeed e le sue filiali sono state aggiunte all'elenco delle entità degli Stati Uniti - DayOne Data Centers Ltd. sta rescindendo i suoi contratti con un'unità di Megaspeed International Pte, l'ultimo proprietario di computer...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-03 04:00 CET`_
