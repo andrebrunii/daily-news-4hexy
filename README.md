@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026
 ### «Far sì che l’ETS dell’UE funzioni per un’energia a prezzi accessibili; Von der Leyen vola da Meloni, prove di dialogo sul bilancio Ue · Fonti: le aziende cinesi di intelligenza artificiale si affrettano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--03_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-03 07:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Fotovoltaico, in Italia il 96,4% della capacità produttiva europea di celle](https://www.ilsole24ore.com/art/fotovoltaico-italia-964percento-capacita-produttiva-europea-celle-AJba40ZC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Rapporto del Polimi sulle filiere cleantech e le opportunità della transizione, dalle tecnologie legate alle rinnovabili al trattamento dei materiali a fine vita
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[2] `🇪🇺 Unione Europea & Policy` [Come fare le scelte giuste per il riscaldamento](https://www.politico.eu/sponsored-content/how-to-make-the-right-choices-for-heating/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L’Europa vuole più pompe di calore. Stiamo guardando il quadro completo?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Un profilo della presidente di Meta Dina Powell McCormick, che ha aiutato Zuckerberg a ottenere il favore di Trump ma ora deve affrontare il controllo del Congresso sulle spese di Meta e sui piani di intelligenza artificiale (Wall Street Journal)](https://www.techmeme.com/261203/p1#a261203p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Wall Street Journal: Un profilo della presidente di Meta Dina Powell McCormick, che ha aiutato Zuckerberg a ottenere il favore di Trump ma ora deve affrontare il controllo del Congresso sulle spese di Meta e sui piani di intelligenza artificiale - Dina Powell McCormick ha aiutato Mark Zuckerberg a ottenere il favore del presidente, ma la società ora deve affrontare un Congresso diffidente nei confronti dell'IA
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🔭 Ricerca & Spazio` [Gli scienziati di Oxford scoprono un materiale che infrange una regola fondamentale dell'energia solare](https://www.sciencedaily.com/releases/2026/12/261202080901.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto un insolito semiconduttore che assorbe fortemente la luce solare riducendo il tasso di perdita di carica elettrica di circa il 75% rispetto ai materiali convenzionali con simile assorbimento della luce. La svolta sfida una limitazione fondamentale dell’energia solare e potrebbe sbloccare una nuova generazione di pannelli solari più efficienti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-03 06:00 CET`_
