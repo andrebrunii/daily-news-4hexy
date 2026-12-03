@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
+_Aggiornamento registrato il `2026-12-03 08:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Ucraina, attacchi di droni russi diurni a Kiev: 10 morti e decine di feriti](https://it.euronews.com/video/2026/12/03/ucraina-attacchi-di-droni-russi-diurni-a-kiev-10-morti-e-decine-di-feriti)** — *(Euronews Italia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-02 22:00 CET).
+  - 📌 **Sintesi:** Almeno 10 persone sono state uccise e oltre 50 ferite in un massiccio attacco diurno con droni russi contro Kiev. Le squadre di emergenza hanno spento incendi e soccorso i feriti in tutta la capitale ucraina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `📈 Economia & Mercati` [Conad investe 13 milioni su un nuovo punto vendita a Genova](https://www.ilsole24ore.com/art/conad-investe-13-milioni-un-nuovo-punto-vendita-genova-AJwFXwZC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Un investimento da 13 milioni di euro, tra compendio immobiliare e negozio, che si inserisce nell’intervento di recupero del complesso ex Champagnat di Genova e del suo centro sportivo, all’interno...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Telegram svela lo staking liquido, un agente AI a comando vocale chiamato Dictator, un mercato di previsione basato su TON Telemarket e forma la Gram Foundation (Kyle Baird/The Block)](https://www.techmeme.com/261203/p4#a261203p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kyle Baird / The Block: Telegram svela lo staking liquido, un agente AI a controllo vocale chiamato Dictator, un mercato di previsione basato su TON Telemarket e forma la Gram Foundation — Telegram ha svelato nuove funzionalità crittografiche e AI a Dubai insieme alla creazione della Gram Foundation.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Perché esistono solo 8 tipi di gluoni?](https://bigthink.com/starts-with-a-bang/why-8-types-gluon/)** — *(Big Think)*
+  - 📌 **Sintesi:** Una delle caratteristiche più sconcertanti dell’Universo è la forza nucleare forte. All'interno di ogni protone o particella simile al neutrone ci sono tre quark, ognuno dei quali ha il proprio colore. Tutti e tre i colori combinati si sommano a una combinazione incolore, che l’Universo sembra imporre. Ora sappiamo che puoi avere: tre quark, ciascuno con un colore, per creare un...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
 _Aggiornamento registrato il `2026-12-03 07:00 CET`_
