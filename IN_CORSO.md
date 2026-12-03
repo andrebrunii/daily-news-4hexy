@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 3 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--03-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+_Aggiornamento registrato il `2026-12-03 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Calcio: Mondiali femminili, per Brasile 2027 venduti 518mila biglietti in 8 ore](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/03/calcio-mondiali-femminili-per-brasile-2027-venduti-518mila-biglietti-in-8-ore_9db5c087-7bc8-4bd9-8f6e-1b1932715b91.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** I numeri superano già il record del 2023, raggiunto in 53 giorni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [I centristi del Parlamento europeo si rivolgono alla Commissione per evitare spaccature nella coalizione, come dimostra la bozza di accordo](https://www.politico.eu/article/eu-parliament-centrists-coalition-rift-epp-commission-draft-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il progetto di patto di medio termine prevede che i commissari consultino i legislatori di centrodestra, socialisti e centristi su proposte delicate prima della pubblicazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Method Security, i cui ingegneri all'avanguardia proteggono istituzioni critiche utilizzando l'intelligenza artificiale, ha raccolto una serie B di 140 milioni di dollari guidata da Thrive ed Elad Gil con una valutazione di 1,4 miliardi di dollari (Belle Lin/Wall Street Journal)](https://www.techmeme.com/261203/p36#a261203p36)** — *(Techmeme)*
+  - 📌 **Sintesi:** Belle Lin / Wall Street Journal: Method Security, i cui ingegneri all'avanguardia proteggono istituzioni critiche utilizzando l'intelligenza artificiale, ha raccolto una serie B di 140 milioni di dollari guidata da Thrive ed Elad Gil con una valutazione di 1,4 miliardi di dollari — La startup, fondata da ex dipendenti Palantir con background informatico, ha aumentato la sua valutazione a 1,4 miliardi di dollari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Flock taglia il 28% della sua forza lavoro a causa della crescente reazione alla sorveglianza](https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Flock si sta rendendo conto che la sorveglianza di massa ha un problema di pubbliche relazioni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
 _Aggiornamento registrato il `2026-12-03 15:00 CET`_
