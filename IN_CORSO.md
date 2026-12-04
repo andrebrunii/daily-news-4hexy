@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 5 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-05 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Lula si dice 'molto felice' per le sconfitte elettorali di Trump e Netanyahu](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/04/lula-si-dice-molto-felice-per-le-sconfitte-elettorali-di-trump-e-netanyahu_fd4128d4-ee26-4016-839c-023fe3ec49c7.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente brasiliano al vertice del Mercosur a Montevideo polemizza con Milei
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇪🇺 Unione Europea & Policy` [“Ridicolo”: i titani tecnologici francesi si scagliano contro il fondatore della Silicon Valley](https://www.politico.eu/article/ridiculous-france-tech-titans-lash-out-at-us-silicon-valley-founder/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** “Continuate a lanciare insulti”, ha scherzato un venture capitalist in risposta alle dichiarazioni secondo cui la Francia è “irrilevante” nel campo della tecnologia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Il Comitato Intelligence della Camera degli Stati Uniti afferma che Jensen Huang testimonierà in un'udienza a porte chiuse il 10 dicembre (CNBC)](https://www.techmeme.com/261204/p39#a261204p39)** — *(Techmeme)*
+  - 📌 **Sintesi:** CNBC: Il Comitato Intelligence della Camera degli Stati Uniti afferma che Jensen Huang testimonierà in un'udienza a porte chiuse il 10 dicembre
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [California per i clienti stanchi dei chatbot: a partire dal 2027, potrai richiedere un agente umano](https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Le grandi aziende devono offrire una persona reale entro 15 minuti o programmare una chiamata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-04 23:00 CET`_
