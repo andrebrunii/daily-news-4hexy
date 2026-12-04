@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
+_Aggiornamento registrato il `2026-12-04 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Incidente a Sarov 'in stabilimento per la produzione di munizioni convenzionali'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/incidente-a-sarov-in-stabilimento-per-la-produzione-di-munizioni-convenzionali_514ac223-9fa9-4789-979a-d64d5823760f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Il capo della BBC avverte del “vero pericolo” per i media britannici nel dibattito sui finanziamenti della BBC](https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** C’è stata una reazione negativa contro l’estensione della licenza TV ai servizi di streaming.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🏛️ Filosofia & Idee` [Quando sono scomparso](https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Una crisi convulsiva dissolse il mio senso di sé, ma la consapevolezza rimase. Anni dopo, un filosofo mi aiutò a capire ciò che avevo intravisto: di Webb Wright Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💶 Macro & Finanza UE` [Pichetto Fratin, 'su nucleare green pronta proposta di decreti attuativi'](https://www.ansa.it/sito/notizie/economia/2026/12/04/pichetto-fratin-su-nucleare-green-pronta-proposta-di-decreti-attuativi_8f7946dd-5cb6-4ca0-bde3-29086d3cf7ab.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il ministro: "Nei prossimi giorni invio alle commissioni'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
 _Aggiornamento registrato il `2026-12-04 12:00 CET`_
