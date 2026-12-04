@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026
-### «I conservatori dell’UE formalizzeranno la rottura con il centrosinistra; Il watchdog giudicherà la rete del Regno Unito a gennaio · Le missioni robotiche dell’Ucraina e le vittime della guerra russa»
+### «I conservatori dell’UE formalizzeranno la rottura con il centrosinistra; Ecuador, espulso dagli Usa imprenditore imputato per omicidio · Le missioni robotiche dell’Ucraina e le vittime della guerra russa»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-04 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Ecuador, espulso dagli Usa imprenditore imputato per omicidio Villavicencio](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/04/ecuador-espulso-dagli-usa-imprenditore-imputato-per-omicidio-villavicencio_202f4a43-884e-44f9-b16b-272ed4a96159.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Xavier Jordán è stato trasferito nel carcere di massima sicurezza El Encuentro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [Carney abbandona l’obiettivo climatico del 2030 mentre la fattura dei suoi grandi progetti avanza](https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Carney afferma che i precedenti obiettivi climatici non rispondono alle attuali sfide che il Canada deve affrontare, mentre il disegno di legge C-39, che accelera l’approvazione di importanti progetti, approva un voto chiave alla Camera dei Comuni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [“Hai venduto il tuo Paese”: sei punti salienti dell’audizione al Senato del CEO di Nvidia](https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-03 23:00 CET).
+  - 📌 **Sintesi:** Huang ha ricevuto un duro trattamento dai senatori di entrambi i partiti, anche se Trump è intervenuto da Truth Social per lodare il CEO di Nvidia e respingere i democratici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `⚡ Futuro & Deep Tech` [Ripensare la governance dell’intelligenza artificiale su larga scala](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** La regola d'oro del buon design è: le soluzioni più sofisticate sono quasi invisibili. Un sistema di trasporto pubblico ben progettato porta i passeggeri dove devono andare senza chiedere loro di decifrare la segnaletica criptica. Una macchina progettata con cura mostra i controlli operativi dove gli utenti intuitivamente si aspettano di trovarli. Questo tipo di esperienza senza attriti inizia...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-04 00:00 CET`_
