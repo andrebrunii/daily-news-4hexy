@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+_Aggiornamento registrato il `2026-12-04 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Le autorità russe: 'Incidente al centro nucleare di Sarov, 5 morti nello staff. Nessun rischio per la popolazione'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/le-autorita-russe-incidente-al-centro-nucleare-di-sarov-5-morti-nello-staff.-nessun_82847e36-d60e-4565-af03-2e7f164ea46c.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-04 11:00 CET).
+  - 📌 **Sintesi:** Durante un intervento di manutenzione, il sito di produzione non nucleare. Il Cremlino: 'Situazione sotto controllo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[2] `🇪🇺 Unione Europea & Policy` [Der MATCH-Act: Was Hinter dem neuen Streit zwischen der EU und den USA steckt](https://www.politico.eu/article/der-match-act-was-hinter-dem-neuen-streit-zwischen-der-eu-und-den-usa-steckt/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Eine parteiübergreifende Initiative in den USA zur Verschärfung der Exportkontrollen für Chips bedroht Europas führende Halbleiterunternehmen. Brüssel stößt dabei im Weißen Haus auf Taube Ohren.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [In una lettera aperta, Bill Gates chiede al Congresso di regolamentare l’IA, chiedendo una legge per incentivare l’assunzione di esseri umani, un ufficio esecutivo per le politiche sull’IA e altro ancora (Ina Fried/Axios)](https://www.techmeme.com/261204/p6#a261204p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ina Fried / Axios: In una lettera aperta, Bill Gates chiede al Congresso di regolamentare l'intelligenza artificiale, chiedendo una legge per incentivare l'assunzione di esseri umani, un ramo esecutivo per le politiche sull'intelligenza artificiale e altro ancora. Bill Gates ha pubblicato una lettera aperta venerdì invitando il Congresso entrante a dare all'intelligenza artificiale la sua massima priorità, chiedendo una legislazione...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `⚡ Futuro & Deep Tech` [Ecco come l’intelligenza artificiale sta prendendo il controllo dell’industria farmaceutica dall’interno](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Nel film Captain Phillips con Tom Hanks, un pirata dall'aria affamata sale a bordo di una nave mercantile e pronuncia la frase memorabile e minacciosa: "Adesso sono il capitano". Ultimamente, Anthropic, il laboratorio di intelligenza artificiale di frontiera che è diventato pubblico nella più grande offerta azionaria della storia, sembra fare una dichiarazione simile all’industria farmaceutica. Il suo amministratore delegato, Dario…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
 _Aggiornamento registrato il `2026-12-04 11:00 CET`_
