@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026
 ### «I conservatori dell’UE formalizzeranno la rottura con il centrosinistra; Ecuador, espulso dagli Usa imprenditore imputato per omicidio · Le missioni robotiche dell’Ucraina e le vittime della guerra russa»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-04 02:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Gaza, piogge torrenziali allagano tende e rifugi: ONU chiede più aiuti e valichi](https://it.euronews.com/video/2026/12/04/gaza-piogge-torrenziali-allagano-tende-e-rifugi-onu-chiede-piu-aiuti-e-valichi)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Forti piogge, venti intensi e allagamenti hanno danneggiato o sommerso oltre 2.800 rifugi a Gaza. Le Nazioni Unite sollecitano Israele a consentire l’ingresso immediato di aiuti e attrezzature d’emergenza.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌍 Geopolitica & Mondo` [Cuba privatizza la raccolta dei rifiuti, le famiglie dovranno pagare](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/04/cuba-privatizza-la-raccolta-dei-rifiuti-le-famiglie-dovranno-pagare_64dfef9b-8244-4b27-862a-6d214175f042.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Tariffe dall'8 dicembre per far fronte al collasso della gestione pubblica dei servizi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧬 Scienza & Scoperte` [Espressione editoriale di preoccupazione: la prolil isomerasi Pin1 rivela un meccanismo per controllare le funzioni di p53 dopo insulti genotossici](https://www.nature.com/articles/s41586-026-11476-6)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 03 dicembre 2026; doi:10.1038/s41586-026-11476-6 Espressione editoriale di preoccupazione: la prolil isomerasi Pin1 rivela un meccanismo per controllare le funzioni di p53 dopo insulti genotossici
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `🏦 Mercati Globali` [Anthropic sale dell'8%, chiudendo sopra il prezzo di debutto di $ 111,50](https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La società ha completato la più grande IPO mai registrata a novembre, ma le negoziazioni hanno avuto un inizio volatile.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-04 01:00 CET`_
