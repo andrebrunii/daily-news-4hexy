@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026
 ### «L'UE terrà un appello con Witkoff e Kushner sui colloqui di pace in Ucraina; Messico, Sheinbaum ottimista su un accordo commerciale con gli Usa · Fonti: Il Congresso degli Stati Uniti si avvicina a regole più severe»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-04 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Re Carlo lancia i dieci princìpi sull'Ia messi a punto con le big tech](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/re-carlo-lancia-i-dieci-principi-sullia-messi-a-punto-con-le-big-tech_0ba180ec-e9f8-48c3-96ea-b841c200cbbb.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il sovrano, 'beneficiare della tecnologia ma l'umanità resti sacra'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `🇪🇺 Unione Europea & Policy` [Ecco i parlamentari laburisti più in pericolo a causa dell’impennata dei costi energetici](https://www.politico.eu/article/uk-senior-labour-mp-most-peril-from-voters-energy-cost-soar/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Secondo una nuova ricerca il ministro degli Interni è in grossi guai.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [I nazisti gli diedero due ore per arrendersi. Il generale McAuliffe ha rivolto loro una parola di sfida.](https://bigthink.com/books/nuts-battle-of-the-bulge/)** — *(Big Think)*
+  - 📌 **Sintesi:** La Battaglia delle Ardenne fu l’ultima scommessa disperata di Adolf Hitler per salvare un minimo di sopravvivenza per il suo Terzo Reich. Il piano del Führer era quello di lanciare un'offensiva scioccante a sorpresa su un fronte di 85 miglia in Belgio e Lussemburgo, con l'obiettivo di raggiungere il fiume Mosa entro due giorni, quindi fare una brusca svolta verso nord per catturare il principale porto di rifornimento di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `💶 Macro & Finanza UE` [Saipem acquisisce tecnologie per il Saf da Global Bioenergies](https://www.ansa.it/sito/notizie/economia/2026/12/04/saipem-acquisisce-tecnologie-per-il-saf-da-global-bioenergies_7b9701af-5948-4a09-90e1-cb213579946b.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Allarga la propria offerta con la produzione da fermentazione di biomasse
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-04 16:00 CET`_
