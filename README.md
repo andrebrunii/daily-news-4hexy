@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026
 ### «Messico, Sheinbaum ottimista su un accordo commerciale con gli Usa; I conservatori dell’UE formalizzeranno la rottura · Fonti: Il Congresso degli Stati Uniti si avvicina a regole più severe»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-04 15:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Indennizzi ai proprietari di auto Stellantis e Psa per airbag Takata difettosi](https://www.ilsole24ore.com/art/indennizzi-proprietari-auto-stellantis-e-psa-airbag-takata-difettosi-AJgkhEcC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il Tribunale delle Imprese di Torino ha accolto la class action promossa da Adusbef, Codacons e Assourt contro Stellantis , Groupe Psa Italia e Automobiles Citroën per la vicenda degli airbag...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌍 Geopolitica & Mondo` [Brasile, il cybercrime costa alle imprese fino a 7,5 miliardi di euro](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/04/brasile-il-cybercrime-costa-alle-imprese-fino-a-75-miliardi-di-euro_18f3dba3-09ba-4037-8be2-6014b64c6b18.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Truffe online, danni diretti per 3,5 miliardi ai consumatori in un anno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `💶 Macro & Finanza UE` [Tesisquare si rafforza negli Usa, nuovo quartier generale in Texas](https://www.ansa.it/sito/notizie/economia/2026/12/04/tesisquare-si-rafforza-negli-usa-nuovo-quartier-generale-in-texas_170de94f-3edc-4677-8626-0da55a04ffaf.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Dopo New York apre una sede nell'area metropolitana di Dallas
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [I futures S&P 500 crollano dopo il rapporto OpenAI di crescita poco brillante e perdita inaspettata di posti di lavoro a novembre: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-04 10:00 CET).
+  - 📌 **Sintesi:** Il Wall Street Journal ha riferito che OpenAI stava faticando a raggiungere i suoi obiettivi di entrate interne per il quarto trimestre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-04 14:00 CET`_
