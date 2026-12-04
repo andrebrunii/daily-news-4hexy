@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026
 ### «L'UE terrà un appello con Witkoff e Kushner sui colloqui di pace in Ucraina; Messico, Sheinbaum ottimista su un accordo commerciale con gli Usa · Fonti: Il Congresso degli Stati Uniti si avvicina a regole più severe»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,29 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-04 18:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Cinque morti nell'esplosione di un centro nucleare russo, dicono i funzionari](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-04 14:00 CET).
+  - 📌 **Sintesi:** I funzionari dell'emergenza affermano che non esiste "nessuna minaccia" dopo l'incidente presso il centro di ricerca e sviluppo di armi nucleari.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[2] `📈 Economia & Mercati` [Via all’intesa tra Fedespedi e Fs Logistix](https://www.ilsole24ore.com/art/via-all-intesa-fedespedi-e-fs-logistix-AJf3sLcC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Fedespedi, la federazione italiana degli spedizionieri, e Fs Logistix, la società del gruppo Fs specializzata nel trasporto merci su ferro, hanno firmato un memorandum d’intesa per rafforzare il dialogo tra...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Borsa: l'Europa chiude a 2 velocità, Parigi -0,22%, Londra +0,46%](https://www.ansa.it/sito/notizie/economia/2026/12/04/borsa-leuropa-chiude-a-2-velocita-parigi-022-londra-046_0e065c4e-c832-4ad2-8cae-c6b3f984397b.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Positiva Francoforte (+0,4%), debole Madrid (-0,54%)
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [L'S&P 500 crolla dell'1%, il Nasdaq crolla del 2% mentre gli investitori abbandonano Nvidia e altri titoli AI: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-04 15:00 CET).
+  - 📌 **Sintesi:** Venerdì l’indice S&P 500 è caduto a causa dell’aumento della pressione sui titoli dell’intelligenza artificiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-04 17:00 CET`_
