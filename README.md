@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026
 ### «Messico, Sheinbaum ottimista su un accordo commerciale con gli Usa; I conservatori dell’UE formalizzeranno la rottura · Fonti: Il Congresso degli Stati Uniti si avvicina a regole più severe»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-04 07:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Il futuro del Made in Italy passa dalla conquista dei talenti](https://www.ilsole24ore.com/art/il-futuro-made-italy-passa-conquista-talenti-AJFNKrZC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** L’Italia ha un problema di comunicazione. È il secondo Paese al mondo per numero di prodotti che conquistano un posto sul podio delle esportazioni globali. È il primo per influenza...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [Discorsi sui rulli: Westminster può controllare l'algoritmo?](https://www.politico.eu/podcast/westminster-insider/reel-talk-can-westminster-control-the-algorithm/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Seguendo il furore suscitato dagli influencer a Downing Street, il conduttore Patrick Baker esplora come i social media e i video virali stanno rimodellando la vita quotidiana a Westminster - e la politica britannica più in generale. Il deputato laburista Gordon McKee, che ha accumulato un considerevole seguito su TikTok e Instagram, è forse la cosa più vicina a un […]
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[3] `🏦 Mercati Globali` [La banca centrale indiana aumenta i tassi di 50 punti base in modo più marcato del previsto in quanto aumentano i rischi di inflazione](https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** L’inflazione al dettaglio in India nel mese di ottobre ha raggiunto il 6,09% e diversi economisti prevedono che rimarrà elevata a questo livello fino alla metà del 2027.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Un profilo di Panthalassa, con sede nell'Oregon, che sta costruendo una centrale elettrica galleggiante alimentata dalle onde e un data center AI e ha recentemente raccolto 250 milioni di dollari con una valutazione di 1,95 miliardi di dollari (Jennifer Hiller/Wall Street Journal)](https://www.techmeme.com/261204/p1#a261204p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jennifer Hiller / Wall Street Journal: Un profilo di Panthalassa, con sede nell'Oregon, che sta costruendo una centrale elettrica galleggiante alimentata dalle onde e un data center AI e ha recentemente raccolto 250 milioni di dollari per una valutazione di 1,95 miliardi di dollari: Elon Musk vuole data center nello spazio. Panthalassa ha raccolto 250 milioni di dollari per alimentarli nell'oceano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-04 06:00 CET`_
