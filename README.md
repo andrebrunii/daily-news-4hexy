@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026
-### «L'UE terrà un appello con Witkoff e Kushner sui colloqui di pace in Ucraina; Messico, Sheinbaum ottimista su un accordo commerciale con gli Usa · Fonti: Il Congresso degli Stati Uniti si avvicina a regole più severe»
+### «L'UE terrà un appello con Witkoff e Kushner sui colloqui di pace in Ucraina; L’UE taglierà le esportazioni di minerali critici e rottami metallici · Fonti: Il Congresso degli Stati Uniti si avvicina a regole più severe»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-04 19:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Cremlino, 'Putin non andrà al G20 di Miami, ci sarà Lavrov'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/cremlino-putin-non-andra-al-g20-di-miami-ci-sara-lavrov_0fc749b4-2c3f-4d00-8e24-3162de96cbad.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo ha riferito all'agenzia Tass il portavoce presidenziale russo, Dmitry Peskov
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’UE taglierà le esportazioni di minerali critici e rottami metallici nel tentativo di contrastare la dipendenza cinese](https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il blocco vuole limitare le esportazioni di materiali di scarto pregiati nell’ambito della legge sull’economia circolare per sostenere le forniture per l’industria europea.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Christine Lagarde nominata per la guida del Forum di Davos](https://www.ansa.it/sito/notizie/economia/2026/12/04/christine-lagarde-nominata-per-la-guida-del-forum-di-davos_429a008e-6c31-4571-a7f2-4b8aa53f435a.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il board del Wef unanime, il mandato dalla seconda metà di marzo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [F5 prevede di acquisire la società israeliana di sicurezza informatica Zenity per 750 milioni di dollari in contanti e 150 milioni di dollari in azioni; PitchBook: Zenity ha raccolto 185 milioni di dollari ed è stato valutato 500 milioni di dollari ad agosto (Assaf Gilead/Globes)](https://www.techmeme.com/261204/p23#a261204p23)** — *(Techmeme)*
+  - 📌 **Sintesi:** Assaf Gilead / Globes: F5 prevede di acquisire la società israeliana di sicurezza informatica Zenity per 750 milioni di dollari in contanti e 150 milioni di dollari in azioni; PitchBook: Zenity ha raccolto 185 milioni di dollari ed è stata valutata 500 milioni di dollari ad agosto — L'azienda con sede a Tel Aviv è stata fondata ben prima della rivoluzione dell'intelligenza artificiale generativa, ma nel tempo il suo prodotto è diventato molto rilevante...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-04 18:00 CET`_
