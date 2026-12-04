@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
+_Aggiornamento registrato il `2026-12-04 08:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Imballaggi, polo Investindustrial: acquisite Colimatic e Saccardo](https://www.ilsole24ore.com/art/imballaggi-polo-investindustrial-acquisite-colimatic-e-saccardo-AJpvBXbC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Le due aziende specializzate in produzione macchine per termoforatura e sottovuoto. Il nuovo gruppo avrà ricavi aggregati per 50 milioni, due terzi generati all’estero
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [L'ex marito e i suoceri dell'influencer di Hong Kong Abby Choi sono stati condannati per il suo omicidio](https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il caso ha inviato onde d'urto a Hong Kong a causa dell'importanza di Choi e della natura macabra della sua morte.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: TeraWulf cerca circa 5 miliardi di dollari di debito guidati da Morgan Stanley e impegnerà circa 1 miliardo di dollari in capitale proprio per finanziare un data center da 401 MW nel Kentucky affittato ad Anthropic per 20 anni (Ryan McMorrow/Financial Times)](https://www.techmeme.com/261204/p4#a261204p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ryan McMorrow / Financial Times: Fonti: TeraWulf cerca ~$5 miliardi di debito guidato da Morgan Stanley e impegnerà ~$1 miliardo di capitale per finanziare un data center da 401 MW nel Kentucky affittato ad Anthropic per 20 anni — L'offerta di obbligazioni di TeraWulf coprirà i costi di costruzione della struttura nel Kentucky — Il partner del data center di Anthropic TeraWulf sta raccogliendo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `⚡ Futuro & Deep Tech` [Costruire per due modalità complementari di lavoro dell’IA](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Per decidere quanta autorità concedere a un sistema di intelligenza artificiale, bisogna innanzitutto chiedersi se avere un essere umano nel circuito migliorerebbe effettivamente il risultato. Poiché Gartner prevede che l’intelligenza artificiale risolverà l’80% dei problemi comuni del servizio clienti entro il 2029, sempre più aziende stanno valutando dove tracciare il confine tra assistenza e autonomia dell’intelligenza artificiale. Considerare,…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
 _Aggiornamento registrato il `2026-12-04 07:00 CET`_
