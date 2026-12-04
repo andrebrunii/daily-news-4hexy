@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 5 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-04 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Eisenkot attende gli ultraortodossi, ma pronto a un governo di minoranza](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/04/eisenkot-attende-gli-ultraortodossi-ma-pronto-a-un-governo-di-minoranza_50041756-10eb-43ed-b66c-2f2e2e6813e6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il leader di Yashar vede Herzog e respinge un nuovo invito all'unità di Netanyahu
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [L'ex consigliere di Trump John Bolton incarcerato per aver gestito male materiale riservato](https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L'ex consigliere per la sicurezza nazionale di Trump è stato condannato a sei mesi per aver condiviso voci di diario riguardanti briefing e incontri di alto livello con la sua famiglia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Nove sviluppatori di Bitcoin Core affermano che stanno lavorando per elaborare proposte di miglioramento del Bitcoin entro la fine di gennaio per includere uno schema di firma post-quantistica (Kyle Baird/The Block)](https://www.techmeme.com/261204/p33#a261204p33)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kyle Baird / The Block: Gli sviluppatori di Nine Bitcoin Core affermano che stanno lavorando per elaborare proposte di miglioramento di Bitcoin entro la fine di gennaio per includere uno schema di firma post-quantistica: Chun Wang di F2Pool ha affermato che qualsiasi proposta post-quantistica dovrebbe essere sottoposta a una revisione rigorosa e dimostrare di essere crittograficamente sicura.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [Startup di robot-soldato implode dopo il licenziamento del co-fondatore, mancate buste paga](https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** La causa del cofondatore accusa l’amministratore delegato della Fondazione di essere un “truffatore seriale”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-04 21:00 CET`_
