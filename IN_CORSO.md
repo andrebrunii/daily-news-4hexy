@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
+_Aggiornamento registrato il `2026-12-04 10:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Il partito di Vučić boicotta le elezioni presidenziali in Serbia](https://www.politico.eu/article/serbia-aleksandar-vucic-party-boycott-president-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L'ex leader serbo ha più volte criticato il movimento popolare della Lista studentesca.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Cinque sono morti in un grave incidente avvenuto nel centro nucleare russo](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Un importante centro di ricerca nella città chiusa di Sarov ha segnalato un incidente, ma i funzionari locali affermano che non vi è motivo di preoccupazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[3] `🏦 Mercati Globali` [I futures del Nasdaq scendono del 2,5% poiché OpenAI, secondo quanto riferito, fatica a raggiungere gli obiettivi di fatturato: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il Wall Street Journal ha riferito che OpenAI stava faticando a raggiungere i suoi obiettivi di entrate interne per il quarto trimestre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🤖 IA & Frontiera Tech` [Dichiarazione: Elon Musk è stato il principale donatore delle elezioni di medio termine del 2026 con 486 milioni di dollari, in aumento rispetto al totale di 288 milioni di dollari + del 2024, dopo aver donato altri 41 milioni di dollari negli ultimi giorni prima delle elezioni (Bloomberg)](https://www.techmeme.com/261204/p5#a261204p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Documento: Elon Musk è stato il principale donatore delle elezioni di metà mandato del 2026 con 486 milioni di dollari, in aumento rispetto al totale di oltre 288 milioni di dollari del 2024, dopo aver donato altri 41 milioni di dollari negli ultimi giorni prima delle elezioni - Le donazioni politiche di Elon Musk hanno sfiorato il mezzo miliardo di dollari nelle elezioni di metà mandato del 2026 dopo che la persona più ricca del mondo ha speso...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
 _Aggiornamento registrato il `2026-12-04 09:00 CET`_
