@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026
 ### «Messico, Sheinbaum ottimista su un accordo commerciale con gli Usa; I conservatori dell’UE formalizzeranno la rottura · Le missioni robotiche dell’Ucraina e le vittime della guerra russa»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-04 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Messico, intesa tra Nestlé e produttori del Chiapas sul prezzo del caffè](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/04/messico-intesa-tra-nestle-e-produttori-del-chiapas-sul-prezzo-del_a9931a85-fc02-4374-83d2-670f6a64e51a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo il richiamo di Sheinbaum, rialzo del 23% per 165.000 agricoltori
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Il numero di miliardari ha raggiunto livelli record, afferma il colosso bancario](https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Secondo la banca svizzera UBS, la ricchezza complessiva dei miliardari del mondo ammonta oggi a quasi 20 trilioni di dollari.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[3] `🤖 IA & Frontiera Tech` [Nvidia afferma che la testimonianza di giovedì di Jensen Huang dimostra il "ampio impegno" dell'azienda nel "promuovere la sicurezza nazionale e la leadership tecnologica americana" (Shikhar Gupta/CNBC)](https://www.techmeme.com/261203/p68#a261203p68)** — *(Techmeme)*
+  - 📌 **Sintesi:** Shikhar Gupta / CNBC: Nvidia afferma che la testimonianza di Jensen Huang di giovedì dimostra l'"ampio impegno" dell'azienda nel "promuovere la sicurezza nazionale e la leadership tecnologica americana" - La testimonianza pubblica di Jensen Huang di giovedì ha dimostrato l'"ampio impegno di Nvidia a collaborare con il governo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `💻 Tecnologia & Cyber` [L'uomo muore dopo aver mangiato una bistecca al formaggio, aggravando il mistero dell'allergia legata alle zecche](https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** I ricercatori non sanno ancora perché i morsi di zecca a volte scatenano reazioni allergiche mortali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-04 03:00 CET`_
