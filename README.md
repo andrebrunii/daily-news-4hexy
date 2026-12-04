@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026
 ### «Messico, Sheinbaum ottimista su un accordo commerciale con gli Usa; I conservatori dell’UE formalizzeranno la rottura · Fonti: Il Congresso degli Stati Uniti si avvicina a regole più severe»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--04_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-04 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Più ricavi in Brianza ma i margini sono sotto pressione](https://www.ilsole24ore.com/art/piu-ricavi-brianza-ma-margini-sono-sotto-pressione-AJ2tdxaC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Ricavi ancora in crescita mentre i margini sono in riduzione, anche se quasi nove aziende su dieci riescono comunque a chiudere i conti in utile. E’ un quadro mediamente positivo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Carlo III riceve Mulino a Buckingham Palace, è la prima volta per Panama](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/04/carlo-iii-riceve-mulino-a-buckingham-palace-e-la-prima-volta-per-panama_21bb67be-b4ba-47ed-837e-194a3e9e487e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Sostegno britannico al presidente di Panama dopo il sisma
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🔭 Ricerca & Spazio` [Le aquile che cacciano babbuini di dimensioni umane potrebbero riscrivere la storia della nostra evoluzione](https://www.sciencedaily.com/releases/2026/12/261202080908.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I ricercatori hanno scoperto che le aquile predano babbuini adulti abbastanza grandi da rivaleggiare con alcuni dei nostri primi antenati umani, ribaltando le ipotesi di lunga data sui predatori dei primati. I risultati suggeriscono che le minacce mortali provenienti dall’alto potrebbero aver contribuito a modellare l’evoluzione della cooperazione e della comunicazione umana.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Chiedi a Ethan: l'Universo ha avuto inizio con l'inflazione o con il Big Bang?](https://bigthink.com/starts-with-a-bang/universe-begin-inflation-big-bang/)** — *(Big Think)*
+  - 📌 **Sintesi:** Forse la domanda più grande in tutto l’Universo è quella delle nostre origini ultime: da dove veniamo, come siamo arrivati ​​qui e come è iniziato tutto? Per quasi tutta la storia umana, questa è stata una domanda senza risposta scientifica, e che di solito sfociava in un appello alla religione, alla mitologia o alla filosofia: un regno che sembrava andare oltre...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-04 08:00 CET`_
