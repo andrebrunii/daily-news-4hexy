@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+_Aggiornamento registrato il `2026-12-04 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Brasile, il Pcc presente in 36 Paesi cerca accordi con le mafie locali](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/04/brasile-il-pcc-presente-in-36-paesi-cerca-accordi-con-le-mafie-locali_9086438e-0db5-4cf5-a6a1-1f5801151e2e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La procura anti-crimine: nessuna sfida ai clan italiani, ma accordi d'affari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[2] `🇪🇺 Unione Europea & Policy` [L'UE terrà un appello con Witkoff e Kushner sui colloqui di pace in Ucraina](https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Le discussioni fanno seguito a un accordo tra i leader dell’UE su un nuovo formato per la partecipazione del blocco ai colloqui.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [Re Carlo e i leader dell'IA svelano i Principi della Dumfries House per l'IA, una serie di 10 principi guida non vincolanti per lo sviluppo responsabile dell'IA (Politico)](https://www.techmeme.com/261204/p16#a261204p16)** — *(Techmeme)*
+  - 📌 **Sintesi:** Politico: Re Carlo e i leader dell'intelligenza artificiale svelano i principi della Dumfries House per l'intelligenza artificiale, una serie di 10 principi guida non vincolanti per lo sviluppo responsabile dell'intelligenza artificiale — LONDRA - Re Carlo III ha riunito venerdì i membri dell'élite dell'intelligenza artificiale per lanciare una serie di principi guida per lo sviluppo dell'intelligenza artificiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [Vinci hardware, oggetti da collezione e altro ancora nell'Ars Technica Charity Drive 2026](https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Aiutati a vincere premi aiutandoci a raccogliere fondi per buone cause.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
 _Aggiornamento registrato il `2026-12-04 15:00 CET`_
