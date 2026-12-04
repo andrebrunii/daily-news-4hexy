@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
+_Aggiornamento registrato il `2026-12-04 14:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Cinque morti in un incidente con esplosivi in ​​un centro nucleare russo, dicono i funzionari](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-04 10:00 CET).
+  - 📌 **Sintesi:** I funzionari affermano che "non vi è alcuna minaccia per le persone o per l'ambiente" dopo l'incidente avvenuto in un importante centro di ricerca nella città di Sarov.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[2] `🌍 Geopolitica & Mondo` [Dall'Ue altri 1,8 miliardi a Kiev per difesa aerea, anche il Samp-T](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/dallue-altri-18-miliardi-a-kiev-per-difesa-aerea-anche-il-samp-t_3ec11f14-01a6-4d29-9c2d-ac684ff2ac2a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` [Pichetto Fratin, 'stop industria siderurgica mostra debolezze del nostro Paese'](https://www.ansa.it/sito/notizie/economia/2026/12/04/pichetto-fratin-stop-industria-siderurgica-mostra-debolezze-del-nostro-paese_f3b7ee95-d1ea-4be5-abb1-18770d607e3a.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il ministro dell'Ambiente: "Valutiamo prosecuzione Interconnector"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [STMicro accetta di acquisire PICadvanced, specialista in fotonica, per una somma non rivelata, in quanto espanderà le capacità di produzione di chip per soddisfare la domanda dei data center (Mauro Orru/Wall Street Journal)](https://www.techmeme.com/261204/p10#a261204p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mauro Orru / Wall Street Journal: STMicro accetta di acquisire lo specialista di fotonica PICadvanced per una somma non rivelata, in quanto espande le capacità di produzione di chip per soddisfare la domanda dei data center — L'accordo è per una somma non rivelata e dovrebbe chiudersi entro la fine dell'anno — STMicroelectronics ha dichiarato di aver raggiunto un accordo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
 _Aggiornamento registrato il `2026-12-04 13:00 CET`_
