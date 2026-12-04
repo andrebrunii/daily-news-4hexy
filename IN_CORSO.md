@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
+_Aggiornamento registrato il `2026-12-04 06:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Rinnovabili, nasce Meridius con focus sull’Italia e un budget da 80 milioni](https://www.ilsole24ore.com/art/rinnovabili-nasce-meridius-focus-sull-italia-e-budget-80-milioni-AJwzYXbC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Iniziativa dei francesi di Andera Partners con il family office libanese collegato a Indevco. Già in portafoglio impianti solari per 212 MW
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[2] `🌍 Geopolitica & Mondo` [Edmundo González è atterrato a Caracas, 'Resta ancora molto da fare'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/04/edmundo-gonzalez-e-atterrato-a-caracas-resta-ancora-molto-da-fare_1de94019-7f75-429d-b33b-dcee1fdcc2ab.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Abbraccio con Machado in aeroporto, la fase 'esige particolare prudenza'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: Il Congresso degli Stati Uniti si avvicina a regole più severe per l’esportazione di chip e strumenti di intelligenza artificiale per la Cina, mentre il senatore Tim Scott sostiene l’aggiunta di tre progetti di legge a un pacchetto di difesa da approvare (Maggie Eastland/Bloomberg)](https://www.techmeme.com/261204/p2#a261204p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Maggie Eastland / Bloomberg: Fonti: Il Congresso degli Stati Uniti si avvicina a regole più severe per l'esportazione di chip di intelligenza artificiale e strumenti per la produzione di chip per la Cina, mentre il senatore Tim Scott sostiene l'aggiunta di tre progetti di legge a un pacchetto di difesa da approvare - Il Congresso si sta avvicinando all'approvazione di restrizioni più severe sulle vendite dei chip di intelligenza artificiale di Nvidia Corp.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🧬 Scienza & Scoperte` [Una rara pulsar in fuga sfreccia lontano da casa](https://www.nature.com/articles/d41586-026-03915-1)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 04 dicembre 2026; doi:10.1038/d41586-026-03915-1 Una supernova ha spinto l'oggetto a una velocità così elevata che è fuggito dal suo habitat stellare e si è guadagnato il soprannome di Speedy.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
 _Aggiornamento registrato il `2026-12-04 05:00 CET`_
