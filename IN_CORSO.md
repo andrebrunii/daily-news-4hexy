@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+_Aggiornamento registrato il `2026-12-04 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Messico, Sheinbaum ottimista su un accordo commerciale con gli Usa](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/04/messico-sheinbaum-ottimista-su-un-accordo-commerciale-con-gli-usa_a59e9f42-59fa-49b3-8fde-317a43e6a1c8.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Nessun cedimento su Costituzione ed energia, atteso l'incontro con Trump
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌐 Scacchiere Globale` [La Russia colpisce un centro commerciale mentre un'ondata di attacchi mortali provoca il caos a Kiev](https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il volume di droni e missili ha sopraffatto le difese aeree e causato spargimenti di sangue a Kiev.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: almeno un direttore di Nvidia ha esortato Jensen Huang a dimettersi a novembre o ad affrontare un possibile licenziamento; Huang ha detto al Congresso che il consiglio non gli ha chiesto di andarsene (Rohan Goswami/Semafor)](https://www.techmeme.com/261203/p66#a261203p66)** — *(Techmeme)*
+  - 📌 **Sintesi:** Rohan Goswami / Semafor: Fonti: almeno un direttore di Nvidia ha esortato Jensen Huang a dimettersi a novembre per non rischiare un possibile licenziamento; Huang ha detto al Congresso che il consiglio non gli ha chiesto di andarsene: il CEO di Nvidia Jensen Huang ha detto martedì ai senatori di aver presentato le dimissioni di sua spontanea volontà.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🏦 Mercati Globali` [Anthropic entrerà a far parte dell’indice Nasdaq-100 secondo le regole di ingresso rapido per le società di nuova quotazione](https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Anthropic entrerà a far parte dell'indice Nasdaq-100 a dicembre nell'ambito di un processo di inclusione accelerato per le società di nuova quotazione, ha affermato Nasdaq.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
 _Aggiornamento registrato il `2026-12-04 02:00 CET`_
