@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
+_Aggiornamento registrato il `2026-12-04 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Le autorità russe: 'Incidente al centro nucleare di Sarov, 5 morti nello staff. Nessun rischio per la popolazione'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/le-autorita-russe-incidente-al-centro-nucleare-di-sarov-5-morti-nello-staff.-nessun_82847e36-d60e-4565-af03-2e7f164ea46c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Durante un intervento di manutenzione, gravi conseguenze'. Nel sito si sviluppano e testano armi nucleari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[2] `🇪🇺 Unione Europea & Policy` [La tassa digitale è una “nocciolina” per le Big Tech, afferma il capo della concorrenza dell’UE](https://www.politico.eu/article/tech-tax-is-peanuts-for-big-tech-eu-competition-chief-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** "Non battiamo ciglio", dice Teresa Ribera mentre l'UE prepara una tassa del 3% sui giganti della tecnologia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Passeggeri record per Ryanair in Italia (905.000) per il ponte dell'Immacolata](https://www.ansa.it/sito/notizie/economia/2026/12/04/passeggeri-record-per-ryanair-in-italia-905.000-per-il-ponte-dellimmacolata_254a288d-bd0c-40cb-a5c9-6abed2faad90.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Incremento del 4% rispetto allo stesso periodo dello scorso anno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` [Le azioni Neocloud crollano mentre il WSJ segnala la debolezza dei ricavi di OpenAI nel quarto trimestre](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Secondo il WSJ, OpenAI, produttore di ChatGPT, sta restando indietro rispetto agli obiettivi di fatturato interni per il quarto trimestre, il che potrebbe pesare su una potenziale IPO nel 2027.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
 _Aggiornamento registrato il `2026-12-04 10:00 CET`_
