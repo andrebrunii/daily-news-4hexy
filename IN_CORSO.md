@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 5 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-04 23:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Protezione civile, la Liguria investe 13 milioni sulla rete radio digitale](https://www.ilsole24ore.com/art/protezione-civile-liguria-investe-13-milioni-rete-radio-digitale-AJV9VAbC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Le comunicazioni di emergenza, sul territorio della Regione Liguria, diventano digitali col supporto di Leonardo e, d’ora in poi, consentiranno di dotare la Protezione civile, e tutte le principali componenti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Ha speso milioni per il suo ex marito e la sua famiglia, poi l'hanno brutalmente uccisa](https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L'omicidio di Abby Choi è uno dei casi di omicidio più famosi che abbiano mai scosso Hong Kong.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [Nvidia afferma che la presentazione degli utili trimestrali subirà ritardi](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Nvidia ha dichiarato in una dichiarazione che non sarà in grado di presentare in tempo la dichiarazione degli utili trimestrali alla SEC.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🤖 IA & Frontiera Tech` [YouTube taglia i diritti d'abbonamento per la musica creata dall'intelligenza artificiale, affermando di aver assistito a un diluvio di "musica a basso sforzo" che sta sottraendo "denaro agli artisti umani" (Anna Nicolaou/Financial Times)](https://www.techmeme.com/261204/p35#a261204p35)** — *(Techmeme)*
+  - 📌 **Sintesi:** Anna Nicolaou / Financial Times: YouTube taglia i diritti d'abbonamento per la musica creata dall'intelligenza artificiale, affermando di aver assistito a un diluvio di "musica a basso sforzo" che sta sottraendo "denaro agli artisti umani" - La piattaforma afferma che la "musica a basso sforzo" sta sottraendo denaro agli artisti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-04 22:00 CET`_
