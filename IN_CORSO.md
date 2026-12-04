@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 4 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--04-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
+_Aggiornamento registrato il `2026-12-04 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Mentre missili e droni colpiscono l’Europa, quale sarà il futuro della NATO?](https://www.politico.eu/podcast/brussels-playbook-podcast/as-missiles-and-drones-hit-europe-whats-next-for-nato/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presentato da TikTok.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `📈 Economia & Mercati` [Triangolo industriale Nord-Ovest, la crescita passa per l’integrazione degli aeroporti](https://www.ilsole24ore.com/art/triangolo-industriale-nord-ovest-crescita-passa-l-integrazione-aeroporti-AJ1caTbC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Assolombarda, Unione industriali di Torino e Confindustria Genova sostengono la creazione di un maxi-polo con gli scali di Milano, Torino e Genova
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Promemoria: Brian Armstrong, CEO di Coinbase, definisce un "codice rosso" per dare priorità alla sicurezza post-quantistica, affermando che è stato "preparato per anni" e che gli aggiornamenti sono "in corso" (Lloyd Lee/Business Insider)](https://www.techmeme.com/261203/p71#a261203p71)** — *(Techmeme)*
+  - 📌 **Sintesi:** Lloyd Lee / Business Insider: Nota: Brian Armstrong, CEO di Coinbase, definisce un "codice rosso" per dare priorità alla sicurezza post-quantistica, affermando che è stato "preparato per anni" e che gli aggiornamenti sono "in corso" - Il CEO di Coinbase, Brian Armstrong, ha definito un "codice rosso" in una nota aziendale giovedì...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `🔭 Ricerca & Spazio` [Questo popolare alimento fermentato potrebbe aiutare a eliminare le nanoplastiche dal corpo](https://www.sciencedaily.com/releases/2026/12/261202040834.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Un batterio benefico isolato dal kimchi può offrire un modo inaspettato per aiutare il corpo a eliminare le nanoplastiche. Il batterio ha dimostrato una notevole capacità di catturare minuscole particelle di plastica, anche in condizioni simili a quelle dell’intestino umano. I topi trattati con il probiotico hanno espulso più del doppio delle nanoplastiche rispetto ai topi non trattati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
 _Aggiornamento registrato il `2026-12-04 04:00 CET`_
