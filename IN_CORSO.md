@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 6 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-05 23:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Hezbollah afferma che sta lanciando un movimento politico per difendere la propria esistenza](https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L'operazione arriva dopo giorni di proteste da parte dei sostenitori di Hezbollah, segnando una significativa escalation delle tensioni politiche in Libano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio come condizione per continuare a vendere combustibili fossili](https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Le regole potrebbero aiutare a convogliare il denaro verso una tecnologia considerata vitale per affrontare il cambiamento climatico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: quest'anno SoftBank ha acquisito la divisione statunitense della società di data center SkyVault AI, ma poi l'ha ceduta quando sono aumentate le preoccupazioni sui suoi legami con Megaspeed (The Information)](https://www.techmeme.com/261205/p14#a261205p14)** — *(Techmeme)*
+  - 📌 **Sintesi:** Le informazioni: Fonti: quest'anno SoftBank ha acquisito il ramo statunitense della società di data center SkyVault AI, ma poi l'ha ceduta man mano che crescevano le preoccupazioni sui suoi legami con Megaspeed - All'inizio di quest'anno, SoftBank Group ha acquisito l'entità aziendale statunitense di SkyVault AI, una giovane società di data center guidata in parte da un ex dirigente...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Il ritardo di 10 Q di Nvidia aumenta l'ansia degli investitori per la testimonianza di Huang](https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Gli investitori sono ansiosi di vedere se la testimonianza al Congresso del CEO di Nvidia Jensen Huang è in linea con la contabilità ufficiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-05 22:00 CET`_
