@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 6 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-06 00:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Sito fiscale greco temporaneamente messo offline a causa di un attacco informatico](https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Le autorità greche stanno indagando sulla portata e sulle origini dell'hacking, che ha preso di mira i sistemi governativi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🤖 IA & Frontiera Tech` [Analisti sul mercato delle obbligazioni societarie statunitensi nel 2027: Citigroup vede l’emissione di obbligazioni in dollari da parte degli hyperscaler in calo di oltre il 10%, Barclays vede l’offerta in tutte le valute in calo di circa il 12% (Bloomberg)](https://www.techmeme.com/261205/p15#a261205p15)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Analisti sul mercato delle obbligazioni societarie statunitensi nel 2027: Citigroup vede l’emissione di obbligazioni in dollari da parte degli hyperscaler in calo di oltre il 10%, Barclays vede l’offerta in tutte le valute in calo di circa il 12% — Dopo una corsa a capofitto per alimentare la corsa all’intelligenza artificiale, Big Tech potrebbe finalmente abbandonare il più grande mercato delle obbligazioni societarie.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [I nostri strumenti più potenti non riescono ancora a trovare dimensioni nascoste](https://bigthink.com/series/the-big-think-interview/instruments-hidden-dimensions/)** — *(Big Think)*
+  - 📌 **Sintesi:** Allunga un tubo da giardino attraverso un campo e da lontano sembra una linea, la sua dimensione circolare nascosta dalla scala. Il fisico Brian Greene, autore di The Elegant Universe e Until the End of Time, sostiene che il nostro universo potrebbe funzionare allo stesso modo: i calcoli della teoria delle stringhe richiedono sei o sette dimensioni extra di spazio, e potrebbero raggomitolarsi ad ogni...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `💶 Macro & Finanza UE` [>>>ANSA/ Cala la domanda di gas in Asia e il prezzo scende in Europa](https://www.ansa.it/sito/notizie/economia/2026/12/05/ansa-cala-la-domanda-di-gas-in-asia-e-il-prezzo-scende-in-europa_f9ffa0c5-61e5-4fc2-b3b8-e1d2bb82dfea.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il Qatar mette le mani avanti, forza maggiore sul Gnl per 3 anni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-05 23:00 CET`_
