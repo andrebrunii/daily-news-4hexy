@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 5 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+_Aggiornamento registrato il `2026-12-05 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Paraguay, al via seconda fase rimborsi per i risparmiatori coinvolti nel crac bancario](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/05/paraguay-al-via-seconda-fase-rimborsi-per-i-risparmiatori-coinvolti-nel-crac_4538b2b2-f667-49d8-9124-1b88f1959ed4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il piano prevede la restituzione dei depositi a oltre il 98% dei clienti di Ueno Bank
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Le azioni Nvidia crollano e i mercati statunitensi scivolano a causa delle continue preoccupazioni sull’intelligenza artificiale](https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Diverse questioni chiave nel settore della tecnologia e dell’intelligenza artificiale pesavano sugli investitori, spingendo al ribasso le principali azioni dell’intelligenza artificiale e i mercati statunitensi in generale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[3] `🤖 IA & Frontiera Tech` [Melurna: l'analisi del traffico di rete rileva che otto banche statunitensi condividevano i SSN degli utenti con inserzionisti di terze parti, come Reddit e X, durante il processo di richiesta (Zack Whittaker/TechCrunch)](https://www.techmeme.com/261204/p49#a261204p49)** — *(Techmeme)*
+  - 📌 **Sintesi:** Zack Whittaker / TechCrunch: Melurna: l'analisi del traffico di rete rileva che otto banche statunitensi condividevano i SSN degli utenti con inserzionisti di terze parti, come Reddit e X, durante il processo di richiesta — Quando richiedi un conto bancario statunitense, potresti aspettarti di dover condividere il tuo numero di previdenza sociale (SSN) per i controlli dei precedenti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `💻 Tecnologia & Cyber` [Un idiota canadese fa infuriare i vigili del fuoco di Los Angeles e viene beccato dall'ICE dopo una bravata sui social media](https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** LA ha utilizzato più di 100 persone e 2 elicotteri per cercare l'uomo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
 _Aggiornamento registrato il `2026-12-05 03:00 CET`_
