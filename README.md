@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 5 Dicembre 2026
 ### «Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro; L'ex consigliere di Trump John Bolton incarcerato per aver gestito · Il download: I satelliti respiratori e l’acquisizione dell’industria»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-05 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Angst um die Ukraine und Deutschlands Führungsrolle. Con Claudia Maggiore](https://www.politico.eu/podcast/berlin-playbook-podcast/angst-um-die-ukraine-und-deutschlands-fuhrungsrolle-mit-claudia-major/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presente da YouTube.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Trump nomina Mike Waltz nuovo portavoce della Casa Bianca](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/trump-nomina-mike-waltz-nuovo-portavoce-della-casa-bianca_332c872e-4294-4f8c-a756-6d99a8feddc6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dal primo gennaio 2027, l'annuncio sul social Truth
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Trascrizione: Jensen Huang ha detto ai legislatori che il segretario al Commercio Howard Lutnick era il suo contatto principale nell'amministrazione Trump, a parte il presidente (Alicia Diaz/Bloomberg)](https://www.techmeme.com/261204/p48#a261204p48)** — *(Techmeme)*
+  - 📌 **Sintesi:** Alicia Diaz / Bloomberg: Trascrizione: Jensen Huang ha detto ai legislatori che il segretario al Commercio Howard Lutnick era il suo contatto principale nell'amministrazione Trump a parte il presidente - L'amministratore delegato di Nvidia Corp. Jensen Huang ha detto ai legislatori che il segretario al commercio Howard Lutnick era il suo contatto principale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🧬 Scienza & Scoperte` `🔄 AGGIORNAMENTO` [Cosa sta succedendo con l’intelligenza artificiale e la crittografia di Internet?](https://www.nature.com/articles/d41586-026-03989-x)** — *(Nature Research)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-01 04:00 CET).
+  - 📌 **Sintesi:** Natura, Pubblicato online: 04 dicembre 2026; doi:10.1038/d41586-026-03989-x Riassumiamo una settimana che ha visto voci, un algoritmo di decifrazione di codici quantistici e chiamate che sollecitano la migrazione alla crittografia post-quantistica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-05 05:00 CET`_
