@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Sabato 5 Dicembre 2026
-### «Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro; L'ex consigliere di Trump John Bolton incarcerato per aver gestito · YouTube taglia i diritti d'abbonamento per la musica creata»
+### «Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro; L'ex consigliere di Trump John Bolton incarcerato per aver gestito · Il download: I satelliti respiratori e l’acquisizione dell’industria»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-05 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Cuba, pilota canadese trattenuto in Florida dopo il blitz su L'Avana](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/05/cuba-pilota-canadese-trattenuto-in-florida-dopo-il-blitz-su-lavana_ef8ed428-ed58-43c1-b09f-3b1bb5264ad9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Con lui viaggiava il cane Mexicali, anch'esso preso in custodia dagli agenti federali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Cronaca Europea` [Mercosur, Lula avverte Milei: gli accordi commerciali unilaterali "superano la linea rossa"](https://it.euronews.com/2026/12/04/mercosur-lula-avverte-milei-gli-accordi-commerciali-unilaterali-superano-la-linea-rossa)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il presidente brasiliano ha avvertito che il Brasile potrebbe negoziare da solo accordi commerciali, in risposta ad Argentina e Uruguay che puntano a intese individuali con Paesi terzi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Riepilogo della trascrizione: Jensen Huang ha detto "Non ricordo" 138 volte e "Non lo so" 122 volte durante la sua testimonianza a porte chiuse il 1 dicembre (Associated Press)](https://www.techmeme.com/261204/p44#a261204p44)** — *(Techmeme)*
+  - 📌 **Sintesi:** Associated Press: Riepilogo della trascrizione: Jensen Huang ha detto "Non ricordo" 138 volte e "Non so" 122 volte durante la sua testimonianza a porte chiuse il 1° dicembre — Il CEO di Nvidia Jensen Huang ha testimoniato di non sapere o di non ricordare più di 200 volte durante la sua intervista privata...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `⚡ Futuro & Deep Tech` [Il download: I satelliti respiratori e l’acquisizione dell’industria farmaceutica da parte dell’intelligenza artificiale](https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. I motori a respirazione d'aria sono in corsa per le orbite terrestri più basse È in corso una corsa internazionale per il dominio sull'orbita terrestre molto bassa, la regione dello spazio più vicina al nostro pianeta...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-05 01:00 CET`_
