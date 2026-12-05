@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 5 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,25 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
+_Aggiornamento registrato il `2026-12-05 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Board of peace, 'accuse ad Hamas di sfruttare sofferenza a Gaza, inaccettabile'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/board-of-peace-accuse-ad-hamas-di-sfruttare-sofferenza-a-gaza-inaccettabile_f875f0d4-b422-4eac-bada-789aa1165263.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'In un contesto di gravi inondazioni e di un peggioramento delle condizioni invernali'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Da 'Signalgate' all'addetto stampa della Casa Bianca: chi è il nuovo portavoce di Trump, Mike Waltz?](https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-05 06:00 CET).
+  - 📌 **Sintesi:** Waltz subentrerà a gennaio, dopo che il ruolo è rimasto vacante dopo il mandato di cinque giorni di Katie Zacharia a ottobre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Bitcoin ancora in calo, scende sotto i 42.000 dollari](https://www.ansa.it/sito/notizie/economia/2026/12/05/bitcoin-ancora-in-calo-scende-sotto-i-42.000-dollari_4a95ba2d-a1d4-4701-9e8f-6cfb3a8d5b73.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-30 16:00 CET).
+  - 📌 **Sintesi:** Per la prima volta in quasi tre anni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Il CEO di Nvidia Huang ha detto ai legislatori della Camera che non riusciva a ricordare i dettagli chiave su Megaspeed, come mostrano le trascrizioni dell'udienza a porte chiuse](https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-05 02:00 CET).
+  - 📌 **Sintesi:** Durante la sua testimonianza, Huang ha detto ai parlamentari della Camera "Non ricordo" quasi 140 volte e "Non lo so" più di 120 volte, secondo la trascrizione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
 _Aggiornamento registrato il `2026-12-05 14:00 CET`_
