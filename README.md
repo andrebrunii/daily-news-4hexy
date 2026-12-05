@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 5 Dicembre 2026
 ### «Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro; L'ex consigliere di Trump John Bolton incarcerato per aver gestito · Dichiarazione: Nvidia sta rivalutando alcune spedizioni di prodotti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-05 12:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Natale, acquisti in calo ma dalle tredicesime 48,6 miliardi per i consumi](https://www.ilsole24ore.com/art/natale-acquisti-calo-ma-tredicesime-486-miliardi-i-consumi-AJZTw7cC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il livello più alto di sempre, stabile la spesa media per famiglia. Per i regali di Natale spesa complessiva di 8,4 miliardi di euro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Coalizione saudita, 'attacco Houthi al porto di Fasaran, danni ma nessuna vittima'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/coalizione-saudita-attacco-houthi-al-porto-di-fasaran-danni-ma-nessuna-vittima_479c35d8-f378-4e81-b072-44bd87af179e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Intercettato e distrutto un drone lanciato verso Riad
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Per il gas 3/o ribasso settimanale consecutivo a 80,2 euro ad Amsterdam](https://www.ansa.it/sito/notizie/economia/2026/12/05/per-il-gas-3o-ribasso-settimanale-consecutivo-a-802-euro-ad-amsterdam_8965e156-595d-434a-a9e4-aa64fbcb98ca.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** I contratti future sul mese di gennaio hanno chiuso in calo dell'1,53%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[4] `🧬 Scienza & Scoperte` [“Tempi entusiasmanti”: i trattamenti con cellule staminali per l’insufficienza cardiaca si dimostrano promettenti](https://www.nature.com/articles/d41586-026-03930-2)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 04 dicembre 2026; doi:10.1038/d41586-026-03930-2 La corsa per sviluppare tessuti ingegnerizzati per i cuori danneggiati si infiamma.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-05 11:00 CET`_
