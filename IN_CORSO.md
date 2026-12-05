@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 5 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
+_Aggiornamento registrato il `2026-12-05 10:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Gruppo Grimaldi investe 600 milioni per cinque maxi navi ecologiche](https://www.ilsole24ore.com/art/gruppo-grimaldi-investe-600-milioni-cinque-maxi-navi-ecologiche-AJ0slUcC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il gruppo Grimaldi investirà complessivamente 600 milioni di dollari sulla realizzazione di cinque nuove navi ammonia ready (pronte, cioè, a essere convertite a propulsione con ammoniaca, appena questo tipo di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Mantenere l’intelligenza artificiale sotto il controllo umano o rischiare l’estinzione, avverte l’investitore antropico](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il miliardario Jaan Tallinn ha detto alla BBC che se i governi non agiranno sull’intelligenza artificiale si aspetta “l’estinzione umana nei prossimi anni”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[3] `💶 Macro & Finanza UE` [Ponte 8 dicembre, prenotate 7 camere su 10, trainano i turisti stranieri](https://www.ansa.it/sito/notizie/economia/2026/12/05/ponte-8-dicembre-prenotate-7-camere-su-10-trainano-i-turisti-stranieri_a5833d2b-b992-43cd-bac6-b3a78394c291.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Assoturismo Confesercenti, prenotazioni rallentano ma il giorno in più compensa il calo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Dichiarazione: Nvidia sta rivalutando alcune spedizioni di prodotti da Taiwan per la conformità con la legge statunitense, mentre cresce il controllo su come i suoi chip AI più avanzati hanno raggiunto la Cina (Bloomberg)](https://www.techmeme.com/261205/p7#a261205p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Documento: Nvidia sta rivalutando alcune spedizioni di prodotti a Taiwan per la conformità con la legge statunitense, mentre cresce il controllo su come i suoi chip AI più avanzati hanno raggiunto la Cina - Nvidia Corp. ha detto che sta rivalutando alcune spedizioni di prodotti a Taiwan per la conformità con la legge statunitense, mentre il produttore di chip deve affrontare un controllo crescente...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
 _Aggiornamento registrato il `2026-12-05 09:00 CET`_
