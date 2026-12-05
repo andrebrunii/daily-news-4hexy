@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Sabato 5 Dicembre 2026
-### «Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro; L'ex consigliere di Trump John Bolton incarcerato per aver gestito · Dichiarazione: Nvidia sta rivalutando alcune spedizioni di prodotti»
+### «Mosca “non accetterà mai” l’adesione dell’Ucraina alla NATO, afferma; Trump sulla proposta polacca di abbattere i missili russi: "Dipende · Mentre quest’anno gli Stati Uniti e la Cina hanno ampliato il loro»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-05 17:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Mosca “non accetterà mai” l’adesione dell’Ucraina alla NATO, afferma il russo Lavrov](https://www.politico.eu/article/russia-sergey-lavrov-never-accept-ukraine-nato-membership/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Sergey Lavrov ha citato una dichiarazione di Trump del 2025 per sostenere che il presidente degli Stati Uniti sostiene la posizione di lunga data del Cremlino.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌍 Geopolitica & Mondo` [Ue, attacchi sistematici russi sui civili in Ucraina possibili crimini di guerra](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/05/ue-attacchi-sistematici-russi-sui-civili-in-ucraina-possibili-crimini-di-guerra_88383b7a-8fe6-4018-af02-704750951f89.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'Alta rappresentante Kallas a nome dei 27, 'Mosca cerca di provocare crisi umanitaria'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `💶 Macro & Finanza UE` [ASviS, 'in manovra servono risorse per adattamento ai cambiamenti climatici'](https://www.ansa.it/sito/notizie/economia/2026/12/05/asvis-in-manovra-servono-risorse-per-adattamento-ai-cambiamenti-climatici_fd468af8-ccc8-484a-a4dd-e0f165c3439c.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il co-fondatore Giovannini, 'nei programmi elettorali questione climatica sia al centro'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Mentre quest’anno gli Stati Uniti e la Cina hanno ampliato il loro vantaggio nell’intelligenza artificiale, rimodellando l’ordine economico, gran parte del mondo è stato lasciato fuori a guardare dentro e diviso in campi (Jeanna Smialek/New York Times)](https://www.techmeme.com/261205/p9#a261205p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jeanna Smialek / New York Times: Mentre quest’anno gli Stati Uniti e la Cina hanno ampliato il loro vantaggio nell’intelligenza artificiale, rimodellando l’ordine economico, gran parte del mondo è stata lasciata fuori a guardare dentro e divisa in campi – Gran parte del mondo è stata lasciata fuori mentre due superpotenze rimodellano l’ordine economico. Lo sconvolgimento ci sta dividendo in campi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-05 16:00 CET`_
