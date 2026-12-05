@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Sabato 5 Dicembre 2026
-### «L'ex consigliere di Trump John Bolton incarcerato per aver gestito male; La Lagarde della BCE si dirige a Davos · YouTube taglia i diritti d'abbonamento per la musica creata»
+### «Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro; L'ex consigliere di Trump John Bolton incarcerato per aver gestito · YouTube taglia i diritti d'abbonamento per la musica creata»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-05 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Argentina, liquido ocra in mare dopo incendio in uno stabilimento chimico](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/05/argentina-liquido-ocra-in-mare-dopo-incendio-in-uno-stabilimento-chimico_619c9a41-534c-4ccf-aa69-acd6eea39ec9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Indagini sulla possibile contaminazione della costa patagonica, vietato fare il bagno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Cronaca Europea` [Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro"](https://it.euronews.com/2026/12/04/trump-sulla-proposta-polacca-di-abbattere-i-missili-russi-dipende-da-loro)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Trump è intervenuto sulla richiesta della Polonia di poter abbattere missili e droni russi sopra l'Ucraina, prima che entrino nello spazio aereo polacco. Il presidente Usa ha affermato che la decisione spetta ai Paesi interessati
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🔭 Ricerca & Spazio` [Il popolare integratore per il dolore articolare con glucosamina è collegato a una progressione più rapida dell'Alzheimer](https://www.sciencedaily.com/releases/2026/12/261203012316.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I ricercatori hanno scoperto un legame preoccupante tra la glucosamina, un popolare integratore per la salute delle articolazioni, e una probabilità maggiore del 25% di progredire da un lieve deterioramento cognitivo alla demenza. I risultati indicano una disfunzione metabolica nascosta che potrebbe contribuire alla progressione dell’Alzheimer e potrebbe offrire un nuovo obiettivo per il trattamento.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Nvidia ritarda il rapporto 10-Q e indaga sull'ex capo delle vendite per i rapporti con il cliente](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-04 23:00 CET).
+  - 📌 **Sintesi:** Nvidia ha dichiarato in una dichiarazione che non sarà in grado di presentare in tempo la dichiarazione degli utili trimestrali alla SEC.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-05 00:00 CET`_
