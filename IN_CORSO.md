@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 5 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+_Aggiornamento registrato il `2026-12-05 07:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Camion prende fuoco in una galleria autostradale, almeno 22 morti in Cina](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/05/camion-prende-fuoco-in-una-galleria-autostradale-almeno-22-morti-in-cina_69ccc1ec-a98e-4acd-b4e0-0691ea2c3108.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La tragedia in un tunnel di Jinkeng nella provincia del Fujian
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌐 Scacchiere Globale` [Pilota salvato dopo l'abbattimento di un aereo da caccia americano nello Stretto di Hormuz](https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Donald Trump dice che il pilota "è in ottima forma" e "nessuno sa esattamente cosa sia successo all'aereo".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Google rilascia la prima beta di Android 18, passando a una cadenza di aggiornamento bisettimanale anziché mensile; Android 17 Beta 1 è stato lanciato nel febbraio 2026 (Abner Li/9to5Google)](https://www.techmeme.com/261204/p47#a261204p47)** — *(Techmeme)*
+  - 📌 **Sintesi:** Abner Li/9to5Google: Google rilascia la prima beta di Android 18, passando a una cadenza di aggiornamento bisettimanale invece che a rilasci mensili; Android 17 Beta 1 è stato lanciato nel febbraio 2026: con Android 17 QPR2 lanciato su Pixel il mese scorso e 17 QPR3 attualmente in fase di test, Google oggi lancia Android 18 Beta 1.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏛️ Filosofia & Idee` [Le donne dovrebbero essere re?](https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Il trono è stato costruito per gli uomini che governano con la forza. Ma le donne hanno guidato diversamente – e ora abbiamo bisogno di loro per affrontare le crisi odierne – di Zachary H Garfield Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
 _Aggiornamento registrato il `2026-12-05 06:00 CET`_
