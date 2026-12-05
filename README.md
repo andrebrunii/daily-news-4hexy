@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 5 Dicembre 2026
 ### «Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro; L'ex consigliere di Trump John Bolton incarcerato per aver gestito · Il download: I satelliti respiratori e l’acquisizione dell’industria»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-05 08:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Baretta: Il Comune di Napoli fuori dal disavanzo nel 2030, in anticipo di 2 anni](https://www.ilsole24ore.com/art/baretta-comune-napoli-fuori-disavanzo-2030-anticipo-2-anni-AJ0USacC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** L’assessore al Bilancio delinea l’attuale quadro economico e patrimoniale dell’Ente e la situazione delle aziende partecipate. E ricorda: «Cinque anni fa partivamo con un buco di 5 miliardi»
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[2] `🌐 Scacchiere Globale` ["È ingiusto": i sudafricani hanno votato per il cambiamento e alcuni non sono contenti del ritorno dell'ANC](https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Nonostante abbia ottenuto il maggior numero di voti nel cuore economico di Gauteng, il procuratore distrettuale è stato escluso dal potere dall’ANC.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Ibiden, produttore giapponese di substrati per chip e fornitore di Nvidia, prevede di creare quattro nuovi stabilimenti, che dovrebbero iniziare a funzionare a partire dal 2030, con un investimento di circa 12,5 miliardi di dollari (Yuki Naganawa/Nikkei Asia)](https://www.techmeme.com/261205/p4#a261205p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Yuki Naganawa / Nikkei Asia: Ibiden, produttore giapponese di substrati per chip e fornitore di Nvidia, prevede di creare quattro nuove fabbriche, che dovrebbero iniziare a funzionare a partire dal 2030, con un investimento di circa 12,5 miliardi di dollari — Gifu, Giappone — Il produttore giapponese di substrati per chip e fornitore di Nvidia Ibiden ha dichiarato lunedì che prevede di creare quattro nuovi edifici industriali...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` `🔄 AGGIORNAMENTO` [Siamo sull’orlo della più grande scoperta della storia](https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations/)** — *(Big Think)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-03 23:00 CET).
+  - 📌 **Sintesi:** Nell'estate del 1950, Enrico Fermi interruppe un dibattito all'ora di pranzo sui dischi volanti a Los Alamos con una domanda: dove sono tutti? La Via Lattea contiene centinaia di miliardi di stelle, la maggior parte con pianeti, e ha avuto dieci miliardi di anni per produrre civiltà. Non ne abbiamo ancora trovato uno. In questa raccolta, astronomi e scienziati coprono il Fermi...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-05 07:00 CET`_
