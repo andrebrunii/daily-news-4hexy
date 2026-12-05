@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 5 Dicembre 2026
 ### «Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro; L'ex consigliere di Trump John Bolton incarcerato per aver gestito · Dichiarazione: Nvidia sta rivalutando alcune spedizioni di prodotti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-05 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Gambia vota per presidenziali a turno unico, favorito di poco l'uscente Barrow](https://www.ansa.it/sito/notizie/mondo/africa/2026/12/05/gambia-vota-per-presidenziali-a-turno-unico-favorito-di-poco-luscente-barrow_5ac56f25-9f29-4dd7-8d65-5311fb6266e6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Candidato a terzo mandato, conta su divisione avversari. Urne aperte fino alle 18
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Cinque ostaggi stranieri uccisi e sequestrati nell'attacco militante alla miniera pakistana](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Secondo quanto riferito, australiani e sudafricani sono tra gli ostaggi del progetto minerario Reko Diq in Balochistan.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Cgia Mestre, la tredicesima del 2026 vale 44,2 miliardi](https://www.ansa.it/sito/notizie/economia/2026/12/05/cgia-mestre-la-tredicesima-del-2026-vale-442-miliardi_164da832-5c30-4aa7-814d-3184ec6acf38.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Per i regali di Natale spesa contratta di un terzo rispetto a dieci anni fa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Sensor Tower: X ha registrato un aumento del tempo medio trascorso dagli utenti di circa il 40% da inizio anno fino alla fine di novembre; Instagram, YouTube, TikTok sono rimasti più o meno gli stessi, mentre Reddit è diminuito (Moses Sternstein/a16z)](https://www.techmeme.com/261205/p5#a261205p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Moses Sternstein / a16z: Sensor Tower: X ha registrato un aumento del tempo medio trascorso dagli utenti di circa il 40% da inizio anno fino alla fine di novembre; Instagram, YouTube, TikTok sono rimasti più o meno gli stessi, mentre Reddit è diminuito: ci sono state almeno tre volte (ma probabilmente di più) in cui X fka Twitter è stata dichiarata un'app morta che cammina (post-acquisizione).
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-05 10:00 CET`_

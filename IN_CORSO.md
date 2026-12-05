@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 5 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
+_Aggiornamento registrato il `2026-12-05 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Gambia vota per presidenziali a turno unico, favorito di poco l'uscente Barrow](https://www.ansa.it/sito/notizie/mondo/africa/2026/12/05/gambia-vota-per-presidenziali-a-turno-unico-favorito-di-poco-luscente-barrow_5ac56f25-9f29-4dd7-8d65-5311fb6266e6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Candidato a terzo mandato, conta su divisione avversari. Urne aperte fino alle 18
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Cinque ostaggi stranieri uccisi e sequestrati nell'attacco militante alla miniera pakistana](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Secondo quanto riferito, australiani e sudafricani sono tra gli ostaggi del progetto minerario Reko Diq in Balochistan.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Cgia Mestre, la tredicesima del 2026 vale 44,2 miliardi](https://www.ansa.it/sito/notizie/economia/2026/12/05/cgia-mestre-la-tredicesima-del-2026-vale-442-miliardi_164da832-5c30-4aa7-814d-3184ec6acf38.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Per i regali di Natale spesa contratta di un terzo rispetto a dieci anni fa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Sensor Tower: X ha registrato un aumento del tempo medio trascorso dagli utenti di circa il 40% da inizio anno fino alla fine di novembre; Instagram, YouTube, TikTok sono rimasti più o meno gli stessi, mentre Reddit è diminuito (Moses Sternstein/a16z)](https://www.techmeme.com/261205/p5#a261205p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Moses Sternstein / a16z: Sensor Tower: X ha registrato un aumento del tempo medio trascorso dagli utenti di circa il 40% da inizio anno fino alla fine di novembre; Instagram, YouTube, TikTok sono rimasti più o meno gli stessi, mentre Reddit è diminuito: ci sono state almeno tre volte (ma probabilmente di più) in cui X fka Twitter è stata dichiarata un'app morta che cammina (post-acquisizione).
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
 _Aggiornamento registrato il `2026-12-05 10:00 CET`_
