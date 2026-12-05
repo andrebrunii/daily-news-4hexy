@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 6 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-05 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Pasdaran, cinque petroliere colpite mentre tentavano di attraversare Hormuz](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/pasdaran-cinque-petroliere-colpite-mentre-tentavano-di-attraversare-hormuz_9c81b52f-8d3a-4eaf-be8d-993b9e76a2f3.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [I legali di Luigi Mangione chiedono la pena massima di 25 anni mentre amici e familiari attestano il suo carattere](https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Luigi Mangione, 28 anni, si è dichiarato colpevole ad agosto delle accuse federali per l'omicidio nel 2024 del CEO di UnitedHealthcare Brian Thompson.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏦 Mercati Globali` [L’interruzione di Hormuz è costata al Qatar “miliardi e miliardi di dollari”, ha detto il ministro dell’Energia alla CNBC](https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il ministro dell’Energia, che è anche amministratore delegato di QatarEnergy, ha affermato che le principali espansioni vengono ritardate perché le attrezzature non possono essere spedite attraverso lo Stretto di Hormuz.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[4] `🔭 Ricerca & Spazio` [Quasi 10.000 pazienti rivelano cosa funziona davvero per il dolore da artrite al ginocchio](https://www.sciencedaily.com/releases/2026/12/261202040559.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Un’analisi di 139 studi clinici che hanno coinvolto quasi 10.000 persone ha rilevato che i tutori per il ginocchio, l’idroterapia e l’esercizio fisico erano i trattamenti non farmacologici più promettenti per l’artrosi del ginocchio. Sorprendentemente, queste semplici terapie hanno sovraperformato diverse alternative high-tech, offrendo un potenziale modo per alleviare il dolore e ripristinare la mobilità senza i rischi di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-05 21:00 CET`_
