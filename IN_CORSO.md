@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 5 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--05-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
+_Aggiornamento registrato il `2026-12-05 05:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Caccia F-16 Usa precipita vicino a Hormuz, pilota salvato da nave-drone americana](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/caccia-f-16-usa-precipita-vicino-a-hormuz-pilota-salvato-da-nave-drone-americana_412cf30f-a4ea-4de9-85f6-42e76f5c6dd3.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Wsj, al lavoro per capire le cause dell'incidente
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇪🇺 Unione Europea & Policy` [Eliminare “Air France” dal nome aziendale della compagnia aerea irrita la destra francese](https://www.politico.eu/article/dropping-air-france-from-airlines-corporate-name-riles-french-right/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il rebranding arriva mentre il gruppo di compagnie aeree cresce per coprire più compagnie aeree nazionali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Stellantis: Exor, famiglia Peugeot e Bpifrance confermano la fiducia in Filosa](https://www.ansa.it/sito/notizie/economia/2026/12/04/stellantis-exor-famiglia-peugeot-e-bpifrance-confermano-la-fiducia-in-filosa_2af98f5c-704c-4791-ae96-8fba763c6ef6.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Robert Peugeot a Bloomberg, 'ha mandato chiaro: ripristinare le performance dell'azienda'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` [Bitcoin affronta una corsa contro il tempo per prepararsi alla minaccia quantistica](https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La sfida per Bitcoin non è solo risolvere il problema quantistico, ma convincere la sua comunità decentralizzata a concordare una soluzione e metterla in atto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
 _Aggiornamento registrato il `2026-12-05 04:00 CET`_
