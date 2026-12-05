@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 5 Dicembre 2026
 ### «Mosca “non accetterà mai” l’adesione dell’Ucraina alla NATO, afferma; Trump sulla proposta polacca di abbattere i missili russi: "Dipende · Mentre quest’anno gli Stati Uniti e la Cina hanno ampliato il loro»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-05 18:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Venezuela, attaccato il corteo della leader dell'opposizione Machado](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/05/venezuela-attaccato-il-corteo-della-leader-dellopposizione-machado_4d704b1d-5c7a-4c4f-aa68-4170afd33219.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lancio di oggetti durante un pellegrinaggio, nessun ferito. Colpita anche la stampa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Cuba condanna gli aerei che lanciano volantini per “violazione” del suo spazio aereo](https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il presidente Miguel Diaz Canel ha affermato che l'incidente avvenuto nella capitale cubana, L'Avana, è "una chiara provocazione controrivoluzionaria".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[3] `💶 Macro & Finanza UE` [Legambiente, 'a Roma in 20mila per La Terra chiamó-Insieme per il clima'](https://www.ansa.it/sito/notizie/economia/2026/12/05/legambiente-a-roma-in-20mila-per-la-terra-chiamo-insieme-per-il-clima_9d22cbb1-c2aa-4b9c-9002-f10e0f84226e.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Elisa madrina dell'iniziativa, in piazza esponenti di cultura, spettacolo e scienza
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[4] `🤖 IA & Frontiera Tech` [Il CFO di OpenAI afferma che la sua attività pubblicitaria "ha annualizzato un tasso di esecuzione di 3 miliardi di dollari" dopo il Cyber ​​Monday, "meno di un mese" dopo aver raggiunto i 2 miliardi di dollari, ma "ci vorrà un po'" per stabilizzarsi (Julie Bort/TechCrunch)](https://www.techmeme.com/261205/p11#a261205p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Julie Bort / TechCrunch: Il CFO di OpenAI afferma che la sua attività pubblicitaria "ha annualizzato un tasso di esecuzione di 3 miliardi di dollari" dopo il Cyber ​​Monday, "meno di un mese" dopo aver raggiunto i 2 miliardi di dollari, ma "ci vorrà un po'" per stabilizzarsi: OpenAI aveva raggiunto circa 50 miliardi di dollari di entrate annualizzate entro la fine di novembre, dicono fonti al Wall Street Journal.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-05 17:00 CET`_
