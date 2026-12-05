@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 5 Dicembre 2026
 ### «Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro; L'ex consigliere di Trump John Bolton incarcerato per aver gestito · Dichiarazione: Nvidia sta rivalutando alcune spedizioni di prodotti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-05 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Uccise il Ceo di UnitedHealth, i legali di Mangione chiedono 25 anni di carcere](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/uccise-il-ceo-di-unitedhealth-i-legali-di-mangione-chiedono-25-anni-di-carcere_da895beb-8a98-498d-8532-79ad812fe34a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` ["Non c'è modo di prepararsi": gli americani che hanno assistito alle esecuzioni dei plotoni di esecuzione](https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La fucilazione dell'attentatore di Fort Hood, prevista per sabato, sarà la prima esecuzione militare dal 1945.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💻 Tecnologia & Cyber` [TikTok ha diffuso video di lookmaxxing e di autolesionismo su account falsi di adolescenti](https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** I ricercatori affermano che un video consigliato su quattro violava le politiche di sicurezza di TikTok.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `🧬 Scienza & Scoperte` [OpenAI rivendica un'altra svolta matematica mentre la congettura di Poincaré cade sull'intelligenza artificiale](https://www.nature.com/articles/d41586-026-03994-0)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 05 dicembre 2026; doi:10.1038/d41586-026-03994-0 OpenAI afferma che un modello di intelligenza artificiale ha ribaltato una congettura di vecchia data in topologia, chiudendo una saga secolare se i risultati saranno verificati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-05 15:00 CET`_
