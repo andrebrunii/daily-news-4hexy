@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 5 Dicembre 2026
 ### «Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro; L'ex consigliere di Trump John Bolton incarcerato per aver gestito · Dichiarazione: Nvidia sta rivalutando alcune spedizioni di prodotti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-05 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Capo MI6, 'da IA rischi potenzialmente catastrofici, Cina e Occidente collaborino'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/05/capo-mi6-da-ia-rischi-potenzialmente-catastrofici-cina-e-occidente-collaborino_75032235-3d6e-4809-9f0f-481f1ec29a82.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Blaise Metreweli: 'La guerra con la Russia non è inevitabile ma ci aspettano tempi duri'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇪🇺 Unione Europea & Policy` [La Gran Bretagna non sta cercando una “sconfitta strategica” contro la Russia, afferma in un raro discorso la principale spia britannica](https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La propaganda russa che pretendeva di mostrare che i leader francesi e britannici complottavano per impadronirsi di Kaliningrad era "falsa", ha detto il capo dell'MI6 Blaise Metreweli in un discorso in Qatar.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` [Mocio (Assiom Forex), 2027 incerto ma Pil in crescita e Bce 'colomba'](https://www.ansa.it/sito/notizie/economia/2026/12/05/mocio-assiom-forex-2027-incerto-ma-pil-in-crescita-e-bce-colomba_07d66823-56ec-4f94-9d18-4e20b73f3cbd.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Presidente associazione, sull'Ia non c'è rischio bolla, resta un traino
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Pilota americano di F-16 in buone condizioni dopo l'abbattimento di un caccia vicino all'Iran, dicono le forze armate statunitensi](https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-05 07:00 CET).
+  - 📌 **Sintesi:** Centcom ha detto che il pilota dell'F-16 è stato salvato a seguito di un'espulsione di emergenza vicino alla costa dell'Oman, aggiungendo che l'incidente è sotto inchiesta.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-05 12:00 CET`_
