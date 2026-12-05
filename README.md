@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 5 Dicembre 2026
 ### «Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro; L'ex consigliere di Trump John Bolton incarcerato per aver gestito · Dichiarazione: Nvidia sta rivalutando alcune spedizioni di prodotti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-05 14:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Municipi di Gaza dichiarano lo stato di disastro, 'crisi senza precedenti'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/municipi-di-gaza-dichiarano-lo-stato-di-disastro-crisi-senza-precedenti_0c0d7980-3038-41a1-9b4c-810cebd7515a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Appello all'Onu dopo le forti piogge, 'soccorsi dai Paesi confinanti, aprire i valichi'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [Amazon Italia Logistica: accordi con i sindacati su premi, sicurezza, salute e tutele](https://www.ilsole24ore.com/art/sindacati-siglati-amazon-italia-logistica-accordi-premi-sicurezza-salute-e-tutele-AJVBf7cC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** «Sottoscritte con Amazon Italia Logistica tre ipotesi di accordo riguardanti premio di risultato, utilizzo delle tecnologie come il divieto di profilazione di lavoratori e lavoratrici, politiche occupazionali, innalzamento dei diritti,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `💶 Macro & Finanza UE` [Su euro digitale si cerca intesa Ue il 9, 'accesso universale' ma nodo sanzioni](https://www.ansa.it/sito/notizie/economia/2026/12/05/su-euro-digitale-si-cerca-intesa-ue-il-9-accesso-universale-ma-nodo-sanzioni_8b086e67-d5f8-41ea-a093-0f77a7ce358f.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Possibile rinvio delle misure a tutela dei sanzionati. Ipotesi clausola di revisione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [Un numero crescente di persone si rivolge a bambole per adulti dotate di intelligenza artificiale sia per l’intimità fisica che per la connessione emotiva mentre l’isolamento sociale aumenta a livello globale (K. Oanh Ha/Bloomberg)](https://www.techmeme.com/261205/p8#a261205p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** K. Oanh Ha / Bloomberg: Un numero crescente di persone si rivolge a bambole per adulti alimentate dall'intelligenza artificiale sia per l'intimità fisica che per la connessione emotiva mentre l'isolamento sociale aumenta a livello globale - Nel 2023, Jace Colvin era impegnata a gestire la sua attività di massaggi. Divorziata e con poco tempo per uscire con qualcuno, le mancava la presenza confortante di un ragazzo in casa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-05 13:00 CET`_
