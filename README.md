@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 5 Dicembre 2026
 ### «Trump sulla proposta polacca di abbattere i missili russi: "Dipende da loro; L'ex consigliere di Trump John Bolton incarcerato per aver gestito · Il download: I satelliti respiratori e l’acquisizione dell’industria»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--05_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-05 09:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Esercito Iran, 'l'F-16 Usa è stato abbattuto da fuoco amico, da un altro F-16'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/esercito-iran-lf-16-usa-e-stato-abbattuto-da-fuoco-amico-da-un-altro-f-16_08543863-cae5-4c5c-a421-4a36167b16ca.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo che il Pentagono aveva parlato di probabile abbattimento da parte di Teheran
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇪🇺 Cronaca Europea` [Repubblica Ceca, a Lidečko diavoli e San Nicola animano antica tradizione pagana](https://it.euronews.com/video/2026/12/05/repubblica-ceca-a-lidecko-diavoli-e-san-nicola-animano-antica-tradizione-pagana)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Diavoli e Tristi Mietitori si sono uniti a San Nicola nel villaggio ceco orientale di Lidečko. Si ritiene che la tradizione pre-natalizia, vecchia di secoli, affondi le sue radici in rituali pagani.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Un approfondimento sugli annunci hardware Re:Invent 2026 di Amazon, tra cui Trainium4, Trn3SR e Graviton5, mentre Amazon si prepara a vendere i suoi chip esternamente (SemiAnalysis)](https://www.techmeme.com/261205/p6#a261205p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** SemiAnalysis: un approfondimento sugli annunci hardware Re:Invent 2026 di Amazon, tra cui Trainium4, Trn3SR e Graviton5, mentre Amazon si prepara a vendere i suoi chip esternamente: Amazon continua a creare uno slancio impressionante nel suo portafoglio interno di hardware e silicio. Lo abbiamo notato per la prima volta nella nostra immersione profonda su Trainium2...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Christine Lagarde nominata per la guida del Forum di Davos](https://www.ansa.it/sito/notizie/economia/2026/12/04/christine-lagarde-nominata-per-la-guida-del-forum-di-davos_429a008e-6c31-4571-a7f2-4b8aa53f435a.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-04 19:00 CET).
+  - 📌 **Sintesi:** 'Onorata dall'offerta di Davos, agirò in linea con le procedure Bce'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-05 08:00 CET`_
