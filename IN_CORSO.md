@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 6 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
+_Aggiornamento registrato il `2026-12-06 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Draghi, 'la debolezza dei governi europei è figlia dell'inazione'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_f9183c69-6433-4151-9e6b-aba23ed79017.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Populismi di segno opposto usano paura e speranza per giungere a conclusioni simili'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Cronaca Europea` [Le notizie del giorno | 06 dicembre 2026 - Pomeridiane](https://it.euronews.com/video/2026/12/06/le-notizie-del-giorno-06-dicembre-2026-pomeridiane)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Segui l'attualità dall'Europa e dal mondo del 06 dicembre 2026. Ricevi le ultime notizie su economia, spettacolo, politica, cultura, viaggi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Boom dei prezzi dei biglietti aerei per le feste, fino a 561 euro per andare a Catania](https://www.ansa.it/sito/notizie/economia/2026/12/06/assoutenti-prezzi-aerei-fuori-controllo-fino-a-560-euro-per-volare_30aded63-b3b9-4a0f-ab65-8a475d88d324.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-06 11:00 CET).
+  - 📌 **Sintesi:** Non incide il calo del prezzo dei carburanti a novembre. Occhio ad extracosti sui voli low cost
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` [Chuck Schumer non cercherà la rielezione nel 2028 dopo aver fatto un tentativo di estrometterlo dalla carica di leader democratico al Senato](https://www.cnbc.com/2026/12/06/chuck-schumer-will-not-seek-reelection-2028.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il senatore di New York Chuck Schumer, dopo aver respinto un tentativo di estrometterlo dalla carica di leader democratico al Senato, intende annunciare che non cercherà la rielezione nel 2028.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
 _Aggiornamento registrato il `2026-12-06 12:00 CET`_
