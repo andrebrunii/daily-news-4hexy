@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 6 Dicembre 2026
 ### «Il piano dei colloqui di pace in Ucraina prevede un percorso per allentare; L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio · Alla domanda su Alice Huang, il direttore della CIA John Ratcliffe»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-06 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Rinnovabili, dal 7 dicembre al via le aste FerX per gli incentivi fino a 5 GW](https://www.ilsole24ore.com/art/rinnovabili-7-dicembre-via-aste-ferx-gli-incentivi-fino-5-gw-AJWmhPcC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il Gse ha pubblicato i bandi di gara: per il fotovoltaico fino a un massimo di 3,5 GW, per l’eolico 1,4 GW. Il termine entro il 17 dicembre
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[2] `🌍 Geopolitica & Mondo` [Le Pen assicura, 'incontrerò Zelensky'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/le-pen-assicura-incontrero-zelensky_d778afcf-93db-4ddc-8886-449cb1b6ba06.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Meloni contenta ma con lei non ho parlato di Ucraina'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [L'estate calda del 2026 spingerà i prezzi dei beni alimentari](https://www.ansa.it/sito/notizie/economia/2026/12/06/lestate-calda-del-2026-spingera-i-prezzi-dei-beni-alimentari_6c318712-3417-47eb-ba02-8618108ae5b6.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-06 15:00 CET).
+  - 📌 **Sintesi:** Studio con Bce, perdita complessiva produzione economica 112 miliardi nel 2026 in Ue
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🤖 IA & Frontiera Tech` [Il ministro degli affari britannico respinge le richieste di una nuova legge sull’intelligenza artificiale dopo gli avvertimenti del primo ministro, del re e del capo dell’MI6, affermando che potrebbe costare al Regno Unito l’accesso ai modelli di frontiera (Kiran Stacey/The Guardian)](https://www.techmeme.com/261206/p8#a261206p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kiran Stacey / The Guardian: Il ministro degli affari britannico respinge le richieste di una nuova legge sull'intelligenza artificiale dopo gli avvertimenti del primo ministro, del re e del capo dell'MI6, affermando che potrebbe costare al Regno Unito l'accesso ai modelli di frontiera - Jonathan Reynolds afferma che la mossa metterebbe a rischio l'accesso britannico alla tecnologia all'avanguardia sviluppata all'estero
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-06 18:00 CET`_
