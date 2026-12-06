@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 6 Dicembre 2026
 ### «L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio; Sito fiscale greco temporaneamente messo offline a causa · Gli avvocati vedono le testimonianze di Jensen Huang»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-06 06:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Venezuela: attacco al corteo di Machado, Rodriguez invita alla calma](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/06/venezuela-attacco-al-corteo-di-machado-rodriguez-invita-alla-calma_8e9f4ada-f9a2-4a7f-8f6a-c32a1a5cfb4d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La presidente ad interim: 'Chiedo la fine delle violenze politiche'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `💶 Macro & Finanza UE` [Immacolata: albero per 9 famiglie su 10: in 3,6 milioni scelgono quello vero](https://www.ansa.it/sito/notizie/economia/2026/12/05/immacolata-albero-per-9-famiglie-su-10-in-36-milioni-scelgono-quello-vero_38f9a2f8-49eb-426e-9164-ede4f3802557.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Indagine Coldiretti/Ixè, spesa media di 45 euro, cresce svolta green con addobbi naturali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💻 Tecnologia & Cyber` [Trump vuole sconcertantemente che il vaccino MMR venga diviso; La FDA lo sta perseguendo in modo sconcertante: rapporto](https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** L’idea di dividere l’MMR in dosi separate si basa sulla disinformazione anti-vaccino.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🌍 Geopolitica & Mondo` [Media, missili e droni ucraini su impianto chimico russo](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/media-missili-e-droni-ucraini-su-impianto-chimico-russo_960f6731-2841-4f2d-a673-d5e1a1ae820f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A Redkino, nella regione di Tver. Almeno dieci le esplosioni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-06 05:00 CET`_
