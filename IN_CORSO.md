@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 6 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+_Aggiornamento registrato il `2026-12-06 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Zelensky, 'gli Usa non mi hanno invitato al G20, è un errore'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_453fa3b9-7df2-4bb4-a3fa-756385e0de9c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Ma hanno chiamato Putin che non andrà. Chi comanda la politica quindi, lui o Trump?'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Surfista muore nell'attacco di uno squalo nell'Australia orientale](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-06 07:00 CET).
+  - 📌 **Sintesi:** La polizia ha identificato il surfista come il 22enne Phillip Davies, riferiscono i media locali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Come essere felici due volte](https://bigthink.com/mini-philosophy/how-to-be-happy-twice/)** — *(Big Think)*
+  - 📌 **Sintesi:** Devo ammettere qualcosa che mi rende piuttosto poco cool: rileggerò spesso i miei messaggi. Non tutti i messaggi, ovviamente, e non di tutte le persone, ma rileggo messaggi che mi danno gioia. Ho scoperto che se sono un po' giù di morale, o anche solo annoiato, posso prendere il telefono e portare la mente a fare una passeggiata lungo Happy Memory Lane. Ho una chat di gruppo in...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `💶 Macro & Finanza UE` [Bozza condono, silenzio-assenso anche con vincoli paesaggistici](https://www.ansa.it/sito/notizie/economia/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_3d55ecb0-346f-45cc-9726-3e1288e6ace4.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Soprintendenze, stop ai pareri negativi dopo ottobre 2027. Maglie più larghe per sanatorie
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
 _Aggiornamento registrato il `2026-12-06 15:00 CET`_
