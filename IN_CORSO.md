@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 6 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
+_Aggiornamento registrato il `2026-12-06 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Allerta a Singapore per virus delle zecche in espansione in Asia](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/06/allerta-a-singapore-per-virus-delle-zecche-in-espansione-in-asia_29370105-623a-4331-9b4b-7135cb4bab75.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ricercatori ASTAR e Cina studiano patogeno Sftsv senza vaccino
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🏦 Mercati Globali` [La Cina ha le emissioni di carbonio più alte del mondo. È anche il più grande esportatore mondiale di tecnologia verde, per chilometri](https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le vaste emissioni di carbonio della Cina e la sua enorme spinta verso la tecnologia verde dipingono un quadro complesso.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `💶 Macro & Finanza UE` [Immacolata boom, dalle piste da sci ai mercatini di Natale è pienone](https://www.ansa.it/sito/notizie/economia/2026/12/05/immacolata-boom-dalle-piste-da-sci-ai-mercatini-di-natale-e-pienone_19e899c7-a9f4-4526-9bc2-2bf5b252a7bc.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Record di turisti. Per le feste 2026 circa 900 bazar natalizi e 12,5 milioni di visitatori
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🌍 Geopolitica & Mondo` [Brasile, Lula sottoposto a due interventi chirurgici a San Paolo](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/06/brasile-lula-sottoposto-a-due-interventi-chirurgici-a-san-paolo_19e8f06f-d535-419b-b40c-debff84ae67d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Rimossa una lesione tumorale della pelle ed eseguita una blefaroplastica
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
 _Aggiornamento registrato il `2026-12-06 01:00 CET`_
