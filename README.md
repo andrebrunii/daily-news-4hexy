@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 6 Dicembre 2026
 ### «Il piano dei colloqui di pace in Ucraina prevede un percorso per allentare; L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio · Alla domanda su Alice Huang, il direttore della CIA John Ratcliffe»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-06 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, i tassi sono troppo alti, ci serve un taglio drastico](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/06/trump-i-tassi-sono-troppo-alti-ci-serve-un-taglio-drastico_0f44f58b-d6c2-4ae0-bbef-5cdd8c5db712.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente, non c'è vera inflazione, c'e inflazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[2] `🌐 Scacchiere Globale` ["Tagliare i contatti con la mia famiglia è stato devastante, ma ho trovato la pace"](https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Alcuni giovani in Africa si stanno allontanando dalla visione tradizionale della vita familiare e stanno diventando più individualisti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🏦 Mercati Globali` [L’intelligenza artificiale sta cambiando il mercato del lavoro, anche se non sta uccidendo posti di lavoro](https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** L’intelligenza artificiale non ha causato massicce perdite di posti di lavoro negli Stati Uniti, ma i dati mostrano che sta cambiando le assunzioni, la ricerca di lavoro e il modo in cui i dipendenti trascorrono il loro tempo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🔭 Ricerca & Spazio` [La svolta nella fusione nucleare potrebbe aiutare a sbloccare l’energia del Sole sulla Terra](https://www.sciencedaily.com/releases/2026/12/261202080914.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati dell’EPFL hanno sviluppato una nuova teoria che potrebbe aiutare a superare una delle maggiori sfide della fusione nucleare: mantenere il plasma surriscaldato sufficientemente stabile da produrre energia in modo efficiente. Da più di quattro decenni, i ricercatori sanno che riscaldare il plasma oltre una soglia critica riduce drasticamente la turbolenza e impedisce al calore di fuoriuscire.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-06 16:00 CET`_
