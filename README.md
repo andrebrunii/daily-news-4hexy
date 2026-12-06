@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 6 Dicembre 2026
 ### «L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio; Ars bionica, avviata un ricerca fondi da 13,5 milioni di euro · Gli avvocati vedono le testimonianze di Jensen Huang»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-06 09:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Israele afferma di aver preso di mira il capo militare di Hamas nell'attacco notturno a Gaza](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-06 08:00 CET).
+  - 📌 **Sintesi:** Non è chiaro se Nafiz Sabih, il quinto capo dell'ala militare di Hamas dall'inizio della guerra di Gaza, sia stato ucciso nell'attacco.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `📈 Economia & Mercati` [Tav Torino-Lione, gallerie realizzate al 31%, 22 i chilomentri del Tunnel di base](https://www.ilsole24ore.com/art/tav-torino-lione-gallerie-realizzate-31percento-22-chilomentri-tunnel-base-AJO9QbcC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** A Torino la CIG per fare il punto su cantieri e fine lavori, confermata al 2033 - La fresa in territorio francese scava a regime, a Chiomonte è attesa nel 2028. Rocca (Telt): «Attualmente abbiamo in piedi un Grant con l’Europa per 700 milioni, nuovo accordo per ulteriori risorse nel prossimo settenato»
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Gli economisti che studiano l’impatto dell’intelligenza artificiale sui mercati del lavoro stanno ora confrontandosi con i suoi effetti sulla loro stessa professione, dove le competenze trasversali umane potrebbero diventare più importanti (Delphine Strauss/Financial Times)](https://www.techmeme.com/261206/p4#a261206p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Delphine Strauss / Financial Times: Gli economisti che studiano l'impatto dell'intelligenza artificiale sui mercati del lavoro stanno ora affrontando i suoi effetti sulla loro stessa professione, dove le competenze trasversali umane potrebbero diventare più importanti — Le competenze trasversali che non possono essere replicate dalla tecnologia potrebbero diventare più importanti nell'insegnamento dell'economia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🏦 Mercati Globali` [L’intelligenza artificiale sta cambiando il duro lavoro dell’ingegneria. Ciò potrebbe aiutare a risolvere la carenza di competenze?](https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il crescente utilizzo di tecnologie come l’intelligenza artificiale, i droni e i gemelli digitali sta cambiando la professione di ingegnere.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-06 08:00 CET`_
