@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Domenica 6 Dicembre 2026
-### «L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio; La Francia dimezza nel 2027 i visti turistici per i russi e limita · Alla domanda su Alice Huang, il direttore della CIA John Ratcliffe»
+### «Il piano dei colloqui di pace in Ucraina prevede un percorso per allentare; L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio · Alla domanda su Alice Huang, il direttore della CIA John Ratcliffe»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-06 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Ecuador, tre morti e numerosi dispersi dopo le forti piogge a Manabí](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/06/ecuador-tre-morti-e-numerosi-dispersi-dopo-le-forti-piogge-a-manabi_b0f13bdb-4433-4033-a895-0d69d2d7b0c5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Effetti di El Nino. A San Vicente oltre cento abitazioni colpite
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` `🔄 AGGIORNAMENTO` [Il piano dei colloqui di pace in Ucraina prevede un percorso per allentare le sanzioni contro la Russia](https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-04 16:00 CET).
+  - 📌 **Sintesi:** I funzionari europei hanno delineato un quadro per i negoziati, ma affermano che il processo è bloccato perché Putin non mostra alcun interesse per la pace.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `💶 Macro & Finanza UE` [Eventi climatici estremi spingeranno prezzi alimentari nei prossimi mesi in Ue](https://www.ansa.it/sito/notizie/economia/2026/12/06/eventi-climatici-estremi-spingeranno-prezzi-alimentari-nei-prossimi-mesi-in-ue_dd71cabe-f2f6-41c5-813f-a2b87fbbf840.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Studio con Bce, perdita compelssiva produzione economica 112 miliardi nel 2026
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🔭 Ricerca & Spazio` [Una causa nascosta e potenzialmente curabile dell’alta pressione sanguigna può colpire milioni di persone](https://www.sciencedaily.com/releases/2026/12/261203012630.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto picchi ormonali notturni nascosti che potrebbero spiegare perché una causa comune e potenzialmente curabile dell’ipertensione spesso non viene diagnosticata. Un innovativo dispositivo indossabile potrebbe aiutare i medici a rilevare queste anomalie in anticipo, prevenendo potenzialmente infarti, ictus e altri gravi problemi di salute.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-06 14:00 CET`_
