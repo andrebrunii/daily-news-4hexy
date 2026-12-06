@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-06 23:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Paesi Bassi, marcia a L'Aia per difendere la Corte penale internazionale](https://it.euronews.com/video/2026/12/06/paesi-bassi-marcia-a-laia-per-difendere-la-corte-penale-internazionale)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Centinaia di manifestanti hanno marciato a L'Aia domenica 6 dicembre 2026 per esprimere solidarietà alla Corte penale internazionale (CPI), che deve affrontare le sanzioni dell'amministrazione Trump.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [L’Iran afferma che le donne possono andare in moto, ma solo se indossano l’hijab](https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Teheran ha lanciato un programma che consente alle donne di ricevere la patente motociclistica, a condizioni imposte dalla polizia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🏦 Mercati Globali` [Nessuna prova Huang, Nvidia ha commesso un crimine ma le indagini continuano, dice il procuratore generale Todd Blanche](https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I pubblici ministeri stanno indagando su Nvidia, ma fino ad oggi il produttore di chip si è dimostrato un buon cittadino aziendale, ha detto Blanche.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🔭 Ricerca & Spazio` [Le persone che vivono fino a 100 anni condividono una caratteristica sorprendente dei batteri intestinali](https://www.sciencedaily.com/releases/2026/12/261202080902.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto una funzione potenzialmente protettiva dei batteri intestinali associata a un’eccezionale longevità umana. Il potenziamento di questa attività con batteri ingegnerizzati ha migliorato la salute metabolica nei topi anziani, indicando una nuova promettente strategia per un invecchiamento più sano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-06 22:00 CET`_
