@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 6 Dicembre 2026
 ### «Il piano dei colloqui di pace in Ucraina prevede un percorso per allentare; L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio · Alla domanda su Alice Huang, il direttore della CIA John Ratcliffe»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-06 18:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Hezbollah in Libano promette proteste a oltranza contro il governo](https://it.euronews.com/2026/12/06/hezbollah-in-libano-promette-proteste-a-oltranza-contro-il-governo)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Hezbollah ha rifiutato di disarmarsi finché Israele non si ritirerà dalle aree che occupa nel sud del Libano, alcune delle quali sono state rase al suolo dalle esplosioni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌍 Geopolitica & Mondo` [Verso lo sconto di pena per Jair Bolsonaro con il sì della Corte suprema](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/06/verso-lo-sconto-di-pena-per-jair-bolsonaro-con-il-si-della-corte-suprema_9b3f9e23-c5c5-46f4-80db-086c7502108a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Sei giudici su dieci favorevoli alla legge che ricalcola le condanne per il golpe
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Apple deve reinventare iOS per l’era dell’intelligenza artificiale; fonti: Apple valuta un App Store per agenti AI, esplora la sostituzione di TechWoven; Il dispositivo di OpenAI è costruito attorno a Dots (Mark Gurman/Bloomberg)](https://www.techmeme.com/261206/p7#a261206p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mark Gurman / Bloomberg: Apple deve reinventare iOS per l'era dell'intelligenza artificiale; fonti: Apple valuta un App Store per agenti AI, esplora la sostituzione di TechWoven; Il dispositivo di OpenAI è costruito attorno a Dots: l'azienda discute della creazione di un App Store per agenti AI. … Apple deve ripensare il software dell'iPhone per l'era dell'intelligenza artificiale, non sostituire l'iPhone stesso.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` [Rivoluzione a Wall Street, da oggi i listini aperti tutta la notte](https://www.ansa.it/sito/notizie/economia/2026/12/06/rivoluzione-a-wall-street-da-oggi-i-listini-aperti-tutta-la-notte_4094a76e-8e61-4151-a379-dabda113f289.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Preparativi di due anni. Contrattazioni 23 ore al giorno per 5 giorni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-06 17:00 CET`_
