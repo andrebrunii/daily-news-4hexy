@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 6 Dicembre 2026
 ### «L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio; Sito fiscale greco temporaneamente messo offline a causa · Gli avvocati vedono le testimonianze di Jensen Huang»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-06 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Brasile, Jair Bolsonaro dimesso dopo 15 giorni di ricovero in ospedale](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/06/brasile-jair-bolsonaro-dimesso-dopo-15-giorni-di-ricovero-in-ospedale_ce3174cc-59a3-4377-83bc-c38ccd43ed63.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo le cure per sub-occlusione intestinale e polmonite torna ai domiciliari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[2] `🇪🇺 Cronaca Europea` [Feijóo, il futuro premier spagnolo senza inglese divide il web](https://it.euronews.com/2026/12/05/feijoo-il-futuro-premier-spagnolo-senza-inglese-divide-il-web)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Alberto Núñez Feijóo, prossimo premier spagnolo, ha ammesso di non parlare inglese. Online c'è chi lo giudica imbarazzante o inaccettabile, altri ricordano che interpreti e diffusione globale dello spagnolo rendono la questione marginale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [La sconfitta di Jensen Huang a Washington mette in difficoltà gli sviluppatori di intelligenza artificiale open source](https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Jensen Huang di Nvidia è stato un campione dell'intelligenza artificiale open source. Il suo scandalo ha preoccupato la comunità per il futuro della tecnologia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` [Perché l’intelligenza artificiale da sola non può porre fine alla disuguaglianza linguistica nella scienza](https://www.nature.com/articles/d41586-026-03959-3)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 04 dicembre 2026; doi:10.1038/d41586-026-03959-3 Il supporto linguistico dovrebbe essere trattato come un'infrastruttura scientifica condivisa, non un privilegio disponibile solo per coloro che se lo possono permettere.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-06 00:00 CET`_

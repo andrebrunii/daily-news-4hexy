@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 6 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
+_Aggiornamento registrato il `2026-12-06 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Brasile, Jair Bolsonaro dimesso dopo 15 giorni di ricovero in ospedale](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/06/brasile-jair-bolsonaro-dimesso-dopo-15-giorni-di-ricovero-in-ospedale_ce3174cc-59a3-4377-83bc-c38ccd43ed63.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo le cure per sub-occlusione intestinale e polmonite torna ai domiciliari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[2] `🇪🇺 Cronaca Europea` [Feijóo, il futuro premier spagnolo senza inglese divide il web](https://it.euronews.com/2026/12/05/feijoo-il-futuro-premier-spagnolo-senza-inglese-divide-il-web)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Alberto Núñez Feijóo, prossimo premier spagnolo, ha ammesso di non parlare inglese. Online c'è chi lo giudica imbarazzante o inaccettabile, altri ricordano che interpreti e diffusione globale dello spagnolo rendono la questione marginale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [La sconfitta di Jensen Huang a Washington mette in difficoltà gli sviluppatori di intelligenza artificiale open source](https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Jensen Huang di Nvidia è stato un campione dell'intelligenza artificiale open source. Il suo scandalo ha preoccupato la comunità per il futuro della tecnologia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` [Perché l’intelligenza artificiale da sola non può porre fine alla disuguaglianza linguistica nella scienza](https://www.nature.com/articles/d41586-026-03959-3)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 04 dicembre 2026; doi:10.1038/d41586-026-03959-3 Il supporto linguistico dovrebbe essere trattato come un'infrastruttura scientifica condivisa, non un privilegio disponibile solo per coloro che se lo possono permettere.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
 _Aggiornamento registrato il `2026-12-06 00:00 CET`_
