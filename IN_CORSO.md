@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-06 22:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [I newyorkesi marciano per onorare lo chef immigrato ucciso nell'attacco alla metropolitana](https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Liang Jie Cai, uno chef di 42 anni e immigrato cinese, stava tornando a casa dal lavoro in treno a novembre quando tre adolescenti lo hanno aggredito.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Mosca, '80.000 utenze senza elettricità nel Luhansk dopo raid ucraino'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/mosca-80.000-utenze-senza-elettricita-nel-luhansk-dopo-raid-ucraino_4bb8b2e7-a617-4365-b36c-ff2cf1e49fd6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo scrive il governo filorusso della regione del Donbass citato da Interfax
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[3] `🏦 Mercati Globali` [Le borse statunitensi iniziano le negoziazioni 23 ore su 24, 5 giorni su 5, avvicinandosi sempre più al mercato azionario continuo](https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Nasdaq e NYSE Arca iniziano le negoziazioni il 23/5 domenica alle 21:00. ET, aggiungendo sessioni di scambio notturne man mano che cresce la competizione per la liquidità.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [I laboratori di intelligenza artificiale traggono profitto dal panico come quello causato dai risultati del reticolo di Anthropic; abbiamo bisogno di standard, responsabilità e trasparenza, non di regole che ostacolino i loro rivali (Zeynep Tufekci/New York Times)](https://www.techmeme.com/261206/p9#a261206p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Zeynep Tufekci / New York Times: I laboratori di intelligenza artificiale traggono profitto dal panico come quello relativo alle scoperte del reticolo di Anthropic; abbiamo bisogno di standard, responsabilità e trasparenza, non di regole che ostacolino i loro rivali - Mentre ero seduto in una sala d'attesa medica lunedì mattina presto, sono rimasto sorpreso nel vedere i notiziari televisivi locali spostarsi dalla parata del Ringraziamento...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-06 21:00 CET`_
