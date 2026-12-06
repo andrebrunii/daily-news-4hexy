@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 6 Dicembre 2026
 ### «L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio; Sito fiscale greco temporaneamente messo offline a causa · Gli avvocati vedono le testimonianze di Jensen Huang»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-06 05:00 CET`_
+
+- **[1] `🔭 Ricerca & Spazio` [Una specie umana estinta è sopravvissuta dove gli scienziati pensavano che non potesse](https://www.sciencedaily.com/releases/2026/12/261201200721.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Antichi denti fossilizzati rivelano che l’Homo erectus sopravvisse nelle fitte foreste pluviali tropicali centinaia di migliaia di anni fa, sfidando le ipotesi di vecchia data sull’evoluzione umana iniziale. La scoperta suggerisce che i nostri parenti estinti erano straordinariamente adattabili, altamente mobili e sopravvissero nella Cina meridionale molto più a lungo di quanto si credesse in precedenza.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🏛️ Filosofia & Idee` [L'energia del pensiero](https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Abbiamo un numero sorprendente di modelli di come funziona la mente. Tutti trascurano qualcosa di essenziale - di David Colaço e Philipp Haueis Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Uno dei motivi per cui stiamo peggiorando nel parlare tra noi](https://bigthink.com/mini-philosophy/one-reason-were-getting-worse-at-talking-with-each-other/)** — *(Big Think)*
+  - 📌 **Sintesi:** “Cosa fanno i globuli bianchi?” "Combattono le malattie del corpo", dici, aspettando la lode e il premio. Certo, è vero, ma è anche così ampio e vago che in certi corridoi è appena adeguato. Sai come si muove il sangue nel corpo? Sai cosa fanno effettivamente quelle cellule quando arrivano a un'infezione? Puoi dire al...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🏦 Mercati Globali` [Il capo dello spionaggio britannico mette in guardia sui “rischi catastrofici” dell’intelligenza artificiale e sui futuri disagi informatici](https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** L’intelligenza artificiale può essere utilizzata per sviluppare armi chimiche, biologiche o autonome, attacchi a infrastrutture critiche e crittografia che sostiene l’economia, ha affermato.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-06 04:00 CET`_
