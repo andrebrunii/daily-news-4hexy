@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 6 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+_Aggiornamento registrato il `2026-12-06 03:00 CET`_
+
+- **[1] `🏦 Mercati Globali` [Il percorso: la lotta di una madre per curare la sindrome di Angelman](https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Allyson Berent si unisce a Becky Quick in The Path per discutere della sua spinta ad espandere l'accesso a un trattamento sperimentale per Angelman che ha aiutato sua figlia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `💻 Tecnologia & Cyber` [Chrome smetterà di fidarsi dei certificati HTTPS più diffusi a marzo](https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Google sta improvvisamente accelerando con l’HTTPS post-quantistico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🏦 Mercati Globali` [Il calo di Bitcoin ha appena innescato uno schema grafico che fa presagire ulteriori perdite](https://www.cnbc.com/2026/12/05/bitcoin-drop-just-triggered-a-chart-pattern-that-portends-further-losses.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Venerdì la media mobile a 50 giorni di Bitcoin è scesa al di sotto dei suoi 200 giorni, dopo che la criptovaluta è scesa sotto la soglia dei 50.000 dollari.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🧬 Scienza & Scoperte` [Cosa rivela la più grande conferenza mondiale sulla ricerca sull’intelligenza artificiale sul futuro del settore](https://www.nature.com/articles/d41586-026-02726-8)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 04 dicembre 2026; doi:10.1038/d41586-026-02726-8 Man mano che NeurIPS cresce, giganti come OpenAI e Anthropic stanno cambiando il modo in cui viene condiviso il lavoro all'avanguardia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
 _Aggiornamento registrato il `2026-12-06 02:00 CET`_
