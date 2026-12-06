@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 6 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+_Aggiornamento registrato il `2026-12-06 04:00 CET`_
+
+- **[1] `🏛️ Filosofia & Idee` [Sforzo cieco e crudo](https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Arthur Schopenhauer vedeva nel cuore di tutte le cose un'incessante volontà di esistere. Ci sono voluti decenni perché anche il mondo lo vedesse - di David Bather Woods Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `💻 Tecnologia & Cyber` [Ars Live: come garantire che l'intelligenza artificiale avvantaggi la società](https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Unisciti a noi per una chiacchierata con Alondra Nelson, che ha contribuito a sviluppare una Carta dei diritti dell'IA.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `⚡ Futuro & Deep Tech` [Il download: l'ammissione del contrabbando di chip di Nvidia e il rumore che ferisce gli animali](https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. Jensen Huang ha ammesso che i chip Nvidia sono stati contrabbandati in Cina Dopo aver ripetutamente respinto le affermazioni secondo cui i chip Nvidia venivano dirottati in Cina, Jensen Huang ieri ha riconosciuto per la prima volta che...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🧬 Scienza & Scoperte` [Le “locuste accademiche” brulicano sui tavoli dei pranzi delle conferenze. Ma stanno ascoltando le lezioni?](https://www.nature.com/articles/d41586-026-03759-9)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 04 dicembre 2026; doi:10.1038/d41586-026-03759-9 Prelibatezze dolci e salate possono aiutare gli studenti laureati a sentirsi a proprio agio in quello che può essere un ambiente intimidatorio, secondo una tendenza cinese dei social media.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
 _Aggiornamento registrato il `2026-12-06 03:00 CET`_
