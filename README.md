@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Domenica 6 Dicembre 2026
-### «L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio; Sito fiscale greco temporaneamente messo offline a causa · Gli avvocati vedono le testimonianze di Jensen Huang»
+### «L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio; Ars bionica, avviata un ricerca fondi da 13,5 milioni di euro · Gli avvocati vedono le testimonianze di Jensen Huang»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-06 08:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Israele, 'abbiamo ucciso il capo militare di Hamas a Gaza'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/israele-abbiamo-ucciso-il-capo-militare-di-hamas-a-gaza_27e8c738-6ffb-40a2-b610-12e565886ee3.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Operazione notturna Idf. Ufficio Netanyahu: 'Sabih è quinto capo conlpito dal 7 ottobre'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `📈 Economia & Mercati` [Ars bionica, avviata un ricerca fondi da 13,5 milioni di euro](https://www.ilsole24ore.com/art/ars-bionica-avviata-ricerca-fondi-135-milioni-euro-AJ2bpbcC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Ars bionica, startup genovese che sviluppa protesi bioniche basate sull’intelligenza artificiale ed è nata dall’Iit, con l’obiettivo di trasformare anni di ricerca scientifica e sviluppo tecnologico nel settore della robotica...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🤖 IA & Frontiera Tech` [Meta afferma di aver rimosso oltre 1 milione di account Instagram e 477.000 account Facebook di utenti minori di 16 anni in conformità con il divieto australiano sui social media dal 4 dicembre 2025 (Sarah Basford Canales/The Guardian)](https://www.techmeme.com/261206/p3#a261206p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sarah Basford Canales / The Guardian: Meta afferma di aver rimosso oltre 1 milione di account Instagram e 477.000 account Facebook di utenti minori di 16 anni in conformità con il divieto australiano sui social media dal 4 dicembre 2025 - L'azienda tecnologica sta utilizzando l'intelligenza artificiale per identificare più account minorenni, ma il ministro delle comunicazioni australiano afferma che ci sono "ancora troppi ragazzi sui social media"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Dai produttori di farmaci alle cliniche per la fecondazione in vitro, gli attacchi informatici mettono a rischio i dati sensibili dei pazienti](https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** L’elenco crescente di violazioni informatiche nel settore sanitario di quest’anno dimostra quanto spesso i dati sensibili dei pazienti possano finire nelle mani degli hacker, anche quando le operazioni continuano a funzionare.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-06 07:00 CET`_
