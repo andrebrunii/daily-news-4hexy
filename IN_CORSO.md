@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 6 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--06-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+_Aggiornamento registrato il `2026-12-06 07:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Surfista muore nell'attacco di uno squalo nell'Australia orientale](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La polizia ha detto che i resti di un uomo sulla ventina sono stati trovati durante una missione di ricerca e salvataggio sulla spiaggia di Handkerchief nel Nuovo Galles del Sud.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[2] `🤖 IA & Frontiera Tech` [Epic afferma che l'evento Out of Time di Fortnite, con un concerto di Drake, ha attirato oltre 19 milioni di giocatori, stabilendo un record per il più grande concerto digitale a livello globale (Payton Turkeltaub/Variety)](https://www.techmeme.com/261206/p1#a261206p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Payton Turkeltaub / Variety: Epic afferma che l'evento Out of Time di Fortnite, con un concerto di Drake, ha attirato oltre 19 milioni di giocatori, stabilendo un record per il più grande concerto digitale a livello globale: l'evento Out of Time di "Fortnite", che prevedeva un concerto di Drake, ha attirato più di 19 milioni di giocatori sabato...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🧬 Scienza & Scoperte` [Il super El Niño sta raggiungendo il picco: le previsioni per il 2027 sono inquietanti](https://www.nature.com/articles/d41586-026-03976-2)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 04 dicembre 2026; doi:10.1038/d41586-026-03976-2 Il calore che fuoriesce dall'Oceano Pacifico sta portando le temperature medie globali a livelli record.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `🔭 Ricerca & Spazio` [Gli scienziati scoprono pesci del 1800 che nuotavano ancora in un fiume americano](https://www.sciencedaily.com/releases/2026/12/261201200715.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto che i polloni blu che nuotano nel fiume Missouri nel Montana possono vivere per più di 130 anni, rendendoli alcuni dei vertebrati più longevi del Nord America. Sorprendentemente, alcuni di questi pesci sono vivi fin dagli albori dell’automobile, ma la loro straordinaria longevità potrebbe nascondere un pericoloso declino nella riproduzione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
 _Aggiornamento registrato il `2026-12-06 06:00 CET`_
