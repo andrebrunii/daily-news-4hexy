@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 6 Dicembre 2026
 ### «L’UE considera l’obbligo per le Big Oil di immagazzinare carbonio; La Francia dimezza nel 2027 i visti turistici per i russi e limita · Alla domanda su Alice Huang, il direttore della CIA John Ratcliffe»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--06_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-06 14:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Grunwald, ricostruito il volto di un cavaliere caduto oltre 600 anni fa](https://it.euronews.com/2026/12/06/grunwald-ricostruito-il-volto-di-un-cavaliere-caduto-oltre-600-anni-fa)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Era un uomo forte e muscoloso tra i 40 e i 50 anni. Non conosciamo nome né origine, ma il suo possibile aspetto. Gli scienziati dell'Università Medica Pomerania di Szczecin hanno ricostruito il volto di un cavaliere caduto oltre sei secoli fa a Grunwald, combattendo per i Cavalieri Teutonici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Putin, 'ci vogliono schiacciare con migliaia di sanzioni, ma non avverrà mai](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/putin-ci-vogliono-schiacciare-con-migliaia-di-sanzioni-ma-non-avverra-mai_4cc7e09a-30f7-44ca-9f3f-d0e11fd171d9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'I veri aggressori sono coloro che istigano alla guerra per procura'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Come un CTO di Float, ora licenziato, ha utilizzato Claude in un complotto per rubare l'intera base di codice della startup danese, evidenziando come gli strumenti di intelligenza artificiale potrebbero potenziare le minacce interne (Bloomberg)](https://www.techmeme.com/261206/p6#a261206p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Come un CTO di Float, ora licenziato, ha utilizzato Claude in un complotto per rubare l'intera base di codice della startup danese, evidenziando come gli strumenti di intelligenza artificiale potrebbero potenziare le minacce interne — A un dipendente in difficoltà di una startup danese, il chatbot di Anthropic sembrava la soluzione definitiva ai suoi problemi sul lavoro.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Il Next Fest cancellato da Steam lascia gli sviluppatori indipendenti a lottare per sopravvivere](https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Aspettare altri quattro mesi non è un'opzione per gli sviluppatori "sull'orlo dell'insolvenza".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-06 13:00 CET`_
