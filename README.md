@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026
-### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; La deterrenza si costruisce nelle fabbriche: gli Stati Uniti · Sunrise Robotics, con sede in Slovenia, che costruisce celle»
+### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; La deterrenza si costruisce nelle fabbriche: gli Stati Uniti · I documenti cinesi descrivono in dettaglio l'"accordo segreto»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-07 18:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Interdiction de dénuder avec l’IA: pourquoi la loi européenne n’est pas si simple à appliquer](https://www.politico.eu/article/interdiction-de-denuder-avec-lia-pourquoi-la-loi-europeenne-nest-pas-si-simple-a-appliquer/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Entrée en vigueur la semaine dernière, cette mesure risque de mettre en évidence des lacunes, tant au niveau de l’UE que des régulateurs nationaux, dans la mise en application des règles européennes en matière d’intelligence artificielle.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[2] `📈 Economia & Mercati` [Danfoss rileva Alfagomma. Italia centrale nei piani di sviluppo](https://www.ilsole24ore.com/art/danfoss-rileva-alfagomma-italia-centrale-piani-sviluppo-AJJ2qGcC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Nasce uno dei più grandi player mondiali nel settore del trasporto dei fluidi. L’azienda brianzola entra in un gruppo da 9,4 miliardi, presente in 100 Paesi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [I documenti cinesi descrivono in dettaglio l'"accordo segreto" di Nvidia del 2020 con il governo cinese per garantire l'acquisizione di Mellanox, inclusa la fornitura di chip Nvidia alla Cina (Josh Boswell/CBS News)](https://www.techmeme.com/261207/p46#a261207p46)** — *(Techmeme)*
+  - 📌 **Sintesi:** Josh Boswell / CBS News: I documenti cinesi descrivono in dettaglio l'"accordo segreto" di Nvidia del 2020 con il governo cinese per garantire l'acquisizione di Mellanox, inclusa la fornitura di chip Nvidia alla Cina - Nvidia ha stretto un "accordo segreto" nel 2020 con il governo cinese che ha aiutato le società controllate dallo stato a eludere...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🧬 Scienza & Scoperte` [L'anticorpo versatile elimina due tipi di tossine del veleno di serpente](https://www.nature.com/articles/d41586-026-03901-7)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 07 dicembre 2026; doi:10.1038/d41586-026-03901-7 La molecola immunitaria protegge i topi dai composti letali prodotti da alcune specie di cobra e mamba.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-07 17:00 CET`_
