@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026
 ### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; Ministro Gb, 'favorevole abbattere missili russi sull'Ucraina se · Un profilo di Ron Conway, che ha aiutato i democratici a vincere»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-07 02:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Eisenkot says he's ready to form Israeli government](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `💶 Macro & Finanza UE` [Borsa: Tokyo, apertura in rialzo (+1,04%)](https://www.ansa.it/sito/notizie/economia/2026/12/07/borsa-tokyo-apertura-in-rialzo-104_f691f677-48c4-44ab-971f-7257b4f27bbe.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Tecnologia sugli scudi. Attese riunioni Fed e Boj
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[3] `🤖 IA & Frontiera Tech` [Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on (Bloomberg)](https://www.techmeme.com/261206/p15#a261206p15)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg : Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on — Moore Threads Technology Co. said it completed delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster …
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [Nasdaq futures gain as traders eye tech trade and wait for Fed rate decision: Live updates](https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Traders are watching for fresh signals on the path of interest rates in 2027.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-07 01:00 CET`_
