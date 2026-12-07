@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
+_Aggiornamento registrato il `2026-12-07 11:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Dal piombo all’uranio: alla ricerca delle materie prime critiche tra miniere dismesse e nuovo giacimenti](https://www.ilsole24ore.com/art/dal-piombo-all-uranio-ricerca-materie-prime-critiche-miniere-dismesse-e-nuovo-giacimenti-AJqPtqZC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Dal piombo allo zinco, passando per la fluorite, sino ad arrivare a litio e uranio. Sono gli elementi che caratterizzano la ricerca mineraria che riparte, tra miniere in sonno, altre...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[2] `🌍 Geopolitica & Mondo` [Teheran, 'nuovo governo in Israele? Per noi non fa nessuna differenza'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/teheran-nuovo-governo-in-israele-per-noi-non-fa-nessuna-differenza_e458c4d8-2feb-4f34-a453-adafd12e6564.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Portavoce Esteri, 'sono dispute interne tra sionisti'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` [Wordline Italia, in settimana black friday balzo dei pagamenti digitali, +12%](https://www.ansa.it/sito/notizie/economia/2026/12/07/wordline-italia-in-settimana-black-friday-balzo-dei-pagamenti-digitali-12_7c60524e-d191-4c9a-a02c-585bbb8605fe.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Traino delle transazioni del commercio al dettaglio non alimentare
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Il co-CEO di Binance respinge l'imminente rischio quantistico e afferma che Bitcoin è "vicino al fondo"](https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-07 10:00 CET).
+  - 📌 **Sintesi:** Il co-CEO di Binance Richard Teng ha dichiarato lunedì alla CNBC che i timori sui rischi quantistici si basano su "voci infondate" e che Bitcoin si sta avvicinando al fondo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
 _Aggiornamento registrato il `2026-12-07 10:00 CET`_
