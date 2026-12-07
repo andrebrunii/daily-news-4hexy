@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
+_Aggiornamento registrato il `2026-12-07 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Usa, morto un altro windtalker, ne rimane uno solo in vita](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/usa-morto-un-altro-windtalker-ne-rimane-uno-solo-in-vita_c2f3751a-e02c-4e01-a816-d63575db50e9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Thomas Begay deceduto ieri, 400 Navajo aiutarono esercito Usa a vincere II Guerra
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `📈 Economia & Mercati` [Stellantis: a Mirafiori da gennaio un solo turno, senza rinnovo i 330 somministrati](https://www.ilsole24ore.com/art/stellantis-rimodula-produzione-mirafiori-gennaio-solo-turno-AJkEAMeC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Si chiude con un mancato rinnovo, dopo poco meno di un anno di lavoro, la vicenda dei 330 lavoratori somministrati impiegati nello stabilimento Stellantis di Mirafiori. Per i sindacati, si...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [La cacciata di Jensen Huang deriva dal suo sostegno all'intelligenza artificiale open source, che minaccia i laboratori di intelligenza artificiale; Anthropic e il movimento EA "hanno fatto il lavoro sporco diffondendo voci" (Eric S. Raymond/@esrtweet)](https://www.techmeme.com/261207/p39#a261207p39)** — *(Techmeme)*
+  - 📌 **Sintesi:** Eric S. Raymond / @esrtweet: la cacciata di Jensen Huang deriva dal suo sostegno all'intelligenza artificiale open source, che minaccia i laboratori di intelligenza artificiale; Anthropic e il movimento EA “hanno fatto il lavoro sporco diffondendo voci” — Il segreto è che abbattere Jensen Huang non riguardava affatto la sicurezza nazionale o il contrabbando di chip. Era un cieco. Credenziali, visto che quasi certamente...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `⚡ Futuro & Deep Tech` [Il download: il capo scienziato di OpenAI ha un piano di rallentamento dell'IA](https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. Lo scienziato capo di OpenAI: "Dobbiamo stabilire un punto fermo" —Will Douglas Heaven Ogni volta che parlo con lo scienziato capo di OpenAI, Jakub Pachocki, sembra più preoccupato per il futuro di lui...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
 _Aggiornamento registrato il `2026-12-07 14:00 CET`_
