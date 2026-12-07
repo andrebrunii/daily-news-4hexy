@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026
 ### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; Kallas accusa Kushner di assorbire “tutte le narrazioni russe” · Sunrise Robotics, con sede in Slovenia, che costruisce celle»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-07 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Teheran, 'Khamenei non ha mai dato l'ok a negoziare sul nucleare'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/teheran-khamenei-non-ha-mai-dato-lok-a-negoziare-sul-nucleare_563eba22-db02-43cf-8dd8-7a7485dc3a69.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Capo programma atomico, 'la controparte ne vuole trattare ma noi non abbiamo ordini'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[2] `🌐 Scacchiere Globale` [Il piano di Eisenkot potrebbe renderlo il prossimo Primo Ministro israeliano, ma è una scommessa](https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il parlamento diviso dovrà approvare il nuovo governo di Gadi Eisenkot con un voto di fiducia precario nei prossimi sette giorni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Nasdaq e NYSE Arca avviano il trading 23 ore su 24, 5 giorni su 5, con una sessione notturna dalle 21:00 alle 4:00 ET, per soddisfare la domanda globale guidata da titoli criptati e tokenizzati (Tanaya Macheel/CNBC)](https://www.techmeme.com/261207/p41#a261207p41)** — *(Techmeme)*
+  - 📌 **Sintesi:** Tanaya Macheel / CNBC: Nasdaq e NYSE Arca lanciano il trading 23/5, con una sessione notturna dalle 21:00 alle 4:00 ET, per soddisfare la domanda globale guidata da criptovalute e titoli tokenizzati — Domenica segna una pietra miliare per i mercati azionari statunitensi, poiché Nasdaq e NYSE Arca passano al trading 23/5, accelerando il passaggio...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `💻 Tecnologia & Cyber` [Una lettera d'amore per le sale giochi: come ho contribuito a realizzare Arcade Dreams](https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Arcade Dreams esplora la storia dei giochi arcade, dai primi divertimenti meccanici ai giochi moderni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-07 15:00 CET`_
