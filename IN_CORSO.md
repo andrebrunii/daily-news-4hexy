@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 8 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-08 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Media, 'attacco hacker disattiva sistema pagamento del Dipartimento Stato Usa'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/media-attacco-hacker-disattiva-sistema-pagamento-del-dipartimento-stato-usa_e12dd190-9e89-4749-bb98-f829bcda82b1.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Potrebbe causare gravi problemi anche ad altre agenzie federali che lo utilizzano'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇪🇺 Unione Europea & Policy` [Andy Burnham cambia il suo numero di telefono su consiglio di sicurezza](https://www.politico.eu/article/andy-burnham-changes-his-phone-number-on-security-advice/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Funzionari governativi stavano cercando di convincere il primo ministro britannico a cambiare il suo numero da luglio, hanno detto due persone a conoscenza della questione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Trascrizione: Tim Teter ha detto di aver detto a Jensen Huang "subito" di un blocco delle vendite di Megaspeed nell'ottobre 2025, contraddicendo Huang, che ha detto di aver saputo "un po' più tardi" (Dan Mangan/CNBC)](https://www.techmeme.com/261207/p59#a261207p59)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dan Mangan / CNBC: Trascrizione: Tim Teter ha detto di aver detto a Jensen Huang "immediatamente" di un blocco delle vendite Megaspeed dell'ottobre 2025, contraddicendo Huang, che ha detto di aver appreso "un po' più tardi" - Il consigliere generale di Nvidia Tim Teter, in una testimonianza al Congresso la scorsa settimana, ha contraddetto il resoconto del CEO Jensen Huang...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `💻 Tecnologia & Cyber` [I file recuperati rivelano anni di manomissione degli esami di avvocato in Arkansas](https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** La presunta manomissione è andata avanti per 5 anni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-07 23:00 CET`_
