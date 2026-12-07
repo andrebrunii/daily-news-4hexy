@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026
-### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; Ministro Gb, 'favorevole abbattere missili russi sull'Ucraina se · Sunrise Robotics, con sede in Slovenia, che costruisce celle»
+### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; Kallas accusa Kushner di assorbire “tutte le narrazioni russe” · Sunrise Robotics, con sede in Slovenia, che costruisce celle»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-07 10:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Kallas accusa Kushner di assorbire “tutte le narrazioni russe” sull’Ucraina](https://www.politico.eu/article/eu-kaja-kallas-accuses-jared-kushner-absorbing-russia-narratives-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il massimo diplomatico dell'UE ha anche definito i legami transatlantici "molto difficili".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Messico, migliaia in piazza contro le norme elettorali](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/07/messico-migliaia-in-piazza-contro-le-norme-elettorali_c6147663-3bc5-464d-9854-1549c86736eb.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il governo accusato di indebita ingerenza in vista del voto del 2027
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Ft, l'ira dei banchieri mondiali sulle big tech per i rischi dell'Ia](https://www.ansa.it/sito/notizie/economia/2026/12/07/ft-lira-dei-banchieri-mondiali-sulle-big-tech-per-i-rischi-dellia_0661847c-38d7-4a5d-95ab-e3a35f723e79.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Impennata dei costi sicurezza. Dimon 'è come comprare un estintore dal piromane'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🏦 Mercati Globali` ["Voci infondate": il CEO di Binance respinge l'imminente rischio quantistico con il rimbalzo di Bitcoin](https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-07 09:00 CET`_

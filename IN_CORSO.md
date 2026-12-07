@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
+_Aggiornamento registrato il `2026-12-07 10:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Kallas accusa Kushner di assorbire “tutte le narrazioni russe” sull’Ucraina](https://www.politico.eu/article/eu-kaja-kallas-accuses-jared-kushner-absorbing-russia-narratives-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il massimo diplomatico dell'UE ha anche definito i legami transatlantici "molto difficili".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Messico, migliaia in piazza contro le norme elettorali](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/07/messico-migliaia-in-piazza-contro-le-norme-elettorali_c6147663-3bc5-464d-9854-1549c86736eb.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il governo accusato di indebita ingerenza in vista del voto del 2027
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Ft, l'ira dei banchieri mondiali sulle big tech per i rischi dell'Ia](https://www.ansa.it/sito/notizie/economia/2026/12/07/ft-lira-dei-banchieri-mondiali-sulle-big-tech-per-i-rischi-dellia_0661847c-38d7-4a5d-95ab-e3a35f723e79.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Impennata dei costi sicurezza. Dimon 'è come comprare un estintore dal piromane'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🏦 Mercati Globali` ["Voci infondate": il CEO di Binance respinge l'imminente rischio quantistico con il rimbalzo di Bitcoin](https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
 _Aggiornamento registrato il `2026-12-07 09:00 CET`_
