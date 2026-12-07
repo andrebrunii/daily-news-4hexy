@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026
-### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; Ministro Gb, 'favorevole abbattere missili russi sull'Ucraina se · Slovenia-based Sunrise Robotics, which builds AI-powered robotic work»
+### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; Ministro Gb, 'favorevole abbattere missili russi sull'Ucraina se · Sunrise Robotics, con sede in Slovenia, che costruisce celle»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-07 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Steinmeier auf Abschiedstour. Aber die Gedanken sind in Sassonia-Anhalt](https://www.politico.eu/podcast/berlin-playbook-podcast/steinmeier-auf-abschiedstour-aber-die-gedanken-sind-in-sachsen-anhalt/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il presidente federale Frank-Walter Steinmeier si è trovato nel suo viaggio politico außenpolitischen, jetzt im Nahen Osten. Doch während er in Jordanien über humanitäres Völkerrecht spricht, richtet sich sein, wenn auch versteckter Blick ebenfalls nach Magdeburg. Rasmus Buchsteiner begleitet Steinmeier und gibt Einblicke in die Reise, aber auch mit welchem...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Riprendono le ricerche dell'aereo MH370 scomparso, dicono le famiglie, che "rimangono speranzose"](https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il jet della Malaysia Airlines scomparve nel 2014, dando il via ad una delle più grandi operazioni di ricerca nella storia dell'aviazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[3] `🏦 Mercati Globali` [Wall Street non dormirà più. Cosa significa questo per gli investitori globali?](https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La battaglia per il capitale globale non si limita più ai tradizionali orari di mercato, poiché le borse statunitensi estendono le negoziazioni per raggiungere gli investitori attraverso i fusi orari.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🤖 IA & Frontiera Tech` [Outset, i cui agenti di intelligenza artificiale aiutano Microsoft e altre aziende a condurre sondaggi sui clienti, ha raccolto una serie C di 80 milioni di dollari guidata da Scale Venture Partners con una valutazione di 800 milioni di dollari (Nick Lichtenberg/Fortune)](https://www.techmeme.com/261206/p22#a261206p22)** — *(Techmeme)*
+  - 📌 **Sintesi:** Nick Lichtenberg / Fortune: Outset, i cui agenti di intelligenza artificiale aiutano Microsoft e altre aziende a condurre sondaggi sui clienti, ha raccolto una serie C di 80 milioni di dollari guidata da Scale Venture Partners con una valutazione di 800 milioni di dollari: Aaron Cannon pensa in termini di risultati. Gli input, che coinvolgano o meno l’intelligenza artificiale, sono in un certo senso fuori questione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-07 05:00 CET`_
