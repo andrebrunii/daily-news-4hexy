@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
+_Aggiornamento registrato il `2026-12-07 09:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Media, governo Eisenkot si presenterà per la fiducia alla Knesset non prima di giovedì](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/media-governo-eisenkot-si-presentera-per-la-fiducia-alla-knesset-non-prima_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Vanno avanti i negoziati per accordo con il partito ultraortodosso Ebraismo unito
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Eisenkot afferma di aver formato un governo per sostituire Netanyahu come primo ministro israeliano](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-07 02:00 CET).
+  - 📌 **Sintesi:** L'ex capo militare ha affermato di non avere altra scelta se non quella di formare un "governo di emergenza" prima di continuare i negoziati per ampliare la sua coalizione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Gaia offre la nostra prima visione esterna accurata della Via Lattea](https://bigthink.com/starts-with-a-bang/gaia-accurate-external-view-milky-way/)** — *(Big Think)*
+  - 📌 **Sintesi:** Dall’interno della Via Lattea, gran parte della nostra galassia è oscura. Questa immagine mostra una stella guida laser che viene creata verso il centro galattico della Via Lattea. Mentre il piano della Via Lattea brilla in modo prominente in questa foto, gli osservatori ottici trovano pochissime galassie a spirale ed ellittiche vicine al piano della Via Lattea rispetto ai grandi numeri...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🤖 IA & Frontiera Tech` [Un profilo del co-fondatore di Gojek Nadiem Makarim, l'ex ministro dell'Istruzione indonesiano condannato a 9 anni di carcere per abusi di potere su un contratto di Chromebook (Bloomberg)](https://www.techmeme.com/261207/p13#a261207p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Un profilo del co-fondatore di Gojek Nadiem Makarim, l'ex ministro dell'Istruzione indonesiano condannato a 9 anni di prigione per abusi di potere su un contratto per Chromebook - Nadiem Makarim ha fondato Gojek, una delle startup di maggior successo del sud-est asiatico. Ora rischia nove anni dietro le sbarre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
 _Aggiornamento registrato il `2026-12-07 08:00 CET`_
