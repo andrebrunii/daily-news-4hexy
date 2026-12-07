@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026
 ### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; Kallas accusa Kushner di assorbire “tutte le narrazioni russe” · Sunrise Robotics, con sede in Slovenia, che costruisce celle»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-07 14:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Bruxelles scaverà (ancora!) la rotatoria Schuman e pianterà 70 alberi](https://www.politico.eu/article/brussels-schuman-roundabout-trees-construction/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** “Il cuore dell’Europa merita di meglio di un mare di cemento”, ha affermato il ministro regionale che ha supervisionato il progetto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Eisenkot in trattative per allargare la coalizione in vista del voto che spodesterebbe Netanyahu dalla carica di primo ministro israeliano](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gadi Eisenkot tratta da settimane con gli ex partner della coalizione di Benjamin Netanyahu.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Interrotte le trattative Tesla-SpaceX per la fusione](https://www.ansa.it/sito/notizie/economia/2026/12/07/interrotte-le-trattative-tesla-spacex-per-la-fusione_1e908707-fbd1-4443-9e42-35c3a8fa8dcf.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-11-30 07:00 CET).
+  - 📌 **Sintesi:** Non raggiunta intesa su valutazione. Titoli azienda automobilistica giu'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` [SpaceX e Tesla interrompono i colloqui di fusione dopo uno scontro sulle valutazioni](https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** SpaceX e Tesla hanno concluso i potenziali colloqui di fusione dopo che i loro comitati speciali non sono riusciti a concordare i termini, inclusa la valutazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-07 13:00 CET`_
