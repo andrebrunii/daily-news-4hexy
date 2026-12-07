@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+_Aggiornamento registrato il `2026-12-07 03:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Liverpool, Santa Dash: migliaia di Babbi Natale alla più grande corsa natalizia del Regno Unito](https://it.euronews.com/video/2026/12/06/liverpool-santa-dash-migliaia-di-babbi-natale-alla-piu-grande-corsa-natalizia-del-regno-un)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Un mare di 13.000 Babbi Natale ha invaso Liverpool domenica 6 dicembre 2026 per la 23ª edizione della corsa annuale Santa Dash. Famiglie, amici e perfino cani hanno partecipato alla corsa festiva di cinque chilometri.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Dozens killed in attacks in Nigerian plateau, local group says](https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[3] `🤖 IA & Frontiera Tech` [Micron CEO Sanjay Mehrotra says the company is "pretty much out of" NAND storage for smartphones after de-emphasizing it last year to focus on data center SSDs (Anton Shilov/Tom's Hardware)](https://www.techmeme.com/261206/p16#a261206p16)** — *(Techmeme)*
+  - 📌 **Sintesi:** Anton Shilov / Tom's Hardware : Micron CEO Sanjay Mehrotra says the company is “pretty much out of” NAND storage for smartphones after de-emphasizing it last year to focus on data center SSDs — Now way back? … In an attempt to maximize its earnings and profitability, Micron has been gradually pivoting production …
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’](https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Modern China's first generation of entrepreneurs face a business transition test.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
 _Aggiornamento registrato il `2026-12-07 02:00 CET`_
