@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 8 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-07 23:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Verso accordo su patto di coalizione tra Ppe, Socialisti e Renew all'Eurocamera](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/07/verso-accordo-su-patto-di-coalizione-tra-ppe-socialisti-e-renew-alleurocamera_ed887ded-e1f3-4caf-922c-8569ca4f5bb3.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'intesa blinderebbe la riconferma di Metsola alla carica di presidente del Pe
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [IMQ Intuity al Global Mechanism Onu](https://www.ilsole24ore.com/art/imq-intuity-global-mechanism-onu-AJBEF1eC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** IMQ Intuity, società del Gruppo IMQ specializzata in cybersecurity e Adversary Simulation, partecipa ai primi due Dedicated Thematic Groups (DTG) del Global Mechanism, in programma fino all’11 dicembre presso la...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Le 5 migliori canzoni filosofiche](https://bigthink.com/mini-philosophy/the-top-5-philosophical-songs/)** — *(Big Think)*
+  - 📌 **Sintesi:** Mi piace la musica, ma non ascolto musica. Sono consapevole che è una posizione strana. Adoro suonare la musica - la chitarra, battere il ritmo su un tavolo, qualche canzoncina occasionale al pianoforte - e adoro cantare. Canto tutto il tempo. La nostra casa è come un teatro musicale. Ma non ascolto davvero la musica. Quando le persone mi chiedono perché, di solito rispondo che non so quando dovrei farlo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Le commissioni Affari Esteri e Cina della Camera pubblicano una trascrizione di 183 pagine dell'intervista a porte chiuse del consigliere generale di Nvidia Tim Teter della scorsa settimana (Joe Walsh/CBS News)](https://www.techmeme.com/261207/p56#a261207p56)** — *(Techmeme)*
+  - 📌 **Sintesi:** Joe Walsh / CBS News: Le commissioni Affari Esteri e Cina della Camera pubblicano una trascrizione di 183 pagine dell'intervista a porte chiuse del consigliere generale di Nvidia Tim Teter la scorsa settimana - Le commissioni di due Camere hanno rilasciato una trascrizione della loro intervista di un'ora con il consigliere generale di Nvidia Tim Teter, una figura chiave...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-07 22:00 CET`_
