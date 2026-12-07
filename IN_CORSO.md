@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
+_Aggiornamento registrato il `2026-12-07 01:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Il presidente del Gambia vince il terzo mandato in elezioni serrate](https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Adama Barrow batte di poco il suo principale rivale ed ex vicepresidente Ousainu Darboe, mostrano i risultati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🤖 IA & Frontiera Tech` [Fonti: il Dipartimento di Giustizia sta indagando su Alice Huang per possibile violazione del Foreign Agents Registration Act o per aver agito come agente governativo straniero non dichiarato (Sarah N. Lynch/CBS News)](https://www.techmeme.com/261206/p14#a261206p14)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sarah N. Lynch / CBS News: Fonti: il Dipartimento di Giustizia sta indagando su Alice Huang per possibile violazione del Foreign Agents Registration Act o per aver agito come un agente governativo straniero non divulgato - Alice Huang, l'ex dirigente di Megaspeed che è diventata il centro di una controversia sulla sicurezza nazionale che coinvolge il CEO di Nvidia Jensen Huang...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🏦 Mercati Globali` [L'F-16 americano è caduto in Medio Oriente dopo un "bersaglio errato" da parte di un altro aereo americano, dicono i militari](https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il portavoce capo del Pentagono Sean Parnell ha dichiarato in un post sui social media che il Pentagono non utilizzerà più il termine “fuoco amico”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🏦 Mercati Globali` [Il presidente israeliano Eisenkot afferma di aver formato un nuovo governo per l'approvazione del parlamento](https://www.cnbc.com/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il linguaggio di Eisenkot suggeriva che il nuovo governo avrebbe fatto affidamento in parte sul sostegno esterno dei partiti a guida araba, una mossa rischiosa dopo tre anni di guerre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
 _Aggiornamento registrato il `2026-12-07 00:00 CET`_
