@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026
 ### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; Ministro Gb, 'favorevole abbattere missili russi sull'Ucraina se · Sunrise Robotics, con sede in Slovenia, che costruisce celle»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-07 07:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Metsola e il ritorno dei posti di lavoro più importanti a Bruxelles combattono](https://www.politico.eu/podcast/brussels-playbook-podcast/metsola-and-the-return-of-brussels-top-jobs-battle/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presentato da Naturgy.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [La violenza nella Repubblica Democratica del Congo sta peggiorando l’epidemia di Ebola, avverte il capo dell’OMS](https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il direttore generale dell’Organizzazione mondiale della sanità ha affermato che il conflitto armato sta “far deragliare” la risposta all’ebola nell’epicentro dell’epidemia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [La piattaforma di trading con sede ad Abu Dhabi Sarwa ha raccolto una serie C di 40 milioni di dollari guidata da Portage, con la partecipazione di Tencent e Inovia Capital, dicono fonti con una valutazione di oltre 100 milioni di dollari (Swetha Gopinath/Bloomberg)](https://www.techmeme.com/261207/p4#a261207p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Swetha Gopinath / Bloomberg: La piattaforma di trading Sarwa con sede ad Abu Dhabi ha raccolto una serie C di 40 milioni di dollari guidata da Portage, con la partecipazione di Tencent e Inovia Capital, dicono fonti con una valutazione di oltre 100 milioni di dollari - La piattaforma di trading mediorientale Sarwa si è assicurata capitale aggiuntivo da Portage con sede in Canada per il suo ultimo round di finanziamento...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [Secondo quanto riferito, l'accordo da 300 milioni di dollari di TikTok è stato utilizzato per il restyling di Trump a Washington, afferma il NYT](https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Secondo quanto riferito, il pagamento è stato indirizzato a un conto del National Park Service mentre i legislatori premono per ottenere risposte su centinaia di milioni di donazioni non divulgate.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-07 06:00 CET`_
