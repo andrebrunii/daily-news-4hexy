@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026
 ### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; Kallas accusa Kushner di assorbire “tutte le narrazioni russe” · Sunrise Robotics, con sede in Slovenia, che costruisce celle»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-07 12:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Il sindaco di Tolosa snobberà l'ambasciatore americano Kushner durante la sua visita](https://www.politico.eu/article/france-toulouse-mayor-us-ambassador-jared-kushner-during-visit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Jean-Luc Moudenc ha affermato sui social media che l’inviato americano incarna un sistema in cui “gli interessi familiari e finanziari sembrano fondersi”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `📈 Economia & Mercati` [Ets, l’industria Ue: rivedere la rifoma per sostenere la competitività](https://www.ilsole24ore.com/art/ets-l-industria-ue-rivedere-rifoma-sostenere-competitivita-AJjEeLeC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Lettera di Confindustria, Bdi e Medef a Von Der Leyen e ai governi italiano, tedesco e francese per indicare le priorità in visto del voto al Parlamento Ue
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🤖 IA & Frontiera Tech` [Blue Origin ha raccolto oltre 10 miliardi di dollari da Amazon, Coatue, Accel, OpenAI e Nvidia nel suo primo round esterno con una valutazione di oltre 140 miliardi di dollari; fonti dicono che Jeff Bezos ha investito 2 miliardi di dollari (Rafe Rosner-Uddin/Financial Times)](https://www.techmeme.com/261207/p25#a261207p25)** — *(Techmeme)*
+  - 📌 **Sintesi:** Rafe Rosner-Uddin / Financial Times: Blue Origin ha raccolto oltre 10 miliardi di dollari da Amazon, Coatue, Accel, OpenAI e Nvidia nel suo primo round esterno con una valutazione di oltre 140 miliardi di dollari; fonti affermano che Jeff Bezos ha investito 2 miliardi di dollari: la società missilistica raccoglie ulteriori 10 miliardi di dollari per sfidare il dominio di SpaceX nel mercato dei lanci
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` [Il software con codifica vibrazionale aiuterà la tua ricerca?](https://www.nature.com/articles/d41586-026-03814-5)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 07 dicembre 2026; doi:10.1038/d41586-026-03814-5 Gli scienziati stanno utilizzando modelli linguistici di grandi dimensioni per creare programmi software open source, comprese versioni gratuite di strumenti commerciali esistenti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-07 11:00 CET`_
