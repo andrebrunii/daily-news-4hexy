@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 8 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-07 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Un presepe ispirato alle favelas di Rio de Janeiro in mostra in Vaticano](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/07/un-presepe-ispirato-alle-favelas-di-rio-de-janeiro-in-mostra-in-vaticano_91ebeb8b-793f-40fc-8a53-4a81cf56e227.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Realizzato con fibre naturali e materiali riciclati, esposto in piazza S. Pietro da domani
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [Mélenchon e Philippe incontreranno gli ambasciatori parigini del caffè](https://www.politico.eu/article/jean-luc-melenchon-and-edouard-philippe-meet-paris-based-ambassadors-for-coffee/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Mentre la corsa presidenziale francese entra nel suo pieno svolgimento, i diplomatici vogliono incontrare potenziali futuri presidenti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta limitando l'accesso ad alcune funzionalità di M4 e ritardando il rilascio dei pesi a causa delle preoccupazioni sulla violazione della crittografia da parte dell'IA (Minxiao Chang/South China Morning Post)](https://www.techmeme.com/261207/p54#a261207p54)** — *(Techmeme)*
+  - 📌 **Sintesi:** Minxiao Chang / South China Morning Post: Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta limitando l'accesso ad alcune funzionalità di M4 e ritardando il rilascio dei pesi a causa delle preoccupazioni sulla violazione della crittografia dell'IA: il modello MiniMax è stato in grado di compromettere diversi algoritmi precedentemente presentati al National Institute of Standards and Technology degli Stati Uniti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `💻 Tecnologia & Cyber` [Paradox ammette la scrittura assistita dall'intelligenza artificiale dopo che i fan di Crusader Kings 3 si sono insospettiti](https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** L'ammissione evidenzia come le regole di divulgazione dell'IA di Steam possano essere insufficienti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-07 21:00 CET`_
