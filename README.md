@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026
-### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; Kallas accusa Kushner di assorbire “tutte le narrazioni russe” · Sunrise Robotics, con sede in Slovenia, che costruisce celle»
+### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; La deterrenza si costruisce nelle fabbriche: gli Stati Uniti · Sunrise Robotics, con sede in Slovenia, che costruisce celle»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-07 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Le Pen contro le nuove vetrate di Notre-Dame, 'un capriccio da 4 milioni di euro'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/07/le-pen-contro-le-nuove-vetrate-di-notre-dame-un-capriccio-da-4-milioni-di-euro_981064e6-8d86-4019-96e1-f0d95c90c2dd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Macron narcisista ossessionato dal disprezzo della civiltà francese'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [La deterrenza si costruisce nelle fabbriche: gli Stati Uniti e l’Europa devono potenziarla insieme](https://www.politico.eu/article/deterrence-factory-floors-usa-europe-supercharge-together/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Nell’ambiente di minaccia odierno, gli alleati non possono permettersi di trascorrere anni a reinventare sistemi maturi quando la coproduzione offre capacità comprovate molto più velocemente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Inail, in 10 mesi in aumento i morti sul lavoro, 673 denunce](https://www.ansa.it/sito/notizie/economia/2026/12/07/inail-in-10-mesi-in-aumento-i-morti-sul-lavoro-673-denunce_bbf47468-0bbd-4f3d-b8e4-426d3ab326ca.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** +3,2% rispetto allo stesso periodo nel 2025, salgono anche gli infortuni (+4,6%)
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `💻 Tecnologia & Cyber` [Primo giro della Lucid Gravity GT-S del 2027: un altro SUV elettrico da 1.000 cavalli](https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** La nuova GT-S è più focalizzata sulle prestazioni rispetto alla Grand Touring.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-07 16:00 CET`_
