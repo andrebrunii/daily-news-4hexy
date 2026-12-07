@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--07-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
+_Aggiornamento registrato il `2026-12-07 08:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` ["Ti odiano", avverte Zelenskyj nel Regno Unito riguardo alla Russia](https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Durante una visita nel Regno Unito, il presidente dell'Ucraina ha affermato che la Russia aumenterà i suoi attacchi ibridi, soprattutto sui mercati finanziari.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🇪🇺 Unione Europea & Policy` [All’interno del piano dell’estrema destra tedesca per prendere il potere reale e umiliare Merz](https://www.politico.eu/article/inside-german-far-right-plan-to-take-power-humiliate-merz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Se martedì Ulrich Siegmund dovesse ottenere la maggioranza in Sassonia-Anhalt, sarebbe la prima volta dalla seconda guerra mondiale che l'estrema destra controllerà un governo regionale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [Greg Brockman è diventato de facto il numero due di OpenAI, supervisionando più della metà della società, poiché ha il compito di portare disciplina e concentrazione prima della sua IPO (Financial Times)](https://www.techmeme.com/261207/p7#a261207p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Greg Brockman è diventato de facto il numero due di OpenAI, supervisionando più della metà dell'azienda, poiché ha il compito di portare disciplina e concentrazione prima dell'IPO. L'ingegnere pragmatico è uscito dall'ombra di Sam Altman e ha il compito di portare disciplina e concentrazione prima dell'IPO.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [L’accordo “negozio di utensili solari” di Elon Musk potrebbe spingere il fornitore di SpaceX in rialzo del 249%, afferma Deutsche Bank](https://www.cnbc.com/2026/12/07/singulus-spacex-solar-deutsche.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Deutsche Bank prevede un rialzo del 249% per una società di ingegneria che si è aggiudicata un ordine di SpaceX per apparecchiature per la produzione di celle solari.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
 _Aggiornamento registrato il `2026-12-07 07:00 CET`_
