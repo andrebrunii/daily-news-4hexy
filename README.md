@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 7 Dicembre 2026
 ### «Giorgia Meloni e Marine Le Pen si incontrano a Roma; La deterrenza si costruisce nelle fabbriche: gli Stati Uniti · I documenti cinesi descrivono in dettaglio l'"accordo segreto»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--07_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-07 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Aerei e treni, tariffe ai massimi per le festività di fine anno](https://www.ilsole24ore.com/art/aerei-e-treni-tariffe-massimi-le-festivita-fine-anno-AJ7U5meC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Si avvicinano le vacanze di Natale e ricominciano le prenotazioni per gli spostamenti in treno e aereo di milioni di italiani. Le associazioni dei consumatori rilanciano le tariffe più alte...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[2] `🌍 Geopolitica & Mondo` [La Norvegia riduce l'area artica per l'esplorazione di olio e gas](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/07/la-norvegia-riduce-larea-artica-per-lesplorazione-di-olio-e-gas_bbd09685-0501-4a95-80f6-2ea3e88aed52.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ottenuto così il supporto dei Verdi per il bilancio e salvato il governo St›re
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `💶 Macro & Finanza UE` [Iceye (Iris) deposita in Consob il documento Opa su Avio](https://www.ansa.it/sito/notizie/economia/2026/12/07/iceye-iris-deposita-in-consob-il-documento-opa-su-avio_fbd06253-e550-4e37-ae69-350844f16ba5.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Offerta pari a 41 euro per azione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Arondite, con sede a Londra, i cui strumenti di intelligenza artificiale aiutano gli eserciti a gestire droni, robot di terra e sensori di diversi produttori, ha raccolto una serie A da 30 milioni di dollari (John Reynolds/Tech.eu)](https://www.techmeme.com/261207/p49#a261207p49)** — *(Techmeme)*
+  - 📌 **Sintesi:** John Reynolds / Tech.eu: Arondite, con sede a Londra, i cui strumenti di intelligenza artificiale aiutano gli eserciti a gestire droni, robot terrestri e sensori di diversi produttori, ha raccolto una serie A di 30 milioni di dollari: Arondite ha vinto diversi contratti con il governo del Regno Unito. – Arondite, startup britannica nel settore della difesa basata sull’intelligenza artificiale, fondata da un ex ufficiale dell’esercito britannico…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-07 18:00 CET`_
