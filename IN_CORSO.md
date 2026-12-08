@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-08 23:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Haiti, offensiva contro le gang per liberare la popolazione intrappolata a Carrefour](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/haiti-offensiva-contro-le-gang-per-liberare-la-popolazione-intrappolata-a-carrefour_727ce381-e485-401c-9c0b-f0b4e9e27e0e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Mobilitati elementi della Polizia, dell'esercito e della Forza multinazionale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌐 Scacchiere Globale` [Dirigente legato a Megaspeed accusato di dirottare chip Nvidia del valore di miliardi in Cina](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Megaspeed è un'azienda di Singapore al centro dello scandalo in corso che circonda Nvidia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [La SEC propone modifiche per consentire ai broker-dealer di detenere più facilmente i titoli crittografici e tokenizzati dei clienti e per creare protezioni per le criptovalute non legate alla sicurezza (Lydia Beyoud/Bloomberg)](https://www.techmeme.com/261208/p50#a261208p50)** — *(Techmeme)*
+  - 📌 **Sintesi:** Lydia Beyoud / Bloomberg: La SEC propone modifiche per consentire ai broker-dealer di detenere più facilmente le criptovalute e i titoli tokenizzati dei clienti e per creare protezioni per le criptovalute non di sicurezza. Martedì la Securities and Exchange Commission ha proposto modifiche che consentirebbero ai broker-dealer di trattenere più facilmente i clienti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `⚡ Futuro & Deep Tech` [Il creatore di Pokémon Go ha costruito un modello di intelligenza artificiale che rispecchia il mondo reale](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Niantic Spatial ha presentato Vega, un modello AI in grado di trasformare foto e dati dei sensori in un'accurata mappa 3D del mondo reale molto più velocemente di quanto possibile in precedenza. L’azienda, una derivazione di Niantic, che ha creato il popolarissimo gioco per cellulare Pokémon Go, afferma che il modello aiuterà le macchine a navigare nel mondo reale. I modelli di frontiera di oggi…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-08 22:00 CET`_
