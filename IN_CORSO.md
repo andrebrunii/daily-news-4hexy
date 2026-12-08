@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 8 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
+_Aggiornamento registrato il `2026-12-08 09:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Il Messico annuncia un aumento del 10,5% del salario minimo nel 2027](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/il-messico-annuncia-un-aumento-del-105-del-salario-minimo-nel-2027_c9e5f1d3-2394-49a1-872c-029364165bb2.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Sheinbaum al 68% dei consensi a sei mesi dalle elezioni di metà mandato
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Il Pentagono si prepara a ritirare le truppe dall’Europa e a sospendere gli aiuti all’Ucraina se il governo degli Stati Uniti dovesse chiudere i battenti](https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-08 07:00 CET).
+  - 📌 **Sintesi:** La mossa ha lo scopo di fare pressione su democratici e repubblicani affinché raggiungano un accordo sul bilancio entro la scadenza dell'11 dicembre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Un colpo mortale per la linea che separa i pianeti dalle nane brune](https://bigthink.com/starts-with-a-bang/line-separating-planets-brown-dwarfs/)** — *(Big Think)*
+  - 📌 **Sintesi:** Una delle affermazioni più spesso ripetute in astronomia e astrofisica è che la fusione determina tutto ciò che riguarda una grande e massiccia sfera di gas. Se hai una massa troppo piccola, non inizierai affatto la fusione; hai solo il calore derivante dalla contrazione gravitazionale e dal decadimento radioattivo interno al tuo oggetto, e quindi sei un pianeta gigante. Prendine un po' di più...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[4] `💶 Macro & Finanza UE` [Produzione industriale tedesca - 2,8% ad ottobre](https://www.ansa.it/sito/notizie/economia/2026/12/08/produzione-industriale-tedesca-28-ad-ottobre_6e188755-eed1-445b-824e-b404b6e4a754.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Sul mese. Su base annua -2,4%. E' il calo più forte da oltre due anni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
 _Aggiornamento registrato il `2026-12-08 08:00 CET`_
