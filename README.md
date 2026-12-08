@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 8 Dicembre 2026
 ### «Il Pentagono si prepara a ritirare le truppe dall’Europa e a sospendere; I colloqui di pace in Ucraina sono “bloccati” a causa della Russia · Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-08 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Venezuela, 'Londra ci restituisca il nostro oro'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/venezuela-londra-ci-restituisca-il-nostro-oro_b3ffb49a-a853-425a-aea1-05f0614d3dd0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Rodríguez incontra a Caracas il sottosegretario agli Esteri britannico
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [L’estrema destra tedesca AfD è vicina al potere mentre i parlamentari dello stato orientale detengono un voto cruciale](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gli oppositori si adoperano per impedire all’AfD di formare il suo primo governo regionale in Sassonia-Anhalt.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [White Circle, che sta sviluppando un livello di supervisione dell'intelligenza artificiale indipendente per i modelli target del team rosso, ha raccolto una serie A di 60 milioni di dollari guidata da DST Global con una valutazione di 500 milioni di dollari (Isabella Ward/Wired)](https://www.techmeme.com/261208/p12#a261208p12)** — *(Techmeme)*
+  - 📌 **Sintesi:** Isabella Ward / Wired: White Circle, che sta sviluppando un livello di supervisione dell'intelligenza artificiale indipendente per modelli target del team rosso, ha raccolto una serie A di 60 milioni di dollari guidata da DST Global con una valutazione di 500 milioni di dollari - Denis Shilov ritiene che i laboratori di frontiera siano impegnati in un "teatro di sicurezza" piuttosto che in adeguati test di sicurezza. Pensa che la sua azienda White Circle offra un'alternativa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `⚡ Futuro & Deep Tech` [Perché la nostalgia e la tecnologia retrò sono diventate mainstream quest'anno](https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Kari Lawler non è la tipica ventenne. Parlare dell'ultimo smartphone non è la sua atmosfera. Ma menziona il Commodore Amiga A500, un computer uscito nel 1987, e i suoi occhi si illuminano. Lawler, uno YouTuber, ha accumulato 100.000 follower armeggiando con la vecchia tecnologia, dai Game Boy ai sintetizzatori vocali dei primi anni '80. Come si addice a uno streamer il cui...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-08 11:00 CET`_
