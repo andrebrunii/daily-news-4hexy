@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 8 Dicembre 2026
 ### «Il Pentagono si prepara a ritirare le truppe dall’Europa e a sospendere; I colloqui di pace in Ucraina sono “bloccati” a causa della Russia · Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-08 10:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Trump dice a Zelenskyj che la sua guerra deve finire – e lo snobba per il G20](https://www.politico.eu/article/donald-trump-volodymyr-zelenskyy-g20-snub-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il presidente degli Stati Uniti ha detto che estenderà l'invito al presidente dell'Ucraina a partecipare al prossimo vertice di Miami solo "se metterà fine a quella guerra".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌍 Geopolitica & Mondo` [Ong, 'deviati da Maduro 36 miliardi di dollari di fondi pubblici'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/ong-deviati-da-maduro-36-miliardi-di-dollari-di-fondi-pubblici_ea6fe233-4e1c-4457-b937-27d5afa2396c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Rete di corruzione estesa su decine di Paesi e gestita insieme alla moglie
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Italia e altri 5 Ue, 'nelle regole auto inserire subito i biocarburanti'](https://www.ansa.it/sito/notizie/economia/2026/12/08/italia-e-altri-5-ue-nelle-regole-auto-inserire-subito-i-biocarburanti_52831c95-9ba1-4ea2-a670-045780bc9ecc.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il documento congiunto per i negoziati sulla revisione dello stop ai motori termici
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🤖 IA & Frontiera Tech` [Un confronto tra le testimonianze al Congresso di Jensen Huang e Tim Teter, che contenevano dettagli contraddittori su Megaspeed, ruoli di conformità delle esportazioni e altro (Bloomberg)](https://www.techmeme.com/261208/p9#a261208p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Un confronto tra le testimonianze al Congresso di Jensen Huang e Tim Teter, che contenevano dettagli contraddittori su Megaspeed, ruoli di conformità all'esportazione e altro ancora: il CEO di Nvidia Jensen Huang e il Consigliere generale Tim Teter hanno testimoniato a porte chiuse davanti ai comitati congressuali la scorsa settimana.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-08 09:00 CET`_
