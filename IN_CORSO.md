@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 8 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
+_Aggiornamento registrato il `2026-12-08 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Luis Miguel annuncia il tour 2027, 36 concerti nelle Americhe](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/luis-miguel-annuncia-il-tour-2027-36-concerti-nelle-americhe_e6827cc6-120b-4d87-9edf-6c5aeff13cb2.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A 41 anni dal debutto a Sanremo con 'Noi ragazzi di oggi', presenta un singolo inedito
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [L'assassino belga scambia i vestiti con la figlia per scappare di prigione](https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Jessica Lancini stava scontando 30 anni di carcere vicino a Bruxelles per l'omicidio del suo ex marito nel 2019.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Trascrizione: Tim Teter ha detto che Nvidia ha bloccato diversi accordi Super Micro a causa delle preoccupazioni sui potenziali utenti finali; Nvidia tiene traccia di chi acquista i suoi chip tramite i produttori di server (Bloomberg)](https://www.techmeme.com/261207/p62#a261207p62)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Trascrizione: Tim Teter ha detto che Nvidia ha bloccato diversi accordi Super Micro a causa delle preoccupazioni sui potenziali utenti finali; Nvidia tiene traccia di chi acquista i suoi chip tramite produttori di server: Nvidia Corp. ha bloccato diversi accordi di vendita con il fornitore di server-computer Super Micro Computer Inc. a causa delle preoccupazioni sui potenziali utenti finali...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [I futures azionari scivolano dopo che l'S&P 500 registra perdite consecutive a causa della svendita tecnologica: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Lunedì le medie principali sono scese poiché Nvidia e Tesla hanno subito una brusca svendita.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
 _Aggiornamento registrato il `2026-12-08 01:00 CET`_
