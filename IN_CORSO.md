@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 8 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
+_Aggiornamento registrato il `2026-12-08 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Cosa significa per l’Europa l’ascesa dell’estrema destra](https://www.politico.eu/article/far-right-europe-germany-spain-italy-france/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Un'anteprima della nostra classifica dei poteri POLITICO 28 mette in luce le figure che guidano lo spostamento politico a destra dell'Europa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [Il bilancio regionale al palo per i conti di sanità e bollo auto](https://www.ilsole24ore.com/art/il-bilancio-regionale-palo-i-conti-sanita-e-bollo-auto-AJQWuweC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il bilancio previsionale della Regione Lombardia è ancora al palo. Dovrebbe essere approvato a metà dicembre, ma non tutti i nodi sono stati sciolti. Due incognite pesano: il taglio, rispetto...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🤖 IA & Frontiera Tech` [Binance ha spostato circa 15 miliardi di dollari in bitcoin su nuovi portafogli questo fine settimana; stime: ~6,5 milioni di BTC si trovano in indirizzi più vecchi con chiavi pubbliche già esposte sulla catena (Shikhar Gupta/CNBC)](https://www.techmeme.com/261207/p68#a261207p68)** — *(Techmeme)*
+  - 📌 **Sintesi:** Shikhar Gupta/CNBC: Binance ha spostato circa 15 miliardi di dollari in bitcoin su nuovi portafogli questo fine settimana; stime: circa 6,5 ​​milioni di BTC si trovano in indirizzi più vecchi con chiavi pubbliche già esposte sulla catena: miliardi di dollari di bitcoin dormienti si sono spostati attraverso la blockchain durante il fine settimana, insieme a una migrazione di portafoglio freddo di circa 15 miliardi di dollari...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [Le importazioni cinesi di novembre crescono al ritmo più veloce degli ultimi cinque anni, superando le esportazioni per il secondo mese](https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La crescita delle esportazioni cinesi è rallentata più del previsto a novembre, mentre le importazioni sono aumentate al ritmo più rapido da maggio 2021.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
 _Aggiornamento registrato il `2026-12-08 04:00 CET`_
