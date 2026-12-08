@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 8 Dicembre 2026
 ### «I colloqui di pace in Ucraina sono “bloccati” a causa della Russia, dice; Gli eurodeputati sostengono Pablo Hernández de Cos come presidente · Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-08 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Crociere: una forza trainante nell’economia blu europea](https://www.politico.eu/sponsored-content/cruise-a-driving-force-in-europes-blue-economy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Le nuove strategie europee per il turismo, il settore marittimo e i porti offrono l’opportunità di rafforzare i collegamenti tra competitività industriale, innovazione, infrastrutture e prosperità costiera nel 2027 e oltre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [Plastica riciclata, domanda debole per costi energetici e import extra-Ue](https://www.ilsole24ore.com/art/plastica-riciclata-domanda-debole-costi-energetici-e-import-extra-ue-AJcMpdeC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Plastica riciclata, nella crisi causata dalla mancanza di un mercato di sblocco per i prezzi troppo alti del prodotto rigenerato, rientra l’emergenza della filiera italiana sotto pressione per lo smaltimento...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Meta afferma che non richiederà più ai funzionari governativi di firmare NDA per progetti di data center, unendosi ad Amazon e Microsoft, e si è mosso per porre fine agli NDA attivi (Eli Tan/New York Times)](https://www.techmeme.com/261207/p69#a261207p69)** — *(Techmeme)*
+  - 📌 **Sintesi:** Eli Tan / New York Times: Meta afferma che non richiederà più ai funzionari governativi di firmare NDA per progetti di data center, unendosi ad Amazon e Microsoft, e si è mosso per porre fine agli NDA attivi — Meta si sta unendo ad Amazon e Microsoft nell'abbandonare gli accordi di non divulgazione, poiché le società devono affrontare una reazione negativa sull'intelligenza artificiale. siti informatici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` [I 10 di Nature: dieci persone che hanno contribuito a plasmare la scienza nel 2026](https://www.nature.com/articles/d41586-026-03739-z)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 07 dicembre 2026; doi:10.1038/d41586-026-03739-z Un matematico che affronta i giganti dell'intelligenza artificiale, uno scienziato dei ghiacciai che cerca di salvare vite umane e un oncologo che ottiene una vittoria contro una delle forme di cancro più mortali; queste sono alcune delle persone che hanno lasciato un segno nella scienza nel 2026.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-08 05:00 CET`_
