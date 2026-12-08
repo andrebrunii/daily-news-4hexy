@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 8 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+_Aggiornamento registrato il `2026-12-08 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Ecuador, 46 morti per le piogge legate a El Niño e 179mila persone colpite da agosto](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/07/ecuador-46-morti-per-le-piogge-legate-a-el-nino-e-179mila-persone-colpite-da-agosto_40efb6ab-ad92-4978-81fe-664c783b9438.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Almeno dieci le vittime nelle emergenze del fine settimana
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` `🔄 AGGIORNAMENTO` [I colloqui di pace in Ucraina sono “bloccati” a causa della Russia, dice Rutte](https://www.politico.eu/article/ukraine-peace-talks-stuck-due-russia-nato-rutte-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-06 15:00 CET).
+  - 📌 **Sintesi:** Il segretario generale della NATO ha anche affermato che “circa 700.000” russi sono stati uccisi a quasi cinque anni dall’invasione su vasta scala dell’Ucraina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [Levent Alpöge di Anthropic afferma che lui e un collega senza nome, utilizzando Claude, hanno dimostrato la congettura abc, l'effettivo Mordell, la congettura di Vojta e altro ancora (Levent/@__alpoge__)](https://www.techmeme.com/261207/p65#a261207p65)** — *(Techmeme)*
+  - 📌 **Sintesi:** Levent / @__alpoge__ : Levent Alpöge di Anthropic afferma che lui e un collega senza nome, usando Claude, hanno dimostrato la congettura abc, l'effettivo Mordell, la congettura di Vojta e altro ancora — un paio di giorni dopo che un collega anonimo e io abbiamo ottenuto quanto segue usando pesantemente Claude. 1. abc (su campi numerici, uniforme, ottimo al primo ordine,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [Il telescopio romano della NASA apre gli occhi su un'infinità di meraviglie galattiche](https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** "Penso che rimarrai in uno stato di meraviglia per ciò che c'è là fuori."
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
 _Aggiornamento registrato il `2026-12-08 03:00 CET`_
