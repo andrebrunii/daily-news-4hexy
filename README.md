@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 8 Dicembre 2026
 ### «Il Pentagono si prepara a ritirare le truppe dall’Europa e a sospendere; I colloqui di pace in Ucraina sono “bloccati” a causa della Russia · Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-08 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Siegmund presidente della Sassonia-Anhalt, il primo dell'ultradestra dal dopoguerra](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/siegmund-presidente-della-sassonia-anhalt-il-primo-dellultradestra-dal-dopoguerra_3a6ae48d-1eaf-451c-811c-038273632965.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Alla seconda votazione il candidato Afd ottiene 44 voti su 83 seggi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [L’estrema destra prende il potere in Germania per la prima volta dalla seconda guerra mondiale](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-08 12:00 CET).
+  - 📌 **Sintesi:** Gli oppositori avevano cercato di impedire all’AfD di formare il suo primo governo regionale in Sassonia-Anhalt.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🏛️ Filosofia & Idee` [Tutto il capitalismo](https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** L’ordine economico che ha creato il mondo moderno è tanto asiatico quanto europeo. Solo la sua storia completa può spiegare il presente - di Sven Beckert Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💶 Macro & Finanza UE` [Il prezzo del gas a 79 euro con tensioni ad Hormuz, sale anche il petrolio](https://www.ansa.it/sito/notizie/economia/2026/12/08/il-prezzo-del-gas-a-79-euro-con-tensioni-ad-hormuz-sale-anche-il-petrolio_41193976-ad61-4aa8-861c-639d7af640d7.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il wti a 82,5 dollari, il Brent punta i 91 dollari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-08 12:00 CET`_
