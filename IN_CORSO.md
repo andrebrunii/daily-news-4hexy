@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 8 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+_Aggiornamento registrato il `2026-12-08 07:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Frescobaldi: chi difende le nuove viti teme di perdere valore patrimoniale del vigneto](https://www.ilsole24ore.com/art/frescobaldi-chi-difende-nuove-viti-teme-perdere-valore-patrimoniale-vigneto-AJAywreC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Tra creatività contabile e tutela del valore patrimoniale dei vigneti. A provare a dare una spiegazione alla ritrosìa del mondo del vino italiano a ridurre la produzione , anche di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` ['Hegseth prepara stop aiuti Ucraina e ritiro truppe da Europa in caso di shutdown'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/08/hegseth-prepara-stop-aiuti-ucraina-e-ritiro-truppe-da-europa-in-caso-di-shutdown_f49993f0-03ea-4a4e-95bc-0fb6ceb198f9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Wsj: l'amministrazione Trump in pressing sul Congresso perché trovi accordo sul bilancio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[3] `🤖 IA & Frontiera Tech` [Trascrizione: Tim Teter ha sottolineato il ruolo dei dirigenti Jay Puri e Raymond Teh nel controllare i clienti asiatici di Nvidia per potenziali collegamenti con il contrabbando di chip (Financial Times)](https://www.techmeme.com/261208/p3#a261208p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Trascrizione: Tim Teter ha sottolineato il ruolo dei dirigenti Jay Puri e Raymond Teh nel controllare i clienti asiatici di Nvidia per potenziali collegamenti con il contrabbando di chip - Tim Teter rifiuta l'idea di avere la "responsabilità ultima" per la conformità ai controlli sulle esportazioni statunitensi e punta al team di vendita
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [L'Australia mantiene i tassi ai massimi da 18 anni a dicembre, sospendendo gli aumenti mentre la crescita rallenta](https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** L’Australia ha mantenuto il suo tasso di riferimento ai massimi da 18 anni, sospendendo una serie di cinque aumenti mentre i politici valutano l’inflazione persistente rispetto a un’economia in rallentamento.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
 _Aggiornamento registrato il `2026-12-08 06:00 CET`_
