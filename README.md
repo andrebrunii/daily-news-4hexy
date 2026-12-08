@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 8 Dicembre 2026
-### «Il Pentagono si prepara a ritirare le truppe dall’Europa e a sospendere; I colloqui di pace in Ucraina sono “bloccati” a causa della Russia · Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta»
+### «Il Pentagono si prepara a ritirare le truppe dall’Europa e a sospendere; I colloqui di pace in Ucraina sono “bloccati” a causa della Russia · La NSA afferma che sta lavorando con i laboratori di intelligenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-08 19:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Eisenkot, accordo con ultraortodossi porterà a una legge che rafforza l'Idf](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/08/eisenkot-accordo-con-ultraortodossi-portera-a-una-legge-che-rafforza-lidf_77ac030f-9b98-45bf-878b-4b13b283b628.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Sono l'ultima persona che permetterebbe di indebolire l'esercito'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` [La crisi della crittografia suscita allarme sull’identità digitale in Europa](https://www.politico.eu/article/encryption-crisis-blows-hole-in-europes-digital-id-plans/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L’UE non dovrebbe spendere soldi in “tecnologie che possano essere hackerate immediatamente dalla Russia”, afferma il ministro estone.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` [Macrì (Leonardo), prossimo cda il 10 dicembre](https://www.ansa.it/sito/notizie/economia/2026/12/08/macri-leonardo-prossimo-cda-il-10-dicembre_3a08015f-6341-44b4-9428-7983c116c5ff.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** All'ordine del giorno potrebbe esserci la valutazione dell'Opa di Iceye su Avio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [La NSA afferma che sta lavorando con i laboratori di intelligenza artificiale per respingere i servizi di intelligence stranieri che li "prendono di mira attivamente", nega i rapporti secondo cui avrebbe chiesto ai laboratori di sospendere il lavoro di crittografia (Financial Times)](https://www.techmeme.com/261208/p35#a261208p35)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: La NSA afferma che sta lavorando con i laboratori di intelligenza artificiale per respingere i servizi di intelligence stranieri che li "prendono di mira attivamente", nega i rapporti secondo cui avrebbe chiesto ai laboratori di sospendere il lavoro di crittografia - La dichiarazione arriva in un contesto di crescenti preoccupazioni sulla sicurezza informatica - Il governo degli Stati Uniti ha affermato che gli attori stranieri sono...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-08 18:00 CET`_
