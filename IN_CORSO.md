@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 8 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
 
 </div>
 
@@ -15,7 +15,24 @@
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
 
-### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/21)
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/22)
+_Aggiornamento registrato il `2026-12-08 18:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [49.3: Lecornu abat ses cartes](https://www.politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il resto del tempo con Sébastien Lecornu per fare in modo che il suo adottante abbia un budget limitato prima della fine dell'anno. Après avoir longtemps masqué son jeu, il Premier ministre ha deciso di fare uso dell’articolo 49, linea 3, della Costituzione, en espérant ne pas tomber sur una mozione di censura. Après la non-censure des socialistes […]
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [L’estrema destra prende il potere in Germania per la prima volta dalla seconda guerra mondiale](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-08 13:00 CET).
+  - 📌 **Sintesi:** La cancelliera tedesca avverte di una "profonda svolta" dopo che Ulrich Siegmund dell'AfD diventerà leader della Sassonia-Anhalt.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🏦 Mercati Globali` [CEO cinese accusato di cospirazione per dirottare la tecnologia Nvidia in Cina](https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il procedimento penale nel distretto meridionale di New York è il primo procedimento giudiziario noto relativo alla diversione delle GPU di Nvidia in Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🤖 IA & Frontiera Tech` [Ceres, che sta costruendo chip fotonici in silicio in grado di fornire un’efficienza energetica fino a 100 volte maggiore rispetto ai chip convenzionali per l’inferenza AI, ha raccolto 65 milioni di dollari (Mike Wheatley/SiliconANGLE)](https://www.techmeme.com/261208/p30#a261208p30)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mike Wheatley / SiliconANGLE : Ceres, che sta costruendo chip fotonici in silicio in grado di fornire un'efficienza energetica fino a 100 volte maggiore rispetto ai chip convenzionali per l'inferenza dell'intelligenza artificiale, ha raccolto 65 milioni di dollari — Calcolare i carichi di lavoro dell'intelligenza artificiale con la luce anziché con l'elettricità potrebbe sembrare un concetto piuttosto lontano...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/22)
 _Aggiornamento registrato il `2026-12-08 17:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Milei si scaglia contro l'Università Pontificia per i dati sulla povertà in Argentina](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/milei-si-scaglia-contro-luniversita-pontificia-per-i-dati-sulla-poverta-in-argentina_4802286c-ba9c-49e9-917f-72deb6cdd2ad.html)** — *(ANSA Mondo)*
@@ -31,7 +48,7 @@ _Aggiornamento registrato il `2026-12-08 17:00 CET`_
   - 📌 **Sintesi:** A seconda del libro, del post sul blog o dell’articolo che leggi, la Cina che incontri potrebbe essere un luogo completamente diverso: un’utopia tecno, uno stato distopico di sorveglianza, una minaccia geopolitica, una cultura legata alla tradizione o una dichiarazione di moda TikTok memeabile. Ciascuno può essere vero a modo suo, ma nessuno racconta individualmente l’intera storia. La Cina, come ogni altra...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
-### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/21)
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/22)
 _Aggiornamento registrato il `2026-12-08 16:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Merz, 'rispettiamo democrazia, ci aspettiamo rispetto regole anche a Magdeburgo'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/merz-rispettiamo-democrazia-ci-aspettiamo-rispetto-regole-anche-a-magdeburgo_7d9223d8-867a-4ac8-88d7-179ed6e1a0a0.html)** — *(ANSA Mondo)*
@@ -47,7 +64,7 @@ _Aggiornamento registrato il `2026-12-08 16:00 CET`_
   - 📌 **Sintesi:** Natura, Pubblicato online: 08 dicembre 2026; doi:10.1038/d41586-026-03727-3 Uno speciale messaggio stagionale per i lettori di News & Views, e gli insetti che mordono storceranno il naso davanti a un lettore di Nature.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
-### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/21)
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/22)
 _Aggiornamento registrato il `2026-12-08 15:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Ocasio-Cortez, intendo correre per il Senato nel 2028](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_ef1490ab-ea72-4258-a20f-bfe841f59ba5.html)** — *(ANSA Mondo)*
@@ -64,7 +81,7 @@ _Aggiornamento registrato il `2026-12-08 15:00 CET`_
   - 📌 **Sintesi:** Natura, Pubblicato online: 08 dicembre 2026; doi:10.1038/d41586-026-04008-9 Le carriere dei ricercatori dovrebbero estendersi oltre le mura universitarie
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
-### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/21)
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/22)
 _Aggiornamento registrato il `2026-12-08 14:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Scala, incassi record per la prima di Otello](https://www.ilsole24ore.com/art/scala-incassi-record-la-prima-otello-AJG45WfC)** — *(Il Sole 24 Ore)*
@@ -80,7 +97,7 @@ _Aggiornamento registrato il `2026-12-08 14:00 CET`_
   - 📌 **Sintesi:** Harshita Mary Varghese / Reuters: Atom Computing, che sta sviluppando sistemi quantistici ad atomo neutro e tolleranti ai guasti, ha raccolto 355 milioni di dollari con una valutazione post-money di 5,9 miliardi di dollari, dopo una serie C di 100 milioni di dollari a giugno — Atom Computing ha dichiarato martedì di aver raccolto 355 milioni di dollari in un round di finanziamento con una valutazione post-money di 5,9 miliardi di dollari...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/21)
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/22)
 _Aggiornamento registrato il `2026-12-08 13:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Siegmund presidente della Sassonia-Anhalt, il primo dell'ultradestra dal dopoguerra](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/siegmund-presidente-della-sassonia-anhalt-il-primo-dellultradestra-dal-dopoguerra_3a6ae48d-1eaf-451c-811c-038273632965.html)** — *(ANSA Mondo)*
@@ -97,7 +114,7 @@ _Aggiornamento registrato il `2026-12-08 13:00 CET`_
   - 📌 **Sintesi:** Il wti a 82,5 dollari, il Brent punta i 91 dollari
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
-### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/21)
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/22)
 _Aggiornamento registrato il `2026-12-08 12:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Venezuela, 'Londra ci restituisca il nostro oro'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/venezuela-londra-ci-restituisca-il-nostro-oro_b3ffb49a-a853-425a-aea1-05f0614d3dd0.html)** — *(ANSA Mondo)*
@@ -113,7 +130,7 @@ _Aggiornamento registrato il `2026-12-08 12:00 CET`_
   - 📌 **Sintesi:** Kari Lawler non è la tipica ventenne. Parlare dell'ultimo smartphone non è la sua atmosfera. Ma menziona il Commodore Amiga A500, un computer uscito nel 1987, e i suoi occhi si illuminano. Lawler, uno YouTuber, ha accumulato 100.000 follower armeggiando con la vecchia tecnologia, dai Game Boy ai sintetizzatori vocali dei primi anni '80. Come si addice a uno streamer il cui...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/21)
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/22)
 _Aggiornamento registrato il `2026-12-08 11:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Calcio: Brasile, l'ex ct Tite esonerato dal Botafogo](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/calcio-brasile-lex-ct-tite-esonerato-dal-botafogo_e8d7c73b-5386-4177-9274-567a91fa5df8.html)** — *(ANSA Mondo)*
@@ -129,7 +146,7 @@ _Aggiornamento registrato il `2026-12-08 11:00 CET`_
   - 📌 **Sintesi:** Varietà: Uno sguardo a Utopai Studios, che ha raccolto 60 milioni di dollari con una valutazione di 1 miliardo di dollari in ottobre e combina il suo modello di generazione video AI Utopai X con creativi umani per realizzare film — Lo studio sta costruendo una lista cinematografica e televisiva globale attorno a registi e artisti, con piani per creare circa 500 ruoli di produzione nel 2027
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/21)
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/22)
 _Aggiornamento registrato il `2026-12-08 10:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Trump dice a Zelenskyj che la sua guerra deve finire – e lo snobba per il G20](https://www.politico.eu/article/donald-trump-volodymyr-zelenskyy-g20-snub-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -145,7 +162,7 @@ _Aggiornamento registrato il `2026-12-08 10:00 CET`_
   - 📌 **Sintesi:** Bloomberg: Un confronto tra le testimonianze al Congresso di Jensen Huang e Tim Teter, che contenevano dettagli contraddittori su Megaspeed, ruoli di conformità all'esportazione e altro ancora: il CEO di Nvidia Jensen Huang e il Consigliere generale Tim Teter hanno testimoniato a porte chiuse davanti ai comitati congressuali la scorsa settimana.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
-### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/21)
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/22)
 _Aggiornamento registrato il `2026-12-08 09:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Il Messico annuncia un aumento del 10,5% del salario minimo nel 2027](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/il-messico-annuncia-un-aumento-del-105-del-salario-minimo-nel-2027_c9e5f1d3-2394-49a1-872c-029364165bb2.html)** — *(ANSA Mondo)*
@@ -162,7 +179,7 @@ _Aggiornamento registrato il `2026-12-08 09:00 CET`_
   - 📌 **Sintesi:** Sul mese. Su base annua -2,4%. E' il calo più forte da oltre due anni
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
-### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/21)
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/22)
 _Aggiornamento registrato il `2026-12-08 08:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Un momento delicato per António Costa](https://www.politico.eu/podcast/brussels-playbook-podcast/a-delicate-moment-for-antonio-costa/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -178,7 +195,7 @@ _Aggiornamento registrato il `2026-12-08 08:00 CET`_
   - 📌 **Sintesi:** Dall’inizio della guerra con l’Iran sono morti per suicidio più membri del servizio statunitense sulle portaerei della Marina di quanti ne siano stati uccisi dal fuoco nemico nel conflitto.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
-### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/21)
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/22)
 _Aggiornamento registrato il `2026-12-08 07:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Frescobaldi: chi difende le nuove viti teme di perdere valore patrimoniale del vigneto](https://www.ilsole24ore.com/art/frescobaldi-chi-difende-nuove-viti-teme-perdere-valore-patrimoniale-vigneto-AJAywreC)** — *(Il Sole 24 Ore)*
@@ -194,7 +211,7 @@ _Aggiornamento registrato il `2026-12-08 07:00 CET`_
   - 📌 **Sintesi:** L’Australia ha mantenuto il suo tasso di riferimento ai massimi da 18 anni, sospendendo una serie di cinque aumenti mentre i politici valutano l’inflazione persistente rispetto a un’economia in rallentamento.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
-### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/21)
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/22)
 _Aggiornamento registrato il `2026-12-08 06:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Crociere: una forza trainante nell’economia blu europea](https://www.politico.eu/sponsored-content/cruise-a-driving-force-in-europes-blue-economy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -210,7 +227,7 @@ _Aggiornamento registrato il `2026-12-08 06:00 CET`_
   - 📌 **Sintesi:** Natura, Pubblicato online: 07 dicembre 2026; doi:10.1038/d41586-026-03739-z Un matematico che affronta i giganti dell'intelligenza artificiale, uno scienziato dei ghiacciai che cerca di salvare vite umane e un oncologo che ottiene una vittoria contro una delle forme di cancro più mortali; queste sono alcune delle persone che hanno lasciato un segno nella scienza nel 2026.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/21)
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/22)
 _Aggiornamento registrato il `2026-12-08 05:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Cosa significa per l’Europa l’ascesa dell’estrema destra](https://www.politico.eu/article/far-right-europe-germany-spain-italy-france/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -226,7 +243,7 @@ _Aggiornamento registrato il `2026-12-08 05:00 CET`_
   - 📌 **Sintesi:** La crescita delle esportazioni cinesi è rallentata più del previsto a novembre, mentre le importazioni sono aumentate al ritmo più rapido da maggio 2021.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
-### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/21)
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/22)
 _Aggiornamento registrato il `2026-12-08 04:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Ecuador, 46 morti per le piogge legate a El Niño e 179mila persone colpite da agosto](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/07/ecuador-46-morti-per-le-piogge-legate-a-el-nino-e-179mila-persone-colpite-da-agosto_40efb6ab-ad92-4978-81fe-664c783b9438.html)** — *(ANSA Mondo)*
@@ -243,7 +260,7 @@ _Aggiornamento registrato il `2026-12-08 04:00 CET`_
   - 📌 **Sintesi:** "Penso che rimarrai in uno stato di meraviglia per ciò che c'è là fuori."
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/21)
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/22)
 _Aggiornamento registrato il `2026-12-08 03:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Venezuela, vandalizzate almeno 6 chiese dopo l'appello del vescovo per elezioni libere](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/venezuela-vandalizzate-almeno-6-chiese-dopo-lappello-del-vescovo-per-elezioni_83aa4f64-392e-4095-ac56-80c1e5326c2c.html)** — *(ANSA Mondo)*
@@ -259,7 +276,7 @@ _Aggiornamento registrato il `2026-12-08 03:00 CET`_
   - 📌 **Sintesi:** Le persone trattate con retatrutide hanno perso fino al 29% del peso, mentre quelle trattate con tirzepatide hanno perso il 23,5%.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/21)
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/22)
 _Aggiornamento registrato il `2026-12-08 02:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Luis Miguel annuncia il tour 2027, 36 concerti nelle Americhe](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/luis-miguel-annuncia-il-tour-2027-36-concerti-nelle-americhe_e6827cc6-120b-4d87-9edf-6c5aeff13cb2.html)** — *(ANSA Mondo)*
@@ -275,7 +292,7 @@ _Aggiornamento registrato il `2026-12-08 02:00 CET`_
   - 📌 **Sintesi:** Lunedì le medie principali sono scese poiché Nvidia e Tesla hanno subito una brusca svendita.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/21)
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/22)
 _Aggiornamento registrato il `2026-12-08 01:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Mercosur, Orsi esclude l'uscita dei Paesi dal blocco e chiede più flessibilità](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/mercosur-orsi-esclude-luscita-dei-paesi-dal-blocco-e-chiede-piu_d93e6eff-b9c9-42b5-9a82-d5fbfa66f524.html)** — *(ANSA Mondo)*
@@ -292,7 +309,7 @@ _Aggiornamento registrato il `2026-12-08 01:00 CET`_
   - 📌 **Sintesi:** Wall Street chiude in calo con Nvidia e Tesla, Dj a -0,67% e Nasdaq a -1,49%
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
-### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/21)
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/22)
 _Aggiornamento registrato il `2026-12-08 00:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Media, 'attacco hacker disattiva sistema pagamento del Dipartimento Stato Usa'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/media-attacco-hacker-disattiva-sistema-pagamento-del-dipartimento-stato-usa_e12dd190-9e89-4749-bb98-f829bcda82b1.html)** — *(ANSA Mondo)*
@@ -308,7 +325,7 @@ _Aggiornamento registrato il `2026-12-08 00:00 CET`_
   - 📌 **Sintesi:** La presunta manomissione è andata avanti per 5 anni.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/21)
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/22)
 _Aggiornamento registrato il `2026-12-07 23:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Verso accordo su patto di coalizione tra Ppe, Socialisti e Renew all'Eurocamera](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/07/verso-accordo-su-patto-di-coalizione-tra-ppe-socialisti-e-renew-alleurocamera_ed887ded-e1f3-4caf-922c-8569ca4f5bb3.html)** — *(ANSA Mondo)*
@@ -324,7 +341,7 @@ _Aggiornamento registrato il `2026-12-07 23:00 CET`_
   - 📌 **Sintesi:** Joe Walsh / CBS News: Le commissioni Affari Esteri e Cina della Camera pubblicano una trascrizione di 183 pagine dell'intervista a porte chiuse del consigliere generale di Nvidia Tim Teter la scorsa settimana - Le commissioni di due Camere hanno rilasciato una trascrizione della loro intervista di un'ora con il consigliere generale di Nvidia Tim Teter, una figura chiave...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
-### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/21)
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/22)
 _Aggiornamento registrato il `2026-12-07 22:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Un presepe ispirato alle favelas di Rio de Janeiro in mostra in Vaticano](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/07/un-presepe-ispirato-alle-favelas-di-rio-de-janeiro-in-mostra-in-vaticano_91ebeb8b-793f-40fc-8a53-4a81cf56e227.html)** — *(ANSA Mondo)*
@@ -340,7 +357,7 @@ _Aggiornamento registrato il `2026-12-07 22:00 CET`_
   - 📌 **Sintesi:** L'ammissione evidenzia come le regole di divulgazione dell'IA di Steam possano essere insufficienti.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/21)
+### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/22)
 _Aggiornamento registrato il `2026-12-07 21:00 CET`_
 
 - **[1] `🇪🇺 Cronaca Europea` [Il Regno Unito annuncia nuovo pacchetto di missili Storm Shadow per l'Ucraina](https://it.euronews.com/2026/12/07/il-regno-unito-annuncia-nuovo-pacchetto-di-missili-storm-shadow-per-lucraina)** — *(Euronews Italia)*

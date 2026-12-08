@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 8 Dicembre 2026
 ### «Il Pentagono si prepara a ritirare le truppe dall’Europa e a sospendere; I colloqui di pace in Ucraina sono “bloccati” a causa della Russia · Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-08 18:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [49.3: Lecornu abat ses cartes](https://www.politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il resto del tempo con Sébastien Lecornu per fare in modo che il suo adottante abbia un budget limitato prima della fine dell'anno. Après avoir longtemps masqué son jeu, il Premier ministre ha deciso di fare uso dell’articolo 49, linea 3, della Costituzione, en espérant ne pas tomber sur una mozione di censura. Après la non-censure des socialistes […]
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [L’estrema destra prende il potere in Germania per la prima volta dalla seconda guerra mondiale](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-08 13:00 CET).
+  - 📌 **Sintesi:** La cancelliera tedesca avverte di una "profonda svolta" dopo che Ulrich Siegmund dell'AfD diventerà leader della Sassonia-Anhalt.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🏦 Mercati Globali` [CEO cinese accusato di cospirazione per dirottare la tecnologia Nvidia in Cina](https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il procedimento penale nel distretto meridionale di New York è il primo procedimento giudiziario noto relativo alla diversione delle GPU di Nvidia in Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🤖 IA & Frontiera Tech` [Ceres, che sta costruendo chip fotonici in silicio in grado di fornire un’efficienza energetica fino a 100 volte maggiore rispetto ai chip convenzionali per l’inferenza AI, ha raccolto 65 milioni di dollari (Mike Wheatley/SiliconANGLE)](https://www.techmeme.com/261208/p30#a261208p30)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mike Wheatley / SiliconANGLE : Ceres, che sta costruendo chip fotonici in silicio in grado di fornire un'efficienza energetica fino a 100 volte maggiore rispetto ai chip convenzionali per l'inferenza dell'intelligenza artificiale, ha raccolto 65 milioni di dollari — Calcolare i carichi di lavoro dell'intelligenza artificiale con la luce anziché con l'elettricità potrebbe sembrare un concetto piuttosto lontano...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-08 17:00 CET`_
