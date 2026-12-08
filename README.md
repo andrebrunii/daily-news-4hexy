@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 8 Dicembre 2026
-### «Il Regno Unito annuncia nuovo pacchetto di missili Storm Shadow; Andy Burnham cambia il suo numero di telefono su consiglio · Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta»
+### «Gli eurodeputati sostengono Pablo Hernández de Cos come presidente; Il Regno Unito annuncia nuovo pacchetto di missili Storm Shadow · Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-08 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Venezuela, vandalizzate almeno 6 chiese dopo l'appello del vescovo per elezioni libere](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/venezuela-vandalizzate-almeno-6-chiese-dopo-lappello-del-vescovo-per-elezioni_83aa4f64-392e-4095-ac56-80c1e5326c2c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Imbrattati i templi di Guanare con scritte offensive contro monsignor Owaldo Araque
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [Gli eurodeputati sostengono Pablo Hernández de Cos come presidente della BCE](https://www.politico.eu/article/meps-back-pablo-hernandez-de-cos-for-ecb-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I leader dell’UE sono pronti a dare ufficialmente il timbro al prossimo presidente della BCE il 17 dicembre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[3] `🤖 IA & Frontiera Tech` [Cohere debutta Transcribe 2, un modello di trascrizione con parametri 2B che, a detta di lui, è in cima alla classifica Open ASR di Hugging Face tra i modelli aperti, oltre a una versione con parametri 450M (Ivan Mehta/TechCrunch)](https://www.techmeme.com/261207/p63#a261207p63)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ivan Mehta / TechCrunch: Cohere debutta con Transcribe 2, un modello di trascrizione con parametri 2B che, a quanto pare, è in cima alla classifica Open ASR di Hugging Face tra i modelli aperti, oltre a una versione con parametri 450M. Lunedì, la società canadese di intelligenza artificiale Cohere ha lanciato una nuova versione del suo modello di trascrizione chiamato Transcribe 2 con un tasso di errore di parole inferiore rispetto alla versione precedente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [Il nuovo farmaco contro l’obesità, il retatrutide, si conferma il più potente finora nei confronti diretti](https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Le persone trattate con retatrutide hanno perso fino al 29% del peso, mentre quelle trattate con tirzepatide hanno perso il 23,5%.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-08 02:00 CET`_
