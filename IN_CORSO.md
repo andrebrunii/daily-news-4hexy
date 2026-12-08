@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 8 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
+_Aggiornamento registrato il `2026-12-08 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Ocasio-Cortez, intendo correre per il Senato nel 2028](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_ef1490ab-ea72-4258-a20f-bfe841f59ba5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'annuncio della deputata progressista
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [Natale 2026, il lusso scommette su un mese di crescita](https://www.ilsole24ore.com/art/natale-2026-lusso-scommette-un-mese-crescita-AJQdbWcC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Bain&Co si aspetta una crescita a cifra singola nel Q4 2026; i multimarca italiani rilevano, in generale, maggiore ricerca di prodotti di nicchia da regalare
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[3] `⚡ Futuro & Deep Tech` [Il download: il revival della tecnologia retrò e il problema della comunicazione dell’intelligenza artificiale](https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. Perché la nostalgia e la tecnologia retrò sono diventate mainstream quest'anno Coinvolgersi nella tecnologia del ritorno al passato era un'attività di nicchia che ti avrebbe fatto etichettare come luddista, ma nell'ultimo anno,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` `🔄 AGGIORNAMENTO` [Le carriere dei ricercatori dovrebbero estendersi oltre le mura universitarie](https://www.nature.com/articles/d41586-026-04008-9)** — *(Nature Research)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-02 04:00 CET).
+  - 📌 **Sintesi:** Natura, Pubblicato online: 08 dicembre 2026; doi:10.1038/d41586-026-04008-9 Le carriere dei ricercatori dovrebbero estendersi oltre le mura universitarie
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
 _Aggiornamento registrato il `2026-12-08 14:00 CET`_
