@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-08 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Violenti scontri tra sostenitori Hezbollah e esercito nel cuore di Beirut](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/08/violenti-scontri-tra-sostenitori-hezbollah-e-esercito-nel-cuore-di-beirut_47190754-5d10-46a5-8de3-80cc3907bdab.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Resta bloccata la strada verso l'aeroporto dopo l'appello alla mobilitazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’UE finanzia l’Ucraina con un fondo di crisi di 395 miliardi di euro](https://www.politico.eu/article/eu-floats-funding-ukraine-from-e395b-crisis-fund/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I governi europei stanno discutendo una nuova soluzione per garantire il sostegno finanziario a Kiev dal 2028 al 2034.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Concept, che ha debuttato con Operator, un agente AI progettato per sostituire un lavoratore umano e inserito come un nuovo assunto, ha raccolto un seme di 18 milioni di dollari guidato da a16z (Russell Brandom/TechCrunch)](https://www.techmeme.com/261208/p47#a261208p47)** — *(Techmeme)*
+  - 📌 **Sintesi:** Russell Brandom / TechCrunch: Concept, che ha lanciato Operator, un agente di intelligenza artificiale progettato per sostituire un lavoratore umano e inserito come un nuovo assunto, ha raccolto un seme di 18 milioni di dollari guidato da a16z — Come può un modello di intelligenza artificiale essere abbastanza intelligente da risolvere un problema di matematica vecchio di un secolo, ma troppo incompetente per essere un collega utile?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Il governo americano allenta il blocco sulle approvazioni per l’energia eolica](https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** La recente legge sulle infrastrutture potrebbe guidare le approvazioni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-08 21:00 CET`_
