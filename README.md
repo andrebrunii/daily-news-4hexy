@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 8 Dicembre 2026
 ### «Il Pentagono si prepara a ritirare le truppe dall’Europa e a sospendere; I colloqui di pace in Ucraina sono “bloccati” a causa della Russia · Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-08 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Milei si scaglia contro l'Università Pontificia per i dati sulla povertà in Argentina](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/milei-si-scaglia-contro-luniversita-pontificia-per-i-dati-sulla-poverta-in-argentina_4802286c-ba9c-49e9-917f-72deb6cdd2ad.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente sui social, 'errore madornale e chiaro uso politico delle statistiche'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [Tutti gli occhi puntati su Le Pen mentre il governo francese lancia l'ultimatum sul bilancio in parlamento](https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il governo francese dovrà affrontare mozioni di sfiducia dopo aver innescato una backdoor costituzionale per approvare il bilancio 2027 senza voto parlamentare.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[3] `🔭 Ricerca & Spazio` [Le “cellule zombi” rivelano una debolezza nascosta che potrebbe aiutare a combattere l’invecchiamento](https://www.sciencedaily.com/releases/2026/12/261207182508.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno identificato un enzima che rende le cellule “zombi” che invecchiano più vulnerabili alla morte e consente loro di diffondere tale vulnerabilità alle cellule circostanti. Puntare su questo enzima potrebbe offrire una nuova potente strategia per proteggere i tessuti sani e combattere le malattie legate all’età.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [5 libri che offrono una finestra sulla Cina moderna, senza cliché](https://bigthink.com/books/5-books-on-china/)** — *(Big Think)*
+  - 📌 **Sintesi:** A seconda del libro, del post sul blog o dell’articolo che leggi, la Cina che incontri potrebbe essere un luogo completamente diverso: un’utopia tecno, uno stato distopico di sorveglianza, una minaccia geopolitica, una cultura legata alla tradizione o una dichiarazione di moda TikTok memeabile. Ciascuno può essere vero a modo suo, ma nessuno racconta individualmente l’intera storia. La Cina, come ogni altra...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-08 16:00 CET`_
