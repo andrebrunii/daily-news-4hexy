@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 8 Dicembre 2026
 ### «I colloqui di pace in Ucraina sono “bloccati” a causa della Russia, dice; Gli eurodeputati sostengono Pablo Hernández de Cos come presidente · Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-08 08:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Un momento delicato per António Costa](https://www.politico.eu/podcast/brussels-playbook-podcast/a-delicate-moment-for-antonio-costa/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presentato da Naturgy.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Due anni dopo Assad, in Siria l’ottimismo cede il posto al realismo](https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Potrebbe essere più stabile e sicuro, ma molti siriani affermano che la vita ora è più dura di quanto non fosse sotto Assad.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Il New York Times fa causa a SpaceXSI, l'unità AI di SpaceX, sostenendo l'uso non autorizzato dei suoi articoli di notizie per sviluppare e distribuire l'intelligenza artificiale generativa che alimenta Grok (Karen Weise/New York Times)](https://www.techmeme.com/261208/p6#a261208p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Karen Weise / New York Times: Il New York Times fa causa a SpaceXSI, l'unità AI di SpaceX, sostenendo l'uso non autorizzato dei suoi articoli di notizie per sviluppare e distribuire l'intelligenza artificiale generativa che alimenta Grok — La causa è l'ultima sfida legale del Times sull'uso non autorizzato dei suoi articoli di notizie per sviluppare e distribuire l'intelligenza artificiale generativa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [La Marina degli Stati Uniti riporta 14 suicidi tra i membri del servizio schierati con le portaerei dall'inizio della guerra con l'Iran](https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Dall’inizio della guerra con l’Iran sono morti per suicidio più membri del servizio statunitense sulle portaerei della Marina di quanti ne siano stati uccisi dal fuoco nemico nel conflitto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-08 07:00 CET`_
