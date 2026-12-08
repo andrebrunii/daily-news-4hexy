@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-09 00:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [L’Europa “ancora divisa” su come avvicinarsi alla Russia, dice il ministro degli Esteri norvegese](https://www.politico.eu/article/europe-still-divided-on-how-to-approach-russia-norwegian-foreign-minister-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Espen Barth Eide ha invitato gli europei a pensare a lungo termine nel mantenere il dialogo con Mosca.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌐 Scacchiere Globale` [Frank Miller, autore di fumetti di Batman e Daredevil, è morto a 69 anni](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Meglio conosciuto per le sue acclamate serie di fumetti, tra cui Sin City e 300, Miller è morto per una condizione cardiovascolare, ha detto la sua famiglia in un comunicato.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Il Patch Tuesday di dicembre di Microsoft corregge 1.329 difetti, incluso un bug RCE critico di .NET Framework che Searchlight Cyber ​​ha rilevato utilizzando i modelli Daybreak di OpenAI (Greg Otto/CyberScoop)](https://www.techmeme.com/261208/p54#a261208p54)** — *(Techmeme)*
+  - 📌 **Sintesi:** Greg Otto / CyberScoop: Il Patch Tuesday di dicembre di Microsoft corregge 1.329 difetti, incluso un bug RCE critico di .NET Framework rilevato da Searchlight Cyber ​​utilizzando i modelli Daybreak di OpenAI: scopri di più. — Il Patch Tuesday di dicembre di Microsoft risolve 1.329 vulnerabilità nelle sue linee di prodotti…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [L'amministratore Trump non può bloccare le leggi sul gioco d'azzardo dello Utah, il giudice statunitense governa nel caso Kalshi](https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Il divieto di gioco d'azzardo nello Utah sopravvive nonostante le azioni legali intentate da Kalshi e dal governo degli Stati Uniti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-08 23:00 CET`_
