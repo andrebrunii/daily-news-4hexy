@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 8 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--08-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+_Aggiornamento registrato il `2026-12-08 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Merz, 'rispettiamo democrazia, ci aspettiamo rispetto regole anche a Magdeburgo'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/merz-rispettiamo-democrazia-ci-aspettiamo-rispetto-regole-anche-a-magdeburgo_7d9223d8-867a-4ac8-88d7-179ed6e1a0a0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [Bloccare il ripristino del parlamento sarebbe una “parodia” per i disabili, afferma il deputato](https://www.politico.eu/article/uk-labour-mp-westminster-restoration-improve-accessibility-disabled-people/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Marie Tidball è intervenuta martedì mentre i parlamentari britannici discutono i piani per andare avanti con i lavori iniziali per ristrutturare il Palazzo di Westminster.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Inco AI, che esegue i carichi di lavoro AI dei clienti sui propri server e li ottimizza come servizio, elaborando token 4T al giorno, ha raccolto un seed di 45 milioni di dollari (Ram Iyer/TechCrunch)](https://www.techmeme.com/261208/p22#a261208p22)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ram Iyer / TechCrunch: Inco AI, che esegue i carichi di lavoro AI dei clienti sui propri server e li ottimizza come servizio, elaborando token 4T al giorno, ha raccolto un seme di 45 milioni di dollari. L'ottimizzazione è spesso paragonata alla tana del coniglio per una buona ragione: c'è un'ampia varietà di leve da spingere e tirare per far sì che qualsiasi sistema funzioni più velocemente e in modo più economico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` [Auguri di feste dalla Natura](https://www.nature.com/articles/d41586-026-03727-3)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 08 dicembre 2026; doi:10.1038/d41586-026-03727-3 Uno speciale messaggio stagionale per i lettori di News & Views, e gli insetti che mordono storceranno il naso davanti a un lettore di Nature.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
 _Aggiornamento registrato il `2026-12-08 15:00 CET`_
