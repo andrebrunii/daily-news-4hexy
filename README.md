@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 8 Dicembre 2026
 ### «Il Pentagono si prepara a ritirare le truppe dall’Europa e a sospendere; I colloqui di pace in Ucraina sono “bloccati” a causa della Russia · Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-08 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Calcio: Brasile, l'ex ct Tite esonerato dal Botafogo](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/calcio-brasile-lex-ct-tite-esonerato-dal-botafogo_e8d7c73b-5386-4177-9274-567a91fa5df8.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Fallito il suo tentativo di non far retrocedere in serie B il club di Rio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’estrema destra tedesca non riesce a ottenere il voto del governo statale al primo scrutinio](https://www.politico.eu/article/germanys-far-right-fails-to-win-state-government-vote/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Ulrich Siegmund potrebbe ancora vincere il primo posto nella Sassonia-Anhalt in ulteriori tornate elettorali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Iata, nel 2027 più di 5 miliardi di passeggeri ma utili in calo dell'1,1%](https://www.ansa.it/sito/notizie/economia/2026/12/08/iata-nel-2027-piu-di-5-miliardi-di-passeggeri-ma-utili-in-calo-dell11_ee0d4b11-ba5c-4957-bd0c-f2040ea12707.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Si prevede per le compagnie un utile netto complessivo di 13,9 miliardi di dollari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [Uno sguardo a Utopai Studios, che ha raccolto 60 milioni di dollari con una valutazione di 1 miliardo di dollari in ottobre e combina il suo modello di generazione video AI Utopai X con creativi umani per realizzare film (Variety)](https://www.techmeme.com/261208/p10#a261208p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Varietà: Uno sguardo a Utopai Studios, che ha raccolto 60 milioni di dollari con una valutazione di 1 miliardo di dollari in ottobre e combina il suo modello di generazione video AI Utopai X con creativi umani per realizzare film — Lo studio sta costruendo una lista cinematografica e televisiva globale attorno a registi e artisti, con piani per creare circa 500 ruoli di produzione nel 2027
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-08 10:00 CET`_
