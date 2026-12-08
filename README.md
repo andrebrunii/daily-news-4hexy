@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 8 Dicembre 2026
 ### «Il Pentagono si prepara a ritirare le truppe dall’Europa e a sospendere; I colloqui di pace in Ucraina sono “bloccati” a causa della Russia · Il responsabile della sicurezza AI di MiniMax afferma che MiniMax sta»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--08_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-08 14:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Scala, incassi record per la prima di Otello](https://www.ilsole24ore.com/art/scala-incassi-record-la-prima-otello-AJG45WfC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Oltre 2,9 milioni di euro, con 1.909 presenze. Gli extra ricavi serviranno a orafforzare le politiche di inclusione del teatro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Weidel (Afd), 'giornata storica per la democrazia, cambiare si può'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/weidel-afd-giornata-storica-per-la-democrazia-cambiare-si-puo_18cd0302-37c0-40d6-aa6a-af8fcf0d549b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [I venditori di chip Nvidia favoriscono gli accordi sui data center statunitensi mentre la Cina colpisce i freni, dicono fonti alla CNBC](https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il settore delle infrastrutture IA sta correndo per adeguarsi alle nuove norme statunitensi relative all’accesso remoto all’informatica avanzata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🤖 IA & Frontiera Tech` [Atom Computing, che sta sviluppando sistemi quantistici tolleranti ai guasti e ad atomi neutri, ha raccolto 355 milioni di dollari con una valutazione post-money di 5,9 miliardi di dollari, dopo una serie C di 100 milioni di dollari a giugno (Harshita Mary Varghese/Reuters)](https://www.techmeme.com/261208/p17#a261208p17)** — *(Techmeme)*
+  - 📌 **Sintesi:** Harshita Mary Varghese / Reuters: Atom Computing, che sta sviluppando sistemi quantistici ad atomo neutro e tolleranti ai guasti, ha raccolto 355 milioni di dollari con una valutazione post-money di 5,9 miliardi di dollari, dopo una serie C di 100 milioni di dollari a giugno — Atom Computing ha dichiarato martedì di aver raccolto 355 milioni di dollari in un round di finanziamento con una valutazione post-money di 5,9 miliardi di dollari...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-08 13:00 CET`_
