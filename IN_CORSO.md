@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-10 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Nvidia, Jensen Huang accetta uno stipendio annuo di 1 dollaro](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/09/nvidia-jensen-huang-accetta-uno-stipendio-annuo-di-1-dollaro_90244ed5-c555-4cfe-bfae-315896b9f513.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Nessun ulteriore incentivo in denaro o in azioni fino all'anno fiscale 2028
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [La Federal Reserve aumenta i tassi di interesse statunitensi e segnala ulteriori aumenti probabili nel 2027](https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-09 23:00 CET).
+  - 📌 **Sintesi:** Il provvedimento arriva dopo che Trump ha definito “molto ingiusti” i tassi di interesse più alti e ha affermato che tassi più bassi aiuterebbero il governo a ripagare il proprio debito.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[3] `💻 Tecnologia & Cyber` [Microsoft finalmente affronta anni di lamentele su Windows Search](https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** La ricerca sulla barra delle applicazioni di Windows 11 abbandona misericordiosamente la shell WebView2 e il riquadro di anteprima.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` [Segni di taglio e un teschio fracassato rivelano prove di un'antica macellazione di elefanti](https://www.nature.com/articles/d41586-026-04029-4)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 09 dicembre 2026; doi:10.1038/d41586-026-04029-4 La scoperta di resti di elefanti di 2,6 milioni di anni fa fornisce nuove informazioni sul comportamento dei nostri primi parenti, oltre a mappare le enormi "superbolle" della Via Lattea.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-09 23:00 CET`_
