@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
+_Aggiornamento registrato il `2026-12-09 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Parlamentare palestinese arrestata da Idf, era uscita di carcere con accordo ostaggi](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/09/parlamentare-palestinese-arrestata-da-idf-era-uscita-di-carcere-con-accordo-ostaggi_e51cfa96-7852-4d99-b09a-c2713906e8b6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’UE si muove per allentare la presa della Cina sulle sue catene di approvvigionamento](https://www.politico.eu/article/eu-trade-diversify-supply-chains-loosen-china-grip/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Bruxelles vuole ridurre la dipendenza dell’Europa dai singoli fornitori e rendere più semplice la ritorsione contro le azioni commerciali ostili.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `💻 Tecnologia & Cyber` [Vinile nel 2026: lo stato di un improbabile sopravvissuto dell'industria musicale](https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** E di cosa hai bisogno se vuoi unirti al divertimento?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [Un farmaco rivoluzionario che inverte i segni dell’invecchiamento cutaneo e accelera notevolmente la guarigione](https://www.sciencedaily.com/releases/2026/12/261209014531.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I ricercatori hanno scoperto un modo promettente per ripristinare il potere curativo della pelle che invecchia eliminando le cellule vecchie e danneggiate che si accumulano nel tempo. Quando applicato direttamente sulla pelle dei topi più anziani, un farmaco chiamato ABT-263 ha accelerato significativamente la guarigione delle ferite rimuovendo queste cellule disfunzionali e attivando i meccanismi naturali di riparazione della pelle. Di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
 _Aggiornamento registrato il `2026-12-09 14:00 CET`_
