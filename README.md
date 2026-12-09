@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026
 ### «L’UE finanzia l’Ucraina con un fondo di crisi di 395 miliardi di euro; Dirigente legato a Megaspeed accusato di dirottare chip Nvidia · Come gli analisti della sicurezza utilizzano l'intelligenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-09 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Rsf, Messico primo paese per giornalisti uccisi nel 2026](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/09/rsf-messico-primo-paese-per-giornalisti-uccisi-nel-2026_7dedacf5-fa84-4bbc-ae2f-626fd85d1fc6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Registrate nove vittime negli ultimi dodici mesi, secondo l'ong
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [La fiducia è il prodotto: lo shopping sicuro inizia prima del clic](https://www.politico.eu/sponsored-content/trust-is-the-product-safe-shopping-starts-before-the-click/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I clienti in Francia, Germania, Italia, Spagna e Regno Unito possono chiedere ad Alexa Shopping, nell'app Amazon Shopping, se un messaggio sospetto proviene davvero da Amazon.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Confedilizia, tra una settimana si paga l'Imu, è una patrimoniale da 22 miliardi](https://www.ansa.it/sito/notizie/economia/2026/12/09/confedilizia-tra-una-settimana-si-paga-limu-e-una-patrimoniale-da-22-miliardi_c18eef85-dbab-4dba-8934-116d00190513.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Lo ricordiamo sia a chi propone nuova tassa che a chi vi si oppone'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: la Malesia si sta preparando a istituire due sistemi di intelligenza artificiale sovrani separati, uno che coinvolge la tecnologia statunitense e l’altro che utilizza la tecnologia cinese, a seguito di una richiesta degli Stati Uniti (Faris Mokhtar/Bloomberg)](https://www.techmeme.com/261209/p14#a261209p14)** — *(Techmeme)*
+  - 📌 **Sintesi:** Faris Mokhtar / Bloomberg: Fonti: la Malesia si sta preparando a istituire due sistemi di intelligenza artificiale sovrani separati, uno che coinvolge la tecnologia statunitense e l’altro che utilizza la tecnologia cinese, a seguito di una richiesta degli Stati Uniti – La Malesia si sta preparando a istituire due sistemi di intelligenza artificiale sovrani separati, uno che coinvolge la tecnologia americana…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-09 10:00 CET`_
