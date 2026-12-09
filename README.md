@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026
 ### «L’UE finanzia l’Ucraina con un fondo di crisi di 395 miliardi di euro; Dirigente legato a Megaspeed accusato di dirottare chip Nvidia · Come gli analisti della sicurezza utilizzano l'intelligenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-09 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [I conservatori sono alle prese con il vincolo della Brexit di Kemi Badenoch](https://www.politico.eu/article/conservatives-grapple-with-kemi-badenochs-brexit-bind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La posizione più incisiva del leader dei Tory sulla Brexit sta preoccupando alcuni dei suoi colleghi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [Stazione di Mestre, verso un patto per tutelare i pendolari](https://www.ilsole24ore.com/art/stazione-mestre-un-patto-tutelare-pendolari-AJNTmdfC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il progetto è destinato a dotare la terraferma veneziana di uno scalo ferroviario moderno, accessibile e funzionale, con al centro una struttura sopraelevata - lunga 100 metri e larga 31...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Howard Lutnick deve affrontare un esame accurato sui cambiamenti politici dell'USPTO che potrebbero avvantaggiare la sua azienda a controllo familiare, che ha citato in giudizio DraftKings e FanDuel per violazione di brevetto (Bloomberg)](https://www.techmeme.com/261208/p68#a261208p68)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Howard Lutnick affronta il controllo sui cambiamenti politici dell'USPTO che potrebbero avvantaggiare la sua azienda a controllo familiare, che ha citato in giudizio DraftKings e FanDuel per violazione di brevetti - Dopo che l'ufficio brevetti statunitense ha ripetutamente ostacolato le cause legali della sua azienda, Howard Lutnick è passato dalle invenzioni alla reinvenzione e si è concentrato sull'agenzia brevetti stessa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🔭 Ricerca & Spazio` [Gli scienziati scoprono come distruggere le “sostanze chimiche eterne” quasi indistruttibili](https://www.sciencedaily.com/releases/2026/12/261207182504.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno sviluppato una tecnologia innovativa che utilizza nanoparticelle di idrogeno e palladio per distruggere sostanze chimiche notoriamente persistenti. Il sistema ha rimosso oltre il 90% dei sei composti PFAS testati, smantellando chimicamente gran parte della loro struttura straordinariamente durevole.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-09 04:00 CET`_

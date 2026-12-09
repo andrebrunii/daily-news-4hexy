@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
+_Aggiornamento registrato il `2026-12-09 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [I conservatori sono alle prese con il vincolo della Brexit di Kemi Badenoch](https://www.politico.eu/article/conservatives-grapple-with-kemi-badenochs-brexit-bind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La posizione più incisiva del leader dei Tory sulla Brexit sta preoccupando alcuni dei suoi colleghi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [Stazione di Mestre, verso un patto per tutelare i pendolari](https://www.ilsole24ore.com/art/stazione-mestre-un-patto-tutelare-pendolari-AJNTmdfC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il progetto è destinato a dotare la terraferma veneziana di uno scalo ferroviario moderno, accessibile e funzionale, con al centro una struttura sopraelevata - lunga 100 metri e larga 31...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Howard Lutnick deve affrontare un esame accurato sui cambiamenti politici dell'USPTO che potrebbero avvantaggiare la sua azienda a controllo familiare, che ha citato in giudizio DraftKings e FanDuel per violazione di brevetto (Bloomberg)](https://www.techmeme.com/261208/p68#a261208p68)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Howard Lutnick affronta il controllo sui cambiamenti politici dell'USPTO che potrebbero avvantaggiare la sua azienda a controllo familiare, che ha citato in giudizio DraftKings e FanDuel per violazione di brevetti - Dopo che l'ufficio brevetti statunitense ha ripetutamente ostacolato le cause legali della sua azienda, Howard Lutnick è passato dalle invenzioni alla reinvenzione e si è concentrato sull'agenzia brevetti stessa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🔭 Ricerca & Spazio` [Gli scienziati scoprono come distruggere le “sostanze chimiche eterne” quasi indistruttibili](https://www.sciencedaily.com/releases/2026/12/261207182504.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno sviluppato una tecnologia innovativa che utilizza nanoparticelle di idrogeno e palladio per distruggere sostanze chimiche notoriamente persistenti. Il sistema ha rimosso oltre il 90% dei sei composti PFAS testati, smantellando chimicamente gran parte della loro struttura straordinariamente durevole.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
 _Aggiornamento registrato il `2026-12-09 04:00 CET`_
