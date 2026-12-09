@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026
 ### «L’UE finanzia l’Ucraina con un fondo di crisi di 395 miliardi di euro; Dirigente legato a Megaspeed accusato di dirottare chip Nvidia · Come gli analisti della sicurezza utilizzano l'intelligenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-09 09:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [++ Pechino dopo nuove misure commerciali Ue, 'difenderemo i nostri interessi' ++](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/09/-pechino-dopo-nuove-misure-commerciali-ue-difenderemo-i-nostri-interessi-_37b280ee-4a48-4acc-ad45-93e1557c8cea.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo dice il portavoce del Ministero degli Esteri di Pechino
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Infermieri, soccorritori e un bibliotecario: sulle tracce delle decine di persone uccise in un attacco russo in Ucraina](https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Un mese dopo gli scioperi a Komyshuvakha, la BBC ha parlato con amici e parenti delle vittime.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [Uno studio rileva un forte aumento delle emissioni di NOx dalle turbine che alimentano il data center Colossus 2 di SpaceXSI; SpaceXSI afferma che sta passando a fonti di energia più pulite (New York Times)](https://www.techmeme.com/261209/p12#a261209p12)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: uno studio rileva un forte aumento delle emissioni di NOx dalle turbine che alimentano il data center Colossus 2 di SpaceXSI; SpaceXSI afferma che sta passando a fonti di energia più pulite: una flotta di turbine a gas naturale che alimentano l'enorme data center di intelligenza artificiale di SpaceXSI a Memphis ha generato un pennacchio...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[4] `🔭 Ricerca & Spazio` [Un uomo inizia a vedere gli occhi del suo gatto sui volti umani dopo un intervento chirurgico al cervello](https://www.sciencedaily.com/releases/2026/12/261208005142.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Una rara condizione neurologica fa sì che un uomo veda i lineamenti del suo gatto sui volti umani, rivelando un modo sorprendente in cui il cervello fonde la memoria con la realtà. Gli scienziati stanno utilizzando l’intelligenza artificiale per ricreare le sue straordinarie esperienze visive e comprendere meglio i misteriosi meccanismi di elaborazione del volto del cervello.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-09 08:00 CET`_
