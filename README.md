@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026
 ### «L’UE finanzia l’Ucraina con un fondo di crisi di 395 miliardi di euro; Dirigente legato a Megaspeed accusato di dirottare chip Nvidia · Come gli analisti della sicurezza utilizzano l'intelligenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-09 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Weidel, taglieremo fondi alla Ue e non finanzieremo i debiti degli altri Stati](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/weidel-taglieremo-fondi-alla-ue-e-non-finanzieremo-i-debiti-degli-altri-stati_773ff51f-6c75-48f3-b070-995a1e0fd608.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Anche se la Bce tenterà di farlo, e sappiamo che ne approfittano Francia e Italia"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `🌐 Scacchiere Globale` [Un proiettile Houthi ha colpito il grattacielo di Riyadh ferendo almeno 13 persone, dicono i funzionari sauditi](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** I ribelli Houthi dello Yemen, sostenuti dall’Iran, hanno avvertito che si stavano preparando a colpire la Kingdom Tower prima dell’attacco di martedì notte.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` [De Rigo entra nel capitale della cinese RayNeo per gli smart glasses](https://www.ansa.it/sito/notizie/economia/2026/12/09/de-rigo-entra-nel-capitale-della-cinese-rayneo-per-gli-smart_6c72087e-82aa-46e1-8fa9-77f4107c8d4f.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** E' il secondo brand al mondo dopo Meta negli occhiali intelligenti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Sondaggio: il 71% degli americani ritiene inappropriato l'intervento del presidente Trump per reintegrare Jensen Huang, mentre solo il 14% ritiene che Huang avrebbe dovuto tornare (Washington Post)](https://www.techmeme.com/261209/p21#a261209p21)** — *(Techmeme)*
+  - 📌 **Sintesi:** Washington Post: Sondaggio: il 71% degli americani considera inappropriato l'intervento del presidente Trump per reintegrare Jensen Huang, con solo il 14% che ritiene che Huang avrebbe dovuto tornare — Il sostegno espresso del presidente a Jensen Huang dopo aver ammesso una relazione con una sospetta spia cinese non è al passo con l'opinione pubblica, rileva un sondaggio Washington Post-Ipsos.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-09 12:00 CET`_
