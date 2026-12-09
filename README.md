@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026
 ### «L’UE finanzia l’Ucraina con un fondo di crisi di 395 miliardi di euro; Dirigente legato a Megaspeed accusato di dirottare chip Nvidia · L'amministratore Trump non può bloccare le leggi sul gioco d'azzardo»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-09 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Brasile, blackout interrompe riunione dell'agenzia nazionale per l'energia](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/09/brasile-blackout-interrompe-riunione-dellagenzia-nazionale-per-lenergia_df518941-9264-4c1a-8118-b7d66ba31eaa.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A Brasilia seduta dell'Aneel sospesa per un guasto alla rete Neoenergia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[2] `📈 Economia & Mercati` [Vino: crisi da eccesso di produzione, ma si decide di piantare nuovi vigneti](https://www.ilsole24ore.com/art/vino-crisi-eccesso-produzione-ma-si-decide-piantare-nuovi-vigneti-AJQigpeC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** E allora ditelo. Il vino italiano attraversa una condizione di crisi profonda che nessuno, nel settore, vuole affrontare. I consumi sono strutturalmente in calo (l’Organizzazione internazionale della vigna e del...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Samsung si impegna ad acquistare Modexus, produttore statunitense di sistemi di raffreddamento per data center, per circa 14,5 miliardi di dollari in contanti, un premio dell'87% rispetto alla chiusura di venerdì; Il MOD aumenta del 23%+ dopo l'orario di chiusura (Bloomberg)](https://www.techmeme.com/261208/p59#a261208p59)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Samsung accetta di acquistare Modexus, un produttore statunitense di sistemi di raffreddamento per data center, per circa 14,5 miliardi di dollari in contanti, un premio dell'87% rispetto alla chiusura di venerdì; MOD balza del 23% + dopo la chiusura della chiusura: Samsung Electronics Co. ha accettato di acquisire il produttore di sistemi di raffreddamento Modexus Solutions Inc. per un valore azionario di circa 14,5 miliardi di dollari...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Un uomo finisce in terapia intensiva dopo aver mangiato un'insalata di carne d'orso piena di vermi sinistri](https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** In uno scontro tra orsi e umani e vermi, i vermi hanno un aspetto sinistro.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-09 00:00 CET`_
