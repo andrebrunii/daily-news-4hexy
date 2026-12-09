@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
+_Aggiornamento registrato il `2026-12-09 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Cosa hanno scoperto gli ultimi controlli europei sulla sicurezza dei prodotti](https://www.politico.eu/sponsored-content/what-europes-latest-product-safety-checks-found/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `📈 Economia & Mercati` [Fratelli Boffi, contract, monomarca e mercato indiano spingono la crescita](https://www.ilsole24ore.com/art/fratelli-boffi-contract-monomarca-e-mercato-indiano-spingono-crescita-AJkzLwfC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** La piccola azienda brianzola prevede di rafggiungere ricavi a doppia cifra entro tre anni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🔭 Ricerca & Spazio` [Assumere olio di pesce? Un semplice cambiamento potrebbe aiutarti ad assorbire il 25% in più di omega-3](https://www.sciencedaily.com/releases/2026/12/261208005149.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Uno studio clinico ha rilevato che gli integratori di olio di pesce masticabili apportano un assorbimento complessivo di omega-3 maggiore del 25% e livelli ematici di picco più alti del 50% rispetto alle tradizionali capsule in gel morbido. I risultati suggeriscono che un semplice cambiamento nel formato degli integratori potrebbe aiutare il corpo ad assorbire gli omega-3 in modo più rapido ed efficiente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `💻 Tecnologia & Cyber` [Gli utenti di Outlook classico eviteranno un proiettile di migrazione forzata del 2027](https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Microsoft affida il controllo della migrazione agli amministratori IT.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
 _Aggiornamento registrato il `2026-12-09 05:00 CET`_
