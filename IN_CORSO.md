@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-09 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Ecuador, 506 tartarughe giganti reintrodotte nel loro habitat alle Galapagos](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/09/ecuador-506-tartarughe-giganti-reintrodotte-nel-loro-habitat-alle-galapagos_cc355aff-df91-4832-8239-6901e93e5e4a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo 5 anni in centri di allevamento, 87 sono tornate sull'isola Española e 419 su Isabela
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [Marine Le Pen ha “rinunciato” a parlare inglese](https://www.politico.eu/article/marine-le-pen-has-given-up-on-speaking-english/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** "J'ai abbandonato à l'idée de parler anglais", ha dichiarato a-t-elle.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: in un briefing del 2 dicembre, Anthropic ha affermato che violare l’ECC costerebbe da centinaia di milioni a miliardi e che la Cina è probabilmente vicina a scoprire i punti deboli dell’ECC (New York Times)](https://www.techmeme.com/261209/p44#a261209p44)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: Fonti: in un briefing del 2 dicembre, Anthropic ha affermato che crackare l’ECC costerebbe da centinaia di milioni a miliardi e che la Cina probabilmente sarebbe vicina a scoprire i punti deboli dell’ECC – Anthropic ha ospitato un piccolo gruppo di tecnologi presso la sua sede la settimana scorsa per condividere una scoperta allarmante che ha sconvolto la sicurezza digitale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `💻 Tecnologia & Cyber` [Google avvierà il computer quantistico al MIT nel 2028](https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Google riceve una somma non rivelata per costruire e gestire il computer per il MIT.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-09 21:00 CET`_
