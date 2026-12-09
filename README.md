@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026
-### «L’UE finanzia l’Ucraina con un fondo di crisi di 395 miliardi di euro; Dirigente legato a Megaspeed accusato di dirottare chip Nvidia · L'amministratore Trump non può bloccare le leggi sul gioco d'azzardo»
+### «L’UE finanzia l’Ucraina con un fondo di crisi di 395 miliardi di euro; Dirigente legato a Megaspeed accusato di dirottare chip Nvidia · Come gli analisti della sicurezza utilizzano l'intelligenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-09 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Attacco Houthi su Riad, danneggiata torre e 13 feriti](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/09/attacco-houthi-su-riad-danneggiata-torre-e-13-feriti_bcbe363f-5426-471c-aba2-3069ca670ae0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Colpita la Kingdom Tower.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [L’ala destra francese Lisnard dà una scossa alla corsa presidenziale e sfida i favoriti](https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** David Lisnard, sindaco di Cannes, sta sfidando i due favoriti dell’estrema destra e dell’estrema sinistra, in vista delle elezioni di primavera.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Come gli analisti della sicurezza utilizzano l'intelligenza artificiale per rilevare la "flotta ombra" di petroliere che la Russia utilizza per aggirare le sanzioni occidentali e il tetto massimo del prezzo del petrolio del G7 (Ellie Zolfagharifard/BBC)](https://www.techmeme.com/261208/p67#a261208p67)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ellie Zolfagharifard / BBC: Come gli analisti della sicurezza utilizzano l’intelligenza artificiale per rilevare la “flotta ombra” di petroliere che la Russia sta utilizzando per aggirare le sanzioni occidentali e il tetto massimo del prezzo del petrolio del G7 – Dall’invasione dell’Ucraina da parte della Russia nel 2022, una flotta ombra di petroliere ha sfidato le sanzioni occidentali. Ora l’intelligenza artificiale è a caccia di loro.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[4] `🏦 Mercati Globali` [L’aiutante di Trump, Natalie Harp, ha inviato via email ai membri del consiglio della Fed la richiesta di tagli dei tassi di interesse](https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** L’e-mail di Natalie Harp ai governatori della Fed in cui trasmette il punto di vista di Trump sui tassi di interesse mostra che il presidente sta intensificando gli sforzi per influenzare la banca centrale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-09 03:00 CET`_
