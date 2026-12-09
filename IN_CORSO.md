@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
+_Aggiornamento registrato il `2026-12-09 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Usa all'Onu, 'nuovo segretario generale dovrebbe dimenticare clima e genere'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/09/usa-allonu-nuovo-segretario-generale-dovrebbe-dimenticare-clima-e-genere_5c7a3910-e056-472e-b864-c8a4fa8648bd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Waltz alla Fox, 'sono sciocchezze, puntare su pace e sicurezza'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [L’Estonia si chiede se la NATO sia pronta a respingere la minaccia russa entro il 2030](https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il ministro della Difesa estone si è chiesto se la Nato sarebbe pronta a respingere un attacco russo prima del 2030.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: l'ex COO di OpenAI Brad Lightcap è in trattative per raccogliere ~ $ 300 milioni guidati da Thrive con una valutazione di ~ $ 1,3 miliardi per Exponential, che lavora sull'energia per i data center (Bloomberg)](https://www.techmeme.com/261208/p64#a261208p64)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Fonti: l'ex COO di OpenAI Brad Lightcap è in trattative per raccogliere ~ $ 300 milioni guidati da Thrive con una valutazione di ~ $ 1,3 miliardi per Exponential, che lavora sull'energia per i data center — - Thrive Capital guiderà un round di finanziamento da $ 300 milioni — Brad Lightcap si concentrerà sul collo di bottiglia della fornitura di energia AI
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[4] `🏦 Mercati Globali` [Le azioni Samsung crollano dopo l'accordo di acquisizione di Modexus da 14,5 miliardi di dollari per espandere il business del raffreddamento AI](https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Samsung sta espandendo la propria attività di raffreddamento dei data center con intelligenza artificiale con l’acquisizione da 14,5 miliardi di dollari della Modexus Solutions con sede negli Stati Uniti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
 _Aggiornamento registrato il `2026-12-09 01:00 CET`_
