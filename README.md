@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026
 ### «L’UE finanzia l’Ucraina con un fondo di crisi di 395 miliardi di euro; Dirigente legato a Megaspeed accusato di dirottare chip Nvidia · Come gli analisti della sicurezza utilizzano l'intelligenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-09 08:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Mosca, 'lanciato massiccio attacco nelle regioni di Kiev e Zaporizhzhia'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/mosca-lanciato-massiccio-attacco-nelle-regioni-di-kiev-e-zaporizhzhia_799d9fc9-263a-4d55-8ab7-20b665888cf4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ministero Difesa: "Colpiti stabilimenti militari e metallurgici"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🇪🇺 Unione Europea & Policy` [Zelenskyj: L’amministrazione Trump non vuole che vinciamo](https://www.politico.eu/podcast/brussels-playbook-podcast/zelenskyy-trumps-administration-doesnt-want-us-to-win/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presentato da Naturgy.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Uno studente di dottorato spiega in dettaglio come Claude Fable 5.2 abbia identificato un nuovo candidato pianeta nano in sole cinque ore dopo essere stato invitato ad analizzare i dati del telescopio pubblico (Anthropic)](https://www.techmeme.com/261209/p6#a261209p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Antropico: uno studente di dottorato spiega in dettaglio come Claude Fable 5.2 abbia identificato un nuovo candidato pianeta nano in sole cinque ore dopo essere stato invitato ad analizzare i dati del telescopio pubblico — Negli ultimi tre decenni, gli astronomi hanno confermato la scoperta di più di 6.000 pianeti, ma tutti sono esopianeti, in orbita attorno ad altre stelle.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [5 lezioni di scienza e speranze future dalle prime immagini di Roman](https://bigthink.com/starts-with-a-bang/5-science-lessons-future-hopes-roman-images/)** — *(Big Think)*
+  - 📌 **Sintesi:** Nel 1990 venne lanciato il telescopio spaziale Hubble: la principale missione di punta della NASA e un osservatorio che avrebbe rivoluzionato la nostra visione dell'Universo. Nel 2021 è stato lanciato il JWST: un osservatorio successore che è andato molto più lontano nell’infrarosso, battendo molti dei vecchi record di Hubble e rivelando tutta una serie di sorprese. Sebbene...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-09 07:00 CET`_
