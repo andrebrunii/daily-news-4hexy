@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026
 ### «L’UE finanzia l’Ucraina con un fondo di crisi di 395 miliardi di euro; Dirigente legato a Megaspeed accusato di dirottare chip Nvidia · Come gli analisti della sicurezza utilizzano l'intelligenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-09 14:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [I colloqui commerciali tra il Regno Unito e il blocco sudamericano si interrompono a causa delle tensioni nelle Falkland, ammette il ministro](https://www.politico.eu/article/uk-mercosur-trade-talks-break-down-over-falklands-tensions-minister-admits/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La disputa tra il Regno Unito e l’Argentina – un membro di spicco dell’alleanza Mercosur – si è intensificata negli ultimi mesi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `📈 Economia & Mercati` [Assolombarda al salto di qualità negli Emirati](https://www.ilsole24ore.com/art/assolombarda-salto-qualita-emirati-AJU7vJeC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** «Non una semplice targa su una porta - spiega Alvise Biffi - ma una pietra miliare nella nostra attività». Il presidente di Assolombarda ne è convinto: l’apertura di una nuova...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [La Banca dei Territori di Intesa si rafforza, arriva nuova organizzazione](https://www.ansa.it/sito/notizie/economia/2026/12/09/la-banca-dei-territori-di-intesa-si-rafforza-arriva-nuova-organizzazione_68e3e12b-e773-42c4-8382-10ed51c0b471.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Presidio più forte e maggiore prossimità con Macro Regioni Commerciali e Digital Network
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🏦 Mercati Globali` [Aggiornamenti in tempo reale sulle decisioni sui tassi della Fed: focus sui tassi di interesse e sulle prospettive per il 2027](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Segui gli aggiornamenti in tempo reale sulla decisione sui tassi di interesse della Federal Reserve di dicembre, sulle proiezioni economiche e sul loro significato per i mercati e i consumatori.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-09 13:00 CET`_
