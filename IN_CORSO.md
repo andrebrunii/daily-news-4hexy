@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+_Aggiornamento registrato il `2026-12-09 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Gb, 'altamente probabile coinvolgimento Iran in cyberattacco di luglio'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/gb-altamente-probabile-coinvolgimento-iran-in-cyberattacco-di-luglio_77023e69-62f3-447e-b9b6-0af28f7cbea0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo ha detto viceministro Jarvis lanciando Piano d'azione contro minaccia hacker
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [L'Iran ha chiuso i battenti a causa dell'epidemia di influenza e della carenza di gas](https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-09 10:00 CET).
+  - 📌 **Sintesi:** I leader iraniani hanno avvertito che quest’inverno sarà peggiore a causa degli attacchi statunitensi alle sue infrastrutture del gas.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[3] `🤖 IA & Frontiera Tech` [Le capacità dell’intelligenza artificiale in ambiti confusi “non verificabili” come il giudizio sociale stanno progredendo rapidamente, sebbene compiti difficili da verificare possano ancora ostacolare il progresso dell’intelligenza artificiale (Benjamin Todd)](https://www.techmeme.com/261209/p17#a261209p17)** — *(Techmeme)*
+  - 📌 **Sintesi:** Benjamin Todd: Le capacità dell’intelligenza artificiale in ambiti confusi “non verificabili” come il giudizio sociale stanno progredendo rapidamente, sebbene compiti difficili da verificare possano ancora ostacolare il progresso dell’intelligenza artificiale – L’argomentazione più comune che sento contro l’imminente superintelligenza è che l’intelligenza artificiale sta migliorando solo nei compiti “verificabili”…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` [La tecnologia rivoluzionaria dei “metalens” potrebbe trasformare la medicina e il tuo telefono](https://www.nature.com/articles/d41586-026-03962-8)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 09 dicembre 2026; doi:10.1038/d41586-026-03962-8 Lenti ultrasottili realizzate con metamateriali promettono ottiche più piccole e più nitide per usi dalla visione robotica all'imaging medico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
 _Aggiornamento registrato il `2026-12-09 11:00 CET`_
