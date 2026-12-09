@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,24 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-09 23:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, 'Fed fa di tutto per distruggere la più grande economia nella storia Usa'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/trump-fed-fa-di-tutto-per-distruggere-la-piu-grande-economia-nella-storia_8588dcf9-1f4e-43db-a8fa-00dfb7d491e4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌐 Scacchiere Globale` [Rubio definisce Zelenskyj ucraino “ingrato” per aver messo in dubbio il sostegno di Trump](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** In un’intervista, Zelenskyj aveva accusato l’amministrazione Trump di non volere che l’Ucraina vincesse la guerra contro la Russia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [La Fed alza i tassi e segnala altri due aumenti nel 2027 nonostante le proteste di Trump](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-09 21:00 CET).
+  - 📌 **Sintesi:** La decisione della Federal Reserve sul tasso di interesse di dicembre, le proiezioni economiche e l'impatto sui mercati e sui consumatori mentre la banca centrale deve far fronte alla pressione presidenziale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` `🔄 AGGIORNAMENTO` [Broadcom riporta che i ricavi del quarto trimestre sono aumentati del 97% su base annua a 35,4 miliardi di dollari, rispetto ai 34,9 miliardi di dollari stimati, i ricavi dei chip AI sono aumentati del 245% a 22,3 miliardi di dollari, rispetto ai 21,3 miliardi di dollari stimati, e prevede ricavi del primo trimestre superiori alle stime (Ari Levy/CNBC)](https://www.techmeme.com/261209/p46#a261209p46)** — *(Techmeme)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-02 23:00 CET).
+  - 📌 **Sintesi:** Ari Levy / CNBC: Broadcom riporta che i ricavi del quarto trimestre sono aumentati del 97% su base annua a 35,4 miliardi di dollari, rispetto ai 34,9 miliardi di dollari stimati, i ricavi dei chip AI sono aumentati del 245% a 22,3 miliardi di dollari, rispetto ai 21,3 miliardi di dollari stimati, e prevede ricavi del primo trimestre superiori alle stime. Broadcom ha riportato risultati fiscali del quarto trimestre migliori del previsto mercoledì e ha pubblicato una previsione per il periodo corrente che ha superato le stime.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-09 22:00 CET`_
