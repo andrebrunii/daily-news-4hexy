@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+_Aggiornamento registrato il `2026-12-09 07:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Arabia Saudita, attacco Houthi colpisce la Kingdom Tower di Riyad: 13 feriti e danni materiali](https://it.euronews.com/2026/12/09/arabia-saudita-attacco-houthi-colpisce-la-kingdom-tower-di-riyad-13-feriti-e-danni-materia)** — *(Euronews Italia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-09 04:00 CET).
+  - 📌 **Sintesi:** Un attacco aereo dei ribelli Houthi ha colpito la celebre Kingdom Tower di Riyad, provocando 13 feriti e danni materiali. È il terzo edificio simbolo della capitale saudita bersagliato in meno di una settimana, sullo sfondo della crescente escalation militare regionale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [Il Governo dirotta sul progetto idrogeno risorse europee la transizione destinate a Taranto, la Regione teme di perderle](https://www.ilsole24ore.com/art/il-governo-dirotta-progetto-idrogeno-risorse-europee-transizione-destinate-taranto-regione-teme-perderle-AJ2MKBgC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Ad un anno e mezzo dal lancio dei primi avvisi, a marzo 2025 sebbene il programma UE risalga al 2022 e c’è tempo sino al 2030 per l’ammissione della spesa,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: il tentativo di Polymarket di raccogliere 1 miliardo di dollari con una valutazione di oltre 20 miliardi di dollari è stato bloccato dalle preoccupazioni degli investitori per la concorrenza di Kalshi e la reazione politica (Financial Times)](https://www.techmeme.com/261209/p1#a261209p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Fonti: Il tentativo di Polymarket di raccogliere 1 miliardo di dollari con una valutazione di oltre 20 miliardi di dollari è stato bloccato dalle preoccupazioni degli investitori per la concorrenza di Kalshi e la reazione politica - L'operatore del mercato di previsione è rimasto indietro rispetto al rivale Kalshi mentre i democratici statunitensi hanno promesso di reprimere il settore
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `⚡ Futuro & Deep Tech` [Sistemi energetici per il futuro](https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
 _Aggiornamento registrato il `2026-12-09 06:00 CET`_
