@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -15,7 +15,23 @@
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
 
-### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/21)
+_Aggiornamento registrato il `2026-12-09 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Mamdani annuncia piano per i senzatetto durante i mesi invernali](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/09/mamdani-annuncia-piano-per-i-senzatetto-durante-i-mesi-invernali_3bce95fb-9f7f-4638-85f5-b9c9a74b298c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A Place Inside prevede un investimento totale di 162 milioni entro il 2029
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [Merz nega che i suoi conservatori abbiano contribuito a eleggere il leader di estrema destra in Sassonia-Anhalt](https://www.politico.eu/article/germany-friedrich-merz-denies-cdu-helped-elect-afd-leader-saxony-anhalt/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Intervenendo al Bundestag, il cancelliere tedesco ha anche affermato che la vittoria di Ulrich Siegmund potrebbe essere un momento unificante per la Germania.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Come la musica ricollega il tuo cervello e potenzialmente lo aiuta a guarire](https://bigthink.com/books/how-music-rewires-your-brain/)** — *(Big Think)*
+  - 📌 **Sintesi:** Era notte fonda quando la madre di Amir ricevette la telefonata temuta dai genitori di tutto il mondo: "Tuo figlio è al pronto soccorso. C'è stato un incidente d'auto. Puoi venire qui subito?" Essendo io stesso un genitore, non riesco a capire come risponderei a una simile chiamata. Come medico, so che i genitori sopravvivono a questi momenti, ma non si riprendono mai completamente....
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `💶 Macro & Finanza UE` [Da Fintech Mollie l'Ia per difendersi dalle truffe ai pagamenti](https://www.ansa.it/sito/notizie/economia/2026/12/09/da-fintech-mollie-lia-per-difendersi-dalle-truffe-ai-pagamenti_8df61840-4b88-4e6d-9971-7c6cd26ad2ce.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Modello contro frodi seriali dei botnet automatizzati
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/21)
 _Aggiornamento registrato il `2026-12-09 16:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Budanov, 'oggi nuovi colloqui tra Ucraina, Usa e rappresentanti europei'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/budanov-oggi-nuovi-colloqui-tra-ucraina-usa-e-rappresentanti-europei_6b8f643d-da2a-4a73-88c6-f7b6701e460f.html)** — *(ANSA Mondo)*
@@ -31,7 +47,7 @@ _Aggiornamento registrato il `2026-12-09 16:00 CET`_
   - 📌 **Sintesi:** Nella piattaforma di finanziamento Fundwell, l'organizzazione voleva andare oltre i prestiti per creare una suite completa di strumenti digitali e finanziari che potessero aiutare le aziende a gestire il denaro in modo più efficiente. Tuttavia, faticava a espandersi. I nuovi candidati hanno dovuto affrontare un complicato processo di caricamento dei documenti, portando molti ad abbandonare la firma o a richiedere...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/21)
 _Aggiornamento registrato il `2026-12-09 15:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Parlamentare palestinese arrestata da Idf, era uscita di carcere con accordo ostaggi](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/09/parlamentare-palestinese-arrestata-da-idf-era-uscita-di-carcere-con-accordo-ostaggi_e51cfa96-7852-4d99-b09a-c2713906e8b6.html)** — *(ANSA Mondo)*
@@ -47,7 +63,7 @@ _Aggiornamento registrato il `2026-12-09 15:00 CET`_
   - 📌 **Sintesi:** I ricercatori hanno scoperto un modo promettente per ripristinare il potere curativo della pelle che invecchia eliminando le cellule vecchie e danneggiate che si accumulano nel tempo. Quando applicato direttamente sulla pelle dei topi più anziani, un farmaco chiamato ABT-263 ha accelerato significativamente la guarigione delle ferite rimuovendo queste cellule disfunzionali e attivando i meccanismi naturali di riparazione della pelle. Di...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
-### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/21)
 _Aggiornamento registrato il `2026-12-09 14:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [I colloqui commerciali tra il Regno Unito e il blocco sudamericano si interrompono a causa delle tensioni nelle Falkland, ammette il ministro](https://www.politico.eu/article/uk-mercosur-trade-talks-break-down-over-falklands-tensions-minister-admits/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -63,7 +79,7 @@ _Aggiornamento registrato il `2026-12-09 14:00 CET`_
   - 📌 **Sintesi:** Segui gli aggiornamenti in tempo reale sulla decisione sui tassi di interesse della Federal Reserve di dicembre, sulle proiezioni economiche e sul loro significato per i mercati e i consumatori.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
-### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/21)
 _Aggiornamento registrato il `2026-12-09 13:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Weidel, taglieremo fondi alla Ue e non finanzieremo i debiti degli altri Stati](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/weidel-taglieremo-fondi-alla-ue-e-non-finanzieremo-i-debiti-degli-altri-stati_773ff51f-6c75-48f3-b070-995a1e0fd608.html)** — *(ANSA Mondo)*
@@ -79,7 +95,7 @@ _Aggiornamento registrato il `2026-12-09 13:00 CET`_
   - 📌 **Sintesi:** Washington Post: Sondaggio: il 71% degli americani considera inappropriato l'intervento del presidente Trump per reintegrare Jensen Huang, con solo il 14% che ritiene che Huang avrebbe dovuto tornare — Il sostegno espresso del presidente a Jensen Huang dopo aver ammesso una relazione con una sospetta spia cinese non è al passo con l'opinione pubblica, rileva un sondaggio Washington Post-Ipsos.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
-### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/21)
 _Aggiornamento registrato il `2026-12-09 12:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Gb, 'altamente probabile coinvolgimento Iran in cyberattacco di luglio'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/gb-altamente-probabile-coinvolgimento-iran-in-cyberattacco-di-luglio_77023e69-62f3-447e-b9b6-0af28f7cbea0.html)** — *(ANSA Mondo)*
@@ -96,7 +112,7 @@ _Aggiornamento registrato il `2026-12-09 12:00 CET`_
   - 📌 **Sintesi:** Natura, Pubblicato online: 09 dicembre 2026; doi:10.1038/d41586-026-03962-8 Lenti ultrasottili realizzate con metamateriali promettono ottiche più piccole e più nitide per usi dalla visione robotica all'imaging medico.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
-### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/21)
 _Aggiornamento registrato il `2026-12-09 11:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Rsf, Messico primo paese per giornalisti uccisi nel 2026](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/09/rsf-messico-primo-paese-per-giornalisti-uccisi-nel-2026_7dedacf5-fa84-4bbc-ae2f-626fd85d1fc6.html)** — *(ANSA Mondo)*
@@ -112,7 +128,7 @@ _Aggiornamento registrato il `2026-12-09 11:00 CET`_
   - 📌 **Sintesi:** Faris Mokhtar / Bloomberg: Fonti: la Malesia si sta preparando a istituire due sistemi di intelligenza artificiale sovrani separati, uno che coinvolge la tecnologia statunitense e l’altro che utilizza la tecnologia cinese, a seguito di una richiesta degli Stati Uniti – La Malesia si sta preparando a istituire due sistemi di intelligenza artificiale sovrani separati, uno che coinvolge la tecnologia americana…
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/21)
 _Aggiornamento registrato il `2026-12-09 10:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Il canone televisivo potrebbe figurare sulla fattura delle imposte comunali?](https://www.politico.eu/podcast/politics-at-sam-and-annes/could-the-tv-licence-fee-appear-on-your-council-tax-bill/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -129,7 +145,7 @@ _Aggiornamento registrato il `2026-12-09 10:00 CET`_
   - 📌 **Sintesi:** Hannah Wohl / The Guardian: I guadagni più alti di OnlyFans vendono l'illusione di relazioni reali piuttosto che di contenuti sessualmente espliciti, una dinamica che sta causando il caos nelle loro vite personali — Quelli che guadagnano di più sui siti di contenuti per adulti non sono quelli più sessualmente espliciti, ma quelli che offrono l'illusione di una relazione reale.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/21)
 _Aggiornamento registrato il `2026-12-09 09:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [++ Pechino dopo nuove misure commerciali Ue, 'difenderemo i nostri interessi' ++](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/09/-pechino-dopo-nuove-misure-commerciali-ue-difenderemo-i-nostri-interessi-_37b280ee-4a48-4acc-ad45-93e1557c8cea.html)** — *(ANSA Mondo)*
@@ -145,7 +161,7 @@ _Aggiornamento registrato il `2026-12-09 09:00 CET`_
   - 📌 **Sintesi:** Una rara condizione neurologica fa sì che un uomo veda i lineamenti del suo gatto sui volti umani, rivelando un modo sorprendente in cui il cervello fonde la memoria con la realtà. Gli scienziati stanno utilizzando l’intelligenza artificiale per ricreare le sue straordinarie esperienze visive e comprendere meglio i misteriosi meccanismi di elaborazione del volto del cervello.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/21)
 _Aggiornamento registrato il `2026-12-09 08:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Mosca, 'lanciato massiccio attacco nelle regioni di Kiev e Zaporizhzhia'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/mosca-lanciato-massiccio-attacco-nelle-regioni-di-kiev-e-zaporizhzhia_799d9fc9-263a-4d55-8ab7-20b665888cf4.html)** — *(ANSA Mondo)*
@@ -161,7 +177,7 @@ _Aggiornamento registrato il `2026-12-09 08:00 CET`_
   - 📌 **Sintesi:** Nel 1990 venne lanciato il telescopio spaziale Hubble: la principale missione di punta della NASA e un osservatorio che avrebbe rivoluzionato la nostra visione dell'Universo. Nel 2021 è stato lanciato il JWST: un osservatorio successore che è andato molto più lontano nell’infrarosso, battendo molti dei vecchi record di Hubble e rivelando tutta una serie di sorprese. Sebbene...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
-### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/21)
 _Aggiornamento registrato il `2026-12-09 07:00 CET`_
 
 - **[1] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Arabia Saudita, attacco Houthi colpisce la Kingdom Tower di Riyad: 13 feriti e danni materiali](https://it.euronews.com/2026/12/09/arabia-saudita-attacco-houthi-colpisce-la-kingdom-tower-di-riyad-13-feriti-e-danni-materia)** — *(Euronews Italia)*
@@ -178,7 +194,7 @@ _Aggiornamento registrato il `2026-12-09 07:00 CET`_
   - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/21)
 _Aggiornamento registrato il `2026-12-09 06:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Cosa hanno scoperto gli ultimi controlli europei sulla sicurezza dei prodotti](https://www.politico.eu/sponsored-content/what-europes-latest-product-safety-checks-found/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -194,7 +210,7 @@ _Aggiornamento registrato il `2026-12-09 06:00 CET`_
   - 📌 **Sintesi:** Microsoft affida il controllo della migrazione agli amministratori IT.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/21)
 _Aggiornamento registrato il `2026-12-09 05:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [I conservatori sono alle prese con il vincolo della Brexit di Kemi Badenoch](https://www.politico.eu/article/conservatives-grapple-with-kemi-badenochs-brexit-bind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -210,7 +226,7 @@ _Aggiornamento registrato il `2026-12-09 05:00 CET`_
   - 📌 **Sintesi:** Gli scienziati hanno sviluppato una tecnologia innovativa che utilizza nanoparticelle di idrogeno e palladio per distruggere sostanze chimiche notoriamente persistenti. Il sistema ha rimosso oltre il 90% dei sei composti PFAS testati, smantellando chimicamente gran parte della loro struttura straordinariamente durevole.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
-### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/21)
 _Aggiornamento registrato il `2026-12-09 04:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Attacco Houthi su Riad, danneggiata torre e 13 feriti](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/09/attacco-houthi-su-riad-danneggiata-torre-e-13-feriti_bcbe363f-5426-471c-aba2-3069ca670ae0.html)** — *(ANSA Mondo)*
@@ -226,7 +242,7 @@ _Aggiornamento registrato il `2026-12-09 04:00 CET`_
   - 📌 **Sintesi:** L’e-mail di Natalie Harp ai governatori della Fed in cui trasmette il punto di vista di Trump sui tassi di interesse mostra che il presidente sta intensificando gli sforzi per influenzare la banca centrale.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
-### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/21)
 _Aggiornamento registrato il `2026-12-09 03:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Uruguay rafforza la cooperazione con l'Ocse, firmato un memorandum](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/09/uruguay-rafforza-la-cooperazione-con-locse-firmato-un-memorandum_bf41656f-78c6-4fde-afc1-78ef8e5eb001.html)** — *(ANSA Mondo)*
@@ -243,7 +259,7 @@ _Aggiornamento registrato il `2026-12-09 03:00 CET`_
   - 📌 **Sintesi:** Bloomberg: Il disegno di legge annuale sulla difesa della Camera comprende tre progetti di legge che limitano le esportazioni di chip e apparecchiature per la produzione di chip: AI Overwatch Act, Chip Security Act e Match Act - Il Congresso è sulla buona strada per approvare nuovi controlli sulle esportazioni nei prossimi giorni mentre i legislatori di entrambi i partiti cercano di bloccare le aziende...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
-### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/21)
 _Aggiornamento registrato il `2026-12-09 02:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Usa all'Onu, 'nuovo segretario generale dovrebbe dimenticare clima e genere'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/09/usa-allonu-nuovo-segretario-generale-dovrebbe-dimenticare-clima-e-genere_5c7a3910-e056-472e-b864-c8a4fa8648bd.html)** — *(ANSA Mondo)*
@@ -259,7 +275,7 @@ _Aggiornamento registrato il `2026-12-09 02:00 CET`_
   - 📌 **Sintesi:** Samsung sta espandendo la propria attività di raffreddamento dei data center con intelligenza artificiale con l’acquisizione da 14,5 miliardi di dollari della Modexus Solutions con sede negli Stati Uniti.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/21)
 _Aggiornamento registrato il `2026-12-09 01:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Brasile, blackout interrompe riunione dell'agenzia nazionale per l'energia](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/09/brasile-blackout-interrompe-riunione-dellagenzia-nazionale-per-lenergia_df518941-9264-4c1a-8118-b7d66ba31eaa.html)** — *(ANSA Mondo)*
@@ -275,7 +291,7 @@ _Aggiornamento registrato il `2026-12-09 01:00 CET`_
   - 📌 **Sintesi:** In uno scontro tra orsi e umani e vermi, i vermi hanno un aspetto sinistro.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/21)
 _Aggiornamento registrato il `2026-12-09 00:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [L’Europa “ancora divisa” su come avvicinarsi alla Russia, dice il ministro degli Esteri norvegese](https://www.politico.eu/article/europe-still-divided-on-how-to-approach-russia-norwegian-foreign-minister-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -291,7 +307,7 @@ _Aggiornamento registrato il `2026-12-09 00:00 CET`_
   - 📌 **Sintesi:** Il divieto di gioco d'azzardo nello Utah sopravvive nonostante le azioni legali intentate da Kalshi e dal governo degli Stati Uniti.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
-### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/21)
 _Aggiornamento registrato il `2026-12-08 23:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Haiti, offensiva contro le gang per liberare la popolazione intrappolata a Carrefour](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/haiti-offensiva-contro-le-gang-per-liberare-la-popolazione-intrappolata-a-carrefour_727ce381-e485-401c-9c0b-f0b4e9e27e0e.html)** — *(ANSA Mondo)*
@@ -307,7 +323,7 @@ _Aggiornamento registrato il `2026-12-08 23:00 CET`_
   - 📌 **Sintesi:** Niantic Spatial ha presentato Vega, un modello AI in grado di trasformare foto e dati dei sensori in un'accurata mappa 3D del mondo reale molto più velocemente di quanto possibile in precedenza. L’azienda, una derivazione di Niantic, che ha creato il popolarissimo gioco per cellulare Pokémon Go, afferma che il modello aiuterà le macchine a navigare nel mondo reale. I modelli di frontiera di oggi…
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/21)
 _Aggiornamento registrato il `2026-12-08 22:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Violenti scontri tra sostenitori Hezbollah e esercito nel cuore di Beirut](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/08/violenti-scontri-tra-sostenitori-hezbollah-e-esercito-nel-cuore-di-beirut_47190754-5d10-46a5-8de3-80cc3907bdab.html)** — *(ANSA Mondo)*
@@ -323,7 +339,7 @@ _Aggiornamento registrato il `2026-12-08 22:00 CET`_
   - 📌 **Sintesi:** La recente legge sulle infrastrutture potrebbe guidare le approvazioni.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
-### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
+### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/21)
 _Aggiornamento registrato il `2026-12-08 21:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Crack Ueno Bank, la Chiesa fustiga la politica nella messa della patrona del Paraguay](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/08/crack-ueno-bank-la-chiesa-fustiga-la-politica-nella-messa-della-patrona_ada2ac1f-d1f2-4a7a-beb1-ef4d0243250e.html)** — *(ANSA Mondo)*

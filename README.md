@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026
 ### «L’UE si muove per allentare la presa della Cina sulle sue catene; La NATO minimizza i colloqui di Kushner sulle garanzie di sicurezza · Come gli analisti della sicurezza utilizzano l'intelligenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-09 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Mamdani annuncia piano per i senzatetto durante i mesi invernali](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/09/mamdani-annuncia-piano-per-i-senzatetto-durante-i-mesi-invernali_3bce95fb-9f7f-4638-85f5-b9c9a74b298c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A Place Inside prevede un investimento totale di 162 milioni entro il 2029
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [Merz nega che i suoi conservatori abbiano contribuito a eleggere il leader di estrema destra in Sassonia-Anhalt](https://www.politico.eu/article/germany-friedrich-merz-denies-cdu-helped-elect-afd-leader-saxony-anhalt/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Intervenendo al Bundestag, il cancelliere tedesco ha anche affermato che la vittoria di Ulrich Siegmund potrebbe essere un momento unificante per la Germania.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Come la musica ricollega il tuo cervello e potenzialmente lo aiuta a guarire](https://bigthink.com/books/how-music-rewires-your-brain/)** — *(Big Think)*
+  - 📌 **Sintesi:** Era notte fonda quando la madre di Amir ricevette la telefonata temuta dai genitori di tutto il mondo: "Tuo figlio è al pronto soccorso. C'è stato un incidente d'auto. Puoi venire qui subito?" Essendo io stesso un genitore, non riesco a capire come risponderei a una simile chiamata. Come medico, so che i genitori sopravvivono a questi momenti, ma non si riprendono mai completamente....
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `💶 Macro & Finanza UE` [Da Fintech Mollie l'Ia per difendersi dalle truffe ai pagamenti](https://www.ansa.it/sito/notizie/economia/2026/12/09/da-fintech-mollie-lia-per-difendersi-dalle-truffe-ai-pagamenti_8df61840-4b88-4e6d-9971-7c6cd26ad2ce.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Modello contro frodi seriali dei botnet automatizzati
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-09 16:00 CET`_
