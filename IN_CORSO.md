@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+_Aggiornamento registrato il `2026-12-09 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Budanov, 'oggi nuovi colloqui tra Ucraina, Usa e rappresentanti europei'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/budanov-oggi-nuovi-colloqui-tra-ucraina-usa-e-rappresentanti-europei_6b8f643d-da2a-4a73-88c6-f7b6701e460f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo ha reso noto il capo dell'ufficio presidenziale di Kiev a Suspilne
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇪🇺 Unione Europea & Policy` [La NATO minimizza i colloqui di Kushner sulle garanzie di sicurezza in Ucraina](https://www.politico.eu/article/nato-downplays-kushner-ukraine-security-guarantee-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I funzionari insistono che i colloqui a livello NATO che si svolgono a Bruxelles questa settimana fanno parte delle normali discussioni tecniche.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Google Cloud distribuisce l'agente Gemini a livello globale su Workspace e lancia agenti di collaborazione con intelligenza artificiale personalizzabili e dotati di avatar chiamati mini per gestire attività ricorrenti (Ina Fried/Axios)](https://www.techmeme.com/261209/p31#a261209p31)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ina Fried / Axios: Google Cloud distribuisce l'agente Gemini a livello globale su Workspace e lancia agenti di collaborazione AI personalizzabili e dotati di avatar chiamati mini per gestire attività ricorrenti: l'agente commerciale Gemini di Google diventerà globale mercoledì, ma non tutta la sua intelligenza proverrà da Google.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `⚡ Futuro & Deep Tech` [La prevenzione delle frodi come catalizzatore di crescita](https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Nella piattaforma di finanziamento Fundwell, l'organizzazione voleva andare oltre i prestiti per creare una suite completa di strumenti digitali e finanziari che potessero aiutare le aziende a gestire il denaro in modo più efficiente. Tuttavia, faticava a espandersi. I nuovi candidati hanno dovuto affrontare un complicato processo di caricamento dei documenti, portando molti ad abbandonare la firma o a richiedere...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
 _Aggiornamento registrato il `2026-12-09 15:00 CET`_
