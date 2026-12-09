@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--09-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+_Aggiornamento registrato il `2026-12-09 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Uruguay rafforza la cooperazione con l'Ocse, firmato un memorandum](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/09/uruguay-rafforza-la-cooperazione-con-locse-firmato-un-memorandum_bf41656f-78c6-4fde-afc1-78ef8e5eb001.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Accordo tra Oddone e Cormann, Montevideo valuta l'adesione all'organizzazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [Banca Prealpi SanBiagio per le imprese agricole: plafond da 15 milioni](https://www.ilsole24ore.com/art/banca-prealpi-sanbiagio-le-imprese-agricole-plafond-15-milioni-AJeOlceC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Un duplice obiettivo: rispondere alle conseguenze degli eventi meteorologici estremi dell’ultima estate e, al tempo, stesso mettere in sicurezza il tessuto produttivo agricolo per le stagioni future. Il Consiglio di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Trump chiede i tassi più bassi “di qualsiasi Paese” prima del verdetto politico della Fed](https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-08 01:00 CET).
+  - 📌 **Sintesi:** Si prevede che la Fed alzerà i tassi di 25 punti base al 4%-4,25% nel tentativo di contenere l’inflazione superiore al target.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🤖 IA & Frontiera Tech` [Il disegno di legge annuale sulla difesa della Camera comprende tre progetti di legge che limitano le esportazioni di chip e apparecchiature per la produzione di chip: AI Overwatch Act, Chip Security Act e Match Act (Bloomberg)](https://www.techmeme.com/261208/p66#a261208p66)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Il disegno di legge annuale sulla difesa della Camera comprende tre progetti di legge che limitano le esportazioni di chip e apparecchiature per la produzione di chip: AI Overwatch Act, Chip Security Act e Match Act - Il Congresso è sulla buona strada per approvare nuovi controlli sulle esportazioni nei prossimi giorni mentre i legislatori di entrambi i partiti cercano di bloccare le aziende...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
 _Aggiornamento registrato il `2026-12-09 02:00 CET`_
