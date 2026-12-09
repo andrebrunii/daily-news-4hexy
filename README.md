@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 9 Dicembre 2026
 ### «L’UE si muove per allentare la presa della Cina sulle sue catene; La NATO minimizza i colloqui di Kushner sulle garanzie di sicurezza · Come gli analisti della sicurezza utilizzano l'intelligenza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--09_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-09 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Viaggi di Natale, prenotazioni in calo. Tengono le mete a medio raggio](https://www.ilsole24ore.com/art/viaggi-natale-prenotazioni-calo-tengono-mete-medio-raggio-AJlX8ygC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Osservatorio Fiavet-Confcommercio: per oltre il 60% delle agenzie, in calo le prenotazioni per le feste. Pesano inflazione e caro-voli
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[2] `🌍 Geopolitica & Mondo` [Maltempo in Paraguay, salgono a 11 le vittime della tempesta su Asunción](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/09/maltempo-in-paraguay-salgono-a-11-le-vittime-della-tempesta-su-asuncion_5f6f6174-8cf3-4d74-88cc-6b0faf71bd5b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La capitale colpita da raffiche di oltre 100 km orari, dichiarato lo stato di emergenza
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Trevi lascia la Borsa, Webuild al 100% del capitale](https://www.ansa.it/sito/notizie/economia/2026/12/09/trevi-lascia-la-borsa-webuild-al-100-del-capitale_a59cac5d-a2c2-41eb-85b4-2d0c5822c6de.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Completata la la procedura per l'esercizio del diritto di acquisto
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Hercules, che consente alle aziende di utilizzare l'intelligenza artificiale per creare applicazioni per CRM, ERP e sistemi di gestione della catena di fornitura, ha raccolto una serie A da 41 milioni di dollari guidata da General Catalyst (Jagmeet Singh/TechCrunch)](https://www.techmeme.com/261209/p40#a261209p40)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jagmeet Singh / TechCrunch: Hercules, che consente alle aziende di utilizzare l'intelligenza artificiale per creare applicazioni per CRM, ERP e sistemi di gestione della catena di fornitura, ha raccolto una serie A di 41 milioni di dollari guidata da General Catalyst — Anni dopo aver venduto la sua startup di strumenti di sviluppo Fig ad Amazon, Brendan Falk (nella foto sopra, a destra) sta perseguendo ciò che vede...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-09 18:00 CET`_
