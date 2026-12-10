@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
+_Aggiornamento registrato il `2026-12-10 09:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [La grande rivelazione: i protagonisti europei del 2027](https://www.politico.eu/podcast/brussels-playbook-podcast/the-big-reveal-europes-power-players-for-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presentato da Naturgy.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Perché questo super El Niño sta sollevando nuove domande sui cambiamenti climatici](https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Un enorme, un mostro e sotto steroidi. Ma i cambiamenti climatici causati dall’uomo stanno rendendo El Niño più forte?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Assolombarda porta l'intelligenza artificiale italiana al Gitex di Dubai](https://www.ansa.it/sito/notizie/economia/2026/12/10/assolombarda-porta-lintelligenza-artificiale-italiana-al-gitex-di-dubai_412f9b64-82a6-43bd-b164-2502b76b4a33.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Biffi, 'la nostra industria non è semplice spettatrice della rivoluzione tecnologica'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🤖 IA & Frontiera Tech` [Anthropic rileva che i modelli Claude possono apprendere alcuni comportamenti disallineati dai loro dati di pre-addestramento e che il post-addestramento standard non li rimuove in modo affidabile (Anthropic)](https://www.techmeme.com/261210/p8#a261210p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Anthropic: Anthropic rileva che i modelli di Claude possono apprendere alcuni comportamenti disallineati dai loro dati di pre-addestramento e che il post-addestramento standard non li rimuove in modo affidabile — Autori — Affiliazioni — Non ancora pubblicato. — DOI... TL;DR — Troviamo diverse linee di prova...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
 _Aggiornamento registrato il `2026-12-10 08:00 CET`_
