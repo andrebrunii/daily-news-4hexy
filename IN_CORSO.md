@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
+_Aggiornamento registrato il `2026-12-10 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Camera Usa approva stretta a trading di Borsa per legislatori e massimi funzionari](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/10/camera-usa-approva-stretta-a-trading-di-borsa-per-legislatori-e-massimi-funzionari_756139f4-a408-4fb1-984e-935048bbd309.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il provvedimento sul conflitto di interesse passa al Senato, prospettive incerte
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `🇪🇺 Unione Europea & Policy` [Una nuova fattura annuale per l’aviazione da 2,4 miliardi di euro](https://www.politico.eu/sponsored-content/a-new-e2-4-billion-annual-aviation-bill/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Espansione dell’ETS nel settore dell’aviazione in Europa: dove sono i benefici climatici?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [La Fed rialza i tassi. La furia di Trump: 'Vuole distruggere l'economia'](https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi.-la-furia-di-trump-vuole-distruggere-leconomia_45b630df-d655-4ee5-840a-aca82da4e6b3.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-09 23:00 CET).
+  - 📌 **Sintesi:** Warsh: 'Ottimo rapporto con il presidente'. L'inflazione corre, altri due ritocchi nel 2027
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🏦 Mercati Globali` [Nvidia afferma nel 10-Q ritardato che SEC, DOJ e Commerce stanno indagando su questioni relative a Megaspeed e altri](https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il team finanziario di Nvidia ha lavorato tutta la notte per rispettare la scadenza per la presentazione della domanda, secondo una persona a conoscenza della questione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
 _Aggiornamento registrato il `2026-12-10 00:00 CET`_
