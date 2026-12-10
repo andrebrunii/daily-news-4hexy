@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026
 ### «Rubio definisce Zelenskyj ucraino “ingrato” per aver messo in dubbio; La Federal Reserve aumenta i tassi di interesse statunitensi · Fonti: in un briefing del 2 dicembre, Anthropic ha affermato»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-10 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Qual è il problema della CDU contro l'AfD?](https://www.politico.eu/podcast/berlin-playbook-podcast/hat-die-cdu-ein-afd-problem/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Eisige Stimmung oder Business as usual? Zum ersten Mal nimmt mit Ulrich Siegmund un ministro dell'AfD an der Ministerpräsidentenkonferenz teil. Rasmus Buchsteiner ha analizzato come hanno reagito gli altri chef dei Länder e hanno osservato il formato vertraulico del programma nun vor dem Aus steht. Mitten in diese Lage platzt die Ankündigung von Manuela Schwesig, auch als...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [La Luiss fa tappa a Napoli per incontrare imprese e giovani studenti](https://www.ilsole24ore.com/art/la-luiss-fa-tappa-napoli-incontrare-imprese-e-giovani-studenti-AJPjw7gC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** L’Università Luiss Guido Carli incontra le imprese e i giovani a Napoli. La tappa partenopea di “Luiss on the Road”, l’iniziativa promossa dall’Ateneo per rafforzare il dialogo con i territori...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Mattel afferma di non avere giocattoli IA in fase di sviluppo, a causa delle preoccupazioni sulla sicurezza; Mattel ha annunciato una collaborazione con OpenAI nel giugno 2025 per creare prodotti basati sull'intelligenza artificiale (Jared Perlo/NBC News)](https://www.techmeme.com/261209/p66#a261209p66)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jared Perlo / NBC News: Mattel afferma di non avere giocattoli IA in sviluppo, a causa delle preoccupazioni sulla sicurezza; Mattel ha annunciato una collaborazione con OpenAI nel giugno 2025 per creare prodotti basati sull'intelligenza artificiale: il produttore di Barbie e Hot Wheels aveva pianificato di svelare il suo primo prodotto basato sull'intelligenza artificiale entro la fine del 2025.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `💶 Macro & Finanza UE` [Warsh, 'l'inflazione rimane elevata, garantiremo la stabilità dei prezzi'](https://www.ansa.it/sito/notizie/economia/2026/12/09/warsh-linflazione-rimane-elevata-garantiremo-la-stabilita-dei-prezzi_5d83fb2e-1de9-492b-8f5a-6520c8cd4ded.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Crescita sostenuta malgrado incertezza elevata. Occupazione al passo della forza lavoro'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-10 05:00 CET`_
