@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026
 ### «Il piano di Putin per fratturare l’Occidente sta funzionando, avverte; Rubio definisce Zelenskyj ucraino “ingrato” per aver messo in dubbio · Fonti: in un briefing del 2 dicembre, Anthropic ha affermato»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-10 15:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Europa ai vertici e in coda nell'indice globale di resilienza turistica](https://it.euronews.com/2026/12/10/europa-ai-vertici-e-in-coda-nellindice-globale-di-resilienza-turistica)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** L'Europa è protagonista in entrambe le estremità del nuovo indice globale di resilienza del turismo: sei destinazioni tra le prime 10 e quattro tra le meno resilienti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `🇪🇺 Unione Europea & Policy` [Macron chiede massicci investimenti militari nell’intelligenza artificiale per prepararsi alla “nuova era di guerra”](https://www.politico.eu/article/france-emmanuel-macron-calls-for-massive-ai-military-investments-to-prepare-for-new-age-of-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** “Stiamo entrando in una nuova era”, ha detto il presidente francese.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `💶 Macro & Finanza UE` [Borsa: l'Europa resta debole dopo l'inflazione Usa, Milano -0,6%](https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-leuropa-resta-debole-dopo-linflazione-usa-milano-06_fcab9b07-3967-43b2-8c9f-264ff9fdcd06.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Spread calmo sui 101 punti base, l'euro in calo dello 0,4% contro il dollaro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🏦 Mercati Globali` [I prezzi al consumo negli Stati Uniti sono in calo a novembre, ma il tasso annuo è ancora al 3,7%](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Secondo le previsioni di consenso del Dow Jones, l'indice dei prezzi al consumo dovrebbe mostrare un tasso di inflazione annuo nel mese di novembre del 3,7% con un calo mensile dello 0,1%.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-10 14:00 CET`_
