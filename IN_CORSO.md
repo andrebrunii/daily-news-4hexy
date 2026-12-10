@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-11 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump si è congratulato al telefono con Eisenkot](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/10/trump-si-e-congratulato-al-telefono-con-eisenkot_c049ad87-2695-4445-8da3-6da47085a90d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo riporta Axios
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇪🇺 Unione Europea & Policy` [Von der Leyen, Costa domenica incontrerà il cinese Xi Jinping](https://www.politico.eu/article/von-der-leyen-to-meet-chinas-xi-jinping-sunday/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L’appuntamento arriva sulla scia del nuovo pacchetto di difesa commerciale dell’UE presentato questa settimana, rivolto direttamente alla Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🤖 IA & Frontiera Tech` [Nel corso di un'udienza, la nominata direttrice informatica di Trump, Kirsten Davies, ha approvato un requisito di segnalazione per gli incidenti di intelligenza artificiale non autorizzata, si è rifiutata di definire il 6 gennaio un attacco, e altro ancora (Eric Geller/Cybersecurity Dive)](https://www.techmeme.com/261210/p51#a261210p51)** — *(Techmeme)*
+  - 📌 **Sintesi:** Eric Geller / Cybersecurity Dive: Nel corso di un'udienza, Kirsten Davies, nominata direttrice informatica di Trump, ha approvato un requisito di segnalazione per gli incidenti di intelligenza artificiale non autorizzata, si è rifiutato di definire il 6 gennaio un attacco, e ancora di più: Kirsten Davies ha approvato un obbligo di segnalazione per gli incidenti di intelligenza artificiale non autorizzata, ma per il resto ha preso pochi impegni politici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `💻 Tecnologia & Cyber` [Il direttore dell'NIH afferma che la ricerca sulla "sindrome dell'Avana" è stata manipolata e non etica](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Jay Bhattacharya afferma che un'altra indagine sarà condotta al di fuori del NIH.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-10 23:00 CET`_
