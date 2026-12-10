@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-0-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
 
 </div>
 
@@ -13,5 +13,20 @@
 
 ---
 
-### ⏳ La nuova giornata è appena iniziata!
-_La prima ricerca oraria di oggi apparirà a breve sia qui sia in [`README.md`](./README.md)._
+## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
+_Aggiornamento registrato il `2026-12-10 21:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Attacco ucraino sulla città russa di Taganrog uccide 14 persone, dicono le autorità](https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Nove persone risultano ancora disperse dopo l'attacco di mercoledì, hanno detto le autorità locali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [Fiere ed export, in aumento le manifestazioni a vocazione internazionale](https://www.ilsole24ore.com/art/fiere-ed-export-aumento-manifestazioni-vocazione-internazionale-AJDuP0hC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Nel 2026 12 rassegne internazionali in più rispetto al 2025. Presentato al Maeci il calendario fieristico 2027 da Aefi e It-EX
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: Nscale sta tenendo trattative per raccogliere urgentemente capitali, inclusa l'opzione di vendere il suo sito di punta nel West Virginia, poiché la sua IPO da 35 miliardi di dollari è ritardata (Financial Times)](https://www.techmeme.com/261210/p45#a261210p45)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Fonti: Nscale sta discutendo su una raccolta urgente di capitale, inclusa l'opzione di vendere il suo sito di punta nel West Virginia, poiché la sua IPO da 35 miliardi di dollari è ritardata - La vendita del campus del data center da 2.250 acri sarebbe una delle numerose opzioni per raccogliere capitali in un contesto di incertezza finanziaria
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [Amazon rilascerà gadget mobili basati sull’intelligenza artificiale nel 2027. I clienti “lo vogliono”, afferma Panay.](https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Panos Panay accenna agli occhiali intelligenti e a vari fattori di forma.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
