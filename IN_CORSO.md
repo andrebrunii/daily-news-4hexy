@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-10 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Brasile, Senato approva aumento delle tasse su banche e big tech](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/brasile-senato-approva-aumento-delle-tasse-su-banche-e-big-tech_953b81ef-858b-4d1b-b289-71bd7e9e652e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Previsti anche prelievi sugli investimenti finora esenti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `🇪🇺 Unione Europea & Policy` [5 punti salienti dall’intervista di von der Leyen a POLITICO 28](https://www.politico.eu/article/five-takeaways-from-ursula-von-der-leyen-politico-28-interview/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La presidente della Commissione europea ha condiviso i suoi pensieri sul bilancio dell’UE e sulla guerra in Ucraina – e ha fatto un grande annuncio sul suo futuro politico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🤖 IA & Frontiera Tech` [L'agente AI Instinct lancia la propria app e si espande su Android; Il CEO afferma che rimarrà gratuito man mano che i costi diminuiranno e che le sue operazioni potrebbero richiedere fino al 20%-30% per transazione (Bloomberg)](https://www.techmeme.com/261210/p49#a261210p49)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: l'agente AI Instinct lancia la propria app e si espande su Android; Il CEO afferma che rimarrà gratuito man mano che i costi diminuiranno e le sue offerte potrebbero richiedere fino al 20%-30% per transazione: Instinct, una vivace società di assistente personale AI che lavora all'interno di iMessage di Apple Inc., si sta espandendo con la propria app autonoma...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Il pianeta che ha preso vita](https://bigthink.com/series/the-big-think-interview/improbable-life-evolution/)** — *(Big Think)*
+  - 📌 **Sintesi:** All'inizio degli anni '50, Stanley Miller riempì una beuta di gas, vi fece scorrere dentro delle scintille elettriche per una settimana e trovò gli amminoacidi. La maggior parte delle esecuzioni di questo tipo di esperimento finiscono invece come tar. In questo film, gli scienziati tracciano il modo in cui un pianeta privo di biologia ne è diventato pieno. Iniziano da sorgenti alcaline sul fondo del mare e seguono la vita attraverso 3 miliardi di anni...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-10 21:00 CET`_
