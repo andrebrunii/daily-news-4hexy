@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+_Aggiornamento registrato il `2026-12-10 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Honda: Shikama nuovo presidente, sfida è il rilancio post-elettrico](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/10/honda-shikama-nuovo-presidente-sfida-e-il-rilancio-post-elettrico_586b58c3-92d9-4671-94b7-d4e7c5ba00bf.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo il primo rosso dal 1957 e il calo delle vendite in Cina
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌐 Scacchiere Globale` [L'iconico "vestito della vendetta" di Diana è stato venduto per 5,8 milioni di dollari all'asta di New York](https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La defunta principessa indossò l'abito da sera per una cena dopo che l'allora principe Carlo ammise pubblicamente una relazione avvenuta durante il loro matrimonio. La sua asta ha appena battuto un record.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Il senatore Josh Hawley introduce una legislazione che impone una moratoria di un anno sulla costruzione di data center, la prima introdotta da un senatore repubblicano (Amanda Silberling/TechCrunch)](https://www.techmeme.com/261209/p56#a261209p56)** — *(Techmeme)*
+  - 📌 **Sintesi:** Amanda Silberling / TechCrunch: il senatore Josh Hawley introduce una legislazione che impone una moratoria di un anno sulla costruzione di data center, la prima introdotta da un senatore repubblicano - Il senatore Josh Hawley (R-MO), falco della grande tecnologia, ha introdotto mercoledì la moratoria sull'AI Data Centers Act, assumendo una posizione che diverge da molti dei suoi repubblicani...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [Un minuscolo chip crea nuovi colori di luce e risolve un problema di fisica di vecchia data](https://www.sciencedaily.com/releases/2026/12/261208005203.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I ricercatori hanno creato un minuscolo chip che trasforma in modo affidabile un singolo colore della luce laser in tre colori completamente nuovi. Una disposizione ingegnosa di anelli microscopici supera una sfida ingegneristica di lunga data senza richiedere una messa a punto attiva o un riscaldamento aggiuntivo. La tecnologia potrebbe sbloccare dispositivi basati sulla luce più potenti e affidabili per la ricerca quantistica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
 _Aggiornamento registrato il `2026-12-10 03:00 CET`_
