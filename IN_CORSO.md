@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+_Aggiornamento registrato il `2026-12-10 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Media, la Russia condanna un giornalista indipendente a quasi sei anni di carcere](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/media-la-russia-condanna-un-giornalista-indipendente-a-quasi-sei-anni-di-carcere_556559eb-c1e9-440c-97ae-6fe4d36789a5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Oleg Roldugin, del quotidiano indipendente, ormai chiuso, Novaya Gazeta
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `📈 Economia & Mercati` [Olio: Medsol emette minibond da 5 milioni, il 60% a UniCredit](https://www.ilsole24ore.com/art/olio-medsol-emette-minibond-5-milioni-60percento-unicredit-AJLPtfhC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Ampliare lo stabilimento attuale con un’ala dedicata esclusivamente all’olio Dop di Bari. È il pilastro del nuovo piano industriale di Medsol Srl, società pugliese attiva nel settore agroalimentare con il...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [10-Q: Nvidia afferma che i pubblici ministeri federali della California "hanno notificato a Nvidia un mandato di comparizione al gran giurì" relativo a "Megaspeed e entità correlate" nel dicembre 2025 (Financial Times)](https://www.techmeme.com/261210/p10#a261210p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: 10-Q: Nvidia afferma che i pubblici ministeri federali della California "hanno notificato a Nvidia un mandato di comparizione al gran giurì" relativo a "Megaspeed e entità correlate" nel dicembre 2025 - Il gigante dei chip non ha rispettato la scadenza per la presentazione del 10-Q dopo aver segnalato "debolezze materiali" a seguito delle rivelazioni sugli affari del suo CEO
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` `🔄 AGGIORNAMENTO` [Conosci i tuoi Babbo Natale dai tuoi salti con gli sci? Rispondi al festoso quiz scientifico della Natura](https://www.nature.com/articles/d41586-026-03855-w)** — *(Nature Research)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-08 16:00 CET).
+  - 📌 **Sintesi:** Natura, Pubblicato online: 10 dicembre 2026; doi:10.1038/d41586-026-03855-w Metti alla prova la tua conoscenza di travestimenti astronomici, robot campioni, enigmi legati al lavoro a maglia e altro ancora!
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
 _Aggiornamento registrato il `2026-12-10 11:00 CET`_
