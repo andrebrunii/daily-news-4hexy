@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+_Aggiornamento registrato il `2026-12-10 07:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Scoppia il caso Solein, il sistema agroalimentare alla Ue: valutare i rischi delle proteine artificiali](https://www.ilsole24ore.com/art/scoppia-caso-solein-sistema-agroalimentare-ue-valutare-rischi-proteine-artificiali-AJCes6gC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Un nuovo fantasma si aggira per l’Europa. L’autorità europea per la sicurezza alimentare – l’Efsa , con sede a Parma – nelle scorse settimane ha dato parere favorevole alla proteina Solein ,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Crolla muro su una tenda a Gaza, morto un bambino](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/crolla-muro-su-una-tenda-a-gaza-morto-un-bambino_6d71d576-1272-4c26-8d9a-d5fac29a26e2.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A causa delle forti piogge degli ultimi giorni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Il sindaco di New York Zohran Mamdani e il consiglio comunale raggiungono un accordo sul Delivery Protection Act, un disegno di legge per regolamentare l'assunzione di addetti alle consegne da parte di Amazon in città (New York Times)](https://www.techmeme.com/261210/p4#a261210p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: Il sindaco di New York Zohran Mamdani e il Consiglio comunale raggiungono un accordo sul Delivery Protection Act, un disegno di legge per regolamentare l'assunzione di addetti alle consegne da parte di Amazon in città — Il disegno di legge per migliorare le condizioni degli addetti alle consegne di Amazon è un compromesso tra il sindaco Zohran Mamdani e Julie Menin...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [Le vendite di novembre di TSMC aumentano poiché la domanda di chip AI rimane forte](https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le vendite di novembre di TSMC aumentano poiché la domanda globale di chip AI rimane forte.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
 _Aggiornamento registrato il `2026-12-10 06:00 CET`_
