@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026
 ### «Rubio definisce Zelenskyj ucraino “ingrato” per aver messo in dubbio; La Federal Reserve aumenta i tassi di interesse statunitensi · Fonti: in un briefing del 2 dicembre, Anthropic ha affermato»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-10 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Il riscaldamento globale supera i 2°C per la prima volta in un record mensile](https://www.politico.eu/article/global-warming-breaches-2c-for-first-time-in-monthly-record/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il mese scorso è stato il novembre più caldo con un ampio margine, hanno scoperto gli scienziati dell’UE.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Accordo tra Parlamento Europeo e Consiglio Ue, ok all'euro digitale](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/accordo-tra-parlamento-europeo-e-consiglio-ue-ok-alleuro-digitale_f24d49ae-2463-48f2-b21f-c3bcd2a91bb3.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-03 16:00 CET).
+  - 📌 **Sintesi:** Intesa anche sul contante, stop ai cartelli 'no cash' nei negozi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🤖 IA & Frontiera Tech` [Causa: un ex dipendente di Supermicro afferma di essere stato licenziato nel 2023 dopo aver sollevato preoccupazioni sulla vendita di apparecchiature dotate di chip Nvidia a un'università cinese (Gretchen Morgenson/NBC News)](https://www.techmeme.com/261209/p60#a261209p60)** — *(Techmeme)*
+  - 📌 **Sintesi:** Gretchen Morgenson / NBC News : Causa legale: un ex dipendente di Supermicro afferma di essere stato licenziato nel 2023 dopo aver sollevato preoccupazioni sulla vendita di apparecchiature dotate di chip Nvidia a un'università cinese — Un ex direttore delle vendite afferma di aver avvertito i dirigenti nel 2023 che un accordo con un'università cinese potrebbe violare i controlli sulle esportazioni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [Gli Stati Uniti non possono riportare le truppe in patria poiché l’Iran non deve avere un’arma nucleare, afferma Trump](https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Trump ha detto che "i democratici chiedono che riportiamo a casa le truppe e ce ne andiamo. Ma non possiamo farlo perché l'Iran non potrà mai avere un'arma nucleare, e loro non lo faranno!"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-10 04:00 CET`_
