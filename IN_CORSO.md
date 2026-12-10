@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
+_Aggiornamento registrato il `2026-12-10 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Brasile, nuove accuse contro tre giudici della Corte suprema nel caso Master](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/brasile-nuove-accuse-contro-tre-giudici-della-corte-suprema-nel_a80a1348-bdd1-4d10-a536-8377f9eae54c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La polizia rileva indizi di reato da parte di Moraes, Marques e Toffoli
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Il direttore dell'FBI Kash Patel ha effettuato una visita senza preavviso in Russia, confermano gli Stati Uniti](https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il procuratore generale Todd Blanche conferma la visita dopo che erano circolate voci sull'avvistamento di un aereo americano a Mosca.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🏛️ Filosofia & Idee` [Ani](https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Per aiutare i morti nel loro viaggio verso la reincarnazione, queste suore tibetane lavorano, pregano e tengono accesa una luce giorno e notte - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Come costruire una squadra di giocatori d'impatto](https://bigthink.com/plus/how-to-build-a-team-of-impact-players/)** — *(Big Think)*
+  - 📌 **Sintesi:** ASPETTI PRINCIPALI I giocatori a impatto non si limitano a comportarsi bene individualmente, ma aumentano le prestazioni dell'intera squadra. Costruisci condizioni in cui i giocatori a impatto possono prosperare; creare aspettative chiare e un ambiente sicuro aiuta le persone a guidare, adattarsi e uscire dai rigidi confini del lavoro Assumere per mentalità, non solo per competenze; i giocatori di impatto si sentono a proprio agio con...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
 _Aggiornamento registrato il `2026-12-10 12:00 CET`_
