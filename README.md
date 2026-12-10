@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026
 ### «Il piano di Putin per fratturare l’Occidente sta funzionando, avverte; Rubio definisce Zelenskyj ucraino “ingrato” per aver messo in dubbio · Fonti: in un briefing del 2 dicembre, Anthropic ha affermato»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-10 14:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Rinviato il vertice Ue sul bilancio](https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I colloqui, previsti per il 17 dicembre, si svolgeranno ora nel nuovo anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🌍 Geopolitica & Mondo` [Dario Amodei di Anthropic è la Persona dell'Anno di Time](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_af64a776-dc8e-4df2-a9ec-9bc8468d1f09.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Un anno dopo la copertina agli Architetti dell'Intelligenza Artificiale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `💶 Macro & Finanza UE` [Barclays, rallentano moda e lusso, sul 2027 peserà ancora la Cina](https://www.ansa.it/sito/notizie/economia/2026/12/10/barclays-rallentano-moda-e-lusso-sul-2027-pesera-ancora-la-cina_d9db3343-ade9-43a4-894a-17a68c1e546e.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Promossa Burberry, non Lvmh e Kering. Sotto Natale resistono anche Richemont e Hermès
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🏦 Mercati Globali` [Trump vuole i tassi di interesse più bassi del mondo. Ecco come la Svizzera resta a zero](https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La Banca nazionale svizzera ha mantenuto il tasso di interesse di riferimento allo 0% nella sua decisione finale di politica monetaria del 2026.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-10 13:00 CET`_
