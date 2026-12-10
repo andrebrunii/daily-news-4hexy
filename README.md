@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026
-### «Rubio definisce Zelenskyj ucraino “ingrato” per aver messo in dubbio; La Federal Reserve aumenta i tassi di interesse statunitensi · Fonti: in un briefing del 2 dicembre, Anthropic ha affermato»
+### «Il piano di Putin per fratturare l’Occidente sta funzionando, avverte; Rubio definisce Zelenskyj ucraino “ingrato” per aver messo in dubbio · Fonti: in un briefing del 2 dicembre, Anthropic ha affermato»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-10 08:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Il piano di Putin per fratturare l’Occidente sta funzionando, avverte Zelenskyj](https://www.politico.eu/article/volodymyr-zelenskyy-warns-vladimir-putin-succeeding-dividing-western-allies/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il presidente dell'Ucraina dice a POLITICO che la Russia sta sfruttando le divisioni tra Europa e Stati Uniti – e potrebbe invadere un paese della NATO se l'alleanza non riuscisse a resistere a Mosca.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `📈 Economia & Mercati` [Roma, per il Cinema America obiettivo 10 milioni per riaprire](https://www.ilsole24ore.com/art/roma-il-cinema-america-obiettivo-10-milioni-riaprire-AJ9bfThC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Prende forma il progetto per acquistare, restaurare e riaprire il Cinema America, storica sala di Trastevere. L’accordo è stato raggiunto con la proprietà Progetto Uno S.r.l. e prevede la cessione...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Oolka, con sede a Bengaluru, che sviluppa un agente AI di finanza personale, ha raccolto una serie B da 45 milioni di dollari guidata da Bessemer, con la partecipazione di Prosus, Accel, Lightspeed e Z47 (Harsh Upadhyay/Entrackr)](https://www.techmeme.com/261210/p6#a261210p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Harsh Upadhyay / Entrackr: Oolka, con sede a Bangalore, che sviluppa un agente di intelligenza artificiale per la finanza personale, ha raccolto 45 milioni di dollari di serie B guidato da Bessemer, con la partecipazione di Prosus, Accel, Lightspeed e Z47 - La startup di finanza personale AI con sede a Bangalore Oolka ha raccolto 45 milioni di dollari in un round di finanziamento di serie B guidato da Bessemer Venture Partners...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Il grande problema del valore minuscolo, diverso da zero, dell’energia oscura](https://bigthink.com/starts-with-a-bang/big-problem-dark-energy/)** — *(Big Think)*
+  - 📌 **Sintesi:** Una delle domande fondamentali che possiamo porci riguardo al nostro Universo stesso è “Cosa costituisce l’energia al suo interno?” Per molto tempo la risposta sembrò ovvia: materia e radiazione. Li osserviamo in grande abbondanza, ovunque e in ogni momento nel corso della nostra storia cosmica. Da oltre 100 anni riconosciamo che, in linea con la Relatività Generale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-10 07:00 CET`_
