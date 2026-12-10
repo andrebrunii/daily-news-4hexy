@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+_Aggiornamento registrato il `2026-12-10 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, 'prolungheremo la tregua commerciale con la Cina'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/10/trump-prolungheremo-la-tregua-commerciale-con-la-cina_ded921c9-4a21-4b0f-ab15-b8d7d2b1a7e3.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente Usa ha ribadito di avere un buon rapporto con Xi Jinping
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇪🇺 Cronaca Europea` [Buco dell'ozono sull'Antartide chiuso: il ruolo pionieristico dei ricercatori della DDR](https://it.euronews.com/2026/12/10/buco-dellozono-sullantartide-chiuso-il-ruolo-pionieristico-dei-ricercatori-della-ddr)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il buco dell’ozono sopra l’Antartide si è chiuso. Già nel 1985 scienziati della DDR fornirono dati decisivi. Le loro misurazioni proseguono e mostrano la ripresa dello strato di ozono
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [L'AISI del Regno Unito pubblica le bozze delle sue prime tre migliori pratiche di intelligenza artificiale di frontiera: monitorare le implementazioni interne ad alto rischio, divulgare l'automazione della ricerca e sviluppo e documentare i rischi (AI Security Institute)](https://www.techmeme.com/261210/p28#a261210p28)** — *(Techmeme)*
+  - 📌 **Sintesi:** AI Security Institute: l’AISI del Regno Unito pubblica bozze delle sue prime tre migliori pratiche di frontiera sull’IA: monitorare le implementazioni interne ad alto rischio, divulgare l’automazione della ricerca e sviluppo e documentare i rischi – La nostra prima versione delle migliori pratiche tecniche copre il monitoraggio, la trasparenza sull’accelerazione della ricerca e sviluppo sull’intelligenza artificiale e la documentazione dei rischi per le attività ad alto rischio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` [Il verme fa il Malbec](https://www.nature.com/articles/d41586-026-03991-3)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 10 dicembre 2026; doi:10.1038/d41586-026-03991-3 Le larve della mosca della frutta possono aiutare a introdurre lieviti nell'uva da vino, mostrano esperimenti nei vigneti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
 _Aggiornamento registrato il `2026-12-10 15:00 CET`_
