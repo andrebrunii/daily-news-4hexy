@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026
 ### «Il piano di Putin per fratturare l’Occidente sta funzionando, avverte; Rubio definisce Zelenskyj ucraino “ingrato” per aver messo in dubbio · Fonti: in un briefing del 2 dicembre, Anthropic ha affermato»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-10 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Zelensky: 'Mosca pianifica l'invio di 40mila uomini a Kaliningrad'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Putin: "Il nostro arsenale nucleare di gran lunga superiore a quello della Nato"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[2] `🇪🇺 Unione Europea & Policy` [Un mercato del carbonio più forte per la prossima era industriale](https://www.politico.eu/sponsored-content/a-stronger-carbon-market-for-the-next-industrial-era/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La revisione ETS in corso in Europa rappresenta un’opportunità per rafforzare la competitività e la resilienza. Un mercato del carbonio prevedibile guida gli investimenti, modernizza l’industria, accelera l’elettrificazione e rafforza la resilienza economica e la sicurezza energetica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🔭 Ricerca & Spazio` [Le auto moderne emettono meno inquinamento, ma i loro gas di scarico riservano una sorpresa tossica](https://www.sciencedaily.com/releases/2026/12/261209235651.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I ricercatori hanno scoperto un compromesso nascosto nella tecnologia dei veicoli più puliti: man mano che le emissioni complessive diminuiscono, le sostanze chimiche potenzialmente dannose possono rappresentare una quota crescente dei gas di scarico. Sorprendentemente, un ibrido testato ha prodotto una quantità sostanzialmente maggiore di determinati inquinanti tossici e rischi per la salute stimati più elevati rispetto a un'auto convenzionale comparabile in condizioni specifiche...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Il 99% della tua mente è occupata: lascia che il sublime la apra](https://bigthink.com/series/conversations/robert-greene-sublime/)** — *(Big Think)*
+  - 📌 **Sintesi:** Robert Greene si unisce a Jonny Thomson per esplorare quella rara ondata di stupore e terrore che ci fa uscire dai nostri pensieri quotidiani, perché siamo programmati per desiderarlo e come lasciarne di più nella vita ordinaria. Questo video ha il 99% della tua mente occupata: lascia che il sublime lo apra, è presente su Big Think.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-10 16:00 CET`_
