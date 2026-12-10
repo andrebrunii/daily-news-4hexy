@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026
 ### «Il piano di Putin per fratturare l’Occidente sta funzionando, avverte; Rubio definisce Zelenskyj ucraino “ingrato” per aver messo in dubbio · Fonti: in un briefing del 2 dicembre, Anthropic ha affermato»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-10 19:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [La RAE sceglie Inés Fernández-Ordóñez, prima direttrice dopo tre secoli](https://it.euronews.com/2026/12/10/la-rae-sceglie-ines-fernandez-ordonez-prima-direttrice-dopo-tre-secoli)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Nata a Madrid nel 1961, la nuova direttrice è dottoressa in Filologia ispanica e professoressa di Lingua spagnola all'Università Autonoma di Madrid. Occupa il seggio "P" della RAE dal 2011 ed è stata membro della sua Giunta di governo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `📈 Economia & Mercati` [DeAgostini rilancia la tv per i più piccoli con produzioni originali e creator](https://www.ilsole24ore.com/art/deagostini-rilancia-tv-i-piu-piccoli-produzioni-originali-e-creator-AJczS0hC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** De Agostini Editore rilancia la propria televisione per bambini e ragazzi puntando sulle produzioni originali, sui creator e sugli eventi dal vivo. Il gruppo ha presentato la nuova programmazione dei...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Dietrofront sul Superbonus, più fondi per l'IA](https://www.ansa.it/sito/notizie/economia/2026/12/10/dietrofront-sul-superbonus-piu-fondi-per-lia_a9989c02-1412-49f4-9bdc-8c6c03cd25fb.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Tutte le novità: attesa per per le pensioni e le risorse per la sanità
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Dow crolla di 1.400 punti mentre la svendita dell'IA riprende con Nvidia che si avvicina al nuovo minimo del 2026: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-10 18:00 CET).
+  - 📌 **Sintesi:** Le azioni sono crollate giovedì, mentre una combinazione di timori riguardo allo sviluppo dell’intelligenza artificiale e ad un’inflazione vischiosa ha scosso Wall Street.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-10 18:00 CET`_
