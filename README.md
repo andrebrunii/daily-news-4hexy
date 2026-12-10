@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026
 ### «Rubio definisce Zelenskyj ucraino “ingrato” per aver messo in dubbio; La Federal Reserve aumenta i tassi di interesse statunitensi · Fonti: in un briefing del 2 dicembre, Anthropic ha affermato»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-10 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Nicaragua, Onu denuncia il rifiuto del governo di cooperare sui diritti umani](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/nicaragua-onu-denuncia-il-rifiuto-del-governo-di-cooperare-sui-diritti-umani_a0b1ed13-9858-4e1f-8b74-8593d6fc1050.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Türk, 'ripetuti tentativi di dialogo con le autorità di Ortega e Murillo senza risposta'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `📈 Economia & Mercati` [Stellantis, rallenta in Italia la produzione nel terzo trimestre](https://www.ilsole24ore.com/art/stellantis-rallenta-italia-produzione-terzo-trimestre-AJWDgqfC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Cassino ai minimi storici, in attesa del piano Maserati, Melfi verso il rinnovo dei contratti di solidarietà, Mirafiori orfana dei 330 somministrati: la situazione delle fabbriche italiane del Gruppo, alle prese anche con il nuovo piano Marelli
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🤖 IA & Frontiera Tech` [Nscale afferma che sta sospendendo la costruzione del suo Monarch Compute Campus nel West Virginia, che supporterà Anthropic, poiché affronta il finanziamento del progetto (Brody Ford/Bloomberg)](https://www.techmeme.com/261209/p53#a261209p53)** — *(Techmeme)*
+  - 📌 **Sintesi:** Brody Ford / Bloomberg: Nscale afferma che sta sospendendo la costruzione del suo Monarch Compute Campus nel West Virginia, che supporterà Anthropic, poiché affronta il finanziamento del progetto — Nscale Plc sta sospendendo la costruzione di un progetto cruciale di data center nel West Virginia che supporterà Anthropic PBC.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💻 Tecnologia & Cyber` [L'orbiter Mars Odyssey della NASA rimane senza carburante dopo 25 anni](https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** "C'è un tempo per molte parole, e c'è anche un tempo per dormire."
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-10 01:00 CET`_
