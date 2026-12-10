@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+_Aggiornamento registrato il `2026-12-10 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Giappone, piano per 350.000 robot con AI entro il 2030](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/10/giappone-piano-per-350.000-robot-con-ai-entro-il-2030_9455c545-fa0b-4b5e-8ed7-8abea94b9017.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Premier Takaichi, "collaborazione pubblico-privato per la crescita"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[2] `📈 Economia & Mercati` [Stellantis, piattaforma Ai unica per gestire 260mila dipendenti](https://www.ilsole24ore.com/art/stellantis-piattaforma-unica-gestire-260mila-dipendenti-AJEOXfgC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Progetto realizzato dalla multinazionale dell’automotive con Workday e Accenture per uniformare le pratiche che riguardano le risorse umane in 39 Paesi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🤖 IA & Frontiera Tech` [La startup di intelligenza artificiale Magic afferma di aver licenziato circa un terzo del suo personale e di aver rifiutato una valutazione di 10 miliardi di dollari per concentrarsi sulla ricerca sull'allineamento; l’anno scorso è stato valutato 2,75 miliardi di dollari (Stephen Council/Business Insider)](https://www.techmeme.com/261209/p55#a261209p55)** — *(Techmeme)*
+  - 📌 **Sintesi:** Stephen Council / Business Insider: La startup di intelligenza artificiale Magic afferma di aver licenziato circa un terzo del suo personale e di aver rifiutato una valutazione di 10 miliardi di dollari per concentrarsi sulla ricerca sull'allineamento; l'anno scorso è stata valutata 2,75 miliardi di dollari: la startup di intelligenza artificiale Magic ha licenziato circa un terzo del suo personale e mercoledì ha dichiarato di aver rifiutato una valutazione di 10 miliardi di dollari per orientare l'azienda verso l'intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Ecco i cinque punti salienti della decisione sul tasso della Fed e della conferenza stampa di Warsh](https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Mercoledì la Federal Reserve ha annunciato un aumento dei tassi di un quarto di punto percentuale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
 _Aggiornamento registrato il `2026-12-10 02:00 CET`_
