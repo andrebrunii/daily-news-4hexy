@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026
 ### «Il piano di Putin per fratturare l’Occidente sta funzionando, avverte; Rubio definisce Zelenskyj ucraino “ingrato” per aver messo in dubbio · Fonti: in un briefing del 2 dicembre, Anthropic ha affermato»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-10 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Brasile, la Banca centrale mantiene i tassi fermi al 13,75%](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/brasile-la-banca-centrale-mantiene-i-tassi-fermi-al-1375_6f75861a-2636-4a31-a42b-e69415624fc4.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-04 07:00 CET).
+  - 📌 **Sintesi:** Scartate riduzioni in un contesto di 'incertezza' del bilancio statale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🇪🇺 Unione Europea & Policy` [prossimamente](https://www.politico.eu/sponsored-content/coming-soon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Inps, 4,77 milioni gli stranieri iscritti nel 2025, 86% lavoratori](https://www.ansa.it/sito/notizie/economia/2026/12/10/inps-477-milioni-gli-stranieri-iscritti-nel-2025-86-lavoratori_c19696cc-b044-41dd-97b8-94ecdd16f5ae.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Crescita del 2,61% sul 2024. Oltre un milione in più sul 2016
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: DeepSeek punta a una valutazione di 250 miliardi di dollari per la sua prossima IPO a Shanghai, con l'obiettivo di presentare i documenti entro il 6 febbraio 2027, prima del debutto a metà del 2027 (Reuters)](https://www.techmeme.com/261210/p9#a261210p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Reuters: Fonti: DeepSeek punta a una valutazione di 250 miliardi di dollari per la sua prossima IPO a Shanghai, con l'obiettivo di depositare i documenti entro il 6 febbraio 2027, prima del debutto a metà del 2027 - La startup cinese di intelligenza artificiale DeepSeek sta cercando una valutazione di circa 250 miliardi di dollari in un'IPO e mira a depositare i documenti per la prevista quotazione a Shanghai...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-10 10:00 CET`_
