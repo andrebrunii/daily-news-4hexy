@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026
 ### «Il piano di Putin per fratturare l’Occidente sta funzionando, avverte; Rubio definisce Zelenskyj ucraino “ingrato” per aver messo in dubbio · Fonti: in un briefing del 2 dicembre, Anthropic ha affermato»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--10_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-10 18:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [I francesi che sono presenti in Europa](https://www.politico.eu/podcast/playbook-paris-podcast/les-francais-qui-pesent-en-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Pas moins de 6 Français se hissent dans le nouveau P28, ce classement annuel établi par POLITICO des 28 personnalités qui ont la plus grande influence sur la scène européenne. A 5 mesi dalla presidenza, Emmanuel Macron non ha più trovato posto. En revanche Jean-Luc Mélenchon y fait son apparition, tandis que Marine Le […]
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Putin dice che la conquista dell’Ucraina orientale è “inevitabile” mentre i russi si chiedono quando finirà la guerra](https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Nella sua maratona annuale di telefonate, il leader russo promette di continuare la guerra fino alla vittoria.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🏦 Mercati Globali` [Dow scende di 1.200 punti mentre le vendite si intensificano sullo sviluppo dell'intelligenza artificiale e sulle preoccupazioni sui tassi di interesse: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le azioni sono crollate giovedì, mentre una combinazione di timori riguardo allo sviluppo dell’intelligenza artificiale e ad un’inflazione vischiosa ha scosso Wall Street.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🤖 IA & Frontiera Tech` [Meta lancia un abbonamento Plus da $ 4,99 al mese per l'app di editing video Edits, con 200 GB di spazio di archiviazione e un maggiore utilizzo dell'intelligenza artificiale e un livello Cloud gratuito con 10 GB di spazio di archiviazione (Aisha Malik/TechCrunch)](https://www.techmeme.com/261210/p34#a261210p34)** — *(Techmeme)*
+  - 📌 **Sintesi:** Aisha Malik / TechCrunch: Meta lancia un abbonamento Plus da $ 4,99 al mese per l'app di editing video Edits, con 200 GB di spazio di archiviazione e un utilizzo dell'intelligenza artificiale più elevato e un livello Cloud gratuito con 10 GB di spazio di archiviazione - Meta sta lanciando un piano di abbonamento a pagamento per Edits, la sua app di editing video in formato breve, ha detto la società esclusivamente a TechCrunch.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-10 17:00 CET`_
