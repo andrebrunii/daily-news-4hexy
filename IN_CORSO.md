@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-10 23:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Zelensky, 'i russi hanno colpito Kiev e Dnipro con missili balistici'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-i-russi-hanno-colpito-kiev-e-dnipro-con-missili-balistici_d1b2d4ed-4f28-4945-abf0-a7475c592220.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Sedici in meno di un'ora. Il loro obiettivo è prendere di mire le infrastrutture civili'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🇪🇺 Unione Europea & Policy` [Metsola è timido nel candidarsi alla presidenza della Commissione europea](https://www.politico.eu/article/roberta-metsola-does-not-rule-out-running-for-european-commission-presidency/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Alla presidente del Parlamento europeo è stato chiesto del suo futuro dopo l'annuncio di Ursula von der Leyen che non cercherà un terzo mandato come presidente della Commissione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💻 Tecnologia & Cyber` [La vulnerabilità critica di Windows è sfruttata in massa da un hacker libero da tutti](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Migliaia di organizzazioni sono già state colpite dagli exploit NemesIIS. Molti potrebbero non saperlo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🔭 Ricerca & Spazio` [La navicella spaziale Europa Clipper della NASA diretta a Giove rivela un lato nascosto della Terra](https://www.sciencedaily.com/releases/2026/12/261209235641.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** L’Europa Clipper della NASA ha catturato spettacolari viste a infrarossi e a mezzaluna della Terra durante un sorvolo che ha accelerato il suo viaggio verso Giove. L’incontro ha fornito un test prezioso sulla capacità della navicella spaziale di indagare sul guscio ghiacciato di Europa e di cercare condizioni che potrebbero supportare la vita extraterrestre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-10 22:00 CET`_
