@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 10 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--10-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
+_Aggiornamento registrato il `2026-12-10 10:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Il lavoro è colpito da un attacco informatico e un quarto di noi sta accumulando scorte](https://www.politico.eu/podcast/politics-at-sam-and-annes/labour-hit-by-cyber-attack-and-a-quarter-of-us-are-stockpiling/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presentato dall'aeroporto di Heathrow
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Copernicus, novembre il primo mese che ha superato i 2 gradi di aumento della temperatura](https://www.ansa.it/sito/notizie/mondo/2026/12/10/copernicus-novembre-il-primo-mese-che-ha-superato-i-2-gradi-di-aumento-della-temperatura_19ee69e0-49b9-4604-b7bf-ab1c5179ff07.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Rispetto ai livelli del 1850-1900. E' stato anche il novembre più caldo di sempre
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `💶 Macro & Finanza UE` [Mimit, prezzi carburanti in calo, benzina self a 1,888 euro](https://www.ansa.it/sito/notizie/economia/2026/12/10/mimit-prezzi-carburanti-in-calo-benzina-self-a-1888-euro_6385da6d-22a1-4764-9952-7056bdaed4a5.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Gasolio venduto in media a 2,165 euro al litro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🏦 Mercati Globali` [Il virus Nipah uccide cinque persone in India e ne mette in quarantena quasi 700: cosa lo rende così mortale?](https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Nipah, che ha in parte ispirato il virus immaginario “MEV-1” nel film di Hollywood “Contagion” del 2011, è tra gli agenti patogeni più pericolosi che circolano in natura.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
 _Aggiornamento registrato il `2026-12-10 09:00 CET`_
