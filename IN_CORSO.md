@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 12 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-12 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Cuba, Cossío smentisce l'offerta Usa di esilio ai vertici del regime](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/cuba-cossio-smentisce-lofferta-usa-di-esilio-ai-vertici-del-regime_2b47d2c3-8c6d-4645-a2c4-eece9410530b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il viceministro degli Esteri definisce 'favole' le indiscrezioni del New York Times
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale e Capodanno sostenuti da Trump](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Putin e Zelenskyj hanno tenuto chiamate separate con Trump per discutere un previsto scambio di prigionieri e proposte di cessate il fuoco.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Il governatore del Maryland Wes Moore dichiara lo stato di emergenza, affermando che un attacco informatico "coordinato e guidato dall'intelligenza artificiale" ha causato interruzioni nel suo sistema di sussidi di disoccupazione (New York Times)](https://www.techmeme.com/261211/p35#a261211p35)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: Il governatore del Maryland Wes Moore dichiara lo stato di emergenza, affermando che un attacco informatico “coordinato e guidato dall’intelligenza artificiale” ha causato interruzioni nel suo sistema di sussidi di disoccupazione – Il numero di stati colpiti è cresciuto fino ad almeno 25 e alcuni hanno attribuito gli attacchi all’intelligenza artificiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Mentre le spese mediche schiacciano gli americani, gli amministratori delegati del settore sanitario portano a casa 4,3 miliardi di dollari: rapporto](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** I giornalisti statistici hanno analizzato i "guadagni effettivi realizzati" di oltre 350 amministratori delegati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-11 23:00 CET`_
