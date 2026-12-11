@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026
 ### «Von der Leyen, Costa domenica incontrerà il cinese Xi Jinping; 5 punti salienti dall’intervista di von der Leyen a POLITICO 28 · Nel corso di un'udienza, la nominata direttrice informatica di Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-11 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [A Rio de Janeiro arriva la tassa di soggiorno per i turisti](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/a-rio-de-janeiro-arriva-la-tassa-di-soggiorno-per-i-turisti_d7be35ca-ef35-4352-943b-890450e59b58.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Previsto un addebito fino a 20 reais (3,2 euro) per persona al giorno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Trump si congratula con il nuovo primo ministro israeliano Eisenkot, mentre Netanyahu promette di continuare a combattere](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-11 06:00 CET).
+  - 📌 **Sintesi:** Il presidente degli Stati Uniti invita Gadi Eisenkot a visitare la Casa Bianca mentre il nuovo governo israeliano si insedia dopo aver spodestato Benjamin Netanyahu.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `💶 Macro & Finanza UE` [Giulio Rolandino nuovo responsabile filiale italiana di Natixis Cib](https://www.ansa.it/sito/notizie/economia/2026/12/11/giulio-rolandino-nuovo-responsabile-filiale-italiana-di-natixis-cib_e851be7e-0deb-440e-90aa-bd4cfc7b73f9.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il manager succede a Guido Pescione, alla guida dal 2008
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [L'espansione di TSMC in Arizona, da un impegno di 12 miliardi di dollari nel 2020 a 265 miliardi di dollari, sta attirando l'interesse di investitori tecnologici, finanziari, al dettaglio e altri nell'area di Phoenix (Cheng Ting-Fang/Nikkei Asia)](https://www.techmeme.com/261211/p3#a261211p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Cheng Ting-Fang / Nikkei Asia: L'espansione di TSMC in Arizona, da un impegno di 12 miliardi di dollari nel 2020 a 265 miliardi di dollari, sta attirando l'interesse di tecnologia, finanza, vendita al dettaglio e altri investitori nell'area di Phoenix - PHOENIX, Arizona - Jenny Huang ha lavorato come ingegnere del settore display a Taiwan prima di lasciare per trasferirsi in Arizona all'inizio del 2023...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-11 10:00 CET`_
