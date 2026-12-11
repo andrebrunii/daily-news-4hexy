@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+_Aggiornamento registrato il `2026-12-11 07:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Spese impreviste, i Paesi europei dove più persone non riescono a pagarle](https://it.euronews.com/2026/12/11/spese-impreviste-i-paesi-europei-dove-piu-persone-non-riescono-a-pagarle)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Una lavatrice rotta o una spesa dal dentista possono trasformarsi rapidamente in una crisi per molte famiglie. Quasi tre persone su dieci nell'UE non riescono a coprire una spesa imprevista. Gli esperti spiegano perché la situazione varia così tanto in Europa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Attacco russo su periferia di Kiev, due morti e sei feriti](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/attacco-russo-su-periferia-di-kiev-due-morti-e-sei-feriti_b0601ac4-db12-4ec7-961c-04bc37b8f916.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Colpito il quartiere di Buchansky
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🏦 Mercati Globali` [La Camera degli Stati Uniti avanza una risoluzione per fermare la guerra con l’Iran mentre si profila lo shutdown del governo](https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La Casa Bianca si è opposta alla risoluzione, sostenendo che “rischi materiali immediati per le forze e le missioni statunitensi”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🤖 IA & Frontiera Tech` [La Camera degli Stati Uniti aggiunge lo STOP CSAM Act all'obbligo di autorizzazione della difesa nazionale, obbligando potenzialmente i servizi cloud a scansionare file e immagini crittografati (Matthew Green/@matthew_d_green)](https://www.techmeme.com/261211/p1#a261211p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Matthew Green / @matthew_d_green : La Camera degli Stati Uniti aggiunge lo STOP CSAM Act all'imperdibile National Defense Authorization Act, costringendo potenzialmente i servizi cloud a scansionare file e immagini crittografati: mi rendo conto che tutti hanno cose più grandi di cui preoccuparsi in questo momento. Ma mentre tutti erano distratti, i rappresentanti della Camera sono riusciti a far passare di nascosto l'intero STOP...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
 _Aggiornamento registrato il `2026-12-11 06:00 CET`_
