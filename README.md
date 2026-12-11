@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026
 ### «Von der Leyen, Costa domenica incontrerà il cinese Xi Jinping; 5 punti salienti dall’intervista di von der Leyen a POLITICO 28 · Nel corso di un'udienza, la nominata direttrice informatica di Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-11 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Gaza, 'neonata di 11 giorni morta di freddo a Khan Yunis'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/gaza-neonata-di-11-giorni-morta-di-freddo-a-khan-yunis_d8aec6d6-bd75-426e-877e-d98994ff432b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo denuncia il ministero della Salute palestinese
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Un'autobomba uccide tre alti militari ucraini nel centro di Kiev](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-11 15:00 CET).
+  - 📌 **Sintesi:** Il generale di brigata Serhiy Sirchenko è il soldato ucraino di più alto grado ucciso negli ultimi 12 anni, in una serie di attacchi mortali contro l'Ucraina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🔭 Ricerca & Spazio` [La Terra potrebbe dover la sua esistenza a gigantesche tempeste magnetiche sulle stelle morenti](https://www.sciencedaily.com/releases/2026/12/261210215145.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Potenti tempeste magnetiche e una gigantesca eruzione sulla gigante rossa Mira hanno rivelato un meccanismo precedentemente trascurato per la diffusione degli elementi costitutivi delle stelle, dei pianeti e della vita in tutta la galassia. La scoperta sfida decenni di pensiero astronomico e potrebbe riscrivere parte della storia delle nostre origini cosmiche.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `💶 Macro & Finanza UE` [Sbloccato il nodo del superbollo, arriva l'esenzione per i Suv](https://www.ansa.it/sito/notizie/economia/2026/12/11/sbloccato-il-nodo-del-superbollo-arriva-lesenzione-per-i-suv_56a96362-6496-49ac-9eb6-b169ca76bc71.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** La misura depositata è tra gli emendamenti dei relatori, dovrebbe valere solo per il 2027
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-11 16:00 CET`_
