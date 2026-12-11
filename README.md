@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026
 ### «Von der Leyen, Costa domenica incontrerà il cinese Xi Jinping; 5 punti salienti dall’intervista di von der Leyen a POLITICO 28 · Nel corso di un'udienza, la nominata direttrice informatica di Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-11 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Il progetto ForgIA sbarca a Dubai](https://www.ilsole24ore.com/art/il-progetto-forgia-sbarca-dubai-AJWesffC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Una serie di edifici in miniatura, in apparenza banali. Impressione “minimalista” fuorviante, tuttavia, perché il plastico posto davanti a noi, una volta materializzato in strutture reali, si sarà tradotto in...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Raid russo su Kiev, 'colpito il ponte Yuzhny'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/raid-russo-su-kiev-colpito-il-ponte-yuzhny_a7511728-df80-4d21-bc09-a0b8a681648d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Attacco anche sullo stabilimento Makarov a Dnipro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Lo spread tra Btp e Bund apre in rialzo a 103 punti](https://www.ansa.it/sito/notizie/economia/2026/12/11/lo-spread-tra-btp-e-bund-apre-in-rialzo-a-103-punti_9f52fc22-0c4e-48d0-b181-604c0a4a3913.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il rendimento del decennale italiano è stabile al 4,15%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Uno sguardo alle crescenti proteste contro i data center in India, che minacciano oltre 200 miliardi di dollari di investimenti pianificati da parte delle famiglie Ambani e Adani, Google, Amazon e altri (Bloomberg)](https://www.techmeme.com/261211/p2#a261211p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Uno sguardo alle crescenti proteste contro i data center in India, che minacciano oltre 200 miliardi di dollari di investimenti pianificati da parte delle famiglie Ambani e Adani, Google, Amazon e altri. Il governo indiano sta scommettendo molto sui data center IA, con Amazon, Google e i titani locali che versano miliardi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-11 08:00 CET`_

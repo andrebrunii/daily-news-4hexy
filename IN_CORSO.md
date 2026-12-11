@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
+_Aggiornamento registrato il `2026-12-11 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Il progetto ForgIA sbarca a Dubai](https://www.ilsole24ore.com/art/il-progetto-forgia-sbarca-dubai-AJWesffC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Una serie di edifici in miniatura, in apparenza banali. Impressione “minimalista” fuorviante, tuttavia, perché il plastico posto davanti a noi, una volta materializzato in strutture reali, si sarà tradotto in...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Raid russo su Kiev, 'colpito il ponte Yuzhny'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/raid-russo-su-kiev-colpito-il-ponte-yuzhny_a7511728-df80-4d21-bc09-a0b8a681648d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Attacco anche sullo stabilimento Makarov a Dnipro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Lo spread tra Btp e Bund apre in rialzo a 103 punti](https://www.ansa.it/sito/notizie/economia/2026/12/11/lo-spread-tra-btp-e-bund-apre-in-rialzo-a-103-punti_9f52fc22-0c4e-48d0-b181-604c0a4a3913.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il rendimento del decennale italiano è stabile al 4,15%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Uno sguardo alle crescenti proteste contro i data center in India, che minacciano oltre 200 miliardi di dollari di investimenti pianificati da parte delle famiglie Ambani e Adani, Google, Amazon e altri (Bloomberg)](https://www.techmeme.com/261211/p2#a261211p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Uno sguardo alle crescenti proteste contro i data center in India, che minacciano oltre 200 miliardi di dollari di investimenti pianificati da parte delle famiglie Ambani e Adani, Google, Amazon e altri. Il governo indiano sta scommettendo molto sui data center IA, con Amazon, Google e i titani locali che versano miliardi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
 _Aggiornamento registrato il `2026-12-11 08:00 CET`_
