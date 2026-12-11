@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026
 ### «Von der Leyen, Costa domenica incontrerà il cinese Xi Jinping; 5 punti salienti dall’intervista di von der Leyen a POLITICO 28 · Nel corso di un'udienza, la nominata direttrice informatica di Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-11 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Qual è lo scopo di un piano decennale?](https://www.politico.eu/podcast/westminster-insider/whats-the-point-of-a-10-year-plan/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La prossima settimana, Andy Burnham consegnerà la sua versione di un regalo di Natale: un piano decennale per il Regno Unito. Il Piano per la Gran Bretagna, come viene ufficialmente chiamato, è presentato come il progetto del primo ministro per porre fine a “40 anni di neoliberismo” e impostare il paese su una rotta diversa per il prossimo decennio. Ma questa settimana […]
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Brasile, Lula riceve il diploma presidenziale per la quarta volta e annuncia riforme](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/brasile-lula-riceve-il-diploma-presidenziale-per-la-quarta-volta-e-annuncia-riforme_ced2f7a0-dfb6-4d8c-a6f4-e4d4c50a5746.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Critica i fondi ai partiti e invita Trump, Putin, Xi e Zelensky a suo insediamento
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Lettera: i funzionari indiani si ritirano dal richiedere alle app di messaggistica di adottare il collegamento SIM, esortandoli a implementare il collegamento automatico dell'account alle carte SIM (Reuters)](https://www.techmeme.com/261210/p56#a261210p56)** — *(Techmeme)*
+  - 📌 **Sintesi:** Reuters : Lettera: I funzionari indiani si ritirano dal richiedere alle app di messaggistica di adottare il collegamento SIM, esortandoli a implementare il collegamento automatico dell'account alle carte SIM — L'India ha abbandonato una proposta che richiedeva che WhatsApp e altre app di messaggistica smettessero di funzionare quando la carta SIM di un telefono viene rimossa...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [La nostra ossessione per il sonno perfetto potrebbe essere ciò che ci tiene svegli](https://www.sciencedaily.com/releases/2026/12/261209235634.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Un’affascinante esplorazione di 3.000 anni di storia del sonno svela rimedi bizzarri, trattamenti pericolosi e miti sorprendenti che mettono in discussione le nostre ipotesi su come gli esseri umani dovrebbero dormire. I ricercatori rivelano che i nostri antenati lottavano con l’insonnia proprio come facciamo noi oggi, offrendo una prospettiva rassicurante sulla nostra moderna ossessione per il sonno perfetto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-11 04:00 CET`_
