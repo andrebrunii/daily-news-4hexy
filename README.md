@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026
 ### «Von der Leyen, Costa domenica incontrerà il cinese Xi Jinping; 5 punti salienti dall’intervista di von der Leyen a POLITICO 28 · Nel corso di un'udienza, la nominata direttrice informatica di Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-11 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Israele, Iran plaude a sconfitta di Netanyahu 'macellaio di Gaza'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/israele-iran-plaude-a-sconfitta-di-netanyahu-macellaio-di-gaza_e39aa028-1da8-4432-9823-a39d6ee5b4ff.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** "Ha subito la stessa sorte dei suoi sostenitori a Washington"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` [“Non sono stato un buon padre”: Zelenskyj rivela il costo personale della guerra](https://www.politico.eu/article/volodymyr-zelenskyy-personal-cost-war-family-political-future/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** In un’intervista a POLITICO, il presidente ucraino ha affermato che guidare la resistenza del suo paese lo ha reso emotivamente insensibile – e non sa se vorrà andare avanti una volta finiti i combattimenti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [Jeff Klingner, ingegnere di Google per 14 anni, si è dimesso dal suo ruolo perché "allarmato per il ritmo sconsiderato dello sviluppo dell'intelligenza artificiale" in azienda (Rebecca Bellan/TechCrunch)](https://www.techmeme.com/261210/p54#a261210p54)** — *(Techmeme)*
+  - 📌 **Sintesi:** Rebecca Bellan / TechCrunch: Jeff Klingner, ingegnere di Google per 14 anni, si è dimesso dal suo ruolo perché era "allarmato per il ritmo sconsiderato dello sviluppo dell'intelligenza artificiale" in azienda - Jeff Klingner, ingegnere di Google per 14 anni, si è dimesso pubblicamente giovedì per problemi di sicurezza dell'IA.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `⚡ Futuro & Deep Tech` [La transizione ai veicoli elettrici è alle porte. Cosa succede alle stazioni di servizio?](https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Immagina un futuro in cui la maggior parte degli automobilisti è passata ai veicoli elettrici e ci sono solo una manciata di ritardatari alimentati a gas che girano per la tua città. Queste resistenze dovranno comunque fare rifornimento, ma certamente non avranno bisogno di tutte le stazioni di servizio che abbiamo oggi in funzione. Come hanno scoperto i ricercatori in un nuovo studio, probabilmente saremo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-11 02:00 CET`_
