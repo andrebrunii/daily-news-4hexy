@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026
 ### «Von der Leyen, Costa domenica incontrerà il cinese Xi Jinping; 5 punti salienti dall’intervista di von der Leyen a POLITICO 28 · Nel corso di un'udienza, la nominata direttrice informatica di Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-11 19:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Mbappé, presunto "piano di rapimento" su Snapchat: come è nato il caso](https://it.euronews.com/2026/12/11/mbappe-presunto-piano-di-rapimento-su-snapchat-come-e-nato-il-caso)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Gli organizzatori criminali appaltano la violenza a adolescenti trovati online, spesso promettendo soldi facili. Cosa fa l'Europa per spezzare questo modello?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `📈 Economia & Mercati` `🔄 AGGIORNAMENTO` [Grimaldi ordina cinque navi: commessa da 600 milioni di dollari](https://www.ilsole24ore.com/art/grimaldi-ordina-cinque-navi-commessa-600-milioni-dollari-AJQ3BLjC)** — *(Il Sole 24 Ore)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-05 10:00 CET).
+  - 📌 **Sintesi:** A pochi giorni dall’ordine (il 4 dicembre scorso) di cinque nuove navi pure car & truck carrier da 11.500 ceu ( car equivalent unit ), il gruppo Grimaldi ha firmato un’ulteriore commessa...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Il taglio al superbollo vale fino a 300 euro anche per le auto più potenti](https://www.ansa.it/sito/notizie/economia/2026/12/11/il-taglio-al-superbollo-vale-fino-a-300-euro-anche-per-le-auto-piu_7926a7ec-a85b-4b50-8669-ffc49302a115.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Esenzione per 81mila veicoli, sconto per altri 303 mila. Previsto decalage con l'età
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🤖 IA & Frontiera Tech` [Il Congresso brasiliano approva un'imposta sui servizi digitali del 5% per le aziende con un fatturato globale superiore a 750 milioni di euro, che probabilmente colpirà Meta e Google, nonostante le minacce tariffarie statunitensi (Financial Times)](https://www.techmeme.com/261211/p16#a261211p16)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Il Congresso brasiliano approva un'imposta sui servizi digitali del 5% per le aziende con un fatturato globale superiore a 750 milioni di euro, che probabilmente colpirà Meta e Google, nonostante le minacce tariffarie statunitensi — Più di una dozzina di titani della tecnologia, tra cui Meta e Google, saranno probabilmente colpiti dall'imposta — Il Congresso brasiliano ha votato...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-11 18:00 CET`_
