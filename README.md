@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026
 ### «Von der Leyen, Costa domenica incontrerà il cinese Xi Jinping; 5 punti salienti dall’intervista di von der Leyen a POLITICO 28 · Nel corso di un'udienza, la nominata direttrice informatica di Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-11 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Wie gefährlich wird Schwesig für Merz?](https://www.politico.eu/podcast/berlin-playbook-podcast/wie-gefahrlich-wird-schwesig-fur-merz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Manuela Schwesig greift nach dem SPD-Vorsitz e porta una mögliche Regierungskoalition schon jetzt unter Hochspannung. Die Ministerpräsidentin von Meclemburgo-Pomerania Anteriore dorato als Kritikerin von Friedrich Merz. Ob sie auf Konfrontationskurs bleibt oder sich dem Koalitionsfrieden beugt, entscheidet über die künftige politische Statät. Völlig offen...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Il primo ministro israeliano Gadi Eisenkot presiede la prima riunione di gabinetto dopo la cacciata di Netanyahu](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L’ex capo militare ha promesso di “cambiare il corso” del paese dopo aver sostituito il primo ministro israeliano da più tempo in carica, e ha ricevuto le congratulazioni di Trump.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🏦 Mercati Globali` [I prezzi del petrolio scendono mentre i cambiamenti politici negli Stati Uniti e in Israele alimentano le speranze di una riduzione della guerra con l’Iran](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I prezzi del petrolio sono diminuiti poiché gli sviluppi politici negli Stati Uniti e in Israele hanno alimentato le speranze di una riduzione del conflitto iraniano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[4] `💶 Macro & Finanza UE` [Nuova bozza condono, sanzioni per i dirigenti che non rispettano tempi su pareri](https://www.ansa.it/sito/notizie/economia/2026/12/10/nuova-bozza-condono-sanzioni-per-i-dirigenti-che-non-rispettano-tempi_422e0249-0bde-4cdb-a3bd-7d1955472cda.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Mancato adempimento oggetto di valutazione della performance e responsabilità disciplinare
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-11 05:00 CET`_
