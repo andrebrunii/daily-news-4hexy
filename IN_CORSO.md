@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+_Aggiornamento registrato il `2026-12-11 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Argentino condannato a 30 anni in Venezuela per terrorismo, proteste del governo Milei](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/argentino-condannato-a-30-anni-in-venezuela-per-terrorismo-proteste-del-governo-milei_8ab9071a-b5e3-482e-a351-0552a402974f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ex ministro Bullrich, è 'un prigioniero politico, la retorica democratica non basta'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [Un commerciante di spyware afferma che il governo greco ha acquistato e utilizzato spyware illegali](https://www.politico.eu/article/intellexa-founder-greece-government-bought-used-illegal-spyware/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il fondatore della società di software di sorveglianza Intellexa ha dichiarato in tribunale che i servizi di intelligence greci acquistavano e gestivano spyware.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Volkswagen prevede di sviluppare chip personalizzati per alimentare funzioni come l'assistenza alla guida, trasformando una fabbrica a Dresda, in Germania, in un centro di ricerca sui semiconduttori (William Wilkes/Bloomberg)](https://www.techmeme.com/261211/p11#a261211p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** William Wilkes / Bloomberg: Volkswagen prevede di sviluppare chip personalizzati per alimentare funzioni come l'assistenza alla guida, trasformando una fabbrica a Dresda, in Germania, in un centro di ricerca sui semiconduttori. Volkswagen AG prevede di sviluppare chip personalizzati con partner tecnologici per la sua prossima generazione di veicoli, alla ricerca di un maggiore controllo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Rapporto Rocket: Starlink non si affida più al Falcon 9; Super Heavy si dirige al KSC](https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Un partito in corsa per le elezioni presidenziali francesi del prossimo anno vuole nazionalizzare ArianeGroup.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
 _Aggiornamento registrato il `2026-12-11 15:00 CET`_
