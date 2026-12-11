@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
+_Aggiornamento registrato il `2026-12-11 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Il Brasile emette 674 milioni di dollari in yuan sul mercato cinese](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/il-brasile-emette-674-milioni-di-dollari-in-yuan-sul-mercato-cinese_c98ffb41-2037-424f-b460-681455e2c1c7.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il Paese è il primo dell'America Latina a collocare i cosiddetti 'panda bond'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’Europa può dedicare tempo al paziente](https://www.politico.eu/sponsored-content/europe-can-put-time-on-the-patients-side/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il tempo scorre più velocemente. Le decisioni prese oggi dagli Stati membri determineranno la rapidità con cui l’innovazione raggiungerà i pazienti negli anni a venire.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏛️ Filosofia & Idee` [La rivendicazione di Ernst Mach?](https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** La fisica è destinata a descrivere la realtà o solo ciò che osserviamo? Il suo litigio esplosivo con Max Planck potrebbe finalmente essere risolto - di Katharine Mullen Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💶 Macro & Finanza UE` [Borsa: l'Europa resta in tensione, future Wall Street leggermente positivi](https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-leuropa-resta-in-tensione-future-wall-street-leggermente-positivi_da9340ff-6a18-427c-8423-9eccc5d806ae.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il forte calo del petrolio favorisce le compagnie aeree
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
 _Aggiornamento registrato il `2026-12-11 12:00 CET`_
