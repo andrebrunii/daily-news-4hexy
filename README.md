@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026
 ### «Von der Leyen, Costa domenica incontrerà il cinese Xi Jinping; 5 punti salienti dall’intervista di von der Leyen a POLITICO 28 · Nel corso di un'udienza, la nominata direttrice informatica di Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-11 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [A Cuba almeno sette arresti nel giorno dei diritti umani](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/a-cuba-almeno-sette-arresti-nel-giorno-dei-diritti-umani_59dd699e-1154-4f32-a695-384f38bb7529.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Vigilanza, minacce e restrizioni contro oppositori, giornalisti indipendenti e attivisti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il francese Lisnard va sul sicuro nella sua prima apparizione televisiva importante dopo l’impennata dei sondaggi](https://www.politico.eu/article/frances-lisnard-plays-it-safe-in-first-major-tv-appearance-since-polling-surge/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L'intervista e il comizio elettorale di domenica sono test chiave per il sindaco di Cannes.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [OpenAI assume Georgie Jeffreys, dirigente marketing di lunga data di Uber, come CMO, riferendo al capo degli affari aziendali Jill Hazelbaker, arrivato da Uber all'inizio di dicembre (Mark Stenberg/Adweek)](https://www.techmeme.com/261210/p52#a261210p52)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mark Stenberg / Adweek: OpenAI assume Georgie Jeffreys, dirigente marketing di Uber di lunga data come CMO, riferendo al capo degli affari aziendali Jill Hazelbaker, che è arrivato da Uber all'inizio di dicembre - Jeffreys riferirà a Jill Hazelbaker, un altro dirigente di Uber di lunga data che è entrato in OpenAI come chief corporate Affairs Officer questo autunno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏛️ Filosofia & Idee` [I nostri sistemi vitali](https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Il mondo funziona sugli ecosistemi. Ma la maggior parte delle nazioni non può dire cosa hanno fatto, dove sono o se stanno fallendo - di Nathalie Pettorelli Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-11 00:00 CET`_
