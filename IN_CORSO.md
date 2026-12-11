@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+_Aggiornamento registrato il `2026-12-11 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Media, in Giappone spese difesa verso il 3% del Pil entro il 2031](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/11/media-in-giappone-spese-difesa-verso-il-3-del-pil-entro-il-2031_4984e413-88b6-4b75-84c6-5920ff30624a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Tokyo valuta fino a 80mila miliardi di yen, ma Washington vuole di più
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’anno del caos dell’UE arriva con un mese di anticipo](https://www.politico.eu/article/eu-summit-delay-chaos-year-arrives-early-emmanuel-macron-budget-agreement-broker-hopes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Tutti sapevano che il 2027 sarebbe stato turbolento. Non si aspettavano che i fuochi d'artificio iniziassero così presto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Rowan afferma che sta sospendendo i lavori sul suo data center in Texas, parte di un edificio da 4,2 miliardi di dollari affittato a un'importante azienda tecnologica statunitense, mentre un audit ordinato dallo stato ritarda il collegamento alla rete (Naureen S Malik/Bloomberg)](https://www.techmeme.com/261210/p55#a261210p55)** — *(Techmeme)*
+  - 📌 **Sintesi:** Naureen S Malik / Bloomberg: Rowan afferma che sta sospendendo i lavori sul suo data center in Texas, parte di un edificio da 4,2 miliardi di dollari affittato a un'importante azienda tecnologica statunitense, mentre un audit ordinato dallo stato ritarda il collegamento alla rete - Rowan Digital Infrastructure Pty sta sospendendo i lavori su un data center da 400 megawatt in Texas, aggiungendo preoccupazioni sulla durata dell'intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` [Come individuare una società scientifica fittizia e proteggere la tua reputazione](https://www.nature.com/articles/d41586-026-03758-w)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 10 dicembre 2026; doi:10.1038/d41586-026-03758-w Mentre gli strumenti di intelligenza artificiale facilitano la creazione di accademie fraudolente da un giorno all'altro, gli investigatori dell'integrità della ricerca e i funzionari universitari condividono come gli scienziati possono evitare di essere fuorviati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
 _Aggiornamento registrato il `2026-12-11 03:00 CET`_
