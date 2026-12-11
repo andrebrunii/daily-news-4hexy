@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026
 ### «Von der Leyen, Costa domenica incontrerà il cinese Xi Jinping; 5 punti salienti dall’intervista di von der Leyen a POLITICO 28 · Nel corso di un'udienza, la nominata direttrice informatica di Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--11_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-11 10:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Bosnia-Erzegovina, a 30 anni dalla guerra: oltre 7.500 persone ancora scomparse](https://it.euronews.com/2026/12/11/bosnia-erzegovina-a-30-anni-dalla-guerra-oltre-7500-persone-ancora-scomparse)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** L’istituto bosniaco che si occupa della ricerca delle persone scomparse, con un nuovo progetto, prevede di esaminare 60 siti in Bosnia-Erzegovina dove si presume vi siano resti umani.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `📈 Economia & Mercati` [Sardegna, continuità territoriale aerea: 96 milioni per la tratta Cagliari Roma](https://www.ilsole24ore.com/art/sardegna-continuita-territoriale-aerea-96-milioni-la-tratta-cagliari-roma-AJJkfTiC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Un piano da 96 milioni di euro per garantire i collegamenti aerei in continuità territoriale, ossia a tariffe calmierate e fisse, sulla rotta Cagliari Roma e viceversa. A prevedere lo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Monte Argentario vince per l'italia il Best Tourism Villages 2026](https://www.ansa.it/sito/notizie/economia/2026/12/11/monte-argentario-vince-per-litalia-il-best-tourism-villages-2026_28538be6-0489-4201-bb4a-b93c06e56914.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Soave selezionato per l'Upgrade Programme di Un Tourism, la premiazione a Buenos Aires
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` [Quantimania: come funzionano i computer quantistici e perché potrebbero minacciare la sicurezza digitale](https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Ecco come i computer quantistici potrebbero infrangere parte della crittografia odierna e perché le scoperte dell’intelligenza artificiale stanno spingendo le aziende ad aggiornare le proprie difese digitali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-11 09:00 CET`_
