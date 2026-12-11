@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,24 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
+_Aggiornamento registrato il `2026-12-11 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Zelensky, 'durante la guerra non sono stato un buon padre perché non avevo tempo'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/zelensky-durante-la-guerra-non-sono-stato-un-buon-padre-perche-non_346c3f49-822f-4c65-8218-7ff56f5ec313.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Intervista a Politico: "Ho perso questo tempo e non tornerà più"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Rivelato l'acquirente del "vestito della vendetta" da 5,8 milioni di dollari della principessa Diana](https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-10 04:00 CET).
+  - 📌 **Sintesi:** L'acquirente prevede di esporre l'abito iconico che la principessa Diana indossò nel 1994 come parte di una mostra a Parigi la prossima estate.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Leonardo, ok cda ad aumento quota in Avio al 29,9%, 'positivo interesse Iceya'](https://www.ansa.it/sito/notizie/economia/2026/12/10/leonardo-ok-cda-ad-aumento-quota-in-avio-al-299-positivo-interesse-iceya_d9dd7d2f-2bd2-4f32-89df-aa716b8a3539.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Gruppo esclude Opa, puntiamo a compagine azionaria stabile
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [I futures S&P 500 sono stabili dopo che l’ampia svendita di giovedì ha scosso i principali indici: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-10 19:00 CET).
+  - 📌 **Sintesi:** Il commercio dell'intelligenza artificiale è stato nuovamente messo sotto pressione giovedì, con Nvidia che ha perso oltre il 5%.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
 _Aggiornamento registrato il `2026-12-11 01:00 CET`_
