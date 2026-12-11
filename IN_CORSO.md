@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
+_Aggiornamento registrato il `2026-12-11 08:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Eisenkot al Muro del Pianto, 'un dovere portare unità tra il popolo'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/eisenkot-al-muro-del-pianto-un-dovere-portare-unita-tra-il-popolo_2eee26d3-a46d-462f-98c1-3835b0212025.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Abbracciare tutte le componenti della società israeliana'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [2027: ce que le ricours aux médias translationnels dit des candidatits](https://www.politico.eu/article/2027-ce-que-le-recours-aux-medias-traditionnels-dit-des-candidats/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** POLITICO a compté les apparitions médiatiques de Jean-Luc Mélenchon, Marine Le Pen et Edouard Philippe de fin août à fin novembre et fait appel à deux expert pour analyzer leurs strategie rispettive.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Chiedi a Ethan: perché ti sei unito alla fuga dei cervelli scientifici dagli Stati Uniti?](https://bigthink.com/starts-with-a-bang/why-join-us-brain-drain/)** — *(Big Think)*
+  - 📌 **Sintesi:** Dall’inizio del 2025, gli Stati Uniti hanno perso più scienziati – sia in termini di numeri grezzi che di percentuale della forza lavoro complessiva – di qualsiasi altro momento registrato nella storia. Ciò era chiaro solo pochi mesi dopo l’inizio del 2025 e da allora ha subito un’accelerazione. La sola forza lavoro federale degli scienziati si è ridotta di oltre 10.000 unità nel 2025, con...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `⚡ Futuro & Deep Tech` [Tavole rotonde: cosa funziona, cosa sta cambiando, cosa accadrà nel 2027](https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Ascolta la sessione o guardala qui sotto Mentre il 2026 volge al termine, quali sono state le trame più importanti che si sono sviluppate nell'intelligenza artificiale e nella tecnologia climatica? E cosa accadrà nel 2027? Unisciti al redattore esecutivo del MIT Technology Review Niall Firth in una conversazione con il giornalista senior sul clima Casey Crownhart e la giornalista di intelligenza artificiale Grace Huckins mentre analizzano cosa...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
 _Aggiornamento registrato il `2026-12-11 07:00 CET`_
