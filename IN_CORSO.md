@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
+_Aggiornamento registrato il `2026-12-11 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Argentina respinge alla frontiera segretario Pc spagnolo che lo racconta in un video](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/argentina-respinge-alla-frontiera-segretario-pc-spagnolo-che-lo-racconta-in-un-video_cbc341af-8cfe-41a4-a422-e5d656748128.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Doveva partecipare a un meeting progressista, per le autorità era un 'falso turista'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Un'autobomba uccide tre alti militari ucraini nel centro di Kiev](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-11 14:00 CET).
+  - 📌 **Sintesi:** Fonti hanno riferito alla BBC che il generale di brigata Serhi Sirchenko è stato ucciso e che l'attentato è stato classificato come un "atto terroristico".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Accordo all'Ecofin sulla riforma Ue delle accise sul tabacco](https://www.ansa.it/sito/notizie/economia/2026/12/11/accordo-allecofin-sulla-riforma-ue-delle-accise-sul-tabacco_b7c7d46f-25d3-418e-825e-077757ffdda7.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Più che raddoppiano i minimi Ue sulle sigarette, per l'Italia tempo fino al 2036
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [La FDIC approva una norma finale che implementa il GENIUS Act, creando un percorso per le banche supervisionate da agenzie per emettere stablecoin di pagamento attraverso filiali (Danny Park/The Block)](https://www.techmeme.com/261211/p10#a261211p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Danny Park / The Block: La FDIC approva una norma finale che implementa il GENIUS Act, creando un percorso per le banche supervisionate da agenzie per emettere stablecoin di pagamento attraverso filiali — Giovedì la FDIC ha approvato una norma finale che implementa il GENIUS Act, stabilendo un percorso formale per le banche supervisionate da agenzie...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
 _Aggiornamento registrato il `2026-12-11 14:00 CET`_
