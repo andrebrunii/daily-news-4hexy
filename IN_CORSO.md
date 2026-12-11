@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 12 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-11 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Zelensky, 'sosteniamo il cessate il fuoco. È buona occasione per fermare la guerra'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/zelensky-sosteniamo-il-cessate-il-fuoco.-e-buona-occasione-per-fermare-la-guerra_1542d3be-c41e-4cbd-9ddc-afd6323c8260.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il leader ucraino conferma la telefonata col tycoon, 'discussi nove giorni di tregua'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌐 Scacchiere Globale` [Gli eritrei fuggono sulle montagne mentre la chiamata alle armi si intensifica](https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Le autorità stanno intensificando la chiamata militare, prendendo di mira gli abbandonati scolastici e i settantenni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [OpenAI rilascia GPT-6.3 Astra, che soddisfa la soglia critica per le capacità di sicurezza informatica e la soglia alta per l'auto-miglioramento dell'intelligenza artificiale (OpenAI)](https://www.techmeme.com/261211/p29#a261211p29)** — *(Techmeme)*
+  - 📌 **Sintesi:** OpenAI: OpenAI rilascia GPT-6.3 Astra, che soddisfa la soglia critica per le funzionalità di sicurezza informatica e la soglia alta per l'auto-miglioramento dell'intelligenza artificiale: stiamo introducendo GPT-6.3 Astra, il nostro nuovo modello di punta per il tuo lavoro più duro. È più intelligente, più veloce e un collaboratore migliore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `💻 Tecnologia & Cyber` [La Voyager 1 ha smesso di comunicare, quindi la NASA ha provato a spegnerla e riaccenderla](https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** La Voyager 1 è ora a più di un giorno luce dalla Terra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-11 21:00 CET`_
