@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 11 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--11-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+_Aggiornamento registrato il `2026-12-11 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump a Channel 12 sul passaggio da Bibi a Eisenkot, 'era ora'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/11/trump-a-channel-12-sul-passaggio-da-bibi-a-eisenkot-era-ora_eccd33ba-72ea-4418-a699-0f7d04474372.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo racconta il giornalista Barak Ravid dopo un colloquio col tycoon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `📈 Economia & Mercati` [Sncf, 800 milioni di euro per lo sbarco con 15 Tgv sull’Alta velocità in Italia](https://www.ilsole24ore.com/art/sncf-800-milioni-euro-lo-sbarco-15-tgv-sull-alta-velocita-italia-AJfrAxiC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** La compagnia francese sarà in competizione con Fs e Italo: il debutto dal 2028
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `⚡ Futuro & Deep Tech` [Quattro non proprio rivoluzionarie che daranno forma al 2027](https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Ogni anno, la nostra redazione stila un elenco di 10 tecnologie rivoluzionarie. È uno dei nostri progetti preferiti e a cui abbiamo pensato molto. Ci auguriamo che aiuti il ​​nostro pubblico a sapere quali progressi meritano davvero la tua attenzione. Questa non è quella lista. State tranquilli, l'edizione 2027 di 10 Breakthrough Technologies sarà...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Lo spread tra Btp e Bund lima e si muove sotto i 102 punti base](https://www.ansa.it/sito/notizie/economia/2026/12/11/lo-spread-tra-btp-e-bund-lima-e-si-muove-sotto-i-102-punti-base_d36ba93a-b1e6-4de6-b85f-7b9e96fa8133.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-11 09:00 CET).
+  - 📌 **Sintesi:** Il rendimento del decennale italiano scende al 4,14%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
 _Aggiornamento registrato il `2026-12-11 11:00 CET`_
