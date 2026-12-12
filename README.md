@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 12 Dicembre 2026
 ### «I paesi dell’UE si avvicinano a un accordo per eludere le tariffe; Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale · Trump firma un memorandum che ordina alle agenzie federali»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-12 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Attacco Houthi contro sede guardia costiera ad Aden, almeno 4 morti](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/attacco-houthi-contro-sede-guardia-costiera-ad-aden-almeno-4-morti_b9bbd3bb-1e41-434e-a2bd-9c3a422ea331.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Autorità yemenite, 'anche tre feriti e due dispersi'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Il sopravvissuto all'esplosione in Serbia descrive il risveglio tra le urla mentre le esplosioni scuotevano le case](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Più di 1.600 persone sono rimaste ferite e almeno 11 uccise nelle esplosioni alla fabbrica di esplosivi, dicono i servizi di emergenza.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Sciopero nei supermercati Gs (ex Carrefour) il 23 dicembre, allarme occupazione](https://www.ansa.it/sito/notizie/economia/2026/12/12/sciopero-nei-supermercati-gs-ex-carrefour-il-23-dicembre-allarme-occupazione_34c7bf7f-610c-436c-a40d-ac5ca1607587.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Filcams Cgil, Fisascat Cisl e UiltuCs, 'manca un piano industriale credibile'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` `🔄 AGGIORNAMENTO` [Virgin Atlantic, Ryanair e Jet2 affermano che i dati dei clienti sono stati interessati da una violazione presso il processore di pagamento Apexx; Ryanair afferma che sono stati presi circa 500.000 dettagli sui clienti (Peter Campbell/Financial Times)](https://www.techmeme.com/261212/p14#a261212p14)** — *(Techmeme)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-12 06:00 CET).
+  - 📌 **Sintesi:** Peter Campbell / Financial Times: Virgin Atlantic, Ryanair, Jet2 affermano che i dati dei clienti sono stati interessati da una violazione presso il processore di pagamento Apexx; Ryanair afferma che sono stati presi circa 500.000 dettagli dei clienti - La compagnia aerea afferma che alcuni dei suoi dati sono stati influenzati durante l'attacco al processore di pagamenti aerei Apexx che ha colpito anche Ryanair e Jet2
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-12 16:00 CET`_
