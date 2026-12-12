@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Sabato 12 Dicembre 2026
-### «Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale; Media, Lula annuncerà domani quattro nuovi ministri nel suo prossimo · OpenAI rilascia GPT-6.3 Astra, che soddisfa la soglia critica»
+### «Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale; Media, Lula annuncerà domani quattro nuovi ministri nel suo prossimo · Trump firma un memorandum che ordina alle agenzie federali»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-12 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Brasile, record di incendi nel Pará con 1,19 milioni di ettari bruciati](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/12/brasile-record-di-incendi-nel-para-con-119-milioni-di-ettari-bruciati_8aea2d4a-f351-4ed1-b4a2-f22fdd2107f5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il dato di novembre è il più alto dal 2019
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Una persona uccisa in un "attacco mirato alla comunità musulmana" alla moschea di Milwaukee](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il sospettato di 19 anni, ucciso a colpi di arma da fuoco da un individuo armato, indossava un giubbotto antiproiettile con sopra una svastica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Trump firma un memorandum che ordina alle agenzie federali di utilizzare l’intelligenza artificiale per rafforzare la sicurezza informatica e all’NSC di migliorare l’approccio del governo alla risposta agli incidenti (Eric Geller/Cybersecurity Dive)](https://www.techmeme.com/261211/p39#a261211p39)** — *(Techmeme)*
+  - 📌 **Sintesi:** Eric Geller / Cybersecurity Dive: Trump firma un memorandum che ordina alle agenzie federali di utilizzare l'intelligenza artificiale per rafforzare la sicurezza informatica e l'NSC per migliorare l'approccio del governo alla risposta agli incidenti — Molti sforzi delineati nella direttiva di Trump sono già in corso e rimangono per lo più insoddisfatti. – Il presidente Donald Trump vuole…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `⚡ Futuro & Deep Tech` [Perché le fabbriche di software deboli sono la via da seguire](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Negli anni ‘80 la maggior parte delle automobili non erano costruite così bene come lo sono oggi. Spesso le parti non si incastravano perfettamente e uscivano dalla catena di montaggio ancora bisognose di lavoro. I produttori puntavano al volume, con una mentalità fissa alla fine. Poi, nel 1992, Lexus (il marchio di lusso della Toyota) pubblicò uno spot pubblicitario che mostrava un cuscinetto a sfere che rotolava...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-12 01:00 CET`_
