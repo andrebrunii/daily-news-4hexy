@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 12 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
+_Aggiornamento registrato il `2026-12-12 08:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Contratto bancari, trattativa no stop per il rinnovo a fine gennaio](https://www.ilsole24ore.com/art/contratto-bancari-trattativa-no-stop-il-rinnovo-fine-gennaio-AJcNtRjC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Dopo l’incontro sull’occupazione, il 21 dicembre Abi e i sindacati si rivedranno per parlare di Intelligenza artificiale. Archiviata l’Opas di Intesa su Mps, dal 25 al 29 gennaio si tenterà l’affondo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `🇪🇺 Unione Europea & Policy` [Le Pen doesn’t want to speak English. Avrà una scelta?](https://www.politico.eu/article/former-diplomats-split-over-le-pens-vow-to-shun-english/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il rifiuto del leader di estrema destra di imparare l’inglese si basa su un’antica tradizione francese. I diplomatici sono divisi su quanto costerebbe a Parigi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Contrappunto: HiSilicon di Huawei ha raddoppiato la sua quota globale di chipset per smartphone su base annua portandola al 6% nel terzo trimestre, grazie a modelli di punta come il Mate 90 con Kirin 9050 Pro (Iris Deng/South China Morning Post)](https://www.techmeme.com/261212/p6#a261212p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Iris Deng / South China Morning Post : Contrappunto: HiSilicon di Huawei ha raddoppiato la sua quota globale di chipset per smartphone su base annua portandola al 6% nel terzo trimestre, trainato da modelli di punta come il Mate 90 con Kirin 9050 Pro; il braccio di progettazione dei chip di Huawei Technologies, HiSilicon, ha raddoppiato la sua quota di mercato globale di chipset per smartphone nel terzo trimestre...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Ascolta: ricerche sulla materia oscura con rilevamento diretto](https://bigthink.com/starts-with-a-bang/listen-direct-detection-dark-matter-searches/)** — *(Big Think)*
+  - 📌 **Sintesi:** Dal punto di vista astrofisico, le prove a sostegno dell’esistenza della materia oscura nel nostro Universo sono schiaccianti e provengono da una straordinaria serie di prove indipendenti. Ma per quanto riguarda la natura della materia oscura, abbiamo solo un’intera gamma di teorie, oltre a prove osservative indirette, a guidarci. Il vero sogno, quando si tratta di scoprire la natura...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
 _Aggiornamento registrato il `2026-12-12 07:00 CET`_
