@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 12 Dicembre 2026
 ### «I paesi dell’UE si avvicinano a un accordo per eludere le tariffe; Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale · Trump firma un memorandum che ordina alle agenzie federali»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-12 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Congresso Usa approva i finanziamenti contro lo shutdown del governo](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il via libera del Senato dopo quello della Camera. Il provvedimento va da Trump
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `📈 Economia & Mercati` [Valvitalia si rafforza nel settore nucleare e punta al «cuore» delle centrali](https://www.ilsole24ore.com/art/valvitalia-si-rafforza-settore-nucleare-e-punta-cuore-centrali-AJNxTCiC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Al via un programma per ottenere la certificazione Asma N Stamp, necessaria per fornire le isole nucleari. Investiti 3 milioni per tre anni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[3] `🤖 IA & Frontiera Tech` [Documenti: Iconiq si è assicurata 5,66 miliardi di dollari in nuovi finanziamenti per il suo prossimo fondo di punta; l'importo non è definitivo; Iconiq ha chiuso un fondo da 5,75 miliardi di dollari nel 2024, il più grande di sempre (Natasha Mascarenhas/Bloomberg)](https://www.techmeme.com/261211/p42#a261211p42)** — *(Techmeme)*
+  - 📌 **Sintesi:** Natasha Mascarenhas / Bloomberg: Documenti: Iconiq si è assicurata 5,66 miliardi di dollari in nuovi finanziamenti per il suo prossimo fondo di punta; l'importo non è definitivo; Iconiq ha chiuso un fondo da 5,75 miliardi di dollari nel 2024, il più grande di sempre: Iconiq, una società di investimento con oltre 100 miliardi di dollari di asset in gestione, ha raccolto 5,66 miliardi di dollari in nuovi finanziamenti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💻 Tecnologia & Cyber` [Discord sta abbandonando Electron per un nuovo client basato su Rust](https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Discord Phoenix promette tempi di caricamento più rapidi e un ingombro di memoria inferiore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-12 03:00 CET`_

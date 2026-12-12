@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 12 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+_Aggiornamento registrato il `2026-12-12 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Congresso Usa approva i finanziamenti contro lo shutdown del governo](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il via libera del Senato dopo quello della Camera. Il provvedimento va da Trump
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `📈 Economia & Mercati` [Valvitalia si rafforza nel settore nucleare e punta al «cuore» delle centrali](https://www.ilsole24ore.com/art/valvitalia-si-rafforza-settore-nucleare-e-punta-cuore-centrali-AJNxTCiC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Al via un programma per ottenere la certificazione Asma N Stamp, necessaria per fornire le isole nucleari. Investiti 3 milioni per tre anni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[3] `🤖 IA & Frontiera Tech` [Documenti: Iconiq si è assicurata 5,66 miliardi di dollari in nuovi finanziamenti per il suo prossimo fondo di punta; l'importo non è definitivo; Iconiq ha chiuso un fondo da 5,75 miliardi di dollari nel 2024, il più grande di sempre (Natasha Mascarenhas/Bloomberg)](https://www.techmeme.com/261211/p42#a261211p42)** — *(Techmeme)*
+  - 📌 **Sintesi:** Natasha Mascarenhas / Bloomberg: Documenti: Iconiq si è assicurata 5,66 miliardi di dollari in nuovi finanziamenti per il suo prossimo fondo di punta; l'importo non è definitivo; Iconiq ha chiuso un fondo da 5,75 miliardi di dollari nel 2024, il più grande di sempre: Iconiq, una società di investimento con oltre 100 miliardi di dollari di asset in gestione, ha raccolto 5,66 miliardi di dollari in nuovi finanziamenti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💻 Tecnologia & Cyber` [Discord sta abbandonando Electron per un nuovo client basato su Rust](https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Discord Phoenix promette tempi di caricamento più rapidi e un ingombro di memoria inferiore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
 _Aggiornamento registrato il `2026-12-12 03:00 CET`_
