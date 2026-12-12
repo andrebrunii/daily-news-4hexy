@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 12 Dicembre 2026
 ### «I paesi dell’UE si avvicinano a un accordo per eludere le tariffe; Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale · Trump firma un memorandum che ordina alle agenzie federali»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-12 19:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Lula costretto a smentire nuova ondata di fake news, 'non sono un clone di me stesso'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/12/lula-costretto-a-smentire-nuova-ondata-di-fake-news-non-sono-un-clone_3be153f6-8ea8-4631-a6b8-b0e7b508660c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Uno solo dà già fastidio a molte persone; immaginate di averne due, tre o quattro'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’esplosione mortale di una fabbrica di armi serba colpisce un paese senza governo](https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L’esplosione ha ucciso almeno 11 persone e ne ha ferite 1.700, colpendo mentre la Serbia attraversa una delicata transizione politica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Zoomlogi, che sviluppa agenti IA per la gestione della logistica biofarmaceutica, ha raccolto una serie A da 23 milioni di dollari guidata da Flare Capital Partners e una seed da 5 milioni di dollari guidata da General Catalyst (Will Maddox/Axios)](https://www.techmeme.com/261212/p16#a261212p16)** — *(Techmeme)*
+  - 📌 **Sintesi:** Will Maddox / Axios: Zoomlogi, che sviluppa agenti IA per la gestione della logistica biofarmaceutica, ha raccolto un fondo di serie A da 23 milioni di dollari guidato da Flare Capital Partners e un seed da 5 milioni di dollari guidato da General Catalyst — Zoomlogi ha raccolto 28 milioni di dollari in finanziamenti seed e di serie A per ampliare la sua piattaforma logistica biofarmaceutica basata sull'intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [Il telescopio romano della NASA cattura 2 milioni di stelle in un’immagine mozzafiato da miliardi di pixel](https://www.sciencedaily.com/releases/2026/12/261212012807.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Il telescopio spaziale romano della NASA ha catturato uno straordinario panorama da miliardi di pixel del complesso della Nebulosa Carina, rivelando più di 2 milioni di stelle con un dettaglio cosmico senza precedenti. Realizzata in sole nove ore, la straordinaria impresa offre uno scorcio di come Roman potrebbe rivoluzionare la nostra comprensione della vita e della morte delle stelle.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-12 18:00 CET`_
