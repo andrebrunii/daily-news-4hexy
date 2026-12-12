@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 12 Dicembre 2026
 ### «I paesi dell’UE si avvicinano a un accordo per eludere le tariffe; Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale · Trump firma un memorandum che ordina alle agenzie federali»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-12 18:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Casa Bianca, 'Trump concluderà il G20 in Florida ospitando a cena Xi'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/casa-bianca-trump-concludera-il-g20-in-florida-ospitando-a-cena-xi_0c0a7eb0-39f1-46d2-8ca1-2308f2690505.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo riferisce un funzionario
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [I sopravvissuti all'esplosione in Serbia descrivono di essersi svegliati con urla ed esplosioni che facevano tremare le case](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-12 17:00 CET).
+  - 📌 **Sintesi:** Almeno 11 persone sono state uccise e più di 1.600 ferite dalle esplosioni in una fabbrica di esplosivi, ha detto un funzionario locale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Per i regali di Natale 200-300 euro, ora si scelgono con l'Ia](https://www.ansa.it/sito/notizie/economia/2026/12/12/per-i-regali-di-natale-200-300-euro-ora-si-scelgono-con-lia_096dbbdd-770f-4710-86ce-2d11856974ad.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Giocattoli e alimentari al top, più regali dalle donne, ma gli uomini spendono di più
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🤖 IA & Frontiera Tech` [L’Autorità britannica per l’energia atomica afferma di essere stata colpita da un incidente informatico mercoledì e di averlo contenuto; i siti operativi "rimangono sicuri e protetti" (Rachel Millard/Financial Times)](https://www.techmeme.com/261212/p13#a261212p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Rachel Millard / Financial Times: L'Autorità britannica per l'energia atomica afferma di essere stata colpita da un incidente informatico mercoledì e di averlo contenuto; i siti operativi “rimangono sicuri e protetti” – L’organizzazione che guida gli sforzi britannici per la fusione nucleare è l’ultima vittima di un sospetto attacco
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-12 17:00 CET`_
