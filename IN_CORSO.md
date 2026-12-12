@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 12 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
+_Aggiornamento registrato il `2026-12-12 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Media, Lula annuncerà domani quattro nuovi ministri nel suo prossimo governo](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/media-lula-annuncera-domani-quattro-nuovi-ministri-nel-suo-prossimo_1d2fe8ac-4b27-4595-bdc8-22d70dbf57a9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Kassab a Città, Domingos Neto all'Agricoltura, Santana a Casa civile e Rui Costa a Energia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[2] `🌐 Scacchiere Globale` [I passaporti di Harry, Meghan e degli ex Primo Ministro sembrano essere stati esposti in violazione](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il ricercatore di sicurezza al centro della violazione afferma di aver messo in luce le falle nei sistemi di immigrazione di sei paesi che gli consentono di accedere a milioni di passaporti e visti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🏦 Mercati Globali` [Il ruolo di Trump nel ritorno di Huang è oggetto di maggiore attenzione man mano che la crisi di Nvidia si aggrava](https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La presentazione trimestrale ritardata di Nvidia ha rinnovato l'esame accurato del ruolo del presidente Donald Trump nel ritorno di Jensen Huang come CEO.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🤖 IA & Frontiera Tech` [Dati finanziari trapelati: OpenAI è rimasta indietro rispetto agli obiettivi di fatturato del quarto trimestre in quasi tutti i segmenti a novembre ed era indietro del 42% rispetto all'obiettivo di fatturato del quarto trimestre per il suo prodotto aziendale (Wall Street Journal)](https://www.techmeme.com/261211/p38#a261211p38)** — *(Techmeme)*
+  - 📌 **Sintesi:** Wall Street Journal: Dati finanziari trapelati: OpenAI è rimasta indietro del 42% rispetto agli obiettivi di fatturato del quarto trimestre in quasi tutti i segmenti per il suo prodotto aziendale. I dirigenti riconoscono una scarsa accoglienza per GPT-6.2 Astra e sperano che la crescita delle vendite acceleri nuovamente con il lancio di un nuovo modello
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
 _Aggiornamento registrato il `2026-12-12 00:00 CET`_
