@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Sabato 12 Dicembre 2026
-### «Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale; Media, Lula annuncerà domani quattro nuovi ministri nel suo prossimo · Trump firma un memorandum che ordina alle agenzie federali»
+### «I paesi dell’UE si avvicinano a un accordo per eludere le tariffe; Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale · Trump firma un memorandum che ordina alle agenzie federali»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-12 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Overtourism, il Giappone sperimenta le tariffe a due velocità](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/12/overtourism-il-giappone-sperimenta-le-tariffe-a-due-velocita_86eaa616-2135-48f1-b00d-e6025530d106.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo Kyoto anche Hakodate valuta prezzi distinti tra residenti e turisti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [I paesi dell’UE si avvicinano a un accordo per eludere le tariffe sui veicoli elettrici legati alla Brexit](https://www.politico.eu/article/eu-countries-close-in-on-deal-to-dodge-brexit-ev-tariffs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Secondo i piani più recenti, i dazi del 10% verrebbero posticipati di due anni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: alti funzionari del Dipartimento del Commercio affermano che l'influenza di Jensen Huang con Trump ha portato l'agenzia a rallentare le indagini sul controllo delle esportazioni che coinvolgono la Cina (Josh Boswell/CBS News)](https://www.techmeme.com/261211/p41#a261211p41)** — *(Techmeme)*
+  - 📌 **Sintesi:** Josh Boswell / CBS News : Fonti: alti funzionari del Dipartimento del Commercio affermano che l'influenza di Jensen Huang con Trump ha portato l'agenzia a rallentare le indagini sul controllo delle esportazioni che coinvolgono la Cina — Gli alti funzionari del Dipartimento del Commercio hanno affermato che l'influenza del CEO di Nvidia Jensen Huang con il presidente Trump ha portato l'agenzia a muoversi lentamente e con cautela...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🧬 Scienza & Scoperte` `🔄 AGGIORNAMENTO` [Correzione dell'autore: grafene epitassiale semiconduttore ad altissima mobilità su carburo di silicio](https://www.nature.com/articles/s41586-026-11528-x)** — *(Nature Research)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-05 03:00 CET).
+  - 📌 **Sintesi:** Natura, Pubblicato online: 11 dicembre 2026; doi:10.1038/s41586-026-11528-x Correzione dell'autore: Grafene epitassiale semiconduttore ad altissima mobilità su carburo di silicio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-12 02:00 CET`_
