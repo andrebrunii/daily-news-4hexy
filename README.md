@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 12 Dicembre 2026
 ### «I paesi dell’UE si avvicinano a un accordo per eludere le tariffe; Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale · Trump firma un memorandum che ordina alle agenzie federali»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-12 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Wsj, gli esplosivi della fabbrica servono a munizioni esportate in Ucraina](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/wsj-gli-esplosivi-della-fabbrica-servono-a-munizioni-esportate-in-ucraina_08ccfb8e-152a-471a-bcee-07a94b00934e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Nel 2026 una dozzina di incendi a aziende armi in Europa, 4 attribuiti ai servizi russi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` `🔄 AGGIORNAMENTO` [Il primo ministro belga De Wever si dimette perché lo stallo di bilancio frattura la coalizione](https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-12 14:00 CET).
+  - 📌 **Sintesi:** Il re Filippo chiese a Bart de Wever di continuare come custode.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[3] `🤖 IA & Frontiera Tech` [Kaon, la startup di mappatura del cervello, che mira a sviluppare modelli di intelligenza artificiale in grado di decodificare l'attività del cervello umano, ha raccolto 265 milioni di dollari sotto la guida di Andreessen Horowitz e UC Investments (Will Maddox/Axios)](https://www.techmeme.com/261212/p12#a261212p12)** — *(Techmeme)*
+  - 📌 **Sintesi:** Will Maddox / Axios: Kaon, la startup di mappatura del cervello, che mira a sviluppare modelli di intelligenza artificiale in grado di decodificare l'attività del cervello umano, ha raccolto 265 milioni di dollari guidati da Andreessen Horowitz e UC Investments - La startup di tecnologia cerebrale Kaon è stata lanciata mercoledì con 265 milioni di dollari per sviluppare modelli di intelligenza artificiale in grado di decodificare l'attività del cervello umano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🔭 Ricerca & Spazio` [Il telescopio spaziale romano della NASA rivela le straordinarie conseguenze di una collisione galattica](https://www.sciencedaily.com/releases/2026/12/261212012815.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Il telescopio spaziale romano della NASA ha svelato lo spettacolare relitto di una fusione galattica in corso, rivelando flussi di stelle spostate, una galassia nana distrutta e un buco nero supermassiccio attivo. Catturata in sole nove ore, l’immagine senza precedenti consente agli astronomi di ricostruire miliardi di anni di storia cosmica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-12 15:00 CET`_
