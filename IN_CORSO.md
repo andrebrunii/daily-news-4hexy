@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 12 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
+_Aggiornamento registrato il `2026-12-12 06:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Media, gli Usa valutano blitz militare contro Cuba 'possibile entro fine anno'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/12/media-gli-usa-valutano-blitz-militare-contro-cuba-possibile-entro_6d82a436-8ea2-45ea-a7a2-3fd437359b05.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Prima del nuovo Congresso a guida dem. 'I piani in attesa dell'ok di Rubio e Trump'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Il Senato approva il disegno di legge sui finanziamenti per evitare lo shutdown del governo americano](https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-12 04:00 CET).
+  - 📌 **Sintesi:** Il Senato ha votato a favore della legislazione di spesa già approvata dalla Camera, inviando il disegno di legge al presidente Trump.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `💶 Macro & Finanza UE` [Violazione dei dati per Ryanair, interessati 500.000 passeggeri](https://www.ansa.it/sito/notizie/economia/2026/12/11/violazione-dei-dati-per-ryanair-interessati-500.000-passeggeri_44ed9eec-edbe-4617-9e73-23b2256dbe79.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Problemi con la piattaforma di pagamenti Apexx. Nessun problema per i sistemi informatici
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `⚡ Futuro & Deep Tech` [Il download: la scommessa sulla fecondazione in vitro di AI e il piano anti-contrabbando di Nvidia](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. L’intelligenza artificiale si sta infiltrando nella fecondazione in vitro. Non sappiamo se sia effettivamente d’aiuto. L’intelligenza artificiale si sta rapidamente infiltrando nella medicina e potrebbe persino essere in grado di aiutare le persone ad avere figli. Questa è la speranza di…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
 _Aggiornamento registrato il `2026-12-12 05:00 CET`_
