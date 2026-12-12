@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 12 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
+_Aggiornamento registrato il `2026-12-12 14:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Esplosione in Serbia, 7 morti e 1300 feriti in nuovo bilancio provvisorio](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/esplosione-in-serbia-7-morti-e-1300-feriti-in-nuovo-bilancio-provvisorio_1a9d858f-8a1c-44af-be62-1aa46af44b44.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dati forniti dalla polizia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il primo ministro belga De Wever rassegna le dimissioni del suo governo](https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I colloqui sul bilancio si sono conclusi senza un accordo nelle prime ore di sabato.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `💶 Macro & Finanza UE` [Fondo Italiano d'Investimento acquista Edil San Felice e lancia opa per il delisting](https://www.ansa.it/sito/notizie/economia/2026/12/12/fondo-italiano-dinvestimento-acquista-edil-san-felice-e-lancia-opa-per_1e7819b3-2dd0-491d-aacd-53f5cbd140df.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Di Palma resta socio e a.d della società attiva nelle manutenzioni stradali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Domande e risposte con lo scienziato capo di Anthropic Jared Kaplan sull'attenzione dell'azienda alla ricerca biomedica, sulla scelta di quali problemi scientifici su cui lavorare e altro ancora (Natura)](https://www.techmeme.com/261212/p11#a261212p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Nature: domande e risposte con Jared Kaplan, capo scienziato di Anthropic, sull'attenzione dell'azienda alla ricerca biomedica, sulla scelta di quali problemi scientifici su cui lavorare e altro ancora — - Nisha Gaind — Cerca autore su: — PubMed Google Scholar — Davide Castelvecchi — Cerca autore su: — PubMed Google Scholar
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
 _Aggiornamento registrato il `2026-12-12 13:00 CET`_
