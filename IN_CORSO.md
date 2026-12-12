@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 12 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+_Aggiornamento registrato il `2026-12-12 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Serbia, 'non escludiamo possibilità sabotaggio in esplosioni fabbrica'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/serbia-non-escludiamo-possibilita-sabotaggio-in-esplosioni-fabbrica_249540bf-fbc9-4094-9bec-d46ecc54a478.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo ha detto il ministro della Difesa serbo Bratislav Gasic
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🇪🇺 Unione Europea & Policy` [Centinaia di feriti nell'esplosione in una fabbrica di esplosivi in ​​Serbia](https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** "Non c'è quasi una casa che non sia stata danneggiata" nella città di Bariç, vicino a Belgrado, ha detto un funzionario serbo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Chainalysis acquisisce Gen Labs, con sede in Israele e sostenuta da a16z, una startup di infrastrutture blockchain focalizzata sui pagamenti degli agenti di intelligenza artificiale, dicono fonti per circa 100 milioni di dollari in azioni (Meir Orbach/CTech)](https://www.techmeme.com/261212/p8#a261212p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Meir Orbach / CTech: Chainalysis acquisisce Gen Labs con sede in Israele, sostenuta da a16z, una startup di infrastrutture blockchain focalizzata sui pagamenti degli agenti di intelligenza artificiale, dicono fonti per ~ $ 100 milioni in azioni - Gen Labs aveva raccolto $ 34 milioni dagli investitori, inclusa la criptovaluta a16z, prima di essere acquisita. I suoi tre fondatori si uniranno a Chainalysis...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🧬 Scienza & Scoperte` [Come le megattere combattono il caldo nelle acque tropicali](https://www.nature.com/articles/d41586-026-03995-z)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 11 dicembre 2026; doi:10.1038/d41586-026-03995-z Grandi pinne e code aiutano gli animali carichi di grasso a mantenere la calma.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
 _Aggiornamento registrato il `2026-12-12 11:00 CET`_
