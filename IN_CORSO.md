@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 13 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-13 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump firma la legge contro lo shutdowm governativo](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/trump-firma-la-legge-contro-lo-shutdowm-governativo_1c4e31dc-8270-463d-b1be-3838b65fc125.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Risorse assicurate sul breve periodo, fino al 19 marzo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇪🇺 Cronaca Europea` [Proteste contro caro vita e affitti in Italia e Portogallo: scontri a Roma, migliaia in piazza](https://it.euronews.com/2026/12/12/proteste-contro-caro-vita-e-affitti-in-italia-e-portogallo-scontri-a-roma-migliaia-in-piaz)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Migliaia di persone in piazza contro caro vita, affitti elevati e riarmo in Italia e Portogallo. A Roma tensioni tra manifestanti e polizia, con feriti e decine di fermi. Cortei anche in 18 città portoghesi, dove i movimenti per la casa contestano le politiche abitative del governo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Sondaggio: il tempo trascorso su Instagram, TikTok, Facebook, il gioco d'azzardo è la cosa più rimpianta; Il 36% dei giovani tra i 18 e i 29 anni vorrebbe aver trascorso molto o tutto il proprio tempo libero in modo diverso (Derek Thompson)](https://www.techmeme.com/261212/p20#a261212p20)** — *(Techmeme)*
+  - 📌 **Sintesi:** Derek Thompson: Sondaggio: il tempo trascorso su Instagram, TikTok, Facebook, il gioco d'azzardo è la cosa più dispiaciuta; Il 36% dei giovani tra i 18 e i 29 anni vorrebbe aver trascorso molto o tutto il proprio tempo libero in modo diverso — Diversi mesi fa, un dirigente di Spotify mi ha detto qualcosa che non riuscivo a togliermi dalla testa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` `🔄 AGGIORNAMENTO` [Briefing Chat: in diretta dalla più grande conferenza sull'intelligenza artificiale del mondo](https://www.nature.com/articles/d41586-026-04071-2)** — *(Nature Research)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-06 03:00 CET).
+  - 📌 **Sintesi:** Natura, Pubblicato online: 11 dicembre 2026; doi:10.1038/d41586-026-04071-2 Ascoltiamo gli argomenti discussi a NeurIPS 2026 e le speranze e i timori dei delegati per il futuro della ricerca sull'intelligenza artificiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-12 23:00 CET`_
