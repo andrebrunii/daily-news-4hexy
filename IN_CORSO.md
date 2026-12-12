@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 12 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+_Aggiornamento registrato il `2026-12-12 07:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Nicaragua: media, Daniel Ortega ricoverato in gravi condizioni a Managua](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/12/nicaragua-media-daniel-ortega-ricoverato-in-gravi-condizioni-a-managua_0ba0e6de-fe67-4a43-8f8f-3a4b407bdaf5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Giornalisti locali riferiscono di un peggioramento della salute del presidente
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [Jp Droni, round d’investimento da 1,5 milioni per trovare partner industriale](https://www.ilsole24ore.com/art/jp-droni-round-d-investimento-15-milioni-trovare-partner-industriale-AJc9Z4gC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Un round d’investimento da 1,5 milioni di euro per trovare un partner industriale che consenta un salto di qualità tale da salire, dagli attuali 2 milioni di fatturato, con ebitda...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [Uno sguardo a SkyVault, che secondo le fonti SoftBank ha venduto per preoccupazioni su possibili legami con Megaspeed; Jensen Huang aveva parlato dell'avvio del data center a SoftBank (Wall Street Journal)](https://www.techmeme.com/261212/p2#a261212p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Wall Street Journal: Uno sguardo a SkyVault, che secondo fonti SoftBank ha venduto a causa delle preoccupazioni su possibili legami con Megaspeed; Jensen Huang aveva parlato dell'avvio del data center a SoftBank - Il CEO di Nvidia Jensen Huang aveva parlato dell'azienda, SkyVault, a Masayoshi Son di SoftBank - SoftBank ha acquistato e poi venduto rapidamente...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💶 Macro & Finanza UE` [Emendamento relatori per Imu precompilata, ma ipotesi parere contrario Mef](https://www.ansa.it/sito/notizie/economia/2026/12/11/emendamento-relatori-per-imu-precompilata-ma-ipotesi-parere-contrario-mef_79151a8d-9a97-4b54-9bb0-e2fb53a5c8ce.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** L'inizitiva non sarebbe in linea con la piattaforma presentata al ministero
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
 _Aggiornamento registrato il `2026-12-12 06:00 CET`_
