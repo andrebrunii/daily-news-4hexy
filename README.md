@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 12 Dicembre 2026
 ### «I paesi dell’UE si avvicinano a un accordo per eludere le tariffe; Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale · Trump firma un memorandum che ordina alle agenzie federali»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-12 10:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Terminal container, ricavi in salita ma operatori indipendenti in calo](https://www.ilsole24ore.com/art/terminal-container-ricavi-salita-ma-operatori-indipendenti-calo-AJdWariC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Cresce il fatturato dei terminal container in Italia. È quanto emerge da un’analisi economico finanziaria sul settore, messa a punto dal centro studi di Fedespedi. Ma, proprio basandosi sui numeri...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Tunisi rilancia la revisione dell'accordo con l'Unione europea del 1995](https://www.ansa.it/sito/notizie/mondo/africa/2026/12/12/tunisi-rilancia-la-revisione-dellaccordo-con-lunione-europea-del-1995_fb0f0a30-84ce-4af5-91eb-fcf1d118efd7.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** E chiede aiuto per rispettare tempi di ELMED,visti più agevoli per studenti e imprenditori
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Cgia Mestre, 'per le famiglie 10 miliardi in più a fine anno per le bollette'](https://www.ansa.it/sito/notizie/economia/2026/12/12/cgia-mestre-per-le-famiglie-10-miliardi-in-piu-a-fine-anno-per-le-bollette_c5bfd735-6440-49ec-8710-a7dd4d0b264c.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-05 11:00 CET).
+  - 📌 **Sintesi:** 'Il rincaro medio annuo per nucleo è di 367 euro'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[4] `🤖 IA & Frontiera Tech` [Zeta Global conclude l'acquisizione da 525 milioni di dollari della piattaforma dati per clienti aziendali Tealium, con circa 200 milioni di dollari in più legati alla performance finanziaria di Tealium nel 2027-2029 (Ali Azhar/HPCwire)](https://www.techmeme.com/261212/p9#a261212p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ali Azhar / HPCwire: Zeta Global chiude l'acquisizione da 525 milioni di dollari della piattaforma dati dei clienti aziendali Tealium, con circa 200 milioni di dollari in più legati alla performance finanziaria di Tealium nel 2027-2029 — Zeta Global ha chiuso l'acquisizione di Tealium. L'accordo da 525 milioni di dollari è l'ultimo di una serie di acquisizioni nella piattaforma dati dei clienti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-12 09:00 CET`_
