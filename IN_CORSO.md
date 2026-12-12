@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 13 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-12 23:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [L'esplosione in una fabbrica di esplosivi in ​​Serbia uccide 11 persone e ferisce più di 1.700](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-12 21:00 CET).
+  - 📌 **Sintesi:** L'indagine sismologica del paese afferma di aver registrato più di 10 detonazioni in un arco di tempo di 15 minuti nell'area.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Cronaca Europea` [Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni della destra in Italia e in Europa](https://it.euronews.com/2026/12/12/forza-italia-rilancia-il-ppe-e-prende-le-distanze-da-le-pen-le-divisioni-della-destra-in-i)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** A Roma emergono le diverse strategie europee della maggioranza Meloni. Al congresso di Forza Italia, Tajani presenta il nuovo simbolo con dentro il Ppe e prende le distanze da Le Pen. Ad Atreju interviene Abascal, mentre dalla Spagna Feijóo rilancia la collaborazione con i popolari italiani
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Approfondimento sugli effetti del boom del gioco d'azzardo online sul New Jersey, uno stato che ha spinto molto per la legalizzazione; nell'ottobre l'AG del NJ ha svelato le regole per segnalare gli scommettitori a rischio (NBC News)](https://www.techmeme.com/261212/p19#a261212p19)** — *(Techmeme)*
+  - 📌 **Sintesi:** NBC News: Approfondimento sugli effetti del boom del gioco d'azzardo online sul New Jersey, uno stato che ha spinto molto per la legalizzazione; in ottobre l'AG del NJ ha svelato le regole per segnalare gli scommettitori a rischio - Un'indagine di NBC News basata su dati ottenuti esclusivamente ha rivelato un'ondata di debito e disperazione nel New Jersey da quando le scommesse online sono decollate.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🔭 Ricerca & Spazio` [Le telecamere montate sugli squali rivelano la vita segreta dei pesci più grandi del mondo](https://www.sciencedaily.com/releases/2026/12/261210215202.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Le telecamere montate sugli squali hanno rivelato che gli squali balena sono mangiatori sorprendentemente versatili, che fanno spuntini casuali a profondità precedentemente trascurate dai ricercatori. Le loro diverse strategie di alimentazione potrebbero spiegare come i pesci più grandi del mondo prosperano negli oceani dove il cibo è spesso scarso.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-12 22:00 CET`_
