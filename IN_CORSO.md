@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 12 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
+_Aggiornamento registrato il `2026-12-12 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Von der Leyen, 'solidali con la Serbia, pronti a fornire assistenza'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/von-der-leyen-solidali-con-la-serbia-pronti-a-fornire-assistenza_b442675e-b777-43bd-9bb1-40b5acf50924.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Sconvolta dalla devastante esplosione avvenuta questa mattina a Barič'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [Cambiare per resistere, la subfornitura meccanica trova nuove opportunità](https://www.ilsole24ore.com/art/cambiare-resistere-subfornitura-meccanica-trova-nuove-opportunita-AJXxaDjC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Una trasformazione profonda, e per certi versi inevitabile, sta cambiando il volto della subfornitura meccanica italiana, che in Veneto trova una delle sue punte di diamante. La crisi di comparti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Pichetto: 'L'Italia ferma il dossier Ets guidando la minoranza di blocco'](https://www.ansa.it/sito/notizie/economia/2026/12/12/pichetto-litalia-ferma-il-dossier-ets-guidando-le-minoranze-di-blocco_b5c648b1-c193-469b-b031-ed397ac0a8a1.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Dossier non ancora maturo per essere accettabile per il nostro Paese'. Soddisfazione di Palazzo Chigi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Il Senato approva il disegno di legge sui finanziamenti, evitando la chiusura del governo con ore di anticipo](https://www.cnbc.com/2026/12/11/government-shutdown-senate.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-12 06:00 CET).
+  - 📌 **Sintesi:** Il disegno di legge sui finanziamenti del governo estenderà i finanziamenti ai livelli attuali fino a marzo 2027.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
 _Aggiornamento registrato il `2026-12-12 10:00 CET`_
