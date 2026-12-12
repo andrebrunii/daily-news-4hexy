@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 12 Dicembre 2026
 ### «I paesi dell’UE si avvicinano a un accordo per eludere le tariffe; Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale · Trump firma un memorandum che ordina alle agenzie federali»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-12 09:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Esplosioni in fabbrica Belgrado, 'almeno 300 feriti'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/esplosioni-in-fabbrica-belgrado-almeno-300-feriti_7a00d754-2c30-446a-9dfc-e6b4b01c6fcf.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Autorità hanno ordinato evacuazione centro abitato
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [«Così è nato il primo Villaggio di Natale italiano»](https://www.ilsole24ore.com/art/cosi-e-nato-primo-villaggio-natale-italiano-AJbNWyiC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** All’inizio era stata solo un’intuizione, dopo un viaggio a Rothenburg ob der Tauber, cittadina fortificata nel Land della Baviera, in Germania, sul colle che domina il fiume Tauber, lungo la...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [Operatore di rete del Texas: 286 dei 429 progetti di data center che cercano connessioni alla rete non hanno ancora un cliente; sta ritardando 18 progetti per un totale di 11 GW di domanda (Naureen S Malik/Bloomberg)](https://www.techmeme.com/261212/p10#a261212p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Naureen S Malik / Bloomberg: Operatore di rete del Texas: 286 dei 429 progetti di data center che cercano connessioni alla rete non hanno ancora un cliente; sta ritardando 18 progetti per un totale di 11 GW di domanda: due terzi dei progetti di data center che cercano di collegarsi agli alimentatori del Texas non hanno ancora un cliente...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [Un sindaco favorevole alle imprese sta scuotendo la corsa presidenziale francese](https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** David Lisnard vuole portare "un'ascia alla Elon Musk allo Stato francese".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-12 08:00 CET`_
