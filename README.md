@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 12 Dicembre 2026
 ### «I paesi dell’UE si avvicinano a un accordo per eludere le tariffe; Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale · Trump firma un memorandum che ordina alle agenzie federali»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-12 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Tajani, pronti a dare ogni possibile forma di assistenza e supporto alla Serbia](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/tajani-pronti-a-dare-ogni-possibile-forma-di-assistenza-e-supporto-alla-serbia_08d427ee-2718-44e5-9e15-293b37c75838.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Vicini al popolo serbo in questo momento di dolore'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il regime dell'AfD e l'inizio dell'anno svizzero. Mit Rasmus Buchsteiner](https://www.politico.eu/podcast/berlin-playbook-podcast/die-afd-regiert-und-die-ara-schwesig-beginnt-mit-rasmus-buchsteiner/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Ein roter Machtkampf auf offener Bühne: Manuela Schwesig greift nach dem SPD-Vorsitz, doch der Platz an ihrer Seite wird zum Ränkespiel. Während Lars Klingbeil parteiintern bereits abgeschrieben scheint, Bringt sich Hubertus Heil als Favorit in Stellung. Wer überlebt das niedersächsische Duell um die Parteispitze? Das Ringen um den Posten bedroht...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Orsini, sugli Ets bene l'Italia, il meccanismo va rivisto in profondità](https://www.ansa.it/sito/notizie/economia/2026/12/12/orsini-sugli-ets-bene-litalia-il-meccanismo-va-rivisto-in-profondita_60065567-ac43-464d-9f58-a37cfeb3e8db.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il presidente di Confindustria, serve una riforma che tuteli l'industria
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💻 Tecnologia & Cyber` [In vendita: programma spaziale personalizzato, pronto per il lancio](https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** I paesi non hanno più bisogno di un programma spaziale nazionale. Cosa significa questo per la geopolitica?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-12 14:00 CET`_
