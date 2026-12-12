@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 12 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
+_Aggiornamento registrato il `2026-12-12 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Sánchez consegna a Feijóo il calice avvelenato del bilancio dell’UE](https://www.politico.eu/article/sanchez-passes-poisoned-eu-budget-chalice-to-feijoo/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L'amministrazione spagnola entrante di destra è furiosa per il modo in cui i socialisti uscenti di Pedro Sánchez hanno ignorato una decisione impopolare sul bilancio dell'UE.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[2] `🌍 Geopolitica & Mondo` [Ucraina lancia attacco in Russia su impianti chimici, elettrici e di semiconduttori](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori_5d94d925-9718-4dff-a445-895b9d2c6090.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Colpityi stabilimenti in varie regioni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🧬 Scienza & Scoperte` [I legislatori statunitensi bloccano la controversa revisione scientifica della Casa Bianca](https://www.nature.com/articles/d41586-026-04068-x)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 12 dicembre 2026; doi:10.1038/d41586-026-04068-x Il disegno di legge di spesa evita una chiusura del governo e, con sollievo dei ricercatori, estende una pausa sul vasto piano della Casa Bianca fino a marzo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🔭 Ricerca & Spazio` [Lo sciame meteorico più forte dell’anno raggiunge il suo picco questo fine settimana con un massimo di 50 stelle cadenti all’ora](https://www.sciencedaily.com/releases/2026/12/261210215139.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Lo sciame meteorico delle Geminidi illuminerà il cielo notturno il 13 e 14 dicembre, con un massimo di 50 meteore all’ora e poche interferenze da parte della Luna. A differenza della maggior parte degli sciami meteorici, le Geminidi hanno origine da un misterioso asteroide piuttosto che da una cometa. Gli scienziati sospettano che un'antica catastrofe cosmica possa aver creato i detriti che la Terra incontra ogni...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
 _Aggiornamento registrato il `2026-12-12 04:00 CET`_
