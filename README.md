@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 12 Dicembre 2026
 ### «I paesi dell’UE si avvicinano a un accordo per eludere le tariffe; Ucraina e Russia segnalano il sostegno ai cessate il fuoco di Natale · Trump firma un memorandum che ordina alle agenzie federali»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--12_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-12 13:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Trump vuole la Polonia nel G20. La Russia è di ostacolo.](https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Varsavia corteggia le potenze emergenti scettiche alla ricerca di un posto permanente tra le principali economie mondiali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌍 Geopolitica & Mondo` [Ancora tensioni tra Argentina e Cile per la sovranità su Terra del Fuoco e Falkland](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/12/ancora-tensioni-tra-argentina-e-cile-per-la-sovranita-su-terra-del-fuoco_7ad08664-8481-4964-8fae-e59875b6f872.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Santiago commercerà con le isole reclamate da Buenos Aires, che cambia l'ambasciatore
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [L'Ets, il meccanismo per ridurre il gas serra che pesa sulle industrie](https://www.ansa.it/sito/notizie/economia/2026/12/12/lets-il-meccanismo-per-ridurre-il-gas-serra-che-pesa-sulle-industrie_e9f949cc-7d81-4d31-b3b6-56237acb2b67.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** E' il cuore del green deal, il più grande mercato di CO2 al mondo: 'Chi inquina paga'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[4] `💻 Tecnologia & Cyber` [Astronauta, le lettere di altri ad Arthur C. Clarke hanno bisogno del tuo aiuto per digitalizzare](https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** 95.000 pagine: un'odissea di trascrizione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-12 12:00 CET`_

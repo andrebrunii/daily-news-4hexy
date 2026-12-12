@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 12 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--12-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
+_Aggiornamento registrato il `2026-12-12 13:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Trump vuole la Polonia nel G20. La Russia è di ostacolo.](https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Varsavia corteggia le potenze emergenti scettiche alla ricerca di un posto permanente tra le principali economie mondiali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌍 Geopolitica & Mondo` [Ancora tensioni tra Argentina e Cile per la sovranità su Terra del Fuoco e Falkland](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/12/ancora-tensioni-tra-argentina-e-cile-per-la-sovranita-su-terra-del-fuoco_7ad08664-8481-4964-8fae-e59875b6f872.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Santiago commercerà con le isole reclamate da Buenos Aires, che cambia l'ambasciatore
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [L'Ets, il meccanismo per ridurre il gas serra che pesa sulle industrie](https://www.ansa.it/sito/notizie/economia/2026/12/12/lets-il-meccanismo-per-ridurre-il-gas-serra-che-pesa-sulle-industrie_e9f949cc-7d81-4d31-b3b6-56237acb2b67.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** E' il cuore del green deal, il più grande mercato di CO2 al mondo: 'Chi inquina paga'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[4] `💻 Tecnologia & Cyber` [Astronauta, le lettere di altri ad Arthur C. Clarke hanno bisogno del tuo aiuto per digitalizzare](https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** 95.000 pagine: un'odissea di trascrizione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
 _Aggiornamento registrato il `2026-12-12 12:00 CET`_
