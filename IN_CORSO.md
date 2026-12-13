@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-13 23:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Fonti Ue, 'Costa resterà nella sala per Putin, condannerà la guerra'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/13/fonti-ue-costa-restera-nella-sala-per-putin-condannera-la-guerra_d275effb-e020-4104-9add-e6bc526e355b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A Miami in serata gli E5 si coordineranno a livello di sherpa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` [Von der Leyen: l’Europa “pronta al reset” con il nuovo governo israeliano](https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il presidente della Commissione ha affermato che i piani annunciati dal nuovo governo israeliano "contribuiranno sia alla pace duratura che alla stabilità dell'intera regione".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: Samsung sta valutando un investimento di circa 226 milioni di dollari nella startup sudcoreana di chip AI Rebellions tramite la sua filiale statunitense, che dovrebbe aumentare la sua valutazione a circa 3,8 miliardi di dollari (Kang Yoon-seung/Yonhap News Agency)](https://www.techmeme.com/261213/p19#a261213p19)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kang Yoon-seung / Yonhap News Agency: Fonti: Samsung sta valutando un investimento di circa 226 milioni di dollari nella startup sudcoreana di chip AI Rebellions tramite la sua controllata statunitense, che dovrebbe aumentare la sua valutazione a ~ 3,8 miliardi di dollari — Samsung Electronics Co. sta valutando un investimento azionario di circa 300 miliardi di won (225,9 milioni di dollari) in Rebellions Inc....
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏛️ Filosofia & Idee` [Quando sono scomparso](https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Una crisi convulsiva dissolse il mio senso di sé, ma la consapevolezza rimase. Anni dopo, un filosofo mi aiutò a capire ciò che avevo intravisto: di Webb Wright Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-13 22:00 CET`_
