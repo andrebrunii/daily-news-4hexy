@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-13 22:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Burnham dice che cercherà di affrontare Putin durante una videochiamata al G20](https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il primo ministro britannico ha detto ai giornalisti che se il leader russo dovesse apparire in una videochiamata, non uscirà dalla stanza, nonostante la politica di non impegno del Regno Unito con la Russia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌐 Scacchiere Globale` [Sale a 14 il bilancio delle vittime dell'esplosione in Serbia, mentre migliaia sono ancora gli sfollati](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La causa dell'esplosione a Barič, che ha ferito più di 1.700 persone, non è ancora chiara e le autorità hanno messo in guardia dalle speculazioni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🤖 IA & Frontiera Tech` [C4ADS, un'organizzazione no-profit DC che ha aiutato il reporting Megaspeed del NYT, definisce la storia "la punta dell'iceberg" e segnala gli intermediari di trasbordo di chip collegati a Foxconn (Connie Loizos/TechCrunch)](https://www.techmeme.com/261213/p18#a261213p18)** — *(Techmeme)*
+  - 📌 **Sintesi:** Connie Loizos / TechCrunch: C4ADS, un'organizzazione no-profit DC che ha aiutato il reporting Megaspeed del NYT, definisce la storia "la punta dell'iceberg" e segnala gli intermediari di trasbordo di chip collegati a Foxconn - Quando il CEO di Nvidia Jensen Huang ha risposto alle domande dei legislatori della Camera e del Senato all'inizio di questo mese su Megaspeed...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` `🔄 AGGIORNAMENTO` [“Quasi tutte le scoperte scientifiche importanti riguarderanno l’intelligenza artificiale”: il cofondatore di Anthropic parla di ciò che avverrà](https://www.nature.com/articles/d41586-026-04061-4)** — *(Nature Research)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-12 14:00 CET).
+  - 📌 **Sintesi:** Natura, Pubblicato online: 11 dicembre 2026; doi:10.1038/d41586-026-04061-4 Lo scienziato capo di Anthropic, Jared Kaplan, parla dell'attenzione dell'azienda alla ricerca biomedica e di come l'azienda non abbia mai pianificato di "risolvere" la matematica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-13 21:00 CET`_
