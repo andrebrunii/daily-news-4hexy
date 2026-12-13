@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 13 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
+_Aggiornamento registrato il `2026-12-13 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Egnatia ospitalità italiana, tour in 5 tappe alla ricerca di 100 talenti](https://www.ilsole24ore.com/art/egnatia-ospitalita-italiana-tour-5-tappe-ricerca-100-talenti-AJV0QHjC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** La società alberghiera di Aldo Melpignano selezionerà sia professionisti che giovani che crescerà attraverso un percorso di formazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[2] `🌐 Scacchiere Globale` ["Il mio mondo è andato in pezzi" - Migrante cubano deportato dagli Stati Uniti nella Repubblica Centrafricana](https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Tom Bateman della BBC esamina l'impatto del cosiddetto programma di deportazioni nei paesi terzi dell'amministrazione Trump, che deporta i migranti verso paesi con cui non hanno legami.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Uno sguardo alle aziende e alle strutture accademiche sempre più diffuse che combinano robotica e intelligenza artificiale per mantenere attivo un ciclo costante di esperimenti (Rachel Brazil/Knowable Magazine)](https://www.techmeme.com/261213/p10#a261213p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Rachel Brazil / Knowable Magazine: Uno sguardo alle aziende e alle strutture accademiche sempre più diffuse che combinano robotica e intelligenza artificiale per mantenere un ciclo costante di esperimenti in esecuzione: configurazioni completamente automatizzate condurrebbero esperimenti dalla A alla Z: progettando, eseguendo, analizzando e quindi pianificando il ciclo successivo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [La crisi dell’industria automobilistica dà al settore della difesa, in forte espansione, una spinta alle assunzioni](https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La crisi automobilistica tedesca sta aiutando le aziende della difesa a trovare lavoratori qualificati mentre corrono per espandere la produzione, ha detto alla CNBC il CEO del produttore di trasmissioni per carri armati RENK.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
 _Aggiornamento registrato il `2026-12-13 08:00 CET`_
