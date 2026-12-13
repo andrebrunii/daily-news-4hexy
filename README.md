@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 13 Dicembre 2026
 ### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Proteste contro caro vita e affitti in Italia e Portogallo: scontri · Approfondimento sugli effetti del boom del gioco d'azzardo online»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-13 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Media, 'Putin assente al G20 di Miami per i timori di un incontro con Zelensky'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/media-putin-assente-al-g20-di-miami-per-i-timori-di-un-incontro-con-zelensky_4ac2c7ce-3ec2-4e4a-916f-a5c407856adf.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Trump non ha comunque invitato il leader ucraino
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [I sopravvissuti all'esplosione in Serbia descrivono di essersi svegliati con urla ed esplosioni che facevano tremare le case](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-12 20:00 CET).
+  - 📌 **Sintesi:** Tre giorni di lutto nazionale sono stati dichiarati dopo l'esplosione avvenuta nella notte a Barič vicino a Belgrado.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🔭 Ricerca & Spazio` [Il popolare farmaco dimagrante Mounjaro ha permesso di ridurre del 60% il rischio di morte per infezioni](https://www.sciencedaily.com/releases/2026/12/261210215149.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Tirzepatide (Mounjaro) può offrire notevoli benefici per la salute oltre la perdita di peso, con un ampio studio che collega il farmaco a rischi sostanzialmente inferiori di complicanze cardiovascolari e infezioni gravi. I pazienti che assumevano il farmaco avevano un rischio inferiore del 36% di ricovero correlato a infezioni e un rischio inferiore del 60% di morire per infezioni rispetto a...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `🏛️ Filosofia & Idee` [Il mistero dell’“Arabia Verde”](https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Questo "quarto vuoto" del mondo ci sta insegnando che gli antichi esseri umani cercavano qualcosa di più del semplice clima giusto - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-13 00:00 CET`_
