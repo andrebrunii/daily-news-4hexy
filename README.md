@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Domenica 13 Dicembre 2026
-### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Proteste contro caro vita e affitti in Italia e Portogallo: scontri · Approfondimento sugli effetti del boom del gioco d'azzardo online»
+### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Proteste contro caro vita e affitti in Italia e Portogallo: scontri · Anthropic ha chiesto a 490.000 persone cosa volessero»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-13 05:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Giappone, in arrivo nel 2028 una tassa sulle auto elettriche](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/13/giappone-in-arrivo-nel-2028-una-tassa-sulle-auto-elettriche_65a90431-991e-4dff-b43c-ec7a7d99f302.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Per compensare il mancato gettito sui carburanti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il francese Mélenchon punta ancora ad una rapida uscita della NATO nonostante l’accordo con i Verdi](https://www.politico.eu/article/natos-withdrawal-remains-melenchons-priority-despite-his-alliance-with-the-greens/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I membri del Partito dei Verdi stanno attualmente votando se sostenere o meno la campagna di Mélenchon.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [Anthropic ha chiesto a 490.000 persone cosa volessero dall'intelligenza artificiale: a livello globale, il desiderio principale era un'intelligenza artificiale più sicura, ma nei paesi a basso reddito era un migliore accesso (Anthropic)](https://www.techmeme.com/261212/p21#a261212p21)** — *(Techmeme)*
+  - 📌 **Sintesi:** Anthropic: Anthropic ha chiesto a 490.000 persone cosa volevano dall'intelligenza artificiale: a livello globale, il desiderio principale era un'intelligenza artificiale più sicura, ma nei paesi a basso reddito era un accesso migliore. Nell'ottobre 2026, abbiamo intervistato 490.074 persone su cosa volevano dall'intelligenza artificiale. Ecco cosa avevano da dire. 01 A livello globale, la richiesta principale di Anthropic era un’IA più sicura.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [Il decadimento del bosone di Higgs, uno su 5.000, potrebbe rivelare un segreto fondamentale della natura](https://www.sciencedaily.com/releases/2026/12/261210215141.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I fisici hanno trovato la prova più evidente finora di un decadimento eccezionalmente raro del bosone di Higgs che potrebbe aiutare a svelare i segreti di come le particelle fondamentali acquisiscono massa. I risultati rafforzano il Modello Standard della fisica delle particelle e avvicinano gli scienziati alla conferma di una previsione a lungo cercata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-13 04:00 CET`_
