@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 13 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
+_Aggiornamento registrato il `2026-12-13 14:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Azerbaigian e Usa, nuova fase della cooperazione economica con accordi prima del G20](https://it.euronews.com/2026/12/13/azerbaigian-e-usa-nuova-fase-della-cooperazione-economica-con-accordi-prima-del-g20)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Azerbaigian e Stati Uniti hanno firmato nel fine settimana nuovi accordi su energia e tecnologia, in vista del vertice G20 che inizierà lunedì 14 dicembre. Ciò indica "un cambiamento nella natura della cooperazione economica" tra i due Paesi, ha dichiarato il ministro azero dell'Economia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Cosa sappiamo della mortale esplosione in una fabbrica in Serbia](https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-12 21:00 CET).
+  - 📌 **Sintesi:** Le autorità non hanno escluso la possibilità che un sabotaggio abbia innescato molteplici esplosioni che hanno ucciso 13 persone e ne hanno ferite centinaia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Count down per la rottamazione di multe e tasse comunali, alla cassa per l'Imu](https://www.ansa.it/sito/notizie/economia/2026/12/13/count-down-per-la-rottamazione-di-multe-e-tasse-comunali-alla-cassa-per_a79deb14-68ae-4ec8-97f4-8199e9717d80.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il 15 il termine d'adesione alla sanatoria quinquies, l'imposta sulla casa il 16. Poi l'Iva
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `💻 Tecnologia & Cyber` [El Niños può scatenare epidemie. La sorveglianza può anticipare tutto ciò?](https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Poiché “Super El Niño” batte i record, un modello di allerta precoce può aiutare a rilevare la malattia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
 _Aggiornamento registrato il `2026-12-13 13:00 CET`_
