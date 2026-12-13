@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Domenica 13 Dicembre 2026
-### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Proteste contro caro vita e affitti in Italia e Portogallo: scontri · Anthropic ha chiesto a 490.000 persone cosa volessero»
+### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Proteste contro caro vita e affitti in Italia e Portogallo: scontri · Kairos Materials, con sede in Cina, che sviluppa strumenti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-13 08:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [I volontari donano materassi e cibo agli sfollati a causa dell'esplosione serba](https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** A migliaia di persone evacuate dalla zona intorno a Barič è stato chiesto nella tarda serata di sabato di stare lontano dalle proprie case a causa del potenziale rischio di ulteriori esplosioni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🤖 IA & Frontiera Tech` [Kairos Materials, con sede in Cina, che sviluppa strumenti di intelligenza artificiale che si combinano con esperimenti di laboratorio e ingegneria per la scoperta dei materiali, ha raccolto una pre-serie A da circa 100 milioni di dollari (TechNode)](https://www.techmeme.com/261213/p9#a261213p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** TechNode: Kairos Materials, con sede in Cina, che sviluppa strumenti di intelligenza artificiale che si combinano con esperimenti di laboratorio e ingegneria per la scoperta dei materiali, ha raccolto una pre-serie A di circa 100 milioni di dollari. Kairos Materials ha raccolto quasi 100 milioni di dollari in un round Pre-A guidato dal Beijing Artificial Intelligence Fund e dal Beijing New Materials Industry Fund.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🏦 Mercati Globali` [I discorsi di acquisizione della BP hanno resistito. Ora gli investitori vogliono sapere cosa farà con i guadagni derivanti dalla guerra con l’Iran](https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Gli investitori stanno osservando come la BP impiega i guadagni derivanti dalla guerra con l’Iran, valutando ulteriori tagli al debito, investimenti nella crescita e un potenziale riacquisto di azioni proprie.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Setpoint, i cui strumenti basati sull’intelligenza artificiale aiutano finanziatori e mutuatari a gestire transazioni di finanziamento garantite da attività, ha raccolto circa 330 milioni di dollari da Hg per promuovere la sua espansione europea (Dan Willis/FinTech Global)](https://www.techmeme.com/261213/p8#a261213p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dan Willis / FinTech Global: Setpoint, i cui strumenti basati sull'intelligenza artificiale aiutano finanziatori e mutuatari a gestire transazioni di finanziamento garantite da attività, ha raccolto circa 330 milioni di dollari da Hg per guidare la sua espansione europea — Setpoint, una piattaforma di intelligenza artificiale che stabilisce lo standard operativo per la finanza garantita da attività (ABF), ha raccolto un investimento azionario in crescita di circa 330 milioni di dollari da Hg.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-13 07:00 CET`_
