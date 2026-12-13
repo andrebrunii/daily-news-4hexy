@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-14 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Xi ha in programma un incontro con Costa e von der Leyen](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/13/xi-ha-in-programma-un-incontro-con-costa-e-von-der-leyen_0734bebe-7674-4f0c-acdf-d52f06719f1e.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-10 22:00 CET).
+  - 📌 **Sintesi:** A margine del vertice del G20 a Miami
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [A un anno dalla sparatoria di Bondi, un’Australia divisa cerca speranza](https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L’immagine che l’Australia ha di se stessa – una nazione armoniosa e sicura – rimane distrutta dalla tragedia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [OpenAI pubblica dodici manoscritti che sostengono soluzioni a problemi matematici di vecchia data, comprese le congetture ABC e Schanuel, alcuni con prove verificate dal Lean (Truman Dickerson/Business Insider)](https://www.techmeme.com/261213/p20#a261213p20)** — *(Techmeme)*
+  - 📌 **Sintesi:** Truman Dickerson / Business Insider: OpenAI pubblica dodici manoscritti che sostengono soluzioni a problemi di matematica di vecchia data, comprese le congetture ABC e Schanuel, alcune con dimostrazioni verificate da Lean — OpenAI ha rilasciato sabato soluzioni a circa una dozzina di problemi di matematica di lunga data, aggiungendosi a un elenco crescente di importanti enigmi matematici, dice il colosso dell'intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [L'intelligenza artificiale sta cambiando il modo in cui gli acquirenti trovano i regali durante le festività natalizie](https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Poiché sempre più consumatori fanno acquisti utilizzando l'intelligenza artificiale, sta cambiando il modo in cui interagiscono con i rivenditori e i loro prodotti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-13 23:00 CET`_
