@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 13 Dicembre 2026
 ### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Proteste contro caro vita e affitti in Italia e Portogallo: scontri · Approfondimento sugli effetti del boom del gioco d'azzardo online»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-13 03:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [500 domande e nessuna fortuna: la battaglia di uno studente eccellente per trovare lavoro in Cina](https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Per i laureati cinesi, la convinzione che la laurea possa portare a una vita migliore si sta sgretolando in un’economia in rallentamento.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `📈 Economia & Mercati` [Lavoro irregolare, con il metodo Milano recuperati in un anno 668 milioni](https://www.ilsole24ore.com/art/lavoro-irregolare-il-metodo-milano-recuperati-un-anno-668-milioni-AJcajzhC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Ci sono i 17.244 lavoratori in più nelle aziende fornitrici di BRT, i 7.423 assorbiti nell’ambito della riorganizzazione degli appalti di GLS, i 7.131 di Lidl e gli oltre tremila...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Borse verso fine 2026 con il freno a mano. Milano in rialzo pur senza sprint](https://www.ansa.it/sito/notizie/economia/2026/12/12/borse-verso-fine-2026-con-il-freno-a-mano.-milano-in-rialzo-pur_e888da45-0810-45e4-9463-adb2c9852276.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Zero guadagni a Wall Street, listini cinesi in rosso. Cauto ottimismo per il 2027
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🏦 Mercati Globali` [La svendita di questi titoli potrebbe essere andata troppo oltre dopo il forte ritiro del mercato](https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** L'indice S&P 500 ha chiuso venerdì in territorio positivo nonostante una settimana negativa. Alcuni titoli potrebbero essere pronti per un rimbalzo dopo tutte le vendite.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-13 02:00 CET`_
