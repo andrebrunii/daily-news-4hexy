@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 13 Dicembre 2026
 ### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Proteste contro caro vita e affitti in Italia e Portogallo: scontri · Anthropic ha chiesto a 490.000 persone cosa volessero»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-13 07:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [I robot domineranno il campo di battaglia, afferma l’ex ministro della Difesa ucraino](https://www.politico.eu/article/robots-rule-battlefield-ukraine-former-defense-minister-mykhailo-fedorov/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Mykhailo Fedorov ha anche detto che non avrebbe parlato "per niente" con Volodymyr Zelenskyy, pochi mesi dopo la sua destituzione da parte del presidente ucraino.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [++ Trump, 'attacco a Cuba? Non ci stiamo ancora pensando' ++](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/13/-trump-attacco-a-cuba-non-ci-stiamo-ancora-pensando-_898c4e9a-93e0-43f4-b3f2-b6a60bf7e129.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🤖 IA & Frontiera Tech` [La banca centrale del Perù sperimenta TAPP, una piattaforma di pagamenti aperta sul modello dell'UPI indiana, per sfidare Yape, utilizzata da metà della popolazione del paese (Carla Samon Ros/Bloomberg)](https://www.techmeme.com/261212/p22#a261212p22)** — *(Techmeme)*
+  - 📌 **Sintesi:** Carla Samon Ros / Bloomberg: La banca centrale del Perù sperimenta TAPP, una piattaforma di pagamenti aperta sul modello dell'UPI indiana, per sfidare Yape, utilizzata da metà della popolazione del paese — Una nuova piattaforma di pagamenti della banca centrale aprirà le porte a più portafogli digitali in un mercato a lungo dominato da un unico attore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🧬 Scienza & Scoperte` [L'ultimo astronauta famoso](https://www.nature.com/articles/d41586-026-03530-0)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 11 dicembre 2026; doi:10.1038/d41586-026-03530-0 Controllo della realtà.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-13 06:00 CET`_
