@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 13 Dicembre 2026
 ### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Proteste contro caro vita e affitti in Italia e Portogallo: scontri · Anthropic ha chiesto a 490.000 persone cosa volessero»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-13 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Domenica sulla sicurezza: AfD an der Macht – ein Risiko für Deutschlands Sicherheit? Mit Peter Neumann](https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-afd-an-der-macht-ein-risiko-fur-deutschlands-sicherheit-mit-peter-neumann/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Das Szenario einer Machtübernahme durch Ulrich Siegmund löst bei internationalen Geheimdiensten höchste Alarmbereitschaft aus. Wenn eine als gesichert rechtsextrem eingestufte Partei Zugang zum Sicherheitsapparat erhält, steht die Kooperative mit ausländischen Partnern massiv auf dem Spiel. Esperto di sicurezza Peter Neumann del King's College di Londra...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Usa, i repubblicani vincono gli ultimi due seggi per la Camera in Louisiana](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/13/usa-i-repubblicani-vincono-gli-ultimi-due-seggi-per-la-camera-in-louisiana_b2c8c6aa-03c6-47aa-a572-5870dbe94bcf.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il bilancio dopo le midterm è di 260 deputati dem contro 175 del Grand Old Party
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🤖 IA & Frontiera Tech` [Seagate afferma di aver esaurito il volume di produzione del 2027; i margini lordi, una volta al 20%, sono saliti al 60%; e continua ad aumentare i prezzi degli HDD ma non riesce a trovare un picco (Kunal Khullar/Tom's Hardware)](https://www.techmeme.com/261212/p23#a261212p23)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kunal Khullar / Tom's Hardware: Seagate afferma di aver esaurito il volume di produzione del 2027; i margini lordi, una volta al 20%, sono saliti al 60%; e continua ad aumentare i prezzi degli HDD ma non riesce a trovare un picco: l'azienda non vede alcun tetto massimo per i prezzi degli HDD. … Seagate ha esaurito il volume di produzione per il prossimo anno, definendo volumi, programmi di consegna e prezzi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [Situazione "Non strisciare sotto la scrivania", ma Janus Henderson Investors lancia un avvertimento sul mercato rialzista mentre aumentano le preoccupazioni sulla crescita](https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Michael Contopoulos di Janus Henderson Investors avverte che potrebbe verificarsi un dilemma per la Federal Reserve.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-13 05:00 CET`_
