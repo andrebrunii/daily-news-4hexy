@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Domenica 13 Dicembre 2026
-### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Il mio mondo è andato in pezzi · Kairos Materials, con sede in Cina, che sviluppa strumenti»
+### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Il mio mondo è andato in pezzi · Fonti: I colloqui USA-Cina sull’intelligenza artificiale previsti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-13 19:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Presidenziali francesi, Lisnard mette alla prova la sua ascesa in un comizio a Lione](https://it.euronews.com/2026/12/13/presidenziali-francesi-lisnard-mette-alla-prova-la-sua-ascesa-in-un-comizio-a-lione)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Si attendono oltre dodicimila persone al comizio di David Lisnard a Lione questa domenica, mentre la rapida ascesa nei sondaggi del candidato liberal-conservatore scuote la corsa alla presidenza francese
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Catturata viva dopo otto giorni di fuga la tigre scappata dallo zoo di Chennai](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/13/catturata-viva-dopo-otto-giorni-di-fuga-la-tigre-scappata-dallo-zoo_252d591f-cfe3-4c8b-a4f0-49a91b200521.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il felino è in buone condizioni ed è ora sotto stretta osservazione veterinaria
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: I colloqui USA-Cina sull’intelligenza artificiale previsti per il G20 di Miami sono in fase di stallo, mentre Pechino ne mette in dubbio il valore dopo che gli Stati Uniti non hanno dato notizia delle nuove regole di accesso remoto ai chip (Financial Times)](https://www.techmeme.com/261213/p16#a261213p16)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Fonti: I colloqui USA-Cina sull'intelligenza artificiale previsti per il G20 di Miami sono in stallo, mentre Pechino mette in dubbio il loro valore dopo che gli Stati Uniti non hanno dato alcun preavviso sulle nuove regole di accesso remoto ai chip — Le regole di Washington sull'accesso ai chip e lo scandalo Nvidia stanno complicando i colloqui — I colloqui tra Stati Uniti e Cina sull'intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🔭 Ricerca & Spazio` [Il tempo stesso può avere un piccolo difetto a cui nessun orologio può sfuggire](https://www.sciencedaily.com/releases/2026/12/261212222916.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I fisici hanno scoperto una possibilità sorprendente: il tempo stesso potrebbe essere intrinsecamente incerto. Due teorie quantistiche non convenzionali suggeriscono che minuscole fluttuazioni nello spaziotempo potrebbero imporre un limite fondamentale alla precisione anche dell’orologio più perfetto immaginabile. Sebbene queste fluttuazioni siano troppo piccole per influenzare il cronometraggio moderno, potrebbero...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-13 18:00 CET`_
