@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 13 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+_Aggiornamento registrato il `2026-12-13 16:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [L’accordo con i Verdi apre una possibile “strada verso la vittoria” nelle elezioni francesi, afferma Mélenchon](https://www.politico.eu/article/deal-greens-path-victory-france-election-jean-luc-melenchon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I verdi hanno votato per sostenere la candidatura del veterano di estrema sinistra alle elezioni presidenziali francesi, ha annunciato domenica il partito.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Serbia, veterinari volontari curano i cani salvati dopo le esplosioni in fabbrica](https://it.euronews.com/video/2026/12/13/serbia-veterinari-volontari-curano-i-cani-salvati-dopo-le-esplosioni-in-fabbrica)** — *(Euronews Italia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-12 12:00 CET).
+  - 📌 **Sintesi:** Volontari veterinari e studenti di veterinaria assistevano i cani salvati dalla città di Barič domenica 13 dicembre 2026, il giorno dopo le esplosioni alla fabbrica di esplosivi Prva Iskra che hanno ucciso 13 persone e ferito oltre 1.700.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [I 2 tipi di piacere e come ottenerne di più, quello che dura](https://bigthink.com/mini-philosophy/a-priest-a-guitarist-and-a-graduate-walk-onto-a-balcony/)** — *(Big Think)*
+  - 📌 **Sintesi:** Ho vissuto la stessa notte per sei mesi. Avevo appena finito quattro anni di università e mi ritrovai a inciampare ubriaco lungo una strada chiamata "No Idea". Avevo 22 anni, vivevo con mio padre e non avevo idea di cosa fare della mia vita. Avevo accettato un comodo lavoro come insegnante di inglese a gruppi scolastici europei in viaggio e spendevo i miei soldi come un marinaio su...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💶 Macro & Finanza UE` [La Bce prepara un altro rialzo dei tassi e guarda al 'rebus' del 2027](https://www.ansa.it/sito/notizie/economia/2026/12/13/la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del-2027_62401fdb-8351-43e5-af3c-8da33edf67f9.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** In arrivo altri 25 punti, banche centrali in modalità restrittiva col boom Ai e inflazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
 _Aggiornamento registrato il `2026-12-13 15:00 CET`_
