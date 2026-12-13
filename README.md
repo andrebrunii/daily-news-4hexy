@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 13 Dicembre 2026
 ### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Il mio mondo è andato in pezzi · Kairos Materials, con sede in Cina, che sviluppa strumenti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-13 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Putin, Russia pronta a respingere eventuale attacco dell'Europa](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/putin-russia-pronta-a-respingere-eventuale-attacco-delleuropa_b0271d22-4565-438f-b63f-9f34afb29fc5.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-13 04:00 CET).
+  - 📌 **Sintesi:** Il presidente russo lo ha affermato in risposta ad un'intervista
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌐 Scacchiere Globale` [L'ex presidente catalano rinnova la richiesta di indipendenza dopo essere tornato in Spagna dall'esilio](https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Carles Puigdemont è fuggito in Belgio per evitare l’arresto dopo che il suo governo regionale ha organizzato un referendum sull’indipendenza nel 2017.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [L’indice Nasdaq dei titoli azionari legati alla sicurezza informatica è cresciuto del 50% da inizio anno mentre crescono i timori relativi alle minacce legate all’intelligenza artificiale; PANW, CRWD e FTNT si classificano tra i primi 10 guadagni dell'S&P 500, ciascuno in rialzo di oltre il 100% (Financial Times)](https://www.techmeme.com/261213/p11#a261213p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: l’indice Nasdaq dei titoli azionari legati alla sicurezza informatica è cresciuto del 50% da inizio anno mentre crescono i timori relativi alle minacce legate all’intelligenza artificiale; PANW, CRWD e FTNT si classificano tra i primi 10 guadagni dell'S&P 500, ciascuno in rialzo di oltre il 100% — Gli investitori investono fondi nel settore mentre l'intelligenza artificiale minaccia di mettere il turbo alle minacce informatiche
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `🔭 Ricerca & Spazio` [Gli scienziati scoprono la ricetta segreta della natura per un farmaco antitumorale salvavita](https://www.sciencedaily.com/releases/2026/12/261212075349.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto la ricetta biologica completa per produrre un potente farmaco antitumorale e hanno progettato con successo piante di tabacco per produrlo. La svolta potrebbe trasformare il modo in cui viene prodotto il tassolo, riducendo potenzialmente i costi e ampliando l’accesso ai trattamenti contro il cancro salvavita.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-13 10:00 CET`_
