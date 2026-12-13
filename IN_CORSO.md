@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 13 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+_Aggiornamento registrato il `2026-12-13 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Trump, 'Zelensky deve trovare un accordo, Putin più propenso'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/trump-zelensky-deve-trovare-un-accordo-putin-piu-propenso_154c9589-beb7-4362-b97a-9d7c9a6dd336.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-11 21:00 CET).
+  - 📌 **Sintesi:** Il presidente Usa sulla telefonata con l'omologo ucraino: 'Sta perdendo il Paese'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌐 Scacchiere Globale` [Medici di Gaza salvano il bambino partorito da una madre uccisa da un attacco aereo israeliano](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gli ultimi attacchi hanno infranto il senso di cauto ottimismo per l'arrivo del nuovo primo ministro israeliano Gadi Eisenkot.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💻 Tecnologia & Cyber` [VMware ora richiede "accessi con diritti verificati" per accedere agli articoli di supporto](https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Ciò aumenterà la "sicurezza della piattaforma", dice Broadcom ad Ars.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `🧬 Scienza & Scoperte` [Tre problemi matematici che l’intelligenza artificiale deve ancora risolvere: “primi gemelli”, polinomi e forme ben comportate](https://www.nature.com/articles/d41586-026-03914-2)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 11 dicembre 2026; doi:10.1038/d41586-026-03914-2 L'intelligenza artificiale ha risolto alcuni dei problemi più difficili della matematica, ma ci saranno sempre domande a cui rispondere.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
 _Aggiornamento registrato il `2026-12-13 03:00 CET`_
