@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 13 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+_Aggiornamento registrato il `2026-12-13 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Eisenkot, domani il governo approverà la commissione d'inchiesta sul 7 ottobre](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/eisenkot-domani-il-governo-approvera-la-commissione-dinchiesta-sul-7-ottobre_555ae26b-5dd4-4211-9ed6-6fe5c1635c8e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo ha comunicato al presidente della Corte Suprema
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [La Commissione deve essere “rimessa al suo posto”, afferma Lisnard](https://www.politico.eu/article/european-commission-david-lisnard-france-president-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il sindaco di Cannes ha rivolto parole forti alla Commissione europea prima del suo comizio elettorale presidenziale a Lione, domenica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🔭 Ricerca & Spazio` [Una parte dimenticata del corpo femminile può contenere indizi di infertilità e cancro](https://www.sciencedaily.com/releases/2026/12/261212075347.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto un ruolo inaspettato di una struttura ovarica a lungo dimenticata nella formazione di cellule che proteggono e nutrono gli ovuli in via di sviluppo. La scoperta rivela un aspetto precedentemente sconosciuto della biologia riproduttiva femminile che potrebbe avere importanti implicazioni per la ricerca sulla fertilità e sul cancro.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🏦 Mercati Globali` [Trump, alla vigilia del vertice del G20, esorta Zelenskyj ad accettare un accordo di pace](https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** In un post su X, Zelenskyj ha scritto di aver avuto una conversazione di 50 minuti con Trump e di aver accettato il cessate il fuoco festivo proposto dal presidente degli Stati Uniti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
 _Aggiornamento registrato il `2026-12-13 11:00 CET`_
