@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 13 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
+_Aggiornamento registrato il `2026-12-13 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Corteo della destra a Tel Aviv, trenta manifestanti arrestati](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/corteo-della-destra-a-tel-aviv-trenta-manifestanti-arrestati_9d03daf1-4c6e-4535-b361-de62d972300d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Riaperta dopo cinque ore l'autostrada Ayalon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [La famiglia dello chef ucciso Liang Jie Cai chiede l'unità mentre le manifestazioni lo onorano in tutti gli Stati Uniti](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Sabato si sono svolte più di 100 manifestazioni in almeno 84 città mentre i manifestanti chiedevano responsabilità per l'uccisione di "Jacky" e una migliore sicurezza pubblica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Il Nasdaq balza dell'1% venerdì mentre i titoli tecnologici si riprendono, ma l'indice perde la settimana](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-11 02:00 CET).
+  - 📌 **Sintesi:** Il Nasdaq Composite è salito venerdì poiché gli investitori hanno recuperato alcune perdite dopo la svendita della sessione precedente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🧬 Scienza & Scoperte` [Aumento dei rinnovi ritardati delle sovvenzioni al NIH legati allo screening politico](https://www.nature.com/articles/d41586-026-04062-3)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 11 dicembre 2026; doi:10.1038/d41586-026-04062-3 L’analisi mostra che i rinnovi delle sovvenzioni contenenti termini politicamente “sfavorevoli” avevano il doppio delle probabilità di essere ritardati rispetto ad altri.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
 _Aggiornamento registrato il `2026-12-13 01:00 CET`_
