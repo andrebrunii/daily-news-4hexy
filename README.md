@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 13 Dicembre 2026
 ### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Il mio mondo è andato in pezzi · Kairos Materials, con sede in Cina, che sviluppa strumenti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-13 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Belgrado, 'rafforzata la sicurezza su impianti di interesse per la Difesa'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/belgrado-rafforzata-la-sicurezza-su-impianti-di-interesse-per-la-difesa_915a3a07-128b-49f1-98ee-96160d85e591.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Presidente ad interim, 'da riunione Consiglio sicurezza nessuna causa è esclusa per Baric'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` [Le Pen spinge per un ulteriore rinvio dei colloqui sul bilancio Ue](https://www.politico.eu/article/marine-le-pen-delay-eu-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il presidente francese Emmanuel Macron deve lasciare la responsabilità dell’approvazione del bilancio al suo successore, ha detto domenica il candidato presidenziale di estrema destra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[3] `🤖 IA & Frontiera Tech` [Ricercatori: piazzare "esche di gioco" come Tetris in un ambiente AWS ha rallentato gli agenti IA dannosi, riducendo gli obiettivi di attacco raggiunti del 21% su sette modelli (Bill Toulas/BleepingComputer)](https://www.techmeme.com/261213/p14#a261213p14)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bill Toulas / BleepingComputer : Ricercatori: piazzare "esca di gioco" come Tetris in un ambiente AWS ha rallentato gli agenti IA dannosi, riducendo gli obiettivi di attacco raggiunti del 21% su sette modelli: gli agenti IA che conducevano valutazioni di sicurezza di un ambiente AWS sono stati distratti dai videogiochi...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🏦 Mercati Globali` [Il CEO di Anthropic Amodei afferma che la tecnologia AI è “imprevedibile” e i leader del settore devono essere profondamente preoccupati](https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il CEO di Anthropic, Dario Amodei, ha affermato che le persone che lavorano nell’industria dei chip e del software, come Jensen Huang e Mark Zuckerberg, non comprendono la natura dei sistemi di intelligenza artificiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-13 16:00 CET`_
