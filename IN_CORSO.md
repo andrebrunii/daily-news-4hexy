@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 13 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--13-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
+_Aggiornamento registrato il `2026-12-13 15:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Usa, l'uccisione dello chef cinese Liang scatena proteste in tutto il Paese](https://it.euronews.com/video/2026/12/13/usa-luccisione-dello-chef-cinese-liang-scatena-proteste-in-tutto-il-paese)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** In tutti gli Stati Uniti, sabato 12 dicembre 2026 migliaia di persone hanno partecipato a marce e veglie in memoria di Liang Jiecai, immigrato cinese di 42 anni morto dopo un'aggressione nella metropolitana di New York.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌍 Geopolitica & Mondo` [Lapid, ristabiliamo la nostra presenza diplomatica in Spagna e Irlanda](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/lapid-ristabiliamo-la-nostra-presenza-diplomatica-in-spagna-e-irlanda_babeb18c-35e6-475c-9e3b-69d615f6fd3d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo riferisce Times of Israel
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [L'Iran sostiene che tre petroliere hanno colpito delle mine e hanno preso fuoco nello stretto di Hormuz](https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La Marina del Corpo delle Guardie Rivoluzionarie Islamiche dell'Iran ha affermato che gli incidenti sono avvenuti nonostante la scorta militare statunitense di petroliere attraverso lo stretto economicamente cruciale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `🔭 Ricerca & Spazio` [I farmaci dimagranti più diffusi possono comportare rischi nascosti per la salute di cui gli utenti non si accorgono nemmeno](https://www.sciencedaily.com/releases/2026/12/261213004700.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I farmaci dimagranti come Wegovy e Mounjaro possono avere uno svantaggio trascurato, poiché alcuni utenti consumano inconsapevolmente livelli estremamente bassi di calorie e nutrienti essenziali. Un piccolo studio evidenzia lacune potenzialmente gravi nel monitoraggio nutrizionale e nelle linee guida dietetiche che potrebbero compromettere la salute a lungo termine dei pazienti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
 _Aggiornamento registrato il `2026-12-13 14:00 CET`_
