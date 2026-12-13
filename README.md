@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 13 Dicembre 2026
 ### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Il mio mondo è andato in pezzi · Kairos Materials, con sede in Cina, che sviluppa strumenti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-13 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Lapid definisce 'tragedia umana' la sorte dei palestinesi di Gaza](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/lapid-definisce-tragedia-umana-la-sorte-dei-palestinesi-di-gaza_94665955-6fcd-4271-9d29-40596b8e398f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Criminali' le aggressioni in Cisgiordania
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Il fumo si alza dal luogo dell'esplosione in Serbia, le cause non sono ancora chiare](https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L'esplosione ha ucciso 13 persone e ne ha ferite quasi altre 1.800, e ai residenti non è stato ancora permesso di tornare alle loro case.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[3] `🤖 IA & Frontiera Tech` [Il Math 55 di Harvard, soprannominato il corso di matematica più difficile del mondo e i cui alunni includono Levent Alpöge, vede l'iscrizione record di 70 studenti mentre l'intelligenza artificiale trasforma la matematica (Ben Cohen/Wall Street Journal)](https://www.techmeme.com/261213/p12#a261213p12)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ben Cohen / Wall Street Journal: Math 55 di Harvard, soprannominato il corso di matematica più difficile del mondo e i cui alunni includono Levent Alpöge, vede l'iscrizione record di 70 studenti mentre l'intelligenza artificiale trasforma la matematica — Un corso notoriamente difficile ad Harvard non è mai stato così popolare. Ora i suoi studenti si trovano a confrontarsi con la “matocalipsi”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [AstraZeneca si avvicina all'accordo per acquisire il produttore di farmaci per l'obesità Rhythm per 10 miliardi di dollari, riferisce FT](https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le società stanno discutendo un accordo agevolato rispetto all'offerta da 10 miliardi di dollari avanzata da AstraZeneca in ottobre per l'acquisto di Rhythm, ha riferito il giornale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-13 12:00 CET`_
