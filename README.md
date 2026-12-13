@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 13 Dicembre 2026
 ### «Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni; Il mio mondo è andato in pezzi · Kairos Materials, con sede in Cina, che sviluppa strumenti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--13_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-13 10:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Tigre in fuga, ripresa viva in India dopo una settimana di libertà](https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La tigre fuggita ha innescato un’intensa ricerca utilizzando elefanti, commando armati, droni termici e persino capre vive.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🔭 Ricerca & Spazio` [Il vomito fossilizzato rivela le vite segrete dei mostri marini giurassici](https://www.sciencedaily.com/releases/2026/12/261213004704.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Il vomito fossilizzato ha rivelato che i plesiosauri probabilmente cacciavano in acque profonde prima di nuotare vicino alla riva per espellere i resti indigeribili dei loro pasti. La scoperta offre uno sguardo straordinario sulla vita segreta di questi rettili marini preistorici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[3] `🤖 IA & Frontiera Tech` [Rematiq, con sede a Berlino e New York, che offre software di automazione normativa basato sull'intelligenza artificiale per aziende di dispositivi medici e scienze della vita, ha raccolto una serie A di 23 milioni di dollari (Abhinaya Prabhu/Tech Funding News)](https://www.techmeme.com/261213/p7#a261213p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Abhinaya Prabhu / Tech Funding News: Rematiq con sede a Berlino e New York, che offre software di automazione normativa basato sull'intelligenza artificiale per aziende di dispositivi medici e scienze della vita, ha raccolto una serie A da 23 milioni di dollari — - REMATIQ con sede a Berlino ha raccolto una serie A da 23 milioni di dollari co-guidata da Acton Capital e Karma Ventures. —Novartis, Johnson&Johnson...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🔭 Ricerca & Spazio` [La creatina può aiutare a costruire muscoli e forza anche senza esercizio](https://www.sciencedaily.com/releases/2026/12/261212222006.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Uno studio di 12 settimane ha scoperto che l’integrazione di creatina ha aiutato gli adulti di mezza età ad acquisire massa magra e forza anche senza un programma di esercizi strutturato. Coloro che hanno combinato la creatina con l'esercizio fisico e la dieta hanno anche sperimentato maggiori miglioramenti nella composizione corporea, suggerendo che l'integratore potrebbe aiutare a contrastare la perdita muscolare legata all'età e sostenere uno stile di vita più sano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-13 09:00 CET`_
