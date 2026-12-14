@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026
 ### «Il Parlamento prepara una guerra per la fine dell’UE; Il Belgio cerca di alleviare i timori di ostacolare il bilancio · Le restrizioni cinesi all’esportazione di terre rare hanno fatto»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-14 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Fratelli Cosulich, «Pronti investimenti per 200 milioni in tre anni»](https://www.ilsole24ore.com/art/fratelli-cosulich-pronti-investimenti-200-milioni-tre-anni-AJ6k8ylC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il gruppo Fratelli Cosulich prevede, nei prossimi tre anni, di avviare investimenti per 200 milioni di euro su logistica, magazzini, camion, treni e navi convenzionali o dedicate alla marine energy...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Putin, sanzioni comportano costi maggiori per tutti](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/putin-sanzioni-comportano-costi-maggiori-per-tutti_88fe001b-4233-4503-9508-b58a6b18a77d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Intervenendo al G20 in videocollegamento
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Borsa: l'Europa piatta con Wall street, scivolano Stellantis e Ferrari](https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-piatta-con-wall-street-scivolano-stellantis-e-ferrari_05da142a-555c-4572-b034-4c86dbc6f668.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-11 13:00 CET).
+  - 📌 **Sintesi:** Tengono le banche. Il gas scende sotto i 70 euro, la prima volta da settembre
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Gli azionisti di Trump Media approvano la fusione della società con la società privata di fusione nucleare TAE Technologies, che dovrebbe concludersi formalmente entro la fine della settimana (Matthew Goldstein/New York Times)](https://www.techmeme.com/261214/p37#a261214p37)** — *(Techmeme)*
+  - 📌 **Sintesi:** Matthew Goldstein / New York Times: Gli azionisti di Trump Media approvano la fusione della società con la società privata di fusione nucleare TAE Technologies, la cui chiusura formale è prevista entro la fine della settimana. La società del presidente Trump si sta fondendo con TAE Technologies in un momento di difficoltà finanziarie per Trump Media, la società madre di Truth Social.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-14 18:00 CET`_
