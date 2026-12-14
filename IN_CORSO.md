@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 15 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+_Aggiornamento registrato il `2026-12-14 23:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Zelensky posta sui social l'intervento di Meloni al G20, 'Grazie'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/zelensky-posta-sui-social-lintervento-di-meloni-al-g20-grazie_76d95bd1-2a94-4f74-b73a-e95c0d55a225.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Poi esprime gratitudine anche agli altri leader europei
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` [Garantire un accordo sul bilancio dell’UE sarà “una sfida”, afferma la Lituania](https://www.politico.eu/article/eu-budget-talks-challenges-lithuanian-council-presidency/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La presidenza lituana entrante si trova di fronte al compito non invidiabile di guidare i paesi verso un accordo nonostante l’enorme flusso politico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🤖 IA & Frontiera Tech` [Fonte: Jensen Huang è stato invitato a una cena con il presidente Trump lunedì al vertice del G20, ma non ha potuto partecipare per motivi di lavoro (David Zimmermann/Washington Examiner)](https://www.techmeme.com/261214/p48#a261214p48)** — *(Techmeme)*
+  - 📌 **Sintesi:** David Zimmermann / Washington Examiner: Fonte: Jensen Huang è stato invitato a una cena con il presidente Trump lunedì al vertice del G20, ma non ha potuto partecipare per motivi di lavoro: il CEO e presidente di Nvidia Jensen Huang è notevolmente assente dalla lista degli invitati per la cena del lunedì del presidente Donald Trump nel suo resort di Mar-a-Lago...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `💻 Tecnologia & Cyber` [Una delle vulnerabilità Windows più critiche di sempre continua a essere colpita](https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Le ricadute di NemesIIS sono ancora molto in gioco.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
 _Aggiornamento registrato il `2026-12-14 22:00 CET`_
