@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
+_Aggiornamento registrato il `2026-12-14 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [L'esperienza di Joe Rogan: i favoriti elettorali francesi abbracciano i nuovi media](https://www.politico.eu/article/joe-rogan-experience-france-election-new-media/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Jean-Luc Mélenchon e Marine Le Pen ridimensionano le interviste tradizionali a favore dei nuovi media.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Il nuovo ministro degli Esteri israeliano afferma che la sofferenza degli abitanti di Gaza è una “tragedia umana”](https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Nel suo primo discorso importante, Yair Lapid afferma che la difficile situazione dei palestinesi nella Striscia "non ha contribuito per nulla alla sicurezza di Israele".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🏦 Mercati Globali` [“Finire tutto”: Trump afferma che gli Stati Uniti potrebbero passare all’”offensiva” contro l’Iran](https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le dichiarazioni di Trump pongono la prossima fase della guerra, giunta al suo decimo mese, al centro di una battaglia sulla legge annuale sulla difesa degli Stati Uniti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🤖 IA & Frontiera Tech` [Opmed, che ha costruito una piattaforma di agenti che aiuta i sistemi sanitari a prevedere la domanda, ha raccolto una serie B di 30 milioni di dollari guidata da Viola Growth, portando il suo finanziamento totale a 45 milioni di dollari (Sophie Shulman/CTech)](https://www.techmeme.com/261213/p25#a261213p25)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sophie Shulman / CTech: Opmed, che ha costruito una piattaforma di agenti che aiuta i sistemi sanitari a prevedere la domanda, ha raccolto una serie B di 30 milioni di dollari guidata da Viola Growth, portando il suo finanziamento totale a 45 milioni di dollari — L'azienda fondata in Israele si è espansa oltre la programmazione della sala operatoria nella pianificazione della forza lavoro, nella previsione della domanda e nell'allocazione delle risorse.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
 _Aggiornamento registrato il `2026-12-14 04:00 CET`_

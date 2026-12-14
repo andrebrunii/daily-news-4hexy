@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026
 ### «39 morti nel terremoto nel nord-ovest della Cina; Trump vede il ministro della Difesa saudita, 'allentare la tensione · C4ADS, un'organizzazione no-profit DC che ha aiutato il reporting»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-14 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [L'esperienza di Joe Rogan: i favoriti elettorali francesi abbracciano i nuovi media](https://www.politico.eu/article/joe-rogan-experience-france-election-new-media/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Jean-Luc Mélenchon e Marine Le Pen ridimensionano le interviste tradizionali a favore dei nuovi media.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Il nuovo ministro degli Esteri israeliano afferma che la sofferenza degli abitanti di Gaza è una “tragedia umana”](https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Nel suo primo discorso importante, Yair Lapid afferma che la difficile situazione dei palestinesi nella Striscia "non ha contribuito per nulla alla sicurezza di Israele".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🏦 Mercati Globali` [“Finire tutto”: Trump afferma che gli Stati Uniti potrebbero passare all’”offensiva” contro l’Iran](https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le dichiarazioni di Trump pongono la prossima fase della guerra, giunta al suo decimo mese, al centro di una battaglia sulla legge annuale sulla difesa degli Stati Uniti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🤖 IA & Frontiera Tech` [Opmed, che ha costruito una piattaforma di agenti che aiuta i sistemi sanitari a prevedere la domanda, ha raccolto una serie B di 30 milioni di dollari guidata da Viola Growth, portando il suo finanziamento totale a 45 milioni di dollari (Sophie Shulman/CTech)](https://www.techmeme.com/261213/p25#a261213p25)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sophie Shulman / CTech: Opmed, che ha costruito una piattaforma di agenti che aiuta i sistemi sanitari a prevedere la domanda, ha raccolto una serie B di 30 milioni di dollari guidata da Viola Growth, portando il suo finanziamento totale a 45 milioni di dollari — L'azienda fondata in Israele si è espansa oltre la programmazione della sala operatoria nella pianificazione della forza lavoro, nella previsione della domanda e nell'allocazione delle risorse.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-14 04:00 CET`_
