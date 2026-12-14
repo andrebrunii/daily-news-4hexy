@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 15 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+_Aggiornamento registrato il `2026-12-15 00:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Coppa Italia, per i diritti Tv sfida fra Netflix, Disney e Mediaset](https://www.ilsole24ore.com/art/coppa-italia-i-diritti-tv-sfida-netflix-disney-e-mediaset-AJhQPulC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** In tre a offrire. Ma tutte e tre le proposte sono risultate sotto la soglia minima. Da qui il prossimo step: trattativa privata per arrivare ad attribuire i diritti audiovisivi...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` `🔄 AGGIORNAMENTO` [I leader mondiali avvertono di una catastrofe causata dall’intelligenza artificiale entro pochi mesi, forse settimane](https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-14 22:00 CET).
+  - 📌 **Sintesi:** Il tedesco Friedrich Merz, invocando gli attacchi a sorpresa di Pearl Harbor, ha affermato che “la situazione potrebbe andare completamente fuori controllo”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: Nscale ha esplorato una fusione con il partner del data center Ionic per ottenere una quotazione pubblica backdoor e sfruttare i 561 milioni di dollari di liquidità di Ionic, ma i colloqui si sono recentemente conclusi (Reuters)](https://www.techmeme.com/261214/p50#a261214p50)** — *(Techmeme)*
+  - 📌 **Sintesi:** Reuters: Fonti: Nscale ha esplorato una fusione con il partner di data center Ionic per ottenere una quotazione pubblica backdoor e sfruttare i 561 milioni di dollari di Ionic, ma i colloqui si sono recentemente conclusi: la società britannica di cloud AI Nscale ha esplorato una fusione con il partner di data center Ionic Digital (IOND.O) per ottenere una quotazione in borsa backdoor...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `💻 Tecnologia & Cyber` [Il prossimo volo della Starship di SpaceX spegnerà i motori principali 1 secondo prima](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** "Il booster è destinato ad atterrare con piccoli residui."
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
 _Aggiornamento registrato il `2026-12-14 23:00 CET`_
