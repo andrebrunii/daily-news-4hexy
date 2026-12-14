@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+_Aggiornamento registrato il `2026-12-14 04:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [39 morti nel terremoto nel nord-ovest della Cina - media statali](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Altre decine sono rimaste ferite dopo che un terremoto di magnitudo 5,8 ha colpito la provincia di Gansu, nel nord-ovest della Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌍 Geopolitica & Mondo` [La svolta di Israele: 'A Gaza una tragedia umana'. Varata la commissione sul 7 ottobre](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/il-neo-ministro-israeliano-lapid-tragedia-umana-la-sorte-dei-palestinesi-di-gaza_94665955-6fcd-4271-9d29-40596b8e398f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Eisenkot a Mar-a-Lago la prossima settimana
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [Beacon Photonics, che costruisce laser ad alte prestazioni su silicio per computer quantistici e AI, emerge dall'azione furtiva con un seed da 20 milioni di dollari guidato da Playground Global (Mike Wheatley/SiliconANGLE)](https://www.techmeme.com/261213/p24#a261213p24)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mike Wheatley / SiliconANGLE: Beacon Photonics, che costruisce laser ad alte prestazioni su silicio per computer quantistici e AI, emerge dall'ombra con un seme di 20 milioni di dollari guidato da Playground Global - Se l'intelligenza artificiale e l'informatica quantistica riusciranno mai a realizzare il loro immenso potenziale, il mondo avrà bisogno di molti più laser...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Perché questo parrocchetto esotico sta conquistando l'Europa](https://bigthink.com/strange-maps/jimi-and-the-parakeets/)** — *(Big Think)*
+  - 📌 **Sintesi:** Li senti prima di vederli. Un grido frastagliato squarcia il crepuscolo, poi un altro, poi un centinaio, finché i platani lungo il Reno a Colonia o le antiche querce di Richmond Park a Londra ribollono di suono. Poi arrivano i corpi a forma di freccia, incredibilmente verdi contro il cielo grigio ardesia del nord. Cosa ci fanno qui questi parrocchetti dagli anelli di rosa?...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
 _Aggiornamento registrato il `2026-12-14 03:00 CET`_
