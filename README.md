@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026
 ### «Il Parlamento prepara una guerra per la fine dell’UE; Il Belgio cerca di alleviare i timori di ostacolare il bilancio · Le restrizioni cinesi all’esportazione di terre rare hanno fatto»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-14 18:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Attacchi ibridi: l’UE e il Regno Unito impongono sanzioni alla Russia](https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Bruxelles è composta dai responsabili del Cremlino, da fonti di propaganda e da uno sviluppatore di videogiochi, mentre Londra ha sancito un'unità di servizi di ricerca russa per un attacco contro il settore energetico britannico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `📈 Economia & Mercati` [Ansaldo, contratto in Thailandia per la manutenzione di turbine](https://www.ilsole24ore.com/art/ansaldo-contratto-thailandia-la-manutenzione-turbine-AJf8UplC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Ansaldo Energia ha firmato un nuovo accordo di manutenzione di lungo termine con la Electricity generating Authority of Thailand (Egat) per la manutenzione di due turbine a gas Gt26 installate...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[3] `💶 Macro & Finanza UE` [Borsa: l'Europa conclude incerta, Londra -0,2%](https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-conclude-incerta-londra-02_dbb3495e-407f-49e9-a45f-4a16f7c88eb3.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Fiacche anche Parigi e Madrid, in marginale crescita Amsterdam e Francoforte
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Europol ed Eurojust hanno condotto un'operazione contro il gruppo ransomware Akira, arrestando una persona in Romania e sequestrando o chiudendo oltre 300 server e domini web (Greg Otto/CyberScoop)](https://www.techmeme.com/261214/p29#a261214p29)** — *(Techmeme)*
+  - 📌 **Sintesi:** Greg Otto / CyberScoop: Europol ed Eurojust hanno condotto un'operazione contro il gruppo ransomware Akira, arrestando una persona in Romania e sequestrando o chiudendo oltre 300 server e domini web: Europol ed Eurojust hanno guidato l'operazione, che ha portato a un arresto in Romania e alla rimozione di oltre 300 server e domini. - Saperne di più.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-14 17:00 CET`_
