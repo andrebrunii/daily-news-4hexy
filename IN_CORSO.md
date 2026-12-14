@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
+_Aggiornamento registrato il `2026-12-14 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump vede il ministro della Difesa saudita, 'allentare la tensione in Iran'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/trump-vede-il-ministro-della-difesa-saudita-allentare-la-tensione-in-iran_99ef5013-8e67-4712-8423-b3ceb62aed2e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Bin Salman non va al G20 per gli houthi, non ci sarà neanche il Sud Africa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [L'attore televisivo Lee Majors è morto all'età di 87 anni](https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Le major raggiunsero la fama tra gli anni '60 e '80, con ruoli televisivi in ​​The Fall Guy e The Six Million Dollar Man.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏦 Mercati Globali` [Il presidente sudcoreano dice alla CNBC di sostenere i colloqui sul nucleare con il Nord e riafferma l’obiettivo della denuclearizzazione](https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** In un’intervista esclusiva con Lisa Kim della CNBC, il presidente sudcoreano Lee Jae Myung parla della denuclearizzazione, di un possibile incontro Trump-Kim e del GNL dell’Alaska.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🏛️ Filosofia & Idee` [Una storia popolare di cemento](https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Polvere magica? Ossa di cemento? I filmati d'archivio si mescolano alle leggende locali in questa storia del boom del cemento di Davenport, California - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
 _Aggiornamento registrato il `2026-12-14 00:00 CET`_
