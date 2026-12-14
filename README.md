@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026
 ### «Trump vede il ministro della Difesa saudita, 'allentare la tensione in Iran; Burnham dice che cercherà di affrontare Putin durante · C4ADS, un'organizzazione no-profit DC che ha aiutato il reporting»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-14 02:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Canada e India taglieranno o elimineranno la maggior parte delle tariffe bilaterali, afferma Carney](https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** I leader dei due paesi affermano di aver concluso con successo i negoziati su un accordo commerciale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Araghchi a Tripoli, la Libia pronta a ospitare colloqui tra Usa e Iran](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/araghchi-a-tripoli-la-libia-pronta-a-ospitare-colloqui-tra-usa-e-iran_8a59ea5a-95b4-4cd9-91cc-448bd357935b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Istituita una commissione economica congiunta tra i due Paesi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Analisi: i modelli Tencent e Alibaba portano le impronte digitali delle GPU Blackwell, portando il totale a sei laboratori di intelligenza artificiale cinesi; I registri di Alibaba indicano Ulanqab e Shanghai (Will DePue/Unemployment Labs)](https://www.techmeme.com/261213/p21#a261213p21)** — *(Techmeme)*
+  - 📌 **Sintesi:** Will DePue / Unemployment Labs: Analisi: i modelli Tencent e Alibaba portano le impronte digitali delle GPU Blackwell, portando il totale a sei laboratori cinesi di intelligenza artificiale; I registri di Alibaba indicano Ulanqab e Shanghai: stampa/salva PDF Cita questo rapporto Scarica prove.zip Leggi il rapporto di novembre: riepilogo esecutivo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [I futures azionari aumentano dopo una settimana perdente per i trader: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-08 02:00 CET).
+  - 📌 **Sintesi:** La scorsa settimana il Dow a 30 titoli è sceso del 3,5%, per il secondo calo settimanale consecutivo. Anche l'S&P 500 ha registrato perdite settimanali consecutive, in calo del 3,2%.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-14 01:00 CET`_
