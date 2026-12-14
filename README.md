@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026
 ### «Il Parlamento prepara una guerra per la fine dell’UE; Il Belgio cerca di alleviare i timori di ostacolare il bilancio · Le restrizioni cinesi all’esportazione di terre rare hanno fatto»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-14 14:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Dai petrodollari dell’Angola al resort di Selinunte, gli affari all’ombra di Messina Denaro](https://www.ilsole24ore.com/art/dai-petrodollari-dell-angola-resort-selinunte-affari-all-ombra-messina-denaro-AJzJVXlC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Un progetto turistico da 77 milioni di euro, da realizzare anche con agevolazioni pubbliche, e una rete di imprese le cui procedure di costituzione vengono avviate tre giorni dopo l’arresto...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Brasile, IA e robot possono sostituire il 3,7% degli occupati](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/14/brasile-ia-e-robot-possono-sostituire-il-37-degli-occupati_e0949f85-6c70-43ff-a0a1-e1ba273a74fb.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Studio Firjan su 14.391 funzioni e 826 professioni nel Paese
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `💶 Macro & Finanza UE` [Codacons, da oggi multe fino a 694 euro e fermo per auto non sottoposte a richiamo](https://www.ansa.it/sito/notizie/economia/2026/12/14/codacons-da-oggi-multe-fino-a-694-euro-e-fermo-per-auto-non_fb3c86fa-4e88-4767-ac15-f01fd80dba21.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** "Mit renda accessibile controllo pubblico per targa dei richiami aperti"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🏦 Mercati Globali` [Rivelazione dell'ultimo minuto nell'udienza di Lisa Cook: non c'è nessun caso del Dipartimento di Giustizia contro di lei](https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Lunedì è previsto che il Dipartimento di Giustizia partecipi all’udienza di Lisa Cook. Ma non sta portando avanti una causa contro di lei.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-14 13:00 CET`_
