@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+_Aggiornamento registrato il `2026-12-14 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Onu, in Ucraina il 76% in più di civili uccisi negli ultimi 6 mesi](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/onu-in-ucraina-il-76-in-piu-di-civili-uccisi-negli-ultimi-6-mesi_251d87e6-3637-47cb-a05a-1f8acd0e7b17.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il numero delle vittime che è salito vertiginosamente negli ultimi tempi rispetto al 2025
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’UE elimina il divieto turistico russo dal pacchetto di sanzioni con sgomento della Danimarca](https://www.politico.eu/article/italy-and-others-resist-danish-push-to-ban-russian-tourists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Copenhagen non è riuscita a inserire il divieto dei turisti russi nel 22esimo round di sanzioni del blocco contro Mosca.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `💻 Tecnologia & Cyber` [Gli avvoltoi dell’intelligenza artificiale divorano i resti di aziende in bancarotta e si cibano dei dati dei dipendenti](https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** La FTC ha esortato a fermare le vendite fallimentari imprecise mentre Google si prepara ad acquistare i dati di Spirit.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` `🔄 AGGIORNAMENTO` [Correzione dell'autore: Origini mitocondriali della pressione per dormire](https://www.nature.com/articles/s41586-026-11527-y)** — *(Nature Research)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-12 03:00 CET).
+  - 📌 **Sintesi:** Natura, Pubblicato online: 14 dicembre 2026; doi:10.1038/s41586-026-11527-y Correzione dell'autore: Origini mitocondriali della pressione per dormire
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
 _Aggiornamento registrato il `2026-12-14 15:00 CET`_
