@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026
-### «Il Parlamento prepara una guerra per la fine dell’UE; Il terremoto in Cina uccide 61 persone mentre i soccorritori cercano · Le restrizioni cinesi all’esportazione di terre rare hanno fatto»
+### «Il Parlamento prepara una guerra per la fine dell’UE; Il Belgio cerca di alleviare i timori di ostacolare il bilancio · Le restrizioni cinesi all’esportazione di terre rare hanno fatto»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-14 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [La casa di 'Up' diventa realtà, 609 palloncini la alzano in volo sopra la California](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/la-casa-di-up-diventa-realta-609-palloncini-la-alzano-in-volo-sopra-la-california_588b55a8-14c5-4b9a-9668-be186b325dd3.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Oltre a tentare record mondiale, raccolta fondi per ospedale pediatrico
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il Belgio cerca di alleviare i timori di ostacolare il bilancio dell’UE dopo il crollo del governo](https://www.politico.eu/article/belgium-seeks-ease-fears-hinder-eu-budget-government-collapse/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I colloqui dell'UE "non possono essere tenuti in ostaggio dalla situazione politica in Belgio", ha detto il portavoce del ministro degli Esteri.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🏛️ Filosofia & Idee` [Le foreste sentono?](https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Dalle reti familiari alla saggezza dell'età, lo studio dell'intelligenza delle piante sta ora mettendo alla prova i limiti della scienza occidentale - di Aeon Video Watch su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `💶 Macro & Finanza UE` [Coface, 'colletti bianchi' i più esposti alla concorrenza dell'AI](https://www.ansa.it/sito/notizie/economia/2026/12/14/coface-colletti-bianchi-i-piu-esposti-alla-concorrenza-dellai_4c41f5bb-f84b-4ea5-8f68-b86c52c10b8a.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Analisi, non solo problemi per i junior. Meno offerte di lavoro in alcune professioni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-14 12:00 CET`_
