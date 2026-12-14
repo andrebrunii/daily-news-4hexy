@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
+_Aggiornamento registrato il `2026-12-14 15:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Russia colpisce treni e ospedali in Ucraina, gli ucraini attaccano depositi a Taganrog e Voronezh](https://it.euronews.com/2026/12/14/russia-colpisce-treni-e-ospedali-in-ucraina-gli-ucraini-attaccano-depositi-a-taganrog-e-vo)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Oltre ai raid reciproci, i capi dei servizi segreti britannici avvertono che nel 2027 la Russia intensificherà la guerra in Ucraina e le azioni ibride in Europa, senza cercare uno scontro aperto con l’Occidente. Londra accusa Mosca di un cyberattacco alla rete energetica a giugno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `📈 Economia & Mercati` `🔄 AGGIORNAMENTO` [Dai petrodollari dell’Angola al resort di Selinunte, gli affari all’ombra di Messina Denaro](https://www.ilsole24ore.com/art/dai-petrodollari-dell-angola-resort-selinunte-affari-all-ombra-messina-denaro-AJzJVXlC)** — *(Il Sole 24 Ore)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-14 14:00 CET).
+  - 📌 **Sintesi:** Sequestro da 60 milioni di euro disposto dalla magistratura di Palermo. Oltre 6,3 milioni transitati nelle casse di due società agricole e un progetto turistico da 77 milioni promosso dopo la cattura del capomafia. Nella storia del complesso alberghiero anche gli incentivi pubblici al turismo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Stellantis al Salone dell'Auto di Bruxelles con 71 veicoli di 11 marchi](https://www.ansa.it/sito/notizie/economia/2026/12/14/stellantis-al-salone-dellauto-di-bruxelles-con-71-veicoli-di-11-marchi_d1e7f29e-8616-4c40-97ec-b235ed39dd82.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Dall'8 al 17 gennaio 2027 il gruppo alla manifestazione, attesi oltre 300mila visitatori
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🤖 IA & Frontiera Tech` [DeepSeek rilascia DeepSeek-V4.1-Flash-1214, un modello MoE 550B con licenza MIT che mostra rapidi miglioramenti nei benchmark nelle attività di codifica e RSI rispetto ai modelli di frontiera (Interconnects AI)](https://www.techmeme.com/261214/p22#a261214p22)** — *(Techmeme)*
+  - 📌 **Sintesi:** Interconnette l'intelligenza artificiale: DeepSeek rilascia DeepSeek-V4.1-Flash-1214, un modello MoE 550B con licenza MIT che mostra rapidi miglioramenti di riferimento nelle attività di codifica e RSI rispetto ai modelli di frontiera - 155 giorni dopo che io (Nathan) ho scritto il mio avvertimento per i prossimi attacchi normativi alle prospettive di un modello economico aperto...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
 _Aggiornamento registrato il `2026-12-14 14:00 CET`_
