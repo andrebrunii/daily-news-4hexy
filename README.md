@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026
 ### «Il Parlamento prepara una guerra per la fine dell’UE; Il Belgio cerca di alleviare i timori di ostacolare il bilancio · Le restrizioni cinesi all’esportazione di terre rare hanno fatto»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-14 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Burnham, 'risponderemo con decisione al cyberattacco russo'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/burnham-risponderemo-con-decisione-al-cyberattacco-russo_634168c5-0b29-4d86-9605-2cff130cda52.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il premier al G20, 'non cerchiamo escalation ma difendiamo i nostri interessi'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [Union avec LFI: Gli ecologisti, sauvés ou enterrés ?](https://www.politico.eu/podcast/playbook-paris-podcast/union-avec-lfi-les-ecologistes-sauves-ou-enterres/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** “Un chemin de victoire possible est ouvert”, s’est félicité Jean-Luc Mélenchon après la validation, par les militants des Ecologistes, de l’accord entre La France insoumise et le parti de Marine Tondelier. Cette Alliance ouvre-t-elle de nouvelles perspectives pour les Verts ou entérine-t-elle la loro faiblesse et la loro incapacità di incarnare l’ecologia...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🔭 Ricerca & Spazio` [5 cose che gli scienziati di Stanford dicono che sbagli riguardo alle proteine](https://www.sciencedaily.com/releases/2026/12/261214013840.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Dalle patatine ricche di proteine ​​all’acqua in bottiglia fortificata, l’ossessione americana per le proteine ​​ha raggiunto livelli straordinari. Ma gli esperti di Stanford Medicine affermano che la scienza potrebbe non giustificare l’hype, soprattutto perché la maggior parte degli americani consuma già molte proteine.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `💶 Macro & Finanza UE` [Armani, attesa entro venerdì la vendita a l'Oreal ed EssilorLuxottica](https://www.ansa.it/sito/notizie/economia/2026/12/14/armani-attesa-entro-venerdi-la-vendita-a-loreal-ed-essilorluxottica_315d77a7-755a-45c0-9149-3719daaaf036.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** La valutazione dell'intero gruppo scende sotto i 5,5 miliardi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-14 16:00 CET`_

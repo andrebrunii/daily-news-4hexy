@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -15,7 +15,23 @@
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
 
-### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/20)
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/21)
+_Aggiornamento registrato il `2026-12-14 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Burnham, 'risponderemo con decisione al cyberattacco russo'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/burnham-risponderemo-con-decisione-al-cyberattacco-russo_634168c5-0b29-4d86-9605-2cff130cda52.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il premier al G20, 'non cerchiamo escalation ma difendiamo i nostri interessi'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [Union avec LFI: Gli ecologisti, sauvés ou enterrés ?](https://www.politico.eu/podcast/playbook-paris-podcast/union-avec-lfi-les-ecologistes-sauves-ou-enterres/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** “Un chemin de victoire possible est ouvert”, s’est félicité Jean-Luc Mélenchon après la validation, par les militants des Ecologistes, de l’accord entre La France insoumise et le parti de Marine Tondelier. Cette Alliance ouvre-t-elle de nouvelles perspectives pour les Verts ou entérine-t-elle la loro faiblesse et la loro incapacità di incarnare l’ecologia...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🔭 Ricerca & Spazio` [5 cose che gli scienziati di Stanford dicono che sbagli riguardo alle proteine](https://www.sciencedaily.com/releases/2026/12/261214013840.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Dalle patatine ricche di proteine ​​all’acqua in bottiglia fortificata, l’ossessione americana per le proteine ​​ha raggiunto livelli straordinari. Ma gli esperti di Stanford Medicine affermano che la scienza potrebbe non giustificare l’hype, soprattutto perché la maggior parte degli americani consuma già molte proteine.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `💶 Macro & Finanza UE` [Armani, attesa entro venerdì la vendita a l'Oreal ed EssilorLuxottica](https://www.ansa.it/sito/notizie/economia/2026/12/14/armani-attesa-entro-venerdi-la-vendita-a-loreal-ed-essilorluxottica_315d77a7-755a-45c0-9149-3719daaaf036.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** La valutazione dell'intero gruppo scende sotto i 5,5 miliardi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/21)
 _Aggiornamento registrato il `2026-12-14 16:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Onu, in Ucraina il 76% in più di civili uccisi negli ultimi 6 mesi](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/onu-in-ucraina-il-76-in-piu-di-civili-uccisi-negli-ultimi-6-mesi_251d87e6-3637-47cb-a05a-1f8acd0e7b17.html)** — *(ANSA Mondo)*
@@ -32,7 +48,7 @@ _Aggiornamento registrato il `2026-12-14 16:00 CET`_
   - 📌 **Sintesi:** Natura, Pubblicato online: 14 dicembre 2026; doi:10.1038/s41586-026-11527-y Correzione dell'autore: Origini mitocondriali della pressione per dormire
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
-### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/20)
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/21)
 _Aggiornamento registrato il `2026-12-14 15:00 CET`_
 
 - **[1] `🇪🇺 Cronaca Europea` [Russia colpisce treni e ospedali in Ucraina, gli ucraini attaccano depositi a Taganrog e Voronezh](https://it.euronews.com/2026/12/14/russia-colpisce-treni-e-ospedali-in-ucraina-gli-ucraini-attaccano-depositi-a-taganrog-e-vo)** — *(Euronews Italia)*
@@ -49,7 +65,7 @@ _Aggiornamento registrato il `2026-12-14 15:00 CET`_
   - 📌 **Sintesi:** Interconnette l'intelligenza artificiale: DeepSeek rilascia DeepSeek-V4.1-Flash-1214, un modello MoE 550B con licenza MIT che mostra rapidi miglioramenti di riferimento nelle attività di codifica e RSI rispetto ai modelli di frontiera - 155 giorni dopo che io (Nathan) ho scritto il mio avvertimento per i prossimi attacchi normativi alle prospettive di un modello economico aperto...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/21)
 _Aggiornamento registrato il `2026-12-14 14:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Dai petrodollari dell’Angola al resort di Selinunte, gli affari all’ombra di Messina Denaro](https://www.ilsole24ore.com/art/dai-petrodollari-dell-angola-resort-selinunte-affari-all-ombra-messina-denaro-AJzJVXlC)** — *(Il Sole 24 Ore)*
@@ -65,7 +81,7 @@ _Aggiornamento registrato il `2026-12-14 14:00 CET`_
   - 📌 **Sintesi:** Lunedì è previsto che il Dipartimento di Giustizia partecipi all’udienza di Lisa Cook. Ma non sta portando avanti una causa contro di lei.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
-### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/21)
 _Aggiornamento registrato il `2026-12-14 13:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [La casa di 'Up' diventa realtà, 609 palloncini la alzano in volo sopra la California](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/la-casa-di-up-diventa-realta-609-palloncini-la-alzano-in-volo-sopra-la-california_588b55a8-14c5-4b9a-9668-be186b325dd3.html)** — *(ANSA Mondo)*
@@ -81,7 +97,7 @@ _Aggiornamento registrato il `2026-12-14 13:00 CET`_
   - 📌 **Sintesi:** Analisi, non solo problemi per i junior. Meno offerte di lavoro in alcune professioni
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/21)
 _Aggiornamento registrato il `2026-12-14 12:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Tajani, 'pronti a una presenza militare in Libano dopo Unifil'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/tajani-pronti-a-una-presenza-militare-in-libano-dopo-unifil_f83d0cac-d4ce-4d66-a728-22982bcde65b.html)** — *(ANSA Mondo)*
@@ -97,7 +113,7 @@ _Aggiornamento registrato il `2026-12-14 12:00 CET`_
   - 📌 **Sintesi:** Le aziende farmaceutiche pagano miliardi di dollari ai medici ogni anno per ricerche di mercato, cercando di capire perché prescrivono in quel modo, ma un'ondata di startup scommette che proveranno un approccio più economico e veloce: pagare per intervistare i cloni di intelligenza artificiale di quei medici invece di quelli veri. Le startup intervistano i medici…
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/21)
 _Aggiornamento registrato il `2026-12-14 11:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Cremlino, Putin si collegherà ma non parteciperà al dibattito sull'Ucraina al G20](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/cremlino-putin-si-colleghera-ma-non-partecipera-al-dibattito-sullucraina-al-g20_929d153b-4722-4be7-8f9a-8d90874f5b1c.html)** — *(ANSA Mondo)*
@@ -114,7 +130,7 @@ _Aggiornamento registrato il `2026-12-14 11:00 CET`_
   - 📌 **Sintesi:** Reuters: La Corea del Sud, uno dei principali mercati per l'intelligenza artificiale a pagamento, prevede di implementare servizi di intelligenza artificiale gratuiti e sostenuti dallo stato con SK Telecom, KT e Kakao, utilizzando i modelli di intelligenza artificiale Kakao e LG. La Corea del Sud ha svelato i dettagli di un servizio di intelligenza artificiale gratuito e sostenuto dal governo che sarà disponibile da martedì...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
-### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/21)
 _Aggiornamento registrato il `2026-12-14 10:00 CET`_
 
 - **[1] `🇪🇺 Cronaca Europea` [G20 a Miami nel golf resort di Trump: Putin in video, 'foto di famiglia' delicata](https://it.euronews.com/2026/12/14/g20-a-miami-nel-golf-resort-di-trump-putin-in-video-foto-di-famiglia-delicata)** — *(Euronews Italia)*
@@ -131,7 +147,7 @@ _Aggiornamento registrato il `2026-12-14 10:00 CET`_
   - 📌 **Sintesi:** L’impatto dell’attacco informatico è stato limitato e non ha minacciato l’approvvigionamento energetico della Gran Bretagna, ma “l’intento ostile era chiaro”, ha affermato il governo britannico.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
-### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/21)
 _Aggiornamento registrato il `2026-12-14 09:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [La Gran Bretagna afferma che l’intelligence russa ha condotto un attacco informatico al settore energetico del Regno Unito](https://www.politico.eu/article/britain-concludes-russian-intelligence-conducted-cyberattack-on-uk-energy-sector/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -147,7 +163,7 @@ _Aggiornamento registrato il `2026-12-14 09:00 CET`_
   - 📌 **Sintesi:** Rimbalzo dei titoli tecnologici e dai dati positivi del Tankan
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
-### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/21)
 _Aggiornamento registrato il `2026-12-14 08:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Il terremoto in Cina uccide 61 persone mentre i soccorritori cercano i sopravvissuti in un clima gelido](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -164,7 +180,7 @@ _Aggiornamento registrato il `2026-12-14 08:00 CET`_
   - 📌 **Sintesi:** Anche nel nostro Sistema Solare potrebbe esistere vita extraterrestre. Le superfici di sei diversi mondi nel nostro Sistema Solare, da un asteroide alla Luna, a Venere, Marte, Titano e Terra, mostrano un'ampia varietà di proprietà e storie. Mentre è noto che solo la Terra contiene precipitazioni di acqua liquida e grandi accumuli di acqua liquida sulla sua superficie, altri...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
-### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/21)
 _Aggiornamento registrato il `2026-12-14 07:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Il Parlamento prepara una guerra per la fine dell’UE](https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -180,7 +196,7 @@ _Aggiornamento registrato il `2026-12-14 07:00 CET`_
   - 📌 **Sintesi:** Nvidia tagliando le sue previsioni per la crescita dei ricavi per il 2027 dal 75% a un valore compreso tra il 55% e il 60% potrebbe resettare le aspettative degli investitori e aiutare le azioni dei chip a trovare un fondo.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/21)
 _Aggiornamento registrato il `2026-12-14 06:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [G20-Gipfel: Wie Trump Merz und Europa unter Druck setzt](https://www.politico.eu/podcast/berlin-playbook-podcast/gipfel-in-miami-machtkampf-in-berlin-merz-bei-trump-die-spd-im-fuhrungsstreit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -196,7 +212,7 @@ _Aggiornamento registrato il `2026-12-14 06:00 CET`_
   - 📌 **Sintesi:** La più grande compagnia aerea indiana IndiGo ha cancellato centinaia di voli a causa di un'interruzione globale del servizio Microsoft che ha interrotto le sue operazioni di volo.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
-### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/21)
 _Aggiornamento registrato il `2026-12-14 05:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [L'esperienza di Joe Rogan: i favoriti elettorali francesi abbracciano i nuovi media](https://www.politico.eu/article/joe-rogan-experience-france-election-new-media/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -212,7 +228,7 @@ _Aggiornamento registrato il `2026-12-14 05:00 CET`_
   - 📌 **Sintesi:** Sophie Shulman / CTech: Opmed, che ha costruito una piattaforma di agenti che aiuta i sistemi sanitari a prevedere la domanda, ha raccolto una serie B di 30 milioni di dollari guidata da Viola Growth, portando il suo finanziamento totale a 45 milioni di dollari — L'azienda fondata in Israele si è espansa oltre la programmazione della sala operatoria nella pianificazione della forza lavoro, nella previsione della domanda e nell'allocazione delle risorse.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
-### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/21)
 _Aggiornamento registrato il `2026-12-14 04:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` [39 morti nel terremoto nel nord-ovest della Cina - media statali](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -228,7 +244,7 @@ _Aggiornamento registrato il `2026-12-14 04:00 CET`_
   - 📌 **Sintesi:** Li senti prima di vederli. Un grido frastagliato squarcia il crepuscolo, poi un altro, poi un centinaio, finché i platani lungo il Reno a Colonia o le antiche querce di Richmond Park a Londra ribollono di suono. Poi arrivano i corpi a forma di freccia, incredibilmente verdi contro il cielo grigio ardesia del nord. Cosa ci fanno qui questi parrocchetti dagli anelli di rosa?...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
-### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/21)
 _Aggiornamento registrato il `2026-12-14 03:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [La famiglia dello chef ucciso nell'attacco alla metropolitana di New York chiede unità mentre le manifestazioni lo onorano in tutti gli Stati Uniti](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -245,7 +261,7 @@ _Aggiornamento registrato il `2026-12-14 03:00 CET`_
   - 📌 **Sintesi:** Il caso Lisa Cook ha messo alla prova Jerome Powell. Sta per essere il turno di Kevin Warsh.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
-### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/21)
 _Aggiornamento registrato il `2026-12-14 02:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` [Canada e India taglieranno o elimineranno la maggior parte delle tariffe bilaterali, afferma Carney](https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -262,7 +278,7 @@ _Aggiornamento registrato il `2026-12-14 02:00 CET`_
   - 📌 **Sintesi:** La scorsa settimana il Dow a 30 titoli è sceso del 3,5%, per il secondo calo settimanale consecutivo. Anche l'S&P 500 ha registrato perdite settimanali consecutive, in calo del 3,2%.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
-### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/20)
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/21)
 _Aggiornamento registrato il `2026-12-14 01:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Trump vede il ministro della Difesa saudita, 'allentare la tensione in Iran'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/trump-vede-il-ministro-della-difesa-saudita-allentare-la-tensione-in-iran_99ef5013-8e67-4712-8423-b3ceb62aed2e.html)** — *(ANSA Mondo)*
@@ -278,7 +294,7 @@ _Aggiornamento registrato il `2026-12-14 01:00 CET`_
   - 📌 **Sintesi:** Polvere magica? Ossa di cemento? I filmati d'archivio si mescolano alle leggende locali in questa storia del boom del cemento di Davenport, California - di Aeon Video Guarda su Aeon
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
-### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/20)
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/21)
 _Aggiornamento registrato il `2026-12-14 00:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Xi ha in programma un incontro con Costa e von der Leyen](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/13/xi-ha-in-programma-un-incontro-con-costa-e-von-der-leyen_0734bebe-7674-4f0c-acdf-d52f06719f1e.html)** — *(ANSA Mondo)*
@@ -295,7 +311,7 @@ _Aggiornamento registrato il `2026-12-14 00:00 CET`_
   - 📌 **Sintesi:** Poiché sempre più consumatori fanno acquisti utilizzando l'intelligenza artificiale, sta cambiando il modo in cui interagiscono con i rivenditori e i loro prodotti.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/20)
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/21)
 _Aggiornamento registrato il `2026-12-13 23:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Fonti Ue, 'Costa resterà nella sala per Putin, condannerà la guerra'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/13/fonti-ue-costa-restera-nella-sala-per-putin-condannera-la-guerra_d275effb-e020-4104-9add-e6bc526e355b.html)** — *(ANSA Mondo)*
@@ -311,7 +327,7 @@ _Aggiornamento registrato il `2026-12-13 23:00 CET`_
   - 📌 **Sintesi:** Una crisi convulsiva dissolse il mio senso di sé, ma la consapevolezza rimase. Anni dopo, un filosofo mi aiutò a capire ciò che avevo intravisto: di Webb Wright Leggi su Aeon
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
-### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/21)
 _Aggiornamento registrato il `2026-12-13 22:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Burnham dice che cercherà di affrontare Putin durante una videochiamata al G20](https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -328,7 +344,7 @@ _Aggiornamento registrato il `2026-12-13 22:00 CET`_
   - 📌 **Sintesi:** Natura, Pubblicato online: 11 dicembre 2026; doi:10.1038/d41586-026-04061-4 Lo scienziato capo di Anthropic, Jared Kaplan, parla dell'attenzione dell'azienda alla ricerca biomedica e di come l'azienda non abbia mai pianificato di "risolvere" la matematica.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
+### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/21)
 _Aggiornamento registrato il `2026-12-13 21:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Hamas, 'le dichiarazioni di Lapid sono un modo per occultare i crimini a Gaza'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/hamas-le-dichiarazioni-di-lapid-sono-un-modo-per-occultare-i-crimini-a-gaza_5cba681c-a5dc-4121-8404-bd61a69a76dc.html)** — *(ANSA Mondo)*
