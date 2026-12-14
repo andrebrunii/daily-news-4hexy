@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026
-### «39 morti nel terremoto nel nord-ovest della Cina; Trump vede il ministro della Difesa saudita, 'allentare la tensione · C4ADS, un'organizzazione no-profit DC che ha aiutato il reporting»
+### «G20-Gipfel: Wie Trump Merz und Europa unter Druck setzt; 39 morti nel terremoto nel nord-ovest della Cina · C4ADS, un'organizzazione no-profit DC che ha aiutato il reporting»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-14 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [G20-Gipfel: Wie Trump Merz und Europa unter Druck setzt](https://www.politico.eu/podcast/berlin-playbook-podcast/gipfel-in-miami-machtkampf-in-berlin-merz-bei-trump-die-spd-im-fuhrungsstreit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Mentre il comitato direttivo del G20 si riuniva a Miami, e lui emetteva un forte attacco con Donald Trump, versinkt die SPD nel suo offenen Führungsdebatte. Manuela Schwesig ist als neue Co-Vorsitzende so gut wie gesetzt, doch die Frage, wer an ihrer Seite die Doppelspitze bilden soll, sorgt zusehends für Streit. Era genau a Miami...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [L'ex primo ministro canadese Paul Martin è morto all'età di 88 anni](https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il primo ministro Mark Carney ha detto che Martin "è stato devoto al suo Paese e lascia una straordinaria eredità di servizio pubblico".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Perimeter Compute, che costruisce hub di inferenza GPU negli edifici dell'area metropolitana per l'accesso a bassa latenza ai modelli di frontiera, ha raccolto un seme di 41 milioni di dollari guidato da Prelude Ventures (Ventureburn)](https://www.techmeme.com/261213/p31#a261213p31)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ventureburn: Perimeter Compute, che costruisce hub di inferenza GPU negli edifici dell'area metropolitana per l'accesso a bassa latenza ai modelli di frontiera, ha raccolto un seed da 41 milioni di dollari guidato da Prelude Ventures - Perimeter Compute raccoglie un finanziamento iniziale di 41 milioni di dollari - Perimeter Compute raccoglie 41 milioni di dollari in un round di seed con sottoscrizioni in eccesso.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [La più grande compagnia aerea indiana cancella centinaia di voli a causa dell'interruzione globale di Microsoft](https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La più grande compagnia aerea indiana IndiGo ha cancellato centinaia di voli a causa di un'interruzione globale del servizio Microsoft che ha interrotto le sue operazioni di volo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-14 05:00 CET`_
