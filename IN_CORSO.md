@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/20)
+_Aggiornamento registrato il `2026-12-14 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Tajani, 'pronti a una presenza militare in Libano dopo Unifil'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/tajani-pronti-a-una-presenza-militare-in-libano-dopo-unifil_f83d0cac-d4ce-4d66-a728-22982bcde65b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Sotto bandiera Onu o Ue. 'Prima la missione, poi chi comanda'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [Wie Meloni die Verhandlungen über die ETS-Reform kippte](https://www.politico.eu/article/wie-meloni-die-verhandlungen-ueber-die-ets-reform-kippte/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Rechte Regierungen in Europa wollen ein deutlich schwächeres Emissionshandelssystem. Sie sind ihrem Ziel näher denn je.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Il fornitore cinese di server sostenuto dallo stato H3C sta dimezzando la sua garanzia di credito per acquistare chip Nvidia a 1 miliardo di dollari per il periodo da aprile 2027 a maggio 2029, mentre le aziende si preparano ai freni degli Stati Uniti (Cheng Leng/Financial Times)](https://www.techmeme.com/261214/p13#a261214p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Cheng Leng / Financial Times: Il fornitore cinese di server H3C sostenuto dallo stato sta dimezzando la sua garanzia di credito per acquistare chip Nvidia a 1 miliardo di dollari per il periodo da aprile 2027 a maggio 2029, mentre le aziende si preparano ai vincoli statunitensi - Il fornitore di server H3C dimezza la garanzia di credito per gli ordini delle filiali mentre le aziende si preparano a controlli più severi da parte degli Stati Uniti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `⚡ Futuro & Deep Tech` [I medici vengono pagati 500 dollari l’ora per creare cloni di intelligenza artificiale di se stessi](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Le aziende farmaceutiche pagano miliardi di dollari ai medici ogni anno per ricerche di mercato, cercando di capire perché prescrivono in quel modo, ma un'ondata di startup scommette che proveranno un approccio più economico e veloce: pagare per intervistare i cloni di intelligenza artificiale di quei medici invece di quelli veri. Le startup intervistano i medici…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
 _Aggiornamento registrato il `2026-12-14 11:00 CET`_
