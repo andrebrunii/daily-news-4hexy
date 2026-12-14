@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
+_Aggiornamento registrato il `2026-12-14 09:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [La Gran Bretagna afferma che l’intelligence russa ha condotto un attacco informatico al settore energetico del Regno Unito](https://www.politico.eu/article/britain-concludes-russian-intelligence-conducted-cyberattack-on-uk-energy-sector/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il primo ministro Andy Burnham ha annunciato la scoperta prima del vertice del G20 a Miami.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `💶 Macro & Finanza UE` [Il prezzo dell'oro scende sui mercati, a 3,714 dollari l'oncia](https://www.ansa.it/sito/notizie/economia/2026/12/14/il-prezzo-delloro-scende-sui-mercati-a-3714-dollari-loncia_5a6351e8-db0d-4c22-b543-493f442eb8e8.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Ribasso dello 0,45% dopo recupero listini azionari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🤖 IA & Frontiera Tech` [Le restrizioni cinesi all’esportazione di terre rare hanno fatto lievitare i prezzi all’estero, con alcuni elementi che costano 100 volte di più che in Cina, minacciando le forniture per il boom dell’intelligenza artificiale (Keith Bradsher/New York Times)](https://www.techmeme.com/261214/p7#a261214p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Keith Bradsher / New York Times: Le restrizioni cinesi all'esportazione di terre rare hanno fatto impennare i prezzi all'estero, con alcuni elementi che costano 100 volte di più che in Cina, minacciando le forniture per il boom dell'intelligenza artificiale. I prezzi di alcuni metalli sono saliti a più di 100 volte il loro prezzo in Cina e le interruzioni dell'offerta potrebbero minacciare la produzione dei chip avanzati di Nvidia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `💶 Macro & Finanza UE` [Borsa di Tokyo chiude in forte aumento (+1,94%)](https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-di-tokyo-chiude-in-forte-aumento-194_a687854f-472f-4ab1-a611-ea928f11f63e.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Rimbalzo dei titoli tecnologici e dai dati positivi del Tankan
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/20)
 _Aggiornamento registrato il `2026-12-14 08:00 CET`_
