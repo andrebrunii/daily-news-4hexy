@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 15 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-14 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Lula decreta tre giorni di lutto nazionale per la morte del leader indigeno Raoni](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/14/lula-decreta-tre-giorni-di-lutto-nazionale-per-la-morte-del-leader_86781b8d-650f-4d68-888f-125b5a224114.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente: 'Un gigante, un riferimento per difendere l'ambiente'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il finlandese Stubb prevede una “catastrofe dell’intelligenza artificiale” entro i prossimi 6 mesi](https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Le aziende devono “lavorare insieme per assicurarsi che i modelli di frontiera non diventino dilaganti”, ha detto il presidente finlandese ai leader mondiali a Miami.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[3] `💻 Tecnologia & Cyber` [L’incombente carenza di trasporto degli astronauti non è più teorica](https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Solo Vast Space ha assicurato il trasporto per la sua missione sulla ISS.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `⚡ Futuro & Deep Tech` [L’economia dei cloni dell’intelligenza artificiale](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa storia è apparsa originariamente su The Algorithm, la nostra newsletter settimanale sull'intelligenza artificiale. Per ricevere prima storie come questa nella tua casella di posta, iscriviti qui. In ottobre ho avuto una telefonata adorabile ma inquietante con Brian Michel, un nefrologo semi-in pensione (cioè un medico che lavora sui reni), dalla sua casa nel New Jersey. Ero…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-14 21:00 CET`_
