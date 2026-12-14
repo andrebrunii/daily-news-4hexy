@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
+_Aggiornamento registrato il `2026-12-14 10:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [G20 a Miami nel golf resort di Trump: Putin in video, 'foto di famiglia' delicata](https://it.euronews.com/2026/12/14/g20-a-miami-nel-golf-resort-di-trump-putin-in-video-foto-di-famiglia-delicata)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Buongiorno. Angela Skujins cura la newsletter nell’ultima settimana lavorativa del 2026. Oggi: la diplomazia da campo da golf di Trump, un imbarazzante photo-op al G20, i tentativi di Bruxelles di rilanciare i rapporti con Gerusalemme e di allentare la presa economica di Pechino. Andiamo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌍 Geopolitica & Mondo` [Cremlino, 'al G20 si parla solo di economia'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/cremlino-al-g20-si-parla-solo-di-economia_0b1a01b8-f76a-47ab-85d6-2d1565e00a61.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il portavoce conferma l'intervento di Putin online
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Mimit, prezzi carburanti in lieve calo, benzina a 1,882](https://www.ansa.it/sito/notizie/economia/2026/12/14/mimit-prezzi-carburanti-in-lieve-calo-benzina-a-1882_81148bdf-571e-4e94-81e6-5f5e1c3c8030.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-10 10:00 CET).
+  - 📌 **Sintesi:** Gasolio a 2,155. Su autostrada benzina a 1,919
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🏦 Mercati Globali` [Il Regno Unito afferma che è “quasi certo” che dietro l’attacco informatico energetico ci sia la Russia](https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** L’impatto dell’attacco informatico è stato limitato e non ha minacciato l’approvvigionamento energetico della Gran Bretagna, ma “l’intento ostile era chiaro”, ha affermato il governo britannico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/20)
 _Aggiornamento registrato il `2026-12-14 09:00 CET`_
