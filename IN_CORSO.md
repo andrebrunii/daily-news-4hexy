@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--14-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
+_Aggiornamento registrato il `2026-12-14 03:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [La famiglia dello chef ucciso nell'attacco alla metropolitana di New York chiede unità mentre le manifestazioni lo onorano in tutti gli Stati Uniti](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-13 02:00 CET).
+  - 📌 **Sintesi:** Sabato si sono svolte più di 100 manifestazioni in almeno 84 città mentre i manifestanti chiedevano responsabilità per l'uccisione di Liang Jie Cai, noto anche come Jacky.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Rio de Janeiro annuncia operazione 'tolleranza zero' contro il crimine nelle spiagge](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/13/rio-de-janeiro-annuncia-operazione-tolleranza-zero-contro-il-crimine-nelle-spiagge_7d776a28-69ef-436c-9efd-20231366b46c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Con l'avvio della stagione estiva incrementate misure di sicurezza e presenza polizia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Come l'ETF con leva SK Hynix 2x di CSOP è aumentato del 1.300% in sei mesi fino a raggiungere quasi 17 miliardi di dollari in asset, per poi crollare dell'80% e spingendo nuove regole in Corea del Sud e Hong Kong (Charlotte Yang/Bloomberg)](https://www.techmeme.com/261213/p23#a261213p23)** — *(Techmeme)*
+  - 📌 **Sintesi:** Charlotte Yang / Bloomberg: Come l'ETF con leva SK Hynix 2x di CSOP è cresciuto del 1.300% in sei mesi fino a raggiungere quasi 17 miliardi di dollari di asset, per poi crollare dell'80% e spingendo nuove regole in Corea del Sud e Hong Kong — Pochi investimenti hanno catturato il boom e il crollo del commercio dell'intelligenza artificiale di quest'anno come le scommesse sui prodotti con leva...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🏦 Mercati Globali` [Warsh della Fed potrebbe non essere in grado di evitare il caso Cook ancora per molto](https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il caso Lisa Cook ha messo alla prova Jerome Powell. Sta per essere il turno di Kevin Warsh.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/20)
 _Aggiornamento registrato il `2026-12-14 02:00 CET`_
