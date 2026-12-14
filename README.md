@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 14 Dicembre 2026
 ### «Il Parlamento prepara una guerra per la fine dell’UE; Il terremoto in Cina uccide 61 persone mentre i soccorritori cercano · Le restrizioni cinesi all’esportazione di terre rare hanno fatto»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--14_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-14 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Cremlino, Putin si collegherà ma non parteciperà al dibattito sull'Ucraina al G20](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/14/cremlino-putin-si-colleghera-ma-non-partecipera-al-dibattito-sullucraina-al-g20_929d153b-4722-4be7-8f9a-8d90874f5b1c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Peskov, 'come sapete, il G20 è incentrato sull'economia, sull'economia globale'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌐 Scacchiere Globale` [Corri per trovare sopravvissuti mentre dozzine temono di essere intrappolati nella miniera di carbone dell'India](https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Si teme che almeno 40 lavoratori siano rimasti intrappolati sottoterra dopo un'esplosione in una miniera di carbone nel Bengala occidentale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Borsa: l'Europa avanti in cauto rialzo, sale il petrolio](https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-avanti-in-cauto-rialzo-sale-il-petrolio_ab9c83b3-31c2-4545-9c2c-883ad500409f.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-10 15:00 CET).
+  - 📌 **Sintesi:** Milano +0,47%, spread stabile a 101 punti, calano il gas e l'euro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [La Corea del Sud, uno dei principali mercati per l’intelligenza artificiale a pagamento, prevede di lanciare servizi di intelligenza artificiale gratuiti e sostenuti dallo stato con SK Telecom, KT e Kakao, utilizzando i modelli di intelligenza artificiale Kakao e LG (Reuters)](https://www.techmeme.com/261214/p12#a261214p12)** — *(Techmeme)*
+  - 📌 **Sintesi:** Reuters: La Corea del Sud, uno dei principali mercati per l'intelligenza artificiale a pagamento, prevede di implementare servizi di intelligenza artificiale gratuiti e sostenuti dallo stato con SK Telecom, KT e Kakao, utilizzando i modelli di intelligenza artificiale Kakao e LG. La Corea del Sud ha svelato i dettagli di un servizio di intelligenza artificiale gratuito e sostenuto dal governo che sarà disponibile da martedì...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-14 10:00 CET`_
