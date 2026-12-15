@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
 ### «L'UE-Handelskommissar reist wegen MATCH-Act im Januar nach DC; Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-15 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Egitto lancia campagna per attrarre turisti in 7 Paesi tra cui l'Italia](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/15/egitto-lancia-campagna-per-attrarre-turisti-in-7-paesi-tra-cui-litalia_31f7bf29-d8c7-4c0e-97e8-8819d46084d3.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Mirata ad ogni singolo mercato e target, promozione a tappeto anche in Russia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🇪🇺 Unione Europea & Policy` [Compagnia della Destra: i partiti Meloni e Le Pen programmano un evento su Tolkien a Bruxelles](https://www.politico.eu/article/lord-of-the-rings-right-wing-meloni-le-pen-tolkien-event/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Un anello per riunirli tutti e in Belgio legarli.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Una bozza di comunicato del G20 si riferisce all'IA come "Super Intelligenza" nel testo; in una nota si legge che ha adottato la terminologia "per rispetto della presidenza americana" (Alberto Nardelli/Bloomberg)](https://www.techmeme.com/261215/p28#a261215p28)** — *(Techmeme)*
+  - 📌 **Sintesi:** Alberto Nardelli / Bloomberg: Una bozza di comunicato del G20 nel testo fa riferimento all'IA come “Super Intelligenza”; una nota a piè di pagina dice che ha adottato la terminologia “per rispetto della presidenza degli Stati Uniti” – La parte più notevole del comunicato del G20 si trova in una nota a piè di pagina, che dice che…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💻 Tecnologia & Cyber` [Così tanti satelliti, così pochi razzi: 6 idee per risolvere la crisi dei lanci](https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Nonostante l’eccesso di satelliti, nessuno è pronto a intervenire per SpaceX.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-15 15:00 CET`_
