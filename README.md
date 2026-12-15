@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
-### «Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad; Garantire un accordo sul bilancio dell’UE sarà “una sfida”, afferma · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
+### «Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad; Putin attacca le sanzioni e riscrive la guerra, Meloni: "Ora faccia · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-15 03:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Putin attacca le sanzioni e riscrive la guerra, Meloni: "Ora faccia la pace"](https://it.euronews.com/2026/12/14/putin-attacca-le-sanzioni-e-riscrive-la-guerra-meloni-ora-faccia-la-pace)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Al G20 di Miami Putin difende la guerra in Ucraina e accusa le sanzioni occidentali di danneggiare l'Europa. Meloni, Macron e Merz chiedono a Mosca di fermare le ostilità
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌍 Geopolitica & Mondo` [Messico, la Basilica di Guadalupe accoglie oltre 13 milioni di pellegrini](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/messico-la-basilica-di-guadalupe-accoglie-oltre-13-milioni-di-pellegrini_e18f8b63-239d-4fb8-adf8-0759d7402f84.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Si chiude senza incidenti gravi il dispositivo di sicurezza durato nove giorni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [Una coalizione bipartisan di 24 stati, guidata da Ohio e New York, fa causa alla CFTC, sostenendo che le sue nuove regole sul mercato delle previsioni consentono illegalmente le scommesse sportive (Marshall Cohen/CNN)](https://www.techmeme.com/261214/p55#a261214p55)** — *(Techmeme)*
+  - 📌 **Sintesi:** Marshall Cohen / CNN: Una coalizione bipartisan di 24 stati, guidata da Ohio e New York, fa causa alla CFTC, sostenendo che le sue nuove regole del mercato delle previsioni consentono illegalmente le scommesse sportive - Una dozzina di stati gestiti dai repubblicani hanno collaborato con strenui critici del presidente Donald Trump per citare in giudizio la sua amministrazione lunedì...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Gli azionisti di Trump Media approvano la fusione con la società di fusione nucleare a corto di liquidità](https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-14 19:00 CET).
+  - 📌 **Sintesi:** Gli azionisti della società di media del presidente Trump hanno approvato una fusione con lo sviluppatore di fusione nucleare TAE che deve ancora sviluppare un reattore commercialmente valido.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-15 02:00 CET`_
