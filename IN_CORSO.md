@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 15 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/20)
+_Aggiornamento registrato il `2026-12-15 14:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [La Banca d’Inghilterra non ha piani specifici per far scoppiare una bolla basata sull’intelligenza artificiale](https://www.politico.eu/article/uk-bank-of-england-no-specific-plans-ai-bubble-pop/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Si tratta di un allontanamento dalla pratica precedente relativa ai rischi per la stabilità finanziaria.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Media, il presidente del Nicaragua ancora ricoverato in ospedale](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/media-il-presidente-del-nicaragua-ancora-ricoverato-in-ospedale_552f25ab-5353-4db2-9120-405ce276dee5.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-12 07:00 CET).
+  - 📌 **Sintesi:** Dopo un ulteriore peggioramento. La prognosi di Ortega resta riservata
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [L'Eurocamera allenta la stretta sulle emissioni auto, più flessibilità](https://www.ansa.it/sito/notizie/economia/2026/12/15/leurocamera-allenta-la-stretta-sulle-emissioni-auto-piu-flessibilita_7c1e4490-0890-48ad-bc74-be7919bc5f0c.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Dietrofront sullo stop ai motori termici dal 2035. Ora il negoziato con i Paesi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🏦 Mercati Globali` [Pfizer presenta previsioni deboli per il 2027, prevedendo un impatto di 5 miliardi di dollari dalla scadenza dei brevetti](https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La società ha specificamente citato un calo delle entrate di 5 miliardi di dollari anno su anno l’anno prossimo a causa della perdita di esclusività di alcuni prodotti più vecchi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/20)
 _Aggiornamento registrato il `2026-12-15 13:00 CET`_
