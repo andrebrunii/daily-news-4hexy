@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
 ### «L'UE-Handelskommissar reist wegen MATCH-Act im Januar nach DC; Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-15 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Cremlino, 'critiche europee a Putin prevedibili, totale negazione della Russia'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/cremlino-critiche-europee-a-putin-prevedibili-totale-negazione-della-russia_803fce51-9d76-4150-ad78-1549f12c7ab9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `📈 Economia & Mercati` [Bagnoli, pronta la variante per colmata e case](https://www.ilsole24ore.com/art/bagnoli-pronta-variante-colmata-e-case-AJd87ylC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** È pronta la variante urbanistica al PRARU di Bagnoli e sarà inoltrata entro il 20 dicembre al fine di riattivare, entro l’anno, la procedura integrata Via/Vas presso il ministero dell’Ambiente....
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🏛️ Filosofia & Idee` [Limiti strutturali](https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** AlphaFold è il più grande dono dell’intelligenza artificiale alla scienza. Ma prevedere la forma di una proteina non è la stessa cosa che capire perché si piega - di Gregor Greslehner Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` [Borsa: Milano amplia il calo, Ftse Mib -1,13%](https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-milano-amplia-il-calo-ftse-mib-113_8b32d126-d260-4145-9ca6-3989a10f9e75.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Affondano Prysmian, St e Technoprobe
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-15 12:00 CET`_
