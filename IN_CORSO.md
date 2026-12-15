@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 15 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
+_Aggiornamento registrato il `2026-12-15 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Die gebrochenen Wahlversprechen des Ulrich Siegmund](https://www.politico.eu/podcast/berlin-playbook-podcast/die-gebrochenen-wahlversprechen-des-ulrich-siegmund/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Ulrich Siegmunds erste Woche an der Macht in Sachsen-Anhalt gleicht einem harten Realitätscheck. Zwar feiert der AfD-Regierungschef sein 100-Tage-Programm, doch erste zentrale Wahlversprechen sind schon abgeschwächt oder gebrochen. Weil die eigene Mehrheit fehlt, analysiert Pauline von Pezold, wo das BSW der AfD zur Macht verhilft e wo die...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Shock in Oklahoma, donna di 70 anni colpita con il taser da un poliziotto](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/15/shock-in-oklahoma-donna-di-70-anni-colpita-con-il-taser-da-un-poliziotto_fca961b1-0432-469c-8acb-a3704cd8896d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Durante un controllo stradale. Si dimettono tutti gli agenti della cittadina
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🏦 Mercati Globali` [Le azioni di Nvidia cancellano tutti i guadagni da quando Jensen Huang è tornato come CEO](https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le azioni di Nvidia sono scese del 3,1% a 123,62 dollari, la chiusura più bassa da maggio 2025, cancellando tutti i guadagni da quando la società ha annunciato il ritorno di Jensen Huang come CEO.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🔭 Ricerca & Spazio` [Potrebbe essere necessario riscrivere i libri di testo di chimica dopo che gli scienziati hanno sfidato un concetto vecchio di un secolo](https://www.sciencedaily.com/releases/2026/12/261214203256.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Un concetto fondamentale insegnato nelle classi di chimica di tutto il mondo per quasi un secolo potrebbe essere imperfetto. Utilizzando la moderna modellazione computerizzata, un ricercatore australiano-britannico Il team di ricerca ha scoperto che la spiegazione tradizionale di come si comportano gli elettroni all’interno delle molecole, nota come effetto induttivo, non riesce a corrispondere alle prove attuali in casi importanti. I ricercatori...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/20)
 _Aggiornamento registrato il `2026-12-15 05:00 CET`_
