@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
 ### «Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad; Putin attacca le sanzioni e riscrive la guerra, Meloni: "Ora faccia · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-15 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Per le imprese di Brescia sale a due miliardi (+53%) la bolletta dell’energia](https://www.ilsole24ore.com/art/per-imprese-brescia-sale-due-miliardi-53percento-bolletta-dell-energia-AJOIV0lC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** «Il prossimo anno? Il fatto che non ci sia un segno meno davanti alla previsione è già qualcosa». Consolazione parziale quella di Paolo Streparava , presidente di Confindustria Brescia . Che nel...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[2] `🌍 Geopolitica & Mondo` [Forte esplosione udita a Riad dopo un allarme aereo](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/15/forte-esplosione-udita-a-riad-dopo-un-allarme-aereo_0846c3c5-35a5-4c46-a8c4-42f591c5658d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La protezione civile dell'Arabia Saudita aveva lanciato e poi revocato un'allerta
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Quota 64 in manovra con emendamento governo, al via da maggio 2027](https://www.ansa.it/sito/notizie/economia/2026/12/15/quota-64-in-manovra-con-emendamento-governo-al-via-da-maggio-2027_59d4f4c7-10cf-4cf5-b3c8-3b15585f23f2.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** In via sperimentale per il prossimo anno, i requisiti vanno maturati entro il 2026
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🤖 IA & Frontiera Tech` [OpenAI si rivolge ad agenzie pubblicitarie cinesi come BlueMedia, Meetsocial e Tec-Do, che pubblicano annunci per aziende cinesi all'estero, per aumentare le entrate in vista della sua IPO del 2027 (Newley Purnell/Bloomberg)](https://www.techmeme.com/261215/p7#a261215p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Newley Purnell / Bloomberg: OpenAI si avvale di agenzie pubblicitarie cinesi come BlueMedia, Meetsocial e Tec-Do, che pubblicano annunci per aziende cinesi all'estero, per aumentare le entrate in vista della sua IPO nel 2027. OpenAI ha iniziato a rivolgersi a società pubblicitarie cinesi nel tentativo di aumentare le entrate in vista di un debutto sul mercato azionario molto seguito l'anno prossimo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-15 08:00 CET`_
