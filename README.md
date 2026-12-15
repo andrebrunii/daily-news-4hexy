@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
-### «Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad; Garantire un accordo sul bilancio dell’UE sarà “una sfida”, afferma · Fonte: Jensen Huang è stato invitato a una cena con il presidente»
+### «Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad; Garantire un accordo sul bilancio dell’UE sarà “una sfida”, afferma · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-15 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Export del Messico verso l'Italia +151% a ottobre e +36,3% in 10 mesi](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/export-del-messico-verso-litalia-151-a-ottobre-e-363-in-10-mesi_4b7b4265-f547-40d1-ac77-fddc17cc6297.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Nel 2026 l'interscambio bilaterale supera già i 10 miliardi di dollari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [In assenza di risposte, circolano voci su un'esplosione mortale in Serbia](https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Errore umano, guasto meccanico o sabotaggio sponsorizzato dallo Stato: qualunque sia la storia di Prva Iskra, è decisiva.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Tokyo, apertura in ribasso (-0,61%)](https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-tokyo-apertura-in-ribasso-061_f88ca234-c2c7-4734-8857-4ceaa7b0b3f9.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Comparto tecnologico debole. Attesa dati inflazione Usa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha collegato l'avvocato di Nvidia al consigliere per la sicurezza nazionale di Vance, il quale ha affermato che Huang non era una minaccia natsec (New York Times)](https://www.techmeme.com/261214/p54#a261214p54)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha collegato l'avvocato di Nvidia al consigliere per la sicurezza nazionale di Vance, che ha affermato che Huang non era una minaccia per la sicurezza nazionale: Jay Clayton, direttore dell'intelligence nazionale, e Cliff Sims, consigliere per la sicurezza nazionale di JD Vance...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-15 01:00 CET`_
