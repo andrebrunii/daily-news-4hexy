@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-16 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, 'se Zelensky vuole dimettersi, lasciamolo fare'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/trump-se-zelensky-vuole-dimettersi-lasciamolo-fare_c1a76966-f51e-4c7b-9141-215edf99dbbc.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'In molte guerre si sono tenute le elezioni'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `📈 Economia & Mercati` [Lodi, corsa dell’export con valori quintuplicati in 20 anni](https://www.ilsole24ore.com/art/lodi-corsa-dell-export-valori-quintuplicati-20-anni-AJZ7BkmC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Ricavi in crescita e margini sotto pressione. Con una spinta internazionale crescente ben visibile nello scatto dell’export dell’ultimo ventennio, in grado di moltiplicare di oltre cinque volte i valori di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Anthropic descrive in dettaglio sette principi per le leggi che richiedono valutatori integrati presso le società di intelligenza artificiale di frontiera, inclusa la possibilità che i governi agiscano in base ai risultati dei valutatori (Anthropic)](https://www.techmeme.com/261215/p44#a261215p44)** — *(Techmeme)*
+  - 📌 **Sintesi:** Anthropic: Anthropic descrive in dettaglio sette principi per le leggi che richiedono valutatori integrati presso le aziende di intelligenza artificiale di frontiera, inclusa la possibilità che i governi agiscano in base ai risultati dei valutatori. Man mano che i modelli di intelligenza artificiale diventano più potenti, il pubblico non dovrebbe essere costretto a credere in parola agli sviluppatori che questi sistemi sono sicuri.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [I problemi dell’intelligenza artificiale di Wikipedia: la domanda di hardware triplica i costi, mentre la raschiatura mette a dura prova i server](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** La Wikimedia Foundation deve ora pagare di più per gestire 2.500 dei propri server.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-15 23:00 CET`_
