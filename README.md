@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
 ### «Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad; Putin attacca le sanzioni e riscrive la guerra, Meloni: "Ora faccia · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-15 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [L’impennata elettorale di Lisnard in Francia travolge la sua piccola squadra elettorale](https://www.politico.eu/article/david-lisnard-campaign-struggles-manage-rapid-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il personale del candidato emergente deve affrontare un carico di lavoro scoraggiante.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Guterres lamenta l’aggravarsi del conflitto e della divisione in occasione dell’addio alle Nazioni Unite](https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Non c'è ancora un successore per il Segretario generale, che lascerà l'incarico alla fine di questo mese.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🔭 Ricerca & Spazio` [Il comune farmaco per il diabete combatte l’infiammazione dannosa per il cuore in sole due settimane](https://www.sciencedaily.com/releases/2026/12/261214013832.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Una classe popolare di farmaci per il diabete può proteggere il cuore in modi che vanno ben oltre l’abbassamento della glicemia e la promozione della perdita di peso. I ricercatori hanno dimostrato per la prima volta negli esseri umani che un inibitore SGLT2 può ridurre significativamente i cluster di cellule infiammatorie implicati nelle malattie cardiovascolari in sole due settimane. Anche il farmaco...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `🏛️ Filosofia & Idee` [Assolutismo liberale](https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Il grande e incompreso Louis Hartz avvertì che il liberalismo americano, considerato una fede nazionale, non lascia spazio al dissenso - di Harvey Neptune Leggi su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-15 04:00 CET`_
