@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
 ### «L'UE-Handelskommissar reist wegen MATCH-Act im Januar nach DC; Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-15 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, voglio ringraziare Bocelli e la sua famiglia per l'esibizione a Mar-a-Lago](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/15/trump-voglio-ringraziare-bocelli-e-la-sua-famiglia-per-lesibizione-a-mar-a-lago_e074229f-9af0-451c-8332-393c413450cd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Per la cena del G20
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇪🇺 Unione Europea & Policy` [Merz liquida la presenza di Putin al G20 definendola “un completo fallimento”](https://www.politico.eu/article/germany-friedrich-merz-on-vladimir-putin-g20-appearance-failure/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il vertice del G20 ha portato a un ampio appello a Mosca affinché accetti finalmente i colloqui di pace, ha detto il cancelliere tedesco.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🔭 Ricerca & Spazio` [Uno scorpione grande quanto un tavolino vagava per la Terra prima che esistessero gli alberi](https://www.sciencedaily.com/releases/2026/12/261214203434.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno confermato che un predatore preistorico lungo un metro era il più grande scorpione mai esistito, risolvendo un mistero fossile durato più di 150 anni. L'enorme creatura visse 415 milioni di anni fa, prima ancora che gli alberi si fossero evoluti. Le prove fossili suggeriscono che potrebbe essersi spostato tra l'acqua e la terra. Le sue notevoli dimensioni sfidano...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [La scienza della fiducia nel corpo: come l’interocezione modella la salute mentale e il benessere](https://bigthink.com/perception-box/the-science-of-body-trust-how-interoception-shapes-mental-health-and-well-being/)** — *(Big Think)*
+  - 📌 **Sintesi:** Prenditi un momento per sederti fermo e rivolgere la tua attenzione verso l'interno. Ti senti a casa nel tuo corpo o irrequieto? Pensi che il tuo corpo sia un luogo sicuro o vuoi sfuggirgli? Ti senti connesso alle sensazioni del tuo corpo o non sei sicuro di cosa significhino? Le tue risposte a queste domande aiutano a determinare il tuo punteggio in quella che gli esperti chiamano "fiducia nel corpo", il...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-15 16:00 CET`_
