@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
 ### «Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad; Garantire un accordo sul bilancio dell’UE sarà “una sfida”, afferma · Fonte: Jensen Huang è stato invitato a una cena con il presidente»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-15 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Urupabol, Bolivia, Uruguay e Paraguay firmano la Dichiarazione di Tarija](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/urupabol-bolivia-uruguay-e-paraguay-firmano-la-dichiarazione-di-tarija_f5a29145-b1a5-4748-bc9c-4fbed4c0e698.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Intesa su idrovia, trasporti ed energia. Il Brasile partecipa come invitato speciale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[2] `🌐 Scacchiere Globale` [Il nuovo gabinetto israeliano approva l'inchiesta sull'attacco del 7 ottobre 2023](https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** È la prima volta che Israele indagherà sugli errori delle autorità che hanno reso possibile l'attacco mortale guidato da Hamas.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🏦 Mercati Globali` [Oracle batte in termini di utili e guidance mentre i ricavi del cloud salgono dell'80%](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Oracle ha presentato il suo rapporto trimestrale sugli utili in un contesto difficile poiché i costi di capitale sono in aumento.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: in un primo momento, Anthropic ha accettato di sovvenzionare il finanziamento per un data center, coprendo i costi degli interessi superiori a un rendimento dell'8,6% su un'obbligazione spazzatura TeraWulf da 5,25 miliardi di dollari (Bloomberg)](https://www.techmeme.com/261214/p53#a261214p53)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Fonti: in un primo momento, Anthropic ha accettato di sovvenzionare il finanziamento per un data center, coprendo i costi degli interessi superiori a un rendimento dell'8,6% su un titolo spazzatura TeraWulf da 5,25 miliardi di dollari — Anthropic PBC ha accettato di coprire parte degli interessi passivi su un finanziamento da 5,25 miliardi di dollari per un data center che prenderà in affitto da TeraWulf Inc....
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-15 00:00 CET`_
