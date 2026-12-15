@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
 ### «Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad; Putin attacca le sanzioni e riscrive la guerra, Meloni: "Ora faccia · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-15 07:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Crociere, il 2026 è stato l’anno più caro di sempre](https://www.ilsole24ore.com/art/crociere-2026-e-stato-l-anno-piu-caro-sempre-AJRmz7lC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il 2026 è stato l’anno più caro di sempre per prenotare una crociera. È quanto dai dati, relativi al periodo 1 gennaio - 10 dicembre 2026, dell’Osservatorio di Ticketcrociere (agenzia...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’Europa ha finalmente parlato con Putin al G20: lui semplicemente non ha ascoltato](https://www.politico.eu/article/europe-vladimir-putin-g20-summit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I leader europei volevano sfidare il presidente russo; si è disconnesso prima che ne avessero la possibilità.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [NetBox Labs, con sede a New York, che fornisce software open source per la gestione delle reti di data center, ha raccolto una serie C da 85 milioni di dollari guidata da Lead Edge Capital (Maria Deutscher/SiliconANGLE)](https://www.techmeme.com/261215/p3#a261215p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Maria Deutscher / SiliconANGLE: NetBox Labs con sede a New York, che fornisce software open source per la gestione di reti di data center, ha raccolto una serie C di 85 milioni di dollari guidata da Lead Edge Capital - NetBox Labs Inc., un fornitore di software open source per la gestione di reti di data center, ha rivelato oggi di aver raccolto 85 milioni di dollari in finanziamenti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Trump definisce l’accordo commerciale da 500 miliardi di dollari con l’India “uno dei più grandi di sempre”. Ecco 3 grandi takeaway](https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Nonostante gli annunci entusiastici da entrambe le parti, i dettagli sull’accordo sono scarsi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-15 06:00 CET`_

@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 15 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/20)
+_Aggiornamento registrato il `2026-12-15 07:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Crociere, il 2026 è stato l’anno più caro di sempre](https://www.ilsole24ore.com/art/crociere-2026-e-stato-l-anno-piu-caro-sempre-AJRmz7lC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il 2026 è stato l’anno più caro di sempre per prenotare una crociera. È quanto dai dati, relativi al periodo 1 gennaio - 10 dicembre 2026, dell’Osservatorio di Ticketcrociere (agenzia...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’Europa ha finalmente parlato con Putin al G20: lui semplicemente non ha ascoltato](https://www.politico.eu/article/europe-vladimir-putin-g20-summit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I leader europei volevano sfidare il presidente russo; si è disconnesso prima che ne avessero la possibilità.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [NetBox Labs, con sede a New York, che fornisce software open source per la gestione delle reti di data center, ha raccolto una serie C da 85 milioni di dollari guidata da Lead Edge Capital (Maria Deutscher/SiliconANGLE)](https://www.techmeme.com/261215/p3#a261215p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Maria Deutscher / SiliconANGLE: NetBox Labs con sede a New York, che fornisce software open source per la gestione di reti di data center, ha raccolto una serie C di 85 milioni di dollari guidata da Lead Edge Capital - NetBox Labs Inc., un fornitore di software open source per la gestione di reti di data center, ha rivelato oggi di aver raccolto 85 milioni di dollari in finanziamenti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Trump definisce l’accordo commerciale da 500 miliardi di dollari con l’India “uno dei più grandi di sempre”. Ecco 3 grandi takeaway](https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Nonostante gli annunci entusiastici da entrambe le parti, i dettagli sull’accordo sono scarsi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/20)
 _Aggiornamento registrato il `2026-12-15 06:00 CET`_
