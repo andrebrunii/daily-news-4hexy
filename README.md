@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
-### «Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad; Putin attacca le sanzioni e riscrive la guerra, Meloni: "Ora faccia · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
+### «L'UE-Handelskommissar reist wegen MATCH-Act im Januar nach DC; Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-15 10:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [ABB investe 110 milioni di dollari in Italia per potenziare il sito di Frosinone](https://www.ilsole24ore.com/art/abb-investe-110-milioni-dollari-italia-potenziare-sito-frosinone-AJ1P6GmC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** ABB investirà 200 milioni di dollari per ampliare la capacità produttiva europea destinata alle infrastrutture critiche energetiche e alle tecnologie di elettrificazione, e rispondere alla crescente domanda da parte del...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [L'UE-Handelskommissar reist wegen MATCH-Act im Januar nach DC](https://www.politico.eu/article/eu-handelskommissar-reist-wegen-match-act-im-januar-nach-dc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Brüssel unternimmt einen wohl letzten Versuch, um zu verhindern, dass US-Chip-Beschränkungen gegenüber China auf europäische Unternehmen ausgeweitet werden.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[3] `🤖 IA & Frontiera Tech` [Roblox inizia a testare annunci video pre-roll ignorabili per una piccola percentuale dei suoi utenti mobili su alcuni giochi free-to-play, offrendo ai creatori una quota di compartecipazione alle entrate del 70% (Alexander Lee/GamesBeat)](https://www.techmeme.com/261215/p8#a261215p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Alexander Lee / GamesBeat: Roblox inizia a testare annunci video pre-roll ignorabili per una piccola percentuale dei suoi utenti mobili su alcuni giochi free-to-play, offrendo ai creatori una quota di entrate del 70%: Hollywood & Games torna a Los Angeles il 10 dicembre. Dopo l'uscita miliardaria di GTA, 200 dirigenti si riuniranno...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `⚡ Futuro & Deep Tech` [L’intelligenza artificiale ha insegnato ai robot a pensare. Ora devono imparare a muoversi.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** I robot di oggi sono bravissimi nella pianificazione, ma non riescono a eseguire questi piani in modo affidabile o abbastanza veloce. Nessuna comprensione semantica, dati Internet o video di persone che svolgono attività risolveranno questo problema, e nemmeno guardare una persona. Ogni lavoro deve essere praticato sul corpo del robot. Per capire perché, guarda...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-15 09:00 CET`_
