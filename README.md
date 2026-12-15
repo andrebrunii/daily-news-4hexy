@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
 ### «L'UE-Handelskommissar reist wegen MATCH-Act im Januar nach DC; Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-15 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [La presidente della Cpi non sarà a Strasburgo per ricevere il Premio Sacharov](https://www.ansa.it/sito/notizie/mondo/africa/2026/12/15/la-presidente-della-cpi-non-sara-a-strasburgo-per-ricevere-il-premio-sacharov_27b80aa4-9f62-43a2-9fe7-b66e4e30db24.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La Corte parla di 'circostanze impreviste' per Tomoko Akane
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Qual è la posta in gioco quando Trump e Xi si incontrano per la quarta volta quest’anno?](https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La loro relazione deve affrontare diversi ostacoli mentre si preparano a incontrarsi per la quarta e ultima volta quest'anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Oracle afferma di aver completato un data center per OpenAI ad Abilene, in Texas, prima del previsto; altri progetti OpenAI nel New Mexico e nel Wisconsin subiscono gravi ritardi (Rafe Rosner-Uddin/Financial Times)](https://www.techmeme.com/261215/p11#a261215p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Rafe Rosner-Uddin / Financial Times: Oracle afferma di aver completato un data center per OpenAI ad Abilene, in Texas, prima del previsto; altri progetti OpenAI in New Mexico e Wisconsin sono gravemente ritardati - Il gruppo Database riporta ricavi migliori del previsto nell'ultimo trimestre - Le azioni Oracle sono aumentate dopo che il colosso tecnologico ha registrato risultati più forti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` `🔄 AGGIORNAMENTO` [Nota di ritrazione: la modifica della base in vivo di Chd3 salva anomalie comportamentali nei topi](https://www.nature.com/articles/s41586-026-11525-0)** — *(Nature Research)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-15 04:00 CET).
+  - 📌 **Sintesi:** Natura, Pubblicato online: 15 dicembre 2026; doi:10.1038/s41586-026-11525-0 Nota di ritrattazione: la modifica di base in vivo di Chd3 salva anomalie comportamentali nei topi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-15 11:00 CET`_
