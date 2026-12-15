@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+_Aggiornamento registrato il `2026-12-15 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Argentina, chiesto l'arresto internazionale di Laureano Ortega](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/argentina-chiesto-larresto-internazionale-di-laureano-ortega_23887552-f9d8-40a5-baf2-f13303ac4838.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il figlio del leader nicaraguense è accusato di finanziare la repressione nel suo Paese
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [Burnham sostiene l’ambasciatore negli Stati Uniti dopo la “deplorevole” fuga di notizie delle osservazioni di Trump](https://www.politico.eu/article/uk-andy-burnham-backs-us-ambassador-regrettable-leak-donald-trump-remarks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il governo del Regno Unito ha avviato un'indagine su come è stato reso pubblico il promemoria di Christian Turner.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: un dirigente di Microsoft ha detto allo staff che Copilot ora ha oltre 80 milioni di utenti commerciali settimanali tra livelli a pagamento e gratuiti, più del doppio rispetto a un anno fa (Brody Ford/Bloomberg)](https://www.techmeme.com/261215/p40#a261215p40)** — *(Techmeme)*
+  - 📌 **Sintesi:** Brody Ford / Bloomberg: Fonti: un dirigente di Microsoft ha detto allo staff che Copilot ora ha oltre 80 milioni di utenti commerciali settimanali tra livelli a pagamento e gratuiti, più del doppio della cifra rispetto a un anno fa: l'assistente AI Copilot di Microsoft Corp. ha ora oltre 80 milioni di utenti commerciali a settimana, ha detto un dirigente durante una riunione interna...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [I legislatori del Texas implorano Trump per un “approccio Operazione Warp Speed” contro l’ondata di vermi](https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Dall'inizio di novembre i casi di mosche parassite sono triplicati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
 _Aggiornamento registrato il `2026-12-15 21:00 CET`_
