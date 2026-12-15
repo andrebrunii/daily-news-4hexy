@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 15 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/20)
+_Aggiornamento registrato il `2026-12-15 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Argentina, il governo firma con gli Usa il Patto di prosperità tecnologica](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/argentina-il-governo-firma-con-gli-usa-il-patto-di-prosperita-tecnologica_c134177c-5c0c-4bab-99f2-a10b69758d9b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Al G20 intesa su nucleare e intelligenza artificiale, è la prima nell'emisfero occidentale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `📈 Economia & Mercati` [Terziario, al via negoziato unitario per rinnovare il contratto di lavoro entro marzo](https://www.ilsole24ore.com/art/terziario-via-negoziato-unitario-rinnovare-contratto-lavoro-entro-marzo-AJ6SynlC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Primo incontro tra Filcams, Fisascat, Uiltucs e Confcommercio, Confesercenti, Federdistribuzione e Coop. I sindacati chiedono 220 euro di aumento
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Ricercatori: negli ultimi giorni gli hacker hanno utilizzato una falla di Microsoft .NET per prendere di mira oltre 80 agenzie governative federali, statali e municipali, tra cui NASA, DOE e USPTO (Maggie Miller/Politico)](https://www.techmeme.com/261214/p56#a261214p56)** — *(Techmeme)*
+  - 📌 **Sintesi:** Maggie Miller / Politico : Ricercatori: negli ultimi giorni gli hacker hanno utilizzato una falla di Microsoft .NET per prendere di mira oltre 80 agenzie governative federali, statali e municipali, tra cui NASA, DOE e USPTO — Negli ultimi giorni gli hacker hanno sfruttato una grave vulnerabilità di Microsoft, prendendo di mira più di 80 agenzie governative federali, statali e municipali...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` [Nota di ritrazione: il rilascio di un freno all'ubiquitina attiva l'immunità innescata da OsCERK1 nel riso](https://www.nature.com/articles/s41586-026-11517-0)** — *(Nature Research)*
+  - 📌 **Sintesi:** Natura, Pubblicato online: 14 dicembre 2026; doi:10.1038/s41586-026-11517-0 Nota di ritrazione: il rilascio di un freno all'ubiquitina attiva l'immunità innescata da OsCERK1 nel riso
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/20)
 _Aggiornamento registrato il `2026-12-15 03:00 CET`_
