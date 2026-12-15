@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 15 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--15-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/20)
+_Aggiornamento registrato il `2026-12-15 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Venezuela, l'ong Foro Penal conferma il rilascio di 103 persone](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/venezuela-long-foro-penal-conferma-il-rilascio-di-103-persone_1f3e13f7-23d8-44e3-b1fc-a25300836661.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Libero anche il consulente legale della leader dell'opposizione Machado
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [La grande fuga di Farage? Quello che stiamo sentendo dall’indagine sugli standard](https://www.politico.eu/podcast/politics-at-sam-and-annes/farage-great-escape-what-we-are-hearing-on-the-standards-probe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Presentato da Marsh.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Intesa riconosciuta da The Banker come banca dell'anno in Europa per transazioni](https://www.ansa.it/sito/notizie/economia/2026/12/15/intesa-riconosciuta-da-the-banker-come-banca-dellanno-in-europa-per-transazioni_09c2b64a-8e34-4e65-a1c3-0bf3141e7984.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Favale: "Il riconoscimento riflette il nostro costante impegno per i clienti"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Un confronto tra Meta's Muse Ember 1.1 e Claude Haiku 5.5: Ember non è più intelligente di Haiku, ma una maggiore pazienza lo rende più approfondito al 20% del costo (Jessica Wachtel/The New Stack)](https://www.techmeme.com/261215/p9#a261215p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jessica Wachtel / The New Stack: un confronto tra Muse Ember 1.1 di Meta e Claude Haiku 5.5: Ember non è più intelligente di Haiku, ma una maggiore pazienza lo rende più approfondito al 20% del costo - Muse Ember 1.1 di Meta non è più intelligente di Claude Haiku 5.5, ma è più paziente. Dato che Meta non addebita costi aggiuntivi per richieste lunghe...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/20)
 _Aggiornamento registrato il `2026-12-15 10:00 CET`_
