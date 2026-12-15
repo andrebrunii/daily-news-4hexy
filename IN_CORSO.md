@@ -15,7 +15,7 @@
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
 
-### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/20)
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-15 22:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Argentina, chiesto l'arresto internazionale di Laureano Ortega](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/15/argentina-chiesto-larresto-internazionale-di-laureano-ortega_23887552-f9d8-40a5-baf2-f13303ac4838.html)** — *(ANSA Mondo)*
@@ -31,7 +31,7 @@ _Aggiornamento registrato il `2026-12-15 22:00 CET`_
   - 📌 **Sintesi:** Dall'inizio di novembre i casi di mosche parassite sono triplicati.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
-### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/20)
+### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-15 21:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Comunicato G20, 'la risoluzione delle guerre necessaria per la crescita'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/15/comunicato-g20-la-risoluzione-delle-guerre-necessaria-per-la-crescita_24f7b77e-9a8b-452b-b1d8-8061804ab764.html)** — *(ANSA Mondo)*

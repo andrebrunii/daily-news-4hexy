@@ -84,14 +84,19 @@ RSS_SOURCES: List[Dict[str, Any]] = [
         "url": "https://www.politico.eu/feed/",
         "category": "geopolitica_ue",
         "badge": "🇪🇺 Unione Europea & Policy",
-        "lang": "en",
+        "lang": "auto",
         "is_core": True,
         "weight": 1.45,
     },
     {
         "id": "ilpost",
         "name": "Il Post",
-        "url": "https://www.ilpost.it/feed/",
+        "url": "https://www.ilpost.it/mondo/feed/",
+        "fallback_urls": [
+            "https://www.ilpost.it/italia/feed/",
+            "https://www.ilpost.it/europa/feed/",
+            "https://www.ilpost.it/feed/",
+        ],
         "category": "geopolitica_ue",
         "badge": "🇮🇹 Italia & Esteri",
         "lang": "it",
@@ -266,7 +271,7 @@ def has_any_keyword(text: str, keywords: List[str]) -> bool:
 
 
 # ---------------------------------------------------------------------------
-# Utilità di Pulizia Testo e Traduzione Automatica Keyless (EN -> IT)
+# Utilità di Pulizia Testo, Rilevazione Lingua e Traduzione Multilingue (-> IT)
 # ---------------------------------------------------------------------------
 def strip_html(raw_text: str) -> str:
     if not raw_text:
@@ -279,65 +284,295 @@ def strip_html(raw_text: str) -> str:
     return text
 
 
+def clean_rss_summary(summary: str, title: str = "") -> str:
+    """Rimuove prefissi/suffissi boilerplate tipici di alcuni feed (Nature DOI, newsletter, Read on Aeon)."""
+    if not summary:
+        return ""
+    s = summary.strip()
+    # Nature: "Nature, Published online: 15 December 2026; doi:10.1038/..." (e variante già tradotta)
+    s = re.sub(
+        r"^(?:Nature|Natura),\s*(?:Published online|Pubblicato online):\s*[^;]+;\s*doi:\S+\s*",
+        "",
+        s,
+        flags=re.IGNORECASE,
+    )
+    # MIT Tech Review newsletter intro
+    s = re.sub(
+        r"^This story originally appeared in [^.]+\.\s*(?:To get stories like this in your inbox first,\s*sign up here\.\s*)?",
+        "",
+        s,
+        flags=re.IGNORECASE,
+    )
+    s = re.sub(
+        r"^Questa storia è apparsa originariamente su [^.]+\.\s*(?:Per ricevere prima storie come questa[^.]+\.\s*)?",
+        "",
+        s,
+        flags=re.IGNORECASE,
+    )
+    # Aeon footer: "- by Author Read on Aeon" / "Leggi su Aeon"
+    s = re.sub(r"\s*[-–—]\s*(?:by|di)\s+[^-–—]{2,50}\s+(?:Read on Aeon|Leggi su Aeon)\s*$", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\s+(?:Read on Aeon|Leggi su Aeon)\s*$", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\s+", " ", s).strip()
+
+    # Sponsor / stub podcast di 2-4 parole (es. "Presented by Marsh.")
+    if re.match(r"^(?:Presented|Sponsored|Presentato|Sponsorizzato)\s+(?:by|da)\s+\S+\.?$", s, flags=re.IGNORECASE):
+        return ""
+    if title and s.lower() == title.strip().lower():
+        return ""
+    return s
+
+
+_NEUTRALIZE_PROPER_PHRASES = (
+    "von der leyen",
+    "van der bellen",
+    "van der",
+    "der spiegel",
+    "le pen",
+    "le monde",
+    "le figaro",
+    "wall street",
+    "the banker",
+    "the guardian",
+    "the economist",
+    "the new stack",
+    "the verge",
+    "new york",
+    "new mexico",
+    "new jersey",
+    "new zealand",
+    "new delhi",
+    "los angeles",
+    "las vegas",
+    "el salvador",
+    "el país",
+    "don't worry about the vase",
+    "operation warp speed",
+    "business as usual",
+    "stand alone",
+    "free-to-play",
+    "open source",
+    "supply chain",
+    "data center",
+    "deep tech",
+    "green deal",
+    "ai act",
+    "match-act",
+    "match act",
+)
+
+_LANG_MARKERS_IT = {
+    "della", "delle", "degli", "dello", "nella", "nelle", "negli", "sulla", "sulle",
+    "dalla", "dalle", "alla", "alle", "sono", "stato", "stata", "stati", "essere",
+    "hanno", "anche", "questo", "questa", "questi", "queste", "dopo", "prima",
+    "contro", "verso", "perché", "mentre", "più", "già", "può", "così", "però",
+    "quindi", "ancora", "sempre", "molto", "tutti", "tutte", "suo", "sua", "loro",
+    "tra", "fra", "nel", "sul", "dal", "agli", "dagli", "sugli", "negli",
+}
+
+_LANG_MARKERS_EN = {
+    "the", "and", "with", "from", "that", "this", "for", "are", "was", "were",
+    "has", "have", "had", "will", "would", "could", "should", "says", "said",
+    "after", "over", "into", "about", "their", "they", "them", "against",
+    "between", "under", "while", "during", "before", "through", "where", "when",
+    "what", "which", "who", "how", "why", "its", "his", "her", "amid",
+}
+
+_LANG_MARKERS_DE = {
+    "der", "die", "das", "des", "dem", "den", "und", "mit", "von", "für", "auf",
+    "ist", "sind", "nicht", "wird", "werden", "auch", "sich", "nach", "über",
+    "gegen", "wegen", "einen", "einem", "einer", "oder", "doch", "schon", "wie",
+    "beim", "vom", "zum", "zur", "durch", "unter", "zwischen", "mehr", "keine",
+    "kein", "seine", "ihre", "dieser", "diese", "dieses", "aus", "bei", "vor",
+    "januar", "februar", "märz", "deutschland", "deutschlands", "erste", "ersten",
+}
+
+_LANG_MARKERS_FR = {
+    "les", "des", "dans", "pour", "avec", "sur", "une", "est", "sont", "pas",
+    "mais", "cette", "entre", "aux", "leur", "après", "sous", "sans", "nous",
+    "vous", "ses", "ces", "ont", "être", "même", "très", "peut", "dont", "où",
+    "ce", "du", "au", "aux", "jeudi", "dimanche", "lundi", "mardi", "mercredi",
+    "vendredi", "samedi", "quand", "comment", "depuis", "contre", "chez", "vers",
+}
+
+_LANG_MARKERS_ES = {
+    "los", "las", "por", "está", "están", "más", "pero", "sus", "este",
+    "sobre", "hasta", "desde", "muy", "sin", "también", "fue", "han", "según", "tras",
+}
+
+
+def detect_foreign_language(text: str) -> Optional[str]:
+    """
+    Rileva se una stringa è ancora in lingua straniera (en, de, fr, es) anziché in italiano,
+    ignorando nomi propri ricorrenti (es. 'von der Leyen', 'Le Pen', 'Wall Street').
+    Restituisce il codice lingua ('de', 'fr', 'en', 'es') oppure None se il testo è italiano.
+    """
+    if not text:
+        return None
+    scrubbed = text.lower()
+    for phrase in _NEUTRALIZE_PROPER_PHRASES:
+        scrubbed = scrubbed.replace(phrase, " ")
+
+    words = re.findall(r"[a-zA-ZÀ-ÿßœŒ]+", scrubbed)
+    if len(words) < 3:
+        return None
+
+    it_hits = sum(1 for w in words if w in _LANG_MARKERS_IT)
+    en_hits = sum(1 for w in words if w in _LANG_MARKERS_EN)
+    de_hits = sum(1 for w in words if w in _LANG_MARKERS_DE)
+    fr_hits = sum(1 for w in words if w in _LANG_MARKERS_FR)
+    es_hits = sum(1 for w in words if w in _LANG_MARKERS_ES)
+
+    if "ß" in scrubbed:
+        de_hits += 2
+    if any(ch in scrubbed for ch in ("ä", "ö", "ü")) and de_hits >= 1:
+        de_hits += 1
+    if any(ch in scrubbed for ch in ("œ", "ç")) or "’est" in scrubbed or "'est" in scrubbed:
+        fr_hits += 1
+    if "ñ" in scrubbed or "¿" in text or "¡" in text:
+        es_hits += 2
+
+    best_lang, best_hits = max(
+        [("de", de_hits), ("fr", fr_hits), ("en", en_hits), ("es", es_hits)],
+        key=lambda pair: pair[1],
+    )
+
+    if best_hits >= 2 and best_hits > it_hits:
+        return best_lang
+    # Intercetta anche frasi miste/storpiate a metà (es. francese/tedesco parzialmente tradotto con sl=en)
+    if best_hits >= 3 and best_hits >= it_hits:
+        return best_lang
+    return None
+
+
 _TRANSLATE_CACHE: Dict[str, str] = {}
 
 
-def translate_to_italian(text: str, source_lang: str = "en") -> str:
+def _parse_gtranslate_payload(data: Any) -> Optional[str]:
+    if isinstance(data, list) and data and isinstance(data[0], list):
+        parts = [part[0] for part in data[0] if isinstance(part, list) and part and part[0]]
+        joined = "".join(parts).strip()
+        return joined or None
+    if isinstance(data, dict) and isinstance(data.get("sentences"), list):
+        parts = [s.get("trans", "") for s in data["sentences"] if isinstance(s, dict) and s.get("trans")]
+        joined = "".join(parts).strip()
+        return joined or None
+    return None
+
+
+def _http_get_json(url: str, headers: Dict[str, str], timeout: float = 6.5) -> Optional[Any]:
+    if requests is not None:
+        resp = requests.get(url, headers=headers, timeout=timeout)
+        if resp.status_code == 200:
+            return resp.json()
+        return None
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout) as response:
+        return json.loads(response.read().decode("utf-8"))
+
+
+def translate_to_italian(text: str, source_lang: str = "auto") -> str:
     """
-    Traduce automaticamente dall'inglese all'italiano usando gli endpoint pubblici
-    gratuiti di Google Translate con fallback automatico e retry anti-rate-limit.
+    Traduce automaticamente qualsiasi lingua (EN, DE, FR, ES, ecc.) in italiano:
+    - Usa sempre il rilevamento automatico (`sl=auto`) come prima scelta così i feed
+      multilingue (es. Politico Europe con articoli in inglese, tedesco e francese) vengono
+      sempre tradotti correttamente.
+    - Verifica che l'output non sia rimasto in lingua straniera; in caso contrario ritenta
+      forzando la lingua rilevata (`de`, `fr`, `en`, `es`) e usando endpoint di backup + MyMemory.
     """
-    if not text or source_lang == "it":
+    if not text:
         return text
     clean = text.strip()
     if len(clean) < 4:
         return clean
-    if clean in _TRANSLATE_CACHE:
-        return _TRANSLATE_CACHE[clean]
 
-    snippet = clean[:900]
+    detected = detect_foreign_language(clean)
+    if source_lang == "it" and detected is None:
+        return clean
+
+    cached = _TRANSLATE_CACHE.get(clean)
+    if cached and detect_foreign_language(cached) is None:
+        return cached
+
+    snippet = clean if len(clean) <= 1200 else clean[:1197].rsplit(" ", 1)[0] + "..."
     q_enc = urllib.parse.quote(snippet)
-    sl_enc = urllib.parse.quote(source_lang)
 
-    urls = [
-        f"https://translate.googleapis.com/translate_a/single?client=gtx&sl={sl_enc}&tl=it&dt=t&q={q_enc}",
-        f"https://clients5.google.com/translate_a/single?client=at&sl={sl_enc}&tl=it&dt=t&q={q_enc}",
-    ]
     headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "application/json,text/plain,*/*",
     }
-    for attempt, url in enumerate(urls):
-        try:
-            if attempt > 0:
-                time.sleep(0.35)
-            if requests is not None:
-                resp = requests.get(url, headers=headers, timeout=5)
-                if resp.status_code == 200:
-                    data = resp.json()
-                    if isinstance(data, list) and data and isinstance(data[0], list):
-                        translated = "".join(part[0] for part in data[0] if part and part[0])
-                        if translated:
-                            res = translated.strip()
-                            _TRANSLATE_CACHE[clean] = res
-                            return res
-            else:
-                req = urllib.request.Request(url, headers=headers)
-                with urllib.request.urlopen(req, timeout=5) as response:
-                    data = json.loads(response.read().decode("utf-8"))
-                    if isinstance(data, list) and data and isinstance(data[0], list):
-                        translated = "".join(part[0] for part in data[0] if part and part[0])
-                        if translated:
-                            res = translated.strip()
-                            _TRANSLATE_CACHE[clean] = res
-                            return res
-        except Exception:
-            continue
-    return clean
+
+    # Sequenza di lingue sorgente da provare: prima `auto`, poi la lingua specifica rilevata (se presente)
+    sl_candidates = ["auto"]
+    if detected and detected not in sl_candidates:
+        sl_candidates.append(detected)
+    if source_lang not in ("auto", "it", "") and source_lang not in sl_candidates:
+        sl_candidates.append(source_lang)
+
+    best_partial: Optional[str] = None
+    attempt_idx = 0
+
+    for sl in sl_candidates:
+        sl_enc = urllib.parse.quote(sl)
+        endpoints = [
+            f"https://translate.googleapis.com/translate_a/single?client=gtx&sl={sl_enc}&tl=it&dt=t&q={q_enc}",
+            f"https://clients5.google.com/translate_a/single?client=dict-chrome-ex&sl={sl_enc}&tl=it&dt=t&q={q_enc}",
+            f"https://translate.googleapis.com/translate_a/single?client=dict-chrome-ex&sl={sl_enc}&tl=it&q={q_enc}",
+        ]
+        for url in endpoints:
+            try:
+                if attempt_idx > 0:
+                    time.sleep(min(1.2, 0.30 * attempt_idx))
+                attempt_idx += 1
+                data = _http_get_json(url, headers=headers, timeout=6.5)
+                translated = _parse_gtranslate_payload(data)
+                if not translated:
+                    continue
+                if best_partial is None and translated.lower() != snippet.lower():
+                    best_partial = translated
+                # Verifica qualità: accetta subito se non risulta più testo straniero
+                if detect_foreign_language(translated) is None and (
+                    translated.lower() != snippet.lower() or detected is None
+                ):
+                    _TRANSLATE_CACHE[clean] = translated
+                    return translated
+            except Exception:
+                continue
+
+    # Ultimo fallback indipendente: MyMemory API gratuita (fino a 500 caratteri)
+    mm_sl = detected or (source_lang if source_lang not in ("auto", "it", "") else "en")
+    try:
+        mm_snippet = snippet[:480]
+        mm_url = (
+            f"https://api.mymemory.translated.net/get?q={urllib.parse.quote(mm_snippet)}"
+            f"&langpair={urllib.parse.quote(mm_sl)}|it"
+        )
+        mm_data = _http_get_json(mm_url, headers=headers, timeout=6.5)
+        if isinstance(mm_data, dict):
+            mm_trans = str(mm_data.get("responseData", {}).get("translatedText") or "").strip()
+            if mm_trans and "MYMEMORY WARNING" not in mm_trans.upper() and mm_trans.lower() != mm_snippet.lower():
+                if detect_foreign_language(mm_trans) is None:
+                    _TRANSLATE_CACHE[clean] = mm_trans
+                    return mm_trans
+                if best_partial is None:
+                    best_partial = mm_trans
+    except Exception:
+        pass
+
+    return best_partial or clean
 
 
 # ---------------------------------------------------------------------------
 # Motore Editoriale: Analisi Impatto Italia/UE, Lungo Termine & Filosofia
 # ---------------------------------------------------------------------------
+_TECH_IA_KEYWORDS_SAFE = [
+    # NB: NON includere "ai" minuscolo perché in italiano è la preposizione articolata ("ai giovani", "ai figli")!
+    "ia", "intelligenza artificiale", "artificial intelligence", "ai act", "genai", "gen-ai",
+    "agi", "llm", "gemini", "openai", "chatgpt", "claude", "anthropic", "nvidia",
+    "chip", "semiconduttori", "cyber", "algoritmo", "algoritmi", "cloud", "data center",
+    "agenti ia", "agenti ai", "modelli ia", "modelli ai", "deepmind", "copilot",
+]
+
+
 def generate_editorial_analysis(
     title_it: str,
     summary_it: str,
@@ -378,7 +613,7 @@ def generate_editorial_analysis(
             "Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.",
             "Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.",
         ]
-    elif category == "tech_ia" or has_any_keyword(combined, ["ai", "ia", "intelligenza artificiale", "gemini", "openai", "anthropic", "nvidia", "chip", "semiconduttori", "cyber", "algoritmo", "algoritmi", "cloud", "data center"]):
+    elif category == "tech_ia" or has_any_keyword(combined, _TECH_IA_KEYWORDS_SAFE):
         impacts = [
             "Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.",
             "Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.",
@@ -398,7 +633,7 @@ def generate_editorial_analysis(
         ]
 
     # 2. Prospettiva a Lungo Termine & Lente Filosofica
-    if category == "tech_ia" or has_any_keyword(combined, ["ai", "ia", "intelligenza artificiale", "algoritmo", "algoritmi", "robot", "nvidia", "chip", "cloud", "data center"]):
+    if category == "tech_ia" or has_any_keyword(combined, _TECH_IA_KEYWORDS_SAFE + ["robot"]):
         long_terms = [
             "**Orizzonte 5-15 anni:** Progressiva esternalizzazione dei processi decisionali e cognitivi verso infrastrutture sintetiche; il vantaggio competitivo si sposterà dal *saper fare* al *saper porre le domande giuste* e verificare la realtà.\n"
             "> 🧠 **Lente Filosofica:** Come analizza Luciano Floridi nell'*Infosfera*, non abitiamo più il mondo usando la tecnologia, ma abitiamo dentro l'informazione stessa. Quando la macchina genera risposte infinite a costo zero, il vero bene scarso diventa l'attenzione umana non frammentata e il discernimento critico.",
@@ -459,8 +694,11 @@ def score_article(item: Dict[str, Any]) -> float:
 
     score = base + (eu_it_hits * 3.5) + (paradigm_hits * 2.5)
 
-    summary_len = len(item.get("summary_it", ""))
-    if summary_len > 140:
+    summary_it = item.get("summary_it", "")
+    summary_len = len(summary_it)
+    if summary_it == "Approfondimento disponibile nella fonte originale collegata.":
+        score -= 2.0
+    elif summary_len > 140:
         score += 2.0
     elif summary_len < 40:
         score -= 1.5
@@ -469,15 +707,24 @@ def score_article(item: Dict[str, Any]) -> float:
 
 
 # ---------------------------------------------------------------------------
-# Raccolta e Parsing RSS con Fallback Nativo XML
+# Raccolta e Parsing RSS con Fallback Nativo XML (RSS 2.0, Atom & RDF 1.0)
 # ---------------------------------------------------------------------------
+_EDITORIAL_NOISE_TITLE_RE = re.compile(
+    r"^(?:Author Correction|Publisher Correction|Retraction Note|Erratum|Corrigendum|"
+    r"Correzione dell'autore|Correzione dell'editore|Nota di ritra(?:ttazione|zione))\s*:",
+    flags=re.IGNORECASE,
+)
+
+
 def parse_rss_xml_fallback(xml_bytes: bytes) -> List[Dict[str, str]]:
     entries: List[Dict[str, str]] = []
     try:
-        root = ET.fromstring(xml_bytes)
+        cleaned_xml = xml_bytes.lstrip(b"\xef\xbb\xbf \t\r\n")
+        root = ET.fromstring(cleaned_xml)
     except Exception:
         return entries
 
+    # 1. RSS 2.0 standard (<item>)
     for item in root.findall(".//item"):
         title = (item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
@@ -489,6 +736,28 @@ def parse_rss_xml_fallback(xml_bytes: bytes) -> List[Dict[str, str]]:
     if entries:
         return entries
 
+    # 2. RSS 1.0 / RDF (es. Nature Research: xmlns="http://purl.org/rss/1.0/")
+    ns_rdf = {
+        "rss1": "http://purl.org/rss/1.0/",
+        "dc": "http://purl.org/dc/elements/1.1/",
+        "content": "http://purl.org/rss/1.0/modules/content/",
+    }
+    for item in root.findall(".//rss1:item", ns_rdf):
+        title = (item.findtext("rss1:title", default="", namespaces=ns_rdf) or "").strip()
+        link = (item.findtext("rss1:link", default="", namespaces=ns_rdf) or "").strip()
+        desc = (
+            item.findtext("rss1:description", default="", namespaces=ns_rdf)
+            or item.findtext("content:encoded", default="", namespaces=ns_rdf)
+            or ""
+        ).strip()
+        pub = (item.findtext("dc:date", default="", namespaces=ns_rdf) or "").strip()
+        if title and link:
+            entries.append({"title": title, "link": link, "summary": desc, "published": pub})
+
+    if entries:
+        return entries
+
+    # 3. Atom (<entry>)
     ns = {"atom": "http://www.w3.org/2005/Atom"}
     for entry in root.findall(".//atom:entry", ns):
         title = (entry.findtext("atom:title", default="", namespaces=ns) or "").strip()
@@ -510,23 +779,36 @@ def parse_rss_xml_fallback(xml_bytes: bytes) -> List[Dict[str, str]]:
     return entries
 
 
-def fetch_source_entries(source: Dict[str, Any], max_items: int = 10) -> List[Dict[str, Any]]:
-    url = source["url"]
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Meridiano2000Radar/3.0"
-    }
-    raw_bytes: Optional[bytes] = None
+def _download_feed_bytes(url: str, headers: Dict[str, str]) -> Optional[bytes]:
     try:
         if requests is not None:
             resp = requests.get(url, headers=headers, timeout=8)
-            if resp.status_code == 200:
-                raw_bytes = resp.content
+            if resp.status_code == 200 and resp.content:
+                return resp.content
         else:
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=8) as response:
-                raw_bytes = response.read()
+                data = response.read()
+                if data:
+                    return data
     except Exception:
-        return []
+        return None
+    return None
+
+
+def fetch_source_entries(source: Dict[str, Any], max_items: int = 10) -> List[Dict[str, Any]]:
+    urls_to_try = [source["url"]] + list(source.get("fallback_urls", []))
+    headers = {
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+        "Accept-Language": "it-IT,it;q=0.9,en-US;q=0.8,en;q=0.7",
+    }
+
+    raw_bytes: Optional[bytes] = None
+    for candidate_url in urls_to_try:
+        raw_bytes = _download_feed_bytes(candidate_url, headers)
+        if raw_bytes:
+            break
 
     if not raw_bytes:
         return []
@@ -535,7 +817,7 @@ def fetch_source_entries(source: Dict[str, Any], max_items: int = 10) -> List[Di
     if feedparser is not None:
         try:
             feed = feedparser.parse(raw_bytes)
-            for e in feed.entries[:max_items]:
+            for e in feed.entries[: max_items + 6]:
                 title = getattr(e, "title", "") or ""
                 link = getattr(e, "link", "") or ""
                 summary = getattr(e, "summary", "") or getattr(e, "description", "") or ""
@@ -553,15 +835,19 @@ def fetch_source_entries(source: Dict[str, Any], max_items: int = 10) -> List[Di
             parsed_items = []
 
     if not parsed_items:
-        parsed_items = parse_rss_xml_fallback(raw_bytes)[:max_items]
+        parsed_items = parse_rss_xml_fallback(raw_bytes)[: max_items + 6]
 
     results: List[Dict[str, Any]] = []
     for raw in parsed_items:
+        if len(results) >= max_items:
+            break
         clean_title = strip_html(raw["title"])
-        clean_summary = strip_html(raw["summary"])
+        if not clean_title or _EDITORIAL_NOISE_TITLE_RE.match(clean_title):
+            continue
+        clean_summary = clean_rss_summary(strip_html(raw["summary"]), clean_title)
         if len(clean_summary) > 360:
             clean_summary = clean_summary[:357].rsplit(" ", 1)[0] + "..."
-        if not clean_summary or clean_summary.lower() == clean_title.lower():
+        if not clean_summary:
             clean_summary = "Approfondimento disponibile nella fonte originale collegata."
 
         results.append(
@@ -583,22 +869,45 @@ def fetch_source_entries(source: Dict[str, Any], max_items: int = 10) -> List[Di
 
 
 def enrich_item(item: Dict[str, Any]) -> Dict[str, Any]:
-    lang = item.get("lang", "it")
-    orig_title = item.get("title_orig", "")
-    orig_summary = item.get("summary_orig", "")
-    existing_title_it = item.get("title_it", "")
-    existing_summary_it = item.get("summary_it", "")
+    lang = item.get("lang", "auto")
+    orig_title = strip_html(item.get("title_orig", ""))
+    orig_summary = clean_rss_summary(strip_html(item.get("summary_orig", "")), orig_title)
+    if not orig_summary:
+        orig_summary = "Approfondimento disponibile nella fonte originale collegata."
 
-    if not existing_title_it or (lang != "it" and existing_title_it.strip() == orig_title.strip()):
-        title_it = translate_to_italian(orig_title, lang)
+    existing_title_it = item.get("title_it", "").strip()
+    existing_summary_it = clean_rss_summary(item.get("summary_it", "").strip(), existing_title_it)
+
+    need_title_trans = (
+        not existing_title_it
+        or (lang != "it" and existing_title_it == orig_title)
+        or detect_foreign_language(existing_title_it) is not None
+    )
+    if need_title_trans:
+        # Traduce sempre partendo da orig_title (non da una eventuale traduzione parziale precedente)
+        title_it = translate_to_italian(orig_title or existing_title_it, lang)
     else:
         title_it = existing_title_it
 
-    if not existing_summary_it or (lang != "it" and existing_summary_it.strip() == orig_summary.strip()):
-        summary_it = translate_to_italian(orig_summary, lang)
+    placeholder_it = "Approfondimento disponibile nella fonte originale collegata."
+    if orig_summary == placeholder_it:
+        summary_it = placeholder_it
     else:
-        summary_it = existing_summary_it
+        need_sum_trans = (
+            not existing_summary_it
+            or (lang != "it" and existing_summary_it == orig_summary)
+            or detect_foreign_language(existing_summary_it) is not None
+        )
+        if need_sum_trans:
+            summary_it = clean_rss_summary(
+                translate_to_italian(orig_summary or existing_summary_it, lang),
+                title_it,
+            ) or placeholder_it
+        else:
+            summary_it = existing_summary_it
 
+    item["title_orig"] = orig_title
+    item["summary_orig"] = orig_summary
     item["title_it"] = title_it
     item["summary_it"] = summary_it
 
@@ -734,6 +1043,22 @@ def _hours_since_iso(iso_str: Optional[str], slot_dt: dt.datetime) -> float:
         return 999.0
 
 
+ROUTINE_TICKER_TOKENS = {
+    "borsa", "borse", "milano", "europa", "chiusura", "chiude", "apertura", "apre",
+    "futures", "stocks", "stock", "wall", "street", "mercati", "mercato", "piazza",
+    "affari", "ftse", "mib", "listini", "seduta", "calo", "rialzo", "ribasso",
+    "piatta", "punti", "spread", "prezzi", "euro", "dollaro", "dollari",
+}
+
+
+def _as_token_set(raw_tokens: Any) -> set:
+    if isinstance(raw_tokens, str):
+        return {t for t in raw_tokens.split() if t}
+    if isinstance(raw_tokens, (list, set, tuple)):
+        return {str(t) for t in raw_tokens if t}
+    return set()
+
+
 def build_story_record(item: Dict[str, Any], slot_dt: dt.datetime) -> Dict[str, Any]:
     title_tokens, all_tokens = _extract_item_token_sets(item)
     return {
@@ -745,8 +1070,9 @@ def build_story_record(item: Dict[str, Any], slot_dt: dt.datetime) -> Dict[str, 
         "title_orig": item.get("title_orig", ""),
         "title_it": item.get("title_it", item.get("title_orig", "")),
         "content_hash": content_fingerprint(item.get("title_orig", ""), item.get("summary_orig", "")),
-        "title_tokens": sorted(title_tokens),
-        "all_tokens": sorted(all_tokens),
+        # Stringa compatta separata da spazi per evitare file JSON da >50.000 righe
+        "title_tokens": " ".join(sorted(title_tokens)),
+        "all_tokens": " ".join(sorted(all_tokens)),
         "update_count": int(item.get("update_count", 0)),
     }
 
@@ -754,7 +1080,8 @@ def build_story_record(item: Dict[str, Any], slot_dt: dt.datetime) -> Dict[str, 
 def load_seen_state(now_rome: dt.datetime, cycle_data: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
     """
     Carica lo stato delle notizie già pubblicate negli ultimi 7 giorni.
-    Compatibile automaticamente con il vecchio formato piatto `{hash: "YYYY-MM-DD"}`.
+    Compatibile automaticamente sia col vecchio formato piatto `{hash: "YYYY-MM-DD"}`
+    sia con `title_tokens`/`all_tokens` salvati come lista o come stringa compatta.
     """
     raw = load_json(SEEN_JSON_PATH, {})
     cutoff = (now_rome - dt.timedelta(days=MAX_ARCHIVE_DAYS)).strftime("%Y-%m-%d")
@@ -768,7 +1095,11 @@ def load_seen_state(now_rome: dt.datetime, cycle_data: Optional[Dict[str, Any]] 
             keys = {k: str(v) for k, v in raw_keys.items() if str(v) >= cutoff}
         raw_stories = raw.get("stories", [])
         if isinstance(raw_stories, list):
-            stories = [s for s in raw_stories if isinstance(s, dict) and str(s.get("date", "")) >= cutoff]
+            for s in raw_stories:
+                if isinstance(s, dict) and str(s.get("date", "")) >= cutoff:
+                    s["title_tokens"] = " ".join(sorted(_as_token_set(s.get("title_tokens"))))
+                    s["all_tokens"] = " ".join(sorted(_as_token_set(s.get("all_tokens"))))
+                    stories.append(s)
     elif isinstance(raw, dict):
         # Migrazione trasparente dal vecchio formato
         keys = {k: str(v) for k, v in raw.items() if str(v) >= cutoff}
@@ -808,6 +1139,11 @@ def are_same_story_tokens(
     if not cand_title_tokens or not prev_title_tokens:
         return False
     shared_title = cand_title_tokens & prev_title_tokens
+    specific_shared_title = shared_title - ROUTINE_TICKER_TOKENS
+    # Evita di collegare bollettini giornalieri generici di borsa/mercati privi di entità specifiche comuni
+    if len(specific_shared_title) < 2:
+        return False
+
     min_title = max(1, min(len(cand_title_tokens), len(prev_title_tokens)))
     overlap_title = len(shared_title) / min_title
     jaccard_title = len(shared_title) / max(1, len(cand_title_tokens | prev_title_tokens))
@@ -816,10 +1152,11 @@ def are_same_story_tokens(
         return True
 
     shared_all = cand_all_tokens & prev_all_tokens
+    specific_shared_all = shared_all - ROUTINE_TICKER_TOKENS
     min_all = max(1, min(len(cand_all_tokens), len(prev_all_tokens)))
     overlap_all = len(shared_all) / min_all
     jaccard_all = len(shared_all) / max(1, len(cand_all_tokens | prev_all_tokens))
-    if len(shared_all) >= 6 and (jaccard_all >= 0.35 or (len(shared_title) >= 2 and overlap_all >= 0.45)):
+    if len(specific_shared_all) >= 6 and (jaccard_all >= 0.35 or (len(specific_shared_title) >= 2 and overlap_all >= 0.45)):
         return True
 
     return False
@@ -850,7 +1187,7 @@ def classify_candidate(
             if story.get("content_hash") == cand_hash:
                 return "duplicate", story
             elapsed_h = _hours_since_iso(story.get("published_iso"), slot_dt)
-            prev_all = set(story.get("all_tokens", []))
+            prev_all = _as_token_set(story.get("all_tokens"))
             new_tokens = cand_all_tokens - prev_all
             jaccard = len(cand_all_tokens & prev_all) / max(1, len(cand_all_tokens | prev_all))
             if elapsed_h >= 1.0 and len(new_tokens) >= 4 and jaccard < 0.78:
@@ -862,8 +1199,8 @@ def classify_candidate(
 
     # 2. Controllo semantico/tematico su tutte le notizie già pubblicate (anche da fonti o lingue diverse)
     for story in stories:
-        prev_title = set(story.get("title_tokens", []))
-        prev_all = set(story.get("all_tokens", []))
+        prev_title = _as_token_set(story.get("title_tokens"))
+        prev_all = _as_token_set(story.get("all_tokens"))
         if not are_same_story_tokens(cand_title_tokens, cand_all_tokens, prev_title, prev_all):
             continue
 
@@ -871,6 +1208,9 @@ def classify_candidate(
         if elapsed_h < 1.0:
             # Stessa fascia oraria o copertura simultanea da un'altra testata: è un duplicato, non un aggiornamento
             return "duplicate", story
+        if elapsed_h > 48.0:
+            # Oltre 48 ore su un URL diverso è un nuovo articolo autonomo, non un aggiornamento orario
+            continue
 
         new_all = cand_all_tokens - prev_all
         new_title = cand_title_tokens - prev_title
@@ -900,11 +1240,11 @@ def register_published_story(
         matched_story["published_iso"] = rec["published_iso"]
         matched_story["content_hash"] = rec["content_hash"]
         matched_story["title_it"] = rec["title_it"]
-        matched_story["title_tokens"] = sorted(
-            set(matched_story.get("title_tokens", [])) | set(rec["title_tokens"])
+        matched_story["title_tokens"] = " ".join(
+            sorted(_as_token_set(matched_story.get("title_tokens")) | _as_token_set(rec["title_tokens"]))
         )
-        matched_story["all_tokens"] = sorted(
-            set(matched_story.get("all_tokens", [])) | set(rec["all_tokens"])
+        matched_story["all_tokens"] = " ".join(
+            sorted(_as_token_set(matched_story.get("all_tokens")) | _as_token_set(rec["all_tokens"]))
         )
         matched_story["update_count"] = int(matched_story.get("update_count", 0)) + 1
     else:
@@ -1200,13 +1540,18 @@ ITALIAN_MONTHS = {
 
 TRAILING_STOPWORDS_IT = {
     "il", "lo", "la", "i", "gli", "le", "un", "uno", "una",
-    "di", "a", "da", "in", "con", "su", "per", "tra", "fra",
+    "di", "a", "ad", "da", "in", "con", "su", "per", "tra", "fra",
     "del", "dello", "della", "dei", "degli", "delle",
     "al", "allo", "alla", "ai", "agli", "alle",
     "dal", "dallo", "dalla", "dai", "dagli", "dalle",
     "nel", "nello", "nella", "nei", "negli", "nelle",
     "sul", "sullo", "sulla", "sui", "sugli", "sulle",
-    "e", "ed", "o", "od", "che", "non", "più", "come", "verso", "dopo", "prima",
+    "e", "ed", "o", "od", "ma", "né", "se", "che", "chi", "cui", "non",
+    "più", "meno", "come", "verso", "dopo", "prima", "senza", "contro", "entro", "oltre", "circa", "secondo",
+    "ha", "hanno", "è", "sono", "sia", "sta", "stanno", "era", "erano", "fu",
+    "può", "possono", "deve", "devono", "vuole", "vogliono", "essere", "avere",
+    "suo", "sua", "suoi", "sue", "loro", "questo", "questa", "questi", "queste", "quello", "quella",
+    "anche", "già", "ancora", "solo", "molto", "poco",
 }
 
 
@@ -1300,7 +1645,7 @@ def build_main_readme(cycle_data: Dict[str, Any], now_rome: dt.datetime) -> str:
         daily_summary_subtitle = generate_daily_summary_subtitle(top_5_core, top_5_rotation)
         status_badge = (
             f"![Edizione](https://img.shields.io/badge/Top_10_Oggi-{edition_date.replace('-', '--')}_20%3A00_CET-1f6feb?style=for-the-badge) "
-            f"![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Nel_Ciclo-{total_hours}%2F23-2ea043?style=for-the-badge) "
+            f"![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Nel_Ciclo-{total_hours}%2F24-2ea043?style=for-the-badge) "
             f"![Notizie Analizzate](https://img.shields.io/badge/Notizie_Nel_Ciclo-{total_articles}-8957e5?style=for-the-badge)"
         )
         nav_col1 = "**Edizione di oggi chiusa alle 20:00 CET.**<br>_Il nuovo ciclo per domani parte alle 21:00 in background e apparirà in questa pagina dopo la mezzanotte (00:00 CET)._"
@@ -1365,8 +1710,6 @@ def build_main_readme(cycle_data: Dict[str, Any], now_rome: dt.datetime) -> str:
 
         md.extend(
             [
-                "---",
-                "",
                 "## ⏱️ CRONOLOGIA ORARIA DELL'EDIZIONE (Dalla più recente)",
                 "_Tutte le ricerche orarie raccolte nel ciclo che ha portato alla Top 10 delle 20:00 CET. Le notizie già pubblicate non vengono ripetute, salvo aggiornamenti concreti sulla situazione (`🔄 AGGIORNAMENTO`)._",
                 "",
@@ -1466,7 +1809,7 @@ def build_live_in_corso_md(cycle_data: Dict[str, Any], now_rome: dt.datetime) ->
         reversed_batches = list(reversed(hourly_batches))
         for i, batch in enumerate(reversed_batches, start=1):
             chronological_idx = completed_count - i + 1
-            md.append(render_hourly_section(batch, chronological_idx, max(20, completed_count)))
+            md.append(render_hourly_section(batch, chronological_idx, max(23, completed_count)))
 
     return "\n".join(md)
 
@@ -1489,19 +1832,47 @@ def get_cached_rss_entries() -> Dict[str, List[Dict[str, Any]]]:
     return cache
 
 
+def _build_balanced_source_order(
+    slot_dt: dt.datetime,
+    hour_index: int,
+    existing_batches: Optional[List[Dict[str, Any]]] = None,
+) -> List[Dict[str, Any]]:
+    """
+    Ruota tutte le fonti in modo uniforme (evitando sottogruppi ciclici come +4 mod 16)
+    e dà priorità alle fonti meno utilizzate nel ciclo corrente così nessuna testata attiva resta a zero.
+    """
+    n = len(RSS_SOURCES)
+    abs_hours = int(slot_dt.timestamp() // 3600)
+    # Passo 7 è coprimo con 16 (visita tutte le 16 posizioni in 16 ore consecutive)
+    offset = (abs_hours * 7 + hour_index) % n
+    base_rotated = RSS_SOURCES[offset:] + RSS_SOURCES[:offset]
+
+    usage_counts: Dict[str, int] = {}
+    for batch in existing_batches or []:
+        for it in batch.get("items", []):
+            sid = it.get("source_id", "")
+            if sid:
+                usage_counts[sid] = usage_counts.get(sid, 0) + 1
+
+    # Ordina per fascia di utilizzo nel ciclo (a blocchi di 2) mantenendo l'ordine ruotato dell'ora
+    indexed = list(enumerate(base_rotated))
+    indexed.sort(key=lambda pair: (usage_counts.get(pair[1]["id"], 0) // 2, pair[0]))
+    return [src for _, src in indexed]
+
+
 def collect_fresh_batch(
     slot_dt: dt.datetime,
     seen_state: Dict[str, Any],
     hour_index: int,
     count: int = ITEMS_PER_HOUR,
+    existing_batches: Optional[List[Dict[str, Any]]] = None,
 ) -> List[Dict[str, Any]]:
     """
     Raccoglie fino a `count` notizie genuinamente nuove o con aggiornamenti concreti
     rispetto alla prima pubblicazione. NON reinserisce mai duplicati senza sviluppi.
     """
     rss_cache = get_cached_rss_entries()
-    offset = hour_index % len(RSS_SOURCES)
-    rotated_sources = RSS_SOURCES[offset:] + RSS_SOURCES[:offset]
+    rotated_sources = _build_balanced_source_order(slot_dt, hour_index, existing_batches)
 
     # Interleaving tra le fonti ruotate per massimizzare diversità e copertura
     raw_candidates: List[Dict[str, Any]] = []
@@ -1682,8 +2053,9 @@ def run_hourly_update(slot_dt: dt.datetime) -> None:
     fresh_items = collect_fresh_batch(
         slot_dt=slot_dt,
         seen_state=seen_state,
-        hour_index=slot_dt.hour + len(hourly_batches) * 3,
+        hour_index=len(hourly_batches),
         count=ITEMS_PER_HOUR,
+        existing_batches=hourly_batches,
     )
 
     hourly_batches.append(
@@ -1752,8 +2124,9 @@ def run_daily_top10_publication(slot_dt: dt.datetime) -> None:
         closing_items = collect_fresh_batch(
             slot_dt=slot_dt,
             seen_state=seen_state,
-            hour_index=20,
+            hour_index=len(hourly_batches),
             count=ITEMS_PER_HOUR,
+            existing_batches=hourly_batches,
         )
         hourly_batches.append(
             {

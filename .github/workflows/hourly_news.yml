@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Modalità di esecuzione (auto, hourly, daily-top10, bootstrap)"
+        description: "Modalità di esecuzione (auto, hourly, daily-top10, bootstrap, render-only)"
         required: false
         default: "auto"
         type: choice
@@ -25,6 +25,7 @@ on:
           - hourly
           - daily-top10
           - bootstrap
+          - render-only
 
 permissions:
   contents: write
@@ -66,13 +67,13 @@ jobs:
           BRANCH="${{ github.ref_name }}"
 
           sync_and_push() {
-            git pull --rebase origin "$BRANCH" || true
+            git pull --rebase origin "$BRANCH" || { git rebase --abort 2>/dev/null || true; git reset --hard "origin/$BRANCH"; }
             python scripts/news_engine.py --mode "$1" --git-commit
             LOCAL_SHA=$(git rev-parse HEAD)
             REMOTE_SHA=$(git rev-parse "origin/$BRANCH")
             if [ "$LOCAL_SHA" != "$REMOTE_SHA" ]; then
-              git pull --rebase origin "$BRANCH" || true
-              git push origin HEAD:"$BRANCH"
+              git pull --rebase origin "$BRANCH" || { git rebase --abort 2>/dev/null || true; }
+              git push origin HEAD:"$BRANCH" || { sleep 4; git pull --rebase origin "$BRANCH" || true; git push origin HEAD:"$BRANCH"; }
               echo "[PUSH] Aggiornamento inviato su origin/$BRANCH alle $(date '+%Y-%m-%d %H:%M:%S %Z')"
             else
               echo "[OK] Nessun nuovo commit da inviare alle $(date '+%Y-%m-%d %H:%M:%S %Z')"

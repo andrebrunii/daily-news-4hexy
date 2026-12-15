@@ -48,13 +48,13 @@ jobs:
           BRANCH="${{ github.ref_name }}"
 
           sync_and_push() {
-            git pull --rebase origin "$BRANCH" || true
+            git pull --rebase origin "$BRANCH" || { git rebase --abort 2>/dev/null || true; git reset --hard "origin/$BRANCH"; }
             python scripts/news_engine.py --mode auto --git-commit
             LOCAL_SHA=$(git rev-parse HEAD)
             REMOTE_SHA=$(git rev-parse "origin/$BRANCH")
             if [ "$LOCAL_SHA" != "$REMOTE_SHA" ]; then
-              git pull --rebase origin "$BRANCH" || true
-              git push origin HEAD:"$BRANCH"
+              git pull --rebase origin "$BRANCH" || { git rebase --abort 2>/dev/null || true; }
+              git push origin HEAD:"$BRANCH" || { sleep 4; git pull --rebase origin "$BRANCH" || true; git push origin HEAD:"$BRANCH"; }
               echo "[WATCHDOG PUSH] Aggiornamento inviato su origin/$BRANCH alle $(date '+%Y-%m-%d %H:%M:%S %Z')"
             else
               echo "[WATCHDOG OK] Slot corrente già coperto alle $(date '+%Y-%m-%d %H:%M:%S %Z')"
