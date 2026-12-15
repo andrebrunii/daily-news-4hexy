@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
 ### «L'UE-Handelskommissar reist wegen MATCH-Act im Januar nach DC; Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-15 18:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [G20: il fossé se creuse tra Trump e gli europei in Ucraina](https://www.politico.eu/podcast/playbook-paris-podcast/g20-le-fosse-se-creuse-entre-trump-et-les-europeens-sur-lukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Invitando Vladimir Poutine a esprimersi al G20, Donald Trump ha posto il presidente russo al centro dell'attenzione proprio come non è apparso in una visioconferenza. Può giustificare la portata dell’invasione dell’Ucraina. I dirigenti europei, non Emmanuel Macron, lui ha risposto che solo Mosca può mettere fine alla guerra tanto […]
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `📈 Economia & Mercati` [Il testamento di Warren Buffett: 160 miliardi in beneficenza, 20 milioni ai figli](https://www.ilsole24ore.com/art/il-testamento-warren-buffett-160-miliardi-beneficenza-20-milioni-figli-AJLRzzmC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** È stato depositato in tribunale il testamento di Warren Buffett , aggiornato per l’ultima volta a luglio del 2024. Il documento stabilisce in che modo il patrimonio del miliardario...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[3] `💶 Macro & Finanza UE` [Borsa: l'Europa chiude in calo, tra timori per l'Ia e banche centrali](https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-leuropa-chiude-in-calo-tra-timori-per-lia-e-banche-centrali_edb196dd-6514-4813-acb0-3289ba6b60ae.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Londra (-1,42%), Parigi (-1,12%) e Francoforte (-0,85%)
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Gli utenti di GPT-6.3 Astra lo elogiano per la conversazione, la codifica, il 3D, la musica e la sua modalità persistente, ma alcuni segnalano un aumento del servilismo e problemi di disallineamento più ampi (Zvi Mowshowitz/Don't Worry About the Vase)](https://www.techmeme.com/261215/p31#a261215p31)** — *(Techmeme)*
+  - 📌 **Sintesi:** Zvi Mowshowitz / Don't Worry About the Vase: gli utenti di GPT-6.3 Astra lo elogiano per la conversazione, la codifica, il 3D, la musica e la sua modalità persistente, ma alcuni segnalano un aumento del servilismo e problemi di disallineamento più ampi: nella misura in cui OpenAI non c'era mai stato, OpenAI è tornato. — Astra 6.3 è un modello eccellente. È molto intelligente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-15 17:00 CET`_
