@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 15 Dicembre 2026
 ### «Burnham spera di riuscire a convincere gli Stati Uniti e la Cina ad; Putin attacca le sanzioni e riscrive la guerra, Meloni: "Ora faccia · Fonti: mentre Trump spingeva per il ritorno di Huang, DNI Clayton ha»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--15_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-15 08:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Guida autonoma, Fnm prepara un anno di test nel deposito Trenord di Milano Fiorenza](https://www.ilsole24ore.com/art/guida-autonoma-fnm-prepara-anno-test-deposito-trenord-milano-fiorenza-AJWPl7lC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Al via un nuovo progetto di guida autonoma nell’impianto di manutenzione Trenord di Milano Fiorenza. La sperimentazione partirà a gennaio 2027 e prevede dodici mesi di prove per valutare l’impiego...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Il miliardario Warren Buffett lascia milioni per i dipendenti di lunga data](https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La moglie del leggendario filantropo riceverà 100 milioni di dollari e ciascuno dei suoi tre figli erediterà 20 milioni di dollari, meno dell'1% della sua ricchezza stimata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [OpenAI si impegna ad aiutare l'Australia a combattere gli attacchi informatici, offrendo i suoi modelli di sicurezza più avanzati ed esaminando l'uso da parte degli hacker dei modelli di OpenAI e di altri laboratori (Gabrielle Ng/Bloomberg)](https://www.techmeme.com/261215/p6#a261215p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Gabrielle Ng / Bloomberg: OpenAI si impegna ad aiutare l'Australia a combattere gli attacchi informatici, offrendo i suoi modelli di sicurezza più avanzati e rivedendo l'uso da parte degli hacker dei modelli di OpenAI e di altri laboratori - OpenAI si è impegnata ad aiutare l'Australia a combattere un'ondata di attacchi informatici, dicendo al primo ministro Anthony Albanese che sta rivedendo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [3 record cosmici da guardare dalla nuova coppia di buchi neri supermassicci](https://bigthink.com/starts-with-a-bang/3-cosmic-records-supermassive-black-hole-pair/)** — *(Big Think)*
+  - 📌 **Sintesi:** Là fuori nell’Universo, un grande mistero si nasconde nel cuore di praticamente ogni galassia: un buco nero supermassiccio. I nostri primi indizi della loro presenza provenivano da getti, raggi X ed emissioni radio provenienti da galassie attive, ma si scopre che anche le galassie più silenziose ne sono dotati. Ora pensiamo che i semi di questi buchi neri potrebbero addirittura essere antecedenti al...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-15 07:00 CET`_
