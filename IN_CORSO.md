@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-15 23:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Il Parlamento europeo ha fatto un passo indietro sul divieto della vendita di auto a benzina e diesel entro il 2035](https://www.ilpost.it/2026/12/15/parlamento-europeo-revisione-divieto-vendita-auto-benzina-diesel-2035/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇪🇺 Cronaca Europea` [Spagna, il presepe monumentale di Antonio Giménez Campuzano frutto di 35 anni di lavoro](https://it.euronews.com/video/2026/12/15/spagna-il-presepe-monumentale-di-antonio-gimenez-campuzano-frutto-di-35-anni-di-lavoro)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Frutto di 35 anni di lavoro, uno spettacolare presepe con oltre 450 figurine e circa 180 edifici sta incantando i visitatori al municipio di Almería, nel sud della Spagna, questo Natale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧬 Scienza & Scoperte` [Potere ai dottorandi: i ricercatori all'inizio della carriera devono organizzarsi per una maggiore autonomia nella ricerca](https://www.nature.com/articles/d41586-026-04088-7)** — *(Nature Research)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `💶 Macro & Finanza UE` [Nvidia dimezza la capitalizzazione dai massimi storici e brucia 2.900 miliardi](https://www.ansa.it/sito/notizie/economia/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_a7c4e1a9-1ab7-4b55-bad8-41116b7d0435.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** La società di Jensen Huang ancora in difficoltà, cede più del 3% a Wall Street
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-15 22:00 CET`_

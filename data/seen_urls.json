@@ -756,7 +756,11 @@
     "aeeae1f3b5bf4ca1": "2026-12-15",
     "40ca198f77692217": "2026-12-15",
     "3b2a868036f8b22a": "2026-12-15",
-    "17dc6bb4214e2d5f": "2026-12-15"
+    "17dc6bb4214e2d5f": "2026-12-15",
+    "3d8f088e1b1da0f8": "2026-12-15",
+    "6c5fac34d9f4d868": "2026-12-15",
+    "04ac6d130c6fb3b6": "2026-12-15",
+    "4a130a4774754b45": "2026-12-15"
   },
   "stories": [
     {
@@ -10533,6 +10537,58 @@
       "content_hash": "85c08268a217302e",
       "title_tokens": "approach approccio beg implorano lawmakers legislatori ondata operation operazione screwworm speed surge texas trump vermi warp",
       "all_tokens": "approach approccio beg cases dall flies implorano inizio lawmakers legislatori mosche november novembre ondata operation operazione parasitic parassite screwworm since speed start surge texas tripled triplicati trump vermi warp",
+      "update_count": 0
+    },
+    {
+      "key": "3d8f088e1b1da0f8",
+      "url_norm": "https://www.ilpost.it/2026/12/15/parlamento-europeo-revisione-divieto-vendita-auto-benzina-diesel-2035",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15 23:00 CET",
+      "published_iso": "2026-12-15T23:00:00",
+      "title_orig": "Il Parlamento europeo ha fatto un passo indietro sul divieto della vendita di auto a benzina e diesel entro il 2035",
+      "title_it": "Il Parlamento europeo ha fatto un passo indietro sul divieto della vendita di auto a benzina e diesel entro il 2035",
+      "content_hash": "3868f04ef569dbd1",
+      "title_tokens": "2035 auto benzina diesel divieto europeo indietro parlamento passo vendita",
+      "all_tokens": "2035 auto benzina diesel divieto europeo indietro parlamento passo vendita",
+      "update_count": 0
+    },
+    {
+      "key": "6c5fac34d9f4d868",
+      "url_norm": "https://it.euronews.com/video/2026/12/15/spagna-il-presepe-monumentale-di-antonio-gimenez-campuzano-frutto-di-35-anni-di-lavoro",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15 23:00 CET",
+      "published_iso": "2026-12-15T23:00:00",
+      "title_orig": "Spagna, il presepe monumentale di Antonio Giménez Campuzano frutto di 35 anni di lavoro",
+      "title_it": "Spagna, il presepe monumentale di Antonio Giménez Campuzano frutto di 35 anni di lavoro",
+      "content_hash": "18272a605ecebf21",
+      "title_tokens": "antonio campuzano frutto giménez lavoro monumentale presepe spagna",
+      "all_tokens": "180 450 almería antonio campuzano circa edifici figurine frutto giménez incantando lavoro monumentale municipio natale presepe spagna spettacolare sta sud visitatori",
+      "update_count": 0
+    },
+    {
+      "key": "04ac6d130c6fb3b6",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04088-7",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15 23:00 CET",
+      "published_iso": "2026-12-15T23:00:00",
+      "title_orig": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+      "title_it": "Potere ai dottorandi: i ricercatori all'inizio della carriera devono organizzarsi per una maggiore autonomia nella ricerca",
+      "content_hash": "6c5679874aa833bb",
+      "title_tokens": "autonomia autonomy career carriera dottorandi early greater inizio maggiore organize organizzarsi phds potere power research researchers ricerca ricercatori",
+      "all_tokens": "autonomia autonomy career carriera dottorandi early greater inizio maggiore organize organizzarsi phds potere power research researchers ricerca ricercatori",
+      "update_count": 0
+    },
+    {
+      "key": "4a130a4774754b45",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_a7c4e1a9-1ab7-4b55-bad8-41116b7d0435.html",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15 23:00 CET",
+      "published_iso": "2026-12-15T23:00:00",
+      "title_orig": "Nvidia dimezza la capitalizzazione dai massimi storici e brucia 2.900 miliardi",
+      "title_it": "Nvidia dimezza la capitalizzazione dai massimi storici e brucia 2.900 miliardi",
+      "content_hash": "12c2be1fc28d9750",
+      "title_tokens": "900 brucia capitalizzazione dimezza massimi miliardi nvidia storici",
+      "all_tokens": "900 brucia capitalizzazione cede difficoltà dimezza huang jensen massimi miliardi nvidia società storici street wall",
       "update_count": 0
     }
   ]
