@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026
 ### «Ciò che l’Europa guadagna dal grande accordo con l’India; I legislatori dell’UE condannano i “doppi standard” · Il presidente Trump afferma che Jensen Huang è "10 anni avanti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-16 17:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Sassonia-Anhalt, stop al bilancio di AfD: 19 case rifugio per donne vittime di violenza a rischio chiusura](https://it.euronews.com/2026/12/16/sassonia-anhalt-stop-al-bilancio-di-afd-19-case-rifugio-per-donne-vittime-di-violenza-a-ri)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il primo gennaio 2027 donne e bambini vittime di violenza in Sassonia-Anhalt potrebbero perdere importanti servizi di protezione e consulenza. Il blocco di bilancio del governo regionale AfD colpisce inizialmente il finanziamento di 19 case rifugio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[2] `🇮🇹 Italia & Esteri` [L’Iran cerca nuovi alleati in Africa](https://www.ilpost.it/2026/12/16/nuovi-alleati-iran/)** — *(Il Post)*
+  - 📌 **Sintesi:** Si è avvicinato alla Libia e alle giunte militari del Sahel, per mostrare di non essere così isolato a livello internazionale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🧬 Scienza & Scoperte` [L’Europa si imbarca nel programma di volo spaziale umano con una mossa “storica”.](https://www.nature.com/articles/d41586-026-04137-1)** — *(Nature Research)*
+  - 📌 **Sintesi:** L’Europa dipende fortemente dalla NASA per far volare gli astronauti nello spazio – ora ha deciso di porre fine alla dipendenza dai partner.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🏦 Mercati Globali` [Trump ha fatto fortuna con le criptovalute. Ora miliardi di ricchezza familiare stanno evaporando](https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Mentre il presidente Donald Trump sostiene le criptovalute, la World Liberty Financial della sua famiglia si trova ad affrontare una pressione crescente derivante dal calo dei prezzi dei token e dalla riduzione delle riserve di stablecoin.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-16 16:00 CET`_

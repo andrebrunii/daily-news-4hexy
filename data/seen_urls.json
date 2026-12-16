@@ -732,7 +732,11 @@
     "43557c7d737abce1": "2026-12-16",
     "92d8ce11a0312b78": "2026-12-16",
     "bd42162f4be31813": "2026-12-16",
-    "6153a141d1a054d1": "2026-12-16"
+    "6153a141d1a054d1": "2026-12-16",
+    "3ab1ae90caca8128": "2026-12-16",
+    "c1d4dc94e7487871": "2026-12-16",
+    "f2eb2023d12709c5": "2026-12-16",
+    "8515767fdc1197fa": "2026-12-16"
   },
   "stories": [
     {
@@ -10210,6 +10214,58 @@
       "content_hash": "657355d691180995",
       "title_tokens": "2026 ahead avanti cancellato dow erased gains guadagni markets mercati nasdaq",
       "all_tokens": "2026 ahead artificiale avanti azioni cancellato dow end erased fine gains guadagni inflation inflazione intelligenza interesse interest limping markets mercati nasdaq pesano poiché preoccupazioni rate stocks street sull tassi toward wall weigh worries zoppica",
+      "update_count": 0
+    },
+    {
+      "key": "3ab1ae90caca8128",
+      "url_norm": "https://it.euronews.com/2026/12/16/sassonia-anhalt-stop-al-bilancio-di-afd-19-case-rifugio-per-donne-vittime-di-violenza-a-ri",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 17:00 CET",
+      "published_iso": "2026-12-16T17:00:00",
+      "title_orig": "Sassonia-Anhalt, stop al bilancio di AfD: 19 case rifugio per donne vittime di violenza a rischio chiusura",
+      "title_it": "Sassonia-Anhalt, stop al bilancio di AfD: 19 case rifugio per donne vittime di violenza a rischio chiusura",
+      "content_hash": "6ef0fdf2b3856160",
+      "title_tokens": "afd anhalt bilancio case chiusura donne rifugio rischio sassonia stop violenza vittime",
+      "all_tokens": "2027 afd anhalt bambini bilancio blocco case chiusura colpisce consulenza donne finanziamento gennaio governo importanti inizialmente perdere potrebbero primo protezione regionale rifugio rischio sassonia servizi stop violenza vittime",
+      "update_count": 0
+    },
+    {
+      "key": "c1d4dc94e7487871",
+      "url_norm": "https://www.ilpost.it/2026/12/16/nuovi-alleati-iran",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 17:00 CET",
+      "published_iso": "2026-12-16T17:00:00",
+      "title_orig": "L’Iran cerca nuovi alleati in Africa",
+      "title_it": "L’Iran cerca nuovi alleati in Africa",
+      "content_hash": "0f1ef0dad08de238",
+      "title_tokens": "africa alleati cerca iran",
+      "all_tokens": "africa alleati avvicinato cerca giunte internazionale iran isolato libia livello militari mostrare sahel",
+      "update_count": 0
+    },
+    {
+      "key": "f2eb2023d12709c5",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04137-1",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 17:00 CET",
+      "published_iso": "2026-12-16T17:00:00",
+      "title_orig": "Europe embarks on human spaceflight programme in ‘historic’ move",
+      "title_it": "L’Europa si imbarca nel programma di volo spaziale umano con una mossa “storica”.",
+      "content_hash": "eeae60b6ed7c78d7",
+      "title_tokens": "embarks europa europe historic human imbarca mossa move programma programme spaceflight spaziale storica umano volo",
+      "all_tokens": "astronauti astronauts decided deciso depends dipende dipendenza embarks end europa europe far fine fly fortemente heavily historic human imbarca mossa move nasa partner partners porre programma programme reliance space spaceflight spaziale spazio storica umano volare volo",
+      "update_count": 0
+    },
+    {
+      "key": "8515767fdc1197fa",
+      "url_norm": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 17:00 CET",
+      "published_iso": "2026-12-16T17:00:00",
+      "title_orig": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "title_it": "Trump ha fatto fortuna con le criptovalute. Ora miliardi di ricchezza familiare stanno evaporando",
+      "content_hash": "7cded2ae71040093",
+      "title_tokens": "billions criptovalute crypto evaporando evaporating familiare family fortuna fortune miliardi ricchezza stanno trump wealth",
+      "all_tokens": "affrontare billions calo champions crescente criptovalute crypto derivante donald evaporando evaporating faces famiglia familiare family financial fortuna fortune growing liberty lower miliardi president presidente pressione pressure prezzi prices reduced reserves ricchezza riduzione riserve sostiene stablecoin stanno token trova trump wealth world",
       "update_count": 0
     }
   ]
