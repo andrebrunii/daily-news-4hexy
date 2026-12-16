@@ -677,7 +677,11 @@
     "fb8af476c1912abf": "2026-12-16",
     "d6b5d68901c17e46": "2026-12-16",
     "260f5c77cb1d9b3f": "2026-12-16",
-    "8dd0da78f88fe1ed": "2026-12-16"
+    "8dd0da78f88fe1ed": "2026-12-16",
+    "49ce9dce8e19038e": "2026-12-16",
+    "c2e720dab5b60e6b": "2026-12-16",
+    "98d7dbc7d1c36961": "2026-12-16",
+    "3751e2facf698e44": "2026-12-16"
   },
   "stories": [
     {
@@ -9453,6 +9457,58 @@
       "content_hash": "bbddbbfe1ecb2f26",
       "title_tokens": "apertura borsa ribasso tokyo",
       "all_tokens": "alti apertura borsa dubbio investimenti lungo prospettive rendimenti ribasso tassi tokyo",
+      "update_count": 0
+    },
+    {
+      "key": "49ce9dce8e19038e",
+      "url_norm": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 03:00 CET",
+      "published_iso": "2026-12-16T03:00:00",
+      "title_orig": "G20 exposes rifts between Trump and allies on Russia",
+      "title_it": "G20 exposes rifts between Trump and allies on Russia",
+      "content_hash": "ecb678da9215e959",
+      "title_tokens": "allies exposes g20 rifts russia trump",
+      "all_tokens": "allies bbc closest disagreements exposes g20 highlights key moments partners rifts russia sarah smith summit surfaced trump",
+      "update_count": 0
+    },
+    {
+      "key": "c2e720dab5b60e6b",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/lula-vede-xi-al-g20-e-punta-ad-ampliare-lalleanza-brasile-cina_dfa99e9b-7d2f-49aa-b8c3-a038456b0a0b.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 03:00 CET",
+      "published_iso": "2026-12-16T03:00:00",
+      "title_orig": "Lula vede Xi al G20 e punta ad ampliare l'alleanza Brasile-Cina",
+      "title_it": "Lula vede Xi al G20 e punta ad ampliare l'alleanza Brasile-Cina",
+      "content_hash": "495d653a9c45ffb4",
+      "title_tokens": "alleanza ampliare brasile cina g20 lula punta vede",
+      "all_tokens": "175 alleanza ampliare brasile cina critici dialogo dollari g20 lula miliardi minerali punta scambi vede",
+      "update_count": 0
+    },
+    {
+      "key": "98d7dbc7d1c36961",
+      "url_norm": "https://www.techmeme.com/261215/p52",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 03:00 CET",
+      "published_iso": "2026-12-16T03:00:00",
+      "title_orig": "Study: AI has added an estimated 0.3-1 percentage points to annual US labor productivity growth since 2025 but has not visibly affected unemployment or pay (Anthropic)",
+      "title_it": "Study: AI has added an estimated 0.3-1 percentage points to annual US labor productivity growth since 2025 but has not visibly affected unemployment or pay (Anthropic)",
+      "content_hash": "ac6e2ede23e8ba28",
+      "title_tokens": "2025 added affected annual anthropic estimated growth labor pay percentage points productivity since study unemployment visibly",
+      "all_tokens": "2025 added affected annual anthropic economic estimated find following growth impacts indicators key labor pay percentage points productivity since stock study unemployment visibly",
+      "update_count": 0
+    },
+    {
+      "key": "3751e2facf698e44",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04086-9",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 03:00 CET",
+      "published_iso": "2026-12-16T03:00:00",
+      "title_orig": "Who gets trusted access to frontier AI during a disease outbreak?",
+      "title_it": "Who gets trusted access to frontier AI during a disease outbreak?",
+      "content_hash": "f40c3feee489a5ee",
+      "title_tokens": "access disease frontier gets outbreak trusted",
+      "all_tokens": "access disease frontier gets outbreak trusted",
       "update_count": 0
     }
   ]
