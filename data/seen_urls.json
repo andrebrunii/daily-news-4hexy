@@ -693,7 +693,11 @@
     "09cc44db5c186d61": "2026-12-16",
     "3cc5669f99b18bc6": "2026-12-16",
     "8b2bb7b09e48ca0e": "2026-12-16",
-    "e7944b6bf2df73f6": "2026-12-16"
+    "e7944b6bf2df73f6": "2026-12-16",
+    "f0c7618bc1d97718": "2026-12-16",
+    "cd506679e2accd08": "2026-12-16",
+    "79a5cded7c32c675": "2026-12-16",
+    "723d9e61c93ca90e": "2026-12-16"
   },
   "stories": [
     {
@@ -9319,14 +9323,14 @@
       "key": "ef81d8b316d01ffd",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/trump-se-zelensky-vuole-dimettersi-lasciamolo-fare_c1a76966-f51e-4c7b-9141-215edf99dbbc.html",
       "date": "2026-12-16",
-      "published_at": "2026-12-16 00:00 CET",
-      "published_iso": "2026-12-16T00:00:00",
+      "published_at": "2026-12-16 07:00 CET",
+      "published_iso": "2026-12-16T07:00:00",
       "title_orig": "Trump, 'se Zelensky vuole dimettersi, lasciamolo fare'",
-      "title_it": "Trump, 'se Zelensky vuole dimettersi, lasciamolo fare'",
-      "content_hash": "a4cc7d17b437c3a1",
-      "title_tokens": "dimettersi fare lasciamolo trump vuole zelensky",
-      "all_tokens": "dimettersi elezioni fare guerre lasciamolo molte tenute trump vuole zelensky",
-      "update_count": 0
+      "title_it": "Trump dice che “Putin vuole fare un accordo”, ma Zelenskyj probabilmente no, mentre l’UE esorta Mosca a porre fine alla guerra",
+      "content_hash": "878773e5eca45412",
+      "title_tokens": "accordo deal dimettersi does end esorta fare fine guerra lasciamolo likely mosca moscow porre probabilmente putin trump urges vuole wants war zelensky zelenskyj zelenskyy",
+      "all_tokens": "accordo acknowledged assessment deal described descritto dimettersi does elezioni end esorta fare feeling fine florida g20 guerra guerre gut intervenendo lasciamolo likely molte mosca moscow porre potrebbe probabilmente putin riconosciuto sbagliarsi sensazione speaking summit tenute trump urges valutazione vertice viscerale vuole wants war wrong zelensky zelenskyj zelenskyy",
+      "update_count": 1
     },
     {
       "key": "d7f0d224f1bedcc1",
@@ -9664,6 +9668,45 @@
       "content_hash": "62eb7a80019b4aa9",
       "title_tokens": "beef chicken depression fish linked lower risk",
       "all_tokens": "anxiety associations beef better chicken complicated consistent consumption depression eat favorable fish found generally health influence linked links lower meat meats mental neutral picture poultry presented processed red review risk showed studies type your",
+      "update_count": 0
+    },
+    {
+      "key": "f0c7618bc1d97718",
+      "url_norm": "https://www.politico.eu/podcast/brussels-playbook-podcast/what-europe-wins-from-its-big-india-deal",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 07:00 CET",
+      "published_iso": "2026-12-16T07:00:00",
+      "title_orig": "What Europe wins from its big India deal",
+      "title_it": "Ciò che l’Europa guadagna dal grande accordo con l’India",
+      "content_hash": "099fe45615aa6509",
+      "title_tokens": "accordo big ciò deal europa europe grande guadagna india wins",
+      "all_tokens": "accordi accordo agreement aver big brussels bruxelles business città ciò deal deals donald europa europe firmare free g20 grande guadagna ian india indian indiano known landmark leader libero madre means miami minister ministro modi mother narendra noto prime primo raggiunto reaching scambio serio sheftalovich sia sign sorta sorts storico town trade trump uniti whether wins zoya",
+      "update_count": 0
+    },
+    {
+      "key": "cd506679e2accd08",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/16/nyt-jensen-huang-ha-avuto-relazioni-con-piu-donne-straniere_84b44a0d-4880-4106-bf78-715e1eee7464.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 07:00 CET",
+      "published_iso": "2026-12-16T07:00:00",
+      "title_orig": "Nyt, 'Jensen Huang ha avuto relazioni con più donne straniere'",
+      "title_it": "Nyt, 'Jensen Huang ha avuto relazioni con più donne straniere'",
+      "content_hash": "af03fdc1f7ca0357",
+      "title_tokens": "avuto donne huang jensen nyt relazioni straniere",
+      "all_tokens": "ammiissione audizione avuto chiuse congresso donne huang jensen nvidia nyt porte recente relazioni straniere",
+      "update_count": 0
+    },
+    {
+      "key": "79a5cded7c32c675",
+      "url_norm": "https://www.techmeme.com/261216/p3",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 07:00 CET",
+      "published_iso": "2026-12-16T07:00:00",
+      "title_orig": "US trade data: Malaysia led US exports of \"digital processing units\", including Nvidia AI servers, with 16.2% of the global total in the first 10 months of 2026 (Matthew Boesler/Bloomberg)",
+      "title_it": "Dati commerciali statunitensi: la Malesia ha guidato le esportazioni statunitensi di “unità di elaborazione digitale”, compresi i server AI di Nvidia, con il 16,2% del totale globale nei primi 10 mesi del 2026 (Matthew Boesler/Bloomberg)",
+      "content_hash": "9cefb2d1af83d068",
+      "title_tokens": "2026 bloomberg boesler commerciali compresi data dati digital digitale elaborazione esportazioni exports global globale guidato including led malaysia malesia matthew mesi months nvidia primi processing server servers statunitensi total totale trade units unità",
+      "all_tokens": "2026 apparecchiature asia asiatico bloomberg boesler class classe commerciali compresi computer containing contenenti corp data dati digital digitale elaborazione equipment esportazioni est exports global globale guidato include includes including inclusi informatiche led malaysia malesia matthew mesi months nvidia primi processing server servers southeast statunitensi sud total totale trade units unità",
       "update_count": 0
     }
   ]

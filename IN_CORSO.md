@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-16 07:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Ciò che l’Europa guadagna dal grande accordo con l’India](https://www.politico.eu/podcast/brussels-playbook-podcast/what-europe-wins-from-its-big-india-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Sia a Miami che a Bruxelles, il primo ministro indiano Narendra Modi fa sul serio. Dopo aver raggiunto una sorta di accordo con Donald Trump al G20 negli Stati Uniti, il leader indiano è in città per firmare uno storico accordo di libero scambio con l’UE, noto anche come “la madre di tutti gli accordi”. Zoya Sheftalovich e Ian […]
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌍 Geopolitica & Mondo` [Nyt, 'Jensen Huang ha avuto relazioni con più donne straniere'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/16/nyt-jensen-huang-ha-avuto-relazioni-con-piu-donne-straniere_84b44a0d-4880-4106-bf78-715e1eee7464.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'ammiissione di Mr Nvidia in una recente audizione a porte chiuse al Congresso
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Dati commerciali statunitensi: la Malesia ha guidato le esportazioni statunitensi di “unità di elaborazione digitale”, compresi i server AI di Nvidia, con il 16,2% del totale globale nei primi 10 mesi del 2026 (Matthew Boesler/Bloomberg)](https://www.techmeme.com/261216/p3#a261216p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Matthew Boesler / Bloomberg: Dati commerciali statunitensi: la Malesia ha guidato le esportazioni statunitensi di “unità di elaborazione digitale”, inclusi i server AI di Nvidia, con il 16,2% del totale globale nei primi 10 mesi del 2026 – le esportazioni statunitensi nel sud-est asiatico in una classe di apparecchiature informatiche che include server contenenti Nvidia Corp.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Trump dice che “Putin vuole fare un accordo”, ma Zelenskyj probabilmente no, mentre l’UE esorta Mosca a porre fine alla guerra](https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-16 00:00 CET).
+  - 📌 **Sintesi:** Intervenendo dopo il vertice del G20 in Florida, Trump ha descritto la sua valutazione su Putin e Zelenskyj come una sensazione viscerale e ha riconosciuto che potrebbe sbagliarsi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-16 06:00 CET`_
