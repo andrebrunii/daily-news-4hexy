@@ -755,7 +755,11 @@
     "161eef7b49f2d8aa": "2026-12-16",
     "82bdc40a0648eb49": "2026-12-16",
     "e4fd178837d31399": "2026-12-16",
-    "817b51bc8c8be0c4": "2026-12-16"
+    "817b51bc8c8be0c4": "2026-12-16",
+    "127538f0d6f0d620": "2026-12-16",
+    "ebbe6e98883295dd": "2026-12-16",
+    "9f552fc43f6f0ab2": "2026-12-16",
+    "3622eae4e081fb64": "2026-12-16"
   },
   "stories": [
     {
@@ -10532,6 +10536,58 @@
       "content_hash": "133920f6f9995fa1",
       "title_tokens": "aggiornamento ascoltare contemporaneamente duplex full gemini google grado lancia launches listen live model modello once parlare primo talk upgrade vedere",
       "all_tokens": "aggiornamento announcing annunciamo ascoltare audio audiovisivo base bassa built condivisa contemporaneamente costruito dialogo dialogue duplex foundation full gemini google grado lancia latency latenza launches listen live low model modello once parlare primo shared talk upgrade vedere visual",
+      "update_count": 0
+    },
+    {
+      "key": "127538f0d6f0d620",
+      "url_norm": "https://it.euronews.com/video/2026/12/16/banksy-conferma-un-nuovo-murale-sul-lato-di-un-negozio-in-galles",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 23:00 CET",
+      "published_iso": "2026-12-16T23:00:00",
+      "title_orig": "Banksy conferma un nuovo murale sul lato di un negozio in Galles",
+      "title_it": "Banksy conferma un nuovo murale sul lato di un negozio in Galles",
+      "content_hash": "6fbd3ef4b00d71c6",
+      "title_tokens": "banksy conferma galles lato murale negozio",
+      "all_tokens": "aerostatico allegro apparso banksy centro conferma dell elettrici facciata galles giallo intitolato lato murale negozio newport notte office opera pallone party schianta tralicci ultima",
+      "update_count": 0
+    },
+    {
+      "key": "ebbe6e98883295dd",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 23:00 CET",
+      "published_iso": "2026-12-16T23:00:00",
+      "title_orig": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "title_it": "Quattro caschi blu delle Nazioni Unite uccisi dall'artiglieria israeliana nel sud della Siria, dice l'agenzia",
+      "content_hash": "e876efbcd23698e8",
+      "title_tokens": "agency agenzia artiglieria artillery blu caschi dall four israeli israeliana killed nazioni peacekeepers quattro siria southern sud syria uccisi unite",
+      "all_tokens": "agency agenzia alture artiglieria artillery blu caschi colpito dall dell esercito fire forze four fuoco golan heights hit inadvertently inavvertitamente israeli israeliana israeliano killed military nazioni nepalese nepalesi pace peacekeepers position posizione quando quattro siria southern sud syria uccise uccisi unite",
+      "update_count": 0
+    },
+    {
+      "key": "9f552fc43f6f0ab2",
+      "url_norm": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 23:00 CET",
+      "published_iso": "2026-12-16T23:00:00",
+      "title_orig": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "title_it": "Il firmware della TV LG suggerisce prestazioni ottimizzate per il sito di recensioni, non per contenuti reali",
+      "content_hash": "dbc40563c9adb8e5",
+      "title_tokens": "content contenuti firmware life ottimizzate performance prestazioni real reali recensioni reviews site sito suggerisce suggests tuned",
+      "all_tokens": "content contenuti explains firmware life mentions menziona ottimizzate performance prestazioni real reali recensioni reviews rtings site sito spiega suggerisce suggests televisore tuned",
+      "update_count": 0
+    },
+    {
+      "key": "3622eae4e081fb64",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04075-y",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 23:00 CET",
+      "published_iso": "2026-12-16T23:00:00",
+      "title_orig": "Light from a lonely planet hints at a trio of exomoons",
+      "title_it": "La luce proveniente da un pianeta solitario suggerisce un trio di esolune",
+      "content_hash": "523b6383666a97e4",
+      "title_tokens": "esolune exomoons hints light lonely luce pianeta planet proveniente solitario suggerisce trio",
+      "all_tokens": "buon detect elusive esolune exomoons extrasolar extrasolari formazione forming giovani good hints light lonely luce pianeta place planet posto potrebbero proveniente regioni regions rilevare satellites satelliti sfuggenti solitario star stellare suggerisce trio young",
       "update_count": 0
     }
   ]

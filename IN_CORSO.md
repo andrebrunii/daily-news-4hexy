@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-16 23:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Banksy conferma un nuovo murale sul lato di un negozio in Galles](https://it.euronews.com/video/2026/12/16/banksy-conferma-un-nuovo-murale-sul-lato-di-un-negozio-in-galles)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Un allegro pallone aerostatico giallo che si schianta contro tralicci elettrici è al centro dell’ultima opera di Banksy. Il murale, intitolato 'The Office Party', è apparso nella notte sulla facciata di un negozio a Newport, in Galles.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Quattro caschi blu delle Nazioni Unite uccisi dall'artiglieria israeliana nel sud della Siria, dice l'agenzia](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L’esercito israeliano afferma che le forze di pace nepalesi sono state uccise quando il fuoco dell’artiglieria ha “inavvertitamente” colpito una posizione delle Nazioni Unite sulle alture di Golan.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💻 Tecnologia & Cyber` [Il firmware della TV LG suggerisce prestazioni ottimizzate per il sito di recensioni, non per contenuti reali](https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** LG spiega perché il firmware del suo televisore menziona il sito di recensioni "RTINGS".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` [La luce proveniente da un pianeta solitario suggerisce un trio di esolune](https://www.nature.com/articles/d41586-026-04075-y)** — *(Nature Research)*
+  - 📌 **Sintesi:** Le regioni giovani e di formazione stellare potrebbero essere un buon posto per rilevare sfuggenti satelliti extrasolari.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-16 22:00 CET`_
