@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-16 10:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Valkenburg, il più grande mercatino di Natale sotterraneo d'Europa in una grotta](https://it.euronews.com/2026/12/16/valkenburg-il-piu-grande-mercatino-di-natale-sotterraneo-deuropa-in-una-grotta)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Le grotte sono parte importante dell'identità locale della città olandese di Valkenburg, che ospita il più grande mercatino di Natale sotterraneo d'Europa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [Napoli, 1.400 netturbini di Asìa a lezione nella business school Stoà](https://www.ilsole24ore.com/art/napoli-1400-netturbini-asia-lezione-business-school-stoa-AJ5Zg7mC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Asìa Napoli, l’azienda controllata dal Comune che gestisce i servizi di raccolta e smaltimento dei rifiuti urbani scommette sull’alta formazione: 1.400 operatori ecologici si ritroveranno nelle prossime settimane tra i...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Domori aumenta capitale con Incantalia e Fondo Imprese](https://www.ansa.it/sito/notizie/economia/2026/12/16/domori-aumenta-capitale-con-incantalia-e-fondo-imprese_8588f2ce-4595-46c3-b524-a2656e979467.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** L'azienda di Riccardo Illy sale di 12,4 milioni per finanziare lo sviluppo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [STMicro conclude un accordo multimiliardario per la fornitura di chip laser specializzati ad AWS e concede ad Amazon warrant per acquisire un'ulteriore quota dell'1,5% per circa 555 milioni di dollari (Reuters)](https://www.techmeme.com/261216/p13#a261216p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Reuters: STMicro conclude un accordo multimiliardario per fornire chip laser specializzati ad AWS e concede ad Amazon warrant per acquisire un'ulteriore quota dell'1,5% per circa 555 milioni di dollari — Il produttore europeo di chip STMicroelectronics (STMPA.PA) ha dichiarato mercoledì di aver stretto un accordo multimiliardario per fornire chip laser specializzati...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-16 09:00 CET`_

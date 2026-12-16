@@ -705,7 +705,11 @@
     "e4ae9395836a1247": "2026-12-16",
     "15faf5ee6cb06fa7": "2026-12-16",
     "42c727501a987f6e": "2026-12-16",
-    "d6a7953eb4344026": "2026-12-16"
+    "d6a7953eb4344026": "2026-12-16",
+    "3276ae36af44b358": "2026-12-16",
+    "5c594e834a5b0b4d": "2026-12-16",
+    "0b521bc0539671df": "2026-12-16",
+    "8e95c42c5349094a": "2026-12-16"
   },
   "stories": [
     {
@@ -9832,6 +9836,58 @@
       "content_hash": "caf20cc0c9dfcb8c",
       "title_tokens": "debole euro gas megawattora",
       "all_tokens": "amsterdam debole euro europa gas megawattora mercato riferimento",
+      "update_count": 0
+    },
+    {
+      "key": "3276ae36af44b358",
+      "url_norm": "https://it.euronews.com/2026/12/16/valkenburg-il-piu-grande-mercatino-di-natale-sotterraneo-deuropa-in-una-grotta",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 10:00 CET",
+      "published_iso": "2026-12-16T10:00:00",
+      "title_orig": "Valkenburg, il più grande mercatino di Natale sotterraneo d'Europa in una grotta",
+      "title_it": "Valkenburg, il più grande mercatino di Natale sotterraneo d'Europa in una grotta",
+      "content_hash": "78f3ecae8524ef71",
+      "title_tokens": "europa grande grotta mercatino natale sotterraneo valkenburg",
+      "all_tokens": "città dell europa grande grotta grotte identità importante locale mercatino natale olandese ospita sotterraneo valkenburg",
+      "update_count": 0
+    },
+    {
+      "key": "5c594e834a5b0b4d",
+      "url_norm": "https://www.ilsole24ore.com/art/napoli-1400-netturbini-asia-lezione-business-school-stoa-aj5zg7mc",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 10:00 CET",
+      "published_iso": "2026-12-16T10:00:00",
+      "title_orig": "Napoli, 1.400 netturbini di Asìa a lezione nella business school Stoà",
+      "title_it": "Napoli, 1.400 netturbini di Asìa a lezione nella business school Stoà",
+      "content_hash": "7472ac410847d631",
+      "title_tokens": "400 asìa business lezione napoli netturbini school stoà",
+      "all_tokens": "400 alta asìa azienda business comune controllata ecologici formazione gestisce lezione napoli netturbini operatori prossime raccolta rifiuti ritroveranno school scommette servizi settimane smaltimento stoà sull urbani",
+      "update_count": 0
+    },
+    {
+      "key": "0b521bc0539671df",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/16/domori-aumenta-capitale-con-incantalia-e-fondo-imprese_8588f2ce-4595-46c3-b524-a2656e979467.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 10:00 CET",
+      "published_iso": "2026-12-16T10:00:00",
+      "title_orig": "Domori aumenta capitale con Incantalia e Fondo Imprese",
+      "title_it": "Domori aumenta capitale con Incantalia e Fondo Imprese",
+      "content_hash": "1e66890615ee3474",
+      "title_tokens": "aumenta capitale domori fondo imprese incantalia",
+      "all_tokens": "aumenta azienda capitale domori finanziare fondo illy imprese incantalia milioni riccardo sale sviluppo",
+      "update_count": 0
+    },
+    {
+      "key": "8e95c42c5349094a",
+      "url_norm": "https://www.techmeme.com/261216/p13",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 10:00 CET",
+      "published_iso": "2026-12-16T10:00:00",
+      "title_orig": "STMicro strikes a multibillion-dollar deal to supply specialized laser chips to AWS and grants Amazon warrants to acquire an additional 1.5% stake for ~$555M (Reuters)",
+      "title_it": "STMicro conclude un accordo multimiliardario per la fornitura di chip laser specializzati ad AWS e concede ad Amazon warrant per acquisire un'ulteriore quota dell'1,5% per circa 555 milioni di dollari (Reuters)",
+      "content_hash": "db3087bcce003d49",
+      "title_tokens": "555 555m accordo acquire acquisire additional amazon aws chip chips circa concede conclude deal dell dollar dollari fornitura grants laser milioni multibillion multimiliardario quota reuters specialized specializzati stake stmicro strikes supply ulteriore warrant warrants",
+      "all_tokens": "555 555m accordo acquire acquisire additional amazon aver aws chip chipmaker chips circa concede conclude deal dell dichiarato dollar dollari european europeo fornire fornitura grants laser mercoledì milioni multibillion multimiliardario produttore quota reuters specialised specialized specializzati stake stmicro stmicroelectronics stmpa stretto strikes struck supply ulteriore warrant warrants wednesday",
       "update_count": 0
     }
   ]
