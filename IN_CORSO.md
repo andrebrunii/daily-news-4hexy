@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-17 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Vertice Ue, 'stretta sui visti ai russi e stop all'ingresso dei combattenti'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/vertice-ue-stretta-sui-visti-ai-russi-e-stop-allingresso-dei-combattenti_08482a61-431f-4761-ac2d-f2448ad5daa6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Leader, ridurre i viaggi non essenziali. In arrivo la riforma del Codice
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [I leader dell’UE parlano con India e Ucraina mentre affrontano difficili questioni di bilancio](https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il vertice abbreviato prende il via con la firma dell’accordo commerciale con l’India prima che i leader passino al sostegno di Kiev.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Perché alcune persone bramano un significato e ad altri non importa?](https://bigthink.com/mini-philosophy/why-do-some-people-crave-meaning-and-others-dont-care/)** — *(Big Think)*
+  - 📌 **Sintesi:** Ho cinque minuti per prendere una decisione. Quando incontro qualcuno per la prima volta, ho cinque minuti per capirlo. "Ciao, sono Jonny. Oh, sei andato a scuola con Lisa? Fantastico. No, vivo nell'Oxfordshire, vicino, ma non proprio a Oxford. Scusa? Oh, lo so! Ho dovuto accendere il riscaldamento la settimana scorsa." Dopo che abbiamo letto le nostre battute e le chiacchiere sono finite, il primo importante...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Meta lancia Muse Video 2, che può generare clip fino a 30 secondi con audio sincronizzato, e Muse Image 2, entrambi disponibili in Muse e tramite Meta Model API (Meta Newsroom)](https://www.techmeme.com/261216/p67#a261216p67)** — *(Techmeme)*
+  - 📌 **Sintesi:** Meta Newsroom: Meta lancia Muse Video 2, che può generare clip fino a 30 secondi con audio sincronizzato, e Muse Image 2, entrambi disponibili in Muse e tramite Meta Model API - Takeaways - Muse può ora affrontare la creazione di immagini e video complessi, riunendo personaggi, dialoghi e suoni sincronizzati in storie su cui continuare a costruire.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-16 23:00 CET`_
