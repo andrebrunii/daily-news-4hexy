@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026
 ### «Russia e Ucraina iniziano il più grande scambio di prigionieri della guerra; Burnham sostiene l’ambasciatore negli Stati Uniti · Anthropic descrive in dettaglio sette principi per le leggi»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-16 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Haiti, tre soldati salvadoregni uccisi negli scontri con le gang](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/haiti-tre-soldati-salvadoregni-uccisi-negli-scontri-con-le-gang_417b1afc-93dd-47a4-87dd-7a6349d25e7d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Erano stati inviati da Bukele per recuperare quattro militari dispersi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Trump accetta di rispondere alle domande sotto giuramento nella causa per diffamazione della BBC](https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il presidente degli Stati Uniti dovrebbe deporre a partire dal 19 gennaio, dopo che gli avvocati hanno raggiunto un accordo martedì.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [La Wikimedia Foundation afferma che i costi annuali dell'hardware hanno raggiunto i 13 milioni di dollari, rispetto ai 4-5 milioni di dollari degli anni precedenti, a causa della carenza di componenti e RAM e del traffico AI (Stevie Bonifield/The Verge)](https://www.techmeme.com/261215/p47#a261215p47)** — *(Techmeme)*
+  - 📌 **Sintesi:** Stevie Bonifield / The Verge: La Wikimedia Foundation afferma che i suoi costi hardware annuali hanno raggiunto i 13 milioni di dollari, rispetto ai 4-5 milioni di dollari degli anni precedenti, a causa della carenza di componenti e RAM e del traffico AI. L'operatore di Wikipedia ha affermato che non si aspetta che i costi alle stelle diminuiscano presto.﻿
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💻 Tecnologia & Cyber` [La FDA approva esami del sangue non provati per tumori multipli; esperti diffidenti](https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Il test da 800 dollari solleva preoccupazioni riguardo a spaventosi falsi positivi e pericolosi falsi negativi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-16 00:00 CET`_

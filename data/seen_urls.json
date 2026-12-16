@@ -669,7 +669,11 @@
     "ef81d8b316d01ffd": "2026-12-16",
     "d7f0d224f1bedcc1": "2026-12-16",
     "46368f33bc3a5aa1": "2026-12-16",
-    "284980327158e6e6": "2026-12-16"
+    "284980327158e6e6": "2026-12-16",
+    "832961fb2dbd68ed": "2026-12-16",
+    "9ced1721162abaec": "2026-12-16",
+    "849e4094f4c40959": "2026-12-16",
+    "f130570a54129727": "2026-12-16"
   },
   "stories": [
     {
@@ -9341,6 +9345,58 @@
       "content_hash": "b818776322dc6913",
       "title_tokens": "artificiale costi costs dell demand domanda dura hardware intelligenza mette problemi prova raschiatura scraping server servers strains triples triplica wikipedia woes",
       "all_tokens": "500 artificiale costi costs dell demand domanda dura foundation gestire hardware intelligenza mette operate own pagare pay problemi propri prova raschiatura scraping server servers strains triples triplica wikimedia wikipedia woes",
+      "update_count": 0
+    },
+    {
+      "key": "832961fb2dbd68ed",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/haiti-tre-soldati-salvadoregni-uccisi-negli-scontri-con-le-gang_417b1afc-93dd-47a4-87dd-7a6349d25e7d.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 01:00 CET",
+      "published_iso": "2026-12-16T01:00:00",
+      "title_orig": "Haiti, tre soldati salvadoregni uccisi negli scontri con le gang",
+      "title_it": "Haiti, tre soldati salvadoregni uccisi negli scontri con le gang",
+      "content_hash": "8d96861f4accfc4f",
+      "title_tokens": "gang haiti salvadoregni scontri soldati tre uccisi",
+      "all_tokens": "bukele dispersi erano gang haiti inviati militari quattro recuperare salvadoregni scontri soldati tre uccisi",
+      "update_count": 0
+    },
+    {
+      "key": "9ced1721162abaec",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 01:00 CET",
+      "published_iso": "2026-12-16T01:00:00",
+      "title_orig": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "title_it": "Trump accetta di rispondere alle domande sotto giuramento nella causa per diffamazione della BBC",
+      "content_hash": "8f906d8113e206a3",
+      "title_tokens": "accetta agrees answer bbc causa defamation diffamazione domande giuramento lawsuit oath questions rispondere trump",
+      "all_tokens": "accetta accordo agreement agrees answer avvocati bbc causa defamation deporre deposition diffamazione domande dovrebbe expected gennaio giuramento january lawsuit lawyers martedì oath partire president presidente questions raggiunto reached rispondere sit trump tuesday uniti",
+      "update_count": 0
+    },
+    {
+      "key": "849e4094f4c40959",
+      "url_norm": "https://www.techmeme.com/261215/p47",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 01:00 CET",
+      "published_iso": "2026-12-16T01:00:00",
+      "title_orig": "The Wikimedia Foundation says its annual hardware costs have hit $13M, up from $4M-$5M in previous years, driven by component and RAM shortages and AI traffic (Stevie Bonifield/The Verge)",
+      "title_it": "La Wikimedia Foundation afferma che i costi annuali dell'hardware hanno raggiunto i 13 milioni di dollari, rispetto ai 4-5 milioni di dollari degli anni precedenti, a causa della carenza di componenti e RAM e del traffico AI (Stevie Bonifield/The Verge)",
+      "content_hash": "7c2e21a37c6338f2",
+      "title_tokens": "13m annual annuali bonifield carenza causa component componenti costi costs dell dollari driven foundation hardware hit milioni precedenti previous raggiunto ram rispetto shortages stevie traffic traffico verge wikimedia",
+      "all_tokens": "13m affermato annual annuali any aspetta bonifield carenza causa component componenti costi costs dell diminuiscano doesn dollari driven ease expect foundation hardware hit milioni operator operatore precedenti presto previous raggiunto ram rispetto shortages skyrocketing soon stelle stevie traffic traffico verge wikimedia wikipedia",
+      "update_count": 0
+    },
+    {
+      "key": "f130570a54129727",
+      "url_norm": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 01:00 CET",
+      "published_iso": "2026-12-16T01:00:00",
+      "title_orig": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "title_it": "La FDA approva esami del sangue non provati per tumori multipli; esperti diffidenti",
+      "content_hash": "980cac950f798cce",
+      "title_tokens": "approva approves blood cancers diffidenti esami esperti experts fda multiple multipli provati sangue test tumori unproven wary",
+      "all_tokens": "800 approva approves blood cancers concerns dangerous diffidenti dollari esami esperti experts false falsi fda multiple multipli negatives negativi pericolosi positives positivi preoccupazioni provati raises riguardo sangue scary solleva spaventosi test tumori unproven wary",
       "update_count": 0
     }
   ]
