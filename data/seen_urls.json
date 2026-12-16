@@ -712,7 +712,11 @@
     "8e95c42c5349094a": "2026-12-16",
     "459ec2aff407f71d": "2026-12-16",
     "1fe706414135f15a": "2026-12-16",
-    "5d5200467f81e872": "2026-12-16"
+    "5d5200467f81e872": "2026-12-16",
+    "f170d9423b85567b": "2026-12-16",
+    "b4377f1a06837057": "2026-12-16",
+    "97ebb4cee2f7ba7b": "2026-12-16",
+    "6800e4e0f981c677": "2026-12-16"
   },
   "stories": [
     {
@@ -9930,6 +9934,58 @@
       "content_hash": "b862ddbe855a6839",
       "title_tokens": "ahead any avanti avverte bloomberg china chip cina competitor concorrente development drive huang jensen jones lavorare maltrattarlo mistreating potrebbe president presidente qualsiasi rebecca rispetto spingerlo sviluppo trump warns work",
       "all_tokens": "ahead any avanti avverte avvertito bloomberg china chip cina competitor concorrente detto development donald drive huang jensen jones lavorare maltrattamenti maltrattarlo mistreating nvidia potrebbe president presidente qualsiasi rebecca rispetto spingerlo sviluppo trump warned warns work",
+      "update_count": 0
+    },
+    {
+      "key": "f170d9423b85567b",
+      "url_norm": "https://www.ilsole24ore.com/art/salari-e-rappresentanza-cosa-prevede-l-accordo-quadro-imprese-e-sindacati-ajsu4gnc",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 12:00 CET",
+      "published_iso": "2026-12-16T12:00:00",
+      "title_orig": "Salari e rappresentanza: cosa prevede l’Accordo quadro tra imprese e sindacati",
+      "title_it": "Salari e rappresentanza: cosa prevede l’Accordo quadro tra imprese e sindacati",
+      "content_hash": "72d5d0195a10574e",
+      "title_tokens": "accordo cosa imprese prevede quadro rappresentanza salari sindacati",
+      "all_tokens": "1993 accordo assetti contrattuali cosa distanza firmano imprese misurazione prevede protocollo quadro rappresentanza salari sindacati sociali",
+      "update_count": 0
+    },
+    {
+      "key": "b4377f1a06837057",
+      "url_norm": "https://www.politico.eu/podcast/politics-at-sam-and-annes/burnhams-bbc-gamble-every-household-must-pay",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 12:00 CET",
+      "published_iso": "2026-12-16T12:00:00",
+      "title_orig": "Burnham’s BBC gamble: Every household must pay",
+      "title_it": "La scommessa della BBC di Burnham: ogni famiglia deve pagare",
+      "content_hash": "1a85119b711c1a3d",
+      "title_tokens": "bbc burnham every famiglia gamble household pagare pay scommessa",
+      "all_tokens": "bbc burnham every famiglia gamble household pagare pay scommessa",
+      "update_count": 0
+    },
+    {
+      "key": "97ebb4cee2f7ba7b",
+      "url_norm": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 12:00 CET",
+      "published_iso": "2026-12-16T12:00:00",
+      "title_orig": "Introducing AI @ Work",
+      "title_it": "Presentazione dell'intelligenza artificiale al lavoro",
+      "content_hash": "005415fd3b4722a3",
+      "title_tokens": "artificiale dell intelligenza introducing lavoro presentazione work",
+      "all_tokens": "125 approfondito artificiale attention attenzione avendo building cambiando changing ciò concentrated concentrato costruendo dell developed dug effects effetti funziona giornalismo gran having intelligenza introducing journalism lavoro meant modi mondo nostra nostro presentazione recent scriviamo significato sta sull sviluppata technology tecnologia ultimi viene ways work works world writing",
+      "update_count": 0
+    },
+    {
+      "key": "6800e4e0f981c677",
+      "url_norm": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 12:00 CET",
+      "published_iso": "2026-12-16T12:00:00",
+      "title_orig": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "title_it": "La terminologia dell’intelligenza artificiale di Trump compare nella dichiarazione del G20, che omette la guerra in Ucraina e il cambiamento climatico",
+      "content_hash": "cae17469277f94af",
+      "title_tokens": "artificiale cambiamento change climate climatico compare declaration dell dichiarazione g20 guerra intelligenza omette omits terminologia terminology trump ucraina ukraine war",
+      "all_tokens": "artificiale cambiamento change climate climatico compare crescita declaration dell dichiarazione doral energetica energy g20 growth guerra intelligenza omette omits prioritizes priorità security sicurezza term termine terminologia terminology trump ucraina ukraine usa uses war",
       "update_count": 0
     }
   ]

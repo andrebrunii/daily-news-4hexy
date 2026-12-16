@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-16 12:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Salari e rappresentanza: cosa prevede l’Accordo quadro tra imprese e sindacati](https://www.ilsole24ore.com/art/salari-e-rappresentanza-cosa-prevede-l-accordo-quadro-imprese-e-sindacati-AJsU4GnC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** A distanza di oltre 30 anni dal Protocollo del 1993 le parti sociali firmano un Accordo quadro sugli assetti contrattuali, i salari e la misurazione della...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [La scommessa della BBC di Burnham: ogni famiglia deve pagare](https://www.politico.eu/podcast/politics-at-sam-and-annes/burnhams-bbc-gamble-every-household-must-pay/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `⚡ Futuro & Deep Tech` [Presentazione dell'intelligenza artificiale al lavoro](https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Da oltre 125 anni scriviamo dei modi in cui la tecnologia sta cambiando il mondo. Negli ultimi anni ciò ha significato che abbiamo concentrato gran parte della nostra attenzione sull’intelligenza artificiale. Il nostro giornalismo ha approfondito come viene sviluppata la tecnologia, chi la sta costruendo, come funziona e quali effetti sta avendo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [La terminologia dell’intelligenza artificiale di Trump compare nella dichiarazione del G20, che omette la guerra in Ucraina e il cambiamento climatico](https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La Dichiarazione Doral del G20 dà priorità alla crescita e alla sicurezza energetica, usa il termine di Trump per l’intelligenza artificiale e omette il cambiamento climatico e la guerra in Ucraina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-16 11:00 CET`_
