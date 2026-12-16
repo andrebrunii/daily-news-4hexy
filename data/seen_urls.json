@@ -752,7 +752,10 @@
     "9b6f62bff433ffc3": "2026-12-16",
     "858c8b62e57238be": "2026-12-16",
     "2f8b3c7e0c957c29": "2026-12-16",
-    "161eef7b49f2d8aa": "2026-12-16"
+    "161eef7b49f2d8aa": "2026-12-16",
+    "82bdc40a0648eb49": "2026-12-16",
+    "e4fd178837d31399": "2026-12-16",
+    "817b51bc8c8be0c4": "2026-12-16"
   },
   "stories": [
     {
@@ -10353,14 +10356,14 @@
       "key": "67ef885c8d06a481",
       "url_norm": "https://bigthink.com/science-tech/the-exceptional-planet",
       "date": "2026-12-16",
-      "published_at": "2026-12-16 19:00 CET",
-      "published_iso": "2026-12-16T19:00:00",
+      "published_at": "2026-12-16 22:00 CET",
+      "published_iso": "2026-12-16T22:00:00",
       "title_orig": "The hidden bias that clouds our search for alien life",
       "title_it": "Il pregiudizio nascosto che offusca la nostra ricerca di vita aliena",
-      "content_hash": "2c529204ff782b49",
+      "content_hash": "11cba28b1924c97e",
       "title_tokens": "alien aliena bias clouds hidden life nascosto nostra offusca pregiudizio ricerca search vita",
-      "all_tokens": "alien aliena ambitious ambiziosa astronomers astronomi avuto began bias clouds common compreso comune conosciamo date detect earth emerged emersa engaged esempio example fact here hidden impegnati included inizio insegna know life luogo materia matter mere multigenerational multigenerazionale myself nascosto nell nonliving nostra nothing nulla offusca place potrebbe pregiudizio quest qui quindi ricerca rilevare satisfied search semplice sia situation situazione soddisfatti teaches terra thus universe universo vita vivente",
-      "update_count": 0
+      "all_tokens": "alien aliena ambitious ambiziosa astronomers astronomi avuto began bias biologia biology clouds coming common compreso comune conosciamo convincente convincing date detect earth either emerged emersa engaged esempio example fact here hidden hopefully impegnati included inizio insegna know life luogo materia matter mere multigenerational multigenerazionale myself nascosto nell nonliving nostra nothing nulla offusca place potrebbe pregiudizio prossimi qualcosa quest qui quindi ricerca rilevare satisfied search semplice sia signatures sistemi situation situazione soddisfatti something speriamo star stellari systems teaches technology tecnologia terra thus tracce universe universo vita vivente",
+      "update_count": 1
     },
     {
       "key": "1cbe6400f5b661a3",
@@ -10490,6 +10493,45 @@
       "content_hash": "4f1684a304b4124d",
       "title_tokens": "anna avenir capital dollari earlier forbes guidata inizio intelligence led lux miliardi physical raccolto raised rispetto robotica robotics source startup tong valuation valutazione",
       "all_tokens": "anna arriva artificiale avenir brain capital cervello comes compiti complessi complex contesto dollari earlier eseguire financing finanziamento fisici forbes grado guidata increasingly inizio intelligence intelligenza investimenti investment led long lunghi lux miliardi ondata perform physical poiché raccolto raised rispetto robot robotica robotico robotics source startup surge svela tasks tong unveils valuation valutazione",
+      "update_count": 0
+    },
+    {
+      "key": "82bdc40a0648eb49",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/la-trincea-di-meloni-sullucraina-ma-sui-visti-russi-roma-frena-i-falchi_9a8ff58a-75c2-47d6-adaa-af06a41c003b.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 22:00 CET",
+      "published_iso": "2026-12-16T22:00:00",
+      "title_orig": "La trincea di Meloni sull'Ucraina, ma sui visti russi Roma frena i falchi",
+      "title_it": "La trincea di Meloni sull'Ucraina, ma sui visti russi Roma frena i falchi",
+      "content_hash": "acb7656f33a420c7",
+      "title_tokens": "falchi frena meloni roma russi sull trincea ucraina visti",
+      "all_tokens": "battaglia bilancio falchi frena meloni modi premier roma russi selfie sull totale trincea ucraina visti",
+      "update_count": 0
+    },
+    {
+      "key": "e4fd178837d31399",
+      "url_norm": "https://www.politico.eu/article/le-pen-legal-dilemma-clear-her-name-or-smooth-her-path-to-the-elysee",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 22:00 CET",
+      "published_iso": "2026-12-16T22:00:00",
+      "title_orig": "Le Pen’s legal dilemma: Clear her name or smooth her path to the Elysée",
+      "title_it": "Il dilemma legale di Le Pen: riabilitare il suo nome o spianarle la strada verso l’Eliseo",
+      "content_hash": "0fdbf97d8dca0a72",
+      "title_tokens": "clear dilemma eliseo elysée legal legale name nome path pen riabilitare smooth spianarle strada",
+      "all_tokens": "aver battaglia battle bisogno candidate candidato clear destra dilemma eliseo elysée estrema far guerra legal legale lose name need nome order path pen perdere potrebbe presidential presidenziale riabilitare right smooth spianarle strada vincere war win",
+      "update_count": 0
+    },
+    {
+      "key": "817b51bc8c8be0c4",
+      "url_norm": "https://www.techmeme.com/261216/p62",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 22:00 CET",
+      "published_iso": "2026-12-16T22:00:00",
+      "title_orig": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
+      "title_it": "Google lancia Gemini Live Duplex 1, il suo primo modello full-duplex in grado di vedere, ascoltare e parlare contemporaneamente, e Gemini Live 1, un aggiornamento di Gemini 4 Live (Google)",
+      "content_hash": "133920f6f9995fa1",
+      "title_tokens": "aggiornamento ascoltare contemporaneamente duplex full gemini google grado lancia launches listen live model modello once parlare primo talk upgrade vedere",
+      "all_tokens": "aggiornamento announcing annunciamo ascoltare audio audiovisivo base bassa built condivisa contemporaneamente costruito dialogo dialogue duplex foundation full gemini google grado lancia latency latenza launches listen live low model modello once parlare primo shared talk upgrade vedere visual",
       "update_count": 0
     }
   ]

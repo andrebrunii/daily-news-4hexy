@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-16 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [La trincea di Meloni sull'Ucraina, ma sui visti russi Roma frena i falchi](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/la-trincea-di-meloni-sullucraina-ma-sui-visti-russi-roma-frena-i-falchi_9a8ff58a-75c2-47d6-adaa-af06a41c003b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il selfie della premier con i 27 e Modi. Sul bilancio sarà battaglia totale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il dilemma legale di Le Pen: riabilitare il suo nome o spianarle la strada verso l’Eliseo](https://www.politico.eu/article/le-pen-legal-dilemma-clear-her-name-or-smooth-her-path-to-the-elysee/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il candidato presidenziale di estrema destra potrebbe aver bisogno di perdere una battaglia per vincere la guerra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` `🔄 AGGIORNAMENTO` [Il pregiudizio nascosto che offusca la nostra ricerca di vita aliena](https://bigthink.com/science-tech/the-exceptional-planet/)** — *(Big Think)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-16 19:00 CET).
+  - 📌 **Sintesi:** Ad oggi conosciamo un solo esempio di luogo in cui ha avuto inizio la vita: la Terra. Molti astronomi, me compreso, non sono soddisfatti di questa situazione e sono quindi impegnati in un’ambiziosa ricerca multigenerazionale per rilevare le tracce della biologia o della tecnologia in altri sistemi stellari. Speriamo di rilevare qualcosa di convincente nei prossimi anni,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `🤖 IA & Frontiera Tech` [Google lancia Gemini Live Duplex 1, il suo primo modello full-duplex in grado di vedere, ascoltare e parlare contemporaneamente, e Gemini Live 1, un aggiornamento di Gemini 4 Live (Google)](https://www.techmeme.com/261216/p62#a261216p62)** — *(Techmeme)*
+  - 📌 **Sintesi:** Google: Google lancia Gemini Live Duplex 1, il suo primo modello full-duplex in grado di vedere, ascoltare e parlare contemporaneamente, e Gemini Live 1, un aggiornamento di Gemini 4 Live. Oggi annunciamo Gemini Live 1 e Gemini Live Duplex 1. Costruito su una base condivisa di dialogo audiovisivo a bassa latenza...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-16 21:00 CET`_
