@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-23-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-16 19:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Gli inviati statunitensi Kushner e Witkoff partecipano al più grande scambio di prigionieri tra Ucraina e Russia](https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-15 21:00 CET).
+  - 📌 **Sintesi:** Tra martedì e mercoledì in Bielorussia sono stati scambiati oltre 2.000 prigionieri di guerra: si tratta del più grande scambio di questo tipo dall'inizio della guerra con la Russia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🇪🇺 Unione Europea & Policy` [Reset dell'Israele di Kaja Kallas](https://www.politico.eu/article/kaja-kallas-israel-reset/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il viaggio in Medio Oriente di un importante diplomatico dell'UE questa settimana è stato molto più di uno scambio di convenevoli diplomatici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Il pregiudizio nascosto che offusca la nostra ricerca di vita aliena](https://bigthink.com/science-tech/the-exceptional-planet/)** — *(Big Think)*
+  - 📌 **Sintesi:** Il semplice fatto che la vita sia emersa dalla materia non vivente qui sulla Terra non ci insegna nulla su quanto potrebbe essere comune la vita nell’universo. Ad oggi conosciamo un solo esempio di luogo in cui ha avuto inizio la vita: la Terra. Molti astronomi, me compreso, non sono soddisfatti di questa situazione e sono quindi impegnati in un'ambiziosa ricerca multigenerazionale per rilevare...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `💻 Tecnologia & Cyber` [Google pagherà 1 miliardo di dollari per una liquidazione FTC, consentendo ai bambini di rinunciare all’intelligenza artificiale nelle scuole](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** La FTC convince Google a cedere alle richieste dei genitori sulla ricerca dell’intelligenza artificiale nelle scuole.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-16 18:00 CET`_

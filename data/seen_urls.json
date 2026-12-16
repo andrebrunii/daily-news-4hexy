@@ -740,7 +740,11 @@
     "80e0f57340ef5a14": "2026-12-16",
     "6360454a875e94b5": "2026-12-16",
     "a9846ae00b324566": "2026-12-16",
-    "5d6fdc23b7d57788": "2026-12-16"
+    "5d6fdc23b7d57788": "2026-12-16",
+    "2f3c866b8f2b25e4": "2026-12-16",
+    "2ae759a8bcb6c3b2": "2026-12-16",
+    "67ef885c8d06a481": "2026-12-16",
+    "1cbe6400f5b661a3": "2026-12-16"
   },
   "stories": [
     {
@@ -9222,15 +9226,15 @@
     {
       "key": "88220067ec134b05",
       "url_norm": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-      "date": "2026-12-15",
-      "published_at": "2026-12-15 21:00 CET",
-      "published_iso": "2026-12-15T21:00:00",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 19:00 CET",
+      "published_iso": "2026-12-16T19:00:00",
       "title_orig": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "title_it": "Russia e Ucraina iniziano il più grande scambio di prigionieri della guerra",
-      "content_hash": "44cf6df47ee9599c",
-      "title_tokens": "begin exchange grande guerra iniziano largest prigionieri prisoner russia scambio ucraina ukraine war",
-      "all_tokens": "abu agreed avuto begin belarus bielorussia colloqui concordato dhabi durante exchange grande guerra iniziano largest luogo martedì mese part place prigionieri prisoner russia scambio scorso swap taken talks tuesday ucraina ukraine war",
-      "update_count": 0
+      "title_it": "Gli inviati statunitensi Kushner e Witkoff partecipano al più grande scambio di prigionieri tra Ucraina e Russia",
+      "content_hash": "51adc0442f9eb5e5",
+      "title_tokens": "attend begin envoys exchange grande guerra iniziano inviati kushner largest partecipano prigionieri prisoner russia scambio statunitensi swap ucraina ukraine war witkoff",
+      "all_tokens": "000 abu agreed attend avuto begin belarus bielorussia colloqui concordato dall dhabi durante envoys exchange grande guerra iniziano inizio inviati kind kushner largest luogo martedì mercoledì mese part partecipano place prigionieri prisoner prisoners russia scambiati scambio scorso since start statunitensi swap swapped taken talks tipo tratta tuesday ucraina ukraine war wednesday witkoff",
+      "update_count": 1
     },
     {
       "key": "3d1792e8bb802eaa",
@@ -10322,6 +10326,45 @@
       "content_hash": "fb1ee3e53250fba1",
       "title_tokens": "cyber google hacking laboratori labs lancia launches model modello potente powerful rischi risks rival rivali valutano weigh",
       "all_tokens": "access accesso acquired acquisita attraverso capabilities capacità clienti customers cyber cybersecurity firm google group gruppo hacking informatica laboratori labs lancia launches limit limiterà model modello offer offrirà partner partners piccolo potente powerful rischi risks rival rivali sicurezza small società titanium valutano weigh",
+      "update_count": 0
+    },
+    {
+      "key": "2ae759a8bcb6c3b2",
+      "url_norm": "https://www.politico.eu/article/kaja-kallas-israel-reset",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 19:00 CET",
+      "published_iso": "2026-12-16T19:00:00",
+      "title_orig": "Kaja Kallas’ Israel reset",
+      "title_it": "Reset dell'Israele di Kaja Kallas",
+      "content_hash": "abb16281e9d5f227",
+      "title_tokens": "dell israel israele kaja kallas reset",
+      "all_tokens": "convenevoli dell diplomat diplomatic diplomatici diplomatico east exchange importante involved israel israele kaja kallas medio middle oriente pleasantries reset scambio settimana top trip viaggio",
+      "update_count": 0
+    },
+    {
+      "key": "67ef885c8d06a481",
+      "url_norm": "https://bigthink.com/science-tech/the-exceptional-planet",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 19:00 CET",
+      "published_iso": "2026-12-16T19:00:00",
+      "title_orig": "The hidden bias that clouds our search for alien life",
+      "title_it": "Il pregiudizio nascosto che offusca la nostra ricerca di vita aliena",
+      "content_hash": "2c529204ff782b49",
+      "title_tokens": "alien aliena bias clouds hidden life nascosto nostra offusca pregiudizio ricerca search vita",
+      "all_tokens": "alien aliena ambitious ambiziosa astronomers astronomi avuto began bias clouds common compreso comune conosciamo date detect earth emerged emersa engaged esempio example fact here hidden impegnati included inizio insegna know life luogo materia matter mere multigenerational multigenerazionale myself nascosto nell nonliving nostra nothing nulla offusca place potrebbe pregiudizio quest qui quindi ricerca rilevare satisfied search semplice sia situation situazione soddisfatti teaches terra thus universe universo vita vivente",
+      "update_count": 0
+    },
+    {
+      "key": "1cbe6400f5b661a3",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 19:00 CET",
+      "published_iso": "2026-12-16T19:00:00",
+      "title_orig": "Google will pay $1B FTC settlement, let kids opt out of AI in schools",
+      "title_it": "Google pagherà 1 miliardo di dollari per una liquidazione FTC, consentendo ai bambini di rinunciare all’intelligenza artificiale nelle scuole",
+      "content_hash": "40931a3c04b81a0c",
+      "title_tokens": "artificiale bambini consentendo dollari ftc google intelligenza kids liquidazione miliardo opt pagherà pay rinunciare schools scuole settlement",
+      "all_tokens": "artificiale bambini cave cedere consentendo convince dell demands dollari ftc genitori gets google intelligenza kids liquidazione miliardo opt pagherà parents pay ricerca richieste rinunciare schools scuole search settlement",
       "update_count": 0
     }
   ]
