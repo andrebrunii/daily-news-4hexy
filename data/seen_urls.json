@@ -748,7 +748,11 @@
     "8361fd48f2543c8f": "2026-12-16",
     "348c4d292406fd3a": "2026-12-16",
     "772b85680a97da83": "2026-12-16",
-    "ead6c4da3b936805": "2026-12-16"
+    "ead6c4da3b936805": "2026-12-16",
+    "9b6f62bff433ffc3": "2026-12-16",
+    "858c8b62e57238be": "2026-12-16",
+    "2f8b3c7e0c957c29": "2026-12-16",
+    "161eef7b49f2d8aa": "2026-12-16"
   },
   "stories": [
     {
@@ -10434,6 +10438,58 @@
       "content_hash": "2e895d36897e69ce",
       "title_tokens": "anthropic foreigners guerra meta openai putin reclutare recruit russia stranieri strumenti tools used utilizzato war",
       "all_tokens": "anthropic artificiale aziende firms foreigners found guerra intelligenza media meta openai putin reclutare reclutatori recruit recruiters russi russia russian social statunitensi stranieri strumenti tech tecnologiche tools trovato used using utilizzando utilizzato war",
+      "update_count": 0
+    },
+    {
+      "key": "9b6f62bff433ffc3",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/il-governo-milei-mira-ad-imporre-le-sue-riforme-politiche-in-argentina_4b97dc04-9e2d-4bda-91cc-42e2f3c936a4.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 21:00 CET",
+      "published_iso": "2026-12-16T21:00:00",
+      "title_orig": "Il governo Milei mira ad imporre le sue riforme politiche in Argentina",
+      "title_it": "Il governo Milei mira ad imporre le sue riforme politiche in Argentina",
+      "content_hash": "77d637fe89b0f2ae",
+      "title_tokens": "argentina governo imporre milei mira politiche riforme",
+      "all_tokens": "argentina camera discute governo imporre interna legge malvinas milei mira polemica politiche primarie riforme sicurezza stop",
+      "update_count": 0
+    },
+    {
+      "key": "858c8b62e57238be",
+      "url_norm": "https://www.politico.eu/podcast/playbook-paris-podcast/la-dynamique-lisnard-peut-elle-faire-derailler-la-campagne-le-pen",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 21:00 CET",
+      "published_iso": "2026-12-16T21:00:00",
+      "title_orig": "La dynamique Lisnard peut-elle faire dérailler la campagne le Pen?",
+      "title_it": "Può la dinamica Lisnard far deragliare la campagna della Le Pen?",
+      "content_hash": "b91e52d6de641108",
+      "title_tokens": "campagna campagne deragliare dinamica dynamique dérailler elle faire far lisnard pen peut",
+      "all_tokens": "bacino bolla boulets bulle campagna campagne candidat candidato cannes comme denunciato depuis deragliare dinamica dipinto dont dove dynamique dénoncé dépeint dérailler elettorale elle energia entame entra est faire far fenomeno lisnard longtemps lungo maire marina marine menace militare minaccia mira nouvelle pen peut phénomène plus presa preso prise radicalismo radicalité riunione rouges réunion serio sindaco sur sérieux tiré une viene vivier électoral énergie été",
+      "update_count": 0
+    },
+    {
+      "key": "2f8b3c7e0c957c29",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-petrolio-chiude-in-deciso-rialzo-a-new-york-a-7859-dollari_7a1bb1cb-c089-4b58-bf5f-c7bf80cf50b4.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 21:00 CET",
+      "published_iso": "2026-12-16T21:00:00",
+      "title_orig": "Il petrolio chiude in deciso rialzo a New York a 78,59 dollari",
+      "title_it": "Il petrolio chiude in deciso rialzo a New York a 78,59 dollari",
+      "content_hash": "a583ca4472746330",
+      "title_tokens": "chiude deciso dollari petrolio rialzo york",
+      "all_tokens": "aumento chiude deciso dollari petrolio rialzo york",
+      "update_count": 0
+    },
+    {
+      "key": "161eef7b49f2d8aa",
+      "url_norm": "https://www.techmeme.com/261216/p61",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 21:00 CET",
+      "published_iso": "2026-12-16T21:00:00",
+      "title_orig": "Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year (Anna Tong/Forbes)",
+      "title_it": "Fonte: Physical Intelligence, la startup di robotica AI, guidata da Avenir e Lux Capital, ha raccolto 1,5 miliardi di dollari per una valutazione di 20,6 miliardi di dollari, rispetto agli 11,5 miliardi di dollari di inizio anno (Anna Tong/Forbes)",
+      "content_hash": "4f1684a304b4124d",
+      "title_tokens": "anna avenir capital dollari earlier forbes guidata inizio intelligence led lux miliardi physical raccolto raised rispetto robotica robotics source startup tong valuation valutazione",
+      "all_tokens": "anna arriva artificiale avenir brain capital cervello comes compiti complessi complex contesto dollari earlier eseguire financing finanziamento fisici forbes grado guidata increasingly inizio intelligence intelligenza investimenti investment led long lunghi lux miliardi ondata perform physical poiché raccolto raised rispetto robot robotica robotico robotics source startup surge svela tasks tong unveils valuation valutazione",
       "update_count": 0
     }
   ]
