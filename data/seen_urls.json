@@ -744,7 +744,11 @@
     "2f3c866b8f2b25e4": "2026-12-16",
     "2ae759a8bcb6c3b2": "2026-12-16",
     "67ef885c8d06a481": "2026-12-16",
-    "1cbe6400f5b661a3": "2026-12-16"
+    "1cbe6400f5b661a3": "2026-12-16",
+    "8361fd48f2543c8f": "2026-12-16",
+    "348c4d292406fd3a": "2026-12-16",
+    "772b85680a97da83": "2026-12-16",
+    "ead6c4da3b936805": "2026-12-16"
   },
   "stories": [
     {
@@ -10365,6 +10369,71 @@
       "content_hash": "40931a3c04b81a0c",
       "title_tokens": "artificiale bambini consentendo dollari ftc google intelligenza kids liquidazione miliardo opt pagherà pay rinunciare schools scuole settlement",
       "all_tokens": "artificiale bambini cave cedere consentendo convince dell demands dollari ftc genitori gets google intelligenza kids liquidazione miliardo opt pagherà parents pay ricerca richieste rinunciare schools scuole search settlement",
+      "update_count": 0
+    },
+    {
+      "key": "2f3c866b8f2b25e4",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 19:00 CET",
+      "published_iso": "2026-12-16T19:00:00",
+      "title_orig": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "title_it": "Gli inviati statunitensi Kushner e Witkoff partecipano al più grande scambio di prigionieri tra Ucraina e Russia",
+      "content_hash": "51adc0442f9eb5e5",
+      "title_tokens": "attend envoys grande inviati kushner largest partecipano prigionieri prisoner russia scambio statunitensi swap ucraina ukraine witkoff",
+      "all_tokens": "000 attend belarus bielorussia dall envoys exchange grande guerra inizio inviati kind kushner largest martedì mercoledì partecipano prigionieri prisoner prisoners russia scambiati scambio since start statunitensi swap swapped tipo tratta tuesday ucraina ukraine war wednesday witkoff",
+      "update_count": 0
+    },
+    {
+      "key": "8361fd48f2543c8f",
+      "url_norm": "https://it.euronews.com/2026/12/16/stellantis-perde-il-9-in-borsa-pagamenti-rinviati-ai-fornitori-dopo-gli-stop-alla-produzio",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 20:00 CET",
+      "published_iso": "2026-12-16T20:00:00",
+      "title_orig": "Stellantis perde il 9% in Borsa: pagamenti rinviati ai fornitori dopo gli stop alla produzione",
+      "title_it": "Stellantis perde il 9% in Borsa: pagamenti rinviati ai fornitori dopo gli stop alla produzione",
+      "content_hash": "039673907cadd9cf",
+      "title_tokens": "borsa fornitori pagamenti perde produzione rinviati stellantis stop",
+      "all_tokens": "2027 affari bloomberg borsa chiedono crolla fornitori futuro garanzie governo gruppo indiscrezioni melfi mirafiori occupazione opposizioni pagamenti perde piazza polemiche produttivi produzione rinviati sindacati stellantis stop suscitate",
+      "update_count": 0
+    },
+    {
+      "key": "348c4d292406fd3a",
+      "url_norm": "https://www.ilsole24ore.com/art/nucleare-brasimone-avviato-dimostratore-reattore-raffreddato-piombo-ajf7dfoc",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 20:00 CET",
+      "published_iso": "2026-12-16T20:00:00",
+      "title_orig": "Nucleare, al Brasimone avviato il dimostratore di reattore raffreddato al piombo",
+      "title_it": "Nucleare, al Brasimone avviato il dimostratore di reattore raffreddato al piombo",
+      "content_hash": "772b7a24fa7f8652",
+      "title_tokens": "avviato brasimone dimostratore nucleare piombo raffreddato reattore",
+      "all_tokens": "appennino avviato belgio bolognese brasimone carolina centro cominciato dall dimostratore dove enea forma francia generazione industriale nucleare passando piombo prendere quarta raffreddato reattore ricerche slovacchia south",
+      "update_count": 0
+    },
+    {
+      "key": "772b85680a97da83",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/16/pininfarina-lapucci-nominato-chief-marketing-communication-officer_2120126a-5b72-4e31-8a6a-8a8354fb6efd.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 20:00 CET",
+      "published_iso": "2026-12-16T20:00:00",
+      "title_orig": "Pininfarina, Lapucci nominato chief marketing & communication officer",
+      "title_it": "Pininfarina, Lapucci nominato chief marketing & communication officer",
+      "content_hash": "f7658b178dc3c0df",
+      "title_tokens": "chief communication lapucci marketing nominato officer pininfarina",
+      "all_tokens": "chief communication esperienza lapucci lusso marketing mondo nominato officer pininfarina",
+      "update_count": 0
+    },
+    {
+      "key": "ead6c4da3b936805",
+      "url_norm": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 20:00 CET",
+      "published_iso": "2026-12-16T20:00:00",
+      "title_orig": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+      "title_it": "La Russia ha utilizzato gli strumenti Anthropic, OpenAI e Meta per reclutare stranieri per la guerra di Putin",
+      "content_hash": "2e895d36897e69ce",
+      "title_tokens": "anthropic foreigners guerra meta openai putin reclutare recruit russia stranieri strumenti tools used utilizzato war",
+      "all_tokens": "anthropic artificiale aziende firms foreigners found guerra intelligenza media meta openai putin reclutare reclutatori recruit recruiters russi russia russian social statunitensi stranieri strumenti tech tecnologiche tools trovato used using utilizzando utilizzato war",
       "update_count": 0
     }
   ]
