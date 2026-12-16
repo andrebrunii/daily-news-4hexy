@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026
 ### «Russia e Ucraina iniziano il più grande scambio di prigionieri della guerra; Burnham sostiene l’ambasciatore negli Stati Uniti · Anthropic descrive in dettaglio sette principi per le leggi»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-16 04:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Trump closes G20 summit by defending relationship with Putin](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌍 Geopolitica & Mondo` [Tsmc costruirà in Texas un maxi impianto per i microchip da 22,6 miliardi](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/16/tsmc-costruira-in-texas-un-maxi-impianto-per-i-microchip-da-226-miliardi_c06d25ac-3fca-4e5d-b53d-5f445d0db0e9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Potenzierà la catena di approvvigionamento interna Usa di importanza critica'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🏦 Mercati Globali` [Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates](https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** The Dow Jones Industrial Average and Nasdaq Composite lost their 2026 gains in Tuesday's trading session.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [OpenAI details "dynamic weird machine programming" where a model adapts the exploits for a live target, and says GPT-6 Cyber got code execution in every trial (Dave Aitel/OpenAI)](https://www.techmeme.com/261215/p54#a261215p54)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dave Aitel / OpenAI : OpenAI details “dynamic weird machine programming” where a model adapts the exploits for a live target, and says GPT-6 Cyber got code execution in every trial — When we started building Aardvark nearly two years ago, we learned that finding bugs was often much easier than validating them.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-16 03:00 CET`_
