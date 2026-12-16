@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026
 ### «Ciò che l’Europa guadagna dal grande accordo con l’India; I legislatori dell’UE condannano i “doppi standard” · Studio: L’intelligenza artificiale ha aggiunto circa 0,3-1 punti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-16 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Industria del vetro piano, l’arredo traina la crescita 2026](https://www.ilsole24ore.com/art/industria-vetro-piano-l-arredo-traina-crescita-2026-AJ5G7ymC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Incremento atteso dell’1,6% della produzione. Allarme delle aziende sui costi energetici e sulla concorrenza «low-cost»
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Eisenkot, attacchi contro gli arabi a Gerusalemme hanno superato la linea rossa](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/eisenkot-attacchi-contro-gli-arabi-a-gerusalemme-hanno-superato-la-linea-rossa_0e0be63b-b05d-4c29-a58b-e54e62c0d7b6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Premier dopo i disordini antigovernativi di ieri sera: 'Israele non permetterà l'anarchia'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Il costo reale insostenibile di 1 milione di data center IA nello spazio](https://bigthink.com/starts-with-a-bang/true-cost-million-ai-data-centers-space/)** — *(Big Think)*
+  - 📌 **Sintesi:** Mentre il 2026 si avvicina alla fine, ci sono più oggetti nello spazio, anche nell’orbita terrestre bassa, che mai. Ad oggi, ci sono: oltre 17.000 oggetti tracciati nello spazio, il 95% dei quali sono in orbita terrestre bassa, oltre 11.000 dei quali sono satelliti Starlink attivi, insieme a più di 3.000 carichi utili di satelliti morti (inattivi), oltre 2.000 stadi di razzi, 1.500...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💶 Macro & Finanza UE` [Il gas parte debole a 71,2 euro al Megawattora](https://www.ansa.it/sito/notizie/economia/2026/12/16/il-gas-parte-debole-a-712-euro-al-megawattora_835c0952-4297-4de9-9d99-d08b2e6d339c.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Sul mercato di Amsterdam di riferimento per l'Europa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-16 08:00 CET`_

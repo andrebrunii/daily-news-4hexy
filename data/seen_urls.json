@@ -701,7 +701,11 @@
     "2c3bd914af4ec662": "2026-12-16",
     "8982ec2eb68a8465": "2026-12-16",
     "5bff765e982f11da": "2026-12-16",
-    "9cfc8f83711f9ef6": "2026-12-16"
+    "9cfc8f83711f9ef6": "2026-12-16",
+    "e4ae9395836a1247": "2026-12-16",
+    "15faf5ee6cb06fa7": "2026-12-16",
+    "42c727501a987f6e": "2026-12-16",
+    "d6a7953eb4344026": "2026-12-16"
   },
   "stories": [
     {
@@ -9776,6 +9780,58 @@
       "content_hash": "8ea19e127a558b92",
       "title_tokens": "paga pay quality qualità reviewers revisori speed velocità",
       "all_tokens": "paga pay quality qualità reviewers revisori speed velocità",
+      "update_count": 0
+    },
+    {
+      "key": "e4ae9395836a1247",
+      "url_norm": "https://www.ilsole24ore.com/art/industria-vetro-piano-l-arredo-traina-crescita-2026-aj5g7ymc",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 09:00 CET",
+      "published_iso": "2026-12-16T09:00:00",
+      "title_orig": "Industria del vetro piano, l’arredo traina la crescita 2026",
+      "title_it": "Industria del vetro piano, l’arredo traina la crescita 2026",
+      "content_hash": "23d3f0757b5b25ea",
+      "title_tokens": "2026 arredo crescita industria piano traina vetro",
+      "all_tokens": "2026 allarme arredo atteso aziende concorrenza cost costi crescita dell energetici incremento industria low piano produzione traina vetro",
+      "update_count": 0
+    },
+    {
+      "key": "15faf5ee6cb06fa7",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/eisenkot-attacchi-contro-gli-arabi-a-gerusalemme-hanno-superato-la-linea-rossa_0e0be63b-b05d-4c29-a58b-e54e62c0d7b6.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 09:00 CET",
+      "published_iso": "2026-12-16T09:00:00",
+      "title_orig": "Eisenkot, attacchi contro gli arabi a Gerusalemme hanno superato la linea rossa",
+      "title_it": "Eisenkot, attacchi contro gli arabi a Gerusalemme hanno superato la linea rossa",
+      "content_hash": "11c337f472132133",
+      "title_tokens": "arabi attacchi eisenkot gerusalemme linea rossa superato",
+      "all_tokens": "anarchia antigovernativi arabi attacchi disordini eisenkot gerusalemme israele linea permetterà premier rossa sera superato",
+      "update_count": 0
+    },
+    {
+      "key": "42c727501a987f6e",
+      "url_norm": "https://bigthink.com/starts-with-a-bang/true-cost-million-ai-data-centers-space",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 09:00 CET",
+      "published_iso": "2026-12-16T09:00:00",
+      "title_orig": "The unaffordable true cost of 1 million AI data centers in space",
+      "title_it": "Il costo reale insostenibile di 1 milione di data center IA nello spazio",
+      "content_hash": "ae7d78dffa38e46c",
+      "title_tokens": "center centers cost costo data insostenibile milione million reale space spazio true unaffordable",
+      "all_tokens": "000 1500 2000 2026 3000 500 active along attivi avvicina bassa carichi center centers cost costo data dead earth end ever fine inactive inattivi including insieme insostenibile low mai milione million morti nears nell objects oggetti orbit orbita payloads razzi reale right rocket satellite satellites satelliti space spazio stadi stages starlink terrestre tracciati tracked true unaffordable utili",
+      "update_count": 0
+    },
+    {
+      "key": "d6a7953eb4344026",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-gas-parte-debole-a-712-euro-al-megawattora_835c0952-4297-4de9-9d99-d08b2e6d339c.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 09:00 CET",
+      "published_iso": "2026-12-16T09:00:00",
+      "title_orig": "Il gas parte debole a 71,2 euro al Megawattora",
+      "title_it": "Il gas parte debole a 71,2 euro al Megawattora",
+      "content_hash": "caf20cc0c9dfcb8c",
+      "title_tokens": "debole euro gas megawattora",
+      "all_tokens": "amsterdam debole euro europa gas megawattora mercato riferimento",
       "update_count": 0
     }
   ]
