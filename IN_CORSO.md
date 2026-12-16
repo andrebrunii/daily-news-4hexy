@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-16 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [SPD: Wen macht Manuela Schwesig zum Parteichef?](https://www.politico.eu/podcast/berlin-playbook-podcast/spd-wen-macht-manuela-schwesig-zum-parteichef/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Die SPD steht vor der entscheidenden Personalfrage: Wer wird der Mann an der Seite der sehr wahrscheinlichen Co-Vorsitzenden Manuela Schwesig? Der bundesweit bekannteste, der Ex-Arbeitsminister Hubertus Heil, stößt auf Widerstand, weitere Namen wie der von Karl Lauterbach sind weiter im Gespräch. Rasmus Buchsteiner analysiert das parteiinterne Ringen ....
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [Il piccolo team di David Lisnard non era pronto](https://www.ilpost.it/2026/12/15/david-lisnard-team-13-persone-popolarita/)** — *(Il Post)*
+  - 📌 **Sintesi:** Le 13 persone che lo compongono faticano a stare dietro alla sua crescita improvvisa nei sondaggi delle presidenziali francesi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏦 Mercati Globali` [Nvidia’s Huang admitted to affairs with more foreign nationals, sources say](https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🔭 Ricerca & Spazio` [Fish, chicken, or beef? One is linked to a 17% lower risk of depression](https://www.sciencedaily.com/releases/2026/12/261215010427.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral associations. Red and processed meats presented a more complicated picture.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-16 05:00 CET`_

@@ -689,7 +689,11 @@
     "2bb9bcd6f5920321": "2026-12-16",
     "0433bb3e629d7901": "2026-12-16",
     "0ee30bb294025789": "2026-12-16",
-    "c508229f3ff49e0b": "2026-12-16"
+    "c508229f3ff49e0b": "2026-12-16",
+    "09cc44db5c186d61": "2026-12-16",
+    "3cc5669f99b18bc6": "2026-12-16",
+    "8b2bb7b09e48ca0e": "2026-12-16",
+    "e7944b6bf2df73f6": "2026-12-16"
   },
   "stories": [
     {
@@ -9608,6 +9612,58 @@
       "content_hash": "b757a763e82d2580",
       "title_tokens": "acid alzheimer amino damage dramatically mice reduces simple supplement",
       "all_tokens": "accumulation acid administration against alzheimer amino amyloid animal arginine available damage discovered disease dramatically fight hallmark hold inexpensive kindai major mice models naturally occurring oral promise proteins reduced reduces researchers simple supplement toxic unexpected university widely",
+      "update_count": 0
+    },
+    {
+      "key": "09cc44db5c186d61",
+      "url_norm": "https://www.politico.eu/podcast/berlin-playbook-podcast/spd-wen-macht-manuela-schwesig-zum-parteichef",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 06:00 CET",
+      "published_iso": "2026-12-16T06:00:00",
+      "title_orig": "SPD: Wen macht Manuela Schwesig zum Parteichef?",
+      "title_it": "SPD: Wen macht Manuela Schwesig zum Parteichef?",
+      "content_hash": "1eb22c9c0f66c0bf",
+      "title_tokens": "macht manuela parteichef schwesig spd wen zum",
+      "all_tokens": "analysiert arbeitsminister auf bekannteste buchsteiner bundesweit das der die entscheidenden gespräch heil hubertus karl lauterbach macht mann manuela namen parteichef parteiinterne personalfrage rasmus ringen schwesig sehr seite sind spd steht stößt von vor vorsitzenden wahrscheinlichen weiter weitere wen wer widerstand wie wird zum",
+      "update_count": 0
+    },
+    {
+      "key": "3cc5669f99b18bc6",
+      "url_norm": "https://www.ilpost.it/2026/12/15/david-lisnard-team-13-persone-popolarita",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 06:00 CET",
+      "published_iso": "2026-12-16T06:00:00",
+      "title_orig": "Il piccolo team di David Lisnard non era pronto",
+      "title_it": "Il piccolo team di David Lisnard non era pronto",
+      "content_hash": "3db0578dcb9b6e42",
+      "title_tokens": "david lisnard piccolo pronto team",
+      "all_tokens": "compongono crescita david dietro faticano francesi improvvisa lisnard persone piccolo presidenziali pronto sondaggi stare team",
+      "update_count": 0
+    },
+    {
+      "key": "8b2bb7b09e48ca0e",
+      "url_norm": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 06:00 CET",
+      "published_iso": "2026-12-16T06:00:00",
+      "title_orig": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "title_it": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "content_hash": "39cf63f671537e51",
+      "title_tokens": "admitted affairs foreign huang nationals nvidia sources",
+      "all_tokens": "admitted affairs ceo disclosed foreign huang jensen least nationals nvidia relationships sexual slovenia sources taiwan women",
+      "update_count": 0
+    },
+    {
+      "key": "e7944b6bf2df73f6",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 06:00 CET",
+      "published_iso": "2026-12-16T06:00:00",
+      "title_orig": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+      "title_it": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+      "content_hash": "62eb7a80019b4aa9",
+      "title_tokens": "beef chicken depression fish linked lower risk",
+      "all_tokens": "anxiety associations beef better chicken complicated consistent consumption depression eat favorable fish found generally health influence linked links lower meat meats mental neutral picture poultry presented processed red review risk showed studies type your",
       "update_count": 0
     }
   ]
