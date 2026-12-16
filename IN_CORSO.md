@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-16 11:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Trump chiude il vertice del G20 dicendo che Putin vuole un accordo, ma Zelenskyj no](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-16 05:00 CET).
+  - 📌 **Sintesi:** Al termine dell’evento di due giorni, l’Ucraina ha dominato le discussioni, ma si sono registrati pochi progressi sulla regolamentazione dell’IA.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `📈 Economia & Mercati` [Intesa Ue sulla pesca, l’Italia evita tagli ma per i pescatori serve una riforma delle regole](https://www.ilsole24ore.com/art/intesa-ue-pesca-l-italia-evita-tagli-ma-i-pescatori-serve-riforma-regole-AJb9slnC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Per il secondo anno consecutivo la pesca europea riesce a dribblare i tagli alle possibilità di cattura e, anzi, a determinate condizioni, sarà possibile per la prima volta anche incrementare...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Uilp, con nuove rivalutazioni pensioni benefici irrisori, da 4 a 7,8 euro al mese](https://www.ansa.it/sito/notizie/economia/2026/12/16/uilp-con-nuove-rivalutazioni-pensioni-benefici-irrisori-da-4-a-78-euro-al-mese_218e0483-7a2a-41ab-84ca-808c728b1d25.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'L'emendamento del governo alla manovra non è assolutamente sufficiente'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Il presidente Trump afferma che Jensen Huang è "10 anni avanti" rispetto a qualsiasi concorrente nello sviluppo di chip e avverte che maltrattarlo potrebbe spingerlo a lavorare per la Cina (Rebecca Jones/Bloomberg)](https://www.techmeme.com/261216/p12#a261216p12)** — *(Techmeme)*
+  - 📌 **Sintesi:** Rebecca Jones / Bloomberg: Il presidente Trump afferma che Jensen Huang è “10 anni avanti” rispetto a qualsiasi concorrente nello sviluppo di chip e avverte che maltrattarlo potrebbe spingerlo a lavorare per la Cina — Donald Trump ha detto che Jensen Huang di Nvidia è “10 anni avanti” rispetto a qualsiasi concorrente nello sviluppo di chip e ha avvertito che i maltrattamenti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-16 10:00 CET`_

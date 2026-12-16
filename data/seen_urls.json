@@ -709,7 +709,10 @@
     "3276ae36af44b358": "2026-12-16",
     "5c594e834a5b0b4d": "2026-12-16",
     "0b521bc0539671df": "2026-12-16",
-    "8e95c42c5349094a": "2026-12-16"
+    "8e95c42c5349094a": "2026-12-16",
+    "459ec2aff407f71d": "2026-12-16",
+    "1fe706414135f15a": "2026-12-16",
+    "5d5200467f81e872": "2026-12-16"
   },
   "stories": [
     {
@@ -9543,14 +9546,14 @@
       "key": "29c293f525c072b8",
       "url_norm": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
       "date": "2026-12-16",
-      "published_at": "2026-12-16 05:00 CET",
-      "published_iso": "2026-12-16T05:00:00",
+      "published_at": "2026-12-16 11:00 CET",
+      "published_iso": "2026-12-16T11:00:00",
       "title_orig": "Trump closes G20 summit by defending relationship with Putin",
-      "title_it": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "content_hash": "e35eea1439329fa3",
-      "title_tokens": "closes deal defending does g20 putin relationship saying summit trump wants zelensky",
-      "all_tokens": "allies closes deal defending differences discussions does dominating ends exposed g20 gathering golf head host hosted issues little miami progress putin regulation relationship resort saying summit trump ukraine wants war yielding zelensky",
-      "update_count": 1
+      "title_it": "Trump chiude il vertice del G20 dicendo che Putin vuole un accordo, ma Zelenskyj no",
+      "content_hash": "e0b71b678d221f2a",
+      "title_tokens": "accordo chiude closes deal defending dicendo does g20 putin relationship saying summit trump vertice vuole wants zelensky zelenskyj",
+      "all_tokens": "accordo allies came chiude close closes deal defending dell dicendo differences discussioni discussions does dominated dominating dominato due ends event evento exposed g20 gathering golf head host hosted issues little miami progress progressi putin registrati regolamentazione regulation relationship resort saying summit termine trump ucraina ukraine vertice vuole wants war yielding zelensky zelenskyj",
+      "update_count": 2
     },
     {
       "key": "114f36f724d79bf1",
@@ -9888,6 +9891,45 @@
       "content_hash": "db3087bcce003d49",
       "title_tokens": "555 555m accordo acquire acquisire additional amazon aws chip chips circa concede conclude deal dell dollar dollari fornitura grants laser milioni multibillion multimiliardario quota reuters specialized specializzati stake stmicro strikes supply ulteriore warrant warrants",
       "all_tokens": "555 555m accordo acquire acquisire additional amazon aver aws chip chipmaker chips circa concede conclude deal dell dichiarato dollar dollari european europeo fornire fornitura grants laser mercoledì milioni multibillion multimiliardario produttore quota reuters specialised specialized specializzati stake stmicro stmicroelectronics stmpa stretto strikes struck supply ulteriore warrant warrants wednesday",
+      "update_count": 0
+    },
+    {
+      "key": "459ec2aff407f71d",
+      "url_norm": "https://www.ilsole24ore.com/art/intesa-ue-pesca-l-italia-evita-tagli-ma-i-pescatori-serve-riforma-regole-ajb9slnc",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 11:00 CET",
+      "published_iso": "2026-12-16T11:00:00",
+      "title_orig": "Intesa Ue sulla pesca, l’Italia evita tagli ma per i pescatori serve una riforma delle regole",
+      "title_it": "Intesa Ue sulla pesca, l’Italia evita tagli ma per i pescatori serve una riforma delle regole",
+      "content_hash": "3d68ca1b8ff1bb77",
+      "title_tokens": "evita intesa italia pesca pescatori regole riforma serve tagli",
+      "all_tokens": "anzi cattura condizioni consecutivo determinate dribblare europea evita incrementare intesa italia pesca pescatori possibile possibilità regole riesce riforma serve tagli",
+      "update_count": 0
+    },
+    {
+      "key": "1fe706414135f15a",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/16/uilp-con-nuove-rivalutazioni-pensioni-benefici-irrisori-da-4-a-78-euro-al-mese_218e0483-7a2a-41ab-84ca-808c728b1d25.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 11:00 CET",
+      "published_iso": "2026-12-16T11:00:00",
+      "title_orig": "Uilp, con nuove rivalutazioni pensioni benefici irrisori, da 4 a 7,8 euro al mese",
+      "title_it": "Uilp, con nuove rivalutazioni pensioni benefici irrisori, da 4 a 7,8 euro al mese",
+      "content_hash": "52de803060ee579b",
+      "title_tokens": "benefici euro irrisori mese pensioni rivalutazioni uilp",
+      "all_tokens": "assolutamente benefici emendamento euro governo irrisori manovra mese pensioni rivalutazioni sufficiente uilp",
+      "update_count": 0
+    },
+    {
+      "key": "5d5200467f81e872",
+      "url_norm": "https://www.techmeme.com/261216/p12",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 11:00 CET",
+      "published_iso": "2026-12-16T11:00:00",
+      "title_orig": "President Trump says Jensen Huang is \"10 years ahead\" of any competitor in chip development and warns that mistreating him could drive him to work for China (Rebecca Jones/Bloomberg)",
+      "title_it": "Il presidente Trump afferma che Jensen Huang è \"10 anni avanti\" rispetto a qualsiasi concorrente nello sviluppo di chip e avverte che maltrattarlo potrebbe spingerlo a lavorare per la Cina (Rebecca Jones/Bloomberg)",
+      "content_hash": "b862ddbe855a6839",
+      "title_tokens": "ahead any avanti avverte bloomberg china chip cina competitor concorrente development drive huang jensen jones lavorare maltrattarlo mistreating potrebbe president presidente qualsiasi rebecca rispetto spingerlo sviluppo trump warns work",
+      "all_tokens": "ahead any avanti avverte avvertito bloomberg china chip cina competitor concorrente detto development donald drive huang jensen jones lavorare maltrattamenti maltrattarlo mistreating nvidia potrebbe president presidente qualsiasi rebecca rispetto spingerlo sviluppo trump warned warns work",
       "update_count": 0
     }
   ]
