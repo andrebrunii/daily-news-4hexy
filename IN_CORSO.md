@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-16 13:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` `🔄 AGGIORNAMENTO` [Almeno 18 minatori sono morti durante l’esplosione di domenica di una miniera in India](https://www.ilpost.it/2026/12/16/18-minatori-esplosione-di-una-miniera-in-india/)** — *(Il Post)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-16 08:00 CET).
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [Burnham opta per un'imposta sulle famiglie per salvare la BBC in difficoltà](https://www.politico.eu/article/andy-burnham-household-levy-rescue-bbc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il primo ministro britannico ha affermato che è nell’interesse della Gran Bretagna avere una BBC forte in grado di denunciare la disinformazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏛️ Filosofia & Idee` [La nave dello stato di Platone](https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Per Platone, lo stato era una nave governata dal potere della persuasione piuttosto che dall’arte della navigazione – ti suona familiare? - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🧬 Scienza & Scoperte` [Come la crisi petrolifera sta rimodellando la transizione ai veicoli elettrici](https://www.nature.com/articles/d41586-026-04032-9)** — *(Nature Research)*
+  - 📌 **Sintesi:** La tecnologia ha reso possibile una rapida elettrificazione, ma le scelte politiche e industriali che verranno prese ora determineranno il ritmo, i costi e i benefici della transizione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-16 12:00 CET`_

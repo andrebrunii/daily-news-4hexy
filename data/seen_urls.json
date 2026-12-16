@@ -716,7 +716,11 @@
     "f170d9423b85567b": "2026-12-16",
     "b4377f1a06837057": "2026-12-16",
     "97ebb4cee2f7ba7b": "2026-12-16",
-    "6800e4e0f981c677": "2026-12-16"
+    "6800e4e0f981c677": "2026-12-16",
+    "0c3f023879bf2ee0": "2026-12-16",
+    "4119f99d68009e96": "2026-12-16",
+    "1475fb32eadfec63": "2026-12-16",
+    "cb74833c59854882": "2026-12-16"
   },
   "stories": [
     {
@@ -9758,14 +9762,14 @@
       "key": "8982ec2eb68a8465",
       "url_norm": "https://www.ilpost.it/2026/12/15/india-minatori-intrappolati-esplosione-miniera",
       "date": "2026-12-16",
-      "published_at": "2026-12-16 08:00 CET",
-      "published_iso": "2026-12-16T08:00:00",
+      "published_at": "2026-12-16 13:00 CET",
+      "published_iso": "2026-12-16T13:00:00",
       "title_orig": "In India si sta cercando di soccorrere oltre 50 minatori rimasti intrappolati da domenica sera a causa di un’esplosione",
-      "title_it": "In India si sta cercando di soccorrere oltre 50 minatori rimasti intrappolati da domenica sera a causa di un’esplosione",
-      "content_hash": "5f9590623344030d",
-      "title_tokens": "causa cercando domenica esplosione india intrappolati minatori rimasti sera soccorrere sta",
-      "all_tokens": "causa cercando domenica esplosione india intrappolati minatori rimasti sera soccorrere sta",
-      "update_count": 0
+      "title_it": "Almeno 18 minatori sono morti durante l’esplosione di domenica di una miniera in India",
+      "content_hash": "ec1e6318b2ee2f0e",
+      "title_tokens": "almeno causa cercando domenica durante esplosione india intrappolati minatori miniera morti rimasti sera soccorrere sta",
+      "all_tokens": "almeno causa cercando domenica durante esplosione india intrappolati minatori miniera morti rimasti sera soccorrere sta",
+      "update_count": 1
     },
     {
       "key": "5bff765e982f11da",
@@ -9986,6 +9990,45 @@
       "content_hash": "cae17469277f94af",
       "title_tokens": "artificiale cambiamento change climate climatico compare declaration dell dichiarazione g20 guerra intelligenza omette omits terminologia terminology trump ucraina ukraine war",
       "all_tokens": "artificiale cambiamento change climate climatico compare crescita declaration dell dichiarazione doral energetica energy g20 growth guerra intelligenza omette omits prioritizes priorità security sicurezza term termine terminologia terminology trump ucraina ukraine usa uses war",
+      "update_count": 0
+    },
+    {
+      "key": "4119f99d68009e96",
+      "url_norm": "https://www.politico.eu/article/andy-burnham-household-levy-rescue-bbc",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 13:00 CET",
+      "published_iso": "2026-12-16T13:00:00",
+      "title_orig": "Burnham opts for household levy to rescue troubled BBC",
+      "title_it": "Burnham opta per un'imposta sulle famiglie per salvare la BBC in difficoltà",
+      "content_hash": "7caa665d87eb9aa9",
+      "title_tokens": "bbc burnham difficoltà famiglie household imposta levy opta opts rescue salvare troubled",
+      "all_tokens": "affermato bbc bretagna britain britannico burnham call denunciare difficoltà disinformazione famiglie forte grado gran household imposta interesse interest levy minister ministro misinformation nell opta opts prime primo rescue salvare strong troubled",
+      "update_count": 0
+    },
+    {
+      "key": "1475fb32eadfec63",
+      "url_norm": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 13:00 CET",
+      "published_iso": "2026-12-16T13:00:00",
+      "title_orig": "Plato’s ship of state",
+      "title_it": "La nave dello stato di Platone",
+      "content_hash": "9d0398d578ff6445",
+      "title_tokens": "nave plato platone ship",
+      "all_tokens": "aeon art arte dall familiar familiare governata guarda nave navigation navigazione persuasion persuasione piuttosto plato platone potere power rather ruled ship sound suona video watch",
+      "update_count": 0
+    },
+    {
+      "key": "cb74833c59854882",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04032-9",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 13:00 CET",
+      "published_iso": "2026-12-16T13:00:00",
+      "title_orig": "How the oil crisis is reshaping the electric-vehicle transition",
+      "title_it": "Come la crisi petrolifera sta rimodellando la transizione ai veicoli elettrici",
+      "content_hash": "599c992b67239bcf",
+      "title_tokens": "crisi crisis electric elettrici oil petrolifera reshaping rimodellando sta transition transizione vehicle veicoli",
+      "all_tokens": "benefici benefits choices cost costi crisi crisis determine determineranno electric electrification elettrici elettrificazione industrial industriali oil pace petrolifera political politiche possibile possible prese rapid rapida reshaping reso rimodellando ritmo scelte sta technology tecnologia transition transizione vehicle veicoli verranno",
       "update_count": 0
     }
   ]
