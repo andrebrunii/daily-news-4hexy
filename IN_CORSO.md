@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-16 08:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [I legislatori dell’UE condannano i “doppi standard” e la “coercizione” nel MATCH Act statunitense](https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Washington vuole limitare la capacità della Cina di produrre chip avanzati per l’intelligenza artificiale e per usi militari, ma i deputati vedono “extraterritorialità sotto steroidi”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇮🇹 Italia & Esteri` [In India si sta cercando di soccorrere oltre 50 minatori rimasti intrappolati da domenica sera a causa di un’esplosione](https://www.ilpost.it/2026/12/15/india-minatori-intrappolati-esplosione-miniera/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Skydive di OpenAI potrebbe rendere i computer molto più facili da usare per le persone con disabilità e aiutare un gruppo molto più ampio alle prese con le attività informatiche quotidiane (Casey Newton/Platformer)](https://www.techmeme.com/261216/p8#a261216p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Casey Newton / Platformer: Skydive di OpenAI potrebbe rendere i computer molto più facili da usare per le persone con disabilità e aiutare un gruppo molto più ampio alle prese con le attività informatiche quotidiane — Venerdì pomeriggio, Ari Weinstein ha dato una dimostrazione del prodotto che mi ha lasciato a bocca aperta. — Weinstein, che lavora sull'uso del computer...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` [Paga i revisori per la qualità, non solo per la velocità](https://www.nature.com/articles/d41586-026-04089-6)** — *(Nature Research)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-16 07:00 CET`_

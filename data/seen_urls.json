@@ -697,7 +697,11 @@
     "f0c7618bc1d97718": "2026-12-16",
     "cd506679e2accd08": "2026-12-16",
     "79a5cded7c32c675": "2026-12-16",
-    "723d9e61c93ca90e": "2026-12-16"
+    "723d9e61c93ca90e": "2026-12-16",
+    "2c3bd914af4ec662": "2026-12-16",
+    "8982ec2eb68a8465": "2026-12-16",
+    "5bff765e982f11da": "2026-12-16",
+    "9cfc8f83711f9ef6": "2026-12-16"
   },
   "stories": [
     {
@@ -9707,6 +9711,71 @@
       "content_hash": "9cefb2d1af83d068",
       "title_tokens": "2026 bloomberg boesler commerciali compresi data dati digital digitale elaborazione esportazioni exports global globale guidato including led malaysia malesia matthew mesi months nvidia primi processing server servers statunitensi total totale trade units unità",
       "all_tokens": "2026 apparecchiature asia asiatico bloomberg boesler class classe commerciali compresi computer containing contenenti corp data dati digital digitale elaborazione equipment esportazioni est exports global globale guidato include includes including inclusi informatiche led malaysia malesia matthew mesi months nvidia primi processing server servers southeast statunitensi sud total totale trade units unità",
+      "update_count": 0
+    },
+    {
+      "key": "723d9e61c93ca90e",
+      "url_norm": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 07:00 CET",
+      "published_iso": "2026-12-16T07:00:00",
+      "title_orig": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+      "title_it": "Trump dice che “Putin vuole fare un accordo”, ma Zelenskyj probabilmente no, mentre l’UE esorta Mosca a porre fine alla guerra",
+      "content_hash": "878773e5eca45412",
+      "title_tokens": "accordo deal does end esorta fare fine guerra likely mosca moscow porre probabilmente putin trump urges vuole wants war zelenskyj zelenskyy",
+      "all_tokens": "accordo acknowledged assessment deal described descritto does end esorta fare feeling fine florida g20 guerra gut intervenendo likely mosca moscow porre potrebbe probabilmente putin riconosciuto sbagliarsi sensazione speaking summit trump urges valutazione vertice viscerale vuole wants war wrong zelenskyj zelenskyy",
+      "update_count": 0
+    },
+    {
+      "key": "2c3bd914af4ec662",
+      "url_norm": "https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 08:00 CET",
+      "published_iso": "2026-12-16T08:00:00",
+      "title_orig": "EU lawmakers condemn ‘double standards’, ‘coercion’ in US MATCH Act",
+      "title_it": "I legislatori dell’UE condannano i “doppi standard” e la “coercizione” nel MATCH Act statunitense",
+      "content_hash": "5863f0c4572d02ac",
+      "title_tokens": "act coercion coercizione condannano condemn dell doppi double lawmakers legislatori match standard standards statunitense",
+      "all_tokens": "ability act advanced artificiale avanzati capacità china chip chips cina coercion coercizione condannano condemn constrain dell deputati doppi double extra extraterritorialità intelligenza lawmakers legislatori limitare match meps militari military produce produrre standard standards statunitense steroidi steroids territoriality uses usi vedono vuole wants washington",
+      "update_count": 0
+    },
+    {
+      "key": "8982ec2eb68a8465",
+      "url_norm": "https://www.ilpost.it/2026/12/15/india-minatori-intrappolati-esplosione-miniera",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 08:00 CET",
+      "published_iso": "2026-12-16T08:00:00",
+      "title_orig": "In India si sta cercando di soccorrere oltre 50 minatori rimasti intrappolati da domenica sera a causa di un’esplosione",
+      "title_it": "In India si sta cercando di soccorrere oltre 50 minatori rimasti intrappolati da domenica sera a causa di un’esplosione",
+      "content_hash": "5f9590623344030d",
+      "title_tokens": "causa cercando domenica esplosione india intrappolati minatori rimasti sera soccorrere sta",
+      "all_tokens": "causa cercando domenica esplosione india intrappolati minatori rimasti sera soccorrere sta",
+      "update_count": 0
+    },
+    {
+      "key": "5bff765e982f11da",
+      "url_norm": "https://www.techmeme.com/261216/p8",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 08:00 CET",
+      "published_iso": "2026-12-16T08:00:00",
+      "title_orig": "OpenAI's Skydive could make computers far easier to use for people with disabilities and help a much larger group struggling with everyday computing tasks (Casey Newton/Platformer)",
+      "title_it": "Skydive di OpenAI potrebbe rendere i computer molto più facili da usare per le persone con disabilità e aiutare un gruppo molto più ampio alle prese con le attività informatiche quotidiane (Casey Newton/Platformer)",
+      "content_hash": "68af6093d578f745",
+      "title_tokens": "aiutare ampio attività casey computer computers computing disabilities disabilità easier everyday facili far group gruppo help informatiche larger newton openai people persone platformer potrebbe prese quotidiane rendere skydive struggling tasks usare",
+      "all_tokens": "afternoon aiutare ampio aperta ari attività blew bocca casey computer computers computing dato demonstration dimostrazione disabilities disabilità easier everyday facili far friday gave group gruppo help informatiche larger lasciato lavora mind newton openai people persone platformer pomeriggio potrebbe prese prodotto product quotidiane rendere skydive struggling sull tasks usare uso venerdì weinstein works",
+      "update_count": 0
+    },
+    {
+      "key": "9cfc8f83711f9ef6",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04089-6",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 08:00 CET",
+      "published_iso": "2026-12-16T08:00:00",
+      "title_orig": "Pay reviewers for quality, not just speed",
+      "title_it": "Paga i revisori per la qualità, non solo per la velocità",
+      "content_hash": "8ea19e127a558b92",
+      "title_tokens": "paga pay quality qualità reviewers revisori speed velocità",
+      "all_tokens": "paga pay quality qualità reviewers revisori speed velocità",
       "update_count": 0
     }
   ]
