@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026
 ### «Ciò che l’Europa guadagna dal grande accordo con l’India; I legislatori dell’UE condannano i “doppi standard” · Il presidente Trump afferma che Jensen Huang è "10 anni avanti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-16 14:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Intesa tra Leonardo e Regione Liguria su sviluppo di Ai e cibersicurezza](https://www.ilsole24ore.com/art/intesa-leonardo-e-regione-liguria-sviluppo-ai-e-cibersicurezza-AJpBiqnC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il gruppo Leonardo e la Regione Liguria hanno firmato un’intesa per lo sviluppo di intelligenza artificiale, valorizzazione dati e cybersecurity. L’obiettivo è mettere a sistema le competenze industriali, scientifiche e...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `🌍 Geopolitica & Mondo` [Zelensky accolto a Parigi da Macron per la riunione sulla difesa anti-aerea](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/zelensky-accolto-a-parigi-da-macron-per-la-riunione-sulla-difesa-anti-aerea_d3db15d4-c4b2-464e-b75b-fd2c042ffa00.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Poi videoconferenza con capi di Stato e di governo di paesi associati al progetto
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `💻 Tecnologia & Cyber` [ChatGPT ha aiutato un uomo a combattere Airbnb. Ma l’uso dell’intelligenza artificiale potrebbe costargli caro.](https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Un uomo del Kansas che combatte contro Airbnb rischia sanzioni per il suo utilizzo dell'intelligenza artificiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🔭 Ricerca & Spazio` [Una scoperta di 146.000 anni fa rivela il genio nascosto degli antichi esseri umani](https://www.sciencedaily.com/releases/2026/12/261216061748.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto che sofisticati strumenti di pietra nella Cina centrale risalgono a 146.000 anni fa, rivelando capacità tecnologiche inaspettatamente avanzate tra gli antichi esseri umani durante una brutale era glaciale. I risultati mettono in discussione le ipotesi di lunga data sull’innovazione umana e suggeriscono che condizioni difficili potrebbero aver innescato notevoli esplosioni di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-16 13:00 CET`_

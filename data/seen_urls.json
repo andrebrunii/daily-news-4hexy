@@ -720,7 +720,11 @@
     "0c3f023879bf2ee0": "2026-12-16",
     "4119f99d68009e96": "2026-12-16",
     "1475fb32eadfec63": "2026-12-16",
-    "cb74833c59854882": "2026-12-16"
+    "cb74833c59854882": "2026-12-16",
+    "191a6491e487b05d": "2026-12-16",
+    "aa38b35aa98220c5": "2026-12-16",
+    "3fa77edfbc403395": "2026-12-16",
+    "8f9df913a49ec9f4": "2026-12-16"
   },
   "stories": [
     {
@@ -10029,6 +10033,71 @@
       "content_hash": "599c992b67239bcf",
       "title_tokens": "crisi crisis electric elettrici oil petrolifera reshaping rimodellando sta transition transizione vehicle veicoli",
       "all_tokens": "benefici benefits choices cost costi crisi crisis determine determineranno electric electrification elettrici elettrificazione industrial industriali oil pace petrolifera political politiche possibile possible prese rapid rapida reshaping reso rimodellando ritmo scelte sta technology tecnologia transition transizione vehicle veicoli verranno",
+      "update_count": 0
+    },
+    {
+      "key": "0c3f023879bf2ee0",
+      "url_norm": "https://www.ilpost.it/2026/12/16/18-minatori-esplosione-di-una-miniera-in-india",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 13:00 CET",
+      "published_iso": "2026-12-16T13:00:00",
+      "title_orig": "Almeno 18 minatori sono morti durante l’esplosione di domenica di una miniera in India",
+      "title_it": "Almeno 18 minatori sono morti durante l’esplosione di domenica di una miniera in India",
+      "content_hash": "ec1e6318b2ee2f0e",
+      "title_tokens": "almeno domenica durante esplosione india minatori miniera morti",
+      "all_tokens": "almeno domenica durante esplosione india minatori miniera morti",
+      "update_count": 0
+    },
+    {
+      "key": "191a6491e487b05d",
+      "url_norm": "https://www.ilsole24ore.com/art/intesa-leonardo-e-regione-liguria-sviluppo-ai-e-cibersicurezza-ajpbiqnc",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 14:00 CET",
+      "published_iso": "2026-12-16T14:00:00",
+      "title_orig": "Intesa tra Leonardo e Regione Liguria su sviluppo di Ai e cibersicurezza",
+      "title_it": "Intesa tra Leonardo e Regione Liguria su sviluppo di Ai e cibersicurezza",
+      "content_hash": "6a0a6a422241f85a",
+      "title_tokens": "cibersicurezza intesa leonardo liguria regione sviluppo",
+      "all_tokens": "artificiale cibersicurezza competenze cybersecurity dati firmato gruppo industriali intelligenza intesa leonardo liguria mettere obiettivo regione scientifiche sistema sviluppo valorizzazione",
+      "update_count": 0
+    },
+    {
+      "key": "aa38b35aa98220c5",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/zelensky-accolto-a-parigi-da-macron-per-la-riunione-sulla-difesa-anti-aerea_d3db15d4-c4b2-464e-b75b-fd2c042ffa00.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 14:00 CET",
+      "published_iso": "2026-12-16T14:00:00",
+      "title_orig": "Zelensky accolto a Parigi da Macron per la riunione sulla difesa anti-aerea",
+      "title_it": "Zelensky accolto a Parigi da Macron per la riunione sulla difesa anti-aerea",
+      "content_hash": "066e1f2049597652",
+      "title_tokens": "accolto aerea anti difesa macron parigi riunione zelensky",
+      "all_tokens": "accolto aerea anti associati capi difesa governo macron paesi parigi progetto riunione videoconferenza zelensky",
+      "update_count": 0
+    },
+    {
+      "key": "3fa77edfbc403395",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 14:00 CET",
+      "published_iso": "2026-12-16T14:00:00",
+      "title_orig": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "title_it": "ChatGPT ha aiutato un uomo a combattere Airbnb. Ma l’uso dell’intelligenza artificiale potrebbe costargli caro.",
+      "content_hash": "569d4ae0481d8758",
+      "title_tokens": "airbnb aiutato artificiale caro chatgpt combattere cost costargli dell fight helped intelligenza man potrebbe uomo uso",
+      "all_tokens": "airbnb aiutato artificiale caro chatgpt combatte combattere cost costargli dell faces fight fighting helped intelligenza kansas man potrebbe rischia sanctions sanzioni uomo uso utilizzo",
+      "update_count": 0
+    },
+    {
+      "key": "8f9df913a49ec9f4",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 14:00 CET",
+      "published_iso": "2026-12-16T14:00:00",
+      "title_orig": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "title_it": "Una scoperta di 146.000 anni fa rivela il genio nascosto degli antichi esseri umani",
+      "content_hash": "f7db4192916f7bc1",
+      "title_tokens": "000 146 ancient antichi discovery esseri genio genius hidden humans nascosto reveals rivela scoperta umani",
+      "all_tokens": "000 146 abilities advanced age among ancient antichi assumptions avanzate aver brutal brutale bursts capacità central centrale challenge china cina conditions condizioni data date difficili difficult discovered discovery discussione durante early esplosioni esseri findings genio genius glaciale held hidden human humans ice inaspettatamente innescato innovation innovazione ipotesi long lunga mettono nascosto notevoli pietra potrebbero remarkable revealing reveals risalgono risultati rivela rivelando scientists scienziati scoperta scoperto sofisticati sophisticated sparked stone strumenti suggeriscono suggest sull technological tecnologiche tools umana umani unexpectedly",
       "update_count": 0
     }
   ]
