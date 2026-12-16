@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-16 18:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [È stato firmato l’accordo di libero scambio tra India e Unione Europea](https://www.ilpost.it/2026/12/16/firma-accordo-commerciale-india-unione-europea/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Scoperto in Argentina lo scheletro meglio conservato dell'antenato dei dinosauri](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/scoperto-in-argentina-lo-scheletro-meglio-conservato-dellantenato-dei-dinosauri_e7e9c93c-fbdf-439c-9270-83d73cb1428d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Rinvenuti i resti quasi completi di un esemplare di 'Lewisuchus admixtus'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💻 Tecnologia & Cyber` [La Cina afferma che Donald Trump e Xi Jinping hanno concordato di “cooperare” sui chip](https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Il presidente degli Stati Uniti si è offerto di esportare più semiconduttori nonostante lo scandalo Nvidia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🏦 Mercati Globali` [Google lancia il suo modello di cyber AI più potente mentre i laboratori rivali valutano i rischi di hacking](https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Google limiterà l’accesso a Titanium a un piccolo gruppo di partner e offrirà le sue capacità ai clienti attraverso la società di sicurezza informatica acquisita.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-16 17:00 CET`_

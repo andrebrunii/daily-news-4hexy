@@ -736,7 +736,11 @@
     "3ab1ae90caca8128": "2026-12-16",
     "c1d4dc94e7487871": "2026-12-16",
     "f2eb2023d12709c5": "2026-12-16",
-    "8515767fdc1197fa": "2026-12-16"
+    "8515767fdc1197fa": "2026-12-16",
+    "80e0f57340ef5a14": "2026-12-16",
+    "6360454a875e94b5": "2026-12-16",
+    "a9846ae00b324566": "2026-12-16",
+    "5d6fdc23b7d57788": "2026-12-16"
   },
   "stories": [
     {
@@ -10266,6 +10270,58 @@
       "content_hash": "7cded2ae71040093",
       "title_tokens": "billions criptovalute crypto evaporando evaporating familiare family fortuna fortune miliardi ricchezza stanno trump wealth",
       "all_tokens": "affrontare billions calo champions crescente criptovalute crypto derivante donald evaporando evaporating faces famiglia familiare family financial fortuna fortune growing liberty lower miliardi president presidente pressione pressure prezzi prices reduced reserves ricchezza riduzione riserve sostiene stablecoin stanno token trova trump wealth world",
+      "update_count": 0
+    },
+    {
+      "key": "80e0f57340ef5a14",
+      "url_norm": "https://www.ilpost.it/2026/12/16/firma-accordo-commerciale-india-unione-europea",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 18:00 CET",
+      "published_iso": "2026-12-16T18:00:00",
+      "title_orig": "È stato firmato l’accordo di libero scambio tra India e Unione Europea",
+      "title_it": "È stato firmato l’accordo di libero scambio tra India e Unione Europea",
+      "content_hash": "88e2e1575c97170f",
+      "title_tokens": "accordo europea firmato india libero scambio unione",
+      "all_tokens": "accordo europea firmato india libero scambio unione",
+      "update_count": 0
+    },
+    {
+      "key": "6360454a875e94b5",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/scoperto-in-argentina-lo-scheletro-meglio-conservato-dellantenato-dei-dinosauri_e7e9c93c-fbdf-439c-9270-83d73cb1428d.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 18:00 CET",
+      "published_iso": "2026-12-16T18:00:00",
+      "title_orig": "Scoperto in Argentina lo scheletro meglio conservato dell'antenato dei dinosauri",
+      "title_it": "Scoperto in Argentina lo scheletro meglio conservato dell'antenato dei dinosauri",
+      "content_hash": "0502e7d8b1008f37",
+      "title_tokens": "antenato argentina conservato dell dinosauri meglio scheletro scoperto",
+      "all_tokens": "admixtus antenato argentina completi conservato dell dinosauri esemplare lewisuchus meglio quasi resti rinvenuti scheletro scoperto",
+      "update_count": 0
+    },
+    {
+      "key": "a9846ae00b324566",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 18:00 CET",
+      "published_iso": "2026-12-16T18:00:00",
+      "title_orig": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "title_it": "La Cina afferma che Donald Trump e Xi Jinping hanno concordato di “cooperare” sui chip",
+      "content_hash": "b1b9217997234c26",
+      "title_tokens": "agreed china chip chips cina concordato cooperare cooperate donald jinping trump",
+      "all_tokens": "agreed china chip chips cina concordato cooperare cooperate despite donald esportare export jinping nonostante nvidia offered offerto president presidente scandal scandalo scrutiny semiconductors semiconduttori trump uniti",
+      "update_count": 0
+    },
+    {
+      "key": "5d6fdc23b7d57788",
+      "url_norm": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 18:00 CET",
+      "published_iso": "2026-12-16T18:00:00",
+      "title_orig": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+      "title_it": "Google lancia il suo modello di cyber AI più potente mentre i laboratori rivali valutano i rischi di hacking",
+      "content_hash": "fb1ee3e53250fba1",
+      "title_tokens": "cyber google hacking laboratori labs lancia launches model modello potente powerful rischi risks rival rivali valutano weigh",
+      "all_tokens": "access accesso acquired acquisita attraverso capabilities capacità clienti customers cyber cybersecurity firm google group gruppo hacking informatica laboratori labs lancia launches limit limiterà model modello offer offrirà partner partners piccolo potente powerful rischi risks rival rivali sicurezza small società titanium valutano weigh",
       "update_count": 0
     }
   ]
