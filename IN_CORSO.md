@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--16-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-16 02:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Fibercop, nuovo sito e AI che guida gli utenti nella scelta della fibra](https://www.ilsole24ore.com/art/fibercop-nuovo-sito-e-che-guida-utenti-scelta-fibra-AJtGqVnC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** La fibra arriva a casa mia? E se sì, con quale operatore posso sottoscrivere un abbonamento? A rispondere alle due domande, con l’ausilio dell’intelligenza artificiale, sarà ora direttamente chi quella...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `🇪🇺 Unione Europea & Policy` [G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began](https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** European leaders signed up to a statement that Vladimir Putin could accept, which referred to the war only indirectly through its impact on Black Sea trade.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `⚡ Futuro & Deep Tech` [The Download: Teaching robots to move and the AI clone economy](https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💶 Macro & Finanza UE` [Borsa: Tokyo, apertura in ribasso (-1,35%)](https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-tokyo-apertura-in-ribasso-135_859e03b4-7fbe-410e-a31b-a007c343c0c6.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Prospettive tassi più alti a lungo e rendimenti degli investimenti IA in dubbio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-16 01:00 CET`_

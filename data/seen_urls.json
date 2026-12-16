@@ -673,7 +673,11 @@
     "832961fb2dbd68ed": "2026-12-16",
     "9ced1721162abaec": "2026-12-16",
     "849e4094f4c40959": "2026-12-16",
-    "f130570a54129727": "2026-12-16"
+    "f130570a54129727": "2026-12-16",
+    "fb8af476c1912abf": "2026-12-16",
+    "d6b5d68901c17e46": "2026-12-16",
+    "260f5c77cb1d9b3f": "2026-12-16",
+    "8dd0da78f88fe1ed": "2026-12-16"
   },
   "stories": [
     {
@@ -9397,6 +9401,58 @@
       "content_hash": "980cac950f798cce",
       "title_tokens": "approva approves blood cancers diffidenti esami esperti experts fda multiple multipli provati sangue test tumori unproven wary",
       "all_tokens": "800 approva approves blood cancers concerns dangerous diffidenti dollari esami esperti experts false falsi fda multiple multipli negatives negativi pericolosi positives positivi preoccupazioni provati raises riguardo sangue scary solleva spaventosi test tumori unproven wary",
+      "update_count": 0
+    },
+    {
+      "key": "fb8af476c1912abf",
+      "url_norm": "https://www.ilsole24ore.com/art/fibercop-nuovo-sito-e-che-guida-utenti-scelta-fibra-ajtgqvnc",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 02:00 CET",
+      "published_iso": "2026-12-16T02:00:00",
+      "title_orig": "Fibercop, nuovo sito e AI che guida gli utenti nella scelta della fibra",
+      "title_it": "Fibercop, nuovo sito e AI che guida gli utenti nella scelta della fibra",
+      "content_hash": "5e4beccda5c79d1d",
+      "title_tokens": "fibercop fibra guida scelta sito utenti",
+      "all_tokens": "abbonamento arriva artificiale ausilio casa dell direttamente domande due fibercop fibra guida intelligenza mia operatore posso rispondere scelta sito sottoscrivere utenti",
+      "update_count": 0
+    },
+    {
+      "key": "d6b5d68901c17e46",
+      "url_norm": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 02:00 CET",
+      "published_iso": "2026-12-16T02:00:00",
+      "title_orig": "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
+      "title_it": "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
+      "content_hash": "cc2c913e8603a9c1",
+      "title_tokens": "began declaration fails full g20 mention scale since ukraine war",
+      "all_tokens": "accept began black declaration european fails full g20 impact indirectly leaders mention putin referred scale sea signed since statement trade ukraine vladimir war",
+      "update_count": 0
+    },
+    {
+      "key": "260f5c77cb1d9b3f",
+      "url_norm": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 02:00 CET",
+      "published_iso": "2026-12-16T02:00:00",
+      "title_orig": "The Download: Teaching robots to move and the AI clone economy",
+      "title_it": "The Download: Teaching robots to move and the AI clone economy",
+      "content_hash": "3f445354319c475f",
+      "title_tokens": "clone download economy move robots teaching",
+      "all_tokens": "agrawal clone cofounder csail daily director dose download economy edition eka going improbable lab learn mit move need newsletter provides pulkit robotics robots taught teaching technology think weekday world",
+      "update_count": 0
+    },
+    {
+      "key": "8dd0da78f88fe1ed",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-tokyo-apertura-in-ribasso-135_859e03b4-7fbe-410e-a31b-a007c343c0c6.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 02:00 CET",
+      "published_iso": "2026-12-16T02:00:00",
+      "title_orig": "Borsa: Tokyo, apertura in ribasso (-1,35%)",
+      "title_it": "Borsa: Tokyo, apertura in ribasso (-1,35%)",
+      "content_hash": "bbddbbfe1ecb2f26",
+      "title_tokens": "apertura borsa ribasso tokyo",
+      "all_tokens": "alti apertura borsa dubbio investimenti lungo prospettive rendimenti ribasso tassi tokyo",
       "update_count": 0
     }
   ]
