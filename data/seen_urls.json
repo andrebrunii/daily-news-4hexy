@@ -685,7 +685,11 @@
     "29c293f525c072b8": "2026-12-16",
     "114f36f724d79bf1": "2026-12-16",
     "c55d36010b6c35ba": "2026-12-16",
-    "c2f3b156d14a3953": "2026-12-16"
+    "c2f3b156d14a3953": "2026-12-16",
+    "2bb9bcd6f5920321": "2026-12-16",
+    "0433bb3e629d7901": "2026-12-16",
+    "0ee30bb294025789": "2026-12-16",
+    "c508229f3ff49e0b": "2026-12-16"
   },
   "stories": [
     {
@@ -9519,14 +9523,14 @@
       "key": "29c293f525c072b8",
       "url_norm": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
       "date": "2026-12-16",
-      "published_at": "2026-12-16 04:00 CET",
-      "published_iso": "2026-12-16T04:00:00",
+      "published_at": "2026-12-16 05:00 CET",
+      "published_iso": "2026-12-16T05:00:00",
       "title_orig": "Trump closes G20 summit by defending relationship with Putin",
-      "title_it": "Trump closes G20 summit by defending relationship with Putin",
-      "content_hash": "2c1bdad4e3cdbd01",
-      "title_tokens": "closes defending g20 putin relationship summit trump",
-      "all_tokens": "allies closes defending differences exposed g20 gathering head host issues putin relationship summit trump",
-      "update_count": 0
+      "title_it": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "content_hash": "e35eea1439329fa3",
+      "title_tokens": "closes deal defending does g20 putin relationship saying summit trump wants zelensky",
+      "all_tokens": "allies closes deal defending differences discussions does dominating ends exposed g20 gathering golf head host hosted issues little miami progress putin regulation relationship resort saying summit trump ukraine wants war yielding zelensky",
+      "update_count": 1
     },
     {
       "key": "114f36f724d79bf1",
@@ -9565,6 +9569,45 @@
       "content_hash": "2f8fb359cfada732",
       "title_tokens": "adapts aitel code cyber dave details dynamic every execution exploits got gpt live machine model openai programming target trial weird",
       "all_tokens": "aardvark adapts ago aitel bugs building code cyber dave details dynamic easier every execution exploits finding got gpt learned live machine model nearly often openai programming started target trial validating weird",
+      "update_count": 0
+    },
+    {
+      "key": "2bb9bcd6f5920321",
+      "url_norm": "https://www.politico.eu/article/andy-burnham-rural-voters-cost-of-living-crisis",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 05:00 CET",
+      "published_iso": "2026-12-16T05:00:00",
+      "title_orig": "The UK’s metro mayor prime minister needs a plan for the countryside",
+      "title_it": "The UK’s metro mayor prime minister needs a plan for the countryside",
+      "content_hash": "7ead4e99b5b96967",
+      "title_tokens": "countryside mayor metro minister needs plan prime",
+      "all_tokens": "backbenchers countryside focus greater labour manchester mayor metro minister needs once plan prime rural voters want",
+      "update_count": 0
+    },
+    {
+      "key": "0ee30bb294025789",
+      "url_norm": "https://www.techmeme.com/261215/p55",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 05:00 CET",
+      "published_iso": "2026-12-16T05:00:00",
+      "title_orig": "The Trump administration asked Congress to provide $50B in AI-related DOD funding; Emil Michael says it's a \"fraction\" of AI spending in the private sector (Washington Post)",
+      "title_it": "The Trump administration asked Congress to provide $50B in AI-related DOD funding; Emil Michael says it's a \"fraction\" of AI spending in the private sector (Washington Post)",
+      "content_hash": "13de8ab1683c6186",
+      "title_tokens": "50b administration asked congress dod emil fraction funding michael post private provide related sector spending trump washington",
+      "all_tokens": "50b administration asked community congress costs dod emil fighting figure fraction funding illustrates intelligence michael post private provide related sector significant spending summaryloading transformation trump war washington",
+      "update_count": 0
+    },
+    {
+      "key": "c508229f3ff49e0b",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 05:00 CET",
+      "published_iso": "2026-12-16T05:00:00",
+      "title_orig": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+      "title_it": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+      "content_hash": "b757a763e82d2580",
+      "title_tokens": "acid alzheimer amino damage dramatically mice reduces simple supplement",
+      "all_tokens": "accumulation acid administration against alzheimer amino amyloid animal arginine available damage discovered disease dramatically fight hallmark hold inexpensive kindai major mice models naturally occurring oral promise proteins reduced reduces researchers simple supplement toxic unexpected university widely",
       "update_count": 0
     }
   ]
