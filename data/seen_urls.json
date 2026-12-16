@@ -728,7 +728,11 @@
     "8c8c9fa3ca8a26ea": "2026-12-16",
     "56348e56c48e6c15": "2026-12-16",
     "59e988a4e2ef4841": "2026-12-16",
-    "5ad636b13a1af33f": "2026-12-16"
+    "5ad636b13a1af33f": "2026-12-16",
+    "43557c7d737abce1": "2026-12-16",
+    "92d8ce11a0312b78": "2026-12-16",
+    "bd42162f4be31813": "2026-12-16",
+    "6153a141d1a054d1": "2026-12-16"
   },
   "stories": [
     {
@@ -10154,6 +10158,58 @@
       "content_hash": "81c930dc11a8e931",
       "title_tokens": "focalizzato focused leader loses momento onu perde pericolo peril science scienza",
       "all_tokens": "action antónio apertamente azione body challenging championed clima climate countries december dell development dicembre end fine focalizzato focused goals guterres lascerà leader leave loses momento nations nazioni obiettivi onu openly organismo paesi perde pericolo peril point principi principles science scienza sfidando sostenibile sostenuto stanno sustainable sviluppo unite united",
+      "update_count": 0
+    },
+    {
+      "key": "43557c7d737abce1",
+      "url_norm": "https://www.ilpost.it/2026/12/16/quanti-aiuti-militari-manda-italia-ucraina",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 16:00 CET",
+      "published_iso": "2026-12-16T16:00:00",
+      "title_orig": "Quanti aiuti militari manda davvero l’Italia all’Ucraina",
+      "title_it": "Quanti aiuti militari manda davvero l’Italia all’Ucraina",
+      "content_hash": "0e7e63627ef1982a",
+      "title_tokens": "aiuti davvero italia manda militari ucraina",
+      "all_tokens": "aiuti davvero dibattito italia manda militari moltissimi pensare politico potrebbe seguendo siano ucraina",
+      "update_count": 0
+    },
+    {
+      "key": "92d8ce11a0312b78",
+      "url_norm": "https://www.ilsole24ore.com/art/mapei-raddoppio-germania-aj6eoync",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 16:00 CET",
+      "published_iso": "2026-12-16T16:00:00",
+      "title_orig": "Mapei al raddoppio in Germania",
+      "title_it": "Mapei al raddoppio in Germania",
+      "content_hash": "146e4b766dad465c",
+      "title_tokens": "germania mapei raddoppio",
+      "all_tokens": "alta avviato baviera bruckbach costruzione germania internazionalizzazione leader mapei mondiale nell percorso produttivo prosegue raddoppio sito stabilimento",
+      "update_count": 0
+    },
+    {
+      "key": "bd42162f4be31813",
+      "url_norm": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 16:00 CET",
+      "published_iso": "2026-12-16T16:00:00",
+      "title_orig": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "title_it": "Il download: acquisizione dei bot di Internet e introduzione di AI @ Work",
+      "content_hash": "b10d375e6d7559cf",
+      "title_tokens": "acquisizione bot download internet introducing introduzione takeover work",
+      "all_tokens": "accade acquisizione affollato awfully because bot bots busier ciò confermano confirms daily data dati dose dovuto download edition edizione feels feriali fornisce fuori going internet introducing introduzione lonely mai mondo never newsletter nostra potrebbe preso provides quotidiana same sente soli sopravvento taken takeover technology tecnologia tempo terribilmente weekday work world",
+      "update_count": 0
+    },
+    {
+      "key": "6153a141d1a054d1",
+      "url_norm": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 16:00 CET",
+      "published_iso": "2026-12-16T16:00:00",
+      "title_orig": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "title_it": "Il Dow e il Nasdaq hanno cancellato i guadagni del 2026. Questi mercati sono ancora avanti",
+      "content_hash": "657355d691180995",
+      "title_tokens": "2026 ahead avanti cancellato dow erased gains guadagni markets mercati nasdaq",
+      "all_tokens": "2026 ahead artificiale avanti azioni cancellato dow end erased fine gains guadagni inflation inflazione intelligenza interesse interest limping markets mercati nasdaq pesano poiché preoccupazioni rate stocks street sull tassi toward wall weigh worries zoppica",
       "update_count": 0
     }
   ]

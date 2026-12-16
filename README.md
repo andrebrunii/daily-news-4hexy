@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026
 ### «Ciò che l’Europa guadagna dal grande accordo con l’India; I legislatori dell’UE condannano i “doppi standard” · Il presidente Trump afferma che Jensen Huang è "10 anni avanti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-16 16:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Quanti aiuti militari manda davvero l’Italia all’Ucraina](https://www.ilpost.it/2026/12/16/quanti-aiuti-militari-manda-italia-ucraina/)** — *(Il Post)*
+  - 📌 **Sintesi:** Seguendo il dibattito politico si potrebbe pensare siano moltissimi; non è così
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `📈 Economia & Mercati` [Mapei al raddoppio in Germania](https://www.ilsole24ore.com/art/mapei-raddoppio-germania-AJ6EoynC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Prosegue il percorso di internazionalizzazione di Mapei, che ha avviato la costruzione di un nuovo stabilimento produttivo in Germania a Bruckbach, nell’Alta Baviera. Il nuovo sito del leader mondiale nella...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `⚡ Futuro & Deep Tech` [Il download: acquisizione dei bot di Internet e introduzione di AI @ Work](https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. I bot hanno preso il sopravvento su Internet. I dati lo confermano. Internet non è mai stato così affollato, ma allo stesso tempo ci si sente terribilmente soli là fuori. Ciò potrebbe essere dovuto al fatto che...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Il Dow e il Nasdaq hanno cancellato i guadagni del 2026. Questi mercati sono ancora avanti](https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Wall Street zoppica verso la fine del 2026 poiché le preoccupazioni sull’inflazione, sui tassi di interesse e sull’intelligenza artificiale pesano sulle azioni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-16 15:00 CET`_
