@@ -724,7 +724,11 @@
     "191a6491e487b05d": "2026-12-16",
     "aa38b35aa98220c5": "2026-12-16",
     "3fa77edfbc403395": "2026-12-16",
-    "8f9df913a49ec9f4": "2026-12-16"
+    "8f9df913a49ec9f4": "2026-12-16",
+    "8c8c9fa3ca8a26ea": "2026-12-16",
+    "56348e56c48e6c15": "2026-12-16",
+    "59e988a4e2ef4841": "2026-12-16",
+    "5ad636b13a1af33f": "2026-12-16"
   },
   "stories": [
     {
@@ -10098,6 +10102,58 @@
       "content_hash": "f7db4192916f7bc1",
       "title_tokens": "000 146 ancient antichi discovery esseri genio genius hidden humans nascosto reveals rivela scoperta umani",
       "all_tokens": "000 146 abilities advanced age among ancient antichi assumptions avanzate aver brutal brutale bursts capacità central centrale challenge china cina conditions condizioni data date difficili difficult discovered discovery discussione durante early esplosioni esseri findings genio genius glaciale held hidden human humans ice inaspettatamente innescato innovation innovazione ipotesi long lunga mettono nascosto notevoli pietra potrebbero remarkable revealing reveals risalgono risultati rivela rivelando scientists scienziati scoperta scoperto sofisticati sophisticated sparked stone strumenti suggeriscono suggest sull technological tecnologiche tools umana umani unexpectedly",
+      "update_count": 0
+    },
+    {
+      "key": "8c8c9fa3ca8a26ea",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/industriali-brasiliani-pessimisti-per-il-2027-crescita-pil-allo-05_903fb347-06e5-4204-a3d7-5ab1af8a5912.html",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 15:00 CET",
+      "published_iso": "2026-12-16T15:00:00",
+      "title_orig": "Industriali brasiliani pessimisti per il 2027, crescita Pil allo 0,5%",
+      "title_it": "Industriali brasiliani pessimisti per il 2027, crescita Pil allo 0,5%",
+      "content_hash": "4564d6fdc9b124c2",
+      "title_tokens": "2027 brasiliani crescita industriali pessimisti pil",
+      "all_tokens": "2027 brasiliani chiede cni commerciale crescita dito elevati industriali interesse pessimisti pil protezione punta tassi",
+      "update_count": 0
+    },
+    {
+      "key": "56348e56c48e6c15",
+      "url_norm": "https://www.politico.eu/article/ukraine-russia-swap-thousands-of-prisoners-as-steve-kushner-jared-witkoff-look-on",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 15:00 CET",
+      "published_iso": "2026-12-16T15:00:00",
+      "title_orig": "Ukraine and Russia swap thousands of prisoners as Kushner and Witkoff look on",
+      "title_it": "Ucraina e Russia si scambiano migliaia di prigionieri mentre Kushner e Witkoff guardano",
+      "content_hash": "a55d6aac7b810d69",
+      "title_tokens": "guardano kushner look migliaia prigionieri prisoners russia scambiano swap thousands ucraina ukraine witkoff",
+      "all_tokens": "belarus bielorussia border confine envoys exchange guardano inviati jared kushner look migliaia observed osservato prigionieri prisoners russia scambiano scambio statunitensi steve swap thousands ucraina ukraine witkoff",
+      "update_count": 0
+    },
+    {
+      "key": "59e988a4e2ef4841",
+      "url_norm": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 15:00 CET",
+      "published_iso": "2026-12-16T15:00:00",
+      "title_orig": "Modernizing enterprise infrastructure for AI",
+      "title_it": "Modernizzare l’infrastruttura aziendale per l’intelligenza artificiale",
+      "content_hash": "ba1ae51b26c0dcd0",
+      "title_tokens": "artificiale aziendale enterprise infrastructure infrastruttura intelligenza modernizing modernizzare",
+      "all_tokens": "appartenessero approach approccio artificiale aziendale belonged business carichi casa cercano chiave closer cloud compelling computing convincente critical definito eccezione enterprise exception fosse gartner home hybrid ibrida informatica infrastructure infrastruttura intelligenza keep key lavoro leader leaders mantenere meno modernizing modernizzare named però presumption presupponeva prevailing prevalente principale reassessing reshaping rimodellando rivalutando seeking sistemi sta stanno strategia strategy systems tendenza top trend unless vicini workloads",
+      "update_count": 0
+    },
+    {
+      "key": "5ad636b13a1af33f",
+      "url_norm": "https://www.nature.com/articles/d41586-026-03982-4",
+      "date": "2026-12-16",
+      "published_at": "2026-12-16 15:00 CET",
+      "published_iso": "2026-12-16T15:00:00",
+      "title_orig": "The UN loses a science-focused leader at a time of peril",
+      "title_it": "L’ONU perde un leader focalizzato sulla scienza in un momento di pericolo",
+      "content_hash": "81c930dc11a8e931",
+      "title_tokens": "focalizzato focused leader loses momento onu perde pericolo peril science scienza",
+      "all_tokens": "action antónio apertamente azione body challenging championed clima climate countries december dell development dicembre end fine focalizzato focused goals guterres lascerà leader leave loses momento nations nazioni obiettivi onu openly organismo paesi perde pericolo peril point principi principles science scienza sfidando sostenibile sostenuto stanno sustainable sviluppo unite united",
       "update_count": 0
     }
   ]

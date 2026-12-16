@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 16 Dicembre 2026
 ### «Ciò che l’Europa guadagna dal grande accordo con l’India; I legislatori dell’UE condannano i “doppi standard” · Il presidente Trump afferma che Jensen Huang è "10 anni avanti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--16_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-16 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Industriali brasiliani pessimisti per il 2027, crescita Pil allo 0,5%](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/industriali-brasiliani-pessimisti-per-il-2027-crescita-pil-allo-05_903fb347-06e5-4204-a3d7-5ab1af8a5912.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La Cni punta il dito sui tassi d'interesse elevati e chiede protezione commerciale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🇪🇺 Unione Europea & Policy` [Ucraina e Russia si scambiano migliaia di prigionieri mentre Kushner e Witkoff guardano](https://www.politico.eu/article/ukraine-russia-swap-thousands-of-prisoners-as-steve-kushner-jared-witkoff-look-on/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Gli inviati statunitensi Steve Witkoff e Jared Kushner hanno osservato lo scambio al confine tra Bielorussia e Ucraina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `⚡ Futuro & Deep Tech` [Modernizzare l’infrastruttura aziendale per l’intelligenza artificiale](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Per 15 anni, il cloud-first è stato l’approccio prevalente per l’IT aziendale. Si presupponeva che i nuovi carichi di lavoro appartenessero al cloud, a meno che non vi fosse un’eccezione convincente. Oggi, però, i leader IT stanno rivalutando questa strategia e molti di loro cercano di mantenere i sistemi chiave per il business più vicini a casa. Gartner ha definito l'informatica ibrida la principale tendenza che sta rimodellando...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` [L’ONU perde un leader focalizzato sulla scienza in un momento di pericolo](https://www.nature.com/articles/d41586-026-03982-4)** — *(Nature Research)*
+  - 📌 **Sintesi:** António Guterres, che ha sostenuto l’azione per il clima e altri obiettivi di sviluppo sostenibile, lascerà le Nazioni Unite alla fine di dicembre, in un momento in cui i paesi stanno apertamente sfidando i principi dell’organismo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-16 14:00 CET`_
