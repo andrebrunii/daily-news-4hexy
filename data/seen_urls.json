@@ -696,7 +696,11 @@
     "34ec7abf879f5e8b": "2026-12-17",
     "f84d0249d812851b": "2026-12-17",
     "27bcf56ebc6d5743": "2026-12-17",
-    "f98fddf5183db8ac": "2026-12-17"
+    "f98fddf5183db8ac": "2026-12-17",
+    "e41b7583682ea771": "2026-12-17",
+    "7f5a74da26c450ac": "2026-12-17",
+    "e591e4cac5e3e6af": "2026-12-17",
+    "bc4bc3d4eea6eaab": "2026-12-17"
   },
   "stories": [
     {
@@ -9706,6 +9710,58 @@
       "content_hash": "01ae18f632b458d4",
       "title_tokens": "2027 annullare asta aste auction auctions bloomberg canceling capacity capacità center data demand domanda elettrica fatica frequent frequenti grande grid holding largest maggio malik meet naureen organizzare pjm poiché power propone proposes rete soddisfare statunitense struggles",
       "all_tokens": "2027 allinea annullare asta aste auction auctions bid bloomberg canceling capacity capacità center centers cercando crescente data demand domanda elettrica energia fatica frequent frequenti grande grid holding interconnection largest lines llc looking maggio malik meet modo naureen organizzare overhaul pjm poiché power propone proposes rete rivedere soddisfare sta statunitense struggles surging tentativo",
+      "update_count": 0
+    },
+    {
+      "key": "e41b7583682ea771",
+      "url_norm": "https://www.ilsole24ore.com/art/save-contro-comune-venezia-la-nuova-addizionale-d-imbarco-ajck8eoc",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 08:00 CET",
+      "published_iso": "2026-12-17T08:00:00",
+      "title_orig": "Save contro Comune di Venezia per la nuova addizionale d’imbarco",
+      "title_it": "Save contro Comune di Venezia per la nuova addizionale d’imbarco",
+      "content_hash": "4caf09786f011a52",
+      "title_tokens": "addizionale comune imbarco save venezia",
+      "all_tokens": "addizionale addizionali aeroporto approvato comunale comunali comune consiglio contesa dell gestione imbarco introduzione marco onsiglio polo riparte save sera venezia",
+      "update_count": 0
+    },
+    {
+      "key": "7f5a74da26c450ac",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 08:00 CET",
+      "published_iso": "2026-12-17T08:00:00",
+      "title_orig": "Trump vetoes Epstein files bill minutes before deadline",
+      "title_it": "Trump pone il veto sulla fattura dei file di Epstein pochi minuti prima della scadenza",
+      "content_hash": "647896227f872b26",
+      "title_tokens": "bill deadline epstein fattura file files minutes minuti pone scadenza trump veto vetoes",
+      "all_tokens": "administration amministrazione become bill collegati compelling connected deadline defunto disegno diventato epstein fattura file files late law legge minutes minuti molestatore obbliga offender pone release rilasciare sarebbe scadenza sessuale sex trump veto vetoes",
+      "update_count": 0
+    },
+    {
+      "key": "e591e4cac5e3e6af",
+      "url_norm": "https://bigthink.com/starts-with-a-bang/scientific-hazards-santa-claus",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 08:00 CET",
+      "published_iso": "2026-12-17T08:00:00",
+      "title_orig": "The 8 scientific hazards that Santa Claus faces",
+      "title_it": "Gli 8 pericoli scientifici che Babbo Natale deve affrontare",
+      "content_hash": "f4c512d46e8a9304",
+      "title_tokens": "affrontare babbo claus faces hazards natale pericoli santa scientific scientifici",
+      "all_tokens": "across affrontare babbo bambini billions children claus corso course creation creazione dell different difficile diversi dura faces fisici giocattoli hard hazards health imagine immagina infortuni injuries lavoro mental mentali miliardi mondo natale noi oversee own pensano pericoli physical posto presents regali rischi rough safety salute santa scientific scientifici sia sicurezza stress stresses supervisionare think tipi toys varieties vita workplaces world",
+      "update_count": 0
+    },
+    {
+      "key": "bc4bc3d4eea6eaab",
+      "url_norm": "https://www.techmeme.com/261217/p7",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 08:00 CET",
+      "published_iso": "2026-12-17T08:00:00",
+      "title_orig": "Filing: CXMT agrees to acquire a ~3% stake in ZTE for ~$340M, a sign that companies across China's chip supply chain are forging closer ties (Lorretta Chen/Nikkei Asia)",
+      "title_it": "Presentazione: CXMT accetta di acquisire una partecipazione del 3% circa in ZTE per circa 340 milioni di dollari, segno che le aziende della catena di fornitura di chip cinese stanno stringendo legami più stretti (Lorretta Chen/Nikkei Asia)",
+      "content_hash": "a9d45178c1ce4ff3",
+      "title_tokens": "340 340m accetta acquire acquisire across agrees asia aziende catena chain chen china chip cinese circa closer companies cxmt dollari filing forging fornitura legami lorretta milioni nikkei partecipazione presentazione segno sign stake stanno stretti stringendo supply ties zte",
+      "all_tokens": "340 340m accetta acquire acquisire across agrees apparecchiature asia aziende backed catena chain chen china chinese chip cinese circa closer companies cxmt dollari equipment filing forging fornitore fornitura hong kong legami lorretta maker memoria memory milioni network nikkei partecipazione presentazione produttore pronto rete segno set sign sostenuto stake stanno stretti stringendo supplier supply ties tutta zte",
       "update_count": 0
     }
   ]

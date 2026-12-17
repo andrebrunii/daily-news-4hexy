@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026
 ### «I leader dell’UE parlano con India e Ucraina mentre affrontano difficili; Il vertice leggero dell’UE lascia tutte le questioni difficili · La Russia ha attirato gli stranieri a combattere in Ucraina»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-17 08:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Save contro Comune di Venezia per la nuova addizionale d’imbarco](https://www.ilsole24ore.com/art/save-contro-comune-venezia-la-nuova-addizionale-d-imbarco-AJcK8EoC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Riparte la contesa fra il Consiglio comunale di Venezia e la gestione dell’aeroporto Marco Polo. L’altra sera il C onsiglio comunale ha approvato l’introduzione delle addizionali comunali...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Trump pone il veto sulla fattura dei file di Epstein pochi minuti prima della scadenza](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il disegno di legge sarebbe diventato una legge che obbliga la sua amministrazione a rilasciare più file collegati al defunto molestatore sessuale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Gli 8 pericoli scientifici che Babbo Natale deve affrontare](https://bigthink.com/starts-with-a-bang/scientific-hazards-santa-claus/)** — *(Big Think)*
+  - 📌 **Sintesi:** Molti di noi pensano che la vita sia dura sul posto di lavoro, con infortuni, stress fisici e mentali e rischi per la salute e la sicurezza di molti tipi diversi. Immagina quanto deve essere difficile per Babbo Natale! Nel corso dell'anno, deve supervisionare la creazione di miliardi di giocattoli e regali per i bambini di tutto il mondo. Poi, in uno...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `🤖 IA & Frontiera Tech` [Presentazione: CXMT accetta di acquisire una partecipazione del 3% circa in ZTE per circa 340 milioni di dollari, segno che le aziende della catena di fornitura di chip cinese stanno stringendo legami più stretti (Lorretta Chen/Nikkei Asia)](https://www.techmeme.com/261217/p7#a261217p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Lorretta Chen / Nikkei Asia : Presentazione: CXMT accetta di acquisire una partecipazione del 3% circa in ZTE per circa 340 milioni di dollari, un segno che le aziende di tutta la catena di fornitura di chip cinese stanno stringendo legami più stretti — HONG KONG — Il produttore cinese di chip di memoria sostenuto dallo stato CXMT è pronto ad acquisire una partecipazione del 3% nel fornitore di apparecchiature di rete 5G ZTE in un segno...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-17 07:00 CET`_
