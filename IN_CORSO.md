@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-17 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Guerra di veto in Polonia: Tusk fa una mossa ad alto rischio per scavalcare il presidente](https://www.politico.eu/article/poland-veto-war-tusk-makes-high-risk-gambit-to-bypass-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Bloccato dal presidente nazionalista Karol Nawrocki, il primo ministro filo-UE scommette su un tribunale conteso per attuare le riforme prima delle elezioni del prossimo anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Cronaca Europea` [Il regista russo esiliato Andrey Zvyagintsev ottiene la cittadinanza moldava](https://it.euronews.com/2026/12/16/il-regista-russo-esiliato-andrey-zvyagintsev-ottiene-la-cittadinanza-moldava)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il regista pluripremiato, il cui ultimo film 'Minotaur' rappresenterà la Francia agli Oscar 2027, è stato dichiarato "agente straniero" da Mosca a settembre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🧬 Scienza & Scoperte` [Lo studio sull'editing genetico sugli animali è stato ritirato dopo la morte di un bambino](https://www.nature.com/articles/d41586-026-04134-4)** — *(Nature Research)*
+  - 📌 **Sintesi:** Gli autori di studi sugli animali non hanno menzionato il fatto che hanno somministrato la terapia a una ragazza in Cina che è morta.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🤖 IA & Frontiera Tech` [Coinflow, con sede a Chicago, che consente ai commercianti di accettare pagamenti tradizionali e regolarli tramite stablecoin, ha raccolto 42 milioni di dollari sotto la guida di HSG a luglio con una valutazione di oltre 500 milioni di dollari (Camila Grigera Naón/Fortune)](https://www.techmeme.com/261216/p74#a261216p74)** — *(Techmeme)*
+  - 📌 **Sintesi:** Camila Grigera Naón / Fortune: Coinflow con sede a Chicago, che consente ai commercianti di accettare pagamenti tradizionali e regolarli tramite stablecoin, ha raccolto 42 milioni di dollari guidato da HSG a luglio con una valutazione di oltre 500 milioni di dollari: gli agenti di intelligenza artificiale ora possono trovare e acquistare un prodotto in pochi secondi, ma il pagamento al commerciante può richiedere giorni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-17 04:00 CET`_

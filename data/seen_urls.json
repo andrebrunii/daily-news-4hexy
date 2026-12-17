@@ -684,7 +684,11 @@
     "c217dd088f8469c1": "2026-12-17",
     "d3e127362dcb5231": "2026-12-17",
     "26b45fced86c522a": "2026-12-17",
-    "87d238e23bea3cb9": "2026-12-17"
+    "87d238e23bea3cb9": "2026-12-17",
+    "ad2e7a24cd343472": "2026-12-17",
+    "5b5a5d188fd7e337": "2026-12-17",
+    "ad59c5899e887754": "2026-12-17",
+    "af3ccca72a2b719d": "2026-12-17"
   },
   "stories": [
     {
@@ -9551,6 +9555,58 @@
       "content_hash": "f0090264b4d3eb01",
       "title_tokens": "aver avrebbe book destroy distruggere dovuto enforcer enrico fidato henry libro meant potrebbe salvato saved secretly segretamente trusted tutore viii",
       "all_tokens": "affascinante aver avrebbe book catholic cattolico clandestine clandestini conflicting conoscenza contrastanti custodiva dangerous destroy difensore discovery distruggere dovuto durante efforts enforcer enrico evidence fascinating fidato gage glimpse henry john knowledge lealtà libro loyalties mancanti manoscritto manuscript meant missing offers offre pages pagine pericoloso potente potrebbe powerful preservare preserve prove reforms religiosa religiose religious researchers reveals ricercatori riforme rivela safeguarded salvato saved scoperta scoperto secretly segretamente sei sforzi sguardo sir six trusted tudor tutore uncovered viii",
+      "update_count": 0
+    },
+    {
+      "key": "ad2e7a24cd343472",
+      "url_norm": "https://www.politico.eu/article/poland-veto-war-tusk-makes-high-risk-gambit-to-bypass-president",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 05:00 CET",
+      "published_iso": "2026-12-17T05:00:00",
+      "title_orig": "Poland’s veto war: Tusk makes high-risk gambit to bypass president",
+      "title_it": "Guerra di veto in Polonia: Tusk fa una mossa ad alto rischio per scavalcare il presidente",
+      "content_hash": "0e4a8ba703e2bd51",
+      "title_tokens": "alto bypass gambit guerra high mossa poland polonia president presidente rischio risk scavalcare tusk veto war",
+      "all_tokens": "alto attuare betting bloccato blocked bypass conteso court deliver disputed election elezioni filo gambit guerra high karol minister ministro mossa nationalist nawrocki nazionalista poland polonia president presidente prime primo pro prossimo reforms riforme rischio risk scavalcare scommette tribunale tusk veto war",
+      "update_count": 0
+    },
+    {
+      "key": "5b5a5d188fd7e337",
+      "url_norm": "https://it.euronews.com/2026/12/16/il-regista-russo-esiliato-andrey-zvyagintsev-ottiene-la-cittadinanza-moldava",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 05:00 CET",
+      "published_iso": "2026-12-17T05:00:00",
+      "title_orig": "Il regista russo esiliato Andrey Zvyagintsev ottiene la cittadinanza moldava",
+      "title_it": "Il regista russo esiliato Andrey Zvyagintsev ottiene la cittadinanza moldava",
+      "content_hash": "93a070ad2fb5ad48",
+      "title_tokens": "andrey cittadinanza esiliato moldava ottiene regista russo zvyagintsev",
+      "all_tokens": "2027 agente andrey cittadinanza dichiarato esiliato film francia minotaur moldava mosca oscar ottiene pluripremiato rappresenterà regista russo settembre straniero ultimo zvyagintsev",
+      "update_count": 0
+    },
+    {
+      "key": "ad59c5899e887754",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04134-4",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 05:00 CET",
+      "published_iso": "2026-12-17T05:00:00",
+      "title_orig": "Gene-editing animal study retracted following death of child",
+      "title_it": "Lo studio sull'editing genetico sugli animali è stato ritirato dopo la morte di un bambino",
+      "content_hash": "ece9816f6f2b6580",
+      "title_tokens": "animal animali bambino child death editing following gene genetico morte retracted ritirato studio study sull",
+      "all_tokens": "animal animali authors autori bambino child china cina death died editing failed following gave gene genetico girl mention menzionato morta morte ragazza retracted ritirato somministrato studi studio study sull terapia therapy",
+      "update_count": 0
+    },
+    {
+      "key": "af3ccca72a2b719d",
+      "url_norm": "https://www.techmeme.com/261216/p74",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 05:00 CET",
+      "published_iso": "2026-12-17T05:00:00",
+      "title_orig": "Chicago-based Coinflow, which lets merchants accept traditional payments and settle them via stablecoins, raised $42M led by HSG in July at a $500M+ valuation (Camila Grigera Naón/Fortune)",
+      "title_it": "Coinflow, con sede a Chicago, che consente ai commercianti di accettare pagamenti tradizionali e regolarli tramite stablecoin, ha raccolto 42 milioni di dollari sotto la guida di HSG a luglio con una valutazione di oltre 500 milioni di dollari (Camila Grigera Naón/Fortune)",
+      "content_hash": "f5ebd1d45adf85d7",
+      "title_tokens": "42m 500 500m accept accettare based camila chicago coinflow commercianti consente dollari fortune grigera guida hsg july led lets luglio merchants milioni naón pagamenti payments raccolto raised regolarli sede settle stablecoin stablecoins traditional tradizionali tramite valuation valutazione",
+      "all_tokens": "42m 500 500m accept accettare acquistare agenti agents artificiale based buy camila chicago coinflow commerciante commercianti consente days dollari find fortune grigera guida guidato hsg intelligenza july led lets luglio merchant merchants milioni naón pagamenti pagamento paying payments prodotto product raccolto raised regolarli richiedere secondi seconds sede settle stablecoin stablecoins traditional tradizionali tramite trovare valuation valutazione",
       "update_count": 0
     }
   ]
