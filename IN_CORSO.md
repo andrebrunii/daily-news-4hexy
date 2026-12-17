@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-18 00:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Google permetterà alle scuole di usare il suo motore di ricerca senza l’AI](https://www.ilpost.it/2026/12/17/google-studenti-intelligenza-artificiale-ricerca/)** — *(Il Post)*
+  - 📌 **Sintesi:** Diceva che era impossibile, ma ha accettato la richiesta dopo una causa negli Stati Uniti: vale per tutto il mondo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[2] `🌍 Geopolitica & Mondo` [I 27 Ue rinviano l'intesa su auto e 'Made in Europe', domani si torna al tavolo](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/i-27-ue-rinviano-lintesa-su-auto-e-made-in-europe-domani-si-torna-al-tavolo_6c85a03c-40eb-4da4-8432-dc82186c6578.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Salta l'accordo al Coreper I, gli ambasciatori Ue tornano domani al tavolo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `⚡ Futuro & Deep Tech` [I cercatori di longevità sono solitamente i cattivi. Una coppia vuole ribaltare la sceneggiatura.](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Povera Demi Moore. O, meglio, il suo personaggio di mezza età in The Substance, che ha fatto di tutto per riconquistare la bellezza e la vitalità della sua giovinezza. I personaggi principali di La morte diventa lei hanno incontrato un destino altrettanto terribile. Lo stesso hanno fatto i cercatori di longevità, evidentemente malvagi, come Voldemort di Harry Potter. Se ci pensi, carino...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🤖 IA & Frontiera Tech` [Block accetta di pagare 964 milioni di dollari per risolvere un'indagine del Dipartimento di Giustizia sulle accuse di aver violato le leggi antiriciclaggio non riuscendo a controllare in modo efficace le transazioni sulla sua Cash App (Reuters)](https://www.techmeme.com/261217/p62#a261217p62)** — *(Techmeme)*
+  - 📌 **Sintesi:** Reuters: Block accetta di pagare 964 milioni di dollari per risolvere un'indagine del Dipartimento di Giustizia sulle accuse di violazione delle leggi antiriciclaggio per non aver controllato in modo efficace le transazioni sulla sua Cash App — Block (XYZ.N), la società di pagamenti di Jack Dorsey, ha concordato giovedì un accordo di quasi 1 miliardo di dollari con il Dipartimento di Giustizia...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-17 23:00 CET`_
