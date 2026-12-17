@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026
-### «I leader dell’UE parlano con India e Ucraina mentre affrontano difficili; La trincea di Meloni sull'Ucraina, ma sui visti russi Roma frena · Fonte: Physical Intelligence, la startup di robotica AI, guidata»
+### «I leader dell’UE parlano con India e Ucraina mentre affrontano difficili; Il vertice leggero dell’UE lascia tutte le questioni difficili · Una nota del Dipartimento di Stato di giugno metteva in guardia»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-17 03:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Il vertice leggero dell’UE lascia tutte le questioni difficili al prossimo anno](https://www.politico.eu/article/eu-summit-tough-stuff-next-year/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I finanziamenti per l’Ucraina e l’ottenimento di un accordo sul bilancio settennale dell’UE sono stati rinviati al 2027. Ma Kiev ha ricevuto un segnale positivo dai negoziati di adesione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[2] `🌍 Geopolitica & Mondo` [Messico-Ue, Sheinbaum prevede la ratifica dell'accordo in Senato a febbraio](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/messico-ue-sheinbaum-prevede-la-ratifica-dellaccordo-in-senato-a-febbraio_72350902-6ded-4588-bc6c-784349091e24.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo il G20 con Von der Leyen e Jetten, manca solo il voto della Camera alta
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Una nota del Dipartimento di Stato di giugno metteva in guardia contro la diversione di chip AI “su scala industriale” verso la Cina per un valore di oltre 1,2 miliardi di dollari; fonte: Il commercio "non ha intrapreso alcuna azione" nei confronti di 12 società segnalate (Josh Boswell/CBS News)](https://www.techmeme.com/261216/p71#a261216p71)** — *(Techmeme)*
+  - 📌 **Sintesi:** Josh Boswell / CBS News: Una nota del Dipartimento di Stato di giugno metteva in guardia contro la diversione di chip AI “su scala industriale” verso la Cina per un valore di oltre 1,2 miliardi di dollari; fonte: Il commercio “non ha intrapreso alcuna azione” nei confronti di 12 società segnalate – funzionari del Dipartimento di Stato a Taiwan lanciavano allarmi sei mesi fa su quello che consideravano il fallimento…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🏦 Mercati Globali` [Microsoft e Amazon aderiscono al patto volontario di Trump per la sicurezza dell’intelligenza artificiale](https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Amazon e Microsoft si sono unite ad altre sei aziende tecnologiche in un patto della Casa Bianca che prevede team interni per la sicurezza dell’intelligenza artificiale, audit indipendenti e supervisione del consiglio di amministrazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-17 02:00 CET`_
