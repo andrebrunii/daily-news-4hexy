@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-17 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Per i robot ripresa rinviata al 2027](https://www.ilsole24ore.com/art/per-robot-ripresa-rinviata-2027-AJk8UwnC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** «I clienti stanno guardando con interesse ai nuovi bonus - spiega Antonio Cibotti - e per l’anno prossimo in Italia contiamo di crescere tra il 5 e il 10%». Voce...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇮🇹 Italia & Esteri` [In Argentina sono state annullate le primarie del 2027](https://www.ilpost.it/2026/12/17/argentina-annulla-elezioni-primarie-2027/)** — *(Il Post)*
+  - 📌 **Sintesi:** Come voleva il presidente ultraliberista di destra Javier Milei, che proverà a farsi rieleggere
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Lo spread tra Btp e Bund apre in lieve calo a 102 punti](https://www.ansa.it/sito/notizie/economia/2026/12/17/lo-spread-tra-btp-e-bund-apre-in-lieve-calo-a-102-punti_d1dc13bb-df6b-4335-a83c-6d9dadb54919.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il rendimento del decennale italiano sale al 4,15%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Uno storico descrive in dettaglio l'utilizzo di Claude Fable per trovare una causa precedentemente sconosciuta del 1593 contro Shakespeare, testando centinaia di ortografie in documenti OCR confusi (Benjamin Breen/Res Obscura)](https://www.techmeme.com/261217/p13#a261217p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Benjamin Breen / Res Obscura: Uno storico descrive dettagliatamente l'utilizzo di Claude Fable per trovare una causa precedentemente sconosciuta del 1593 contro Shakespeare, testando centinaia di ortografie in documenti OCR confusi — Venerdì scorso, circa un'ora prima che mia figlia di due anni tornasse a casa dall'asilo, un documento è apparso sullo schermo del mio laptop e mi ha fatto battere il cuore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-17 08:00 CET`_

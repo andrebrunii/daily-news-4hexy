@@ -700,7 +700,11 @@
     "e41b7583682ea771": "2026-12-17",
     "7f5a74da26c450ac": "2026-12-17",
     "e591e4cac5e3e6af": "2026-12-17",
-    "bc4bc3d4eea6eaab": "2026-12-17"
+    "bc4bc3d4eea6eaab": "2026-12-17",
+    "c2d3c764f840d301": "2026-12-17",
+    "6eccb36ea4b9b494": "2026-12-17",
+    "06f5ece928a51da2": "2026-12-17",
+    "062a3e460825a277": "2026-12-17"
   },
   "stories": [
     {
@@ -9762,6 +9766,58 @@
       "content_hash": "a9d45178c1ce4ff3",
       "title_tokens": "340 340m accetta acquire acquisire across agrees asia aziende catena chain chen china chip cinese circa closer companies cxmt dollari filing forging fornitura legami lorretta milioni nikkei partecipazione presentazione segno sign stake stanno stretti stringendo supply ties zte",
       "all_tokens": "340 340m accetta acquire acquisire across agrees apparecchiature asia aziende backed catena chain chen china chinese chip cinese circa closer companies cxmt dollari equipment filing forging fornitore fornitura hong kong legami lorretta maker memoria memory milioni network nikkei partecipazione presentazione produttore pronto rete segno set sign sostenuto stake stanno stretti stringendo supplier supply ties tutta zte",
+      "update_count": 0
+    },
+    {
+      "key": "c2d3c764f840d301",
+      "url_norm": "https://www.ilsole24ore.com/art/per-robot-ripresa-rinviata-2027-ajk8uwnc",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 09:00 CET",
+      "published_iso": "2026-12-17T09:00:00",
+      "title_orig": "Per i robot ripresa rinviata al 2027",
+      "title_it": "Per i robot ripresa rinviata al 2027",
+      "content_hash": "41763cac604353f3",
+      "title_tokens": "2027 rinviata ripresa robot",
+      "all_tokens": "2027 antonio bonus cibotti clienti contiamo crescere guardando interesse italia prossimo rinviata ripresa robot spiega stanno voce",
+      "update_count": 0
+    },
+    {
+      "key": "6eccb36ea4b9b494",
+      "url_norm": "https://www.ilpost.it/2026/12/17/argentina-annulla-elezioni-primarie-2027",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 09:00 CET",
+      "published_iso": "2026-12-17T09:00:00",
+      "title_orig": "In Argentina sono state annullate le primarie del 2027",
+      "title_it": "In Argentina sono state annullate le primarie del 2027",
+      "content_hash": "1dc57c103b6a21a2",
+      "title_tokens": "2027 annullate argentina primarie",
+      "all_tokens": "2027 annullate argentina destra farsi javier milei presidente primarie proverà rieleggere ultraliberista voleva",
+      "update_count": 0
+    },
+    {
+      "key": "06f5ece928a51da2",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/17/lo-spread-tra-btp-e-bund-apre-in-lieve-calo-a-102-punti_d1dc13bb-df6b-4335-a83c-6d9dadb54919.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 09:00 CET",
+      "published_iso": "2026-12-17T09:00:00",
+      "title_orig": "Lo spread tra Btp e Bund apre in lieve calo a 102 punti",
+      "title_it": "Lo spread tra Btp e Bund apre in lieve calo a 102 punti",
+      "content_hash": "b296caf2637b4755",
+      "title_tokens": "102 apre btp bund calo lieve punti spread",
+      "all_tokens": "102 apre btp bund calo decennale italiano lieve punti rendimento sale spread",
+      "update_count": 0
+    },
+    {
+      "key": "062a3e460825a277",
+      "url_norm": "https://www.techmeme.com/261217/p13",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 09:00 CET",
+      "published_iso": "2026-12-17T09:00:00",
+      "title_orig": "A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records (Benjamin Breen/Res Obscura)",
+      "title_it": "Uno storico descrive in dettaglio l'utilizzo di Claude Fable per trovare una causa precedentemente sconosciuta del 1593 contro Shakespeare, testando centinaia di ortografie in documenti OCR confusi (Benjamin Breen/Res Obscura)",
+      "content_hash": "3379a8c874cec6a9",
+      "title_tokens": "1593 against benjamin breen causa centinaia claude confusi descrive details dettaglio documenti fable find garbled historian hundreds lawsuit obscura ocr ortografie precedentemente previously records res sconosciuta shakespeare spellings storico testando testing trovare unknown using utilizzo",
+      "all_tokens": "1593 against apparso asilo battere benjamin breen casa causa centinaia circa claude confusi cuore dall daughter descrive details dettagliatamente dettaglio document documenti documento due fable figlia find friday garbled heart historian home hour hundreds laptop lawsuit mia mio obscura ocr ortografie popped precedentemente preschool previously race records res return roughly schermo sconosciuta scorso screen shakespeare spellings storico testando testing tornasse trovare unknown using utilizzo venerdì",
       "update_count": 0
     }
   ]
