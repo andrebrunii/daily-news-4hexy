@@ -750,7 +750,11 @@
     "51cfe6d53b9a7598": "2026-12-17",
     "e5534f045531f812": "2026-12-17",
     "8504e928db535ce6": "2026-12-17",
-    "7a48cd93c0089812": "2026-12-17"
+    "7a48cd93c0089812": "2026-12-17",
+    "f770f32699ffa9fd": "2026-12-17",
+    "578b2cf3d0c24ff4": "2026-12-17",
+    "1b8e4871caf38bf4": "2026-12-17",
+    "0d3c36c350e6fa9f": "2026-12-17"
   },
   "stories": [
     {
@@ -10436,6 +10440,58 @@
       "content_hash": "96551b2870d32b95",
       "title_tokens": "2027 agenda agenti agents aziende chief chris companies cox devices dispositivi grandi illustra including incluso information interna internal jyoti large lays mann memo meta muse nota officer primo product semestre whatsapp",
       "all_tokens": "2027 agenda agenti agents assistant assistente aziende chief chris companies corporations cox devices dispositivi espone grandi half illustra including incluso information informazione interna internal jyoti lanciare large launch lays mann memo meta metà muse nota officer plans platforms prevede primo product prossimo semestre version versione whatsapp",
+      "update_count": 0
+    },
+    {
+      "key": "f770f32699ffa9fd",
+      "url_norm": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-ajkosvpc",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 22:00 CET",
+      "published_iso": "2026-12-17T22:00:00",
+      "title_orig": "Ex Ilva, da Arvedi investimenti fino a 5,8 miliardi",
+      "title_it": "Ex Ilva, da Arvedi investimenti fino a 5,8 miliardi",
+      "content_hash": "463d0e1cc7d2e4d4",
+      "title_tokens": "arvedi fino ilva investimenti miliardi",
+      "all_tokens": "acciaierie arvedi due elettrico esp fino forno ilva integrato investimenti italia linea miliardi piano prevede primo step",
+      "update_count": 0
+    },
+    {
+      "key": "578b2cf3d0c24ff4",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/argentina-via-la-cavigliera-elettronica-a-cristina-kirchner_f7f6fffe-36c9-4f2c-82f1-abb5e29fac6c.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 22:00 CET",
+      "published_iso": "2026-12-17T22:00:00",
+      "title_orig": "Argentina, via la cavigliera elettronica a Cristina Kirchner",
+      "title_it": "Argentina, via la cavigliera elettronica a Cristina Kirchner",
+      "content_hash": "b0fe52c790442efe",
+      "title_tokens": "argentina cavigliera cristina elettronica kirchner",
+      "all_tokens": "accoglie argentina cassazione cavigliera cristina elettronica kirchner presidente restrizioni revocate ricorso visite",
+      "update_count": 0
+    },
+    {
+      "key": "1b8e4871caf38bf4",
+      "url_norm": "https://www.techmeme.com/261217/p57",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 22:00 CET",
+      "published_iso": "2026-12-17T22:00:00",
+      "title_orig": "Deel faces backlash over a new service that negotiates staff exits and covers up to $75K per worker in settlement and legal costs for employer-of-record clients (CTech)",
+      "title_it": "Deel deve affrontare una reazione negativa su un nuovo servizio che negozia le uscite del personale e copre fino a $ 75.000 per lavoratore in conciliazioni e spese legali per i clienti del datore di lavoro (CTech)",
+      "content_hash": "a4831c02682215ea",
+      "title_tokens": "000 75k affrontare backlash clienti clients conciliazioni copre costs covers ctech datore deel employer exits faces fino lavoratore lavoro legal legali negativa negotiates negozia personale reazione record service servizio settlement spese staff uscite worker",
+      "all_tokens": "000 75k affrontare aziende backlash clienti clients colosso companies conciliazioni copre coprirà costi costs cover covers ctech datore deel departures dipendenti dollari employee employer exits faces far fino fondato founded fronte giant israele israeli lavoratore lavoro legal legali liquidazione negativa negative negotiate negotiates negozia negozierà partenze personale piattaforma platform reazione reazioni record risorse service servizio settlement spese staff ufficiale umane uscite using utilizzano worker",
+      "update_count": 0
+    },
+    {
+      "key": "0d3c36c350e6fa9f",
+      "url_norm": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 22:00 CET",
+      "published_iso": "2026-12-17T22:00:00",
+      "title_orig": "Celebrate the holidays with this nanoscale Christmas tree",
+      "title_it": "Festeggia le vacanze con questo albero di Natale su scala nanometrica",
+      "content_hash": "9d7a310c6e23b492",
+      "title_tokens": "albero celebrate christmas festeggia holidays nanometrica nanoscale natale scala tree vacanze",
+      "all_tokens": "albero arranged atomi atoms carbon carbonio celebrate christmas composta consists disposti festeggia forma holidays microstructure microstruttura nanometrica nanoscale natale scala shape tree vacanze",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-17 22:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Ex Ilva, da Arvedi investimenti fino a 5,8 miliardi](https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il piano Arvedi per Acciaierie d’Italia, l’ex Ilva, ha due step di investimenti. Il primo, da 2,8 miliardi, prevede un nuovo forno elettrico integrato con una linea ESP - la...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Argentina, via la cavigliera elettronica a Cristina Kirchner](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/argentina-via-la-cavigliera-elettronica-a-cristina-kirchner_f7f6fffe-36c9-4f2c-82f1-abb5e29fac6c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La Cassazione accoglie il ricorso, revocate anche restrizioni a visite all'ex presidente
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Deel deve affrontare una reazione negativa su un nuovo servizio che negozia le uscite del personale e copre fino a $ 75.000 per lavoratore in conciliazioni e spese legali per i clienti del datore di lavoro (CTech)](https://www.techmeme.com/261217/p57#a261217p57)** — *(Techmeme)*
+  - 📌 **Sintesi:** CTech: Deel deve far fronte a reazioni negative su un nuovo servizio che negozia le uscite del personale e copre fino a 75.000 dollari per lavoratore in spese legali e di liquidazione per i clienti del datore di lavoro ufficiale — Il colosso delle risorse umane fondato in Israele negozierà le partenze dei dipendenti e coprirà i costi legali per le aziende che utilizzano la sua piattaforma del datore di lavoro ufficiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `💻 Tecnologia & Cyber` [Festeggia le vacanze con questo albero di Natale su scala nanometrica](https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** La microstruttura è composta da 39 atomi di carbonio disposti a forma di albero di Natale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-17 21:00 CET`_
