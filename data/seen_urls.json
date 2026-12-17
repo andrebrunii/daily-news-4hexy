@@ -680,7 +680,11 @@
     "8cf3d2a8a8696f8a": "2026-12-17",
     "0f8123cb9c192f7e": "2026-12-17",
     "23c1c8e8262d2c18": "2026-12-17",
-    "9d2d7294fc1c0edb": "2026-12-17"
+    "9d2d7294fc1c0edb": "2026-12-17",
+    "c217dd088f8469c1": "2026-12-17",
+    "d3e127362dcb5231": "2026-12-17",
+    "26b45fced86c522a": "2026-12-17",
+    "87d238e23bea3cb9": "2026-12-17"
   },
   "stories": [
     {
@@ -9495,6 +9499,58 @@
       "content_hash": "96417795371c9109",
       "title_tokens": "aderiscono amazon artificiale dell intelligenza join microsoft pact patto safety sicurezza trump volontario voluntary",
       "all_tokens": "aderiscono amazon amministrazione artificiale audit audits aziende bianca board calls casa companies consiglio dell house independent indipendenti intelligenza internal interni join joined microsoft oversight pact patto prevede safety sei sicurezza six supervisione team teams tech tecnologiche trump unite volontario voluntary white",
+      "update_count": 0
+    },
+    {
+      "key": "c217dd088f8469c1",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/haiti-quasi-un-milione-e-mezzo-di-sfollati-nel-2026-secondo-lonu_23768366-db73-407c-a789-a7b6f39976e4.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 04:00 CET",
+      "published_iso": "2026-12-17T04:00:00",
+      "title_orig": "Haiti, quasi un milione e mezzo di sfollati nel 2026 secondo l'Onu",
+      "title_it": "Haiti, quasi un milione e mezzo di sfollati nel 2026 secondo l'Onu",
+      "content_hash": "4909a79ea7302c4e",
+      "title_tokens": "2026 haiti mezzo milione onu quasi sfollati",
+      "all_tokens": "000 2026 alluvioni bande carrefour fuga haiti mezzo milione onu persone pesano quasi sfollati",
+      "update_count": 0
+    },
+    {
+      "key": "d3e127362dcb5231",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 04:00 CET",
+      "published_iso": "2026-12-17T04:00:00",
+      "title_orig": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "title_it": "Blair desiderava costruire rapporti con Putin, rivelano nuovi file contenenti una telefonata del 1999",
+      "content_hash": "1494cc790ef62b8d",
+      "title_tokens": "1999 blair build call containing contenenti costruire desiderava file files keen phone putin rapporti relationship reveal rivelano telefonata",
+      "all_tokens": "1999 blair build cabinet call containing contenenti costruire dealings desiderava documenti documents fanno file files global globali keen leader leaders light luce office phone putin rapporti relationship released reveal rilasciati rivelano shed telefonata tony",
+      "update_count": 0
+    },
+    {
+      "key": "26b45fced86c522a",
+      "url_norm": "https://www.techmeme.com/261216/p73",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 04:00 CET",
+      "published_iso": "2026-12-17T04:00:00",
+      "title_orig": "Resy, a restaurant reservation platform, has experienced service disruptions since early Wednesday after detecting \"suspicious activity\", affecting 20K+ clients (New York Times)",
+      "title_it": "Resy, una piattaforma di prenotazione di ristoranti, ha subito interruzioni del servizio dall'inizio di mercoledì dopo aver rilevato \"attività sospette\", che hanno interessato oltre 20.000 clienti (New York Times)",
+      "content_hash": "4cd0aeb457b7f039",
+      "title_tokens": "000 20k activity affecting attività aver clienti clients dall detecting disruptions early experienced inizio interessato interruzioni mercoledì piattaforma platform prenotazione reservation restaurant resy rilevato ristoranti service servizio since sospette subito suspicious times wednesday york",
+      "all_tokens": "000 20k activity affecting affrontare attività aver causa cause chiara clear clienti clients dall dealt detecting dining disruptions dovuto early experienced immediatamente immediately inaspettata inizio interessato interruzione interruzioni mercoledì mondo outage piattaforma platform prenotazione reservation restaurant resy ricerca rilevato ristoranti ristorazione scrambling service servizio since solutions soluzioni sospette subito suspicious times unexpected wednesday world york",
+      "update_count": 0
+    },
+    {
+      "key": "87d238e23bea3cb9",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 04:00 CET",
+      "published_iso": "2026-12-17T04:00:00",
+      "title_orig": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "title_it": "Il fidato tutore di Enrico VIII potrebbe aver salvato segretamente un libro che avrebbe dovuto distruggere",
+      "content_hash": "f0090264b4d3eb01",
+      "title_tokens": "aver avrebbe book destroy distruggere dovuto enforcer enrico fidato henry libro meant potrebbe salvato saved secretly segretamente trusted tutore viii",
+      "all_tokens": "affascinante aver avrebbe book catholic cattolico clandestine clandestini conflicting conoscenza contrastanti custodiva dangerous destroy difensore discovery distruggere dovuto durante efforts enforcer enrico evidence fascinating fidato gage glimpse henry john knowledge lealtà libro loyalties mancanti manoscritto manuscript meant missing offers offre pages pagine pericoloso potente potrebbe powerful preservare preserve prove reforms religiosa religiose religious researchers reveals ricercatori riforme rivela safeguarded salvato saved scoperta scoperto secretly segretamente sei sforzi sguardo sir six trusted tudor tutore uncovered viii",
       "update_count": 0
     }
   ]

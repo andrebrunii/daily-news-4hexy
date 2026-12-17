@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-17 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Haiti, quasi un milione e mezzo di sfollati nel 2026 secondo l'Onu](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/haiti-quasi-un-milione-e-mezzo-di-sfollati-nel-2026-secondo-lonu_23768366-db73-407c-a789-a7b6f39976e4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Pesano bande e alluvioni, oltre 10.000 persone in fuga da Carrefour
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Blair desiderava costruire rapporti con Putin, rivelano nuovi file contenenti una telefonata del 1999](https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Nuovi documenti rilasciati dal Cabinet Office fanno luce sui rapporti di Tony Blair con i leader globali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Resy, una piattaforma di prenotazione di ristoranti, ha subito interruzioni del servizio dall'inizio di mercoledì dopo aver rilevato "attività sospette", che hanno interessato oltre 20.000 clienti (New York Times)](https://www.techmeme.com/261216/p73#a261216p73)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: Resy, una piattaforma di prenotazione di ristoranti, ha subito interruzioni del servizio dall'inizio di mercoledì dopo aver rilevato "attività sospette", che hanno interessato oltre 20.000 clienti - Il mondo della ristorazione era alla ricerca di soluzioni mentre la piattaforma Resy ha dovuto affrontare un'interruzione inaspettata. La causa non fu immediatamente chiara.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [Il fidato tutore di Enrico VIII potrebbe aver salvato segretamente un libro che avrebbe dovuto distruggere](https://www.sciencedaily.com/releases/2026/12/261215075924.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I ricercatori hanno scoperto prove che Sir John Gage, un potente difensore delle riforme religiose di Enrico VIII, custodiva segretamente un pericoloso manoscritto cattolico. La scoperta di sei pagine mancanti rivela le sue lealtà contrastanti e offre uno sguardo affascinante sugli sforzi clandestini per preservare la conoscenza religiosa durante l'era Tudor.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-17 03:00 CET`_
