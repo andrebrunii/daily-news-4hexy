@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-17 17:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Ita Airways valuta nuovi voli da Milano Malpensa per New York, Los Angeles e Tokyo](https://it.euronews.com/2026/12/17/ita-airways-valuta-nuovi-voli-da-milano-malpensa-per-new-york-los-angeles-e-tokyo)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** La compagnia italiana controllata da Lufthansa studia il ritorno a Milano Malpensa di collegamenti intercontinentali. Lo ha detto l'amministratore delegato Joerg Eberhart. Torna il nodo della competizione con Roma Fiumicino
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [Mps, mille euro in più nel bonus dei 16.500 bancari: arriverà a 2.500 euro](https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-AJG629oC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Accordo con i sindacati sul premio di risultato che quest’anno è stato aumentato e sarà uguale per tutti, a parità di orario
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💻 Tecnologia & Cyber` [Prova l'app per PC Xbox Microsoft più veloce, leggera e basata su Rust](https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Nei nostri test, l'app Xbox di Microsoft basata su Rust riduce i tempi di avvio di quasi l'80%.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💶 Macro & Finanza UE` [Report Ue, 'da import Mercosur nessun segnale di danni gravi agli agricoltori europei'](https://www.ansa.it/sito/notizie/economia/2026/12/17/report-ue-da-import-mercosur-nessun-segnale-di-danni-gravi-agli-agricoltori-europei_0fbde529-34ab-43ca-8c2b-eb9d1f062a25.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Primo rapporto della Commissione, esaurite solo le quote per riso e derivati dell'amido
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-17 16:00 CET`_

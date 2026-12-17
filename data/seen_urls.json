@@ -731,7 +731,11 @@
     "db6b26829edaf1ce": "2026-12-17",
     "d3c9389cd204ed9d": "2026-12-17",
     "9fe00c30968b1d0d": "2026-12-17",
-    "af12c9096b6c73cd": "2026-12-17"
+    "af12c9096b6c73cd": "2026-12-17",
+    "7429113674a57a99": "2026-12-17",
+    "dc161c6b69e41c92": "2026-12-17",
+    "294e274983a4640c": "2026-12-17",
+    "3050598c81892bca": "2026-12-17"
   },
   "stories": [
     {
@@ -10183,6 +10187,58 @@
       "content_hash": "676a071572f7a562",
       "title_tokens": "aggiornamenti alice aspetta expects huang incriminata indicted live lutnick presto reale soon tempo updates venga",
       "all_tokens": "aggiornamenti alice aspetta banking china chip chips cina ciò controlli controls esportazioni expects export follow howard huang incriminata indicted know lawmakers legislatori live lutnick nvidia presto reale sapere segui senate shipments soon spedizioni statunitensi tempo testimonianza testimony updates venga vogliono want",
+      "update_count": 0
+    },
+    {
+      "key": "7429113674a57a99",
+      "url_norm": "https://it.euronews.com/2026/12/17/ita-airways-valuta-nuovi-voli-da-milano-malpensa-per-new-york-los-angeles-e-tokyo",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 17:00 CET",
+      "published_iso": "2026-12-17T17:00:00",
+      "title_orig": "Ita Airways valuta nuovi voli da Milano Malpensa per New York, Los Angeles e Tokyo",
+      "title_it": "Ita Airways valuta nuovi voli da Milano Malpensa per New York, Los Angeles e Tokyo",
+      "content_hash": "bf80054d834bcb86",
+      "title_tokens": "airways angeles ita los malpensa milano tokyo valuta voli york",
+      "all_tokens": "airways amministratore angeles collegamenti compagnia competizione controllata delegato detto eberhart fiumicino intercontinentali ita italiana joerg los lufthansa malpensa milano nodo ritorno roma studia tokyo torna valuta voli york",
+      "update_count": 0
+    },
+    {
+      "key": "dc161c6b69e41c92",
+      "url_norm": "https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-ajg629oc",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 17:00 CET",
+      "published_iso": "2026-12-17T17:00:00",
+      "title_orig": "Mps, mille euro in più nel bonus dei 16.500 bancari: arriverà a 2.500 euro",
+      "title_it": "Mps, mille euro in più nel bonus dei 16.500 bancari: arriverà a 2.500 euro",
+      "content_hash": "7431cda80317f926",
+      "title_tokens": "500 arriverà bancari bonus euro mille mps",
+      "all_tokens": "500 accordo arriverà aumentato bancari bonus euro mille mps orario parità premio quest risultato sindacati uguale",
+      "update_count": 0
+    },
+    {
+      "key": "294e274983a4640c",
+      "url_norm": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 17:00 CET",
+      "published_iso": "2026-12-17T17:00:00",
+      "title_orig": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "title_it": "Prova l'app per PC Xbox Microsoft più veloce, leggera e basata su Rust",
+      "content_hash": "526109cb8a6b7ca7",
+      "title_tokens": "app basata based faster hands leggera lighter microsoft prova rust veloce xbox",
+      "all_tokens": "app avvio basata based cuts faster hands leggera lighter microsoft nearly nostri percent prova quasi riduce rust startup tempi test tests times veloce xbox",
+      "update_count": 0
+    },
+    {
+      "key": "3050598c81892bca",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/17/report-ue-da-import-mercosur-nessun-segnale-di-danni-gravi-agli-agricoltori-europei_0fbde529-34ab-43ca-8c2b-eb9d1f062a25.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 17:00 CET",
+      "published_iso": "2026-12-17T17:00:00",
+      "title_orig": "Report Ue, 'da import Mercosur nessun segnale di danni gravi agli agricoltori europei'",
+      "title_it": "Report Ue, 'da import Mercosur nessun segnale di danni gravi agli agricoltori europei'",
+      "content_hash": "d94d516343a1dfbe",
+      "title_tokens": "agricoltori danni europei gravi import mercosur nessun segnale",
+      "all_tokens": "agricoltori amido commissione danni dell derivati esaurite europei gravi import mercosur nessun primo quote rapporto riso segnale",
       "update_count": 0
     }
   ]
