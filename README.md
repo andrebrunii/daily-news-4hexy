@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026
 ### «La sicurezza dell’approvvigionamento mette a dura prova la transizione; I leader dell’UE parlano con India e Ucraina mentre affrontano · La Russia ha attirato gli stranieri a combattere in Ucraina»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
+![Edizione](https://img.shields.io/badge/Top_10_Oggi-2026--12--17_20%3A00_CET-1f6feb?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Nel_Ciclo-24%2F24-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Nel_Ciclo-96-8957e5?style=for-the-badge)
 
 </div>
 
@@ -13,19 +13,160 @@
 
 | 🔴 **DIRETTA OGGI (OGNI ORA)** | 🏆 **TOP 10 DELLE 20:00 CET** | 🗄️ **ARCHIVIO STORICO (MAX 7 GIORNI)** |
 | :--- | :--- | :--- |
-| **Stai leggendo la giornata di oggi in tempo reale.**<br>_Aggiornamento automatico ogni ora fino alle 20:00 CET. Zero ripetizioni: una notizia torna solo se ci sono nuovi sviluppi._ | **Top 10 di oggi in arrivo alle 20:00 CET.**<br>_Alle 20:00 CET chiude l'edizione di oggi con la Top 10 in cima a questa pagina._ | Backup automatico degli ultimi 7 giorni (i più vecchi vengono eliminati in automatico). |
+| **Edizione di oggi chiusa alle 20:00 CET.**<br>_Il nuovo ciclo per domani parte alle 21:00 in background e apparirà in questa pagina dopo la mezzanotte (00:00 CET)._ | **Top 10 ufficiale delle 20:00 CET pubblicata.**<br>_Resta visibile in prima pagina fino alle 23:59 CET._ | Backup automatico degli ultimi 7 giorni (i più vecchi vengono eliminati in automatico). |
 
-📚 **Ultimi 7 Giorni Archiviati:** [📅 **2026-12-16**](./archivio/2026-12-16.md) · [📅 **2026-12-15**](./archivio/2026-12-15.md) · [📅 **2026-12-14**](./archivio/2026-12-14.md) · [📅 **2026-12-13**](./archivio/2026-12-13.md) · [📅 **2026-12-12**](./archivio/2026-12-12.md) · [📅 **2026-12-11**](./archivio/2026-12-11.md) · [📅 **2026-12-10**](./archivio/2026-12-10.md)
+📚 **Ultimi 7 Giorni Archiviati:** [📅 **2026-12-17**](./archivio/2026-12-17.md) · [📅 **2026-12-16**](./archivio/2026-12-16.md) · [📅 **2026-12-15**](./archivio/2026-12-15.md) · [📅 **2026-12-14**](./archivio/2026-12-14.md) · [📅 **2026-12-13**](./archivio/2026-12-13.md) · [📅 **2026-12-12**](./archivio/2026-12-12.md) · [📅 **2026-12-11**](./archivio/2026-12-11.md)
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
+## 🏆 TOP 10 NOTIZIE DI OGGI
+_Pubblicata il **17/12/2026 alle ore 20:00 CET** · Edizione definitiva della giornata (resta in prima pagina fino alle 23:59 CET)_
 
-## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
-_Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+### 🌍 PARTE I (Posizioni #1 – #5): Impatto Diretto Italia, Europa (CET) & Scacchiere Mondiale
 
-### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+### 🥇 #1 · `🇪🇺 Unione Europea & Policy` [La sicurezza dell’approvvigionamento mette a dura prova la transizione energetica dell’Europa](https://www.politico.eu/sponsored-content/security-of-supply-challenges-europes-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+**Fonte:** [Politico Europe](https://www.politico.eu/sponsored-content/security-of-supply-challenges-europes-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · **Rilevata alle:** `12:00 CET` · **Indice di Rilevanza:** `30.5`
+
+> **📰 Il Fatto:** Il sistema energetico europeo sta attraversando una trasformazione in un momento decisivo. Naturgy sostiene una transizione energetica che faccia avanzare la decarbonizzazione senza compromettere la competitività o la sicurezza dell’approvvigionamento.
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+>
+> 🔭 **Orizzonte 5-15 anni:** Progressiva transizione verso un mondo multipolare competitivo, in cui le regole del secondo dopoguerra vengono rinegoziate attraverso rapporti di forza energetici, tecnologici e demografici.
+> 🧠 **Lente Filosofica:** Niccolò Machiavelli ricordava che la *Fortuna* (il caso, gli choc storici) governa metà delle azioni umane, ma lascia l'altra metà alla *Virtù* — cioè alla capacità di preparare argini prima che il fiume esondi. Leggere i segnali geopolitici oggi significa costruire quegli argini.
+
+---
+
+### 🥈 #2 · `🇪🇺 Unione Europea & Policy` [I leader dell’UE parlano con India e Ucraina mentre affrontano difficili questioni di bilancio](https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+**Fonte:** [Politico Europe](https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · **Rilevata alle:** `00:00 CET` · **Indice di Rilevanza:** `28.5`
+
+> **📰 Il Fatto:** Il vertice abbreviato prende il via con la firma dell’accordo commerciale con l’India prima che i leader passino al sostegno di Kiev.
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+>
+> 🔭 **Orizzonte 5-15 anni:** Progressiva transizione verso un mondo multipolare competitivo, in cui le regole del secondo dopoguerra vengono rinegoziate attraverso rapporti di forza energetici, tecnologici e demografici.
+> 🧠 **Lente Filosofica:** Niccolò Machiavelli ricordava che la *Fortuna* (il caso, gli choc storici) governa metà delle azioni umane, ma lascia l'altra metà alla *Virtù* — cioè alla capacità di preparare argini prima che il fiume esondi. Leggere i segnali geopolitici oggi significa costruire quegli argini.
+
+---
+
+### 🥉 #3 · `📈 Economia & Mercati` [Difesa, l’Italia cresce più di Francia e Germania e guida le acquisizioni](https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-AJgdXioC)
+**Fonte:** [Il Sole 24 Ore](https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-AJgdXioC) · **Rilevata alle:** `11:00 CET` · **Indice di Rilevanza:** `25.5`
+
+> **📰 Il Fatto:** L’industria italiana della difesa ha chiuso il 2025 con 24,2 miliardi di euro di ricavi, il 9,5% in più rispetto all’anno precedente. È il dato principale del report sul Sistema...
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+>
+> 🔭 **Orizzonte 5-10 anni:** Tensione strutturale tra dinamiche demografiche in contrazione nel mondo sviluppato, debito pubblico storico e necessità di finanziare contemporaneamente welfare, salari, difesa e transizione tecnologica.
+> 🧠 **Lente Filosofica:** Il denaro e i mercati non sono fatti fisici ma *finzioni intersoggettive* basate sulla fiducia nel futuro (Yuval Noah Harari). Quando i mercati o le piazze tremano, non stanno solo discutendo di cifre: stanno rinegoziando il patto di fiducia tra generazioni.
+
+---
+
+### 4️⃣ #4 · `🌍 Geopolitica & Mondo` [La trincea di Meloni sull'Ucraina, ma sui visti russi Roma frena i falchi](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/la-trincea-di-meloni-sullucraina-ma-sui-visti-russi-roma-frena-i-falchi_9a8ff58a-75c2-47d6-adaa-af06a41c003b.html)
+**Fonte:** [ANSA Mondo](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/la-trincea-di-meloni-sullucraina-ma-sui-visti-russi-roma-frena-i-falchi_9a8ff58a-75c2-47d6-adaa-af06a41c003b.html) · **Rilevata alle:** `22:00 CET` · **Indice di Rilevanza:** `24.0`
+
+> **📰 Il Fatto:** Il selfie della premier con i 27 e Modi. Sul bilancio sarà battaglia totale
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+>
+> 🔭 **Orizzonte 5-15 anni:** Ridefinizione degli equilibri tra sovranità nazionale, coesione sociale interna e interdipendenza globale; i Paesi che sapranno mantenere istituzioni solide e visione strategica guideranno il prossimo ciclo storico.
+> 🧠 **Lente Filosofica:** La storia raramente procede in linea retta: alterna decenni in cui non accade nulla a settimane in cui accadono decenni. Osservare la cronaca con sguardo filosofico permette di distinguere l'increspatura superficiale dell'onda dalla marea profonda.
+
+---
+
+### 5️⃣ #5 · `🌐 Scacchiere Globale` [La Corte Suprema degli Stati Uniti rivedrà la sentenza di E Jean Carroll contro Trump](https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss)
+**Fonte:** [BBC World News](https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss) · **Rilevata alle:** `02:00 CET` · **Indice di Rilevanza:** `23.0`
+
+> **📰 Il Fatto:** Nel 2024 il presidente degli Stati Uniti è stato condannato a pagare 83 milioni di dollari (66 milioni di sterline) alla scrittrice E Jean Carroll per averla diffamata.
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+>
+> 🔭 **Orizzonte 5-15 anni:** Ridefinizione degli equilibri tra sovranità nazionale, coesione sociale interna e interdipendenza globale; i Paesi che sapranno mantenere istituzioni solide e visione strategica guideranno il prossimo ciclo storico.
+> 🧠 **Lente Filosofica:** La storia raramente procede in linea retta: alterna decenni in cui non accade nulla a settimane in cui accadono decenni. Osservare la cronaca con sguardo filosofico permette di distinguere l'increspatura superficiale dell'onda dalla marea profonda.
+
+---
+
+### 🔭 PARTE II (Posizioni #6 – #10): Rotazione Globale, Futuro, Scienza, Economia & Filosofia
+
+### 6️⃣ #6 · `💻 Tecnologia & Cyber` `🔄 AGGIORNAMENTO` [La Russia ha attirato gli stranieri a combattere in Ucraina utilizzando gli strumenti di intelligenza artificiale della Silicon Valley](https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/)
+**Fonte:** [Ars Technica](https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/) · **Rilevata alle:** `06:00 CET` · **Indice di Rilevanza:** `28.0`
+
+> **📰 Il Fatto:** Le aziende tecnologiche statunitensi hanno trovato reclutatori russi utilizzando i loro strumenti di intelligenza artificiale e social media.
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+>
+> 🔭 **Orizzonte 5-15 anni:** Riconfigurazione della divisione tra lavoro umano e calcolo automatico, con la nascita di nuove asimmetrie geopolitiche tra chi possiede l'infrastruttura dei semiconduttori e chi la affitta.
+> 🧠 **Lente Filosofica:** Da Prometeo al *Golem*, ogni protesi tecnica amplifica il potere d'azione ma riduce la frizione dell'esperienza. Come ammoniva Hans Jonas con il *Principio Responsabilità*, quando la nostra potenza tecnologica supera la nostra capacità di prevederne gli effetti ultimi, la prudenza cessa di essere debolezza e diventa la prima virtù politica.
+
+---
+
+### 7️⃣ #7 · `🏦 Mercati Globali` [Il presidente del Senato bancario Tim Scott chiede a Lutnick se gli Stati Uniti siano stati troppo lenti nell'impedire ai chip Nvidia avanzati di raggiungere la Cina](https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html)
+**Fonte:** [CNBC Global Economy](https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html) · **Rilevata alle:** `12:00 CET` · **Indice di Rilevanza:** `30.5`
+
+> **📰 Il Fatto:** Il senatore Tim Scott chiederà al segretario al Commercio Howard Lutnick se gli Stati Uniti hanno agito abbastanza velocemente per impedire ai chip Nvidia avanzati di raggiungere la Cina.
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+>
+> 🔭 **Orizzonte 5-15 anni:** Ibridazione strutturale tra intelligenza biologica e silicio; le istituzioni nate nell'era della carta stampata dovranno reinventare i concetti di autorialità, verità probatoria e responsabilità giuridica.
+> 🧠 **Lente Filosofica:** Byung-Chul Han osserva che la società dell'iper-comunicazione non soffre di carenza di dati, ma di un eccesso di *rumore* che anestetizza il senso. Recuperare la profondità del tempo lento significa rifiutare il riflesso condizionato dello scrolling per tornare a comprendere le cause.
+
+---
+
+### 8️⃣ #8 · `🧬 Scienza & Scoperte` [Lo studio sull'editing genetico sugli animali è stato ritirato dopo la morte di un bambino](https://www.nature.com/articles/d41586-026-04134-4)
+**Fonte:** [Nature Research](https://www.nature.com/articles/d41586-026-04134-4) · **Rilevata alle:** `05:00 CET` · **Indice di Rilevanza:** `16.0`
+
+> **📰 Il Fatto:** Gli autori di studi sugli animali non hanno menzionato il fatto che hanno somministrato la terapia a una ragazza in Cina che è morta.
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+>
+> 🔭 **Orizzonte 10-20 anni:** Transizione da una comprensione descrittiva della natura a una capacità progettuale sulla materia vivente e sui processi cognitivi, con profondi interrogativi bioetici e distributivi.
+> 🧠 **Lente Filosofica:** Nella tensione tra *hybris* ed episteme, la conoscenza scientifica ci ricorda il paradosso cosmico: siamo una minuscola frazione di materia dell'universo diventata improvvisamente capace di studiare e riscrivere le proprie stesse leggi.
+
+---
+
+### 9️⃣ #9 · `🧠 Paradigmi & Lunghi Orizzonti` [Gli 8 pericoli scientifici che Babbo Natale deve affrontare](https://bigthink.com/starts-with-a-bang/scientific-hazards-santa-claus/)
+**Fonte:** [Big Think](https://bigthink.com/starts-with-a-bang/scientific-hazards-santa-claus/) · **Rilevata alle:** `08:00 CET` · **Indice di Rilevanza:** `17.5`
+
+> **📰 Il Fatto:** Molti di noi pensano che la vita sia dura sul posto di lavoro, con infortuni, stress fisici e mentali e rischi per la salute e la sicurezza di molti tipi diversi. Immagina quanto deve essere difficile per Babbo Natale! Nel corso dell'anno, deve supervisionare la creazione di miliardi di giocattoli e regali per i bambini di tutto il mondo. Poi, in uno...
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+>
+> 🔭 **Orizzonte 5-10 anni:** Passaggio definitivo dall'era dell'efficienza *just-in-time* (globalizzazione piatta a costo minimo) all'era della resilienza *just-in-case* (blocchi regionali, sicurezza energetica e capitalismo strategico).
+> 🧠 **Lente Filosofica:** Come spiega Nassim Nicholas Taleb in *Antifragile*, i sistemi iper-ottimizzati che eliminano ogni ridondanza in nome del profitto trimestrale diventano segretamente fragili ai Cigni Neri. La vera solidità economica non consiste nel prevedere le tempeste, ma nel costruire strutture che si rafforzano attraversandole.
+
+---
+
+### 🔟 #10 · `🇪🇺 Unione Europea & Policy` [Il vertice leggero dell’UE lascia tutte le questioni difficili al prossimo anno](https://www.politico.eu/article/eu-summit-tough-stuff-next-year/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+**Fonte:** [Politico Europe](https://www.politico.eu/article/eu-summit-tough-stuff-next-year/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) · **Rilevata alle:** `03:00 CET` · **Indice di Rilevanza:** `27.0`
+
+> **📰 Il Fatto:** I finanziamenti per l’Ucraina e l’ottenimento di un accordo sul bilancio settennale dell’UE sono stati rinviati al 2027. Ma Kiev ha ricevuto un segnale positivo dai negoziati di adesione.
+>
+> **🇮🇹🇪🇺 Impatto Italia / Europa (CET):** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+>
+> 🔭 **Orizzonte 5-15 anni:** Progressiva transizione verso un mondo multipolare competitivo, in cui le regole del secondo dopoguerra vengono rinegoziate attraverso rapporti di forza energetici, tecnologici e demografici.
+> 🧠 **Lente Filosofica:** Niccolò Machiavelli ricordava che la *Fortuna* (il caso, gli choc storici) governa metà delle azioni umane, ma lascia l'altra metà alla *Virtù* — cioè alla capacità di preparare argini prima che il fiume esondi. Leggere i segnali geopolitici oggi significa costruire quegli argini.
+
+---
+
+## ⏱️ CRONOLOGIA ORARIA DELL'EDIZIONE (Dalla più recente)
+_Tutte le ricerche orarie raccolte nel ciclo che ha portato alla Top 10 delle 20:00 CET. Le notizie già pubblicate non vengono ripetute, salvo aggiornamenti concreti sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `20:00 CET` — Ricerca Oraria (24/24)
+_Aggiornamento registrato il `2026-12-17 20:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Sky Wifi a quota un milione di famiglie. E su Tv8 arriva anche Sciarelli](https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Per trovare un operatore di telecomunicazioni che nell’ultimo anno abbia guadagnato quote di mercato nella banda ultralarga fissa in Italia quanto Sky bisogna andare a cercare fra i francesi di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Corte Penale Internazionale emette ordini di arresto contro due ufficiali venezuelani](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/corte-penale-internazionale-emette-ordini-di-arresto-contro-due-ufficiali-venezuelani_0f2356c6-f5aa-4856-bd32-496223f500cd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Erano alla guida del controspionaggio e sono accusati di crimini contro l'umanità
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Moralità, libero arbitrio e il problema della sofferenza umana](https://bigthink.com/series/conversations/alex-oconnor-miniphilosophypodcast/)** — *(Big Think)*
+  - 📌 **Sintesi:** La moralità è scoperta o inventata? Puoi scegliere ciò in cui credi? Jonny Thomson pone alcune delle più grandi domande aperte della filosofia ad Alex O’Connor, il pensatore che The Atlantic ha soprannominato “il nuovo ateo decaduto”. Questo video Moralità, libero arbitrio e il problema della sofferenza umana è presente su Big Think.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Lutnick difende il ritmo di Commerce nel limitare le vendite di chip a Megaspeed: aggiornamenti live](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-17 18:00 CET).
+  - 📌 **Sintesi:** Il segretario al Commercio Howard Lutnick ha testimoniato davanti alla commissione bancaria del Senato sui chip AI di Nvidia e sul ruolo del suo dipartimento nei controlli sulle esportazioni statunitensi verso la Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/24)
 _Aggiornamento registrato il `2026-12-17 19:00 CET`_
 
 - **[1] `🇪🇺 Cronaca Europea` [Spyware negli annunci online: l'Europarlamento incalza la Commissione Ue](https://it.euronews.com/2026/12/17/spyware-negli-annunci-online-leuroparlamento-incalza-la-commissione-ue)** — *(Euronews Italia)*
@@ -41,7 +182,7 @@ _Aggiornamento registrato il `2026-12-17 19:00 CET`_
   - 📌 **Sintesi:** Vale la pena aggiungere un po' di potenza extra a un pacchetto di bici da pendolare standard?
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/24)
 _Aggiornamento registrato il `2026-12-17 18:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [L'Agenzia spaziale europea sogna di mandare in orbita gli europei sui propri razzi](https://www.politico.eu/article/european-space-agency-esa-orbit-rockets/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -58,7 +199,7 @@ _Aggiornamento registrato il `2026-12-17 18:00 CET`_
   - 📌 **Sintesi:** Nvidia ha recuperato i chip, ma l'indagine sul contrabbando negli Stati Uniti è oggetto di un attento esame.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
-### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/24)
 _Aggiornamento registrato il `2026-12-17 17:00 CET`_
 
 - **[1] `🇪🇺 Cronaca Europea` [Ita Airways valuta nuovi voli da Milano Malpensa per New York, Los Angeles e Tokyo](https://it.euronews.com/2026/12/17/ita-airways-valuta-nuovi-voli-da-milano-malpensa-per-new-york-los-angeles-e-tokyo)** — *(Euronews Italia)*
@@ -74,7 +215,7 @@ _Aggiornamento registrato il `2026-12-17 17:00 CET`_
   - 📌 **Sintesi:** Primo rapporto della Commissione, esaurite solo le quote per riso e derivati dell'amido
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
-### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/24)
 _Aggiornamento registrato il `2026-12-17 16:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` [Sara Duterte è stata estromessa dalla carica di vicepresidente delle Filippine e bandita dalla politica](https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -90,7 +231,7 @@ _Aggiornamento registrato il `2026-12-17 16:00 CET`_
   - 📌 **Sintesi:** Segui la testimonianza di Howard Lutnick sul Senate Banking sui chip AI di Nvidia, sui controlli delle esportazioni statunitensi e su ciò che i legislatori vogliono sapere sulle spedizioni verso la Cina.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
-### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/24)
 _Aggiornamento registrato il `2026-12-17 15:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Ricavi in crescita del 4% per Conad. Investimenti per 870 milioni nel 2027](https://www.ilsole24ore.com/art/ricavi-crescita-4percento-conad-investimenti-870-milioni-2027-AJ1YERoC)** — *(Il Sole 24 Ore)*
@@ -106,7 +247,7 @@ _Aggiornamento registrato il `2026-12-17 15:00 CET`_
   - 📌 **Sintesi:** L’azienda sta lavorando a un dispositivo per curare il Parkinson con cellule cerebrali viventi e componenti elettronici.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/24)
 _Aggiornamento registrato il `2026-12-17 14:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Il Congresso voterà per escludere Trump dopo aver posto il veto al nuovo disegno di legge Epstein](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -123,7 +264,7 @@ _Aggiornamento registrato il `2026-12-17 14:00 CET`_
   - 📌 **Sintesi:** A Piazza Affari volano i titoli legati alla tecnologia
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
-### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/24)
 _Aggiornamento registrato il `2026-12-17 13:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Aeffe, per il Tribunale di Rimini sono illegittimi 21 licenziamenti](https://www.ilsole24ore.com/art/aeffe-il-tribunale-rimini-sono-illegittimi-21-licenziamenti-AJ3JoooC)** — *(Il Sole 24 Ore)*
@@ -139,7 +280,7 @@ _Aggiornamento registrato il `2026-12-17 13:00 CET`_
   - 📌 **Sintesi:** Qualcosa tiene insieme le galassie e ne sappiamo moltissimo, ma non sappiamo ancora di cosa si tratta in realtà - di Aeon Video Guarda su Aeon
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
-### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/24)
 _Aggiornamento registrato il `2026-12-17 12:00 CET`_
 
 - **[1] `🇮🇹 Italia & Esteri` [In Francia è in corso una celebrazione a cui l’estrema destra non è benvenuta](https://www.ilpost.it/2026/12/17/francia-funerali-ginette-kolinka-olocausto-rassemblement-national/)** — *(Il Post)*
@@ -155,7 +296,7 @@ _Aggiornamento registrato il `2026-12-17 12:00 CET`_
   - 📌 **Sintesi:** Per le abitazioni nuove la crescita è del 5,1%
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
-### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/24)
 _Aggiornamento registrato il `2026-12-17 11:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Difesa, l’Italia cresce più di Francia e Germania e guida le acquisizioni](https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-AJgdXioC)** — *(Il Sole 24 Ore)*
@@ -171,7 +312,7 @@ _Aggiornamento registrato il `2026-12-17 11:00 CET`_
   - 📌 **Sintesi:** Il produttore di Jeep Stellantis prevede di fermare temporaneamente gli stabilimenti nordamericani per ridurre i costi e le scorte mentre aumentano i declassamenti di Wall Street.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
-### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/24)
 _Aggiornamento registrato il `2026-12-17 10:00 CET`_
 
 - **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Trump pone il veto sulla fattura dei file di Epstein pochi minuti prima della scadenza](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
@@ -188,7 +329,7 @@ _Aggiornamento registrato il `2026-12-17 10:00 CET`_
   - 📌 **Sintesi:** Todd Bishop / GeekWire: Microsoft afferma che una scansione di sicurezza interna di Microsoft ha attivato un bug dormiente che ha causato l'interruzione di Azure di domenica, interrompendo voli, software scolastico e app aziendali - Una scansione di sicurezza interna di Microsoft ha portato all'interruzione di Azure che ha interrotto voli, software scolastico e app aziendali di domenica...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
-### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/24)
 _Aggiornamento registrato il `2026-12-17 09:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Per i robot ripresa rinviata al 2027](https://www.ilsole24ore.com/art/per-robot-ripresa-rinviata-2027-AJk8UwnC)** — *(Il Sole 24 Ore)*
@@ -204,7 +345,7 @@ _Aggiornamento registrato il `2026-12-17 09:00 CET`_
   - 📌 **Sintesi:** Benjamin Breen / Res Obscura: Uno storico descrive dettagliatamente l'utilizzo di Claude Fable per trovare una causa precedentemente sconosciuta del 1593 contro Shakespeare, testando centinaia di ortografie in documenti OCR confusi — Venerdì scorso, circa un'ora prima che mia figlia di due anni tornasse a casa dall'asilo, un documento è apparso sullo schermo del mio laptop e mi ha fatto battere il cuore.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/24)
 _Aggiornamento registrato il `2026-12-17 08:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Save contro Comune di Venezia per la nuova addizionale d’imbarco](https://www.ilsole24ore.com/art/save-contro-comune-venezia-la-nuova-addizionale-d-imbarco-AJcK8EoC)** — *(Il Sole 24 Ore)*
@@ -220,7 +361,7 @@ _Aggiornamento registrato il `2026-12-17 08:00 CET`_
   - 📌 **Sintesi:** Lorretta Chen / Nikkei Asia : Presentazione: CXMT accetta di acquisire una partecipazione del 3% circa in ZTE per circa 340 milioni di dollari, un segno che le aziende di tutta la catena di fornitura di chip cinese stanno stringendo legami più stretti — HONG KONG — Il produttore cinese di chip di memoria sostenuto dallo stato CXMT è pronto ad acquisire una partecipazione del 3% nel fornitore di apparecchiature di rete 5G ZTE in un segno...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/24)
 _Aggiornamento registrato il `2026-12-17 07:00 CET`_
 
 - **[1] `📈 Economia & Mercati` [Cantiere del ponte Lueg, Maeg consegna i primi tronconi](https://www.ilsole24ore.com/art/cantiere-ponte-lueg-maeg-consegna-primi-tronconi-AJkDzHoC)** — *(Il Sole 24 Ore)*
@@ -236,7 +377,7 @@ _Aggiornamento registrato il `2026-12-17 07:00 CET`_
   - 📌 **Sintesi:** Naureen S Malik / Bloomberg: PJM propone di annullare l'asta di capacità del maggio 2027 e di organizzare aste più frequenti poiché la più grande rete elettrica statunitense fatica a soddisfare la domanda dei data center. PJM Interconnection LLC sta cercando di rivedere il modo in cui allinea la capacità di energia nel tentativo di soddisfare la crescente domanda dei data center.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
 
-### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/24)
 _Aggiornamento registrato il `2026-12-17 06:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Schwesig e il dilemma curativo dell'SPD](https://www.politico.eu/podcast/berlin-playbook-podcast/schwesig-und-das-heil-dilemma-der-spd/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -254,7 +395,7 @@ _Aggiornamento registrato il `2026-12-17 06:00 CET`_
   - 📌 **Sintesi:** Le aziende tecnologiche statunitensi hanno trovato reclutatori russi utilizzando i loro strumenti di intelligenza artificiale e social media.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
-### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/24)
 _Aggiornamento registrato il `2026-12-17 05:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Guerra di veto in Polonia: Tusk fa una mossa ad alto rischio per scavalcare il presidente](https://www.politico.eu/article/poland-veto-war-tusk-makes-high-risk-gambit-to-bypass-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -270,7 +411,7 @@ _Aggiornamento registrato il `2026-12-17 05:00 CET`_
   - 📌 **Sintesi:** Camila Grigera Naón / Fortune: Coinflow con sede a Chicago, che consente ai commercianti di accettare pagamenti tradizionali e regolarli tramite stablecoin, ha raccolto 42 milioni di dollari guidato da HSG a luglio con una valutazione di oltre 500 milioni di dollari: gli agenti di intelligenza artificiale ora possono trovare e acquistare un prodotto in pochi secondi, ma il pagamento al commerciante può richiedere giorni.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/24)
 _Aggiornamento registrato il `2026-12-17 04:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Haiti, quasi un milione e mezzo di sfollati nel 2026 secondo l'Onu](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/haiti-quasi-un-milione-e-mezzo-di-sfollati-nel-2026-secondo-lonu_23768366-db73-407c-a789-a7b6f39976e4.html)** — *(ANSA Mondo)*
@@ -286,7 +427,7 @@ _Aggiornamento registrato il `2026-12-17 04:00 CET`_
   - 📌 **Sintesi:** I ricercatori hanno scoperto prove che Sir John Gage, un potente difensore delle riforme religiose di Enrico VIII, custodiva segretamente un pericoloso manoscritto cattolico. La scoperta di sei pagine mancanti rivela le sue lealtà contrastanti e offre uno sguardo affascinante sugli sforzi clandestini per preservare la conoscenza religiosa durante l'era Tudor.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
-### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/24)
 _Aggiornamento registrato il `2026-12-17 03:00 CET`_
 
 - **[1] `🇪🇺 Unione Europea & Policy` [Il vertice leggero dell’UE lascia tutte le questioni difficili al prossimo anno](https://www.politico.eu/article/eu-summit-tough-stuff-next-year/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
@@ -302,7 +443,7 @@ _Aggiornamento registrato il `2026-12-17 03:00 CET`_
   - 📌 **Sintesi:** Amazon e Microsoft si sono unite ad altre sei aziende tecnologiche in un patto della Casa Bianca che prevede team interni per la sicurezza dell’intelligenza artificiale, audit indipendenti e supervisione del consiglio di amministrazione.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
-### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/24)
 _Aggiornamento registrato il `2026-12-17 02:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Venezuela, al via il quinto tavolo di dialogo tra chavismo e opposizione](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/venezuela-al-via-il-quinto-tavolo-di-dialogo-tra-chavismo-e-opposizione_63cb6a1d-52d8-41b7-8962-7a2a6aebad1a.html)** — *(ANSA Mondo)*
@@ -318,7 +459,7 @@ _Aggiornamento registrato il `2026-12-17 02:00 CET`_
   - 📌 **Sintesi:** Dietrich Knauth / Reuters: Un giudice statunitense approva la vendita da 24,7 milioni di dollari della sua app e attività da parte di Character.AI a una nuova società, nonostante l'obiezione di un offerente sostenuto da Justin Sun che ha offerto 40 milioni di dollari — Mercoledì un giudice fallimentare statunitense ha consentito a Character.AI di vendere la sua attività di app e chatbot per 24,7 milioni di dollari...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/24)
 _Aggiornamento registrato il `2026-12-17 01:00 CET`_
 
 - **[1] `🇮🇹 Italia & Esteri` [Un colpo di artiglieria israeliano ha ucciso due peacekeeper dell’ONU in Siria](https://www.ilpost.it/2026/12/16/attacco-israeliano-siria-onu-morti/)** — *(Il Post)*
@@ -334,7 +475,7 @@ _Aggiornamento registrato il `2026-12-17 01:00 CET`_
   - 📌 **Sintesi:** Jyoti Mann / The Information: Nota interna: Meta prevede di implementare budget mensili per token AI per i dipendenti a tempo pieno a partire da gennaio mentre si muove per contenere i costi interni dell'IA — Meta Platforms sta implementando budget mensili per token AI per i dipendenti a tempo pieno a partire da gennaio mentre si muove per contenere i costi interni dell'IA...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
-### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/24)
 _Aggiornamento registrato il `2026-12-17 00:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Vertice Ue, 'stretta sui visti ai russi e stop all'ingresso dei combattenti'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/vertice-ue-stretta-sui-visti-ai-russi-e-stop-allingresso-dei-combattenti_08482a61-431f-4761-ac2d-f2448ad5daa6.html)** — *(ANSA Mondo)*
@@ -350,7 +491,7 @@ _Aggiornamento registrato il `2026-12-17 00:00 CET`_
   - 📌 **Sintesi:** Meta Newsroom: Meta lancia Muse Video 2, che può generare clip fino a 30 secondi con audio sincronizzato, e Muse Image 2, entrambi disponibili in Muse e tramite Meta Model API - Takeaways - Muse può ora affrontare la creazione di immagini e video complessi, riunendo personaggi, dialoghi e suoni sincronizzati in storie su cui continuare a costruire.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/24)
 _Aggiornamento registrato il `2026-12-16 23:00 CET`_
 
 - **[1] `🇪🇺 Cronaca Europea` [Banksy conferma un nuovo murale sul lato di un negozio in Galles](https://it.euronews.com/video/2026/12/16/banksy-conferma-un-nuovo-murale-sul-lato-di-un-negozio-in-galles)** — *(Euronews Italia)*
@@ -366,7 +507,7 @@ _Aggiornamento registrato il `2026-12-16 23:00 CET`_
   - 📌 **Sintesi:** Le regioni giovani e di formazione stellare potrebbero essere un buon posto per rilevare sfuggenti satelliti extrasolari.
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
-### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/24)
 _Aggiornamento registrato il `2026-12-16 22:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [La trincea di Meloni sull'Ucraina, ma sui visti russi Roma frena i falchi](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/la-trincea-di-meloni-sullucraina-ma-sui-visti-russi-roma-frena-i-falchi_9a8ff58a-75c2-47d6-adaa-af06a41c003b.html)** — *(ANSA Mondo)*
@@ -383,7 +524,7 @@ _Aggiornamento registrato il `2026-12-16 22:00 CET`_
   - 📌 **Sintesi:** Google: Google lancia Gemini Live Duplex 1, il suo primo modello full-duplex in grado di vedere, ascoltare e parlare contemporaneamente, e Gemini Live 1, un aggiornamento di Gemini 4 Live. Oggi annunciamo Gemini Live 1 e Gemini Live Duplex 1. Costruito su una base condivisa di dialogo audiovisivo a bassa latenza...
   - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
-### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
+### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/24)
 _Aggiornamento registrato il `2026-12-16 21:00 CET`_
 
 - **[1] `🌍 Geopolitica & Mondo` [Il governo Milei mira ad imporre le sue riforme politiche in Argentina](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/il-governo-milei-mira-ad-imporre-le-sue-riforme-politiche-in-argentina_4b97dc04-9e2d-4bda-91cc-42e2f3c936a4.html)** — *(ANSA Mondo)*

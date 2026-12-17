@@ -743,7 +743,10 @@
     "2dec12fbf5f038d1": "2026-12-17",
     "b46c69fc7499b609": "2026-12-17",
     "a2f783078559364a": "2026-12-17",
-    "e42bb6eccff39589": "2026-12-17"
+    "e42bb6eccff39589": "2026-12-17",
+    "bc96d14132d716c7": "2026-12-17",
+    "096b556956294867": "2026-12-17",
+    "9774cb0fb370f51f": "2026-12-17"
   },
   "stories": [
     {
@@ -10188,14 +10191,14 @@
       "key": "af12c9096b6c73cd",
       "url_norm": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
       "date": "2026-12-17",
-      "published_at": "2026-12-17 18:00 CET",
-      "published_iso": "2026-12-17T18:00:00",
+      "published_at": "2026-12-17 20:00 CET",
+      "published_iso": "2026-12-17T20:00:00",
       "title_orig": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
       "title_it": "Lutnick difende il ritmo di Commerce nel limitare le vendite di chip a Megaspeed: aggiornamenti live",
-      "content_hash": "a515371697723a9b",
+      "content_hash": "3e05e7a853e59051",
       "title_tokens": "aggiornamenti alice aspetta chip commerce defends difende expects huang incriminata indicted limitare live lutnick megaspeed pace presto reale restricting ritmo sales soon tempo updates vendite venga",
-      "all_tokens": "aggiornamenti alice aspetta banking china chip chips cina ciò commerce controlli controls defends difende esportazioni expects export follow howard huang incriminata indicted know lawmakers legislatori limitare live lutnick megaspeed nvidia pace presto reale restricting ritmo sales sapere segui senate shipments soon spedizioni statunitensi tempo testimonianza testimony updates vendite venga vogliono want",
-      "update_count": 1
+      "all_tokens": "aggiornamenti alice aspetta bancaria banking china chip chips cina ciò commerce commercio commissione committee controlli controls davanti defends department difende dipartimento esportazioni expects export follow howard huang incriminata indicted know lawmakers legislatori limitare live lutnick megaspeed nvidia pace presto reale restricting ritmo role ruolo sales sapere secretary segretario segui senate senato shipments soon spedizioni statunitensi tempo testified testimonianza testimoniato testimony updates vendite venga vogliono want",
+      "update_count": 2
     },
     {
       "key": "7429113674a57a99",
@@ -10338,6 +10341,45 @@
       "content_hash": "50092a4c6100d70c",
       "title_tokens": "c380 class classe eurobike gazelle incontra meets ultimate",
       "all_tokens": "aggiungere bici bike c380 class classe commuter eurobike extra gazelle incontra meets pacchetto package pena pendolare potenza power putting standard ultimate vale worth",
+      "update_count": 0
+    },
+    {
+      "key": "bc96d14132d716c7",
+      "url_norm": "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-ajcmvqpc",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 20:00 CET",
+      "published_iso": "2026-12-17T20:00:00",
+      "title_orig": "Sky Wifi a quota un milione di famiglie. E su Tv8 arriva anche Sciarelli",
+      "title_it": "Sky Wifi a quota un milione di famiglie. E su Tv8 arriva anche Sciarelli",
+      "content_hash": "b5059c218b938d33",
+      "title_tokens": "arriva famiglie milione quota sciarelli sky tv8 wifi",
+      "all_tokens": "abbia andare arriva banda bisogna cercare famiglie fissa francesi guadagnato italia mercato milione nell operatore quota quote sciarelli sky telecomunicazioni trovare tv8 ultimo ultralarga wifi",
+      "update_count": 0
+    },
+    {
+      "key": "096b556956294867",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/corte-penale-internazionale-emette-ordini-di-arresto-contro-due-ufficiali-venezuelani_0f2356c6-f5aa-4856-bd32-496223f500cd.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 20:00 CET",
+      "published_iso": "2026-12-17T20:00:00",
+      "title_orig": "Corte Penale Internazionale emette ordini di arresto contro due ufficiali venezuelani",
+      "title_it": "Corte Penale Internazionale emette ordini di arresto contro due ufficiali venezuelani",
+      "content_hash": "f6dae6b8a0ff096c",
+      "title_tokens": "arresto corte due emette internazionale ordini penale ufficiali venezuelani",
+      "all_tokens": "accusati arresto controspionaggio corte crimini due emette erano guida internazionale ordini penale ufficiali umanità venezuelani",
+      "update_count": 0
+    },
+    {
+      "key": "9774cb0fb370f51f",
+      "url_norm": "https://bigthink.com/series/conversations/alex-oconnor-miniphilosophypodcast",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 20:00 CET",
+      "published_iso": "2026-12-17T20:00:00",
+      "title_orig": "Morality, free will, and the problem of human suffering",
+      "title_it": "Moralità, libero arbitrio e il problema della sofferenza umana",
+      "content_hash": "650ce7723cf10c5d",
+      "title_tokens": "arbitrio free human libero morality moralità problem problema sofferenza suffering umana",
+      "all_tokens": "alcune alex aperte arbitrio ateo atheist atlantic believe big biggest choose ciò connor credi decaduto discovered domande dubbed featured filosofia free grandi human inventata invented jonny lapsed libero morality moralità open pensatore philosophy pone presente problem problema puoi puts questions scegliere scoperta sofferenza soprannominato suffering think thinker thomson umana video",
       "update_count": 0
     }
   ]
