@@ -746,7 +746,11 @@
     "e42bb6eccff39589": "2026-12-17",
     "bc96d14132d716c7": "2026-12-17",
     "096b556956294867": "2026-12-17",
-    "9774cb0fb370f51f": "2026-12-17"
+    "9774cb0fb370f51f": "2026-12-17",
+    "51cfe6d53b9a7598": "2026-12-17",
+    "e5534f045531f812": "2026-12-17",
+    "8504e928db535ce6": "2026-12-17",
+    "7a48cd93c0089812": "2026-12-17"
   },
   "stories": [
     {
@@ -10380,6 +10384,58 @@
       "content_hash": "650ce7723cf10c5d",
       "title_tokens": "arbitrio free human libero morality moralità problem problema sofferenza suffering umana",
       "all_tokens": "alcune alex aperte arbitrio ateo atheist atlantic believe big biggest choose ciò connor credi decaduto discovered domande dubbed featured filosofia free grandi human inventata invented jonny lapsed libero morality moralità open pensatore philosophy pone presente problem problema puoi puts questions scegliere scoperta sofferenza soprannominato suffering think thinker thomson umana video",
+      "update_count": 0
+    },
+    {
+      "key": "51cfe6d53b9a7598",
+      "url_norm": "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 21:00 CET",
+      "published_iso": "2026-12-17T21:00:00",
+      "title_orig": "Mobile spyware used to target 2 POLITICO journalists",
+      "title_it": "Spyware mobile utilizzato per prendere di mira 2 giornalisti di POLITICO",
+      "content_hash": "bfce3ac76c50dbf2",
+      "title_tokens": "giornalisti journalists mira mobile politico prendere spyware target used utilizzato",
+      "all_tokens": "according belga belgian conoscenza decision decisionale dell democratico european europeo figura figure funzionari giornalisti individuals individui intelligence journalists knowledge likely making mira mobile nondemocratic officials political politico prendere probabilmente processo ricca spyware tactics target tattiche used utilizzate utilizzato wealthy",
+      "update_count": 0
+    },
+    {
+      "key": "e5534f045531f812",
+      "url_norm": "https://it.euronews.com/2026/12/17/torture-e-stupri-contro-gli-oppositori-di-maduro-la-cpi-ordina-larresto-di-due-militari",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 21:00 CET",
+      "published_iso": "2026-12-17T21:00:00",
+      "title_orig": "Torture e stupri contro gli oppositori di Maduro: la CPI ordina l'arresto di due militari",
+      "title_it": "Torture e stupri contro gli oppositori di Maduro: la CPI ordina l'arresto di due militari",
+      "content_hash": "288eca978febd2dd",
+      "title_tokens": "arresto cpi due maduro militari oppositori ordina stupri torture",
+      "all_tokens": "accusati arresto controintelligence cpi crimini due maduro militare militari oppositori ordina persecuzione politica presunti stupri torture umanità vertici",
+      "update_count": 0
+    },
+    {
+      "key": "8504e928db535ce6",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/17/manovra-exit-tax-giovani-payback-e-militari-le-novita_ab92c1d2-991f-41f4-9da3-8827c09b320e.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 21:00 CET",
+      "published_iso": "2026-12-17T21:00:00",
+      "title_orig": "Manovra: exit tax, giovani, payback e militari, le novità",
+      "title_it": "Manovra: exit tax, giovani, payback e militari, le novità",
+      "content_hash": "8c69e769b817edab",
+      "title_tokens": "exit giovani manovra militari novità payback tax",
+      "all_tokens": "assegno cure dentarie errori exit fiscale fuori giovani giudiziari manovra militari niente novità payback sconto tax vittime",
+      "update_count": 0
+    },
+    {
+      "key": "7a48cd93c0089812",
+      "url_norm": "https://www.techmeme.com/261217/p54",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 21:00 CET",
+      "published_iso": "2026-12-17T21:00:00",
+      "title_orig": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
+      "title_it": "Nota interna: Chris Cox, Chief Product Officer, illustra l'agenda AI 2027 di Meta, incluso Muse per le grandi aziende nel primo semestre, nuovi dispositivi AI e agenti AI di WhatsApp (Jyoti Mann/The Information)",
+      "content_hash": "96551b2870d32b95",
+      "title_tokens": "2027 agenda agenti agents aziende chief chris companies cox devices dispositivi grandi illustra including incluso information interna internal jyoti large lays mann memo meta muse nota officer primo product semestre whatsapp",
+      "all_tokens": "2027 agenda agenti agents assistant assistente aziende chief chris companies corporations cox devices dispositivi espone grandi half illustra including incluso information informazione interna internal jyoti lanciare large launch lays mann memo meta metà muse nota officer plans platforms prevede primo product prossimo semestre version versione whatsapp",
       "update_count": 0
     }
   ]
