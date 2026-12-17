@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-17 01:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Un colpo di artiglieria israeliano ha ucciso due peacekeeper dell’ONU in Siria](https://www.ilpost.it/2026/12/16/attacco-israeliano-siria-onu-morti/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Costa, 'al G20 nessuno ha difeso la Russia, nessuno'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/costa-al-g20-nessuno-ha-difeso-la-russia-nessuno_843fe8f6-d87e-4a5d-ab1b-4474d4952c3f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente del Consiglio Europeo: 'La voce dell'Ucraina era presente'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🏦 Mercati Globali` [La serie record di perdite delle banche fa precipitare il settore in un mercato ribassista. Due grandi preoccupazioni affliggono il settore](https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Due ETF bancari sono crollati per 12 sessioni consecutive fino alla chiusura di martedì, mentre gli investitori valutavano l’appiattimento della curva dei rendimenti del Tesoro e i rischi per la sicurezza informatica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Nota interna: Meta prevede di implementare budget mensili per i token AI per i dipendenti a tempo pieno a partire da gennaio mentre si muove per contenere i costi interni dell'IA (Jyoti Mann/The Information)](https://www.techmeme.com/261216/p68#a261216p68)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jyoti Mann / The Information: Nota interna: Meta prevede di implementare budget mensili per token AI per i dipendenti a tempo pieno a partire da gennaio mentre si muove per contenere i costi interni dell'IA — Meta Platforms sta implementando budget mensili per token AI per i dipendenti a tempo pieno a partire da gennaio mentre si muove per contenere i costi interni dell'IA...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-17 00:00 CET`_

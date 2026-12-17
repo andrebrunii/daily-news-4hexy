@@ -668,7 +668,11 @@
     "afe810361695a0ab": "2026-12-17",
     "7cce721320a367ce": "2026-12-17",
     "790b977eb68e726c": "2026-12-17",
-    "cbe29cf0e471f148": "2026-12-17"
+    "cbe29cf0e471f148": "2026-12-17",
+    "5f4cf27181b3ef2b": "2026-12-17",
+    "1d9afbecd15bf48b": "2026-12-17",
+    "0d8326c9ec0a5b7f": "2026-12-17",
+    "84fd7b1938299543": "2026-12-17"
   },
   "stories": [
     {
@@ -9327,6 +9331,58 @@
       "content_hash": "12468df45c36d4c7",
       "title_tokens": "api audio available both clip clips disponibili entrambi fino generare generate image lancia launches meta model muse newsroom secondi seconds sincronizzato synced tramite video",
       "all_tokens": "affrontare api audio available both bringing building characters clip clips complessi complex continuare costruire creation creazione dialoghi dialogue disponibili entrambi fino generare generate image immagini keep lancia launches meta model muse newsroom personaggi riunendo secondi seconds sincronizzati sincronizzato sound storie stories suoni synced synchronized takeaways together tramite video",
+      "update_count": 0
+    },
+    {
+      "key": "5f4cf27181b3ef2b",
+      "url_norm": "https://www.ilpost.it/2026/12/16/attacco-israeliano-siria-onu-morti",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 01:00 CET",
+      "published_iso": "2026-12-17T01:00:00",
+      "title_orig": "Un colpo di artiglieria israeliano ha ucciso due peacekeeper dell’ONU in Siria",
+      "title_it": "Un colpo di artiglieria israeliano ha ucciso due peacekeeper dell’ONU in Siria",
+      "content_hash": "aa1a83eb75c2454d",
+      "title_tokens": "artiglieria colpo dell due israeliano onu peacekeeper siria ucciso",
+      "all_tokens": "artiglieria colpo dell due israeliano onu peacekeeper siria ucciso",
+      "update_count": 0
+    },
+    {
+      "key": "1d9afbecd15bf48b",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/costa-al-g20-nessuno-ha-difeso-la-russia-nessuno_843fe8f6-d87e-4a5d-ab1b-4474d4952c3f.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 01:00 CET",
+      "published_iso": "2026-12-17T01:00:00",
+      "title_orig": "Costa, 'al G20 nessuno ha difeso la Russia, nessuno'",
+      "title_it": "Costa, 'al G20 nessuno ha difeso la Russia, nessuno'",
+      "content_hash": "5203c254a7535e35",
+      "title_tokens": "costa difeso g20 nessuno russia",
+      "all_tokens": "consiglio costa dell difeso europeo g20 nessuno presente presidente russia ucraina voce",
+      "update_count": 0
+    },
+    {
+      "key": "0d8326c9ec0a5b7f",
+      "url_norm": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 01:00 CET",
+      "published_iso": "2026-12-17T01:00:00",
+      "title_orig": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "title_it": "La serie record di perdite delle banche fa precipitare il settore in un mercato ribassista. Due grandi preoccupazioni affliggono il settore",
+      "content_hash": "e7ebbb783223035f",
+      "title_tokens": "affliggono banche banks bear due grandi industry losing major market mercato perdite plague plunges precipitare preoccupazioni record ribassista sector serie settore streak worries",
+      "all_tokens": "affliggono appiattimento bancari banche bank banks bear chiusura close consecutive crollati curva curve cybersecurity due etf etfs fell fino flattening grandi industry informatica investitori investors losing major market martedì mercato perdite plague plunges precipitare preoccupazioni record rendimenti ribassista rischi risks sector serie sessioni sessions settore sicurezza straight streak tesoro treasury tuesday valutavano weighed worries yield",
+      "update_count": 0
+    },
+    {
+      "key": "84fd7b1938299543",
+      "url_norm": "https://www.techmeme.com/261216/p68",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 01:00 CET",
+      "published_iso": "2026-12-17T01:00:00",
+      "title_orig": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
+      "title_it": "Nota interna: Meta prevede di implementare budget mensili per i token AI per i dipendenti a tempo pieno a partire da gennaio mentre si muove per contenere i costi interni dell'IA (Jyoti Mann/The Information)",
+      "content_hash": "f497e109fa52af7f",
+      "title_tokens": "budget budgets contenere costi costs dell dipendenti employees full gennaio implementare information interna internal interni january jyoti mann memo mensili meta monthly moves muove nota partire pieno plans prevede rein roll starting tempo token",
+      "all_tokens": "budget budgets contenere costi costs dell dipendenti employees full gennaio implementando implementare information interna internal interni january jyoti mann memo mensili meta monthly moves muove nota partire pieno plans platforms prevede rein roll rolling sta starting tempo token",
       "update_count": 0
     }
   ]
