@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026
 ### «I leader dell’UE parlano con India e Ucraina mentre affrontano difficili; Il vertice leggero dell’UE lascia tutte le questioni difficili · La Russia ha attirato gli stranieri a combattere in Ucraina»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-17 07:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Cantiere del ponte Lueg, Maeg consegna i primi tronconi](https://www.ilsole24ore.com/art/cantiere-ponte-lueg-maeg-consegna-primi-tronconi-AJkDzHoC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** All’impresa trevigiana commessa da 40 milioni di euro lungo una direttrice strategica per i collegamenti tra l’Italia e l’Europa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Cronaca Europea` [Consiglio di sicurezza ONU: nessun accordo sul successore di Guterres dopo 11 votazioni](https://it.euronews.com/2026/12/17/consiglio-di-sicurezza-onu-nessun-accordo-sul-successore-di-guterres-dopo-11-votazioni)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Per essere eletto Segretario generale, un candidato deve ottenere almeno nove voti di incoraggiamento dai 15 membri del Consiglio di sicurezza e nessun voto contrario dai cinque membri permanenti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🧬 Scienza & Scoperte` [Il peptide riduce il peso e l'appetito, senza gli effetti collaterali dei farmaci GLP-1](https://www.nature.com/articles/d41586-026-04072-1)** — *(Nature Research)*
+  - 📌 **Sintesi:** Topi obesi a cui era stata somministrata una molecola naturale hanno ridotto l'assunzione di cibo e perso grasso corporeo, ma non hanno mostrato comportamenti che si pensava indicassero nausea.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `🤖 IA & Frontiera Tech` [PJM propone di annullare l'asta di capacità del maggio 2027 e di organizzare aste più frequenti poiché la più grande rete elettrica statunitense fatica a soddisfare la domanda dei data center (Naureen S Malik/Bloomberg)](https://www.techmeme.com/261217/p2#a261217p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Naureen S Malik / Bloomberg: PJM propone di annullare l'asta di capacità del maggio 2027 e di organizzare aste più frequenti poiché la più grande rete elettrica statunitense fatica a soddisfare la domanda dei data center. PJM Interconnection LLC sta cercando di rivedere il modo in cui allinea la capacità di energia nel tentativo di soddisfare la crescente domanda dei data center.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-17 06:00 CET`_

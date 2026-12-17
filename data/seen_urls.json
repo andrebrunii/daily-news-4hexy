@@ -692,7 +692,11 @@
     "267b9d2edd842c7a": "2026-12-17",
     "f9a38d4f098ca074": "2026-12-17",
     "43fca5a8a988c0c5": "2026-12-17",
-    "00f2008f61837259": "2026-12-17"
+    "00f2008f61837259": "2026-12-17",
+    "34ec7abf879f5e8b": "2026-12-17",
+    "f84d0249d812851b": "2026-12-17",
+    "27bcf56ebc6d5743": "2026-12-17",
+    "f98fddf5183db8ac": "2026-12-17"
   },
   "stories": [
     {
@@ -9637,6 +9641,71 @@
       "content_hash": "5dd03e972d8dc43c",
       "title_tokens": "affermato bambini bloomberg boy bravi dicendo dirigenti diventare docs documenti executives fare gemelli gemini google hardcore julia kids lavoratori love nice playing promoting promuovere scout smettere stop strategia strategy telling troppo workers",
       "all_tokens": "affermato aggressive aggressivo alcuni azienda bambini bloomberg boy bravi company dell dicendo dipendenti dirigenti disagio diventare docs documenti employees erano executives fare gemelli gemini google hardcore julia kids lavoratori love nice piano plan playing promoting promuovere push scout smettere spingere stop strategia strategy telling troppo uncomfortable workers",
+      "update_count": 0
+    },
+    {
+      "key": "f9a38d4f098ca074",
+      "url_norm": "https://www.ilpost.it/2026/12/16/guerra-in-ucraina-scambio-prigionieri",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 06:00 CET",
+      "published_iso": "2026-12-17T06:00:00",
+      "title_orig": "È proseguito il più grande scambio di prigionieri di guerra fra Russia e Ucraina, con la liberazione di altre 1.004 persone",
+      "title_it": "È proseguito il più grande scambio di prigionieri di guerra fra Russia e Ucraina, con la liberazione di altre 1.004 persone",
+      "content_hash": "de12e98e8e50a828",
+      "title_tokens": "004 grande guerra liberazione persone prigionieri proseguito russia scambio ucraina",
+      "all_tokens": "004 grande guerra liberazione persone prigionieri proseguito russia scambio ucraina",
+      "update_count": 0
+    },
+    {
+      "key": "34ec7abf879f5e8b",
+      "url_norm": "https://www.ilsole24ore.com/art/cantiere-ponte-lueg-maeg-consegna-primi-tronconi-ajkdzhoc",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 07:00 CET",
+      "published_iso": "2026-12-17T07:00:00",
+      "title_orig": "Cantiere del ponte Lueg, Maeg consegna i primi tronconi",
+      "title_it": "Cantiere del ponte Lueg, Maeg consegna i primi tronconi",
+      "content_hash": "46227a737c20550c",
+      "title_tokens": "cantiere consegna lueg maeg ponte primi tronconi",
+      "all_tokens": "cantiere collegamenti commessa consegna direttrice euro europa impresa italia lueg lungo maeg milioni ponte primi strategica trevigiana tronconi",
+      "update_count": 0
+    },
+    {
+      "key": "f84d0249d812851b",
+      "url_norm": "https://it.euronews.com/2026/12/17/consiglio-di-sicurezza-onu-nessun-accordo-sul-successore-di-guterres-dopo-11-votazioni",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 07:00 CET",
+      "published_iso": "2026-12-17T07:00:00",
+      "title_orig": "Consiglio di sicurezza ONU: nessun accordo sul successore di Guterres dopo 11 votazioni",
+      "title_it": "Consiglio di sicurezza ONU: nessun accordo sul successore di Guterres dopo 11 votazioni",
+      "content_hash": "57ba749fc3e3864a",
+      "title_tokens": "accordo consiglio guterres nessun onu sicurezza successore votazioni",
+      "all_tokens": "accordo almeno candidato cinque consiglio contrario eletto generale guterres incoraggiamento membri nessun nove onu ottenere permanenti segretario sicurezza successore votazioni voti voto",
+      "update_count": 0
+    },
+    {
+      "key": "27bcf56ebc6d5743",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04072-1",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 07:00 CET",
+      "published_iso": "2026-12-17T07:00:00",
+      "title_orig": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+      "title_it": "Il peptide riduce il peso e l'appetito, senza gli effetti collaterali dei farmaci GLP-1",
+      "content_hash": "a5ca12229fbaa84e",
+      "title_tokens": "appetite appetito collaterali cuts drugs effects effetti farmaci glp peptide peso riduce side weight without",
+      "all_tokens": "appetite appetito assunzione behaviours body cibo collaterali comportamenti corporeo cuts drugs effects effetti exhibit farmaci fat food given glp grasso indicassero indicate intake lost mice molecola molecule mostrato natural naturale nausea obese obesi pensava peptide perso peso reduced ridotto riduce side somministrata thought topi weight without",
+      "update_count": 0
+    },
+    {
+      "key": "f98fddf5183db8ac",
+      "url_norm": "https://www.techmeme.com/261217/p2",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 07:00 CET",
+      "published_iso": "2026-12-17T07:00:00",
+      "title_orig": "PJM proposes canceling its May 2027 capacity auction and holding more frequent auctions as the largest US power grid struggles to meet data center demand (Naureen S Malik/Bloomberg)",
+      "title_it": "PJM propone di annullare l'asta di capacità del maggio 2027 e di organizzare aste più frequenti poiché la più grande rete elettrica statunitense fatica a soddisfare la domanda dei data center (Naureen S Malik/Bloomberg)",
+      "content_hash": "01ae18f632b458d4",
+      "title_tokens": "2027 annullare asta aste auction auctions bloomberg canceling capacity capacità center data demand domanda elettrica fatica frequent frequenti grande grid holding largest maggio malik meet naureen organizzare pjm poiché power propone proposes rete soddisfare statunitense struggles",
+      "all_tokens": "2027 allinea annullare asta aste auction auctions bid bloomberg canceling capacity capacità center centers cercando crescente data demand domanda elettrica energia fatica frequent frequenti grande grid holding interconnection largest lines llc looking maggio malik meet modo naureen organizzare overhaul pjm poiché power propone proposes rete rivedere soddisfare sta statunitense struggles surging tentativo",
       "update_count": 0
     }
   ]
