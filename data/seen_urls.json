@@ -719,7 +719,11 @@
     "b45189bf8e962ec5": "2026-12-17",
     "944660aaf801d5a9": "2026-12-17",
     "17f33736d9ce987d": "2026-12-17",
-    "2936ced981470351": "2026-12-17"
+    "2936ced981470351": "2026-12-17",
+    "687953af9b429002": "2026-12-17",
+    "6d28c80c9989adbd": "2026-12-17",
+    "094b7242d3416ec1": "2026-12-17",
+    "b586f6d49c4e0bc1": "2026-12-17"
   },
   "stories": [
     {
@@ -9748,14 +9752,14 @@
       "key": "7f5a74da26c450ac",
       "url_norm": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
       "date": "2026-12-17",
-      "published_at": "2026-12-17 10:00 CET",
-      "published_iso": "2026-12-17T10:00:00",
+      "published_at": "2026-12-17 14:00 CET",
+      "published_iso": "2026-12-17T14:00:00",
       "title_orig": "Trump vetoes Epstein files bill minutes before deadline",
-      "title_it": "Trump pone il veto sulla fattura dei file di Epstein pochi minuti prima della scadenza",
-      "content_hash": "414622eebe3cca26",
-      "title_tokens": "bill deadline epstein fattura file files minutes minuti pone scadenza trump veto vetoes",
-      "all_tokens": "administration amministrazione annullare become bill collegati compelling congress congresso connected deadline defunto disegno diventare diventato documenti documents epstein fattura file files impone late law legge mandates minutes minuti molestatore obbliga offender override pone potrebbe release rilasciare rilascio sarebbe scadenza sessuale sex trump ulteriori veto vetoes voterà votes",
-      "update_count": 1
+      "title_it": "Il Congresso voterà per escludere Trump dopo aver posto il veto al nuovo disegno di legge Epstein",
+      "content_hash": "6198d342f06ba068",
+      "title_tokens": "aver bill congress congresso deadline disegno epstein escludere fattura file files legge minutes minuti overriding pone posto scadenza trump veto vetoes vote voterà",
+      "all_tokens": "administration amministrazione annullare aver become bill bloccato blocked collegati compelling congress congresso connected deadline defunto defy disegno diventare diventato documenti documents epstein escludere fattura file files giovedì impone late law lawmakers legge legislatori look mandates minute minutes minuti minuto molestatore obbliga offender override overriding poised pone posto potrebbe president presidente pronti release rilasciare rilascio sarebbe scadenza sembrano sessuale sex sfidarlo thursday trump ulteriori ultimo veto vetoes vote voterà votes",
+      "update_count": 2
     },
     {
       "key": "e591e4cac5e3e6af",
@@ -10028,6 +10032,45 @@
       "content_hash": "ecda5d31e700a550",
       "title_tokens": "dark materia matter oscura ricerca search",
       "all_tokens": "actually aeon awful cosa dark don galassie galaxies guarda holding insieme know lot materia matter moltissimo oscura qualcosa realtà ricerca sappiamo search something tiene together tratta video watch",
+      "update_count": 0
+    },
+    {
+      "key": "6d28c80c9989adbd",
+      "url_norm": "https://www.ilsole24ore.com/art/made-italy-54percento-superyacht-portafoglio-ordini-mondiale-ajajrtoc",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 14:00 CET",
+      "published_iso": "2026-12-17T14:00:00",
+      "title_orig": "Made in Italy il 54% dei superyacht nel portafoglio ordini mondiale",
+      "title_it": "Made in Italy il 54% dei superyacht nel portafoglio ordini mondiale",
+      "content_hash": "7dce509d0c8bd09d",
+      "title_tokens": "italy mondiale ordini portafoglio superyacht",
+      "all_tokens": "burocrazia confindustria dato formenti investimenti italy meloni meno mondiale nautica ordini portafoglio precedente puntiamo rispetto segna sostegno superyacht",
+      "update_count": 0
+    },
+    {
+      "key": "094b7242d3416ec1",
+      "url_norm": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 14:00 CET",
+      "published_iso": "2026-12-17T14:00:00",
+      "title_orig": "ESA member states approve 1% of funding required for human spaceflight program",
+      "title_it": "Gli stati membri dell'ESA approvano l'1% dei finanziamenti necessari per il programma di volo spaziale umano",
+      "content_hash": "01471968a291e7d4",
+      "title_tokens": "approvano approve dell esa finanziamenti funding human member membri necessari program programma required spaceflight spaziale states umano volo",
+      "all_tokens": "2028 approvano approve arriverà decision decisione dell esa europa europe finanziamenti funding human member membri necessari opportunità own perseguirà program programma pursue real required spaceflight spaziale states sull umano vera volo whether",
+      "update_count": 0
+    },
+    {
+      "key": "b586f6d49c4e0bc1",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-in-rialzo-del-2_bec861c1-8eb8-46c8-8b6d-a0a275a46016.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 14:00 CET",
+      "published_iso": "2026-12-17T14:00:00",
+      "title_orig": "Borsa: Milano in rialzo del 2%",
+      "title_it": "Borsa: Milano in rialzo del 2%",
+      "content_hash": "c796c1e1f07197d5",
+      "title_tokens": "borsa milano rialzo",
+      "all_tokens": "affari borsa legati milano piazza rialzo tecnologia titoli volano",
       "update_count": 0
     }
   ]
