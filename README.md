@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026
 ### «La sicurezza dell’approvvigionamento mette a dura prova la transizione; I leader dell’UE parlano con India e Ucraina mentre affrontano · La Russia ha attirato gli stranieri a combattere in Ucraina»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-17 16:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Sara Duterte è stata estromessa dalla carica di vicepresidente delle Filippine e bandita dalla politica](https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La corte d'impeachment del Senato condanna il 48enne per ricchezza inspiegabile.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [Partecipazione lavoratori nell’impresa, in Sicilia bollino alle aziende che la prevedono](https://www.ilsole24ore.com/art/partecipazione-lavoratori-scelte-d-impresa-sicilia-bollino-aziende-che-prevedono-AJLcO6oC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Un’attestazione volontaria per le imprese che promuovono la partecipazione dei lavoratori, una commissione tecnica regionale con sindacati e organizzazioni datoriali e un albo pubblico delle aziende che ottengono il riconoscimento....
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Per espandere la tua prospettiva, esci dalla storia ed entra nelle sensazioni](https://bigthink.com/sponsored/how-sensory-awareness-and-self-representation-shape-emotional-response/)** — *(Big Think)*
+  - 📌 **Sintesi:** Immagina di far emergere una frustrazione con il tuo partner: vorresti che fossero stati più presenti al lago lo scorso fine settimana, non così tanto al telefono. Senti di esserti espresso abilmente, ma il tuo partner non risponde del tutto come speravi, nonostante "ti abbia ascoltato". Andate avanti e cenate insieme, chiacchierando di altre cose, ma tu...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` [Lutnick dice che si aspetta che Alice Huang venga incriminata "molto presto": aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Segui la testimonianza di Howard Lutnick sul Senate Banking sui chip AI di Nvidia, sui controlli delle esportazioni statunitensi e su ciò che i legislatori vogliono sapere sulle spedizioni verso la Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-17 15:00 CET`_

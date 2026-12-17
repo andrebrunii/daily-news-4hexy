@@ -727,7 +727,11 @@
     "7c203bd1e0c69231": "2026-12-17",
     "aade92d888154ece": "2026-12-17",
     "975d286d34194d23": "2026-12-17",
-    "b51310ef695cb13d": "2026-12-17"
+    "b51310ef695cb13d": "2026-12-17",
+    "db6b26829edaf1ce": "2026-12-17",
+    "d3c9389cd204ed9d": "2026-12-17",
+    "9fe00c30968b1d0d": "2026-12-17",
+    "af12c9096b6c73cd": "2026-12-17"
   },
   "stories": [
     {
@@ -10127,6 +10131,58 @@
       "content_hash": "9a3493f5f6f25847",
       "title_tokens": "brain cerebrale corp impianto implant living making realizzando science sta vivente",
       "all_tokens": "azienda brain cells cellule cerebrale cerebrali company componenti components corp curare device dispositivo electronic elettronici impianto implant lavorando living making parkinson realizzando science sta treat vivente viventi working",
+      "update_count": 0
+    },
+    {
+      "key": "db6b26829edaf1ce",
+      "url_norm": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 16:00 CET",
+      "published_iso": "2026-12-17T16:00:00",
+      "title_orig": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "title_it": "Sara Duterte è stata estromessa dalla carica di vicepresidente delle Filippine e bandita dalla politica",
+      "content_hash": "efba8469879d1640",
+      "title_tokens": "bandita banned carica duterte estromessa filippine ousted philippines politica politics president sara vice vicepresidente",
+      "all_tokens": "48enne bandita banned carica condanna convicts corte court duterte estromessa filippine impeachment inspiegabile ousted philippines politica politics president ricchezza sara senate senato unexplained vice vicepresidente wealth",
+      "update_count": 0
+    },
+    {
+      "key": "d3c9389cd204ed9d",
+      "url_norm": "https://www.ilsole24ore.com/art/partecipazione-lavoratori-scelte-d-impresa-sicilia-bollino-aziende-che-prevedono-ajlco6oc",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 16:00 CET",
+      "published_iso": "2026-12-17T16:00:00",
+      "title_orig": "Partecipazione lavoratori nell’impresa, in Sicilia bollino alle aziende che la prevedono",
+      "title_it": "Partecipazione lavoratori nell’impresa, in Sicilia bollino alle aziende che la prevedono",
+      "content_hash": "a359fefcd3a51840",
+      "title_tokens": "aziende bollino impresa lavoratori nell partecipazione prevedono sicilia",
+      "all_tokens": "albo attestazione aziende bollino commissione datoriali impresa imprese lavoratori nell organizzazioni ottengono partecipazione prevedono promuovono pubblico regionale riconoscimento sicilia sindacati tecnica volontaria",
+      "update_count": 0
+    },
+    {
+      "key": "9fe00c30968b1d0d",
+      "url_norm": "https://bigthink.com/sponsored/how-sensory-awareness-and-self-representation-shape-emotional-response",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 16:00 CET",
+      "published_iso": "2026-12-17T16:00:00",
+      "title_orig": "To expand your perspective, get out of story and into sensation",
+      "title_it": "Per espandere la tua prospettiva, esci dalla storia ed entra nelle sensazioni",
+      "content_hash": "e07b13f53c80cb14",
+      "title_tokens": "entra esci espandere expand perspective prospettiva sensation sensazioni storia story tua your",
+      "all_tokens": "abbia abilmente andate ascoltato avanti bringing cenate chatting chiacchierando cose despite dinner doesn emergere entra esci espandere espresso esserti expand expressed far feel fine fossero frustration frustrazione hearing hoped imagine immagina insieme lago lake move nonostante partner perspective phone present presenti prospettiva quite respond risponde scorso sensation sensazioni senti settimana skillfully speravi storia story tanto telefono things together tua tuo vorresti weekend wish your yourself",
+      "update_count": 0
+    },
+    {
+      "key": "af12c9096b6c73cd",
+      "url_norm": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 16:00 CET",
+      "published_iso": "2026-12-17T16:00:00",
+      "title_orig": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
+      "title_it": "Lutnick dice che si aspetta che Alice Huang venga incriminata \"molto presto\": aggiornamenti in tempo reale",
+      "content_hash": "676a071572f7a562",
+      "title_tokens": "aggiornamenti alice aspetta expects huang incriminata indicted live lutnick presto reale soon tempo updates venga",
+      "all_tokens": "aggiornamenti alice aspetta banking china chip chips cina ciò controlli controls esportazioni expects export follow howard huang incriminata indicted know lawmakers legislatori live lutnick nvidia presto reale sapere segui senate shipments soon spedizioni statunitensi tempo testimonianza testimony updates venga vogliono want",
       "update_count": 0
     }
   ]
