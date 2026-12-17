@@ -688,7 +688,11 @@
     "ad2e7a24cd343472": "2026-12-17",
     "5b5a5d188fd7e337": "2026-12-17",
     "ad59c5899e887754": "2026-12-17",
-    "af3ccca72a2b719d": "2026-12-17"
+    "af3ccca72a2b719d": "2026-12-17",
+    "267b9d2edd842c7a": "2026-12-17",
+    "f9a38d4f098ca074": "2026-12-17",
+    "43fca5a8a988c0c5": "2026-12-17",
+    "00f2008f61837259": "2026-12-17"
   },
   "stories": [
     {
@@ -7948,15 +7952,15 @@
     {
       "key": "88220067ec134b05",
       "url_norm": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-      "date": "2026-12-16",
-      "published_at": "2026-12-16 19:00 CET",
-      "published_iso": "2026-12-16T19:00:00",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 06:00 CET",
+      "published_iso": "2026-12-17T06:00:00",
       "title_orig": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "title_it": "Gli inviati statunitensi Kushner e Witkoff partecipano al più grande scambio di prigionieri tra Ucraina e Russia",
-      "content_hash": "51adc0442f9eb5e5",
-      "title_tokens": "attend begin envoys exchange grande guerra iniziano inviati kushner largest partecipano prigionieri prisoner russia scambio statunitensi swap ucraina ukraine war witkoff",
-      "all_tokens": "000 abu agreed attend avuto begin belarus bielorussia colloqui concordato dall dhabi durante envoys exchange grande guerra iniziano inizio inviati kind kushner largest luogo martedì mercoledì mese part partecipano place prigionieri prisoner prisoners russia scambiati scambio scorso since start statunitensi swap swapped taken talks tipo tratta tuesday ucraina ukraine war wednesday witkoff",
-      "update_count": 1
+      "title_it": "È proseguito il più grande scambio di prigionieri di guerra fra Russia e Ucraina, con la liberazione di altre 1.004 persone",
+      "content_hash": "de12e98e8e50a828",
+      "title_tokens": "004 attend begin envoys exchange grande guerra iniziano inviati kushner largest liberazione partecipano persone prigionieri prisoner proseguito russia scambio statunitensi swap ucraina ukraine war witkoff",
+      "all_tokens": "000 004 abu agreed attend avuto begin belarus bielorussia colloqui concordato dall dhabi durante envoys exchange grande guerra iniziano inizio inviati kind kushner largest liberazione luogo martedì mercoledì mese part partecipano persone place prigionieri prisoner prisoners proseguito russia scambiati scambio scorso since start statunitensi swap swapped taken talks tipo tratta tuesday ucraina ukraine war wednesday witkoff",
+      "update_count": 2
     },
     {
       "key": "3d1792e8bb802eaa",
@@ -9144,15 +9148,15 @@
     {
       "key": "ead6c4da3b936805",
       "url_norm": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
-      "date": "2026-12-16",
-      "published_at": "2026-12-16 20:00 CET",
-      "published_iso": "2026-12-16T20:00:00",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 06:00 CET",
+      "published_iso": "2026-12-17T06:00:00",
       "title_orig": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
-      "title_it": "La Russia ha utilizzato gli strumenti Anthropic, OpenAI e Meta per reclutare stranieri per la guerra di Putin",
-      "content_hash": "2e895d36897e69ce",
-      "title_tokens": "anthropic foreigners guerra meta openai putin reclutare recruit russia stranieri strumenti tools used utilizzato war",
-      "all_tokens": "anthropic artificiale aziende firms foreigners found guerra intelligenza media meta openai putin reclutare reclutatori recruit recruiters russi russia russian social statunitensi stranieri strumenti tech tecnologiche tools trovato used using utilizzando utilizzato war",
-      "update_count": 0
+      "title_it": "La Russia ha attirato gli stranieri a combattere in Ucraina utilizzando gli strumenti di intelligenza artificiale della Silicon Valley",
+      "content_hash": "51b2b1826612b93e",
+      "title_tokens": "anthropic artificiale attirato combattere fight foreigners guerra intelligenza lured meta openai putin reclutare recruit russia silicon stranieri strumenti tools ucraina ukraine used using utilizzando utilizzato valley war",
+      "all_tokens": "anthropic artificiale attirato aziende combattere fight firms foreigners found guerra intelligenza lured media meta openai putin reclutare reclutatori recruit recruiters russi russia russian silicon social statunitensi stranieri strumenti tech tecnologiche tools trovato ucraina ukraine used using utilizzando utilizzato valley war",
+      "update_count": 1
     },
     {
       "key": "9b6f62bff433ffc3",
@@ -9607,6 +9611,32 @@
       "content_hash": "f5ebd1d45adf85d7",
       "title_tokens": "42m 500 500m accept accettare based camila chicago coinflow commercianti consente dollari fortune grigera guida hsg july led lets luglio merchants milioni naón pagamenti payments raccolto raised regolarli sede settle stablecoin stablecoins traditional tradizionali tramite valuation valutazione",
       "all_tokens": "42m 500 500m accept accettare acquistare agenti agents artificiale based buy camila chicago coinflow commerciante commercianti consente days dollari find fortune grigera guida guidato hsg intelligenza july led lets luglio merchant merchants milioni naón pagamenti pagamento paying payments prodotto product raccolto raised regolarli richiedere secondi seconds sede settle stablecoin stablecoins traditional tradizionali tramite trovare valuation valutazione",
+      "update_count": 0
+    },
+    {
+      "key": "267b9d2edd842c7a",
+      "url_norm": "https://www.politico.eu/podcast/berlin-playbook-podcast/schwesig-und-das-heil-dilemma-der-spd",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 06:00 CET",
+      "published_iso": "2026-12-17T06:00:00",
+      "title_orig": "Schwesig und das Heil-Dilemma der SPD",
+      "title_it": "Schwesig e il dilemma curativo dell'SPD",
+      "content_hash": "385e57eb30ebd6e6",
+      "title_tokens": "curativo das dell der dilemma heil schwesig spd und",
+      "all_tokens": "als analizza analysiert associazione aus composta considerato continua contraria curativo dall das dell den der designata designierte die dieser dietro dilemma diventando doch doppelspitze doppia dovrebbe ein für garantire gefährlich gegen gennaio gerarchia gilt gordon heil hierarchie hinter hubertus ist januar junior juniorpartner kulissen landesverband leadership lotta läuft machtkampf manuela mächtige neuen nord nordrhein nur ohnehin partire partner pericolosa potente potere quinte reno repinski resistenza schwesig soll sorgen spd sta stabilità stabilität statale und weiter westfalen westfalia widerstand wie wird",
+      "update_count": 0
+    },
+    {
+      "key": "43fca5a8a988c0c5",
+      "url_norm": "https://www.techmeme.com/261216/p79",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 06:00 CET",
+      "published_iso": "2026-12-17T06:00:00",
+      "title_orig": "Docs: Google executives said it was too much of a \"boy scout\" in its strategy promoting Gemini to kids, telling workers to \"stop playing nice\" and go \"hardcore\" (Julia Love/Bloomberg)",
+      "title_it": "Documenti: i dirigenti di Google hanno affermato che la sua strategia di promuovere i Gemelli tra i bambini era troppo \"boy scout\", dicendo ai lavoratori di \"smettere di fare i bravi\" e di diventare \"hardcore\" (Julia Love/Bloomberg)",
+      "content_hash": "5dd03e972d8dc43c",
+      "title_tokens": "affermato bambini bloomberg boy bravi dicendo dirigenti diventare docs documenti executives fare gemelli gemini google hardcore julia kids lavoratori love nice playing promoting promuovere scout smettere stop strategia strategy telling troppo workers",
+      "all_tokens": "affermato aggressive aggressivo alcuni azienda bambini bloomberg boy bravi company dell dicendo dipendenti dirigenti disagio diventare docs documenti employees erano executives fare gemelli gemini google hardcore julia kids lavoratori love nice piano plan playing promoting promuovere push scout smettere spingere stop strategia strategy telling troppo uncomfortable workers",
       "update_count": 0
     }
   ]

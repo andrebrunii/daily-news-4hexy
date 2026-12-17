@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,24 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-17 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Schwesig e il dilemma curativo dell'SPD](https://www.politico.eu/podcast/berlin-playbook-podcast/schwesig-und-das-heil-dilemma-der-spd/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La doppia leadership designata dall'SPD, composta da Manuela Schwesig e Hubertus Heil, dovrebbe garantire stabilità a partire da gennaio, ma dietro le quinte continua una lotta per il potere. La potente associazione statale del Nord Reno-Westfalia è contraria a Heil, che nella nuova gerarchia è considerato solo un partner junior. Gordon Repinski analizza quanto sta diventando pericolosa questa resistenza...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` `🔄 AGGIORNAMENTO` [È proseguito il più grande scambio di prigionieri di guerra fra Russia e Ucraina, con la liberazione di altre 1.004 persone](https://www.ilpost.it/2026/12/16/guerra-in-ucraina-scambio-prigionieri/)** — *(Il Post)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-16 19:00 CET).
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [Documenti: i dirigenti di Google hanno affermato che la sua strategia di promuovere i Gemelli tra i bambini era troppo "boy scout", dicendo ai lavoratori di "smettere di fare i bravi" e di diventare "hardcore" (Julia Love/Bloomberg)](https://www.techmeme.com/261216/p79#a261216p79)** — *(Techmeme)*
+  - 📌 **Sintesi:** Julia Love / Bloomberg: Documenti: i dirigenti di Google hanno affermato che la strategia di promuovere i Gemelli tra i bambini era troppo "boy scout", dicendo ai lavoratori di "smettere di fare i bravi" e di diventare "hardcore" - Alcuni dipendenti di Google erano a disagio con il piano aggressivo dell'azienda di spingere...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💻 Tecnologia & Cyber` `🔄 AGGIORNAMENTO` [La Russia ha attirato gli stranieri a combattere in Ucraina utilizzando gli strumenti di intelligenza artificiale della Silicon Valley](https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/)** — *(Ars Technica)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-16 20:00 CET).
+  - 📌 **Sintesi:** Le aziende tecnologiche statunitensi hanno trovato reclutatori russi utilizzando i loro strumenti di intelligenza artificiale e social media.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-17 05:00 CET`_
