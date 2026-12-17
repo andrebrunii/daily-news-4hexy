@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026
 ### «La sicurezza dell’approvvigionamento mette a dura prova la transizione; I leader dell’UE parlano con India e Ucraina mentre affrontano · La Russia ha attirato gli stranieri a combattere in Ucraina»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-17 19:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Spyware negli annunci online: l'Europarlamento incalza la Commissione Ue](https://it.euronews.com/2026/12/17/spyware-negli-annunci-online-leuroparlamento-incalza-la-commissione-ue)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** I parlamentari europei hanno interrogato la Commissione dopo che ricerche hanno rilevato che software spia potrebbe colpire le persone tramite annunci online delle istituzioni, sollevando timori sulla sicurezza e sulla scarsa vigilanza del settore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` [Politico ti aiuta a superare la cena di Natale senza intoppi](https://www.politico.eu/podcast/playbook-paris-podcast/politico-vous-aide-a-passer-le-diner-de-noel-sans-encombre/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La serata del 24 dicembre si preannuncia vivace in molte famiglie, nel contesto della campagna presidenziale. Per evitare di apparire sconnessi, di avere argomenti da sollevare o di far finta di aver seguito tutto, i nostri specialisti ripercorrono le dieci domande che rischiano di elettrizzare l'atmosfera. La candidatura Lisnard è una bolla...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Ex Ilva, ipotesi tavolo al ministero del Lavoro il 22 dicembre](https://www.ansa.it/sito/notizie/economia/2026/12/17/ex-ilva-ipotesi-tavolo-al-ministero-del-lavoro-il-22-dicembre_582ff337-4b6f-43ec-97a7-26021d9a64c5.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Lo affermano i sindacati dei metalmeccanici
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💻 Tecnologia & Cyber` [Gazelle's Ultimate C380+: un'Eurobike incontra la Classe 3](https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Vale la pena aggiungere un po' di potenza extra a un pacchetto di bici da pendolare standard?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-17 18:00 CET`_

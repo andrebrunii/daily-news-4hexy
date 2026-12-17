@@ -739,7 +739,11 @@
     "422eff5852b6fb79": "2026-12-17",
     "484e1f27fd9b60f7": "2026-12-17",
     "4c28d03dd3be1129": "2026-12-17",
-    "99da0bfd3ac33fe3": "2026-12-17"
+    "99da0bfd3ac33fe3": "2026-12-17",
+    "2dec12fbf5f038d1": "2026-12-17",
+    "b46c69fc7499b609": "2026-12-17",
+    "a2f783078559364a": "2026-12-17",
+    "e42bb6eccff39589": "2026-12-17"
   },
   "stories": [
     {
@@ -10282,6 +10286,58 @@
       "content_hash": "eb96759d5c4f4814",
       "title_tokens": "200 200m accusati accused arrest arresta aver california cargo chip chips cops dollari ladri milioni nvidia polizia rubato stealing thieves valore worth",
       "all_tokens": "200 200m accusati accused arrest arresta attento aver california cargo chip chips comes contrabbando cops dollari esame got indagine intense ladri milioni nvidia oggetto polizia probe recuperato rubato scrutiny smuggling stealing thieves uniti valore worth",
+      "update_count": 0
+    },
+    {
+      "key": "2dec12fbf5f038d1",
+      "url_norm": "https://it.euronews.com/2026/12/17/spyware-negli-annunci-online-leuroparlamento-incalza-la-commissione-ue",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 19:00 CET",
+      "published_iso": "2026-12-17T19:00:00",
+      "title_orig": "Spyware negli annunci online: l'Europarlamento incalza la Commissione Ue",
+      "title_it": "Spyware negli annunci online: l'Europarlamento incalza la Commissione Ue",
+      "content_hash": "4873076200b3591c",
+      "title_tokens": "annunci commissione europarlamento incalza online spyware",
+      "all_tokens": "annunci colpire commissione europarlamento europei incalza interrogato istituzioni online parlamentari persone potrebbe ricerche rilevato scarsa settore sicurezza software sollevando spia spyware timori tramite vigilanza",
+      "update_count": 0
+    },
+    {
+      "key": "b46c69fc7499b609",
+      "url_norm": "https://www.politico.eu/podcast/playbook-paris-podcast/politico-vous-aide-a-passer-le-diner-de-noel-sans-encombre",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 19:00 CET",
+      "published_iso": "2026-12-17T19:00:00",
+      "title_orig": "Politico vous aide à passer le dîner de Noël sans encombre",
+      "title_it": "Politico ti aiuta a superare la cena di Natale senza intoppi",
+      "content_hash": "4f71a5ceff2ee1ae",
+      "title_tokens": "aide aiuta cena dîner encombre intoppi natale noël passer politico sans superare vous",
+      "all_tokens": "aide aiuta annonce apparire argomenti arguments atmosfera atmosphère aver avoir bolla bulle campagna campagne candidatura candidature cena contesto dans des dicembre dieci dix domande décembre déconnecté dîner elettrizzare elle encombre est evitare faire famiglie familles far finta fond font horizon intoppi lisnard maintes mine molte natale nos nostri noël paraître pas passer politico pour preannuncia presidenziale présidentielle questions qui ripercorrono rischiano risquent sans sconnessi seguito serata soirée sollevare specialisti spécialistes suivi superare sur tour tout une valoir vivace vive vous électriser",
+      "update_count": 0
+    },
+    {
+      "key": "a2f783078559364a",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/17/ex-ilva-ipotesi-tavolo-al-ministero-del-lavoro-il-22-dicembre_582ff337-4b6f-43ec-97a7-26021d9a64c5.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 19:00 CET",
+      "published_iso": "2026-12-17T19:00:00",
+      "title_orig": "Ex Ilva, ipotesi tavolo al ministero del Lavoro il 22 dicembre",
+      "title_it": "Ex Ilva, ipotesi tavolo al ministero del Lavoro il 22 dicembre",
+      "content_hash": "3de850aa73ec96b5",
+      "title_tokens": "dicembre ilva ipotesi lavoro ministero tavolo",
+      "all_tokens": "affermano dicembre ilva ipotesi lavoro metalmeccanici ministero sindacati tavolo",
+      "update_count": 0
+    },
+    {
+      "key": "e42bb6eccff39589",
+      "url_norm": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 19:00 CET",
+      "published_iso": "2026-12-17T19:00:00",
+      "title_orig": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "title_it": "Gazelle's Ultimate C380+: un'Eurobike incontra la Classe 3",
+      "content_hash": "50092a4c6100d70c",
+      "title_tokens": "c380 class classe eurobike gazelle incontra meets ultimate",
+      "all_tokens": "aggiungere bici bike c380 class classe commuter eurobike extra gazelle incontra meets pacchetto package pena pendolare potenza power putting standard ultimate vale worth",
       "update_count": 0
     }
   ]
