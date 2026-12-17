@@ -754,7 +754,11 @@
     "f770f32699ffa9fd": "2026-12-17",
     "578b2cf3d0c24ff4": "2026-12-17",
     "1b8e4871caf38bf4": "2026-12-17",
-    "0d3c36c350e6fa9f": "2026-12-17"
+    "0d3c36c350e6fa9f": "2026-12-17",
+    "ce99f04266ed9572": "2026-12-17",
+    "c1f6a05fa93733a9": "2026-12-17",
+    "0b01f33b43ce8119": "2026-12-17",
+    "5e2e864a8157849f": "2026-12-17"
   },
   "stories": [
     {
@@ -10492,6 +10496,58 @@
       "content_hash": "9d7a310c6e23b492",
       "title_tokens": "albero celebrate christmas festeggia holidays nanometrica nanoscale natale scala tree vacanze",
       "all_tokens": "albero arranged atomi atoms carbon carbonio celebrate christmas composta consists disposti festeggia forma holidays microstructure microstruttura nanometrica nanoscale natale scala shape tree vacanze",
+      "update_count": 0
+    },
+    {
+      "key": "ce99f04266ed9572",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/argentina-inflazione-allingrosso-ferma-a-novembre-277-su-base-annua_6c4de024-5b7f-441c-a5fe-9ecb83c431b8.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 23:00 CET",
+      "published_iso": "2026-12-17T23:00:00",
+      "title_orig": "Argentina, inflazione all'ingrosso ferma a novembre, +27,7% su base annua",
+      "title_it": "Argentina, inflazione all'ingrosso ferma a novembre, +27,7% su base annua",
+      "content_hash": "ee4582b05bc02369",
+      "title_tokens": "annua argentina base ferma inflazione ingrosso novembre",
+      "all_tokens": "agricoli annua argentina base calo dell ferma frenata gas inflazione ingrosso legata novembre ottobre petrolio prodotti",
+      "update_count": 0
+    },
+    {
+      "key": "c1f6a05fa93733a9",
+      "url_norm": "https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 23:00 CET",
+      "published_iso": "2026-12-17T23:00:00",
+      "title_orig": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
+      "title_it": "Zelenskyj ha rinunciato a Trump – e gli alleati dell’Ucraina sono preoccupati",
+      "content_hash": "ab76c18ed539dd79",
+      "title_tokens": "alleati allies dell given preoccupati rinunciato trump ucraina ukraine worried zelenskyj zelenskyy",
+      "all_tokens": "accadrà alleati allies bianca casa ciò colpiscono comes dato dell european europei fear funzionari given hit house kiev kyiv muro officials preoccupati relations relazioni rinunciato temono trump ucraina ukraine wall white worried zelenskyj zelenskyy",
+      "update_count": 0
+    },
+    {
+      "key": "0b01f33b43ce8119",
+      "url_norm": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 23:00 CET",
+      "published_iso": "2026-12-17T23:00:00",
+      "title_orig": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "title_it": "\"Non è carino\": sei punti di vista di Howard Lutnick in difesa davanti alla commissione del Senato",
+      "content_hash": "e5bd0fba7907fdb9",
+      "title_tokens": "carino commissione davanti defense difesa going howard lutnick nice panel punti sei senate senato six takeaways vista",
+      "all_tokens": "ambito bancaria banking carino commerce commercio commissione committee congress congresso davanti defense dell difesa giovedì going howard indagine investigation lutnick nell nice nvidia panel part punti scandal scandalo secretary segretario sei senate senato six takeaways testified testimoniato thursday vista",
+      "update_count": 0
+    },
+    {
+      "key": "5e2e864a8157849f",
+      "url_norm": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 23:00 CET",
+      "published_iso": "2026-12-17T23:00:00",
+      "title_orig": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "title_it": "Secondo quanto riferito, OpenAI ritarda l'altoparlante intelligente poiché valuta il potenziale utilizzo aziendale",
+      "content_hash": "0ba3a5ee67126bbe",
+      "title_tokens": "altoparlante aziendale business delays intelligente mulls openai poiché potential potenziale reportedly riferito ritarda smart speaker utilizzo valuta",
+      "all_tokens": "altoparlante annullato aziendale business canceled delays gadget intelligente mulls openai piani plans poiché potential potenziale quest reportedly riferito ritarda smart speaker svelare unveil utilizzo valuta",
       "update_count": 0
     }
   ]

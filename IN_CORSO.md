@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-17 23:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Argentina, inflazione all'ingrosso ferma a novembre, +27,7% su base annua](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/argentina-inflazione-allingrosso-ferma-a-novembre-277-su-base-annua_6c4de024-5b7f-441c-a5fe-9ecb83c431b8.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** In calo dell'1,6% a ottobre, frenata legata al calo di petrolio, gas e prodotti agricoli
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🇪🇺 Unione Europea & Policy` [Zelenskyj ha rinunciato a Trump – e gli alleati dell’Ucraina sono preoccupati](https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I funzionari europei temono ciò che accadrà dopo, dato che le relazioni tra Kiev e la Casa Bianca colpiscono un muro.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🏦 Mercati Globali` ["Non è carino": sei punti di vista di Howard Lutnick in difesa davanti alla commissione del Senato](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il segretario al Commercio Howard Lutnick ha testimoniato giovedì davanti alla commissione bancaria del Senato nell'ambito dell'indagine del Congresso sullo scandalo Nvidia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `💻 Tecnologia & Cyber` [Secondo quanto riferito, OpenAI ritarda l'altoparlante intelligente poiché valuta il potenziale utilizzo aziendale](https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** OpenAI ha annullato i piani per svelare il gadget quest'anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-17 22:00 CET`_
