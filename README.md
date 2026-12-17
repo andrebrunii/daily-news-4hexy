@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026
 ### «La sicurezza dell’approvvigionamento mette a dura prova la transizione; I leader dell’UE parlano con India e Ucraina mentre affrontano · La Russia ha attirato gli stranieri a combattere in Ucraina»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-17 15:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Ricavi in crescita del 4% per Conad. Investimenti per 870 milioni nel 2027](https://www.ilsole24ore.com/art/ricavi-crescita-4percento-conad-investimenti-870-milioni-2027-AJ1YERoC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Presentati i dati preconsuntivi del gruppo della Gdo: incremento superiore alla media di mercato. Accelera la strategia di specializzazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Teheran, tra fine marzo e fine settembre Pil in calo del 10,8%](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/teheran-tra-fine-marzo-e-fine-settembre-pil-in-calo-del-108_e9d22868-79e5-43f3-9c47-a3bb2a9efa3f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Contrazione pari al 4% se si escludono i prodotti petroliferi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🔭 Ricerca & Spazio` [Gli antichi “vermi del pene” custodiscono segreti genetici risalenti agli albori della vita animale](https://www.sciencedaily.com/releases/2026/12/261217005629.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Antichi vermi marini con genomi straordinariamente ben conservati stanno aiutando gli scienziati a scoprire i segreti dell'evoluzione animale che risale a 540 milioni di anni fa. Una scoperta sorprendente nascosta nel loro DNA mette in discussione le convinzioni di lunga data su come i cambiamenti genetici guidano l’innovazione evolutiva.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `💻 Tecnologia & Cyber` [Science Corp. sta realizzando un impianto cerebrale "vivente".](https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** L’azienda sta lavorando a un dispositivo per curare il Parkinson con cellule cerebrali viventi e componenti elettronici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-17 14:00 CET`_

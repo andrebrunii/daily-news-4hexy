@@ -723,7 +723,11 @@
     "687953af9b429002": "2026-12-17",
     "6d28c80c9989adbd": "2026-12-17",
     "094b7242d3416ec1": "2026-12-17",
-    "b586f6d49c4e0bc1": "2026-12-17"
+    "b586f6d49c4e0bc1": "2026-12-17",
+    "7c203bd1e0c69231": "2026-12-17",
+    "aade92d888154ece": "2026-12-17",
+    "975d286d34194d23": "2026-12-17",
+    "b51310ef695cb13d": "2026-12-17"
   },
   "stories": [
     {
@@ -10071,6 +10075,58 @@
       "content_hash": "c796c1e1f07197d5",
       "title_tokens": "borsa milano rialzo",
       "all_tokens": "affari borsa legati milano piazza rialzo tecnologia titoli volano",
+      "update_count": 0
+    },
+    {
+      "key": "7c203bd1e0c69231",
+      "url_norm": "https://www.ilsole24ore.com/art/ricavi-crescita-4percento-conad-investimenti-870-milioni-2027-aj1yeroc",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 15:00 CET",
+      "published_iso": "2026-12-17T15:00:00",
+      "title_orig": "Ricavi in crescita del 4% per Conad. Investimenti per 870 milioni nel 2027",
+      "title_it": "Ricavi in crescita del 4% per Conad. Investimenti per 870 milioni nel 2027",
+      "content_hash": "92f872d784bffdef",
+      "title_tokens": "2027 870 conad crescita investimenti milioni ricavi",
+      "all_tokens": "2027 870 accelera conad crescita dati gdo gruppo incremento investimenti media mercato milioni preconsuntivi presentati ricavi specializzazione strategia superiore",
+      "update_count": 0
+    },
+    {
+      "key": "aade92d888154ece",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/teheran-tra-fine-marzo-e-fine-settembre-pil-in-calo-del-108_e9d22868-79e5-43f3-9c47-a3bb2a9efa3f.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 15:00 CET",
+      "published_iso": "2026-12-17T15:00:00",
+      "title_orig": "Teheran, tra fine marzo e fine settembre Pil in calo del 10,8%",
+      "title_it": "Teheran, tra fine marzo e fine settembre Pil in calo del 10,8%",
+      "content_hash": "c91c6efb0f29d4cf",
+      "title_tokens": "calo fine marzo pil settembre teheran",
+      "all_tokens": "calo contrazione escludono fine marzo pari petroliferi pil prodotti settembre teheran",
+      "update_count": 0
+    },
+    {
+      "key": "975d286d34194d23",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 15:00 CET",
+      "published_iso": "2026-12-17T15:00:00",
+      "title_orig": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "title_it": "Gli antichi “vermi del pene” custodiscono segreti genetici risalenti agli albori della vita animale",
+      "content_hash": "ac790a49a2b2f98e",
+      "title_tokens": "albori ancient animal animale antichi custodiscono dawn genetic genetici hold life pene penis risalenti secrets segreti vermi vita worms",
+      "all_tokens": "540 aiutando albori ancient animal animale antichi beliefs ben cambiamenti challenges changes conservati convinzioni custodiscono data dawn dell discovery discussione dna drive evolution evolutionary evolutiva evoluzione genetic genetici genomes genomi guidano held helping hidden hold innovation innovazione life long lunga marine marini mette milioni million nascosta pene penis preserved remarkably risale risalenti scientists scienziati scoperta scoprire secrets segreti sorprendente stanno straordinariamente stretching surprising uncover vermi vita well worms",
+      "update_count": 0
+    },
+    {
+      "key": "b51310ef695cb13d",
+      "url_norm": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 15:00 CET",
+      "published_iso": "2026-12-17T15:00:00",
+      "title_orig": "Science Corp. is making a \"living\" brain implant",
+      "title_it": "Science Corp. sta realizzando un impianto cerebrale \"vivente\".",
+      "content_hash": "9a3493f5f6f25847",
+      "title_tokens": "brain cerebrale corp impianto implant living making realizzando science sta vivente",
+      "all_tokens": "azienda brain cells cellule cerebrale cerebrali company componenti components corp curare device dispositivo electronic elettronici impianto implant lavorando living making parkinson realizzando science sta treat vivente viventi working",
       "update_count": 0
     }
   ]
