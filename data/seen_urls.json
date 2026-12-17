@@ -672,7 +672,11 @@
     "5f4cf27181b3ef2b": "2026-12-17",
     "1d9afbecd15bf48b": "2026-12-17",
     "0d8326c9ec0a5b7f": "2026-12-17",
-    "84fd7b1938299543": "2026-12-17"
+    "84fd7b1938299543": "2026-12-17",
+    "0f0015b869379f33": "2026-12-17",
+    "f1adf122ad296d4d": "2026-12-17",
+    "3ce6afe15b219cc9": "2026-12-17",
+    "c705ef8b9db809d2": "2026-12-17"
   },
   "stories": [
     {
@@ -9383,6 +9387,58 @@
       "content_hash": "f497e109fa52af7f",
       "title_tokens": "budget budgets contenere costi costs dell dipendenti employees full gennaio implementare information interna internal interni january jyoti mann memo mensili meta monthly moves muove nota partire pieno plans prevede rein roll starting tempo token",
       "all_tokens": "budget budgets contenere costi costs dell dipendenti employees full gennaio implementando implementare information interna internal interni january jyoti mann memo mensili meta monthly moves muove nota partire pieno plans platforms prevede rein roll rolling sta starting tempo token",
+      "update_count": 0
+    },
+    {
+      "key": "0f0015b869379f33",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/venezuela-al-via-il-quinto-tavolo-di-dialogo-tra-chavismo-e-opposizione_63cb6a1d-52d8-41b7-8962-7a2a6aebad1a.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 02:00 CET",
+      "published_iso": "2026-12-17T02:00:00",
+      "title_orig": "Venezuela, al via il quinto tavolo di dialogo tra chavismo e opposizione",
+      "title_it": "Venezuela, al via il quinto tavolo di dialogo tra chavismo e opposizione",
+      "content_hash": "144ecd17ec7f6d07",
+      "title_tokens": "chavismo dialogo opposizione quinto tavolo venezuela",
+      "all_tokens": "centro chavismo colloqui corte dialogo istituzionali opposizione quinto riforme rinnovo suprema tavolo venezuela",
+      "update_count": 0
+    },
+    {
+      "key": "f1adf122ad296d4d",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 02:00 CET",
+      "published_iso": "2026-12-17T02:00:00",
+      "title_orig": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "title_it": "La Corte Suprema degli Stati Uniti rivedrà la sentenza di E Jean Carroll contro Trump",
+      "content_hash": "d6a8b2986b74b3d3",
+      "title_tokens": "against carroll corte court jean judgement review rivedrà sentenza suprema supreme trump uniti",
+      "all_tokens": "2024 66m 83m against averla carroll condannato corte court defaming diffamata dollari jean judgement milioni ordered pagare pay president presidente review rivedrà scrittrice sentenza sterline suprema supreme trump uniti writer",
+      "update_count": 0
+    },
+    {
+      "key": "3ce6afe15b219cc9",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-tokyo-apertura-in-rialzo-081_e651bcca-8201-4539-a68b-c559b36f95e6.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 02:00 CET",
+      "published_iso": "2026-12-17T02:00:00",
+      "title_orig": "Borsa: Tokyo, apertura in rialzo (+0,81%)",
+      "title_it": "Borsa: Tokyo, apertura in rialzo (+0,81%)",
+      "content_hash": "6fd918eca2a38653",
+      "title_tokens": "apertura borsa rialzo tokyo",
+      "all_tokens": "59mila apertura borsa nikkei punti rialzo semiconduttori spingono tokyo",
+      "update_count": 0
+    },
+    {
+      "key": "c705ef8b9db809d2",
+      "url_norm": "https://www.techmeme.com/261216/p69",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 02:00 CET",
+      "published_iso": "2026-12-17T02:00:00",
+      "title_orig": "A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
+      "title_it": "Un giudice statunitense approva la vendita da parte di Character.AI della sua app e delle sue attività per 24,7 milioni di dollari a una nuova società, nonostante l'obiezione di un offerente sostenuto da Justin Sun che ha offerto 40 milioni di dollari (Dietrich Knauth/Reuters)",
+      "content_hash": "59322e0fe3b023da",
+      "title_tokens": "40m app approva approves attività backed bidder business character company despite dietrich dollari giudice judge justin knauth milioni nonostante obiezione objection offered offerente offerto reuters sale società sostenuto statunitense sun vendita",
+      "all_tokens": "40m allowed app approva approves attività backed bankruptcy bidder business character chatbot company consentito despite dietrich dollari fallimentare giudice judge justin knauth mercoledì milioni million nonostante obiezione objection offered offerente offerto reuters sale sell società sostenuto statunitense sun vendere vendita wednesday",
       "update_count": 0
     }
   ]

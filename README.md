@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026
 ### «I leader dell’UE parlano con India e Ucraina mentre affrontano difficili; La trincea di Meloni sull'Ucraina, ma sui visti russi Roma frena · Fonte: Physical Intelligence, la startup di robotica AI, guidata»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-17 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Venezuela, al via il quinto tavolo di dialogo tra chavismo e opposizione](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/venezuela-al-via-il-quinto-tavolo-di-dialogo-tra-chavismo-e-opposizione_63cb6a1d-52d8-41b7-8962-7a2a6aebad1a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Al centro dei colloqui il rinnovo della Corte Suprema e le riforme istituzionali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [La Corte Suprema degli Stati Uniti rivedrà la sentenza di E Jean Carroll contro Trump](https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Nel 2024 il presidente degli Stati Uniti è stato condannato a pagare 83 milioni di dollari (66 milioni di sterline) alla scrittrice E Jean Carroll per averla diffamata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Tokyo, apertura in rialzo (+0,81%)](https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-tokyo-apertura-in-rialzo-081_e651bcca-8201-4539-a68b-c559b36f95e6.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Semiconduttori e AI spingono il Nikkei verso 59mila punti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🤖 IA & Frontiera Tech` [Un giudice statunitense approva la vendita da parte di Character.AI della sua app e delle sue attività per 24,7 milioni di dollari a una nuova società, nonostante l'obiezione di un offerente sostenuto da Justin Sun che ha offerto 40 milioni di dollari (Dietrich Knauth/Reuters)](https://www.techmeme.com/261216/p69#a261216p69)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dietrich Knauth / Reuters: Un giudice statunitense approva la vendita da 24,7 milioni di dollari della sua app e attività da parte di Character.AI a una nuova società, nonostante l'obiezione di un offerente sostenuto da Justin Sun che ha offerto 40 milioni di dollari — Mercoledì un giudice fallimentare statunitense ha consentito a Character.AI di vendere la sua attività di app e chatbot per 24,7 milioni di dollari...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-17 01:00 CET`_
