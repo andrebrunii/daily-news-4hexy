@@ -704,7 +704,10 @@
     "c2d3c764f840d301": "2026-12-17",
     "6eccb36ea4b9b494": "2026-12-17",
     "06f5ece928a51da2": "2026-12-17",
-    "062a3e460825a277": "2026-12-17"
+    "062a3e460825a277": "2026-12-17",
+    "c3be7be9cf623260": "2026-12-17",
+    "3d8142dc197cd887": "2026-12-17",
+    "fff3fd16c7ca3255": "2026-12-17"
   },
   "stories": [
     {
@@ -9733,14 +9736,14 @@
       "key": "7f5a74da26c450ac",
       "url_norm": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
       "date": "2026-12-17",
-      "published_at": "2026-12-17 08:00 CET",
-      "published_iso": "2026-12-17T08:00:00",
+      "published_at": "2026-12-17 10:00 CET",
+      "published_iso": "2026-12-17T10:00:00",
       "title_orig": "Trump vetoes Epstein files bill minutes before deadline",
       "title_it": "Trump pone il veto sulla fattura dei file di Epstein pochi minuti prima della scadenza",
-      "content_hash": "647896227f872b26",
+      "content_hash": "414622eebe3cca26",
       "title_tokens": "bill deadline epstein fattura file files minutes minuti pone scadenza trump veto vetoes",
-      "all_tokens": "administration amministrazione become bill collegati compelling connected deadline defunto disegno diventato epstein fattura file files late law legge minutes minuti molestatore obbliga offender pone release rilasciare sarebbe scadenza sessuale sex trump veto vetoes",
-      "update_count": 0
+      "all_tokens": "administration amministrazione annullare become bill collegati compelling congress congresso connected deadline defunto disegno diventare diventato documenti documents epstein fattura file files impone late law legge mandates minutes minuti molestatore obbliga offender override pone potrebbe release rilasciare rilascio sarebbe scadenza sessuale sex trump ulteriori veto vetoes voterà votes",
+      "update_count": 1
     },
     {
       "key": "e591e4cac5e3e6af",
@@ -9818,6 +9821,45 @@
       "content_hash": "3379a8c874cec6a9",
       "title_tokens": "1593 against benjamin breen causa centinaia claude confusi descrive details dettaglio documenti fable find garbled historian hundreds lawsuit obscura ocr ortografie precedentemente previously records res sconosciuta shakespeare spellings storico testando testing trovare unknown using utilizzo",
       "all_tokens": "1593 against apparso asilo battere benjamin breen casa causa centinaia circa claude confusi cuore dall daughter descrive details dettagliatamente dettaglio document documenti documento due fable figlia find friday garbled heart historian home hour hundreds laptop lawsuit mia mio obscura ocr ortografie popped precedentemente preschool previously race records res return roughly schermo sconosciuta scorso screen shakespeare spellings storico testando testing tornasse trovare unknown using utilizzo venerdì",
+      "update_count": 0
+    },
+    {
+      "key": "c3be7be9cf623260",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_76d5b6ef-d52a-42a5-af9f-4dd62117a391.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 10:00 CET",
+      "published_iso": "2026-12-17T10:00:00",
+      "title_orig": "Idf sospende lanci di mortaio in Siria e Libano dopo attacco a base Onu",
+      "title_it": "Idf sospende lanci di mortaio in Siria e Libano dopo attacco a base Onu",
+      "content_hash": "a1bea62b83435ab6",
+      "title_tokens": "attacco base idf lanci libano mortaio onu siria sospende",
+      "all_tokens": "attacco base blu caschi causato completamento errore fino idf indagine lanci libano mortaio morte onu siria sospende",
+      "update_count": 0
+    },
+    {
+      "key": "3d8142dc197cd887",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/17/barbo-amazon-audit-superato-su-equilibrio-vita-lavoro-riconosce-gli-sforzi_bc660674-fe51-4669-81ed-105c8441242d.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 10:00 CET",
+      "published_iso": "2026-12-17T10:00:00",
+      "title_orig": "Barbo (Amazon), audit superato su equilibrio vita-lavoro riconosce gli sforzi fatti",
+      "title_it": "Barbo (Amazon), audit superato su equilibrio vita-lavoro riconosce gli sforzi fatti",
+      "content_hash": "66a06e961a82bb70",
+      "title_tokens": "amazon audit barbo equilibrio fatti lavoro riconosce sforzi superato vita",
+      "all_tokens": "amazon arricchire audit barbo continuare equilibrio fatti lavoro percorso riconosce sforzi strutturato superato tempo vita vogliamo",
+      "update_count": 0
+    },
+    {
+      "key": "fff3fd16c7ca3255",
+      "url_norm": "https://www.techmeme.com/261217/p14",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 10:00 CET",
+      "published_iso": "2026-12-17T10:00:00",
+      "title_orig": "Microsoft says an internal security scan triggered a dormant bug that caused Sunday's Azure outage, disrupting flights, school software, and business apps (Todd Bishop/GeekWire)",
+      "title_it": "Microsoft afferma che una scansione di sicurezza interna ha attivato un bug dormiente che ha causato l'interruzione di Azure di domenica, interrompendo voli, software scolastico e app aziendali (Todd Bishop/GeekWire)",
+      "content_hash": "9101dad8b233cf94",
+      "title_tokens": "app apps attivato aziendali azure bishop bug business causato caused disrupting domenica dormant dormiente flights geekwire interna internal interrompendo interruzione microsoft outage scan scansione school scolastico security sicurezza software sunday todd triggered voli",
+      "all_tokens": "app apps attivato aziendali azure bishop bug business causato caused disrupted disrupting domenica dormant dormiente flights geekwire interna internal interrompendo interrotto interruzione led microsoft outage portato scan scansione school scolastico security sicurezza software sunday todd triggered voli",
       "update_count": 0
     }
   ]

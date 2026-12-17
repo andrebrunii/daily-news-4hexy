@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-17 10:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Trump pone il veto sulla fattura dei file di Epstein pochi minuti prima della scadenza](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-17 08:00 CET).
+  - 📌 **Sintesi:** Il disegno di legge, che impone il rilascio di ulteriori documenti, potrebbe ancora diventare legge se il Congresso voterà per annullare il veto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌍 Geopolitica & Mondo` [Idf sospende lanci di mortaio in Siria e Libano dopo attacco a base Onu](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_76d5b6ef-d52a-42a5-af9f-4dd62117a391.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Fino a completamento indagine su errore che ha causato la morte di 4 caschi blu
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Barbo (Amazon), audit superato su equilibrio vita-lavoro riconosce gli sforzi fatti](https://www.ansa.it/sito/notizie/economia/2026/12/17/barbo-amazon-audit-superato-su-equilibrio-vita-lavoro-riconosce-gli-sforzi_bc660674-fe51-4669-81ed-105c8441242d.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** L'ad, 'un percorso strutturato, che vogliamo continuare ad arricchire nel tempo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [Microsoft afferma che una scansione di sicurezza interna ha attivato un bug dormiente che ha causato l'interruzione di Azure di domenica, interrompendo voli, software scolastico e app aziendali (Todd Bishop/GeekWire)](https://www.techmeme.com/261217/p14#a261217p14)** — *(Techmeme)*
+  - 📌 **Sintesi:** Todd Bishop / GeekWire: Microsoft afferma che una scansione di sicurezza interna di Microsoft ha attivato un bug dormiente che ha causato l'interruzione di Azure di domenica, interrompendo voli, software scolastico e app aziendali - Una scansione di sicurezza interna di Microsoft ha portato all'interruzione di Azure che ha interrotto voli, software scolastico e app aziendali di domenica...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-17 09:00 CET`_
