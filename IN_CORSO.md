@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-17 12:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [In Francia è in corso una celebrazione a cui l’estrema destra non è benvenuta](https://www.ilpost.it/2026/12/17/francia-funerali-ginette-kolinka-olocausto-rassemblement-national/)** — *(Il Post)*
+  - 📌 **Sintesi:** La famiglia di Ginette Kolinka, sopravvissuta all'Olocausto, aveva chiesto al Rassemblement National di non partecipare: il partito non ha ascoltato
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [La sicurezza dell’approvvigionamento mette a dura prova la transizione energetica dell’Europa](https://www.politico.eu/sponsored-content/security-of-supply-challenges-europes-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il sistema energetico europeo sta attraversando una trasformazione in un momento decisivo. Naturgy sostiene una transizione energetica che faccia avanzare la decarbonizzazione senza compromettere la competitività o la sicurezza dell’approvvigionamento.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🏦 Mercati Globali` [Il presidente del Senato bancario Tim Scott chiede a Lutnick se gli Stati Uniti siano stati troppo lenti nell'impedire ai chip Nvidia avanzati di raggiungere la Cina](https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il senatore Tim Scott chiederà al segretario al Commercio Howard Lutnick se gli Stati Uniti hanno agito abbastanza velocemente per impedire ai chip Nvidia avanzati di raggiungere la Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `💶 Macro & Finanza UE` [I prezzi delle case nel terzo trimestre salgono del 4% annuo](https://www.ansa.it/sito/notizie/economia/2026/12/17/istat-i-prezzi-delle-case-nel-terzo-trimestre-salgono-del-4-annuo_2787e150-59f1-423b-bc63-0bb7eaa0bcee.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Per le abitazioni nuove la crescita è del 5,1%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-17 11:00 CET`_

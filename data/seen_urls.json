@@ -711,7 +711,11 @@
     "503b307e1dda7439": "2026-12-17",
     "85e96c3753f847ff": "2026-12-17",
     "4442e7090e57e971": "2026-12-17",
-    "713650bb7152aeb2": "2026-12-17"
+    "713650bb7152aeb2": "2026-12-17",
+    "db9a95e999f900c0": "2026-12-17",
+    "d3d8fdbbf83269b1": "2026-12-17",
+    "f8e6095457d905c3": "2026-12-17",
+    "3fe949e3e9535623": "2026-12-17"
   },
   "stories": [
     {
@@ -9916,6 +9920,58 @@
       "content_hash": "23387b11e56193fe",
       "title_tokens": "behind bites cap capitalizzazione causa chinese cinese competition concorrenza falls indietro jeep maker market mercato produttore renault resta rispetto stellantis termini",
       "all_tokens": "american aumentano behind bites cap capitalizzazione causa chinese cinese competition concorrenza costi costs declassamenti downgrades falls fermare idle indietro inventories jeep maker market mercato mount nordamericani north plans plants prevede produttore reduce renault resta ridurre rispetto scorte stabilimenti stellantis street temporaneamente temporarily termini wall",
+      "update_count": 0
+    },
+    {
+      "key": "db9a95e999f900c0",
+      "url_norm": "https://www.ilpost.it/2026/12/17/francia-funerali-ginette-kolinka-olocausto-rassemblement-national",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 12:00 CET",
+      "published_iso": "2026-12-17T12:00:00",
+      "title_orig": "In Francia è in corso una celebrazione a cui l’estrema destra non è benvenuta",
+      "title_it": "In Francia è in corso una celebrazione a cui l’estrema destra non è benvenuta",
+      "content_hash": "86a7e045b26f04be",
+      "title_tokens": "benvenuta celebrazione corso destra estrema francia",
+      "all_tokens": "ascoltato benvenuta celebrazione chiesto corso destra estrema famiglia francia ginette kolinka national olocausto partecipare partito rassemblement sopravvissuta",
+      "update_count": 0
+    },
+    {
+      "key": "d3d8fdbbf83269b1",
+      "url_norm": "https://www.politico.eu/sponsored-content/security-of-supply-challenges-europes-energy-transition",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 12:00 CET",
+      "published_iso": "2026-12-17T12:00:00",
+      "title_orig": "Security of supply challenges Europe’s energy transition",
+      "title_it": "La sicurezza dell’approvvigionamento mette a dura prova la transizione energetica dell’Europa",
+      "content_hash": "cc6733e0b99b34f8",
+      "title_tokens": "approvvigionamento challenges dell dura energetica energy europa europe mette prova security sicurezza supply transition transizione",
+      "all_tokens": "advances advocates approvvigionamento attraversando avanzare challenges competitiveness competitività compromettere compromising decarbonization decarbonizzazione decisive decisivo dell dura energetica energetico energy europa europe europeo faccia mette moment momento naturgy prova security sicurezza sistema sostiene sta supply system transformation transition transizione trasformazione undergoing without",
+      "update_count": 0
+    },
+    {
+      "key": "f8e6095457d905c3",
+      "url_norm": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 12:00 CET",
+      "published_iso": "2026-12-17T12:00:00",
+      "title_orig": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "title_it": "Il presidente del Senato bancario Tim Scott chiede a Lutnick se gli Stati Uniti siano stati troppo lenti nell'impedire ai chip Nvidia avanzati di raggiungere la Cina",
+      "content_hash": "22420aa5456c03f0",
+      "title_tokens": "advanced ask avanzati bancario banking chair chiede china chip chips cina impedire lenti lutnick nell nvidia presidente raggiungere reaching scott senate senato siano slow stop tim troppo uniti",
+      "all_tokens": "abbastanza acted advanced agito ask avanzati bancario banking chair chiede chiederà china chip chips cina commerce commercio enough fast howard impedire lenti lutnick nell nvidia presidente raggiungere reaching scott secretary segretario sen senate senato senatore set siano slow stop tim troppo uniti velocemente",
+      "update_count": 0
+    },
+    {
+      "key": "3fe949e3e9535623",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/17/istat-i-prezzi-delle-case-nel-terzo-trimestre-salgono-del-4-annuo_2787e150-59f1-423b-bc63-0bb7eaa0bcee.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 12:00 CET",
+      "published_iso": "2026-12-17T12:00:00",
+      "title_orig": "I prezzi delle case nel terzo trimestre salgono del 4% annuo",
+      "title_it": "I prezzi delle case nel terzo trimestre salgono del 4% annuo",
+      "content_hash": "40df1f0d70f5bb28",
+      "title_tokens": "annuo case prezzi salgono terzo trimestre",
+      "all_tokens": "abitazioni annuo case crescita prezzi salgono terzo trimestre",
       "update_count": 0
     }
   ]
