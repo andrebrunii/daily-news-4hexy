@@ -735,7 +735,11 @@
     "7429113674a57a99": "2026-12-17",
     "dc161c6b69e41c92": "2026-12-17",
     "294e274983a4640c": "2026-12-17",
-    "3050598c81892bca": "2026-12-17"
+    "3050598c81892bca": "2026-12-17",
+    "422eff5852b6fb79": "2026-12-17",
+    "484e1f27fd9b60f7": "2026-12-17",
+    "4c28d03dd3be1129": "2026-12-17",
+    "99da0bfd3ac33fe3": "2026-12-17"
   },
   "stories": [
     {
@@ -10180,14 +10184,14 @@
       "key": "af12c9096b6c73cd",
       "url_norm": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
       "date": "2026-12-17",
-      "published_at": "2026-12-17 16:00 CET",
-      "published_iso": "2026-12-17T16:00:00",
+      "published_at": "2026-12-17 18:00 CET",
+      "published_iso": "2026-12-17T18:00:00",
       "title_orig": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
-      "title_it": "Lutnick dice che si aspetta che Alice Huang venga incriminata \"molto presto\": aggiornamenti in tempo reale",
-      "content_hash": "676a071572f7a562",
-      "title_tokens": "aggiornamenti alice aspetta expects huang incriminata indicted live lutnick presto reale soon tempo updates venga",
-      "all_tokens": "aggiornamenti alice aspetta banking china chip chips cina ciò controlli controls esportazioni expects export follow howard huang incriminata indicted know lawmakers legislatori live lutnick nvidia presto reale sapere segui senate shipments soon spedizioni statunitensi tempo testimonianza testimony updates venga vogliono want",
-      "update_count": 0
+      "title_it": "Lutnick difende il ritmo di Commerce nel limitare le vendite di chip a Megaspeed: aggiornamenti live",
+      "content_hash": "a515371697723a9b",
+      "title_tokens": "aggiornamenti alice aspetta chip commerce defends difende expects huang incriminata indicted limitare live lutnick megaspeed pace presto reale restricting ritmo sales soon tempo updates vendite venga",
+      "all_tokens": "aggiornamenti alice aspetta banking china chip chips cina ciò commerce controlli controls defends difende esportazioni expects export follow howard huang incriminata indicted know lawmakers legislatori limitare live lutnick megaspeed nvidia pace presto reale restricting ritmo sales sapere segui senate shipments soon spedizioni statunitensi tempo testimonianza testimony updates vendite venga vogliono want",
+      "update_count": 1
     },
     {
       "key": "7429113674a57a99",
@@ -10239,6 +10243,45 @@
       "content_hash": "d94d516343a1dfbe",
       "title_tokens": "agricoltori danni europei gravi import mercosur nessun segnale",
       "all_tokens": "agricoltori amido commissione danni dell derivati esaurite europei gravi import mercosur nessun primo quote rapporto riso segnale",
+      "update_count": 0
+    },
+    {
+      "key": "422eff5852b6fb79",
+      "url_norm": "https://www.politico.eu/article/european-space-agency-esa-orbit-rockets",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 18:00 CET",
+      "published_iso": "2026-12-17T18:00:00",
+      "title_orig": "European Space Agency dreams of sending Europeans into orbit on their own rockets",
+      "title_it": "L'Agenzia spaziale europea sogna di mandare in orbita gli europei sui propri razzi",
+      "content_hash": "b7ca01f5e1a9b40a",
+      "title_tokens": "agency agenzia dreams europea european europeans europei mandare orbit orbita own propri razzi rockets sending sogna space spaziale",
+      "all_tokens": "agency agenzia capabilities capacità dependent developing dipende dreams europa europe europea european europeans europei gran laddove lancio largely launch main mandare orbit orbita own principale problem problema propri razzi remains rimane rockets sending sogna space spaziale sviluppo uniti",
+      "update_count": 0
+    },
+    {
+      "key": "484e1f27fd9b60f7",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c5gm3327y983o",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 18:00 CET",
+      "published_iso": "2026-12-17T18:00:00",
+      "title_orig": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "title_it": "Il nuovo governo israeliano è stato condannato per aver portato avanti progetti per la costruzione di 3.000 case di coloni",
+      "content_hash": "3df3d72111704ef1",
+      "title_tokens": "000 advancing avanti aver case coloni condannato condemned costruzione government governo homes israel israeliano plans portato progetti settler",
+      "all_tokens": "000 advancing avanti aver case coloni committed condannato condemned costruzione criticano criticise defence difesa government governo groups gruppi homes impegnato insediamenti israel israeli israeliani israeliano minister ministro pacifisti palestinesi palestinians peace plans portato progetti rafforzare settlements settler strengthening",
+      "update_count": 0
+    },
+    {
+      "key": "99da0bfd3ac33fe3",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 18:00 CET",
+      "published_iso": "2026-12-17T18:00:00",
+      "title_orig": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "title_it": "La polizia della California arresta dei ladri accusati di aver rubato chip Nvidia per un valore di 200 milioni di dollari",
+      "content_hash": "eb96759d5c4f4814",
+      "title_tokens": "200 200m accusati accused arrest arresta aver california cargo chip chips cops dollari ladri milioni nvidia polizia rubato stealing thieves valore worth",
+      "all_tokens": "200 200m accusati accused arrest arresta attento aver california cargo chip chips comes contrabbando cops dollari esame got indagine intense ladri milioni nvidia oggetto polizia probe recuperato rubato scrutiny smuggling stealing thieves uniti valore worth",
       "update_count": 0
     }
   ]
