@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--17-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-17 13:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Aeffe, per il Tribunale di Rimini sono illegittimi 21 licenziamenti](https://www.ilsole24ore.com/art/aeffe-il-tribunale-rimini-sono-illegittimi-21-licenziamenti-AJ3JoooC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** L’esposizione economica potenziale può arrivare a 486 mensilità di retribuzione, oltre a oneri contributivi, interessi, rivalutazione monetaria e spese processuali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Venezuela, i graziati ora chiedono una commissione per la verità](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/venezuela-i-graziati-ora-chiedono-una-commissione-per-la-verita_02038c41-5bcf-4286-8c61-5918d634ac46.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Per documentare i casi di repressione. Anche le ong invocano più trasparenza
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `⚡ Futuro & Deep Tech` [Perché il mondo è così preoccupato per il controllo cinese sulle terre rare?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** I leader delle più grandi economie del mondo si sono incontrati questa settimana al vertice del G20, dove hanno discusso temi importanti come la guerra in Ucraina e come governare l’intelligenza artificiale. Anche all'ordine del giorno? Disprosio. Esatto, l’ordine politico internazionale dipende in parte dai metalli lantanidi: lo avevi sulla tua cartella bingo 2026? (Lantanidi…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `🏛️ Filosofia & Idee` [La ricerca della materia oscura](https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Qualcosa tiene insieme le galassie e ne sappiamo moltissimo, ma non sappiamo ancora di cosa si tratta in realtà - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-17 12:00 CET`_

@@ -715,7 +715,11 @@
     "db9a95e999f900c0": "2026-12-17",
     "d3d8fdbbf83269b1": "2026-12-17",
     "f8e6095457d905c3": "2026-12-17",
-    "3fe949e3e9535623": "2026-12-17"
+    "3fe949e3e9535623": "2026-12-17",
+    "b45189bf8e962ec5": "2026-12-17",
+    "944660aaf801d5a9": "2026-12-17",
+    "17f33736d9ce987d": "2026-12-17",
+    "2936ced981470351": "2026-12-17"
   },
   "stories": [
     {
@@ -9972,6 +9976,58 @@
       "content_hash": "40df1f0d70f5bb28",
       "title_tokens": "annuo case prezzi salgono terzo trimestre",
       "all_tokens": "abitazioni annuo case crescita prezzi salgono terzo trimestre",
+      "update_count": 0
+    },
+    {
+      "key": "b45189bf8e962ec5",
+      "url_norm": "https://www.ilsole24ore.com/art/aeffe-il-tribunale-rimini-sono-illegittimi-21-licenziamenti-aj3joooc",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 13:00 CET",
+      "published_iso": "2026-12-17T13:00:00",
+      "title_orig": "Aeffe, per il Tribunale di Rimini sono illegittimi 21 licenziamenti",
+      "title_it": "Aeffe, per il Tribunale di Rimini sono illegittimi 21 licenziamenti",
+      "content_hash": "51f87bdcb42308cb",
+      "title_tokens": "aeffe illegittimi licenziamenti rimini tribunale",
+      "all_tokens": "486 aeffe arrivare contributivi economica esposizione illegittimi interessi licenziamenti mensilità monetaria oneri potenziale processuali retribuzione rimini rivalutazione spese tribunale",
+      "update_count": 0
+    },
+    {
+      "key": "944660aaf801d5a9",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/venezuela-i-graziati-ora-chiedono-una-commissione-per-la-verita_02038c41-5bcf-4286-8c61-5918d634ac46.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 13:00 CET",
+      "published_iso": "2026-12-17T13:00:00",
+      "title_orig": "Venezuela, i graziati ora chiedono una commissione per la verità",
+      "title_it": "Venezuela, i graziati ora chiedono una commissione per la verità",
+      "content_hash": "a64b34243073bd5b",
+      "title_tokens": "chiedono commissione graziati venezuela verità",
+      "all_tokens": "chiedono commissione documentare graziati invocano ong repressione trasparenza venezuela verità",
+      "update_count": 0
+    },
+    {
+      "key": "17f33736d9ce987d",
+      "url_norm": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 13:00 CET",
+      "published_iso": "2026-12-17T13:00:00",
+      "title_orig": "Why is the world so worried about China’s control of rare earths?",
+      "title_it": "Perché il mondo è così preoccupato per il controllo cinese sulle terre rare?",
+      "content_hash": "c431b43642c7093c",
+      "title_tokens": "china cinese control controllo earths mondo preoccupato rare terre world worried",
+      "all_tokens": "2026 agenda artificial artificiale avevi bingo card cartella china cinese control controllo dipende discussed discusso disprosio dove dysprosium earths economie economies esatto g20 govern governare grandi guerra hinges huge importanti incontrati intelligence intelligenza international internazionale lantanidi lanthanide lanthanides largest leader leaders like met metalli metals mondo order ordine part political politico preoccupato rare right settimana summit temi terre topics tua ucraina ukraine vertice war world worried your",
+      "update_count": 0
+    },
+    {
+      "key": "2936ced981470351",
+      "url_norm": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 13:00 CET",
+      "published_iso": "2026-12-17T13:00:00",
+      "title_orig": "The search for dark matter",
+      "title_it": "La ricerca della materia oscura",
+      "content_hash": "ecda5d31e700a550",
+      "title_tokens": "dark materia matter oscura ricerca search",
+      "all_tokens": "actually aeon awful cosa dark don galassie galaxies guarda holding insieme know lot materia matter moltissimo oscura qualcosa realtà ricerca sappiamo search something tiene together tratta video watch",
       "update_count": 0
     }
   ]
