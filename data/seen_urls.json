@@ -707,7 +707,11 @@
     "062a3e460825a277": "2026-12-17",
     "c3be7be9cf623260": "2026-12-17",
     "3d8142dc197cd887": "2026-12-17",
-    "fff3fd16c7ca3255": "2026-12-17"
+    "fff3fd16c7ca3255": "2026-12-17",
+    "503b307e1dda7439": "2026-12-17",
+    "85e96c3753f847ff": "2026-12-17",
+    "4442e7090e57e971": "2026-12-17",
+    "713650bb7152aeb2": "2026-12-17"
   },
   "stories": [
     {
@@ -9860,6 +9864,58 @@
       "content_hash": "9101dad8b233cf94",
       "title_tokens": "app apps attivato aziendali azure bishop bug business causato caused disrupting domenica dormant dormiente flights geekwire interna internal interrompendo interruzione microsoft outage scan scansione school scolastico security sicurezza software sunday todd triggered voli",
       "all_tokens": "app apps attivato aziendali azure bishop bug business causato caused disrupted disrupting domenica dormant dormiente flights geekwire interna internal interrompendo interrotto interruzione led microsoft outage portato scan scansione school scolastico security sicurezza software sunday todd triggered voli",
+      "update_count": 0
+    },
+    {
+      "key": "503b307e1dda7439",
+      "url_norm": "https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-ajgdxioc",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 11:00 CET",
+      "published_iso": "2026-12-17T11:00:00",
+      "title_orig": "Difesa, l’Italia cresce più di Francia e Germania e guida le acquisizioni",
+      "title_it": "Difesa, l’Italia cresce più di Francia e Germania e guida le acquisizioni",
+      "content_hash": "b6e0b52a965e59b4",
+      "title_tokens": "acquisizioni cresce difesa francia germania guida italia",
+      "all_tokens": "2025 acquisizioni chiuso cresce dato difesa euro francia germania guida industria italia italiana miliardi precedente principale ricavi rispetto sistema",
+      "update_count": 0
+    },
+    {
+      "key": "85e96c3753f847ff",
+      "url_norm": "https://www.politico.eu/podcast/politics-at-sam-and-annes/hype-or-hope-burnhams-10-year-plan",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 11:00 CET",
+      "published_iso": "2026-12-17T11:00:00",
+      "title_orig": "Hype or hope? Burnham’s 10-year plan",
+      "title_it": "Pubblicità o speranza? Il piano decennale di Burnham",
+      "content_hash": "57a93b168bdf1cf4",
+      "title_tokens": "burnham decennale hope hype piano plan pubblicità speranza",
+      "all_tokens": "burnham decennale hope hype piano plan pubblicità speranza",
+      "update_count": 0
+    },
+    {
+      "key": "4442e7090e57e971",
+      "url_norm": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 11:00 CET",
+      "published_iso": "2026-12-17T11:00:00",
+      "title_orig": "These 10 charts show what changed in AI in 2026",
+      "title_it": "Questi 10 grafici mostrano cosa è cambiato nell’intelligenza artificiale nel 2026",
+      "content_hash": "c5711c35582bed65",
+      "title_tokens": "2026 artificiale cambiato changed charts cosa grafici intelligenza mostrano nell show",
+      "all_tokens": "2026 alcuni among around artificiale attacchi aziende boom cambiato catching changed charts china cina companies concentrare concentrate continua continues cosa countries crazy cyberattacks dell difficili grafici handful hardest improve informatici intelligenza itself lanciare launch manciata massicci massive matematica mathematics migliorarsi mondo mostrano nell paesi pazzesco persino potere power problemi problems quickly rapidamente recuperando risolvere same show solve sta technology tecnologia tempo terreno used utilizzata viene world",
+      "update_count": 0
+    },
+    {
+      "key": "713650bb7152aeb2",
+      "url_norm": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17 11:00 CET",
+      "published_iso": "2026-12-17T11:00:00",
+      "title_orig": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
+      "title_it": "Il produttore di Jeep Stellantis resta indietro rispetto a Renault in termini di capitalizzazione di mercato a causa della concorrenza cinese",
+      "content_hash": "23387b11e56193fe",
+      "title_tokens": "behind bites cap capitalizzazione causa chinese cinese competition concorrenza falls indietro jeep maker market mercato produttore renault resta rispetto stellantis termini",
+      "all_tokens": "american aumentano behind bites cap capitalizzazione causa chinese cinese competition concorrenza costi costs declassamenti downgrades falls fermare idle indietro inventories jeep maker market mercato mount nordamericani north plans plants prevede produttore reduce renault resta ridurre rispetto scorte stabilimenti stellantis street temporaneamente temporarily termini wall",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 17 Dicembre 2026
 ### «I leader dell’UE parlano con India e Ucraina mentre affrontano difficili; Il vertice leggero dell’UE lascia tutte le questioni difficili · La Russia ha attirato gli stranieri a combattere in Ucraina»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--17_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-17 11:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Difesa, l’Italia cresce più di Francia e Germania e guida le acquisizioni](https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-AJgdXioC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** L’industria italiana della difesa ha chiuso il 2025 con 24,2 miliardi di euro di ricavi, il 9,5% in più rispetto all’anno precedente. È il dato principale del report sul Sistema...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🇪🇺 Unione Europea & Policy` [Pubblicità o speranza? Il piano decennale di Burnham](https://www.politico.eu/podcast/politics-at-sam-and-annes/hype-or-hope-burnhams-10-year-plan/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `⚡ Futuro & Deep Tech` [Questi 10 grafici mostrano cosa è cambiato nell’intelligenza artificiale nel 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** È stato un anno pazzesco per l’intelligenza artificiale. La tecnologia viene utilizzata per lanciare massicci attacchi informatici in tutto il mondo, risolvere alcuni dei problemi più difficili in matematica e persino migliorarsi. Allo stesso tempo, il boom dell’intelligenza artificiale continua a concentrare il potere tra una manciata di paesi e aziende, con la Cina che sta rapidamente recuperando terreno…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🏦 Mercati Globali` [Il produttore di Jeep Stellantis resta indietro rispetto a Renault in termini di capitalizzazione di mercato a causa della concorrenza cinese](https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il produttore di Jeep Stellantis prevede di fermare temporaneamente gli stabilimenti nordamericani per ridurre i costi e le scorte mentre aumentano i declassamenti di Wall Street.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-17 10:00 CET`_
