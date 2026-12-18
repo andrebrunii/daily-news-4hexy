@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-18 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Luigi Mangione chiede scusa in aula, 'mi dispiace'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/luigi-mangione-chiede-scusa-in-aula-mi-dispiace_6b7c486c-b09f-4ccb-b091-b6949090bbc9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Il mio un gesto debole, sbagliato dire che io sono un eroe e Thompson il cattivo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [La Francia approva il bilancio 2027, ma resta lo spettro della crisi finanziaria](https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I problemi fiscali della Francia avranno una tregua, ma solo fino alle elezioni presidenziali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Cos'è la vita?: una conversazione dal vivo](https://bigthink.com/series/conversations/what-is-life-a-live-conversation/)** — *(Big Think)*
+  - 📌 **Sintesi:** Come risponderesti alla domanda “Cos’è la vita?” È ciò che abbiamo chiesto ad alcune delle menti più brillanti del mondo per il nostro primo numero cartaceo della Domanda dell’anno. Siamo andati in diretta per portarvi dietro le quinte della rivista e approfondire questa complessa questione. L'astrofisico Adam Frank e la filosofa Agnes Callard si sono uniti al produttore esecutivo di Big Think Dan...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Microsoft anticipa la sua tempistica per la transizione di prodotti e servizi critici alla crittografia post-quantistica e alla crittografia ibrida dal 2029 alla fine del 2027 (Greg Otto/CyberScoop)](https://www.techmeme.com/261218/p33#a261218p33)** — *(Techmeme)*
+  - 📌 **Sintesi:** Greg Otto / CyberScoop: Microsoft anticipa la sua tempistica per la transizione di prodotti e servizi critici alla crittografia post-quantistica e alla crittografia ibrida dal 2029 alla fine del 2027 — Citando un panorama delle minacce accelerato dall'intelligenza artificiale, Microsoft anticipa la scadenza della migrazione alla fine del 2027 e si unisce a un'alleanza della Linux Foundation per standardizzare il passaggio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-18 21:00 CET`_

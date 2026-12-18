@@ -750,7 +750,11 @@
     "4babd0065c69d0f7": "2026-12-18",
     "cd682059e853e6a5": "2026-12-18",
     "ed6f825e8523e35c": "2026-12-18",
-    "1a1b989f8d4757c8": "2026-12-18"
+    "1a1b989f8d4757c8": "2026-12-18",
+    "adf13e9b3a607311": "2026-12-18",
+    "38b298804864673f": "2026-12-18",
+    "a4da63e12e83067c": "2026-12-18",
+    "84da9e8a72530052": "2026-12-18"
   },
   "stories": [
     {
@@ -10449,6 +10453,58 @@
       "content_hash": "d79650e451fc5a4c",
       "title_tokens": "bagliore chiave collana foxfire glow green key legno necklace verde wooden",
       "all_tokens": "bagliore chemical chiave chimiche collana decaying decomposizione emettono emit feed foxfire funghi fungi generano generate glow green key legno necklace nutrono reactions reazioni verde wood wooden",
+      "update_count": 0
+    },
+    {
+      "key": "adf13e9b3a607311",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/luigi-mangione-chiede-scusa-in-aula-mi-dispiace_6b7c486c-b09f-4ccb-b091-b6949090bbc9.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 22:00 CET",
+      "published_iso": "2026-12-18T22:00:00",
+      "title_orig": "Luigi Mangione chiede scusa in aula, 'mi dispiace'",
+      "title_it": "Luigi Mangione chiede scusa in aula, 'mi dispiace'",
+      "content_hash": "0c3753dcec2c6860",
+      "title_tokens": "aula chiede dispiace luigi mangione scusa",
+      "all_tokens": "aula cattivo chiede debole dire dispiace eroe gesto luigi mangione mio sbagliato scusa thompson",
+      "update_count": 0
+    },
+    {
+      "key": "38b298804864673f",
+      "url_norm": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 22:00 CET",
+      "published_iso": "2026-12-18T22:00:00",
+      "title_orig": "France passes 2027 budget, but specter of financial crisis remains",
+      "title_it": "La Francia approva il bilancio 2027, ma resta lo spettro della crisi finanziaria",
+      "content_hash": "62c11b778057ef78",
+      "title_tokens": "2027 approva bilancio budget crisi crisis financial finanziaria france francia passes remains resta specter spettro",
+      "all_tokens": "2027 approva avranno bilancio budget crisi crisis election elezioni financial finanziaria fino fiscal fiscali france francia passes presidential presidenziali problemi remains reprieve resta specter spettro tregua until woes",
+      "update_count": 0
+    },
+    {
+      "key": "a4da63e12e83067c",
+      "url_norm": "https://bigthink.com/series/conversations/what-is-life-a-live-conversation",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 22:00 CET",
+      "published_iso": "2026-12-18T22:00:00",
+      "title_orig": "What Is Life?: A live conversation",
+      "title_it": "Cos'è la vita?: una conversazione dal vivo",
+      "content_hash": "f7882e96757fec27",
+      "title_tokens": "conversation conversazione cos life live vita vivo",
+      "all_tokens": "adam agnes alcune andati answer approfondire asked astrofisico astrophysicist behind big brightest brillanti callard cartaceo chiesto ciò complessa complex conversation conversazione cos dan deeper dell dietro dig diretta domanda esecutivo ever executive filosofa frank issue joined life live magazine menti minds mondo nostro numero philosopher portarvi primo print producer produttore question questione quinte risponderesti rivista scenes siamo think uniti vita vivo went world",
+      "update_count": 0
+    },
+    {
+      "key": "84da9e8a72530052",
+      "url_norm": "https://www.techmeme.com/261218/p33",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 22:00 CET",
+      "published_iso": "2026-12-18T22:00:00",
+      "title_orig": "Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop)",
+      "title_it": "Microsoft anticipa la sua tempistica per la transizione di prodotti e servizi critici alla crittografia post-quantistica e alla crittografia ibrida dal 2029 alla fine del 2027 (Greg Otto/CyberScoop)",
+      "content_hash": "1020ec2e60bd04c9",
+      "title_tokens": "2027 2029 anticipa critical critici crittografia cryptography cyberscoop end fine greg hybrid ibrida microsoft moves otto post prodotti products quantistica quantum services servizi tempistica timeline transition transizione",
+      "all_tokens": "2027 2029 accelerated accelerato alleanza alliance anticipa artificiale citando citing critical critici crittografia cryptography cyberscoop dall deadline end fine foundation greg hybrid ibrida intelligenza joins landscape linux microsoft migration migrazione minacce moves otto panorama passaggio post prodotti products quantistica quantum scadenza services servizi standardize standardizzare switch tempistica threat timeline transition transizione unisce",
       "update_count": 0
     }
   ]
