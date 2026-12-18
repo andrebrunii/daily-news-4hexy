@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026
 ### «La tavola rotonda festiva di POLITICO: le palline del bilancio europeo; Telefonata Meloni-Eisenkot: Roma frena sulle sanzioni, ma Gaza resta · Fonti: diverse megabanche statunitensi sospettano che dietro molti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-18 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Consiglio federale contro AfD – La procedura di divieto arriva adesso?](https://www.politico.eu/podcast/berlin-playbook-podcast/bundesrat-vs-afd-kommt-jetzt-das-verbotsverfahren/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L’ultima seduta del Consiglio federale dell’anno contiene materiale esplosivo: un gruppo di lavoro interstatale dovrebbe esaminare una procedura di divieto dell’AfD, mentre Ulrich Siegmund, tra tutti, siede per la prima volta in seduta plenaria. Rasmus Buchsteiner analizza la costellazione e mostra perché l'argomento apre profonde divisioni. Dal forte sostenitore...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Petrobras studia dati sismici del Golfo del Messico per un'intesa con Pemex](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/petrobras-studia-dati-sismici-del-golfo-del-messico-per-unintesa_dc3de13f-33dd-4f89-8dda-ae3f63d1953d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'ad Chambriard conferma accordi di riservatezza, 'l'alleanza sta evolvendo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏦 Mercati Globali` [I futures Nasdaq-100 scivolano, trascinati al ribasso dal crollo post-utili di Micron: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Giovedì gli indici principali hanno registrato un forte rialzo, con il Nasdaq Composite che ha guadagnato oltre il 4%.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Oltre una dozzina di rivenditori australiani, incluso il fornitore di articoli per l'outdoor Kathmandu, hanno rivelato fughe di dati che sostengono derivino da un attacco alla piattaforma di gestione delle recensioni Yotpo (Angus Whitley/Bloomberg)](https://www.techmeme.com/261217/p69#a261217p69)** — *(Techmeme)*
+  - 📌 **Sintesi:** Angus Whitley / Bloomberg: Oltre una dozzina di rivenditori australiani, incluso il fornitore di articoli per l'outdoor Kathmandu, hanno rivelato fughe di dati che sostengono derivino da un attacco alla piattaforma di gestione delle recensioni Yotpo - Un numero crescente di attacchi hacker alle aziende australiane viene ricondotto a un fornitore di servizi di terze parti di cui poche persone nel paese hanno mai sentito parlare: Yotpo Ltd.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-18 05:00 CET`_
