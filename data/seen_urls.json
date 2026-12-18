@@ -714,7 +714,11 @@
     "bbbac936ace041cd": "2026-12-18",
     "dc0208810b110e44": "2026-12-18",
     "dcc58268b86e29e5": "2026-12-18",
-    "5e30b71c4721ed60": "2026-12-18"
+    "5e30b71c4721ed60": "2026-12-18",
+    "baee114d6ba7b808": "2026-12-18",
+    "e43206d49902433d": "2026-12-18",
+    "d6f5c4cfbd267b1c": "2026-12-18",
+    "f469734a0d86189a": "2026-12-18"
   },
   "stories": [
     {
@@ -9945,6 +9949,58 @@
       "content_hash": "40a8239d4918b90f",
       "title_tokens": "attacchi attacks beyond brent dollari estendono holds hormuz iranian iraniane near oil petroliere petrolio quasi spread strait stretto tanker vale",
       "all_tokens": "attacchi attacks aumento beyond brent buona concerns dipped disruptions dollari estendono fornitura friday gains guadagni holds hormuz interruzioni iranian iraniane near oil petroliere petrolio poiché preoccupazioni prezzi prices quasi remained renewed rimasti rinnovato scesi settimanali spread strada strait stretto supply surge tanker track vale venerdì weekly",
+      "update_count": 0
+    },
+    {
+      "key": "baee114d6ba7b808",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/senato-tedesco-crea-commissione-per-valutare-messa-al-bando-afd_dd166437-dd14-405e-89f5-9206d5ddbeee.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 13:00 CET",
+      "published_iso": "2026-12-18T13:00:00",
+      "title_orig": "Senato tedesco crea commissione per valutare messa al bando Afd",
+      "title_it": "Senato tedesco crea commissione per valutare messa al bando Afd",
+      "content_hash": "7405785bee07191e",
+      "title_tokens": "afd bando commissione crea messa senato tedesco valutare",
+      "all_tokens": "afd bando commissione crea decisione grande maggioranza messa passata senato sostegno tedesco valutare",
+      "update_count": 0
+    },
+    {
+      "key": "e43206d49902433d",
+      "url_norm": "https://www.ilpost.it/2026/12/18/repubblicani-trump-ribellioni",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 13:00 CET",
+      "published_iso": "2026-12-18T13:00:00",
+      "title_orig": "Le prime ribellioni dei Repubblicani contro Trump",
+      "title_it": "Le prime ribellioni dei Repubblicani contro Trump",
+      "content_hash": "2cda23cac5af0797",
+      "title_tokens": "prime repubblicani ribellioni trump",
+      "all_tokens": "controllo diminuendo epstein mostrano nvidia partito presidente prime repubblicani ribellioni sta trump",
+      "update_count": 0
+    },
+    {
+      "key": "d6f5c4cfbd267b1c",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04046-3",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 13:00 CET",
+      "published_iso": "2026-12-18T13:00:00",
+      "title_orig": "Magical leaves and dug-up poetry: Books in brief",
+      "title_it": "Foglie magiche e poesia dissotterrata: libri in breve",
+      "content_hash": "6884f77030c26395",
+      "title_tokens": "books breve brief dissotterrata dug foglie leaves libri magical magiche poesia poetry",
+      "all_tokens": "andrew best books breve brief cinque dissotterrata dug five foglie leaves libri magical magiche migliori picks poesia poetry recensisce reviews robinson scelte science scientifiche",
+      "update_count": 0
+    },
+    {
+      "key": "f469734a0d86189a",
+      "url_norm": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 13:00 CET",
+      "published_iso": "2026-12-18T13:00:00",
+      "title_orig": "Doulas at the threshold",
+      "title_it": "Doula sulla soglia",
+      "content_hash": "b5d1523edb6cffd1",
+      "title_tokens": "doula doulas soglia threshold",
+      "all_tokens": "against childbirth ciascuna contrappone doula doulas each guerra half imparato learned metà natalità pits rischio risk safety sees sicurezza side soglia sovereignty sovranità threshold vede war",
       "update_count": 0
     }
   ]

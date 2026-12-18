@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-18 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Senato tedesco crea commissione per valutare messa al bando Afd](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/senato-tedesco-crea-commissione-per-valutare-messa-al-bando-afd_dd166437-dd14-405e-89f5-9206d5ddbeee.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La decisione è passata con il sostegno di una grande maggioranza
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [Le prime ribellioni dei Repubblicani contro Trump](https://www.ilpost.it/2026/12/18/repubblicani-trump-ribellioni/)** — *(Il Post)*
+  - 📌 **Sintesi:** Sui casi Epstein e Nvidia: mostrano che il controllo del presidente sul suo partito sta diminuendo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🧬 Scienza & Scoperte` [Foglie magiche e poesia dissotterrata: libri in breve](https://www.nature.com/articles/d41586-026-04046-3)** — *(Nature Research)*
+  - 📌 **Sintesi:** Andrew Robinson recensisce cinque delle migliori scelte scientifiche.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `🏛️ Filosofia & Idee` [Doula sulla soglia](https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** La guerra per la natalità contrappone la sicurezza alla sovranità. Sono una doula e ho imparato che ciascuna parte vede solo la metà del rischio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-18 12:00 CET`_
