@@ -742,7 +742,11 @@
     "6ffe7256c20193ed": "2026-12-18",
     "87aa633f894c62bd": "2026-12-18",
     "acf87bf5e3e95274": "2026-12-18",
-    "b63a9216bbe5cb55": "2026-12-18"
+    "b63a9216bbe5cb55": "2026-12-18",
+    "7a3a300deff58ccb": "2026-12-18",
+    "64ee8bbf75aa6808": "2026-12-18",
+    "c35e590b92a38318": "2026-12-18",
+    "1e6aadb110af101e": "2026-12-18"
   },
   "stories": [
     {
@@ -10324,6 +10328,71 @@
       "content_hash": "118f75b1bdec2af5",
       "title_tokens": "analisti borsa cauti chiude minimo rialzo stellantis storico",
       "all_tokens": "2027 analisti borsa cassa cauti chiude dubbi intervenga meloni minimo positiva rialzo ritorno sindacati stellantis storico",
+      "update_count": 0
+    },
+    {
+      "key": "87aa633f894c62bd",
+      "url_norm": "https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 19:00 CET",
+      "published_iso": "2026-12-18T19:00:00",
+      "title_orig": "EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists",
+      "title_it": "I legislatori dell'UE chiedono alla Commissione di agire dopo che lo spyware ha preso di mira 2 giornalisti di POLITICO",
+      "content_hash": "74d1b28994831bed",
+      "title_tokens": "act agire call chiedono commission commissione dell giornalisti journalists lawmakers legislatori mira politico preso spyware targets",
+      "all_tokens": "act against agire attacco attack call chiedono commission commissione condannato condemned dell deputati freedom giornalisti intrusive intrusivi journalists lawmakers legislatori libertà meps mira politico preso press sorveglianza spyware stampa strumenti surveillance targets tools uso",
+      "update_count": 0
+    },
+    {
+      "key": "7a3a300deff58ccb",
+      "url_norm": "https://www.ilsole24ore.com/art/pubblicita-massimo-ghedini-lascia-discovery-media-ajhwqhqc",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 20:00 CET",
+      "published_iso": "2026-12-18T20:00:00",
+      "title_orig": "Pubblicità, Massimo Ghedini lascia Discovery Media",
+      "title_it": "Pubblicità, Massimo Ghedini lascia Discovery Media",
+      "content_hash": "965c380fe6a26f3f",
+      "title_tokens": "discovery ghedini lascia massimo media pubblicità",
+      "all_tokens": "ambizioni avuto cambio compito concessionaria discovery ghedini gruppo italiana lascia massimo media polo pubblicitaria pubblicità ricavi terzo tradurre vertice",
+      "update_count": 0
+    },
+    {
+      "key": "64ee8bbf75aa6808",
+      "url_norm": "https://www.ilpost.it/2026/12/18/profilo-senatore-john-kennedy-audizioni",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 20:00 CET",
+      "published_iso": "2026-12-18T20:00:00",
+      "title_orig": "Il senatore statunitense che tutti temono alle audizioni",
+      "title_it": "Il senatore statunitense che tutti temono alle audizioni",
+      "content_hash": "3009c4d76054da29",
+      "title_tokens": "audizioni senatore statunitense temono",
+      "all_tokens": "audizioni battute chiunque difficoltà dirette domande john kennedy mette repubblicano senatore statunitense temono umilianti",
+      "update_count": 0
+    },
+    {
+      "key": "c35e590b92a38318",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 20:00 CET",
+      "published_iso": "2026-12-18T20:00:00",
+      "title_orig": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "title_it": "Decine di critici dell'ICE potrebbero essere smascherati poiché il giudice rifiuta di bloccare le richieste di dati",
+      "content_hash": "07e252d4a04b0a09",
+      "title_tokens": "bloccare block critici critics data dati decine declines dell demands dozens giudice ice judge poiché potrebbero richieste rifiuta smascherati unmasked",
+      "all_tokens": "anonimi anonymous avrà bloccare block cercare critici critics data dati dato decine declines dell demands dhs dozens finché giudice ice judge look names nomi okays otterrà poiché potrebbero potrà richieste rifiuta smascherati unmasked until",
+      "update_count": 0
+    },
+    {
+      "key": "1e6aadb110af101e",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/18/blitz-sul-condono-fallisce-protesta-delle-opposizioni-in-parlamento_6fea1700-c81f-43e8-932e-61a125f4e8db.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 20:00 CET",
+      "published_iso": "2026-12-18T20:00:00",
+      "title_orig": "Blitz sul condono fallisce, protesta delle opposizioni in Parlamento",
+      "title_it": "Blitz sul condono fallisce, protesta delle opposizioni in Parlamento",
+      "content_hash": "b738c09b6b6ef809",
+      "title_tokens": "blitz condono fallisce opposizioni parlamento protesta",
+      "all_tokens": "avrebbe blitz condono confini emendamento esteso fallisce manovra opposizioni parlamento protesta ritirato sanatoria",
       "update_count": 0
     }
   ]
