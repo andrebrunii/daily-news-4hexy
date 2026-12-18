@@ -730,7 +730,11 @@
     "e8543a5f0f5631b5": "2026-12-18",
     "7932f48030ece401": "2026-12-18",
     "5dab118ee9d54fef": "2026-12-18",
-    "268b85d25f533f28": "2026-12-18"
+    "268b85d25f533f28": "2026-12-18",
+    "80775c68abd5fd96": "2026-12-18",
+    "3ce2c49ee35ec935": "2026-12-18",
+    "159891e967de437a": "2026-12-18",
+    "7beb52dbb75788d4": "2026-12-18"
   },
   "stories": [
     {
@@ -10169,6 +10173,58 @@
       "content_hash": "d2058d74622c4ce6",
       "title_tokens": "avvio borsa europa milano street tiene wall",
       "all_tokens": "avvio bene borsa debole dollaro euro europa fincantieri milano negativa stellantis street tiene wall",
+      "update_count": 0
+    },
+    {
+      "key": "80775c68abd5fd96",
+      "url_norm": "https://www.politico.eu/article/mauritius-push-chagos-islands-deal-2027",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 17:00 CET",
+      "published_iso": "2026-12-18T17:00:00",
+      "title_orig": "Mauritius pushes for Chagos Islands deal early in new year",
+      "title_it": "Mauritius spinge per un accordo con le Isole Chagos all’inizio del nuovo anno",
+      "content_hash": "0b35ecf506613461",
+      "title_tokens": "accordo chagos deal early inizio islands isole mauritius pushes spinge",
+      "all_tokens": "accordo base chagos colloqui deal diego early fase garcia host incontro inizio islands isole london londra mauritius militare military ospitano pushes regno spinge stalling stallo status talks uniti unito washington",
+      "update_count": 0
+    },
+    {
+      "key": "3ce2c49ee35ec935",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/18/shimosuwa-e-varese-il-canottaggio-unisce-giappone-e-italia_2c8da001-f60f-47af-851a-263b7b6e5f98.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 17:00 CET",
+      "published_iso": "2026-12-18T17:00:00",
+      "title_orig": "Shimosuwa e Varese, il canottaggio unisce Giappone e Italia",
+      "title_it": "Shimosuwa e Varese, il canottaggio unisce Giappone e Italia",
+      "content_hash": "f6c066f07c1e51ff",
+      "title_tokens": "canottaggio giappone italia shimosuwa unisce varese",
+      "all_tokens": "ansa canottaggio gemellaggio giappone italia miyasaka scambi scuole shimosuwa sindaco turismo unisce varese",
+      "update_count": 0
+    },
+    {
+      "key": "159891e967de437a",
+      "url_norm": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 17:00 CET",
+      "published_iso": "2026-12-18T17:00:00",
+      "title_orig": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "title_it": "Per anni gli smartphone sono stati utilizzati a due mani: gli ampi pieghevoli lo rendono ufficiale",
+      "content_hash": "210ec1abcf49fe60",
+      "title_tokens": "ampi devices due foldables handed mani official pieghevoli rendono smartphone smartphones ufficiale utilizzati wide",
+      "all_tokens": "ampi devices due foldables handed mani mano obsolete obsoleto official pieghevoli rendono smartphone smartphones sola ufficiale uso utilizzati wide",
+      "update_count": 0
+    },
+    {
+      "key": "7beb52dbb75788d4",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/18/la-fiducia-dei-consumatori-usa-sale-a-564-sopra-le-attese_6ca8f118-f2a2-467e-ae8c-97c3cb3d7121.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 17:00 CET",
+      "published_iso": "2026-12-18T17:00:00",
+      "title_orig": "La fiducia dei consumatori Usa sale a 56,4, sopra le attese",
+      "title_it": "La fiducia dei consumatori Usa sale a 56,4, sopra le attese",
+      "content_hash": "a7cf1355b11057ad",
+      "title_tokens": "attese consumatori fiducia sale usa",
+      "all_tokens": "attese consumatori dicembre fiducia indice mese michigan sale usa",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-18 17:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Mauritius spinge per un accordo con le Isole Chagos all’inizio del nuovo anno](https://www.politico.eu/article/mauritius-push-chagos-islands-deal-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I colloqui tra Washington, Londra e Mauritius sono in fase di stallo sullo status delle isole che ospitano l’incontro tra Regno Unito e Stati Uniti. base militare Diego Garcia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Shimosuwa e Varese, il canottaggio unisce Giappone e Italia](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/18/shimosuwa-e-varese-il-canottaggio-unisce-giappone-e-italia_2c8da001-f60f-47af-851a-263b7b6e5f98.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il sindaco Miyasaka all'ANSA, 'scambi tra scuole e turismo dopo gemellaggio'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💻 Tecnologia & Cyber` [Per anni gli smartphone sono stati utilizzati a due mani: gli ampi pieghevoli lo rendono ufficiale](https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** L'uso con una sola mano è obsoleto?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💶 Macro & Finanza UE` [La fiducia dei consumatori Usa sale a 56,4, sopra le attese](https://www.ansa.it/sito/notizie/economia/2026/12/18/la-fiducia-dei-consumatori-usa-sale-a-564-sopra-le-attese_6ca8f118-f2a2-467e-ae8c-97c3cb3d7121.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** L'indice Michigan del mese di dicembre
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-18 16:00 CET`_
