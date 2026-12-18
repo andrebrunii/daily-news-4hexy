@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026
-### «Zelenskyj ha rinunciato a Trump; La fase caotica della sicurezza informatica è arrivata · Fonti: diverse megabanche statunitensi sospettano che dietro molti»
+### «La tavola rotonda festiva di POLITICO: le palline del bilancio europeo; Telefonata Meloni-Eisenkot: Roma frena sulle sanzioni, ma Gaza resta · Fonti: diverse megabanche statunitensi sospettano che dietro molti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-18 05:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Telefonata Meloni-Eisenkot: Roma frena sulle sanzioni, ma Gaza resta una questione aperta](https://it.euronews.com/2026/12/17/telefonata-meloni-eisenkot-roma-frena-sulle-sanzioni-ma-gaza-resta-una-questione-aperta)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** La premier conferma la vicinanza italiana al nuovo governo israeliano, dopo la fine dell'era Netanyahu, ma mette sul tavolo anche l'emergenza umanitaria nella Striscia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [La tavola rotonda festiva di POLITICO: le palline del bilancio europeo e i propositi per il nuovo anno](https://www.politico.eu/podcast/brussels-playbook-podcast/politicos-festive-roundtable-europes-budget-baubles-and-new-years-resolutions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Non è il regalo di Natale che i leader europei speravano. Un vertice cancellato, inteso a concordare un nuovo bilancio a lungo termine, ha lasciato Bruxelles e le capitali nel limbo. Con l’avvicinarsi delle elezioni cruciali in Francia, Italia e Polonia, il nuovo anno porterà una svolta? La conduttrice Anne McElvoy esamina come stanno le cose […]
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[3] `💶 Macro & Finanza UE` [Bank of Japan alza i tassi all'1,50%, ai massimi dal 1995](https://www.ansa.it/sito/notizie/economia/2026/12/18/bank-of-japan-alza-i-tassi-all150-ai-massimi-dal-1995_71345022-8423-4d8f-a89b-a63730068299.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Terzo rialzo del 2026, non accadeva dal 1989. Attesi altri ritocchi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Uno sguardo al crescente settore africano della "gold farming", dove i giocatori cinesi pagano i giovani africani per giocare ai videogiochi per loro, esternalizzando attività come la raccolta di bottini (BBC)](https://www.techmeme.com/261217/p68#a261217p68)** — *(Techmeme)*
+  - 📌 **Sintesi:** BBC: Uno sguardo al crescente settore africano della “gold farming”, dove i giocatori cinesi pagano i giovani africani per giocare ai videogiochi per loro, esternalizzando compiti come la raccolta di bottini – il gioco online è esploso in popolarità in tutta l’Africa negli ultimi anni – e ora si sta rivelando un modo per guadagnare denaro.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-18 04:00 CET`_

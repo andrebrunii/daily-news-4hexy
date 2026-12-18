@@ -682,7 +682,11 @@
     "db6c728baa1f7dc0": "2026-12-18",
     "3675a6b645267b77": "2026-12-18",
     "016285420fc93920": "2026-12-18",
-    "bc330b7b37940b6c": "2026-12-18"
+    "bc330b7b37940b6c": "2026-12-18",
+    "9af7d878b148bbaf": "2026-12-18",
+    "ba3c4ea8136dead6": "2026-12-18",
+    "668157b71119e04f": "2026-12-18",
+    "115816dece72fd3c": "2026-12-18"
   },
   "stories": [
     {
@@ -9497,6 +9501,58 @@
       "content_hash": "16f3577e6422b877",
       "title_tokens": "azioni batte beats continuano drops earnings micron poiché quadruples quadruplicati revenue ricavi scendere stock utili",
       "all_tokens": "artificiale aumenti azioni batte beats bel continuano crescita demand domanda dovuta drops due earnings growth hikes impennata intelligenza memoria memory mezzo micron midst poiché prezzi price quadruples quadruplicati revenue ricavi scendere stock surge utili",
+      "update_count": 0
+    },
+    {
+      "key": "9af7d878b148bbaf",
+      "url_norm": "https://it.euronews.com/2026/12/17/telefonata-meloni-eisenkot-roma-frena-sulle-sanzioni-ma-gaza-resta-una-questione-aperta",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 05:00 CET",
+      "published_iso": "2026-12-18T05:00:00",
+      "title_orig": "Telefonata Meloni-Eisenkot: Roma frena sulle sanzioni, ma Gaza resta una questione aperta",
+      "title_it": "Telefonata Meloni-Eisenkot: Roma frena sulle sanzioni, ma Gaza resta una questione aperta",
+      "content_hash": "34b648f4e7bb9653",
+      "title_tokens": "aperta eisenkot frena gaza meloni questione resta roma sanzioni telefonata",
+      "all_tokens": "aperta conferma dell eisenkot emergenza fine frena gaza governo israeliano italiana meloni mette netanyahu premier questione resta roma sanzioni striscia tavolo telefonata umanitaria vicinanza",
+      "update_count": 0
+    },
+    {
+      "key": "ba3c4ea8136dead6",
+      "url_norm": "https://www.politico.eu/podcast/brussels-playbook-podcast/politicos-festive-roundtable-europes-budget-baubles-and-new-years-resolutions",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 05:00 CET",
+      "published_iso": "2026-12-18T05:00:00",
+      "title_orig": "POLITICO’s festive roundtable: Europe’s budget baubles and New Year’s resolutions",
+      "title_it": "La tavola rotonda festiva di POLITICO: le palline del bilancio europeo e i propositi per il nuovo anno",
+      "content_hash": "483285f3a86f4fe2",
+      "title_tokens": "baubles bilancio budget europe europeo festiva festive palline politico propositi resolutions rotonda roundtable tavola",
+      "all_tokens": "agree anne avvicinarsi baubles bilancio breakthrough brussels bruxelles budget canceled cancellato capitali capitals christmas concordare conduttrice cose crucial cruciali deliver elections elezioni esamina europe europei europeo festiva festive france francia hoped host inteso italia italy lasciato leader leaders left limbo long looks lungo mcelvoy meant natale palline poland politico polonia porterà present propositi regalo resolutions rotonda roundtable speravano stanno summit svolta tavola term termine things vertice view",
+      "update_count": 0
+    },
+    {
+      "key": "668157b71119e04f",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bank-of-japan-alza-i-tassi-all150-ai-massimi-dal-1995_71345022-8423-4d8f-a89b-a63730068299.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 05:00 CET",
+      "published_iso": "2026-12-18T05:00:00",
+      "title_orig": "Bank of Japan alza i tassi all'1,50%, ai massimi dal 1995",
+      "title_it": "Bank of Japan alza i tassi all'1,50%, ai massimi dal 1995",
+      "content_hash": "e12252af664c42f8",
+      "title_tokens": "1995 alza bank japan massimi tassi",
+      "all_tokens": "1989 1995 2026 accadeva alza attesi bank japan massimi rialzo ritocchi tassi terzo",
+      "update_count": 0
+    },
+    {
+      "key": "115816dece72fd3c",
+      "url_norm": "https://www.techmeme.com/261217/p68",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 05:00 CET",
+      "published_iso": "2026-12-18T05:00:00",
+      "title_orig": "A look at Africa's growing \"gold farming\" industry, where Chinese gamers pay young Africans to play video games for them, outsourcing tasks like collecting loot (BBC)",
+      "title_it": "Uno sguardo al crescente settore africano della \"gold farming\", dove i giocatori cinesi pagano i giovani africani per giocare ai videogiochi per loro, esternalizzando attività come la raccolta di bottini (BBC)",
+      "content_hash": "269ded32ab4f0760",
+      "title_tokens": "africa africani africano africans attività bbc bottini chinese cinesi collecting crescente dove esternalizzando farming gamers games giocare giocatori giovani gold growing industry like look loot outsourcing pagano pay play raccolta settore sguardo tasks video videogiochi young",
+      "all_tokens": "across africa africani africano africans attività bbc bottini chinese cinesi collecting compiti crescente denaro dove earning esploso esternalizzando exploded farming gamers games gaming giocare giocatori gioco giovani gold growing guadagnare industry like look loot modo money online outsourcing pagano pay play popolarità popularity proving raccolta recent rivelando settore sguardo sta tasks tutta ultimi video videogiochi young",
       "update_count": 0
     }
   ]
