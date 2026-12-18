@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-19 00:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Luigi Mangione condannato a oltre 35 anni di carcere per l'omicidio dell'amministratore delegato della sanità](https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La sentenza è arrivata dopo una giornata emozionante in tribunale in cui la famiglia di Brian Thompson ha spiegato dettagliatamente il proprio dolore e Mangione ha offerto scuse dettagliate per l'omicidio mirato.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Trump avverte Seul, 'ritireremo le truppe se non salderete il deficit con gli Usa'](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/18/trump-avverte-seul-ritireremo-le-truppe-se-non-salderete-il-deficit-con-gli_36c76ef9-6f85-42e9-bbc6-dc24e473d5d3.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Speriamo di trovare una soluzione'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Anthropic sale del 12% chiudendo per la prima volta sopra i 2mila miliardi di dollari di capitalizzazione di mercato](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-18 23:00 CET).
+  - 📌 **Sintesi:** Anthropic ha effettuato un'IPO record a novembre, ma il trading ha avuto un inizio difficile dopo il suo debutto al Nasdaq.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🤖 IA & Frontiera Tech` [Neel Nanda, a capo del team di interpretazione di Google DeepMind, si dimette per unirsi al METR, chiede di stimolare lo sviluppo dell'intelligenza artificiale e mette in guardia da una "Chernobyl dell'intelligenza artificiale" (Nick Robins-Early/The Guardian)](https://www.techmeme.com/261218/p39#a261218p39)** — *(Techmeme)*
+  - 📌 **Sintesi:** Nick Robins-Early / The Guardian: Neel Nanda, a capo del team di interpretazione di Google DeepMind, si dimette per unirsi al METR, chiede di stimolare lo sviluppo dell'intelligenza artificiale e mette in guardia da una "Chernobyl dell'intelligenza artificiale" - Esclusivo: Neel Nanda ritiene che l'industria stia avanzando troppo velocemente e rischi di perdere la capacità di monitorare il funzionamento dei modelli di intelligenza artificiale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-18 23:00 CET`_
