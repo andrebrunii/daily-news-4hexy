@@ -726,7 +726,11 @@
     "8f2045358e82f140": "2026-12-18",
     "8fb2536b066b5e6b": "2026-12-18",
     "da59d38fba74caaf": "2026-12-18",
-    "7af994538e9f61a8": "2026-12-18"
+    "7af994538e9f61a8": "2026-12-18",
+    "e8543a5f0f5631b5": "2026-12-18",
+    "7932f48030ece401": "2026-12-18",
+    "5dab118ee9d54fef": "2026-12-18",
+    "268b85d25f533f28": "2026-12-18"
   },
   "stories": [
     {
@@ -10113,6 +10117,58 @@
       "content_hash": "8b95976f1d5b8524",
       "title_tokens": "arsenale maddalena militare nautica nell polo",
       "all_tokens": "accordo arsenale bagnoli demanio italia maddalena militare nautica nell polo praru regione sardegna",
+      "update_count": 0
+    },
+    {
+      "key": "e8543a5f0f5631b5",
+      "url_norm": "https://it.euronews.com/video/2026/12/18/a-beirut-scoppia-un-incendio-vicino-alla-sede-del-governo-durante-protesta-di-hezbollah",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 16:00 CET",
+      "published_iso": "2026-12-18T16:00:00",
+      "title_orig": "A Beirut scoppia un incendio vicino alla sede del governo durante protesta di Hezbollah",
+      "title_it": "A Beirut scoppia un incendio vicino alla sede del governo durante protesta di Hezbollah",
+      "content_hash": "96495e211f1a7fe9",
+      "title_tokens": "beirut durante governo hezbollah incendio protesta scoppia sede vicino",
+      "all_tokens": "artificio beirut durante esplosivi forze fuochi governo grand hezbollah incendio innescando lanciato protesta proteste scoppia sede serail sicurezza sostenitori vicino",
+      "update_count": 0
+    },
+    {
+      "key": "7932f48030ece401",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/zelensky-tregua-a-natale-buona-opportunita-per-cessate-il-fuoco-permanente_c9b968d9-16cc-4b1c-bede-6706e08c64df.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 16:00 CET",
+      "published_iso": "2026-12-18T16:00:00",
+      "title_orig": "Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'",
+      "title_it": "Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'",
+      "content_hash": "143b9363e4ab84af",
+      "title_tokens": "buona cessate fuoco natale opportunità permanente tregua zelensky",
+      "all_tokens": "buona cessate funzionare fuoco natale opportunità permanente russia tregua vuole zelensky",
+      "update_count": 0
+    },
+    {
+      "key": "5dab118ee9d54fef",
+      "url_norm": "https://bigthink.com/series/the-big-think-interview/entropy-life",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 16:00 CET",
+      "published_iso": "2026-12-18T16:00:00",
+      "title_orig": "The most important question in physics",
+      "title_it": "La domanda più importante in fisica",
+      "content_hash": "ecca4db3fb81e12d",
+      "title_tokens": "domanda fisica important importante physics question",
+      "all_tokens": "1944 answer aperiodic aperiodico asked attention attenzione carries chiese continua cos cosa crick cristallo crystal dead diceva dna domanda dovesse ereditarietà erwin esattamente exactly fisica genes geni gets guessed heredity idea immagazzinata important importante indirizzò intuì keeps less life living long lose meno morto mouse moving muoversi numero own perso physics pointed porta qualcosa question quindi riceve risposta schrödinger something stored tempo topo toward vita vivo watson",
+      "update_count": 0
+    },
+    {
+      "key": "268b85d25f533f28",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-milano-06-tiene-con-leuropa-dopo-lavvio-di-wall-street_b23c90fe-d909-4777-bb15-80c2a2306d01.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 16:00 CET",
+      "published_iso": "2026-12-18T16:00:00",
+      "title_orig": "Borsa: Milano (+0,6%) tiene con l'Europa dopo l'avvio di Wall street",
+      "title_it": "Borsa: Milano (+0,6%) tiene con l'Europa dopo l'avvio di Wall street",
+      "content_hash": "d2058d74622c4ce6",
+      "title_tokens": "avvio borsa europa milano street tiene wall",
+      "all_tokens": "avvio bene borsa debole dollaro euro europa fincantieri milano negativa stellantis street tiene wall",
       "update_count": 0
     }
   ]

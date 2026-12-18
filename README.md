@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026
 ### «Il segretario al commercio degli Stati Uniti respinge con feroce udienza; La tavola rotonda festiva di POLITICO: le palline del bilancio · Fonti: diverse megabanche statunitensi sospettano che dietro molti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-18 16:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [A Beirut scoppia un incendio vicino alla sede del governo durante protesta di Hezbollah](https://it.euronews.com/video/2026/12/18/a-beirut-scoppia-un-incendio-vicino-alla-sede-del-governo-durante-protesta-di-hezbollah)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Sostenitori di Hezbollah hanno lanciato fuochi d'artificio contro le forze di sicurezza a Beirut, innescando un incendio vicino al Grand Serail durante proteste su un caso di esplosivi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌍 Geopolitica & Mondo` [Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/zelensky-tregua-a-natale-buona-opportunita-per-cessate-il-fuoco-permanente_c9b968d9-16cc-4b1c-bede-6706e08c64df.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Può funzionare se anche la Russia lo vuole'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [La domanda più importante in fisica](https://bigthink.com/series/the-big-think-interview/entropy-life/)** — *(Big Think)*
+  - 📌 **Sintesi:** Un topo morto porta esattamente lo stesso numero di geni di uno vivo. Quindi cosa ha perso? Nel 1944, Erwin Schrödinger si chiese cos’è la vita e intuì che l’ereditarietà dovesse essere immagazzinata in un “cristallo aperiodico”, l’idea che indirizzò Watson e Crick verso il DNA. La sua risposta alla domanda riceve meno attenzione. Diceva che la vita è qualcosa che continua a muoversi molto tempo dopo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `💶 Macro & Finanza UE` [Borsa: Milano (+0,6%) tiene con l'Europa dopo l'avvio di Wall street](https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-milano-06-tiene-con-leuropa-dopo-lavvio-di-wall-street_b23c90fe-d909-4777-bb15-80c2a2306d01.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Bene Fincantieri, ancora negativa Stellantis (-3%). Debole l'euro contro il dollaro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-18 15:00 CET`_
