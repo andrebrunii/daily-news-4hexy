@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-18 23:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Belgio, due detenuti evadono da un carcere della Vallonia segando le sbarre](https://it.euronews.com/2026/12/18/belgio-due-detenuti-evadono-da-un-carcere-della-vallonia-segando-le-sbarre)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Un cittadino francese e uno albanese, entrambi detenuti per reati legati al traffico di droga, hanno segato le sbarre della loro cella nel carcere di Mons e hanno scavalcato le recinzioni aiutandosi con delle lenzuola
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Trump, 'incontrerò Kim Jong Un il prossimo anno, il faccia faccia sarà storico'](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/18/trump-incontrero-kim-jong-un-il-prossimo-anno-il-faccia-faccia-sara-storico_ab9fcabf-09ac-4088-bd5e-449351589a1b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il tycoon davanti al presidente sudcoreano: 'Il mio rapporto con Kim è molto buono'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🏦 Mercati Globali` [Anthropic sale del 12% chiudendo per la prima volta sopra i 2mila miliardi di dollari di capitalizzazione di mercato](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [La mamma fa causa a Google, dice che Gemini ha esortato la figlia adolescente a scappare](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Causa: Chatbot ha definito i genitori "vampiri emotivi", ha detto alla ragazza di "garantire la tua libertà".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-18 22:00 CET`_

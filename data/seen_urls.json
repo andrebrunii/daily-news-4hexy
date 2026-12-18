@@ -754,7 +754,11 @@
     "adf13e9b3a607311": "2026-12-18",
     "38b298804864673f": "2026-12-18",
     "a4da63e12e83067c": "2026-12-18",
-    "84da9e8a72530052": "2026-12-18"
+    "84da9e8a72530052": "2026-12-18",
+    "9040555eeeb50535": "2026-12-18",
+    "3b2c7c32238c82c7": "2026-12-18",
+    "33624c21843a0d9a": "2026-12-18",
+    "6111ee84da0efb2a": "2026-12-18"
   },
   "stories": [
     {
@@ -10505,6 +10509,58 @@
       "content_hash": "1020ec2e60bd04c9",
       "title_tokens": "2027 2029 anticipa critical critici crittografia cryptography cyberscoop end fine greg hybrid ibrida microsoft moves otto post prodotti products quantistica quantum services servizi tempistica timeline transition transizione",
       "all_tokens": "2027 2029 accelerated accelerato alleanza alliance anticipa artificiale citando citing critical critici crittografia cryptography cyberscoop dall deadline end fine foundation greg hybrid ibrida intelligenza joins landscape linux microsoft migration migrazione minacce moves otto panorama passaggio post prodotti products quantistica quantum scadenza services servizi standardize standardizzare switch tempistica threat timeline transition transizione unisce",
+      "update_count": 0
+    },
+    {
+      "key": "9040555eeeb50535",
+      "url_norm": "https://it.euronews.com/2026/12/18/belgio-due-detenuti-evadono-da-un-carcere-della-vallonia-segando-le-sbarre",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 23:00 CET",
+      "published_iso": "2026-12-18T23:00:00",
+      "title_orig": "Belgio, due detenuti evadono da un carcere della Vallonia segando le sbarre",
+      "title_it": "Belgio, due detenuti evadono da un carcere della Vallonia segando le sbarre",
+      "content_hash": "46fdefb76c29a06f",
+      "title_tokens": "belgio carcere detenuti due evadono sbarre segando vallonia",
+      "all_tokens": "aiutandosi albanese belgio carcere cella cittadino detenuti droga due entrambi evadono francese legati lenzuola mons reati recinzioni sbarre scavalcato segando segato traffico vallonia",
+      "update_count": 0
+    },
+    {
+      "key": "3b2c7c32238c82c7",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/18/trump-incontrero-kim-jong-un-il-prossimo-anno-il-faccia-faccia-sara-storico_ab9fcabf-09ac-4088-bd5e-449351589a1b.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 23:00 CET",
+      "published_iso": "2026-12-18T23:00:00",
+      "title_orig": "Trump, 'incontrerò Kim Jong Un il prossimo anno, il faccia faccia sarà storico'",
+      "title_it": "Trump, 'incontrerò Kim Jong Un il prossimo anno, il faccia faccia sarà storico'",
+      "content_hash": "b5ae173d2acd1d8b",
+      "title_tokens": "faccia incontrerò jong kim prossimo storico trump",
+      "all_tokens": "buono davanti faccia incontrerò jong kim mio presidente prossimo rapporto storico sudcoreano trump tycoon",
+      "update_count": 0
+    },
+    {
+      "key": "33624c21843a0d9a",
+      "url_norm": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 23:00 CET",
+      "published_iso": "2026-12-18T23:00:00",
+      "title_orig": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "title_it": "Anthropic sale del 12% chiudendo per la prima volta sopra i 2mila miliardi di dollari di capitalizzazione di mercato",
+      "content_hash": "7e675903c04325bc",
+      "title_tokens": "2mila above anthropic cap capitalizzazione chiudendo close dollari market mercato miliardi sale soars trillion",
+      "all_tokens": "2mila above anthropic cap capitalizzazione chiudendo close dollari market mercato miliardi sale soars trillion",
+      "update_count": 0
+    },
+    {
+      "key": "6111ee84da0efb2a",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 23:00 CET",
+      "published_iso": "2026-12-18T23:00:00",
+      "title_orig": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "title_it": "La mamma fa causa a Google, dice che Gemini ha esortato la figlia adolescente a scappare",
+      "content_hash": "3c20710e44f4a3a2",
+      "title_tokens": "adolescente away causa daughter esortato figlia gemini google mamma mom run scappare sues teen urged",
+      "all_tokens": "adolescente away called causa chatbot daughter definito detto emotional emotivi esortato figlia freedom garantire gemini genitori girl google lawsuit libertà mamma mom parents ragazza run scappare secure sues teen tua urged vampires vampiri your",
       "update_count": 0
     }
   ]
