@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-18 15:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [La Germania aumenterà i poteri dei suoi servizi segreti](https://www.ilpost.it/2026/12/18/germania-riforma-servizi-segreti/)** — *(Il Post)*
+  - 📌 **Sintesi:** È stata approvata una riforma che supera i limiti legati al passato nazista, e che si pone il problema dell'ascesa dell'estrema destra oggi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Eisenkot, 'fino al disarmo di Hamas, l'Idf rimarrà con forze ingenti dentro Gaza'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/eisenkot-fino-al-disarmo-di-hamas-lidf-rimarra-con-forze-ingenti-dentro_10b10c98-a1c5-41a6-9b6c-c83fdbaa7164.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'E' la polizza assicurativa dello Stato di Israele'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🔭 Ricerca & Spazio` [Gli ingegneri creano una nuova tecnologia audio rivoluzionaria che potrebbe trasformare la musica](https://www.sciencedaily.com/releases/2026/12/261217005658.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I ricercatori hanno sviluppato una tecnologia rivoluzionaria per gli altoparlanti che manipola le onde sonore nell'aria per produrre effetti audio ricchi e coinvolgenti senza parti in movimento. L’innovazione potrebbe aprire una frontiera completamente nuova nella produzione e nell’esecuzione musicale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `💶 Macro & Finanza UE` [Un polo per la nautica nell'ex arsenale militare di La Maddalena](https://www.ansa.it/sito/notizie/economia/2026/12/18/un-polo-per-la-nautica-nellex-arsenale-militare-di-la-maddalena_f7a87e1e-d073-44d3-9c88-caf6677fe68c.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Secondo accordo Praru in Italia tra Regione Sardegna e Demanio dopo quello di Bagnoli
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-18 14:00 CET`_

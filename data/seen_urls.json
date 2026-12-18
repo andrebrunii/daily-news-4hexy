@@ -722,7 +722,11 @@
     "1cfcc224e683d6c4": "2026-12-18",
     "1a42971f5508f37c": "2026-12-18",
     "0f936e570f80a1f8": "2026-12-18",
-    "6a1af99e0999ec64": "2026-12-18"
+    "6a1af99e0999ec64": "2026-12-18",
+    "8f2045358e82f140": "2026-12-18",
+    "8fb2536b066b5e6b": "2026-12-18",
+    "da59d38fba74caaf": "2026-12-18",
+    "7af994538e9f61a8": "2026-12-18"
   },
   "stories": [
     {
@@ -10044,6 +10048,71 @@
       "content_hash": "25c53adc3204328b",
       "title_tokens": "artificiale buildout dell end fine intelligenza micron offers offre rassicurazioni reassurance remains resta scetticismo skepticism sviluppo",
       "all_tokens": "alcun almost artificiale buildout corso current dell end entrate fine intelligenza intendere lasciato micron offers offre predicted previsto quarter quasi rallentamento rassicurazioni reassurance remains resta revenue scetticismo sight skepticism slowdown suggested sviluppo trimestre triple triplicheranno vista",
+      "update_count": 0
+    },
+    {
+      "key": "1a42971f5508f37c",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 14:00 CET",
+      "published_iso": "2026-12-18T14:00:00",
+      "title_orig": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "title_it": "L’Ucraina fa crollare il ponte russo verso la Crimea, dice il funzionario installato da Mosca",
+      "content_hash": "b2e6b47d2089f1cc",
+      "title_tokens": "bridge crimea crollare funzionario installato installed mosca moscow official ponte russian russo strikes ucraina ukraine",
+      "all_tokens": "bridge chiara crimea crollare damage danni entità extent ferroviari following funzionario installato installed mosca moscow official ponte russian russo scioperi seguito services servizi sospesi strikes suspended temporaneamente temporarily train ucraina ukraine unclear",
+      "update_count": 0
+    },
+    {
+      "key": "8f2045358e82f140",
+      "url_norm": "https://www.ilpost.it/2026/12/18/germania-riforma-servizi-segreti",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 15:00 CET",
+      "published_iso": "2026-12-18T15:00:00",
+      "title_orig": "La Germania aumenterà i poteri dei suoi servizi segreti",
+      "title_it": "La Germania aumenterà i poteri dei suoi servizi segreti",
+      "content_hash": "3054fa763ffb57fb",
+      "title_tokens": "aumenterà germania poteri segreti servizi",
+      "all_tokens": "approvata ascesa aumenterà dell destra estrema germania legati limiti nazista passato pone poteri problema riforma segreti servizi supera",
+      "update_count": 0
+    },
+    {
+      "key": "8fb2536b066b5e6b",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/eisenkot-fino-al-disarmo-di-hamas-lidf-rimarra-con-forze-ingenti-dentro_10b10c98-a1c5-41a6-9b6c-c83fdbaa7164.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 15:00 CET",
+      "published_iso": "2026-12-18T15:00:00",
+      "title_orig": "Eisenkot, 'fino al disarmo di Hamas, l'Idf rimarrà con forze ingenti dentro Gaza'",
+      "title_it": "Eisenkot, 'fino al disarmo di Hamas, l'Idf rimarrà con forze ingenti dentro Gaza'",
+      "content_hash": "e7d603472e7f1e6f",
+      "title_tokens": "dentro disarmo eisenkot fino forze gaza hamas idf ingenti rimarrà",
+      "all_tokens": "assicurativa dentro disarmo eisenkot fino forze gaza hamas idf ingenti israele polizza rimarrà",
+      "update_count": 0
+    },
+    {
+      "key": "da59d38fba74caaf",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 15:00 CET",
+      "published_iso": "2026-12-18T15:00:00",
+      "title_orig": "Engineers create revolutionary new sound technology that could transform music",
+      "title_it": "Gli ingegneri creano una nuova tecnologia audio rivoluzionaria che potrebbe trasformare la musica",
+      "content_hash": "a03ab6abc0e716df",
+      "title_tokens": "audio creano create engineers ingegneri music musica potrebbe revolutionary rivoluzionaria sound technology tecnologia transform trasformare",
+      "all_tokens": "air altoparlanti aprire aria audio coinvolgenti completamente creano create developed effects effetti engineers entirely esecuzione frontier frontiera immersive ingegneri innovation innovazione manipola manipulates movimento moving music musica musicale nell onde open parts performance potrebbe produce production produrre produzione researchers revolutionary ricchi ricercatori rich rivoluzionaria sonore sound speaker sviluppato technology tecnologia transform trasformare waves without",
+      "update_count": 0
+    },
+    {
+      "key": "7af994538e9f61a8",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/18/un-polo-per-la-nautica-nellex-arsenale-militare-di-la-maddalena_f7a87e1e-d073-44d3-9c88-caf6677fe68c.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 15:00 CET",
+      "published_iso": "2026-12-18T15:00:00",
+      "title_orig": "Un polo per la nautica nell'ex arsenale militare di La Maddalena",
+      "title_it": "Un polo per la nautica nell'ex arsenale militare di La Maddalena",
+      "content_hash": "8b95976f1d5b8524",
+      "title_tokens": "arsenale maddalena militare nautica nell polo",
+      "all_tokens": "accordo arsenale bagnoli demanio italia maddalena militare nautica nell polo praru regione sardegna",
       "update_count": 0
     }
   ]
