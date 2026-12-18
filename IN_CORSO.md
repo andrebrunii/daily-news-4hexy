@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-18 11:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Nucleare, «in Italia fino a 500 aziende pronte per la filiera»](https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Tornare a produrre energia nucleare in Italia entro dieci anni è un obiettivo raggiungibile, ma richiede una roadmap nazionale che faccia del 2027 l’anno della svolta, passando dalle scelte legislative...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[2] `🌍 Geopolitica & Mondo` [Cuba rafforza le difese dopo l'aumento dei voli di ricognizione Usa](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/cuba-rafforza-le-difese-dopo-laumento-dei-voli-di-ricognizione-usa_351f363e-71c8-4608-9fbb-dc3a037d1229.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il generale Legrá: 'Stanno monitorando le nostre installazioni militari'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `💶 Macro & Finanza UE` [Acea Energia diventa Plenitude dal primo gennaio 2027, nessun impatto sui clienti](https://www.ansa.it/sito/notizie/economia/2026/12/18/acea-energia-diventa-plenitude-dal-primo-gennaio-2027-nessun-impatto_534e33ab-fabd-4906-9506-2ee0bdf1d639.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Effetto dell'acquisizione perfezionata ad aprile. 'Continuità delle condizioni economiche'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[4] `🤖 IA & Frontiera Tech` [Le azioni dell'indiana Black Box salgono fino all'11% venerdì, portando i guadagni da inizio anno al 105%+, dopo un ulteriore ordine di 140 milioni di dollari da parte di un hyperscaler statunitense per un data center del Texas (Bloomberg)](https://www.techmeme.com/261218/p5#a261218p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Le azioni dell'indiana Black Box salgono fino all'11% venerdì, portando i guadagni da inizio anno al 105%+, dopo un ulteriore ordine di 140 milioni di dollari da parte di un hyperscaler statunitense per un data center del Texas – Le azioni di Black Box Ltd. sono salite alle stelle venerdì dopo che il fornitore indiano di infrastrutture digitali si è assicurato un ulteriore ordine di 140 milioni di dollari...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-18 10:00 CET`_

@@ -706,7 +706,11 @@
     "d356df8e5e8f33dc": "2026-12-18",
     "ceb5a59ff53645f3": "2026-12-18",
     "8a26e8f19a6c3d9d": "2026-12-18",
-    "72d4a6252ea310a3": "2026-12-18"
+    "72d4a6252ea310a3": "2026-12-18",
+    "9be13fd4dab2bb65": "2026-12-18",
+    "3cc645d51061a9f8": "2026-12-18",
+    "baf777bfd2e4256c": "2026-12-18",
+    "1205af25fa83889a": "2026-12-18"
   },
   "stories": [
     {
@@ -9820,6 +9824,71 @@
       "content_hash": "3e338ddcfaa777b3",
       "title_tokens": "44b alimentando analisi analysis asian asiatico banche banks bloomberg center chip data dollari est fears fueling inasprite loans metà mid miliardi november novembre perso prestiti principali quando ragavendran restrictions restrizioni shed since singapore southeast srinidhi statunitensi sud tightened timori top valore value",
       "all_tokens": "44b alimentando analisi analysis asian asiatico banche banks billion bloomberg center chip data dollari esportazione est export fears fueling inasprite inasprito loans market mercato metà mid miliardi november novembre perso prestiti principali quando ragavendran restrictions restrizioni shed since singapore southeast srinidhi statunitensi sud sull tightened timori top uniti valore value",
+      "update_count": 0
+    },
+    {
+      "key": "d356df8e5e8f33dc",
+      "url_norm": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 10:00 CET",
+      "published_iso": "2026-12-18T10:00:00",
+      "title_orig": "Ukraine strikes Crimean Bridge again, Russian authorities say",
+      "title_it": "L'Ucraina colpisce ancora il ponte di Crimea, dicono le autorità russe",
+      "content_hash": "6ca7fb4c51004458",
+      "title_tokens": "again authorities autorità bridge colpisce crimea crimean ponte russe russian strikes ucraina ukraine",
+      "all_tokens": "again arriva attacco attack authorities autorità bridge brought colpisce comes crimea crimean crollare down mese ponte russe russian section sezione strike strikes ucraina ucraino ukraine ukrainian",
+      "update_count": 0
+    },
+    {
+      "key": "9be13fd4dab2bb65",
+      "url_norm": "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-ajkx1hpc",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 11:00 CET",
+      "published_iso": "2026-12-18T11:00:00",
+      "title_orig": "Nucleare, «in Italia fino a 500 aziende pronte per la filiera»",
+      "title_it": "Nucleare, «in Italia fino a 500 aziende pronte per la filiera»",
+      "content_hash": "2138c57b3a172029",
+      "title_tokens": "500 aziende filiera fino italia nucleare pronte",
+      "all_tokens": "2027 500 aziende dieci energia faccia filiera fino italia legislative nazionale nucleare obiettivo passando produrre pronte raggiungibile richiede roadmap scelte svolta tornare",
+      "update_count": 0
+    },
+    {
+      "key": "3cc645d51061a9f8",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/cuba-rafforza-le-difese-dopo-laumento-dei-voli-di-ricognizione-usa_351f363e-71c8-4608-9fbb-dc3a037d1229.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 11:00 CET",
+      "published_iso": "2026-12-18T11:00:00",
+      "title_orig": "Cuba rafforza le difese dopo l'aumento dei voli di ricognizione Usa",
+      "title_it": "Cuba rafforza le difese dopo l'aumento dei voli di ricognizione Usa",
+      "content_hash": "9e6fffdb36d6bd4d",
+      "title_tokens": "aumento cuba difese rafforza ricognizione usa voli",
+      "all_tokens": "aumento cuba difese generale installazioni legrá militari monitorando nostre rafforza ricognizione stanno usa voli",
+      "update_count": 0
+    },
+    {
+      "key": "baf777bfd2e4256c",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/18/acea-energia-diventa-plenitude-dal-primo-gennaio-2027-nessun-impatto_534e33ab-fabd-4906-9506-2ee0bdf1d639.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 11:00 CET",
+      "published_iso": "2026-12-18T11:00:00",
+      "title_orig": "Acea Energia diventa Plenitude dal primo gennaio 2027, nessun impatto sui clienti",
+      "title_it": "Acea Energia diventa Plenitude dal primo gennaio 2027, nessun impatto sui clienti",
+      "content_hash": "336b289c5c04cfb2",
+      "title_tokens": "2027 acea clienti diventa energia gennaio impatto nessun plenitude primo",
+      "all_tokens": "2027 acea acquisizione aprile clienti condizioni continuità dell diventa economiche effetto energia gennaio impatto nessun perfezionata plenitude primo",
+      "update_count": 0
+    },
+    {
+      "key": "1205af25fa83889a",
+      "url_norm": "https://www.techmeme.com/261218/p5",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 11:00 CET",
+      "published_iso": "2026-12-18T11:00:00",
+      "title_orig": "Shares of India's Black Box jump as much as 11% Friday, taking YTD gains to 105%+, after an additional $140M order from a US hyperscaler for a Texas data center (Bloomberg)",
+      "title_it": "Le azioni dell'indiana Black Box salgono fino all'11% venerdì, portando i guadagni da inizio anno al 105%+, dopo un ulteriore ordine di 140 milioni di dollari da parte di un hyperscaler statunitense per un data center del Texas (Bloomberg)",
+      "content_hash": "537f764f4aa3df11",
+      "title_tokens": "105 140 140m additional azioni black bloomberg box center data dell dollari fino friday gains guadagni hyperscaler india indiana inizio jump milioni order ordine portando salgono shares statunitense taking texas ulteriore venerdì ytd",
+      "all_tokens": "105 140 140m additional assicurato azioni black bloomberg box center data dell digital digitali dollari fino fornitore friday gains guadagni hyperscaler india indian indiana indiano infrastructure infrastrutture inizio jump ltd milioni million order ordine portando provider salgono salite secured shares soared statunitense stelle taking texas ulteriore venerdì ytd",
       "update_count": 0
     }
   ]
