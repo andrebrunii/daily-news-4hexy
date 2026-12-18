@@ -690,7 +690,11 @@
     "d8a8948fa7a8764e": "2026-12-18",
     "5e9721ffca991784": "2026-12-18",
     "25d68ae193df8067": "2026-12-18",
-    "bb38979d6025275d": "2026-12-18"
+    "bb38979d6025275d": "2026-12-18",
+    "1347a216713c1605": "2026-12-18",
+    "b24d1de246a84812": "2026-12-18",
+    "0f6859d618522ff9": "2026-12-18",
+    "4f0f21f2840b701f": "2026-12-18"
   },
   "stories": [
     {
@@ -9609,6 +9613,58 @@
       "content_hash": "92697a6b7d274aef",
       "title_tokens": "angus articoli attacco australian australiani bloomberg claim data dati derivino disclosed dozen dozzina fornitore fughe gestione hack including incluso kathmandu leaks management outdoor outfitter piattaforma platform recensioni retailers review rivelato rivenditori sostengono stem whitley yotpo",
       "all_tokens": "angus articoli attacchi attacco australian australiane australiani aziende bloomberg businesses claim country crescente data dati derivino disclosed dozen dozzina ever few fornitore fughe gestione hack hacker hacks heard including incluso kathmandu leaks ltd mai management number numero outdoor outfitter paese parlare party people persone piattaforma platform poche provider recensioni retailers review ricondotto rivelato rivenditori sentito service servizi sostengono spiraling stem terze third traced viene whitley yotpo",
+      "update_count": 0
+    },
+    {
+      "key": "1347a216713c1605",
+      "url_norm": "https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-ajtzzqpc",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 07:00 CET",
+      "published_iso": "2026-12-18T07:00:00",
+      "title_orig": "Della Gatta: A Caserta al via investimenti per 660 milioni autorizzati dalla Zes",
+      "title_it": "Della Gatta: A Caserta al via investimenti per 660 milioni autorizzati dalla Zes",
+      "content_hash": "7dae9edb19f2f289",
+      "title_tokens": "660 autorizzati caserta gatta investimenti milioni zes",
+      "all_tokens": "660 altezza autorizzati caserta coesione com crescono europa fondi gatta investimenti mezzogiorno milioni nonostante preoccupano sfide soprattutto tagli teme zes",
+      "update_count": 0
+    },
+    {
+      "key": "b24d1de246a84812",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/proteste-antigovernative-in-israele-arrestati-una-ventina-di-manifestanti_2606281d-bd47-470c-b23e-e39c1dc91484.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 07:00 CET",
+      "published_iso": "2026-12-18T07:00:00",
+      "title_orig": "Proteste antigovernative in Israele, arrestati una ventina di manifestanti",
+      "title_it": "Proteste antigovernative in Israele, arrestati una ventina di manifestanti",
+      "content_hash": "eb283d0aac1eecd5",
+      "title_tokens": "antigovernative arrestati israele manifestanti proteste ventina",
+      "all_tokens": "aggrediti alcuni antigovernative arrestati durante giornalisti israele manifestanti proteste ventina",
+      "update_count": 0
+    },
+    {
+      "key": "0f6859d618522ff9",
+      "url_norm": "https://www.techmeme.com/261218/p2",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 07:00 CET",
+      "published_iso": "2026-12-18T07:00:00",
+      "title_orig": "Japanese auto chipmaker Renesas agrees to buy US software company Aras Corp. from GI Partners for $2.25B in cash to accelerate hardware and software integration (Mayumi Negishi/Bloomberg)",
+      "title_it": "Il produttore giapponese di chip per auto Renesas accetta di acquistare la società di software statunitense Aras Corp. da GI Partners per 2,25 miliardi di dollari in contanti per accelerare l'integrazione di hardware e software (Mayumi Negishi/Bloomberg)",
+      "content_hash": "24a3c790dcc87bce",
+      "title_tokens": "25b accelerare accelerate accetta acquistare agrees aras auto bloomberg buy cash chip chipmaker company contanti corp dollari giapponese hardware integration integrazione japanese mayumi miliardi negishi partners produttore renesas società software statunitense",
+      "all_tokens": "25b accelerare accelerate accetta acquistando acquistare agrees aras auto automobilistici better bid billion bloomberg buy buying cash chip chipmaker company contanti corp dollari efforts electronics giapponese hardware integrare integrate integration integrazione japanese mayumi meglio miliardi negishi partners produttore renesas sforzi società software sta statunitense tentativo",
+      "update_count": 0
+    },
+    {
+      "key": "4f0f21f2840b701f",
+      "url_norm": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 07:00 CET",
+      "published_iso": "2026-12-18T07:00:00",
+      "title_orig": "The afterlife of certainty",
+      "title_it": "L'aldilà della certezza",
+      "content_hash": "0dc1bd3f840a9e1d",
+      "title_tokens": "afterlife aldilà certainty certezza",
+      "all_tokens": "1997 afterlife aldilà avercela believe board bordo certainty certezza credono due fatta gate heaven killed members membri navicella salire spacecraft spaziale themselves uccisero",
       "update_count": 0
     }
   ]

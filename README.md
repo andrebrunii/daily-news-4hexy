@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026
 ### «La tavola rotonda festiva di POLITICO: le palline del bilancio europeo; Telefonata Meloni-Eisenkot: Roma frena sulle sanzioni, ma Gaza resta · Fonti: diverse megabanche statunitensi sospettano che dietro molti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-18 07:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Della Gatta: A Caserta al via investimenti per 660 milioni autorizzati dalla Zes](https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-AJTzZQpC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** «L’Europa così com’è oggi non è all’altezza delle sfide». «I tagli ai fondi di coesione ci preoccupano». «Soprattutto si teme per il Mezzogiorno proprio ora che gli investimenti crescono nonostante...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Proteste antigovernative in Israele, arrestati una ventina di manifestanti](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/proteste-antigovernative-in-israele-arrestati-una-ventina-di-manifestanti_2606281d-bd47-470c-b23e-e39c1dc91484.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Aggrediti alcuni giornalisti durante le proteste
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Il produttore giapponese di chip per auto Renesas accetta di acquistare la società di software statunitense Aras Corp. da GI Partners per 2,25 miliardi di dollari in contanti per accelerare l'integrazione di hardware e software (Mayumi Negishi/Bloomberg)](https://www.techmeme.com/261218/p2#a261218p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mayumi Negishi / Bloomberg: Il produttore giapponese di chip automobilistici Renesas accetta di acquistare la società di software statunitense Aras Corp. da GI Partners per 2,25 miliardi di dollari in contanti per accelerare l'integrazione di hardware e software — Renesas Electronics Corp. sta acquistando la società di software statunitense Aras Corp. per 2,25 miliardi di dollari nel tentativo di accelerare gli sforzi per integrare meglio hardware e software.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🏛️ Filosofia & Idee` [L'aldilà della certezza](https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Nel 1997, 39 membri di Heaven’s Gate si uccisero per salire a bordo di una navicella spaziale. Due ex membri credono ancora di avercela fatta. Perché?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-18 06:00 CET`_
