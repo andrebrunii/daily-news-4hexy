@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-18 10:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` `🔄 AGGIORNAMENTO` [L'Ucraina colpisce ancora il ponte di Crimea, dicono le autorità russe](https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-18 09:00 CET).
+  - 📌 **Sintesi:** L'attacco arriva un mese dopo che un attacco ucraino ha fatto crollare una sezione del ponte.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌍 Geopolitica & Mondo` [Media, neonata muore di freddo a Gaza, la terza vittima quest'inverno](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/media-neonata-muore-di-freddo-a-gaza-la-terza-vittima-questinverno_b075a0b8-684d-484a-be0d-019944a2f296.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Un altro bimbo di 11 giorni è deceduto la scorsa settimana
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Confcom, nel quarto trimestre Pil +0,3%, confermata crescita 1% nel 2026](https://www.ansa.it/sito/notizie/economia/2026/12/18/confcom-nel-quarto-trimestre-pil-03-confermata-crescita-1-nel-2026_e2b04048-cc0e-45ef-b9d6-3bbe1bdf83e6.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** A dicembre variazione nulla su novembre, +0,7% tendenziale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Analisi: le principali banche di Singapore hanno perso 44 miliardi di dollari in valore da quando le restrizioni sui chip statunitensi sono state inasprite a metà novembre, alimentando i timori sui prestiti dei data center del Sud-est asiatico (Srinidhi Ragavendran/Bloomberg)](https://www.techmeme.com/261218/p6#a261218p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Srinidhi Ragavendran / Bloomberg: Analisi: le principali banche di Singapore hanno perso 44 miliardi di dollari in valore da quando le restrizioni sui chip statunitensi sono state inasprite a metà novembre, alimentando i timori sui prestiti dei data center del Sud-Est asiatico. Le principali banche di Singapore hanno perso 44 miliardi di dollari in valore di mercato da quando gli Stati Uniti hanno inasprito le restrizioni sull'esportazione di chip a metà novembre...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-18 09:00 CET`_

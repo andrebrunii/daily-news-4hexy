@@ -702,7 +702,11 @@
     "a12b2ec0e405a7f4": "2026-12-18",
     "c8febd826dde58a8": "2026-12-18",
     "111d914c2d0da801": "2026-12-18",
-    "48b513a547d41abd": "2026-12-18"
+    "48b513a547d41abd": "2026-12-18",
+    "d356df8e5e8f33dc": "2026-12-18",
+    "ceb5a59ff53645f3": "2026-12-18",
+    "8a26e8f19a6c3d9d": "2026-12-18",
+    "72d4a6252ea310a3": "2026-12-18"
   },
   "stories": [
     {
@@ -9744,14 +9748,14 @@
       "key": "c8febd826dde58a8",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/autorita-russe-il-ponte-di-crimea-nuovamente-attaccato-bloccato-il-traffico_5469cf9e-5687-42c2-8372-fdc3b6071bcb.html",
       "date": "2026-12-18",
-      "published_at": "2026-12-18 09:00 CET",
-      "published_iso": "2026-12-18T09:00:00",
+      "published_at": "2026-12-18 10:00 CET",
+      "published_iso": "2026-12-18T10:00:00",
       "title_orig": "Autorità russe, il ponte di Crimea nuovamente attaccato, bloccato il traffico",
-      "title_it": "Autorità russe, il ponte di Crimea nuovamente attaccato, bloccato il traffico",
-      "content_hash": "89a7d9b7968ce85c",
-      "title_tokens": "attaccato autorità bloccato crimea nuovamente ponte russe traffico",
-      "all_tokens": "amministrazione attaccato autorità bloccato capo crimea dell detto nuovamente ponte regionale russe traffico",
-      "update_count": 0
+      "title_it": "L'Ucraina colpisce ancora il ponte di Crimea, dicono le autorità russe",
+      "content_hash": "6ca7fb4c51004458",
+      "title_tokens": "again attaccato authorities autorità bloccato bridge colpisce crimea crimean nuovamente ponte russe russian strikes traffico ucraina ukraine",
+      "all_tokens": "again amministrazione arriva attaccato attacco attack authorities autorità bloccato bridge brought capo colpisce comes crimea crimean crollare dell detto down mese nuovamente ponte regionale russe russian section sezione strike strikes traffico ucraina ucraino ukraine ukrainian",
+      "update_count": 1
     },
     {
       "key": "111d914c2d0da801",
@@ -9777,6 +9781,45 @@
       "content_hash": "4703a2048b3e0e0d",
       "title_tokens": "amsterdam avvio contrattazioni gas sale",
       "all_tokens": "amsterdam avanzano avvio contrattazioni euro future gas megawattora sale ttf",
+      "update_count": 0
+    },
+    {
+      "key": "ceb5a59ff53645f3",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/media-neonata-muore-di-freddo-a-gaza-la-terza-vittima-questinverno_b075a0b8-684d-484a-be0d-019944a2f296.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 10:00 CET",
+      "published_iso": "2026-12-18T10:00:00",
+      "title_orig": "Media, neonata muore di freddo a Gaza, la terza vittima quest'inverno",
+      "title_it": "Media, neonata muore di freddo a Gaza, la terza vittima quest'inverno",
+      "content_hash": "fe6d73e81f78d792",
+      "title_tokens": "freddo gaza inverno media muore neonata quest terza vittima",
+      "all_tokens": "bimbo deceduto freddo gaza inverno media muore neonata quest scorsa settimana terza vittima",
+      "update_count": 0
+    },
+    {
+      "key": "8a26e8f19a6c3d9d",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/18/confcom-nel-quarto-trimestre-pil-03-confermata-crescita-1-nel-2026_e2b04048-cc0e-45ef-b9d6-3bbe1bdf83e6.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 10:00 CET",
+      "published_iso": "2026-12-18T10:00:00",
+      "title_orig": "Confcom, nel quarto trimestre Pil +0,3%, confermata crescita 1% nel 2026",
+      "title_it": "Confcom, nel quarto trimestre Pil +0,3%, confermata crescita 1% nel 2026",
+      "content_hash": "700476959ece1a6f",
+      "title_tokens": "2026 confcom confermata crescita pil quarto trimestre",
+      "all_tokens": "2026 confcom confermata crescita dicembre novembre nulla pil quarto tendenziale trimestre variazione",
+      "update_count": 0
+    },
+    {
+      "key": "72d4a6252ea310a3",
+      "url_norm": "https://www.techmeme.com/261218/p6",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 10:00 CET",
+      "published_iso": "2026-12-18T10:00:00",
+      "title_orig": "Analysis: Singapore's top banks shed $44B in value since US chip restrictions tightened in mid-November, fueling fears over Southeast Asian data center loans (Srinidhi Ragavendran/Bloomberg)",
+      "title_it": "Analisi: le principali banche di Singapore hanno perso 44 miliardi di dollari in valore da quando le restrizioni sui chip statunitensi sono state inasprite a metà novembre, alimentando i timori sui prestiti dei data center del Sud-est asiatico (Srinidhi Ragavendran/Bloomberg)",
+      "content_hash": "3e338ddcfaa777b3",
+      "title_tokens": "44b alimentando analisi analysis asian asiatico banche banks bloomberg center chip data dollari est fears fueling inasprite loans metà mid miliardi november novembre perso prestiti principali quando ragavendran restrictions restrizioni shed since singapore southeast srinidhi statunitensi sud tightened timori top valore value",
+      "all_tokens": "44b alimentando analisi analysis asian asiatico banche banks billion bloomberg center chip data dollari esportazione est export fears fueling inasprite inasprito loans market mercato metà mid miliardi november novembre perso prestiti principali quando ragavendran restrictions restrizioni shed since singapore southeast srinidhi statunitensi sud sull tightened timori top uniti valore value",
       "update_count": 0
     }
   ]
