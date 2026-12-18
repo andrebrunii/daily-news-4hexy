@@ -718,7 +718,11 @@
     "baee114d6ba7b808": "2026-12-18",
     "e43206d49902433d": "2026-12-18",
     "d6f5c4cfbd267b1c": "2026-12-18",
-    "f469734a0d86189a": "2026-12-18"
+    "f469734a0d86189a": "2026-12-18",
+    "1cfcc224e683d6c4": "2026-12-18",
+    "1a42971f5508f37c": "2026-12-18",
+    "0f936e570f80a1f8": "2026-12-18",
+    "6a1af99e0999ec64": "2026-12-18"
   },
   "stories": [
     {
@@ -9838,14 +9842,14 @@
       "key": "d356df8e5e8f33dc",
       "url_norm": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic",
       "date": "2026-12-18",
-      "published_at": "2026-12-18 10:00 CET",
-      "published_iso": "2026-12-18T10:00:00",
+      "published_at": "2026-12-18 14:00 CET",
+      "published_iso": "2026-12-18T14:00:00",
       "title_orig": "Ukraine strikes Crimean Bridge again, Russian authorities say",
-      "title_it": "L'Ucraina colpisce ancora il ponte di Crimea, dicono le autorità russe",
-      "content_hash": "6ca7fb4c51004458",
-      "title_tokens": "again authorities autorità bridge colpisce crimea crimean ponte russe russian strikes ucraina ukraine",
-      "all_tokens": "again arriva attacco attack authorities autorità bridge brought colpisce comes crimea crimean crollare down mese ponte russe russian section sezione strike strikes ucraina ucraino ukraine ukrainian",
-      "update_count": 0
+      "title_it": "L’Ucraina fa crollare il ponte russo verso la Crimea, dice il funzionario installato da Mosca",
+      "content_hash": "b2e6b47d2089f1cc",
+      "title_tokens": "again authorities autorità bridge colpisce crimea crimean crollare funzionario installato installed mosca moscow official ponte russe russian russo strikes ucraina ukraine",
+      "all_tokens": "again arriva attacco attack authorities autorità bridge brought chiara colpisce comes crimea crimean crollare damage danni down entità extent ferroviari following funzionario installato installed mese mosca moscow official ponte russe russian russo scioperi section seguito services servizi sezione sospesi strike strikes suspended temporaneamente temporarily train ucraina ucraino ukraine ukrainian unclear",
+      "update_count": 1
     },
     {
       "key": "9be13fd4dab2bb65",
@@ -10001,6 +10005,45 @@
       "content_hash": "b5d1523edb6cffd1",
       "title_tokens": "doula doulas soglia threshold",
       "all_tokens": "against childbirth ciascuna contrappone doula doulas each guerra half imparato learned metà natalità pits rischio risk safety sees sicurezza side soglia sovereignty sovranità threshold vede war",
+      "update_count": 0
+    },
+    {
+      "key": "1cfcc224e683d6c4",
+      "url_norm": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 14:00 CET",
+      "published_iso": "2026-12-18T14:00:00",
+      "title_orig": "German states approve step toward possible ban of far-right AfD",
+      "title_it": "Gli stati tedeschi approvano il passo verso una possibile messa al bando dell’AfD di estrema destra",
+      "content_hash": "2dcca371082f3b50",
+      "title_tokens": "afd approvano approve ban bando dell destra estrema far german messa passo possibile possible right states step tedeschi toward",
+      "all_tokens": "afd alcuni alternativa alternative approvano approve backfire ban bandire bando controproducenti dell destra efforts estrema far fear german germania germany messa opponents oppositori partito party passo political politici possibile possible potrebbero right rivelarsi sforzi states step tedeschi temono toward",
+      "update_count": 0
+    },
+    {
+      "key": "0f936e570f80a1f8",
+      "url_norm": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 14:00 CET",
+      "published_iso": "2026-12-18T14:00:00",
+      "title_orig": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "title_it": "Rocket Report: i piani di riutilizzo in Europa continuano a fallire. Possiamo risolvere la crisi del lancio?",
+      "content_hash": "1119a0b5c64ca8cb",
+      "title_tokens": "continuano crisi crisis europa europe fallire fix flailing keep lancio launch piani plans possiamo reuse risolvere riutilizzo rocket",
+      "all_tokens": "continuano crisi crisis esserci europa europe fallire farlo fix flailing grado keep lancio launch mettere piani plans popolazione population possiamo posto potrebbe putting reuse rischio risk risolvere riutilizzo rocket spot without",
+      "update_count": 0
+    },
+    {
+      "key": "6a1af99e0999ec64",
+      "url_norm": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 14:00 CET",
+      "published_iso": "2026-12-18T14:00:00",
+      "title_orig": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "title_it": "Micron offre rassicurazioni di fine anno sullo sviluppo dell’intelligenza artificiale. Ma lo scetticismo resta",
+      "content_hash": "25c53adc3204328b",
+      "title_tokens": "artificiale buildout dell end fine intelligenza micron offers offre rassicurazioni reassurance remains resta scetticismo skepticism sviluppo",
+      "all_tokens": "alcun almost artificiale buildout corso current dell end entrate fine intelligenza intendere lasciato micron offers offre predicted previsto quarter quasi rallentamento rassicurazioni reassurance remains resta revenue scetticismo sight skepticism slowdown suggested sviluppo trimestre triple triplicheranno vista",
       "update_count": 0
     }
   ]

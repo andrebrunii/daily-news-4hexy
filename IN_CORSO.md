@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-18 14:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Gli stati tedeschi approvano il passo verso una possibile messa al bando dell’AfD di estrema destra](https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Anche alcuni oppositori politici dell’Alternativa per la Germania temono che gli sforzi per bandire il partito di estrema destra potrebbero rivelarsi controproducenti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [L’Ucraina fa crollare il ponte russo verso la Crimea, dice il funzionario installato da Mosca](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-18 10:00 CET).
+  - 📌 **Sintesi:** I servizi ferroviari sono stati temporaneamente sospesi a seguito degli scioperi, ma l’entità dei danni non è chiara.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💻 Tecnologia & Cyber` [Rocket Report: i piani di riutilizzo in Europa continuano a fallire. Possiamo risolvere la crisi del lancio?](https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** "Potrebbe esserci un posto in grado di farlo senza mettere a rischio la popolazione?"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Micron offre rassicurazioni di fine anno sullo sviluppo dell’intelligenza artificiale. Ma lo scetticismo resta](https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Micron ha previsto che le entrate anno su anno quasi triplicheranno nel trimestre in corso e ha lasciato intendere che non vi è alcun rallentamento in vista.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-18 13:00 CET`_
