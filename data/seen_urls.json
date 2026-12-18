@@ -698,7 +698,11 @@
     "ff4cebe681112784": "2026-12-18",
     "4463413f991035a9": "2026-12-18",
     "c085ab698cc32938": "2026-12-18",
-    "feba9c6e76bbf13a": "2026-12-18"
+    "feba9c6e76bbf13a": "2026-12-18",
+    "a12b2ec0e405a7f4": "2026-12-18",
+    "c8febd826dde58a8": "2026-12-18",
+    "111d914c2d0da801": "2026-12-18",
+    "48b513a547d41abd": "2026-12-18"
   },
   "stories": [
     {
@@ -9721,6 +9725,58 @@
       "content_hash": "03bf054c30956423",
       "title_tokens": "banca bank central centrale corea fronte korea potential potenziale sciopero south staring strike sud trova",
       "all_tokens": "assoluto attacco banca bank central centrale corea ever fronte fuori incombe korea looms mezzo minaccia opposition opposizione outside potential potenziale primo relocation sciopero seoul seul south staring strike sud threat trasferimento trova",
+      "update_count": 0
+    },
+    {
+      "key": "a12b2ec0e405a7f4",
+      "url_norm": "https://www.ilsole24ore.com/art/suez-traffico-sale-e-si-prefigura-riduzione-noli-ajf0trpc",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 09:00 CET",
+      "published_iso": "2026-12-18T09:00:00",
+      "title_orig": "Suez, il traffico sale e si prefigura una riduzione dei noli",
+      "title_it": "Suez, il traffico sale e si prefigura una riduzione dei noli",
+      "content_hash": "1292309d22a1c049",
+      "title_tokens": "noli prefigura riduzione sale suez traffico",
+      "all_tokens": "analisi assicurazione aumentando canale coface commerciali credito dall deviazione inizio mar mondiale navale nell noli player prefigura riduzione rosso rotte sale sta suez traffico tre",
+      "update_count": 0
+    },
+    {
+      "key": "c8febd826dde58a8",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/autorita-russe-il-ponte-di-crimea-nuovamente-attaccato-bloccato-il-traffico_5469cf9e-5687-42c2-8372-fdc3b6071bcb.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 09:00 CET",
+      "published_iso": "2026-12-18T09:00:00",
+      "title_orig": "Autorità russe, il ponte di Crimea nuovamente attaccato, bloccato il traffico",
+      "title_it": "Autorità russe, il ponte di Crimea nuovamente attaccato, bloccato il traffico",
+      "content_hash": "89a7d9b7968ce85c",
+      "title_tokens": "attaccato autorità bloccato crimea nuovamente ponte russe traffico",
+      "all_tokens": "amministrazione attaccato autorità bloccato capo crimea dell detto nuovamente ponte regionale russe traffico",
+      "update_count": 0
+    },
+    {
+      "key": "111d914c2d0da801",
+      "url_norm": "https://bigthink.com/starts-with-a-bang/why-galaxies-have-bars",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 09:00 CET",
+      "published_iso": "2026-12-18T09:00:00",
+      "title_orig": "Ask Ethan: Why do galaxies have bars?",
+      "title_it": "Chiedi a Ethan: perché le galassie hanno delle barre?",
+      "content_hash": "efdc0f5f5833b90e",
+      "title_tokens": "ask barre bars chiedi ethan galassie galaxies",
+      "all_tokens": "ammassi ask barre bars chiedi cluster clusters detail dettaglio dividono due ellipticals ellittiche ethan fall found fuori galassie galaxies general generale groups gruppi guardiamo however isolate isolated like look main nell noi outskirts pensi periferia piccoli primarily principali principalmente quando regioni regions ricchi rich small spiral spirale spirali spirals think trovano tuttavia universe universo varieties varietà vedi",
+      "update_count": 0
+    },
+    {
+      "key": "48b513a547d41abd",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/18/il-gas-sale-in-avvio-di-contrattazioni-ad-amsterdam-07_1136efda-fc35-4e60-8372-0a29b7d954f4.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 09:00 CET",
+      "published_iso": "2026-12-18T09:00:00",
+      "title_orig": "Il gas sale in avvio di contrattazioni ad Amsterdam (+0,7%)",
+      "title_it": "Il gas sale in avvio di contrattazioni ad Amsterdam (+0,7%)",
+      "content_hash": "4703a2048b3e0e0d",
+      "title_tokens": "amsterdam avvio contrattazioni gas sale",
+      "all_tokens": "amsterdam avanzano avvio contrattazioni euro future gas megawattora sale ttf",
       "update_count": 0
     }
   ]

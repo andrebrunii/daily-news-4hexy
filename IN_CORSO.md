@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-18 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Suez, il traffico sale e si prefigura una riduzione dei noli](https://www.ilsole24ore.com/art/suez-traffico-sale-e-si-prefigura-riduzione-noli-AJf0tRpC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il traffico navale nel canale di Suez, a tre anni dall’inizio della deviazione delle rotte commerciali dal Mar Rosso, sta aumentando; e un’analisi di Coface (player mondiale nell’assicurazione del credito...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Autorità russe, il ponte di Crimea nuovamente attaccato, bloccato il traffico](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/autorita-russe-il-ponte-di-crimea-nuovamente-attaccato-bloccato-il-traffico_5469cf9e-5687-42c2-8372-fdc3b6071bcb.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo ha detto il capo dell'amministrazione regionale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Chiedi a Ethan: perché le galassie hanno delle barre?](https://bigthink.com/starts-with-a-bang/why-galaxies-have-bars/)** — *(Big Think)*
+  - 📌 **Sintesi:** Quando pensi alle galassie che vedi là fuori nell’Universo, queste si dividono in due varietà principali: spirali ed ellittiche. In generale, le ellittiche si trovano principalmente in ricchi ammassi di galassie, mentre le spirali si trovano in regioni più isolate, come piccoli gruppi o alla periferia degli ammassi. Quando guardiamo quelle galassie a spirale in dettaglio, tuttavia, noi...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `💶 Macro & Finanza UE` [Il gas sale in avvio di contrattazioni ad Amsterdam (+0,7%)](https://www.ansa.it/sito/notizie/economia/2026/12/18/il-gas-sale-in-avvio-di-contrattazioni-ad-amsterdam-07_1136efda-fc35-4e60-8372-0a29b7d954f4.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** I future Ttf avanzano a 70,3 euro al megawattora
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-18 08:00 CET`_
