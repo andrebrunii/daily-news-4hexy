@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026
-### «Zelenskyj ha rinunciato a Trump; La fase caotica della sicurezza informatica è arrivata · Thinking Machines lancia un'anteprima gratuita negli Stati Uniti»
+### «Zelenskyj ha rinunciato a Trump; La fase caotica della sicurezza informatica è arrivata · Fonti: diverse megabanche statunitensi sospettano che dietro molti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-18 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Dazi Usa, Sheinbaum rivendica un trattamento preferenziale per il Messico](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/dazi-usa-sheinbaum-rivendica-un-trattamento-preferenziale-per-il-messico_33eae21b-915a-4650-b97c-6763f10b2665.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il ministro Ebrard a Washington, negoziati con Trump su dazi vigenti e nuovi gravami
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇮🇹 Italia & Esteri` [Il presidente del Portogallo ha preso il treno per verificare i ritardi ed è arrivato con un’ora di ritardo](https://www.ilpost.it/2026/12/17/presidente-portogallo-treno-ritardo/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: diverse megabanche statunitensi sospettano che dietro molti degli attacchi informatici alle banche alimentati dall’intelligenza artificiale ci siano la Cina e altri attori statali, probabilmente alla ricerca di informazioni sul sistema finanziario (Gina Heeb/Wall Street Journal)](https://www.techmeme.com/261217/p65#a261217p65)** — *(Techmeme)*
+  - 📌 **Sintesi:** Gina Heeb / Wall Street Journal: Fonti: diverse megabanche statunitensi sospettano che dietro molti degli attacchi informatici alle banche alimentati dall'intelligenza artificiale ci siano la Cina e altri attori statali, probabilmente alla ricerca di informazioni sul sistema finanziario - Gli aggressori sembrano in gran parte cercare informazioni sul sistema finanziario statunitense, dicono persone vicine alla questione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🔭 Ricerca & Spazio` [Gli astronomi scoprono per caso la galassia chimicamente più incontaminata mai vista](https://www.sciencedaily.com/releases/2026/12/261217005624.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli astronomi si sono imbattuti in una galassia straordinariamente primitiva che non contiene quasi altro che idrogeno ed elio provenienti dal Big Bang. La scoperta inaspettata potrebbe svelare i segreti di come si formarono le prime stelle e rimodellare la nostra comprensione del giovane Universo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-18 02:00 CET`_

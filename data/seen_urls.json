@@ -674,7 +674,11 @@
     "e08cf4a85534264a": "2026-12-18",
     "832920e5c99aa158": "2026-12-18",
     "190fcc1cd499cbae": "2026-12-18",
-    "04c66fe0d6429752": "2026-12-18"
+    "04c66fe0d6429752": "2026-12-18",
+    "5e7c399ae39494ca": "2026-12-18",
+    "2c8ce42c7eed72a9": "2026-12-18",
+    "4f4e9e19125c8447": "2026-12-18",
+    "c696f7356f4d1be3": "2026-12-18"
   },
   "stories": [
     {
@@ -9385,6 +9389,58 @@
       "content_hash": "4d31d515fcb3f957",
       "title_tokens": "agenti agents anteprima artificiale ascoltare durante esecuzione free grado gratuita guardare inkling intelligenza interaction lab lancia launches listen machines model modello parlare preview real reale running strumenti talk tempo thinking tools uniti watch",
       "all_tokens": "agenti agents anteprima artificiale ascoltare basata built condiviso dovrebbe durante esecuzione esterna external free grado gratuita guardare idea impalcatura inkling intelligenza interaction interactivity interattività interazione itself lab lancia launches listen machines maggio model modelli modello models parlare part piuttosto preview rather real reale research ricerca running scaffolding semplice shared simple strumenti talk tempo thinking tools uniti watch",
+      "update_count": 0
+    },
+    {
+      "key": "5e7c399ae39494ca",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/dazi-usa-sheinbaum-rivendica-un-trattamento-preferenziale-per-il-messico_33eae21b-915a-4650-b97c-6763f10b2665.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 03:00 CET",
+      "published_iso": "2026-12-18T03:00:00",
+      "title_orig": "Dazi Usa, Sheinbaum rivendica un trattamento preferenziale per il Messico",
+      "title_it": "Dazi Usa, Sheinbaum rivendica un trattamento preferenziale per il Messico",
+      "content_hash": "ba24415ba9b5ca35",
+      "title_tokens": "dazi messico preferenziale rivendica sheinbaum trattamento usa",
+      "all_tokens": "dazi ebrard gravami messico ministro negoziati preferenziale rivendica sheinbaum trattamento trump usa vigenti washington",
+      "update_count": 0
+    },
+    {
+      "key": "2c8ce42c7eed72a9",
+      "url_norm": "https://www.ilpost.it/2026/12/17/presidente-portogallo-treno-ritardo",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 03:00 CET",
+      "published_iso": "2026-12-18T03:00:00",
+      "title_orig": "Il presidente del Portogallo ha preso il treno per verificare i ritardi ed è arrivato con un’ora di ritardo",
+      "title_it": "Il presidente del Portogallo ha preso il treno per verificare i ritardi ed è arrivato con un’ora di ritardo",
+      "content_hash": "11050342252dab37",
+      "title_tokens": "arrivato portogallo presidente preso ritardi ritardo treno verificare",
+      "all_tokens": "arrivato portogallo presidente preso ritardi ritardo treno verificare",
+      "update_count": 0
+    },
+    {
+      "key": "4f4e9e19125c8447",
+      "url_norm": "https://www.techmeme.com/261217/p65",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 03:00 CET",
+      "published_iso": "2026-12-18T03:00:00",
+      "title_orig": "Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel (Gina Heeb/Wall Street Journal)",
+      "title_it": "Fonti: diverse megabanche statunitensi sospettano che dietro molti degli attacchi informatici alle banche alimentati dall’intelligenza artificiale ci siano la Cina e altri attori statali, probabilmente alla ricerca di informazioni sul sistema finanziario (Gina Heeb/Wall Street Journal)",
+      "content_hash": "909e1dc86b41e25b",
+      "title_tokens": "actors alimentati artificiale attacchi attori banche banks behind china cina cyberattacks dall dietro diverse financial finanziario fonti fueled gina heeb informatici informazioni intel intelligenza journal likely megabanche megabanks probabilmente ricerca seeking several siano sistema sospettano sources statali statunitensi street suspect system wall",
+      "all_tokens": "actors aggressori alimentati appear artificiale attacchi attackers attori banche banks behind cercare china cina cyberattacks dall dietro diverse familiar financial finanziario fonti fueled gina gran heeb informatici informazioni intel intelligence intelligenza journal largely likely matter megabanche megabanks people persone probabilmente questione ricerca seeking sembrano several siano sistema sospettano sources statali statunitense statunitensi street suspect system vicine wall",
+      "update_count": 0
+    },
+    {
+      "key": "c696f7356f4d1be3",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 03:00 CET",
+      "published_iso": "2026-12-18T03:00:00",
+      "title_orig": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "title_it": "Gli astronomi scoprono per caso la galassia chimicamente più incontaminata mai vista",
+      "content_hash": "68a30cafa7fe5682",
+      "title_tokens": "accidentally astronomers astronomi chemically chimicamente discover ever galassia galaxy incontaminata mai pristine scoprono seen vista",
+      "all_tokens": "accidentally almost astronomers astronomi bang big chemically chimicamente comprensione containing contiene discover discovery earliest elio ever extraordinarily formarono formed galassia galaxy giovane helium hydrogen idrogeno imbattuti inaspettata incontaminata mai nostra nothing potrebbe prime primitiva primitive pristine provenienti quasi reshape rimodellare scoperta scoprono secrets seen segreti stars stelle straordinariamente stumbled svelare understanding unexpected universe universo unlock upon vista young",
       "update_count": 0
     }
   ]
