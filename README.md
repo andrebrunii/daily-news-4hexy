@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026
 ### «Il segretario al commercio degli Stati Uniti respinge con feroce udienza; La tavola rotonda festiva di POLITICO: le palline del bilancio · Fonti: diverse megabanche statunitensi sospettano che dietro molti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-18 18:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [I diplomatici mettono in dubbio le “nuove opzioni” di Andy Burnham per le relazioni con l’UE](https://www.politico.eu/article/diplomats-doubt-andy-burnham-new-option-eu-relationship/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il concetto di un approccio radicalmente diverso si sta rivelando difficile da definire.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Ministri E4-R4, 'preoccupati per Iran e libera navigazione, serve de-escalation'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/ministri-e4-r4-preoccupati-per-iran-e-libera-navigazione-serve-de-escalation_2817ab0e-82d2-4107-ab83-e27b895ab3ac.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Pieno sostegno agli sforzi diplomatici in corso
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💻 Tecnologia & Cyber` [Gemini Helium è disponibile oggi, in sostituzione del Gemini 4 Hydrogen di un mese fa](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Gemini Helium surclassa l'idrogeno utilizzando meno token.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💶 Macro & Finanza UE` [Il cardinale Cantoni visita l'Automobile Club Como per il centenario](https://www.ansa.it/sito/notizie/economia/2026/12/18/il-cardinale-cantoni-visita-lautomobile-club-como-per-il-centenario_70fdc965-3de9-41a4-9917-9a58b3c866ea.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Consegnata al vescovo la tessera di socio onorario dell'Ente
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-18 17:00 CET`_

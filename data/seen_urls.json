@@ -734,7 +734,11 @@
     "80775c68abd5fd96": "2026-12-18",
     "3ce2c49ee35ec935": "2026-12-18",
     "159891e967de437a": "2026-12-18",
-    "7beb52dbb75788d4": "2026-12-18"
+    "7beb52dbb75788d4": "2026-12-18",
+    "61e12977df000ccd": "2026-12-18",
+    "1e075c29565da290": "2026-12-18",
+    "06469f2e3c36f720": "2026-12-18",
+    "e378978a7a9f1855": "2026-12-18"
   },
   "stories": [
     {
@@ -10225,6 +10229,58 @@
       "content_hash": "a7cf1355b11057ad",
       "title_tokens": "attese consumatori fiducia sale usa",
       "all_tokens": "attese consumatori dicembre fiducia indice mese michigan sale usa",
+      "update_count": 0
+    },
+    {
+      "key": "61e12977df000ccd",
+      "url_norm": "https://www.politico.eu/article/diplomats-doubt-andy-burnham-new-option-eu-relationship",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 18:00 CET",
+      "published_iso": "2026-12-18T18:00:00",
+      "title_orig": "Diplomats pour doubt on Andy Burnham’s ‘new options’ for EU relationship",
+      "title_it": "I diplomatici mettono in dubbio le “nuove opzioni” di Andy Burnham per le relazioni con l’UE",
+      "content_hash": "300c82d35a0d2b20",
+      "title_tokens": "andy burnham diplomatici diplomats doubt dubbio mettono options opzioni pour relationship relazioni",
+      "all_tokens": "andy approach approccio burnham concept concetto definire different difficile diplomatici diplomats diverso doubt down dubbio hard mettono options opzioni pin pour proving radically radicalmente relationship relazioni rivelando sta",
+      "update_count": 0
+    },
+    {
+      "key": "1e075c29565da290",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/ministri-e4-r4-preoccupati-per-iran-e-libera-navigazione-serve-de-escalation_2817ab0e-82d2-4107-ab83-e27b895ab3ac.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 18:00 CET",
+      "published_iso": "2026-12-18T18:00:00",
+      "title_orig": "Ministri E4-R4, 'preoccupati per Iran e libera navigazione, serve de-escalation'",
+      "title_it": "Ministri E4-R4, 'preoccupati per Iran e libera navigazione, serve de-escalation'",
+      "content_hash": "1a3981d6c2734d15",
+      "title_tokens": "escalation iran libera ministri navigazione preoccupati serve",
+      "all_tokens": "corso diplomatici escalation iran libera ministri navigazione pieno preoccupati serve sforzi sostegno",
+      "update_count": 0
+    },
+    {
+      "key": "06469f2e3c36f720",
+      "url_norm": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 18:00 CET",
+      "published_iso": "2026-12-18T18:00:00",
+      "title_orig": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "title_it": "Gemini Helium è disponibile oggi, in sostituzione del Gemini 4 Hydrogen di un mese fa",
+      "content_hash": "7f6f9fa1adfae08d",
+      "title_tokens": "available gemini helium hydrogen mese replacing sostituzione",
+      "all_tokens": "available fewer gemini helium hydrogen idrogeno meno mese outclasses replacing sostituzione surclassa token tokens using utilizzando",
+      "update_count": 0
+    },
+    {
+      "key": "e378978a7a9f1855",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/18/il-cardinale-cantoni-visita-lautomobile-club-como-per-il-centenario_70fdc965-3de9-41a4-9917-9a58b3c866ea.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 18:00 CET",
+      "published_iso": "2026-12-18T18:00:00",
+      "title_orig": "Il cardinale Cantoni visita l'Automobile Club Como per il centenario",
+      "title_it": "Il cardinale Cantoni visita l'Automobile Club Como per il centenario",
+      "content_hash": "24cb32ff84b37afc",
+      "title_tokens": "automobile cantoni cardinale centenario club como visita",
+      "all_tokens": "automobile cantoni cardinale centenario club como consegnata dell ente onorario socio tessera vescovo visita",
       "update_count": 0
     }
   ]
