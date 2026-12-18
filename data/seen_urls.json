@@ -738,7 +738,11 @@
     "61e12977df000ccd": "2026-12-18",
     "1e075c29565da290": "2026-12-18",
     "06469f2e3c36f720": "2026-12-18",
-    "e378978a7a9f1855": "2026-12-18"
+    "e378978a7a9f1855": "2026-12-18",
+    "6ffe7256c20193ed": "2026-12-18",
+    "87aa633f894c62bd": "2026-12-18",
+    "acf87bf5e3e95274": "2026-12-18",
+    "b63a9216bbe5cb55": "2026-12-18"
   },
   "stories": [
     {
@@ -9142,15 +9146,15 @@
     {
       "key": "51cfe6d53b9a7598",
       "url_norm": "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17 21:00 CET",
-      "published_iso": "2026-12-17T21:00:00",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 19:00 CET",
+      "published_iso": "2026-12-18T19:00:00",
       "title_orig": "Mobile spyware used to target 2 POLITICO journalists",
-      "title_it": "Spyware mobile utilizzato per prendere di mira 2 giornalisti di POLITICO",
-      "content_hash": "bfce3ac76c50dbf2",
-      "title_tokens": "giornalisti journalists mira mobile politico prendere spyware target used utilizzato",
-      "all_tokens": "according belga belgian conoscenza decision decisionale dell democratico european europeo figura figure funzionari giornalisti individuals individui intelligence journalists knowledge likely making mira mobile nondemocratic officials political politico prendere probabilmente processo ricca spyware tactics target tattiche used utilizzate utilizzato wealthy",
-      "update_count": 0
+      "title_it": "I legislatori dell'UE chiedono alla Commissione di agire dopo che lo spyware ha preso di mira 2 giornalisti di POLITICO",
+      "content_hash": "74d1b28994831bed",
+      "title_tokens": "act agire call chiedono commission commissione dell giornalisti journalists lawmakers legislatori mira mobile politico prendere preso spyware target targets used utilizzato",
+      "all_tokens": "according act against agire attacco attack belga belgian call chiedono commission commissione condannato condemned conoscenza decision decisionale dell democratico deputati european europeo figura figure freedom funzionari giornalisti individuals individui intelligence intrusive intrusivi journalists knowledge lawmakers legislatori libertà likely making meps mira mobile nondemocratic officials political politico prendere preso press probabilmente processo ricca sorveglianza spyware stampa strumenti surveillance tactics target targets tattiche tools used uso utilizzate utilizzato wealthy",
+      "update_count": 1
     },
     {
       "key": "e5534f045531f812",
@@ -10281,6 +10285,45 @@
       "content_hash": "24cb32ff84b37afc",
       "title_tokens": "automobile cantoni cardinale centenario club como visita",
       "all_tokens": "automobile cantoni cardinale centenario club como consegnata dell ente onorario socio tessera vescovo visita",
+      "update_count": 0
+    },
+    {
+      "key": "6ffe7256c20193ed",
+      "url_norm": "https://www.ilsole24ore.com/art/nasce-flowais-piattaforma-unica-concessionarie-informazioni-e-rimborsi-automobilisti-aj25cyqc",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 19:00 CET",
+      "published_iso": "2026-12-18T19:00:00",
+      "title_orig": "Nasce Flowais, la piattaforma unica delle concessionarie per informazioni e rimborsi agli automobilisti",
+      "title_it": "Nasce Flowais, la piattaforma unica delle concessionarie per informazioni e rimborsi agli automobilisti",
+      "content_hash": "b1a55c64058474bc",
+      "title_tokens": "automobilisti concessionarie flowais informazioni nasce piattaforma rimborsi unica",
+      "all_tokens": "2027 automobilisti concessionarie effettuati fine flowais gennaio informativo informazioni nasce online piattaforma possibile presentare punto registrarsi richieste riferimento rimborsi rimborso unica viaggi",
+      "update_count": 0
+    },
+    {
+      "key": "acf87bf5e3e95274",
+      "url_norm": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 19:00 CET",
+      "published_iso": "2026-12-18T19:00:00",
+      "title_orig": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "title_it": "Promemoria: fai una donazione per vincere il premio nel nostro concorso a premi annuale di beneficenza",
+      "content_hash": "cfb3c644a19e7777",
+      "title_tokens": "annual annuale beneficenza charity concorso donate donazione drive fai nostro premi premio promemoria reminder swag sweepstakes vincere win",
+      "all_tokens": "000 aiutaci already annual annuale beneficenza bottino charity concorso days dollari donate donazione drive fai few haul help near nostro premi premio promemoria raccogliere raise reminder sfiora swag sweepstakes vincere win",
+      "update_count": 0
+    },
+    {
+      "key": "b63a9216bbe5cb55",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-dopo-il-minimo-storico-chiude-in-rialzo-in-borsa-analisti-cauti_b4c7fb13-eca7-4928-8bf9-b155eae34056.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 19:00 CET",
+      "published_iso": "2026-12-18T19:00:00",
+      "title_orig": "Stellantis dopo il minimo storico chiude in rialzo in Borsa, analisti cauti",
+      "title_it": "Stellantis dopo il minimo storico chiude in rialzo in Borsa, analisti cauti",
+      "content_hash": "118f75b1bdec2af5",
+      "title_tokens": "analisti borsa cauti chiude minimo rialzo stellantis storico",
+      "all_tokens": "2027 analisti borsa cassa cauti chiude dubbi intervenga meloni minimo positiva rialzo ritorno sindacati stellantis storico",
       "update_count": 0
     }
   ]
