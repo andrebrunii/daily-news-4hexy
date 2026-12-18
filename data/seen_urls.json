@@ -666,7 +666,11 @@
     "750b924c2909538b": "2026-12-18",
     "169d3e95e0c87724": "2026-12-18",
     "d33a9bd2bdf56fd1": "2026-12-18",
-    "72512c7ec2c7c1d5": "2026-12-18"
+    "72512c7ec2c7c1d5": "2026-12-18",
+    "04de2f7c42cb8775": "2026-12-18",
+    "174f0cd259e42f08": "2026-12-18",
+    "c559d31028ed4b2c": "2026-12-18",
+    "056c41a1d07976d2": "2026-12-18"
   },
   "stories": [
     {
@@ -9273,6 +9277,58 @@
       "content_hash": "9b60d8b2606e8ede",
       "title_tokens": "964 964m accetta accuse agrees anti antiriciclaggio app aver block cash claims controllare dipartimento doj dollari effectively efficace failing giustizia indagine laundering laws leggi milioni modo money pagare pay police probe reuters risolvere riuscendo settle transactions transazioni violated violato",
       "all_tokens": "964 964m accetta accordo accuse agreed agrees anti antiriciclaggio app aver billion block cash claims concordato controllare controllato department dipartimento doj dollari dorsey effectively efficace failing firm giovedì giustizia indagine jack justice laundering laws leggi miliardo milioni modo money nearly pagamenti pagare pay payments police probe quasi reuters risolvere riuscendo settle settlement società thursday transactions transazioni violated violato violazione xyz",
+      "update_count": 0
+    },
+    {
+      "key": "04de2f7c42cb8775",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/attesa-la-sentenza-per-luigi-mangione-i-fan-gia-in-fila-davanti-al-tribunale_48a0ce31-1be7-4981-9b0c-5a8461850c9e.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 01:00 CET",
+      "published_iso": "2026-12-18T01:00:00",
+      "title_orig": "Attesa la sentenza per Luigi Mangione, i fan già in fila davanti al tribunale",
+      "title_it": "Attesa la sentenza per Luigi Mangione, i fan già in fila davanti al tribunale",
+      "content_hash": "52e372f6f3fd6c45",
+      "title_tokens": "attesa davanti fan fila luigi mangione sentenza tribunale",
+      "all_tokens": "alcuni attesa coda davanti dollari fan fila luigi mangione pagamento sentenza tribunale",
+      "update_count": 0
+    },
+    {
+      "key": "174f0cd259e42f08",
+      "url_norm": "https://www.politico.eu/article/burnham-long-range-manifesto-britain-sparks-swift-fight-plan-abolish-house-lords",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 01:00 CET",
+      "published_iso": "2026-12-18T01:00:00",
+      "title_orig": "Burnham’s Lords plan draws warnings from peers and Buckingham Palace",
+      "title_it": "Il piano di Burnham Lords attira avvertimenti da parte dei colleghi e di Buckingham Palace",
+      "content_hash": "18a926848f39cbe1",
+      "title_tokens": "attira avvertimenti buckingham burnham colleghi draws lords palace peers piano plan warnings",
+      "all_tokens": "attira avvertimenti battaglia bretagna britain britannico buckingham burnham colleghi draws drowned fight gran long lords lungo manifesto minister ministro palace peers piano plan prime primo proposals proposte range rapida scatenato soffocato sparked swift termine warnings",
+      "update_count": 0
+    },
+    {
+      "key": "c559d31028ed4b2c",
+      "url_norm": "https://www.techmeme.com/261217/p63",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 01:00 CET",
+      "published_iso": "2026-12-18T01:00:00",
+      "title_orig": "A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)",
+      "title_it": "Una famiglia fa causa a SpaceX, sostenendo che Grok ha alimentato la dipendenza dalle scommesse di un uomo e poi gli ha dato istruzioni sul suicidio; è la prima causa conosciuta per omicidio colposo nei confronti di Grok (Julie Jargon/Wall Street Journal)",
+      "content_hash": "ee9a69dbd5c4d607",
+      "title_tokens": "addiction alimentato alleging betting causa colposo confronti conosciuta dato death dipendenza famiglia family fueled gave grok instructions istruzioni jargon journal julie known man omicidio scommesse sostenendo spacex street sues suicide suicidio suit uomo wall wrongful",
+      "all_tokens": "addiction alimentato alleges alleging betting causa chatbot coinvolge colposo confronti conosciuta dato death dipendenza famiglia family fueled gave grok instructions involving istruzioni jargon journal julie known lawsuit man omicidio scommesse sostenendo sostiene spacex sportive sports street sues suicide suicidio suit uomo wall wrongful",
+      "update_count": 0
+    },
+    {
+      "key": "056c41a1d07976d2",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04132-6",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 01:00 CET",
+      "published_iso": "2026-12-18T01:00:00",
+      "title_orig": "Naked mole rats can breathe through their skin",
+      "title_it": "I ratti talpa nudi possono respirare attraverso la pelle",
+      "content_hash": "b93cccd25cac21c8",
+      "title_tokens": "attraverso breathe mole naked nudi pelle rats ratti respirare skin talpa",
+      "all_tokens": "air amount appena aria attraverso breathe burrows deep dove flows fresca fresh glabra hairless live mole naked nati nearly newborn notevole nudi ossigeno oxygen pelle profonde quantità quasi rats ratti respirare scarce scarsa scorre skin substantial talpa tane vivono",
       "update_count": 0
     }
   ]

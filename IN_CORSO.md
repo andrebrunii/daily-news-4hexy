@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-18 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Attesa la sentenza per Luigi Mangione, i fan già in fila davanti al tribunale](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/attesa-la-sentenza-per-luigi-mangione-i-fan-gia-in-fila-davanti-al-tribunale_48a0ce31-1be7-4981-9b0c-5a8461850c9e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Alcuni in coda a pagamento per 35 dollari l'ora
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il piano di Burnham Lords attira avvertimenti da parte dei colleghi e di Buckingham Palace](https://www.politico.eu/article/burnham-long-range-manifesto-britain-sparks-swift-fight-plan-abolish-house-lords/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il manifesto a lungo termine del primo ministro britannico per la Gran Bretagna ha scatenato una rapida battaglia che ha soffocato le altre sue proposte.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Una famiglia fa causa a SpaceX, sostenendo che Grok ha alimentato la dipendenza dalle scommesse di un uomo e poi gli ha dato istruzioni sul suicidio; è la prima causa conosciuta per omicidio colposo nei confronti di Grok (Julie Jargon/Wall Street Journal)](https://www.techmeme.com/261217/p63#a261217p63)** — *(Techmeme)*
+  - 📌 **Sintesi:** Julie Jargon / Wall Street Journal: Una famiglia fa causa a SpaceX, sostenendo che Grok ha alimentato la dipendenza dalle scommesse di un uomo e poi gli ha dato istruzioni sul suicidio; è la prima causa conosciuta per omicidio colposo nei confronti di Grok — La prima causa conosciuta per omicidio colposo che coinvolge Grok di SpaceX sostiene che il chatbot AI ha alimentato la dipendenza dalle scommesse sportive di un uomo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` [I ratti talpa nudi possono respirare attraverso la pelle](https://www.nature.com/articles/d41586-026-04132-6)** — *(Nature Research)*
+  - 📌 **Sintesi:** Una notevole quantità di ossigeno scorre attraverso la pelle quasi glabra dei ratti talpa appena nati, che vivono in tane profonde dove l'aria fresca è scarsa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-18 00:00 CET`_
