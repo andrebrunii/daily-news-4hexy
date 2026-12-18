@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-18 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Perù, frana di fango e rocce a Huancavelica: 13 morti e 15 dispersi](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/peru-frana-di-fango-e-rocce-a-huancavelica-13-morti-e-15-dispersi_e690cd47-5409-4d0d-b377-0b81447ac587.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Colpite almeno 30 abitazioni. Dodici feriti, sette gravi, in corso i soccorsi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` ["La fase caotica della sicurezza informatica è arrivata": come uno strumento di intelligenza artificiale sta potenziando l'hacking](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Negli ultimi due mesi c’è stata un’esplosione di hacking, che ha colpito sia i servizi che i grandi marchi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Tokyo, apertura in rialzo (+0,93%)](https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-tokyo-apertura-in-rialzo-093_a209060d-babc-4830-999a-a15b3cc5dfff.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Trainano i titoli chip e AI. Attesa riunione Bank of Japan
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🤖 IA & Frontiera Tech` [Thinking Machines lancia un'anteprima gratuita negli Stati Uniti di Inkling Interaction, un modello di intelligenza artificiale in grado di ascoltare, guardare e parlare in tempo reale durante l'esecuzione di strumenti e agenti (Thinking Machines Lab)](https://www.techmeme.com/261217/p64#a261217p64)** — *(Techmeme)*
+  - 📌 **Sintesi:** Thinking Machines Lab: Thinking Machines lancia un'anteprima gratuita negli Stati Uniti di Inkling Interaction, un modello di intelligenza artificiale in grado di ascoltare, guardare e parlare in tempo reale durante l'esecuzione di strumenti e agenti — A maggio abbiamo condiviso un'anteprima della ricerca sui modelli di interazione, basata su un'idea semplice: l'interattività dovrebbe essere parte del modello stesso piuttosto che un'impalcatura esterna.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-18 01:00 CET`_
