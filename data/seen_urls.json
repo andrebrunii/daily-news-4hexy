@@ -678,7 +678,11 @@
     "5e7c399ae39494ca": "2026-12-18",
     "2c8ce42c7eed72a9": "2026-12-18",
     "4f4e9e19125c8447": "2026-12-18",
-    "c696f7356f4d1be3": "2026-12-18"
+    "c696f7356f4d1be3": "2026-12-18",
+    "db6c728baa1f7dc0": "2026-12-18",
+    "3675a6b645267b77": "2026-12-18",
+    "016285420fc93920": "2026-12-18",
+    "bc330b7b37940b6c": "2026-12-18"
   },
   "stories": [
     {
@@ -9441,6 +9445,58 @@
       "content_hash": "68a30cafa7fe5682",
       "title_tokens": "accidentally astronomers astronomi chemically chimicamente discover ever galassia galaxy incontaminata mai pristine scoprono seen vista",
       "all_tokens": "accidentally almost astronomers astronomi bang big chemically chimicamente comprensione containing contiene discover discovery earliest elio ever extraordinarily formarono formed galassia galaxy giovane helium hydrogen idrogeno imbattuti inaspettata incontaminata mai nostra nothing potrebbe prime primitiva primitive pristine provenienti quasi reshape rimodellare scoperta scoprono secrets seen segreti stars stelle straordinariamente stumbled svelare understanding unexpected universe universo unlock upon vista young",
+      "update_count": 0
+    },
+    {
+      "key": "db6c728baa1f7dc0",
+      "url_norm": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 04:00 CET",
+      "published_iso": "2026-12-18T04:00:00",
+      "title_orig": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "title_it": "Il Consiglio della Pace e il Cairo firmano un accordo per addestrare nuove forze di polizia di Gaza in Egitto",
+      "content_hash": "dab2d488c058f139",
+      "title_tokens": "accordo addestrare board cairo consiglio deal egitto egypt firmano force forze gaza pace peace police polizia sign train",
+      "all_tokens": "accordo addestrare aiuterebbe ambito board cairo civile civilian consiglio deal egitto egypt firmano force forza forze gaza govern governare governo hamas help nell pace peace piano plan police polizia rule sign train transfer trasferimento",
+      "update_count": 0
+    },
+    {
+      "key": "3675a6b645267b77",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/riciclaggio-in-messico-il-gafi-dispone-il-monitoraggio-intensificato_11ef7a2b-7230-4747-bbf8-0c61289a7e01.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 04:00 CET",
+      "published_iso": "2026-12-18T04:00:00",
+      "title_orig": "Riciclaggio in Messico, il Gafi dispone il monitoraggio intensificato",
+      "title_it": "Riciclaggio in Messico, il Gafi dispone il monitoraggio intensificato",
+      "content_hash": "28486e3b29a690cb",
+      "title_tokens": "dispone gafi intensificato messico monitoraggio riciclaggio",
+      "all_tokens": "condanne dispone evita gafi grigia intensificato lista messico monitoraggio narcotraffico paese pesano poche riciclaggio",
+      "update_count": 0
+    },
+    {
+      "key": "016285420fc93920",
+      "url_norm": "https://www.techmeme.com/261217/p66",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 04:00 CET",
+      "published_iso": "2026-12-18T04:00:00",
+      "title_orig": "The FTC and DOJ say \"reverse acquihire transactions\" are subject to mandatory antitrust review and companies must notify the federal government about them (Leah Nylen/Bloomberg)",
+      "title_it": "La FTC e il DOJ affermano che le \"transazioni di acquisizione inversa\" sono soggette a revisione antitrust obbligatoria e le aziende devono notificarle al governo federale (Leah Nylen/Bloomberg)",
+      "content_hash": "390966ff1437761d",
+      "title_tokens": "acquihire acquisizione affermano antitrust aziende bloomberg companies doj federal federale ftc government governo inversa leah mandatory notificarle notify nylen obbligatoria reverse review revisione soggette subject transactions transazioni",
+      "all_tokens": "acquihire acquire acquisiscono acquisizione affermano affermato antitrust autorità azienda aziende bloomberg companies comunque dipendenti doj employees federal federale firm ftc government governo inversa leah mandatory notificare notificarle notify nylen obbligatoria regolamentazione regulators reverse review revisione soggette statunitensi subject technology tecnologia transactions transazioni",
+      "update_count": 0
+    },
+    {
+      "key": "bc330b7b37940b6c",
+      "url_norm": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 04:00 CET",
+      "published_iso": "2026-12-18T04:00:00",
+      "title_orig": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "title_it": "Micron batte sugli utili poiché i ricavi sono più che quadruplicati. Le azioni continuano a scendere",
+      "content_hash": "16f3577e6422b877",
+      "title_tokens": "azioni batte beats continuano drops earnings micron poiché quadruples quadruplicati revenue ricavi scendere stock utili",
+      "all_tokens": "artificiale aumenti azioni batte beats bel continuano crescita demand domanda dovuta drops due earnings growth hikes impennata intelligenza memoria memory mezzo micron midst poiché prezzi price quadruples quadruplicati revenue ricavi scendere stock surge utili",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026
 ### «Zelenskyj ha rinunciato a Trump; La fase caotica della sicurezza informatica è arrivata · Fonti: diverse megabanche statunitensi sospettano che dietro molti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--18_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-18 04:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Il Consiglio della Pace e il Cairo firmano un accordo per addestrare nuove forze di polizia di Gaza in Egitto](https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La nuova forza civile aiuterebbe a governare Gaza nell’ambito di un piano per il trasferimento del governo da Hamas.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Riciclaggio in Messico, il Gafi dispone il monitoraggio intensificato](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/riciclaggio-in-messico-il-gafi-dispone-il-monitoraggio-intensificato_11ef7a2b-7230-4747-bbf8-0c61289a7e01.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il Paese evita la lista grigia, ma pesano il narcotraffico e le poche condanne
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [La FTC e il DOJ affermano che le "transazioni di acquisizione inversa" sono soggette a revisione antitrust obbligatoria e le aziende devono notificarle al governo federale (Leah Nylen/Bloomberg)](https://www.techmeme.com/261217/p66#a261217p66)** — *(Techmeme)*
+  - 📌 **Sintesi:** Leah Nylen / Bloomberg: La FTC e il DOJ affermano che le "transazioni di acquisizione inversa" sono soggette a revisione antitrust obbligatoria e che le aziende devono notificarle al governo federale; le autorità di regolamentazione statunitensi hanno affermato che le aziende che acquisiscono solo i dipendenti e la tecnologia di un'altra azienda devono comunque notificare...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [Micron batte sugli utili poiché i ricavi sono più che quadruplicati. Le azioni continuano a scendere](https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Micron è nel bel mezzo di un’impennata di crescita dovuta alla domanda di intelligenza artificiale e agli aumenti dei prezzi della memoria.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-18 03:00 CET`_
