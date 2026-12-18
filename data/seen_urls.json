@@ -694,7 +694,11 @@
     "1347a216713c1605": "2026-12-18",
     "b24d1de246a84812": "2026-12-18",
     "0f6859d618522ff9": "2026-12-18",
-    "4f0f21f2840b701f": "2026-12-18"
+    "4f0f21f2840b701f": "2026-12-18",
+    "ff4cebe681112784": "2026-12-18",
+    "4463413f991035a9": "2026-12-18",
+    "c085ab698cc32938": "2026-12-18",
+    "feba9c6e76bbf13a": "2026-12-18"
   },
   "stories": [
     {
@@ -9665,6 +9669,58 @@
       "content_hash": "0dc1bd3f840a9e1d",
       "title_tokens": "afterlife aldilà certainty certezza",
       "all_tokens": "1997 afterlife aldilà avercela believe board bordo certainty certezza credono due fatta gate heaven killed members membri navicella salire spacecraft spaziale themselves uccisero",
+      "update_count": 0
+    },
+    {
+      "key": "ff4cebe681112784",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 08:00 CET",
+      "published_iso": "2026-12-18T08:00:00",
+      "title_orig": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "title_it": "Il segretario al commercio degli Stati Uniti respinge con feroce udienza la responsabilità dei chip Nvidia destinati alla Cina",
+      "content_hash": "cdb8f9e7b6ace4e8",
+      "title_tokens": "blame china chip chips cina commerce commercio destinati feroce fiery going hearing nvidia rejects respinge responsabilità secretary segretario udienza uniti",
+      "all_tokens": "americano blame china chip chips cina citavano citing commerce commercio country danneggiando destinati detto fake false feroce fiery going hearing hurting notizie nvidia paese rejects repubblicano republican respinge responsabilità secretary segretario senatori senators stai tuo udienza uniti your",
+      "update_count": 0
+    },
+    {
+      "key": "4463413f991035a9",
+      "url_norm": "https://www.politico.eu/podcast/westminster-insider/2027-the-year-ahead-in-45-minutes",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 08:00 CET",
+      "published_iso": "2026-12-18T08:00:00",
+      "title_orig": "2027: The year ahead in 45 minutes",
+      "title_it": "2027: L’anno a venire in 45 minuti",
+      "content_hash": "6924a81a81f37ec9",
+      "title_tokens": "2027 ahead minutes minuti venire",
+      "all_tokens": "2027 abolire ahead andy avanti baker battaglie battles big bloom breakthroughs bretagna britain burnham camera christmas comprese conduttore consegnato controverse controversial dan decennale delivered elections elezioni esamina getting gran grandi guarda host house including insider looks lord lords minutes minuti modo mps natale parlamentari patrick piano picks plan political politiche politico potential potenziali preparano proposals proposte ready safely scoperte scrap serbo sicuro store venire westminster",
+      "update_count": 0
+    },
+    {
+      "key": "c085ab698cc32938",
+      "url_norm": "https://www.techmeme.com/261218/p4",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 08:00 CET",
+      "published_iso": "2026-12-18T08:00:00",
+      "title_orig": "Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30 (Barry Schwartz/Search Engine Roundtable)",
+      "title_it": "La Ricerca Google ora richiede agli utenti di accedere per visualizzare i risultati oltre la terza pagina, influenzando gli strumenti SEO che tengono traccia delle classifiche al di fuori dei primi 30 (Barry Schwartz/Search Engine Roundtable)",
+      "content_hash": "27b13b8c2bef2cec",
+      "title_tokens": "accedere affecting barry beyond classifiche engine fuori google influenzando outside page pagina primi rankings requires results ricerca richiede risultati roundtable schwartz search seo sign strumenti tengono terza three tools top traccia track users utenti view visualizzare",
+      "all_tokens": "accedere account accounts affecting barry beyond classifiche engine fuori google influenzando motori outside page pagina primi propri rankings requires results ricerca richiede risultati rotonda roundtable schwartz search seo sign strumenti tavola tengono terza three tools top traccia track users utenti view visualizzare",
+      "update_count": 0
+    },
+    {
+      "key": "feba9c6e76bbf13a",
+      "url_norm": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 08:00 CET",
+      "published_iso": "2026-12-18T08:00:00",
+      "title_orig": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+      "title_it": "Perché la banca centrale della Corea del Sud si trova di fronte a un potenziale sciopero per la prima volta in 76 anni",
+      "content_hash": "03bf054c30956423",
+      "title_tokens": "banca bank central centrale corea fronte korea potential potenziale sciopero south staring strike sud trova",
+      "all_tokens": "assoluto attacco banca bank central centrale corea ever fronte fuori incombe korea looms mezzo minaccia opposition opposizione outside potential potenziale primo relocation sciopero seoul seul south staring strike sud threat trasferimento trova",
       "update_count": 0
     }
   ]

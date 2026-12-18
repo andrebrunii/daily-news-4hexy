@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-18 08:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Il segretario al commercio degli Stati Uniti respinge con feroce udienza la responsabilità dei chip Nvidia destinati alla Cina](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il segretario americano al commercio ha detto che i senatori citavano “notizie false” mentre un repubblicano gli ha detto: “Stai danneggiando il tuo Paese”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇪🇺 Unione Europea & Policy` [2027: L’anno a venire in 45 minuti](https://www.politico.eu/podcast/westminster-insider/2027-the-year-ahead-in-45-minutes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Con il piano decennale di Andy Burnham consegnato in modo sicuro e i parlamentari che si preparano per il Natale, Patrick Baker, conduttore di Westminster Insider, guarda avanti alle battaglie politiche, alle grandi elezioni e alle potenziali scoperte in serbo per il 2027. Dan Bloom di POLITICO esamina il piano di Burnham per la Gran Bretagna, comprese le sue controverse proposte per abolire la Camera dei Lord,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [La Ricerca Google ora richiede agli utenti di accedere per visualizzare i risultati oltre la terza pagina, influenzando gli strumenti SEO che tengono traccia delle classifiche al di fuori dei primi 30 (Barry Schwartz/Search Engine Roundtable)](https://www.techmeme.com/261218/p4#a261218p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Barry Schwartz / Tavola rotonda sui motori di ricerca: Ricerca Google ora richiede agli utenti di accedere per visualizzare i risultati oltre la terza pagina, influenzando gli strumenti SEO che tengono traccia delle classifiche al di fuori dei primi 30: Ricerca Google ora richiede agli utenti di accedere ai propri account Google per visualizzare i risultati oltre la terza pagina dei risultati di ricerca.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [Perché la banca centrale della Corea del Sud si trova di fronte a un potenziale sciopero per la prima volta in 76 anni](https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La minaccia di un primo attacco in assoluto incombe sulla banca centrale della Corea del Sud in mezzo all’opposizione al suo potenziale trasferimento fuori Seul.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-18 07:00 CET`_
