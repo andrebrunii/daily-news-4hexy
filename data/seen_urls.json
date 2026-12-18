@@ -710,7 +710,11 @@
     "9be13fd4dab2bb65": "2026-12-18",
     "3cc645d51061a9f8": "2026-12-18",
     "baf777bfd2e4256c": "2026-12-18",
-    "1205af25fa83889a": "2026-12-18"
+    "1205af25fa83889a": "2026-12-18",
+    "bbbac936ace041cd": "2026-12-18",
+    "dc0208810b110e44": "2026-12-18",
+    "dcc58268b86e29e5": "2026-12-18",
+    "5e30b71c4721ed60": "2026-12-18"
   },
   "stories": [
     {
@@ -9889,6 +9893,58 @@
       "content_hash": "537f764f4aa3df11",
       "title_tokens": "105 140 140m additional azioni black bloomberg box center data dell dollari fino friday gains guadagni hyperscaler india indiana inizio jump milioni order ordine portando salgono shares statunitense taking texas ulteriore venerdì ytd",
       "all_tokens": "105 140 140m additional assicurato azioni black bloomberg box center data dell digital digitali dollari fino fornitore friday gains guadagni hyperscaler india indian indiana indiano infrastructure infrastrutture inizio jump ltd milioni million order ordine portando provider salgono salite secured shares soared statunitense stelle taking texas ulteriore venerdì ytd",
+      "update_count": 0
+    },
+    {
+      "key": "bbbac936ace041cd",
+      "url_norm": "https://www.ilpost.it/2026/12/18/francia-germania-esercitazioni-congiunte-deterrenza-nucleare",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 12:00 CET",
+      "published_iso": "2026-12-18T12:00:00",
+      "title_orig": "La Germania ha partecipato per la prima volta a un’esercitazione militare francese che simulava un attacco nucleare",
+      "title_it": "La Germania ha partecipato per la prima volta a un’esercitazione militare francese che simulava un attacco nucleare",
+      "content_hash": "0a54835bdbd0ee76",
+      "title_tokens": "attacco esercitazione francese germania militare nucleare partecipato simulava",
+      "all_tokens": "attacco esercitazione francese germania militare nucleare partecipato simulava",
+      "update_count": 0
+    },
+    {
+      "key": "dc0208810b110e44",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/carenza-di-incubatrici-a-gaza-lallarme-del-ministero-della-sanita_7d02d957-7358-4bf4-b170-18b750ac226d.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 12:00 CET",
+      "published_iso": "2026-12-18T12:00:00",
+      "title_orig": "Carenza di incubatrici a Gaza, l'allarme del ministero della Sanità",
+      "title_it": "Carenza di incubatrici a Gaza, l'allarme del ministero della Sanità",
+      "content_hash": "7f224c0e2f9b40ed",
+      "title_tokens": "allarme carenza gaza incubatrici ministero sanità",
+      "all_tokens": "allarme atto carenza crisi gaza grave incubatrici ministero ospedali portavoce sanità",
+      "update_count": 0
+    },
+    {
+      "key": "dcc58268b86e29e5",
+      "url_norm": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 12:00 CET",
+      "published_iso": "2026-12-18T12:00:00",
+      "title_orig": "Why people aren’t always onboard with longevity research",
+      "title_it": "Perché le persone non sono sempre coinvolte nella ricerca sulla longevità",
+      "content_hash": "16ca8c2932c9797b",
+      "title_tokens": "always aren coinvolte longevity longevità onboard people persone research ricerca",
+      "all_tokens": "acutely aging alcuni always aren aware because becomes body coinvolte consapevole corpo diventa donna effects effetti efforts fated film films find fisici ill immaginate imponendo invecchiamento invertire lavoro longevity longevità losing modo motivo onboard people perdendo persone physical picture potentially potenzialmente prezzo profondamente programmi puoi rallentare research reverse ricerca scena scene sfortunati sforzi shows simpatizzare slow solitamente sta sympathize taking toll trovare usually vedrai vuole wants woman work",
+      "update_count": 0
+    },
+    {
+      "key": "5e30b71c4721ed60",
+      "url_norm": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 12:00 CET",
+      "published_iso": "2026-12-18T12:00:00",
+      "title_orig": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "title_it": "Il petrolio Brent vale quasi 90 dollari mentre gli attacchi alle petroliere iraniane si estendono oltre lo Stretto di Hormuz",
+      "content_hash": "40a8239d4918b90f",
+      "title_tokens": "attacchi attacks beyond brent dollari estendono holds hormuz iranian iraniane near oil petroliere petrolio quasi spread strait stretto tanker vale",
+      "all_tokens": "attacchi attacks aumento beyond brent buona concerns dipped disruptions dollari estendono fornitura friday gains guadagni holds hormuz interruzioni iranian iraniane near oil petroliere petrolio poiché preoccupazioni prezzi prices quasi remained renewed rimasti rinnovato scesi settimanali spread strada strait stretto supply surge tanker track vale venerdì weekly",
       "update_count": 0
     }
   ]

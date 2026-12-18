@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 18 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--18-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-18 12:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [La Germania ha partecipato per la prima volta a un’esercitazione militare francese che simulava un attacco nucleare](https://www.ilpost.it/2026/12/18/francia-germania-esercitazioni-congiunte-deterrenza-nucleare/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[2] `🌍 Geopolitica & Mondo` [Carenza di incubatrici a Gaza, l'allarme del ministero della Sanità](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/carenza-di-incubatrici-a-gaza-lallarme-del-ministero-della-sanita_7d02d957-7358-4bf4-b170-18b750ac226d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Portavoce: 'In atto una grave crisi negli ospedali'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `⚡ Futuro & Deep Tech` [Perché le persone non sono sempre coinvolte nella ricerca sulla longevità](https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Immaginate la scena: una donna diventa profondamente consapevole del prezzo che l'invecchiamento sta imponendo al suo corpo. Sta perdendo il lavoro per questo motivo. Vuole trovare un modo per rallentare o potenzialmente invertire alcuni degli effetti fisici. Puoi simpatizzare? Questi sforzi sono solitamente sfortunati nei film e nei programmi TV, come vedrai...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [Il petrolio Brent vale quasi 90 dollari mentre gli attacchi alle petroliere iraniane si estendono oltre lo Stretto di Hormuz](https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I prezzi del petrolio sono scesi venerdì, ma sono rimasti sulla buona strada per guadagni settimanali di oltre il 5% poiché un aumento degli attacchi alle petroliere ha rinnovato le preoccupazioni per le interruzioni della fornitura di petrolio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-18 11:00 CET`_
