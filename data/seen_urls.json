@@ -746,7 +746,11 @@
     "7a3a300deff58ccb": "2026-12-18",
     "64ee8bbf75aa6808": "2026-12-18",
     "c35e590b92a38318": "2026-12-18",
-    "1e6aadb110af101e": "2026-12-18"
+    "1e6aadb110af101e": "2026-12-18",
+    "4babd0065c69d0f7": "2026-12-18",
+    "cd682059e853e6a5": "2026-12-18",
+    "ed6f825e8523e35c": "2026-12-18",
+    "1a1b989f8d4757c8": "2026-12-18"
   },
   "stories": [
     {
@@ -10393,6 +10397,58 @@
       "content_hash": "b738c09b6b6ef809",
       "title_tokens": "blitz condono fallisce opposizioni parlamento protesta",
       "all_tokens": "avrebbe blitz condono confini emendamento esteso fallisce manovra opposizioni parlamento protesta ritirato sanatoria",
+      "update_count": 0
+    },
+    {
+      "key": "4babd0065c69d0f7",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/colombia-la-banca-centrale-alza-i-tassi-al-125_77042f41-d139-421f-81cd-c665af8e5c02.html",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 21:00 CET",
+      "published_iso": "2026-12-18T21:00:00",
+      "title_orig": "Colombia, la Banca centrale alza i tassi al 12,5%",
+      "title_it": "Colombia, la Banca centrale alza i tassi al 12,5%",
+      "content_hash": "545ffd816c15a744",
+      "title_tokens": "alza banca centrale colombia tassi",
+      "all_tokens": "alza banca base centrale colombia contrastare incremento inflazione novembre punti salita tassi",
+      "update_count": 0
+    },
+    {
+      "key": "cd682059e853e6a5",
+      "url_norm": "https://www.ilpost.it/2026/12/18/trump-cuba-minacce",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 21:00 CET",
+      "published_iso": "2026-12-18T21:00:00",
+      "title_orig": "Nell’amministrazione Trump si muove qualcosa su Cuba",
+      "title_it": "Nell’amministrazione Trump si muove qualcosa su Cuba",
+      "content_hash": "08413a87382f36f1",
+      "title_tokens": "amministrazione cuba muove nell qualcosa trump",
+      "all_tokens": "amministrazione cuba faceva interventi mesi militari minacciare muove nell presidente qualcosa tornato trump",
+      "update_count": 0
+    },
+    {
+      "key": "ed6f825e8523e35c",
+      "url_norm": "https://www.techmeme.com/261218/p30",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 21:00 CET",
+      "published_iso": "2026-12-18T21:00:00",
+      "title_orig": "A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on \"speculation\" (Blake Brittain/Reuters)",
+      "title_it": "Un giudice statunitense taglia un verdetto da 110,7 milioni di dollari contro Apple per aver violato un brevetto 3G da 2 dollari, stabilendo che il premio per la spagnola TOT Power Control era basato su \"speculazione\" (Blake Brittain/Reuters)",
+      "content_hash": "87d75559fddb7f2b",
+      "title_tokens": "110 against apple aver award basato based blake brevetto brittain control cuts dollari giudice infringing judge milioni patent power premio reuters ruling spagnola spain speculation speculazione stabilendo statunitense taglia tot verdetto verdict violato",
+      "all_tokens": "110 aapl against apple aver award basato based blake brevetto brittain communications comunicazioni control convinced convinto cuts delaware dollari federal federale giudice infringing judge lei milioni million patent power premio reduce reuters ridurre ruling spagnola spain speculation speculazione stabilendo statunitense taglia tot verdetto verdict violato wireless",
+      "update_count": 0
+    },
+    {
+      "key": "1a1b989f8d4757c8",
+      "url_norm": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18 21:00 CET",
+      "published_iso": "2026-12-18T21:00:00",
+      "title_orig": "Foxfire is the key to this wooden necklace's green glow",
+      "title_it": "Foxfire è la chiave del bagliore verde di questa collana di legno",
+      "content_hash": "d79650e451fc5a4c",
+      "title_tokens": "bagliore chiave collana foxfire glow green key legno necklace verde wooden",
+      "all_tokens": "bagliore chemical chiave chimiche collana decaying decomposizione emettono emit feed foxfire funghi fungi generano generate glow green key legno necklace nutrono reactions reazioni verde wood wooden",
       "update_count": 0
     }
   ]
