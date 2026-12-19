@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Sabato 19 Dicembre 2026
-### «Trump avverte Seul, 'ritireremo le truppe se non salderete il deficit; Colombia, la Banca centrale alza i tassi al 12,5% · Microsoft anticipa la sua tempistica per la transizione di prodotti»
+### «L’UE non può essere “tenuta all’oscuro” dei rischi legati all’intelligenza; Sanità e dazi, piano per i primi 100 giorni dei dem alla guida · Microsoft anticipa la sua tempistica per la transizione di prodotti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-19 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Sanità e dazi, piano per i primi 100 giorni dei dem alla guida del Congresso Usa](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/sanita-e-dazi-piano-per-i-primi-100-giorni-dei-dem-alla_c06b2d75-8b49-4b7c-b285-0d088e489301.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Politico: 'Riunione del futuro speaker della Camera con i deputati'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’UE non può essere “tenuta all’oscuro” dei rischi legati all’intelligenza artificiale, avverte il nuovo capo della vigilanza finanziaria](https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** "Affermare che siamo pienamente preparati sarebbe un'esagerazione", ha detto Carlo Comporti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🤖 IA & Frontiera Tech` [OpenAI afferma che i suoi modelli possono scrivere software di inferenza per chip sconosciuti, costruendo in 28 ore un kernel Kimi K3 per Etched che si è avvicinato al limite massimo delle prestazioni (OpenAI)](https://www.techmeme.com/261218/p44#a261218p44)** — *(Techmeme)*
+  - 📌 **Sintesi:** OpenAI: OpenAI afferma che i suoi modelli possono scrivere software di inferenza per chip sconosciuti, costruendo in 28 ore un kernel Kimi K3 per Etched che si è avvicinato al limite massimo delle prestazioni. Lo sviluppo e l'ottimizzazione dei kernel per il nuovo silicio ha tradizionalmente richiesto una profonda comprensione dell'hardware di destinazione e un'accurata ingegneria del kernel.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🧬 Scienza & Scoperte` [Briefing Chat: cosa c'è in serbo per l'intelligenza artificiale nel 2027?](https://www.nature.com/articles/d41586-026-04172-y)** — *(Nature Research)*
+  - 📌 **Sintesi:** Ascoltiamo ciò che gli scienziati della conferenza NeurIPS AI pensano che accada il prossimo anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-19 02:00 CET`_

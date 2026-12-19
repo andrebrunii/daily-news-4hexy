@@ -674,7 +674,11 @@
     "e2134eeb4213be27": "2026-12-19",
     "dcdd4bcc9aa50c5d": "2026-12-19",
     "2e214c59a350225b": "2026-12-19",
-    "1fb0b8f9585ecff8": "2026-12-19"
+    "1fb0b8f9585ecff8": "2026-12-19",
+    "3db570ddc1b0f10a": "2026-12-19",
+    "afd43614b9648352": "2026-12-19",
+    "c42e6b0438bcfbb9": "2026-12-19",
+    "cab6e31dad93e4e6": "2026-12-19"
   },
   "stories": [
     {
@@ -9437,6 +9441,58 @@
       "content_hash": "b7043663730c0e89",
       "title_tokens": "acquisto adds aggiunge attivo axios called chiamata condividere consente default facebook feature fried funzionalità ina instagram interessi interests letting meta muse preferences preferenze share shopping users utenti",
       "all_tokens": "acquisto adds advertising agent agente aggiunge announced annunciata attività attivo avanti axios business called carburante chiamata condividere consente conversations conversazioni default facebook facendo feature friday fried fuel funzionalità impostazione ina instagram interessi interests late letting meta mossa move muse passo people persone predefinita preferences preferenze pubblicitaria scorso share shopping sta step taking toward trasformare turning users utenti venerdì",
+      "update_count": 0
+    },
+    {
+      "key": "3db570ddc1b0f10a",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/sanita-e-dazi-piano-per-i-primi-100-giorni-dei-dem-alla_c06b2d75-8b49-4b7c-b285-0d088e489301.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 03:00 CET",
+      "published_iso": "2026-12-19T03:00:00",
+      "title_orig": "Sanità e dazi, piano per i primi 100 giorni dei dem alla guida del Congresso Usa",
+      "title_it": "Sanità e dazi, piano per i primi 100 giorni dei dem alla guida del Congresso Usa",
+      "content_hash": "d96a1c2dea863cbd",
+      "title_tokens": "100 congresso dazi dem guida piano primi sanità usa",
+      "all_tokens": "100 camera congresso dazi dem deputati futuro guida piano politico primi riunione sanità speaker usa",
+      "update_count": 0
+    },
+    {
+      "key": "afd43614b9648352",
+      "url_norm": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 03:00 CET",
+      "published_iso": "2026-12-19T03:00:00",
+      "title_orig": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+      "title_it": "L’UE non può essere “tenuta all’oscuro” dei rischi legati all’intelligenza artificiale, avverte il nuovo capo della vigilanza finanziaria",
+      "content_hash": "aa56bd5fcd24bd1e",
+      "title_tokens": "artificiale avverte boss capo dark finance finanziaria intelligenza kept legati oscuro rischi risks tenuta vigilanza warns watchdog",
+      "all_tokens": "affermare artificiale avverte boss capo carlo comporti dark detto esagerazione finance finanziaria fully intelligenza kept legati oscuro overstatement pienamente preparati prepared rischi risks sarebbe siamo tenuta vigilanza warns watchdog",
+      "update_count": 0
+    },
+    {
+      "key": "c42e6b0438bcfbb9",
+      "url_norm": "https://www.techmeme.com/261218/p44",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 03:00 CET",
+      "published_iso": "2026-12-19T03:00:00",
+      "title_orig": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)",
+      "title_it": "OpenAI afferma che i suoi modelli possono scrivere software di inferenza per chip sconosciuti, costruendo in 28 ore un kernel Kimi K3 per Etched che si è avvicinato al limite massimo delle prestazioni (OpenAI)",
+      "content_hash": "37023e6cf58cd098",
+      "title_tokens": "avvicinato building ceiling chip chips costruendo etched hours inference inferenza kernel kimi limite massimo modelli models neared openai performance prestazioni sconosciuti scrivere software unfamiliar write",
+      "all_tokens": "accurata avvicinato building ceiling chip chips comprensione costruendo deep dell destinazione developing engineering etched hardware hours inference inferenza ingegneria kernel kernels kimi limite massimo modelli models neared openai optimizing ottimizzazione painstaking performance prestazioni profonda required richiesto sconosciuti scrivere silicio silicon software sviluppo target traditionally tradizionalmente understanding unfamiliar write",
+      "update_count": 0
+    },
+    {
+      "key": "cab6e31dad93e4e6",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04172-y",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 03:00 CET",
+      "published_iso": "2026-12-19T03:00:00",
+      "title_orig": "Briefing Chat: What's in store for AI in 2027?",
+      "title_it": "Briefing Chat: cosa c'è in serbo per l'intelligenza artificiale nel 2027?",
+      "content_hash": "3a3686be2f564776",
+      "title_tokens": "2027 artificiale briefing chat cosa intelligenza serbo store",
+      "all_tokens": "2027 accada artificiale ascoltiamo briefing chat ciò conference conferenza cosa hear holds intelligenza neurips pensano prossimo scientists scienziati serbo store think",
       "update_count": 0
     }
   ]

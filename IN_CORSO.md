@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-19 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Sanità e dazi, piano per i primi 100 giorni dei dem alla guida del Congresso Usa](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/sanita-e-dazi-piano-per-i-primi-100-giorni-dei-dem-alla_c06b2d75-8b49-4b7c-b285-0d088e489301.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Politico: 'Riunione del futuro speaker della Camera con i deputati'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’UE non può essere “tenuta all’oscuro” dei rischi legati all’intelligenza artificiale, avverte il nuovo capo della vigilanza finanziaria](https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** "Affermare che siamo pienamente preparati sarebbe un'esagerazione", ha detto Carlo Comporti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🤖 IA & Frontiera Tech` [OpenAI afferma che i suoi modelli possono scrivere software di inferenza per chip sconosciuti, costruendo in 28 ore un kernel Kimi K3 per Etched che si è avvicinato al limite massimo delle prestazioni (OpenAI)](https://www.techmeme.com/261218/p44#a261218p44)** — *(Techmeme)*
+  - 📌 **Sintesi:** OpenAI: OpenAI afferma che i suoi modelli possono scrivere software di inferenza per chip sconosciuti, costruendo in 28 ore un kernel Kimi K3 per Etched che si è avvicinato al limite massimo delle prestazioni. Lo sviluppo e l'ottimizzazione dei kernel per il nuovo silicio ha tradizionalmente richiesto una profonda comprensione dell'hardware di destinazione e un'accurata ingegneria del kernel.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🧬 Scienza & Scoperte` [Briefing Chat: cosa c'è in serbo per l'intelligenza artificiale nel 2027?](https://www.nature.com/articles/d41586-026-04172-y)** — *(Nature Research)*
+  - 📌 **Sintesi:** Ascoltiamo ciò che gli scienziati della conferenza NeurIPS AI pensano che accada il prossimo anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-19 02:00 CET`_
