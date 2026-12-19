@@ -742,7 +742,11 @@
     "e977715f97e86730": "2026-12-19",
     "031294119ce06eb3": "2026-12-19",
     "b1473e77cdf3ac5c": "2026-12-19",
-    "f8eec33b8d351a2f": "2026-12-19"
+    "f8eec33b8d351a2f": "2026-12-19",
+    "ff6868ab9b7bc6bc": "2026-12-19",
+    "0f09a24662581d05": "2026-12-19",
+    "88af5cf8ab4517c1": "2026-12-19",
+    "f6a3dad6e49d0da3": "2026-12-19"
   },
   "stories": [
     {
@@ -8457,15 +8461,15 @@
     {
       "key": "25d68ae193df8067",
       "url_norm": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18 06:00 CET",
-      "published_iso": "2026-12-18T06:00:00",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 20:00 CET",
+      "published_iso": "2026-12-19T20:00:00",
       "title_orig": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-      "title_it": "I futures Nasdaq-100 scivolano, trascinati al ribasso dal crollo post-utili di Micron: aggiornamenti in tempo reale",
-      "content_hash": "f96a43ef59e29193",
-      "title_tokens": "100 aggiornamenti crollo dragged earnings futures live lower micron nasdaq post reale ribasso scivolano slide slump tempo trascinati updates utili",
-      "all_tokens": "100 aggiornamenti big composite crollo dragged earnings forte futures gaining giovedì guadagnato indices indici live lower major micron nasdaq post principali reale registrato rialzo ribasso scivolano slide slump tempo thursday trascinati updates utili",
-      "update_count": 0
+      "title_it": "Il Dow guadagna 600 punti, il Nasdaq sale di quasi il 2% per limitare il rimbalzo di tre giorni",
+      "content_hash": "e0485df152f5629e",
+      "title_tokens": "100 600 aggiornamenti almost cap crollo dow dragged earnings futures gains guadagna limitare live lower micron nasdaq points post punti quasi reale rebound ribasso rimbalzo rises sale scivolano slide slump tempo three trascinati tre updates utili",
+      "all_tokens": "100 600 aggiornamenti almost averages azionario beneficiato benefited big cap composite crollo dow dragged earnings fine forte futures gaining gains giovedì guadagna guadagnato indices indici late limitare live lower major market massicciamente massively medie mercato micron nasdaq points post principali punti quasi reale rebound recovery registrato rialzo ribasso rimbalzo ripresa rises sale scivolano settimana slide slump stock tempo three thursday trascinati tre updates utili",
+      "update_count": 1
     },
     {
       "key": "bb38979d6025275d",
@@ -10376,6 +10380,45 @@
       "content_hash": "b2c4236c0346c8a8",
       "title_tokens": "amanda anteprima anthropic artificiale built caswell certificata code codice dall formal formale incorporata intelligenza language like linguaggio maintain manterrà preview rattle releases research ricerca rilascia rust scritto simile stack unaudited verifica verification written",
       "all_tokens": "amanda anteprima anthropic artificiale build built caswell certificata code codice creazione dall formal formale incorpora incorporata incorporates intelligenza language like linguaggio maintain manterrà preview process processo programmazione programming rattle released releases research ricerca rilascia rilasciato rust scritto simile stack unaudited verifica verification written",
+      "update_count": 0
+    },
+    {
+      "key": "ff6868ab9b7bc6bc",
+      "url_norm": "https://www.ilpost.it/2026/12/19/esplosioni-serbia-intelligence-statunitense-russia",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 20:00 CET",
+      "published_iso": "2026-12-19T20:00:00",
+      "title_orig": "Per l’intelligence statunitense dietro l’esplosione in Serbia c’è la Russia",
+      "title_it": "Per l’intelligence statunitense dietro l’esplosione in Serbia c’è la Russia",
+      "content_hash": "5aeb0e7515cdf6eb",
+      "title_tokens": "dietro esplosione intelligence russia serbia statunitense",
+      "all_tokens": "anonime circolata citando conferme conoscenza dietro esplosione fonti indagini intelligence ipotesi russia scrive serbia statunitense subito times york",
+      "update_count": 0
+    },
+    {
+      "key": "0f09a24662581d05",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/argentina-attesa-martedi-la-sentenza-del-processo-maradona-6-i-sanitari-alla-sbarra_4444bcf0-d55c-4d88-b10b-217989ee0d4f.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 20:00 CET",
+      "published_iso": "2026-12-19T20:00:00",
+      "title_orig": "Argentina, attesa martedì la sentenza del processo Maradona, 6 i sanitari alla sbarra",
+      "title_it": "Argentina, attesa martedì la sentenza del processo Maradona, 6 i sanitari alla sbarra",
+      "content_hash": "662081cfafac06b6",
+      "title_tokens": "argentina attesa maradona martedì processo sanitari sbarra sentenza",
+      "all_tokens": "argentina attesa campione carcere chiesti condizioni maradona martedì processo procura sanitari sbarra sentenza trascurato",
+      "update_count": 0
+    },
+    {
+      "key": "88af5cf8ab4517c1",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 20:00 CET",
+      "published_iso": "2026-12-19T20:00:00",
+      "title_orig": "Dal fondo per Crans all'indipendenza economica delle donne, le novità della manovra",
+      "title_it": "Dal fondo per Crans all'indipendenza economica delle donne, le novità della manovra",
+      "content_hash": "c837f55ab57cb122",
+      "title_tokens": "crans donne economica fondo indipendenza manovra novità",
+      "all_tokens": "crans culle donne economica fondo indipendenza manovra milione novità precari ricerca risorse vita",
       "update_count": 0
     }
   ]
