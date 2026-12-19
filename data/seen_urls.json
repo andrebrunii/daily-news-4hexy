@@ -702,7 +702,11 @@
     "a726df9b4b263310": "2026-12-19",
     "00cd7629a604c0a8": "2026-12-19",
     "7eda56461c6c9c0f": "2026-12-19",
-    "db908739f00feb72": "2026-12-19"
+    "db908739f00feb72": "2026-12-19",
+    "6b31e626a85034fc": "2026-12-19",
+    "452da6a15f1d7ec3": "2026-12-19",
+    "0d30821a186c0d5f": "2026-12-19",
+    "96beb67de9961c64": "2026-12-19"
   },
   "stories": [
     {
@@ -9829,6 +9833,58 @@
       "content_hash": "6fa533eec5dd912c",
       "title_tokens": "39b 709 709m 850 850m circa copeland coreweave dollari entrate expected fino fiscal fiscale interessi interest lost miliardi milioni paga pays perso plans prevede previste profile profilo quarterly quest revenue rob spend spendere terzo times trimestrali trimestre york",
       "all_tokens": "39b 709 709m 850 850m address alzato atop attico became billionaire brian cima circa copeland coreweave crowd diventato dollari entrate expected few fino fiscal fiscale folla gremita hours interessi interest lost lounge manhattan miliardario miliardi milioni nell officially packed paga pays penthouse perso perspiring plans poche prevede previste profile profilo quarterly quest revenue rivolgersi rob rose spend spendere sudato terzo times trimestrali trimestre ufficialmente venturo visibilmente visibly york",
+      "update_count": 0
+    },
+    {
+      "key": "6b31e626a85034fc",
+      "url_norm": "https://it.euronews.com/2026/12/19/francia-via-libera-definitivo-al-budget-2027-con-larticolo-493-e-senza-maggioranza",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 10:00 CET",
+      "published_iso": "2026-12-19T10:00:00",
+      "title_orig": "Francia, via libera definitivo al budget 2027 con l'articolo 49.3 e senza maggioranza",
+      "title_it": "Francia, via libera definitivo al budget 2027 con l'articolo 49.3 e senza maggioranza",
+      "content_hash": "e2894798ab144a4b",
+      "title_tokens": "2027 articolo budget definitivo francia libera maggioranza",
+      "all_tokens": "2027 approvati articolo bilanci budget censura definitivamente definitivo francese francia kingmaker libera maggioranza ministro mozioni natale national primo rassemblement scommessa sicurezza sociale vince voti",
+      "update_count": 0
+    },
+    {
+      "key": "452da6a15f1d7ec3",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/la-bbc-intervista-paola-del-din-e-lultima-agente-gb-della-guerra-mondiale_13b8b492-d54d-4011-8241-010bf6d576ea.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 10:00 CET",
+      "published_iso": "2026-12-19T10:00:00",
+      "title_orig": "La Bbc intervista Paola Del Din, è l'ultima agente Gb della guerra mondiale",
+      "title_it": "La Bbc intervista Paola Del Din, è l'ultima agente Gb della guerra mondiale",
+      "content_hash": "431cef13b15b8342",
+      "title_tokens": "agente bbc din guerra intervista mondiale paola ultima",
+      "all_tokens": "103 agente bbc bisogna din friulana guerra inglese intervista mondiale paola partigiana ricordare risponde ultima",
+      "update_count": 0
+    },
+    {
+      "key": "0d30821a186c0d5f",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/cgia-nove-acquisti-su-dieci-si-fanno-ancora-in-negozio_2d0981e2-63eb-4526-88f2-920164e2f8db.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 10:00 CET",
+      "published_iso": "2026-12-19T10:00:00",
+      "title_orig": "Cgia, 'nove acquisti su dieci si fanno ancora in negozio'",
+      "title_it": "Cgia, 'nove acquisti su dieci si fanno ancora in negozio'",
+      "content_hash": "c3ae26ff53775fbb",
+      "title_tokens": "acquisti cgia dieci fanno negozio nove",
+      "all_tokens": "acquisti cgia commerce cresce dieci fanno fisici italiani natale negozio nove punti scelgono soprattutto vendita",
+      "update_count": 0
+    },
+    {
+      "key": "96beb67de9961c64",
+      "url_norm": "https://www.techmeme.com/261219/p7",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 10:00 CET",
+      "published_iso": "2026-12-19T10:00:00",
+      "title_orig": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
+      "title_it": "Infatti: i lavori nel settore software negli Stati Uniti e nel Regno Unito che menzionano l’intelligenza artificiale sono aumentati dal 5% circa di gennaio al 12,5% circa di novembre; tali ruoli spesso offrono salari più alti in tutti i settori (Clara Murray/Financial Times)",
+      "content_hash": "db7c5ebe1cb16551",
+      "title_tokens": "across agentic alti artificiale aumentati circa clara financial gennaio higher indeed industries infatti intelligenza january jobs lavori mentioning menzionano murray november novembre offer offrono often regno roles rose ruoli salari salaries settore settori software spesso tali times uniti unito",
+      "all_tokens": "according across agenti agentic agents alti artificiale aumentati capable circa clara coders command data dati effettivamente financial gennaio grado higher indeed industries infatti intelligenza january jobs lavori mentioning menzionano murray november novembre offer offrono often ottenere programmatori reclutamento recruitment regno roles rose ruoli salari salaries settore settori software spesso tali times uniti unito using utilizzare",
       "update_count": 0
     }
   ]

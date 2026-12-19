@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 19 Dicembre 2026
 ### «L’UE non può essere “tenuta all’oscuro” dei rischi legati all’intelligenza; Sanità e dazi, piano per i primi 100 giorni dei dem alla guida · Anthropic afferma che bloccherà la ricerca di preformazione LLM»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-19 10:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Francia, via libera definitivo al budget 2027 con l'articolo 49.3 e senza maggioranza](https://it.euronews.com/2026/12/19/francia-via-libera-definitivo-al-budget-2027-con-larticolo-493-e-senza-maggioranza)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il primo ministro francese vince la sua scommessa: bilanci dello Stato e della Sicurezza sociale approvati definitivamente prima di Natale, con il Rassemblement National 'kingmaker' nei voti sulle mozioni di censura.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [La Bbc intervista Paola Del Din, è l'ultima agente Gb della guerra mondiale](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/la-bbc-intervista-paola-del-din-e-lultima-agente-gb-della-guerra-mondiale_13b8b492-d54d-4011-8241-010bf6d576ea.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La partigiana friulana di 103 anni risponde in inglese, 'bisogna ricordare'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `💶 Macro & Finanza UE` [Cgia, 'nove acquisti su dieci si fanno ancora in negozio'](https://www.ansa.it/sito/notizie/economia/2026/12/19/cgia-nove-acquisti-su-dieci-si-fanno-ancora-in-negozio_2d0981e2-63eb-4526-88f2-920164e2f8db.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Cresce l'e-commerce ma gli italiani scelgono i punti vendita fisici soprattutto a Natale'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Infatti: i lavori nel settore software negli Stati Uniti e nel Regno Unito che menzionano l’intelligenza artificiale sono aumentati dal 5% circa di gennaio al 12,5% circa di novembre; tali ruoli spesso offrono salari più alti in tutti i settori (Clara Murray/Financial Times)](https://www.techmeme.com/261219/p7#a261219p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Clara Murray / Financial Times: Effettivamente: i lavori nel settore software negli Stati Uniti e nel Regno Unito che menzionano l'intelligenza artificiale sono aumentati dal 5% circa di gennaio al 12,5% circa di novembre; tali ruoli spesso offrono salari più alti in tutti i settori: i programmatori in grado di utilizzare agenti IA possono ottenere salari molto più alti, secondo i dati di reclutamento
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-19 09:00 CET`_
