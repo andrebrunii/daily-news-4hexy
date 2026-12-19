@@ -682,7 +682,11 @@
     "a5d18d1b78be3fd7": "2026-12-19",
     "dad04c057f2824f6": "2026-12-19",
     "2f28097bee17beed": "2026-12-19",
-    "7f796b9d5a97becf": "2026-12-19"
+    "7f796b9d5a97becf": "2026-12-19",
+    "31c798292d44c92d": "2026-12-19",
+    "c57acc9a1b5e1233": "2026-12-19",
+    "7fbfb70bb957692d": "2026-12-19",
+    "037f2a4f4c40df49": "2026-12-19"
   },
   "stories": [
     {
@@ -9549,6 +9553,58 @@
       "content_hash": "ead395a3b9db9fb8",
       "title_tokens": "50tb access accesso aver data dati imparato important importanti learned lessons lezioni losing pbs perso station stazione",
       "all_tokens": "50tb accedere access accesso aver cloud couldn data dati fantasma fornitore ghosted imparato important importanti learned lessons lezioni losing nine nove pbs perso provider resi riuscite service servizi station stazione",
+      "update_count": 0
+    },
+    {
+      "key": "31c798292d44c92d",
+      "url_norm": "https://www.ilpost.it/2026/12/18/germania-commissione-afd-illegale",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 05:00 CET",
+      "published_iso": "2026-12-19T05:00:00",
+      "title_orig": "In Germania è stata creata una commissione per valutare se AfD possa essere dichiarata illegale",
+      "title_it": "In Germania è stata creata una commissione per valutare se AfD possa essere dichiarata illegale",
+      "content_hash": "c4848f88a098b339",
+      "title_tokens": "afd commissione creata dichiarata germania illegale possa valutare",
+      "all_tokens": "afd commissione creata dichiarata germania illegale possa valutare",
+      "update_count": 0
+    },
+    {
+      "key": "c57acc9a1b5e1233",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 05:00 CET",
+      "published_iso": "2026-12-19T05:00:00",
+      "title_orig": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "title_it": "Lo chef cinese Liang Jie Cai, ucciso nell'attacco alla metropolitana, ricordato al memoriale di New York",
+      "content_hash": "87f17f523803657b",
+      "title_tokens": "attacco attack cai chef chinese cinese jie killed liang memorial memoriale metropolitana nell nyc remembered ricordato subway ucciso york",
+      "all_tokens": "amore attacco attack because cai chef chinese cinese cousin crowd cugino detto folla hatred here immigrants immigrati included includeva incontrato jacky jie killed liang love mai memorial memoriale met metropolitana nell never nyc odio people persone qui remembered ricordato siamo standing subway ucciso york",
+      "update_count": 0
+    },
+    {
+      "key": "7fbfb70bb957692d",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-commissione-a-quota-64-in-via-sperimentale-da-maggio-2027_b3f1f972-eb3b-4fe1-b614-49c0a7f28123.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 05:00 CET",
+      "published_iso": "2026-12-19T05:00:00",
+      "title_orig": "Manovra: ok commissione a Quota 64, in via sperimentale da maggio 2027",
+      "title_it": "Manovra: ok commissione a Quota 64, in via sperimentale da maggio 2027",
+      "content_hash": "f80e894fa54f8295",
+      "title_tokens": "2027 commissione maggio manovra quota sperimentale",
+      "all_tokens": "2027 commissione maggio manovra norma procedono prossimo quota spedite sperimentale votazioni",
+      "update_count": 0
+    },
+    {
+      "key": "037f2a4f4c40df49",
+      "url_norm": "https://www.techmeme.com/261218/p47",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 05:00 CET",
+      "published_iso": "2026-12-19T05:00:00",
+      "title_orig": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
+      "title_it": "Studio OpenAI dei suoi ricercatori: le decisioni di progettazione della ricerca prese dal Codex sono aumentate di 16 volte da aprile a novembre; il personale non era sicuro di ciò che faceva il proprio agente il 43% delle volte (OpenAI)",
+      "content_hash": "44a7cb08c3e0c481",
+      "title_tokens": "16x agent agente april aprile aumentate ciò codex decisioni decisions design faceva november novembre openai personale prese progettazione research researchers ricerca ricercatori rose sicuro staff studio study unsure",
+      "all_tokens": "16x agent agente alignment allineamento april aprile artificiale aumentate basate based chiave ciò codex control controllo cosa decisioni decisions design especially evidence evidenza facesse faceva important importante intelligenza itself key loss making modellano november novembre openai perdita personale prendere prese progettazione reducing regarding research researchers ricerca ricercatori ridurre riguarda rischi risks rose safety shaping sicurezza sicuro soprattutto staff studio study sull unsure",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-19 05:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [In Germania è stata creata una commissione per valutare se AfD possa essere dichiarata illegale](https://www.ilpost.it/2026/12/18/germania-commissione-afd-illegale/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Lo chef cinese Liang Jie Cai, ucciso nell'attacco alla metropolitana, ricordato al memoriale di New York](https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** "Siamo qui, non per odio ma per amore", ha detto suo cugino alla folla, che includeva immigrati e persone che non avevano mai incontrato "Jacky".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Manovra: ok commissione a Quota 64, in via sperimentale da maggio 2027](https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-commissione-a-quota-64-in-via-sperimentale-da-maggio-2027_b3f1f972-eb3b-4fe1-b614-49c0a7f28123.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** La norma solo per il prossimo anno. Votazioni procedono spedite
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Studio OpenAI dei suoi ricercatori: le decisioni di progettazione della ricerca prese dal Codex sono aumentate di 16 volte da aprile a novembre; il personale non era sicuro di ciò che faceva il proprio agente il 43% delle volte (OpenAI)](https://www.techmeme.com/261218/p47#a261218p47)** — *(Techmeme)*
+  - 📌 **Sintesi:** OpenAI: studio OpenAI sui suoi ricercatori: le decisioni di progettazione della ricerca prese dal Codex sono aumentate di 16 volte da aprile a novembre; il personale non era sicuro di cosa facesse il proprio agente il 43% delle volte: le decisioni chiave che modellano l'intelligenza artificiale sull'intelligenza artificiale stessa. Prendere decisioni basate sull’evidenza, soprattutto per quanto riguarda la sicurezza e l’allineamento, è importante per ridurre i rischi di perdita di controllo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-19 04:00 CET`_
