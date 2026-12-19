@@ -706,7 +706,11 @@
     "6b31e626a85034fc": "2026-12-19",
     "452da6a15f1d7ec3": "2026-12-19",
     "0d30821a186c0d5f": "2026-12-19",
-    "96beb67de9961c64": "2026-12-19"
+    "96beb67de9961c64": "2026-12-19",
+    "13763d091246a638": "2026-12-19",
+    "0f500ec07704918a": "2026-12-19",
+    "99770e25a106a426": "2026-12-19",
+    "0c5ab7201c782ff5": "2026-12-19"
   },
   "stories": [
     {
@@ -9885,6 +9889,58 @@
       "content_hash": "db7c5ebe1cb16551",
       "title_tokens": "across agentic alti artificiale aumentati circa clara financial gennaio higher indeed industries infatti intelligenza january jobs lavori mentioning menzionano murray november novembre offer offrono often regno roles rose ruoli salari salaries settore settori software spesso tali times uniti unito",
       "all_tokens": "according across agenti agentic agents alti artificiale aumentati capable circa clara coders command data dati effettivamente financial gennaio grado higher indeed industries infatti intelligenza january jobs lavori mentioning menzionano murray november novembre offer offrono often ottenere programmatori reclutamento recruitment regno roles rose ruoli salari salaries settore settori software spesso tali times uniti unito using utilizzare",
+      "update_count": 0
+    },
+    {
+      "key": "13763d091246a638",
+      "url_norm": "https://www.ilsole24ore.com/art/stmicroelectronics-potenzia-rete-italiana-ricerca-ajvn9hqc",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 11:00 CET",
+      "published_iso": "2026-12-19T11:00:00",
+      "title_orig": "StMicroelectronics potenzia la rete italiana della ricerca",
+      "title_it": "StMicroelectronics potenzia la rete italiana della ricerca",
+      "content_hash": "84996d6b4c106faf",
+      "title_tokens": "italiana potenzia rete ricerca stmicroelectronics",
+      "all_tokens": "ampliamento attività centri esistenti italia italiana potenzia rapporto rete ricerca sedi stmicroelectronics strategia stretto sviluppa università",
+      "update_count": 0
+    },
+    {
+      "key": "0f500ec07704918a",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 11:00 CET",
+      "published_iso": "2026-12-19T11:00:00",
+      "title_orig": "Chinese premiere of Dune: Part Three cancelled",
+      "title_it": "Cancellata la première cinese di Dune: Parte Tre",
+      "content_hash": "28bccb8fc42bd601",
+      "title_tokens": "cancellata cancelled chinese cinese dune part premiere première three tre",
+      "all_tokens": "advance anticipate cancellata cancelled chinese cinema cinemas cinese cinesi cities città diverse dune organizzato part premiere première proiezioni pulled screenings several three tre",
+      "update_count": 0
+    },
+    {
+      "key": "99770e25a106a426",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/la-consob-incontra-i-consumatori-al-via-tavolo-permanente-di-confronto_e01bee9e-8693-4209-8df3-9852aff52a23.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 11:00 CET",
+      "published_iso": "2026-12-19T11:00:00",
+      "title_orig": "La Consob incontra i consumatori, al via tavolo permanente di confronto",
+      "title_it": "La Consob incontra i consumatori, al via tavolo permanente di confronto",
+      "content_hash": "60428cd8ed9a3d9f",
+      "title_tokens": "confronto consob consumatori incontra permanente tavolo",
+      "all_tokens": "argomenti confronto consob consumatori esame finfluencer incontra permanente tavolo truffe",
+      "update_count": 0
+    },
+    {
+      "key": "0c5ab7201c782ff5",
+      "url_norm": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 11:00 CET",
+      "published_iso": "2026-12-19T11:00:00",
+      "title_orig": "The shocking methane math of the data center boom",
+      "title_it": "La scioccante matematica del metano del boom dei data center",
+      "content_hash": "3e60a154ec69a45f",
+      "title_tokens": "boom center data matematica math metano methane scioccante shocking",
+      "all_tokens": "alcune anthropic artificiale aumentare aziende biggest boom boost calcolo center centers companies computing contano corsa counting data dell destinati developers emissioni emissions engine erano fornire garantire gas google grandi greenhouse informatiche intelligenza large matematica math meta metano methane motore openai pianificano plan potente potenza potrebbe power powerful provide race resources risorse scioccante secure serra set shocking sostanzialmente substantially sviluppatori tech tecnologiche tipo type",
       "update_count": 0
     }
   ]
