@@ -710,7 +710,11 @@
     "13763d091246a638": "2026-12-19",
     "0f500ec07704918a": "2026-12-19",
     "99770e25a106a426": "2026-12-19",
-    "0c5ab7201c782ff5": "2026-12-19"
+    "0c5ab7201c782ff5": "2026-12-19",
+    "2aa377c503640893": "2026-12-19",
+    "2b19dac1e687b49b": "2026-12-19",
+    "d54e0edda9ebf67c": "2026-12-19",
+    "32f7390cc09be76b": "2026-12-19"
   },
   "stories": [
     {
@@ -9941,6 +9945,58 @@
       "content_hash": "3e60a154ec69a45f",
       "title_tokens": "boom center data matematica math metano methane scioccante shocking",
       "all_tokens": "alcune anthropic artificiale aumentare aziende biggest boom boost calcolo center centers companies computing contano corsa counting data dell destinati developers emissioni emissions engine erano fornire garantire gas google grandi greenhouse informatiche intelligenza large matematica math meta metano methane motore openai pianificano plan potente potenza potrebbe power powerful provide race resources risorse scioccante secure serra set shocking sostanzialmente substantially sviluppatori tech tecnologiche tipo type",
+      "update_count": 0
+    },
+    {
+      "key": "2aa377c503640893",
+      "url_norm": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 12:00 CET",
+      "published_iso": "2026-12-19T12:00:00",
+      "title_orig": "Three ships hit by drones off Romania’s Black Sea coast",
+      "title_it": "Tre navi colpite da droni al largo della costa rumena del Mar Nero",
+      "content_hash": "01f7dec26a8950c8",
+      "title_tokens": "black coast colpite costa drones droni hit largo mar navi nero romania rumena sea ships three tre",
+      "all_tokens": "black briefing coast colpite costa dan dell discuss discutere drones droni hit incident incidente largo mar mattina morning navi nero nicu place president presidente romania romanian rumena rumeno sabato saturday sea security ships sicurezza taking terrà three tre",
+      "update_count": 0
+    },
+    {
+      "key": "2b19dac1e687b49b",
+      "url_norm": "https://www.ilsole24ore.com/art/dai-terreni-palazzine-societa-igea-patrimonio-immobiliare-3700-pezzi-ajppaorc",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 12:00 CET",
+      "published_iso": "2026-12-19T12:00:00",
+      "title_orig": "Dai terreni alle palazzine, dalla società Igea patrimonio immobiliare da 3.700 pezzi",
+      "title_it": "Dai terreni alle palazzine, dalla società Igea patrimonio immobiliare da 3.700 pezzi",
+      "content_hash": "fac430ef5a7c0ecf",
+      "title_tokens": "700 igea immobiliare palazzine patrimonio pezzi società terreni",
+      "all_tokens": "700 accessibile aree beni dimenticare igea immobiliare industriali palazzine passando patrimonio pezzi pregio risanare risanate società storiche strutture terreni",
+      "update_count": 0
+    },
+    {
+      "key": "d54e0edda9ebf67c",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/poste-entrate-nessuno-scontro-sulla-riscossione_c846034b-9d65-4732-96bd-43b11e970de5.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 12:00 CET",
+      "published_iso": "2026-12-19T12:00:00",
+      "title_orig": "Poste-Entrate, 'nessuno scontro sulla riscossione'",
+      "title_it": "Poste-Entrate, 'nessuno scontro sulla riscossione'",
+      "content_hash": "386bd894b3c17b0d",
+      "title_tokens": "entrate nessuno poste riscossione scontro",
+      "all_tokens": "entrate gennaio nessuno poste primo rischio riscossione scontro servizio sole stop",
+      "update_count": 0
+    },
+    {
+      "key": "32f7390cc09be76b",
+      "url_norm": "https://www.techmeme.com/261219/p9",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 12:00 CET",
+      "published_iso": "2026-12-19T12:00:00",
+      "title_orig": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
+      "title_it": "Uno sguardo al megafab da 100 miliardi di dollari pianificato da Micron vicino a Syracuse, New York, che mira a impiegare 9.000 persone ed è ampiamente popolare a livello locale nonostante il sentimento nazionale anti-IA (CNBC)",
+      "content_hash": "446be3ae23fd1ace",
+      "title_tokens": "000 100 100b aims ampiamente anti broadly cnbc despite dollari employ impiegare livello locale locally look megafab micron miliardi mira national nazionale near nonostante people persone pianificato planned popolare popular sentiment sentimento sguardo syracuse vicino york",
+      "all_tokens": "000 100 100b abandoned abbandonata aims ampiamente anti auto border broadly canadese canadian car circa cnbc confine dare despite dollari employ fabbrica factory impiegare lavoro livello locale locally look megafab micron miglia miles miliardi mira national nazionale near nestlé nonostante people persone pianificato planned popolare popular punta roughly sentiment sentimento sguardo south sud syracuse upstate vicino york",
       "update_count": 0
     }
   ]

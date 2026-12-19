@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-19 12:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Tre navi colpite da droni al largo della costa rumena del Mar Nero](https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Sabato mattina si terrà un briefing sulla sicurezza per discutere dell'incidente con il presidente rumeno Nicuşor Dan.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `📈 Economia & Mercati` [Dai terreni alle palazzine, dalla società Igea patrimonio immobiliare da 3.700 pezzi](https://www.ilsole24ore.com/art/dai-terreni-palazzine-societa-igea-patrimonio-immobiliare-3700-pezzi-AJPPAOrC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Dai terreni alle strutture di pregio, passando per le aree risanate e quelle da risanare. Senza dimenticare palazzine storiche e strutture industriali. Un patrimonio da 3.700 beni accessibile e, in...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Poste-Entrate, 'nessuno scontro sulla riscossione'](https://www.ansa.it/sito/notizie/economia/2026/12/19/poste-entrate-nessuno-scontro-sulla-riscossione_c846034b-9d65-4732-96bd-43b11e970de5.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il Sole 24 Ore: servizio a rischio stop dal primo gennaio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Uno sguardo al megafab da 100 miliardi di dollari pianificato da Micron vicino a Syracuse, New York, che mira a impiegare 9.000 persone ed è ampiamente popolare a livello locale nonostante il sentimento nazionale anti-IA (CNBC)](https://www.techmeme.com/261219/p9#a261219p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** CNBC: Uno sguardo al megafab da 100 miliardi di dollari pianificato da Micron vicino a Syracuse, NY, che punta a dare lavoro a 9.000 persone ed è ampiamente popolare a livello locale nonostante il sentimento nazionale anti-IA — Una fabbrica Nestlé abbandonata nello stato di New York, a circa 90 miglia a sud del confine canadese in auto...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-19 11:00 CET`_
