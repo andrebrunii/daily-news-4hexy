@@ -726,7 +726,11 @@
     "b65887a0f4583fb0": "2026-12-19",
     "6f545b14cdeeaa6b": "2026-12-19",
     "824f9f5e7983e4a1": "2026-12-19",
-    "8d1d20695f078715": "2026-12-19"
+    "8d1d20695f078715": "2026-12-19",
+    "a7741fd8c6fd8d9c": "2026-12-19",
+    "35105b6e422f619e": "2026-12-19",
+    "c2f5828fe6585f66": "2026-12-19",
+    "0e92498b935752e2": "2026-12-19"
   },
   "stories": [
     {
@@ -10152,6 +10156,58 @@
       "content_hash": "3e966797bfba2b04",
       "title_tokens": "10b 2025 2026 34b 350 across aggressori annua attackers attraverso aumento aver base chainalysis cifra circa corea criptovalute crypto dollari furti hit incidenti incidents korea legati linked miliardi nord north raggiunto record rispetto rubato sospettati stealing suspected theft yoy",
       "all_tokens": "10b 2025 2026 34b 350 across aggressori alimentate analisi annua attacchi attackers attacks attraverso aumento aver base billion binance breaking catena chainalysis cifra circa corea criptovalute crypto dollari doubled fueled furti furto hack hacking hit importanti incidenti incidents including incluso korea legati linked losses major miliardi nord north perdite raddoppiate raggiunto record riepilogo rispetto rubato sospettati stealing summary suspected theft yoy",
+      "update_count": 0
+    },
+    {
+      "key": "a7741fd8c6fd8d9c",
+      "url_norm": "https://www.ilsole24ore.com/art/e-l-ora-selezione-comunicazione-taglia-contenuti-fotocopia-ajj1efgc",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 16:00 CET",
+      "published_iso": "2026-12-19T16:00:00",
+      "title_orig": "È l’ora della selezione, la comunicazione taglia i contenuti fotocopia",
+      "title_it": "È l’ora della selezione, la comunicazione taglia i contenuti fotocopia",
+      "content_hash": "82795952102c85d6",
+      "title_tokens": "comunicazione contenuti fotocopia selezione taglia",
+      "all_tokens": "aereo comunicazione contenuti esotiche evocano fondo fotocopia gioco manciata mondo parole pozzanghera qualche riflessi sagoma selezione spiagge taglia",
+      "update_count": 0
+    },
+    {
+      "key": "35105b6e422f619e",
+      "url_norm": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 16:00 CET",
+      "published_iso": "2026-12-19T16:00:00",
+      "title_orig": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "title_it": "La Romania accusa la Russia di aver attaccato tre navi mercantili nelle acque della Nato",
+      "content_hash": "e594d59b8a0f1169",
+      "title_tokens": "accusa accuses acque attaccato attacking aver cargo country mercantili nato navi romania russia ships three tre waters",
+      "all_tokens": "accusa accuses acque across against attaccato attacchi attacking attacks aver backing cargo concern countries country cresciuta europa europe growing hybrid ibridi mercantili nato navi paesi preoccupazione romania russi russia russian ships sostengono three tre tutta ucraina ukraine waters",
+      "update_count": 0
+    },
+    {
+      "key": "c2f5828fe6585f66",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/le-spese-per-la-scuola-nella-precompilata-dai-comuni-i-dati_6aba0c56-3361-425f-a2dd-00a2c8904144.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 16:00 CET",
+      "published_iso": "2026-12-19T16:00:00",
+      "title_orig": "Le spese per la scuola nella precompilata, dai Comuni i dati",
+      "title_it": "Le spese per la scuola nella precompilata, dai Comuni i dati",
+      "content_hash": "ad71b104366ad628",
+      "title_tokens": "comuni dati precompilata scuola spese",
+      "all_tokens": "comuni dati integrativi mensa post pre precompilata scolastico scuola servizi spese trasporto",
+      "update_count": 0
+    },
+    {
+      "key": "0e92498b935752e2",
+      "url_norm": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 16:00 CET",
+      "published_iso": "2026-12-19T16:00:00",
+      "title_orig": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "title_it": "Come una versione bootleg di GTA VI solo per console è riuscita a funzionare su PC, grazie in parte all'intelligenza artificiale",
+      "content_hash": "f57b753440426e31",
+      "title_tokens": "artificiale bootleg console funzionare got grazie gta intelligenza part pcs riuscita running thanks version versione",
+      "all_tokens": "absence analisti analysts artificiale aspettano assenza bootleg console expect fan fans far funzionare future got grazie gta impact impatto intelligenza little minimo official part pcs piattaforma platform release rilascio riuscita running sales thanks ufficiale using utilizzano vendite version versione",
       "update_count": 0
     }
   ]

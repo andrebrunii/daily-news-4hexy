@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-19 16:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [È l’ora della selezione, la comunicazione taglia i contenuti fotocopia](https://www.ilsole24ore.com/art/e-l-ora-selezione-comunicazione-taglia-contenuti-fotocopia-AJJ1efgC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Una pozzanghera, un gioco di riflessi, una sagoma di un aereo e una manciata di parole che evocano spiagge esotiche. Perché in fondo “da qualche parte del mondo c’è sempre...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [La Romania accusa la Russia di aver attaccato tre navi mercantili nelle acque della Nato](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** In tutta Europa è cresciuta la preoccupazione per gli attacchi ibridi russi contro i paesi che sostengono l’Ucraina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `💶 Macro & Finanza UE` [Le spese per la scuola nella precompilata, dai Comuni i dati](https://www.ansa.it/sito/notizie/economia/2026/12/19/le-spese-per-la-scuola-nella-precompilata-dai-comuni-i-dati_6aba0c56-3361-425f-a2dd-00a2c8904144.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Spese per la mensa, trasporto scolastico e i servizi integrativi e il pre e post scuola
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` [Come una versione bootleg di GTA VI solo per console è riuscita a funzionare su PC, grazie in parte all'intelligenza artificiale](https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I fan utilizzano l'intelligenza artificiale per far funzionare GTA VI sui PC in assenza di un rilascio ufficiale, ma gli analisti si aspettano un impatto minimo sulle vendite future sulla piattaforma.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-19 15:00 CET`_
