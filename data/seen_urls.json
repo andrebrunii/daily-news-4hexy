@@ -722,7 +722,11 @@
     "7a76f11de1b613f5": "2026-12-19",
     "de85d9fb24f5330c": "2026-12-19",
     "94a92a3630030763": "2026-12-19",
-    "ab29a0ec6880e79c": "2026-12-19"
+    "ab29a0ec6880e79c": "2026-12-19",
+    "b65887a0f4583fb0": "2026-12-19",
+    "6f545b14cdeeaa6b": "2026-12-19",
+    "824f9f5e7983e4a1": "2026-12-19",
+    "8d1d20695f078715": "2026-12-19"
   },
   "stories": [
     {
@@ -10096,6 +10100,58 @@
       "content_hash": "459625d2077e68de",
       "title_tokens": "cambia ciucci costo miliardi ponte stretto",
       "all_tokens": "cambia ciucci costo manovra miliardi milioni opera ponte stretto",
+      "update_count": 0
+    },
+    {
+      "key": "b65887a0f4583fb0",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/il-nuovo-slogan-di-hegseth-bibbie-bambini-confini-e-proiettili_35a8d5c6-4cd0-4755-9313-0055189a0a43.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 15:00 CET",
+      "published_iso": "2026-12-19T15:00:00",
+      "title_orig": "Il nuovo slogan di Hegseth, 'bibbie, bambini, confini e proiettili'",
+      "title_it": "Il nuovo slogan di Hegseth, 'bibbie, bambini, confini e proiettili'",
+      "content_hash": "abc8bbf3baf0993a",
+      "title_tokens": "bambini bibbie confini hegseth proiettili slogan",
+      "all_tokens": "bambini bibbie capo confini fate figli hegseth pentagono permettere potete proiettili slogan turningpoint",
+      "update_count": 0
+    },
+    {
+      "key": "6f545b14cdeeaa6b",
+      "url_norm": "https://www.ilpost.it/2026/12/18/carles-puigdemont-dimissioni-catalogna",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 15:00 CET",
+      "published_iso": "2026-12-19T15:00:00",
+      "title_orig": "Carles Puigdemont si è dimesso da parlamentare in Catalogna, nella prima seduta dopo il suo ritorno in Spagna",
+      "title_it": "Carles Puigdemont si è dimesso da parlamentare in Catalogna, nella prima seduta dopo il suo ritorno in Spagna",
+      "content_hash": "33dad0c5930c848f",
+      "title_tokens": "carles catalogna dimesso parlamentare puigdemont ritorno seduta spagna",
+      "all_tokens": "carles catalogna dimesso parlamentare puigdemont ritorno seduta spagna",
+      "update_count": 0
+    },
+    {
+      "key": "824f9f5e7983e4a1",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/la-parola-al-veterinario-con-i-botti-enorme-sofferenza-animali_5c8bdeb2-cfd0-4335-ac9c-9ba988d863d0.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 15:00 CET",
+      "published_iso": "2026-12-19T15:00:00",
+      "title_orig": "La parola al veterinario, con i botti enorme sofferenza animali",
+      "title_it": "La parola al veterinario, con i botti enorme sofferenza animali",
+      "content_hash": "0c60b271fea6223a",
+      "title_tokens": "animali botti enorme parola sofferenza veterinario",
+      "all_tokens": "animali botti enorme esplosioni improvvise lampi luce parola provocare sofferenza terrore veterinario",
+      "update_count": 0
+    },
+    {
+      "key": "8d1d20695f078715",
+      "url_norm": "https://www.techmeme.com/261219/p10",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 15:00 CET",
+      "published_iso": "2026-12-19T15:00:00",
+      "title_orig": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)",
+      "title_it": "I furti di criptovalute hanno raggiunto la cifra record di 10 miliardi di dollari nel 2026, rispetto ai 4,34 miliardi di dollari del 2025, attraverso oltre 350 incidenti, in aumento di circa 3 volte su base annua; Gli aggressori legati alla Corea del Nord sono sospettati di aver rubato circa 8 miliardi di dollari (Chainalysis)",
+      "content_hash": "3e966797bfba2b04",
+      "title_tokens": "10b 2025 2026 34b 350 across aggressori annua attackers attraverso aumento aver base chainalysis cifra circa corea criptovalute crypto dollari furti hit incidenti incidents korea legati linked miliardi nord north raggiunto record rispetto rubato sospettati stealing suspected theft yoy",
+      "all_tokens": "10b 2025 2026 34b 350 across aggressori alimentate analisi annua attacchi attackers attacks attraverso aumento aver base billion binance breaking catena chainalysis cifra circa corea criptovalute crypto dollari doubled fueled furti furto hack hacking hit importanti incidenti incidents including incluso korea legati linked losses major miliardi nord north perdite raddoppiate raggiunto record riepilogo rispetto rubato sospettati stealing summary suspected theft yoy",
       "update_count": 0
     }
   ]

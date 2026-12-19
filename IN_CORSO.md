@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-19 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Il nuovo slogan di Hegseth, 'bibbie, bambini, confini e proiettili'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/il-nuovo-slogan-di-hegseth-bibbie-bambini-confini-e-proiettili_35a8d5c6-4cd0-4755-9313-0055189a0a43.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il capo del Pentagono a TurningPoint: 'Fate più figli di quanti ve ne potete permettere'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇮🇹 Italia & Esteri` [Carles Puigdemont si è dimesso da parlamentare in Catalogna, nella prima seduta dopo il suo ritorno in Spagna](https://www.ilpost.it/2026/12/18/carles-puigdemont-dimissioni-catalogna/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [La parola al veterinario, con i botti enorme sofferenza animali](https://www.ansa.it/sito/notizie/economia/2026/12/19/la-parola-al-veterinario-con-i-botti-enorme-sofferenza-animali_5c8bdeb2-cfd0-4335-ac9c-9ba988d863d0.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Le esplosioni improvvise e i lampi di luce possono provocare uno stato di terrore
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [I furti di criptovalute hanno raggiunto la cifra record di 10 miliardi di dollari nel 2026, rispetto ai 4,34 miliardi di dollari del 2025, attraverso oltre 350 incidenti, in aumento di circa 3 volte su base annua; Gli aggressori legati alla Corea del Nord sono sospettati di aver rubato circa 8 miliardi di dollari (Chainalysis)](https://www.techmeme.com/261219/p10#a261219p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Analisi a catena: i furti di criptovalute hanno raggiunto la cifra record di 10 miliardi di dollari nel 2026, rispetto ai 4,34 miliardi di dollari del 2025, attraverso oltre 350 incidenti, in aumento di circa 3 volte su base annua; Gli aggressori legati alla Corea del Nord sono sospettati di aver rubato circa 8 miliardi di dollari — Riepilogo — Il furto di criptovalute ha raggiunto la cifra record di 10 miliardi di dollari nel 2026. Le perdite sono più che raddoppiate anno dopo anno, alimentate da attacchi importanti, incluso l'hacking da record di Binance.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-19 14:00 CET`_
