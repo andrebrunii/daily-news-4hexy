@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 19 Dicembre 2026
 ### «La Romania accusa la Russia di aver attaccato tre navi mercantili; L’UE non può essere “tenuta all’oscuro” dei rischi legati · Anthropic afferma che bloccherà la ricerca di preformazione LLM»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-19 19:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Nuovo sversamento dalla miniera Los Bronces in Cile, chiesta sospensione attività](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/nuovo-sversamento-dalla-miniera-los-bronces-in-cile-chiesta-sospensione-attivita_0af0c429-4afe-41ec-b48b-b0bc3fc57dac.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Scaricata acqua con metalli nel fiume San Francisco. Governo convoca unità di crisi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [Elizabeth Holmes ha chiesto di annullare la sua condanna per frode perché sostiene che siano emersi elementi che potrebbero scagionarla](https://www.ilpost.it/2026/12/18/elizabeth-holmes-richiesta-annulamento-condanna-nuovi-elementi/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🧬 Scienza & Scoperte` [100 anni di Attenborough: una canzone festosa della Natura](https://www.nature.com/articles/d41586-026-04164-y)** — *(Nature Research)*
+  - 📌 **Sintesi:** Per celebrare il centesimo compleanno di David Attenborough, questa canzone scientifica mette in mostra le molte cose che prendono il nome dal naturalista.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🤖 IA & Frontiera Tech` [Anthropic rilascia Rattle, un linguaggio simile a Rust con verifica formale incorporata per il codice scritto dall'intelligenza artificiale, come anteprima di ricerca non certificata che non manterrà (Amanda Caswell/The New Stack)](https://www.techmeme.com/261219/p13#a261219p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Amanda Caswell / The New Stack: Anthropic rilascia Rattle, un linguaggio simile a Rust con verifica formale incorporata per il codice scritto dall'intelligenza artificiale, come anteprima di ricerca non certificata che non manterrà — Anthropic ha rilasciato Rattle, un linguaggio di programmazione simile a Rust che incorpora la verifica formale nel processo di creazione...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-19 18:00 CET`_

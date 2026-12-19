@@ -738,7 +738,11 @@
     "3226ac38ff4eeb1b": "2026-12-19",
     "9c47aae616b30cee": "2026-12-19",
     "73ddefad83e80f47": "2026-12-19",
-    "3b531980893b9069": "2026-12-19"
+    "3b531980893b9069": "2026-12-19",
+    "e977715f97e86730": "2026-12-19",
+    "031294119ce06eb3": "2026-12-19",
+    "b1473e77cdf3ac5c": "2026-12-19",
+    "f8eec33b8d351a2f": "2026-12-19"
   },
   "stories": [
     {
@@ -10307,6 +10311,71 @@
       "content_hash": "868005434b29c897",
       "title_tokens": "cambiare convinto idroelettrico norma possa salvini sull",
       "all_tokens": "bene cambiare consulta convinto idroelettrico ministro nord norma possa regioni rivolgersi salvini sull",
+      "update_count": 0
+    },
+    {
+      "key": "3226ac38ff4eeb1b",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/paola-del-din-lultima-agente-di-churchill-si-racconta-alla-bbc_4ee7bc08-35c1-4afb-ae7d-3a23435b626d.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 18:00 CET",
+      "published_iso": "2026-12-19T18:00:00",
+      "title_orig": "Paola Del Din, l'ultima agente di Churchill si racconta alla Bbc",
+      "title_it": "Paola Del Din, l'ultima agente di Churchill si racconta alla Bbc",
+      "content_hash": "3e7d47d5a447b8d6",
+      "title_tokens": "agente bbc churchill din paola racconta ultima",
+      "all_tokens": "007 agente bbc bisogna churchill din forse friulana guerra paola partigiana racconta ricordare superstite ultima unica",
+      "update_count": 0
+    },
+    {
+      "key": "e977715f97e86730",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/nuovo-sversamento-dalla-miniera-los-bronces-in-cile-chiesta-sospensione-attivita_0af0c429-4afe-41ec-b48b-b0bc3fc57dac.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 19:00 CET",
+      "published_iso": "2026-12-19T19:00:00",
+      "title_orig": "Nuovo sversamento dalla miniera Los Bronces in Cile, chiesta sospensione attività",
+      "title_it": "Nuovo sversamento dalla miniera Los Bronces in Cile, chiesta sospensione attività",
+      "content_hash": "aae44587eb566730",
+      "title_tokens": "attività bronces chiesta cile los miniera sospensione sversamento",
+      "all_tokens": "acqua attività bronces chiesta cile convoca crisi fiume francisco governo los metalli miniera san scaricata sospensione sversamento unità",
+      "update_count": 0
+    },
+    {
+      "key": "031294119ce06eb3",
+      "url_norm": "https://www.ilpost.it/2026/12/18/elizabeth-holmes-richiesta-annulamento-condanna-nuovi-elementi",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 19:00 CET",
+      "published_iso": "2026-12-19T19:00:00",
+      "title_orig": "Elizabeth Holmes ha chiesto di annullare la sua condanna per frode perché sostiene che siano emersi elementi che potrebbero scagionarla",
+      "title_it": "Elizabeth Holmes ha chiesto di annullare la sua condanna per frode perché sostiene che siano emersi elementi che potrebbero scagionarla",
+      "content_hash": "dc96fbaccb8636b5",
+      "title_tokens": "annullare chiesto condanna elementi elizabeth emersi frode holmes potrebbero scagionarla siano sostiene",
+      "all_tokens": "annullare chiesto condanna elementi elizabeth emersi frode holmes potrebbero scagionarla siano sostiene",
+      "update_count": 0
+    },
+    {
+      "key": "b1473e77cdf3ac5c",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04164-y",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 19:00 CET",
+      "published_iso": "2026-12-19T19:00:00",
+      "title_orig": "100 Years of Attenborough: a festive song by Nature",
+      "title_it": "100 anni di Attenborough: una canzone festosa della Natura",
+      "content_hash": "5f82b5f141fa0bf8",
+      "title_tokens": "100 attenborough canzone festive festosa natura nature song",
+      "all_tokens": "100 100th attenborough birthday canzone celebrare celebrate centesimo compleanno cose david festive festosa mette molte mostra named natura naturalist naturalista nature nome prendono science scientifica showcases song things",
+      "update_count": 0
+    },
+    {
+      "key": "f8eec33b8d351a2f",
+      "url_norm": "https://www.techmeme.com/261219/p13",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 19:00 CET",
+      "published_iso": "2026-12-19T19:00:00",
+      "title_orig": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+      "title_it": "Anthropic rilascia Rattle, un linguaggio simile a Rust con verifica formale incorporata per il codice scritto dall'intelligenza artificiale, come anteprima di ricerca non certificata che non manterrà (Amanda Caswell/The New Stack)",
+      "content_hash": "b2c4236c0346c8a8",
+      "title_tokens": "amanda anteprima anthropic artificiale built caswell certificata code codice dall formal formale incorporata intelligenza language like linguaggio maintain manterrà preview rattle releases research ricerca rilascia rust scritto simile stack unaudited verifica verification written",
+      "all_tokens": "amanda anteprima anthropic artificiale build built caswell certificata code codice creazione dall formal formale incorpora incorporata incorporates intelligenza language like linguaggio maintain manterrà preview process processo programmazione programming rattle released releases research ricerca rilascia rilasciato rust scritto simile stack unaudited verifica verification written",
       "update_count": 0
     }
   ]
