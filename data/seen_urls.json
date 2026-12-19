@@ -750,7 +750,11 @@
     "2f878a04d0479fba": "2026-12-19",
     "053c75f7910f2454": "2026-12-19",
     "700242e668e975f5": "2026-12-19",
-    "6a809ff232fa6b3c": "2026-12-19"
+    "6a809ff232fa6b3c": "2026-12-19",
+    "22a1a8e8b289ed95": "2026-12-19",
+    "f5a172d6c7575cc0": "2026-12-19",
+    "1a404a6c71986192": "2026-12-19",
+    "06ce69cb6fc69638": "2026-12-19"
   },
   "stories": [
     {
@@ -10475,6 +10479,58 @@
       "content_hash": "f02537bb28f26315",
       "title_tokens": "animal animale arctic artico captures carbon carbonio cattura discover eats like mangia microbe microbo pianta plant scientists scienziati scoprono strange strano",
       "all_tokens": "acetone acque aiutarlo anidride animal animale animali animals appears arctic artiche artico bacterium batterio both captures caratteristiche carbon carbonica carbonio cattura characteristics combina combination combinazione combines dioxide discover eats energia energy evidence extraordinary genetic genetiche harvesting help identificato identified incorporare incorporate insolita like luce mangia metabolism metabolismo microbe microbo newly nutrient nutrienti pianta piante plant plants poor potrebbe povere prosperare prove raccoglie recentemente scientists scienziati scoprono sembra solare sopravvivenza strange strano straordinaria strategia strategy suggeriscono suggests sunlight survival thrive unusual uses usi waters",
+      "update_count": 0
+    },
+    {
+      "key": "22a1a8e8b289ed95",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 22:00 CET",
+      "published_iso": "2026-12-19T22:00:00",
+      "title_orig": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "title_it": "Il massimo esponente democratico è “indignato” dal piano statunitense di inviare 6 miliardi di dollari in armi a Israele",
+      "content_hash": "c2947edfc7a0196a",
+      "title_tokens": "6bn armi arms democrat democratico dollari esponente indignato inviare israel israele massimo miliardi outraged piano plan ship statunitense top",
+      "all_tokens": "1bn 6bn 8bn alleati allies americano armi arms democrat democratico department dipartimento dollari esponente four indignato inviare israel israele massimo miliardi outraged piano plan quattro sell ship statunitense sterline top venderà weapons",
+      "update_count": 0
+    },
+    {
+      "key": "f5a172d6c7575cc0",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/presidente-cuba-avverte-gli-usa-sara-linferno-se-ci-attaccano_c5e04922-e2db-4517-aa36-d26082c64c78.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 22:00 CET",
+      "published_iso": "2026-12-19T22:00:00",
+      "title_orig": "Presidente Cuba avverte gli Usa, 'sarà l'inferno se ci attaccano'",
+      "title_it": "Presidente Cuba avverte gli Usa, 'sarà l'inferno se ci attaccano'",
+      "content_hash": "c0c25edd44aecd19",
+      "title_tokens": "attaccano avverte cuba inferno presidente usa",
+      "all_tokens": "attaccano avverte cuba dichiarazioni esclude inferno militare presidente scontro trump usa volere",
+      "update_count": 0
+    },
+    {
+      "key": "1a404a6c71986192",
+      "url_norm": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 22:00 CET",
+      "published_iso": "2026-12-19T22:00:00",
+      "title_orig": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+      "title_it": "Le vendite di CD sono in aumento: ecco perché la Gen Z sta guidando un revival della musica fisica",
+      "content_hash": "7851e39ab9123176",
+      "title_tokens": "aumento driving ecco fisica gen guidando here music musica physical revival sales sta surging vendite",
+      "all_tokens": "aumento burgess cnbc confronti detto driving ecco fisica flashback gen generazione greater guidando here maggiore mark mistrust music musica owner physical proprietario records regarding revival riguardo rise sales services servizi sfiducia sta streaming surging vendite",
+      "update_count": 0
+    },
+    {
+      "key": "06ce69cb6fc69638",
+      "url_norm": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 22:00 CET",
+      "published_iso": "2026-12-19T22:00:00",
+      "title_orig": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "title_it": "Ecco la tabella di marcia per il primo volo della Starship dalla Space Coast della Florida",
+      "content_hash": "1cb792378e43715d",
+      "title_tokens": "coast ecco flight florida here marcia primo roadmap space starship tabella volo",
+      "all_tokens": "aspettano await coast ecco engine fires flight florida fueling here incendi integration integrazione marcia motore primo rifornimento roadmap shipment space spedizione starship static statici tabella test tests transoceanic transoceanica volo",
       "update_count": 0
     }
   ]
