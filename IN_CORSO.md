@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-19 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Una passeggiata con Jette Nietzard](https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-jette-nietzard/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** In quanto ex presidente della Gioventù Verde, Jette Nietzard si polarizza come nessun altro. Durante una passeggiata intorno alla Kottbusser Tor, le dure realtà politiche urbane si scontrano nella conversazione con Gordon Repinski. Riguarda le famiglie sfollate, gli affitti alle stelle e la domanda sul perché il mercato immobiliare sta fallendo. C'è polemica anche con...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Cronaca Europea` [Disinformazione, la Francia si attrezza in vista delle elezioni presidenziali](https://it.euronews.com/2026/12/18/disinformazione-la-francia-si-attrezza-in-vista-delle-elezioni-presidenziali)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Mentre si avvicinano importanti scadenze elettorali, diversi esperti si sono riuniti questa settimana a Parigi per discutere di disinformazione, un fenomeno a cui la Francia è molto esposta
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Ok commissione a emendamento per precari ricerca, risorse da opposizioni e governo](https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-commissione-a-emendamento-per-precari-ricerca-risorse-da-opposizioni-e-governo_ed532292-6953-4ce1-b72c-cb0903efec2f.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Buona parte della proposta di modifica coperta con fondo modifiche Pd-Avs
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: funzionari della FAA spingono affinché l’IA si faccia carico di alcuni compiti del traffico aereo; un funzionario ha detto in una riunione di novembre che la FAA prevede di consentire all'IA di dirigere gli aerei ad alta quota (New York Times)](https://www.techmeme.com/261218/p48#a261218p48)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: Fonti: funzionari della FAA spingono affinché l'IA si faccia carico di alcuni compiti del traffico aereo; un funzionario ha detto in una riunione di novembre che la FAA prevede di consentire all'IA di dirigere gli aerei ad alta quota - In un recente incontro con i leader del traffico aereo, un senior della F.A.A. Il funzionario ha descritto un'iniziativa per utilizzare controllori umani solo da...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-19 05:00 CET`_

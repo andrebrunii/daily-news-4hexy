@@ -686,7 +686,11 @@
     "31c798292d44c92d": "2026-12-19",
     "c57acc9a1b5e1233": "2026-12-19",
     "7fbfb70bb957692d": "2026-12-19",
-    "037f2a4f4c40df49": "2026-12-19"
+    "037f2a4f4c40df49": "2026-12-19",
+    "4a215bb7d98de712": "2026-12-19",
+    "0ab31c722b623dbc": "2026-12-19",
+    "ae9617b598e9ca98": "2026-12-19",
+    "5b75f6706a66ce2b": "2026-12-19"
   },
   "stories": [
     {
@@ -9605,6 +9609,58 @@
       "content_hash": "44a7cb08c3e0c481",
       "title_tokens": "16x agent agente april aprile aumentate ciò codex decisioni decisions design faceva november novembre openai personale prese progettazione research researchers ricerca ricercatori rose sicuro staff studio study unsure",
       "all_tokens": "16x agent agente alignment allineamento april aprile artificiale aumentate basate based chiave ciò codex control controllo cosa decisioni decisions design especially evidence evidenza facesse faceva important importante intelligenza itself key loss making modellano november novembre openai perdita personale prendere prese progettazione reducing regarding research researchers ricerca ricercatori ridurre riguarda rischi risks rose safety shaping sicurezza sicuro soprattutto staff studio study sull unsure",
+      "update_count": 0
+    },
+    {
+      "key": "4a215bb7d98de712",
+      "url_norm": "https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-jette-nietzard",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 06:00 CET",
+      "published_iso": "2026-12-19T06:00:00",
+      "title_orig": "Ein Spaziergang mit Jette Nietzard",
+      "title_it": "Una passeggiata con Jette Nietzard",
+      "content_hash": "3f8a6b83f2061299",
+      "title_tokens": "ein jette mit nietzard passeggiata spaziergang",
+      "all_tokens": "affitti als andere auch aufeinander bei beim conversazione das der die domanda durante dure ehemalige ein eine explodierende fallendo famiglie familien frage geht gespräch gioventù gordon grünen harte immobiliare intorno jette jugend kaum kontrovers kottbusser mercato mieten mit nessun nietzard passeggiata polarisiert polarizza polemica politiche prallen presidente realitäten realtà repinski riguarda rund scontrano sfollate spaziergang sta stadtpolitische stelle tor und urbane verde verdrängte versagt vorsitzende warum wie wird wohnungsmarkt",
+      "update_count": 0
+    },
+    {
+      "key": "0ab31c722b623dbc",
+      "url_norm": "https://it.euronews.com/2026/12/18/disinformazione-la-francia-si-attrezza-in-vista-delle-elezioni-presidenziali",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 06:00 CET",
+      "published_iso": "2026-12-19T06:00:00",
+      "title_orig": "Disinformazione, la Francia si attrezza in vista delle elezioni presidenziali",
+      "title_it": "Disinformazione, la Francia si attrezza in vista delle elezioni presidenziali",
+      "content_hash": "88c1df17bfb90a4d",
+      "title_tokens": "attrezza disinformazione elezioni francia presidenziali vista",
+      "all_tokens": "attrezza avvicinano discutere disinformazione diversi elettorali elezioni esperti esposta fenomeno francia importanti parigi presidenziali riuniti scadenze settimana vista",
+      "update_count": 0
+    },
+    {
+      "key": "ae9617b598e9ca98",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-commissione-a-emendamento-per-precari-ricerca-risorse-da-opposizioni-e-governo_ed532292-6953-4ce1-b72c-cb0903efec2f.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 06:00 CET",
+      "published_iso": "2026-12-19T06:00:00",
+      "title_orig": "Ok commissione a emendamento per precari ricerca, risorse da opposizioni e governo",
+      "title_it": "Ok commissione a emendamento per precari ricerca, risorse da opposizioni e governo",
+      "content_hash": "f775d1b6d4c65ca2",
+      "title_tokens": "commissione emendamento governo opposizioni precari ricerca risorse",
+      "all_tokens": "avs buona commissione coperta emendamento fondo governo modifica modifiche opposizioni precari proposta ricerca risorse",
+      "update_count": 0
+    },
+    {
+      "key": "5b75f6706a66ce2b",
+      "url_norm": "https://www.techmeme.com/261218/p48",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 06:00 CET",
+      "published_iso": "2026-12-19T06:00:00",
+      "title_orig": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
+      "title_it": "Fonti: funzionari della FAA spingono affinché l’IA si faccia carico di alcuni compiti del traffico aereo; un funzionario ha detto in una riunione di novembre che la FAA prevede di consentire all'IA di dirigere gli aerei ad alta quota (New York Times)",
+      "content_hash": "8d5d9650d1e17337",
+      "title_tokens": "aerei aereo affinché air aircraft alcuni alta altitude carico compiti consentire detto direct dirigere duties faa faccia fonti funzionari funzionario high meeting nov novembre official officials plans prevede push quota riunione sources spingono times traffic traffico york",
+      "all_tokens": "aerei aereo affinché air aircraft alcuni alta altitude carico compiti consentire controllers controllori described descritto detto direct dirigere duties faa faccia fonti funzionari funzionario high human incontro initiative iniziativa leader leaders meeting nov novembre official officials plans prevede push quota recent recente riunione senior sources spingono times traffic traffico umani utilizzare york",
       "update_count": 0
     }
   ]
