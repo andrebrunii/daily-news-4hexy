@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 19 Dicembre 2026
 ### «Trump avverte Seul, 'ritireremo le truppe se non salderete il deficit; Colombia, la Banca centrale alza i tassi al 12,5% · Microsoft anticipa la sua tempistica per la transizione di prodotti»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-19 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Venezuela, la presidente ad interim Delcy Rodríguez ha graziato Dinorah Figuera](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/venezuela-la-presidente-ad-interim-delcy-rodriguez-ha-graziato-dinorah-figuera_cb1b7be7-4ab6-4f3c-a3ed-afbf3d675d62.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Protagonista dei negoziati per una transizione democratica, con lei altri 10 ex deputati
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Cronaca Europea` [Sicilia, fino a 500 euro al mese ai giovani per rimanere sull'isola](https://it.euronews.com/video/2026/12/18/sicilia-fino-a-500-euro-al-mese-ai-giovani-per-rimanere-sullisola)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** La Sicilia ha approvato un progetto pilota che offre ai giovani tra i 18 e i 25 anni fino a 500 euro al mese per incentivarli a costruire il proprio futuro sull’isola
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [OpenAI espande Skydive su Windows e afferma che gli utenti dei piani Plus e Business Standard possono provare Skydive gratuitamente per un'ora a settimana fino al 2 gennaio (Jay Peters/The Verge)](https://www.techmeme.com/261218/p41#a261218p41)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jay Peters / The Verge: OpenAI espande Skydive a Windows e afferma che gli utenti dei piani Plus e Business Standard possono provare Skydive gratuitamente per un'ora a settimana fino al 2 gennaio: il rapido strumento di utilizzo del computer di OpenAI sta arrivando su una nuova piattaforma e sarà brevemente disponibile su più piani ChatGPT in modo limitato.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [I chimici trasformano l’anidride carbonica presente nell’aria in plastica riciclabile](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Durante il riciclaggio, l'anidride carbonica viene catturata in un minerale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-19 00:00 CET`_

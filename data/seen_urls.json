@@ -666,7 +666,11 @@
     "6111ee84da0efb2a": "2026-12-18",
     "5ae3fee3ff0cd1a4": "2026-12-19",
     "07022d6352242a54": "2026-12-19",
-    "55352e86da21011f": "2026-12-19"
+    "55352e86da21011f": "2026-12-19",
+    "58bed8780ccf6c68": "2026-12-19",
+    "5ba250423d84cbe2": "2026-12-19",
+    "9433347458b46bf8": "2026-12-19",
+    "597f1bcc5acf067c": "2026-12-19"
   },
   "stories": [
     {
@@ -9325,6 +9329,58 @@
       "content_hash": "0de1139747b9a5f6",
       "title_tokens": "artificiale calls capo chernobyl chiede deepmind dell development dimette early google guardia guardian intelligenza interpretability interpretazione join lead metr mette nanda neel nick pacing resigns robins stimolare sviluppo team unirsi warns",
       "all_tokens": "ability advancing artificiale avanzando believes calls capacità capo chernobyl chiede deepmind dell development dimette early esclusivo exclusive fast funzionamento google guardia guardian industria industry intelligenza interpretability interpretazione join lead losing metr mette modelli models monitor monitorare nanda neel nick operate pacing perdere resigns rischi risks ritiene robins stia stimolare sviluppo team troppo unirsi velocemente warns",
+      "update_count": 0
+    },
+    {
+      "key": "58bed8780ccf6c68",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/venezuela-la-presidente-ad-interim-delcy-rodriguez-ha-graziato-dinorah-figuera_cb1b7be7-4ab6-4f3c-a3ed-afbf3d675d62.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 01:00 CET",
+      "published_iso": "2026-12-19T01:00:00",
+      "title_orig": "Venezuela, la presidente ad interim Delcy Rodríguez ha graziato Dinorah Figuera",
+      "title_it": "Venezuela, la presidente ad interim Delcy Rodríguez ha graziato Dinorah Figuera",
+      "content_hash": "6c2d7a386668734e",
+      "title_tokens": "delcy dinorah figuera graziato interim presidente rodríguez venezuela",
+      "all_tokens": "delcy democratica deputati dinorah figuera graziato interim lei negoziati presidente protagonista rodríguez transizione venezuela",
+      "update_count": 0
+    },
+    {
+      "key": "5ba250423d84cbe2",
+      "url_norm": "https://it.euronews.com/video/2026/12/18/sicilia-fino-a-500-euro-al-mese-ai-giovani-per-rimanere-sullisola",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 01:00 CET",
+      "published_iso": "2026-12-19T01:00:00",
+      "title_orig": "Sicilia, fino a 500 euro al mese ai giovani per rimanere sull'isola",
+      "title_it": "Sicilia, fino a 500 euro al mese ai giovani per rimanere sull'isola",
+      "content_hash": "62bfda76caa9fe1b",
+      "title_tokens": "500 euro fino giovani isola mese rimanere sicilia sull",
+      "all_tokens": "500 approvato costruire euro fino futuro giovani incentivarli isola mese offre pilota progetto rimanere sicilia sull",
+      "update_count": 0
+    },
+    {
+      "key": "9433347458b46bf8",
+      "url_norm": "https://www.techmeme.com/261218/p41",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 01:00 CET",
+      "published_iso": "2026-12-19T01:00:00",
+      "title_orig": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)",
+      "title_it": "OpenAI espande Skydive su Windows e afferma che gli utenti dei piani Plus e Business Standard possono provare Skydive gratuitamente per un'ora a settimana fino al 2 gennaio (Jay Peters/The Verge)",
+      "content_hash": "64547d44807248dc",
+      "title_tokens": "business espande expands fino free gennaio gratuitamente hour january jay openai peters piani plans plus provare settimana skydive standard try until users utenti verge windows",
+      "all_tokens": "arrivando available brevemente briefly business chatgpt coming computer espande expands fino free gennaio gratuitamente hour january jay limitato limited modo openai peters piani piattaforma plans platform plus provare rapido settimana skydive speedy sta standard strumento tool try until users utenti utilizzo verge windows",
+      "update_count": 0
+    },
+    {
+      "key": "597f1bcc5acf067c",
+      "url_norm": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 01:00 CET",
+      "published_iso": "2026-12-19T01:00:00",
+      "title_orig": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "title_it": "I chimici trasformano l’anidride carbonica presente nell’aria in plastica riciclabile",
+      "content_hash": "c7ae8109c6b3f279",
+      "title_tokens": "air anidride aria carbon carbonica chemists chimici dioxide nell plastic plastica presente recyclable riciclabile trasformano turn",
+      "all_tokens": "air anidride aria captured carbon carbonica catturata chemists chimici dioxide durante gets mineral minerale nell plastic plastica presente recyclable recycling riciclabile riciclaggio trasformano turn viene",
       "update_count": 0
     }
   ]
