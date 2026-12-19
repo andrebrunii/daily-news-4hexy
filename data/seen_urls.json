@@ -698,7 +698,11 @@
     "425d4afcb42df60b": "2026-12-19",
     "81f62ddaec2dc6a4": "2026-12-19",
     "bb53326f6bc0267b": "2026-12-19",
-    "a4c8f55f3f548561": "2026-12-19"
+    "a4c8f55f3f548561": "2026-12-19",
+    "a726df9b4b263310": "2026-12-19",
+    "00cd7629a604c0a8": "2026-12-19",
+    "7eda56461c6c9c0f": "2026-12-19",
+    "db908739f00feb72": "2026-12-19"
   },
   "stories": [
     {
@@ -9773,6 +9777,58 @@
       "content_hash": "c4f9d9294aa1127b",
       "title_tokens": "accordo build correndo costruire countries disagree dovrebbe nuclear nucleari paesi pagare pay piccoli racing reactors reattori small stanno",
       "all_tokens": "accordo build cheaper correndo costruire countries disagree dovrebbe economici fashion governi governments moda modular modulari nuclear nucleare nucleari paesi pagare pay piccoli quicker racing reactors reattori rivolgendo small stanno tornato turning veloci",
+      "update_count": 0
+    },
+    {
+      "key": "a726df9b4b263310",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/nyt-amministrazione-trump-spinge-iter-per-7-miliardi-in-armi-a-israele_92ff880a-fcae-4f4c-b867-65cc07b721c6.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 09:00 CET",
+      "published_iso": "2026-12-19T09:00:00",
+      "title_orig": "Nyt, 'amministrazione Trump spinge iter per 7 miliardi in armi a Israele'",
+      "title_it": "Nyt, 'amministrazione Trump spinge iter per 7 miliardi in armi a Israele'",
+      "content_hash": "3e467977927990b3",
+      "title_tokens": "amministrazione armi israele iter miliardi nyt spinge trump",
+      "all_tokens": "amministrazione armi congresso dem dip documento durante esponenti israele iter malgrado miliardi notificato nyt pausa spinge trump",
+      "update_count": 0
+    },
+    {
+      "key": "00cd7629a604c0a8",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 09:00 CET",
+      "published_iso": "2026-12-19T09:00:00",
+      "title_orig": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "title_it": "\"Lo spirito è appena caduto dal mio corpo\" - Dettagli di Rihanna che striscia sul pavimento mentre gli spari colpiscono la casa di Los Angeles in una nuova testimonianza",
+      "content_hash": "62cfa22fffbd6dda",
+      "title_tokens": "angeles appena body caduto casa colpiscono corpo crawling details dettagli fell floor gunfire hit home los mio pavimento rihanna spari spirit spirito striscia testimonianza testimony",
+      "all_tokens": "alleging angeles aperti appena attacco attack authorities autorità avrebbe body caduto casa chatgpt colpiscono corpo court crawling descrivono detail details dettagli dettaglio documenti evidence fell floor fornite giudiziari gunfire hit home los mio motive movente newly pavimento pianificare plan possibile possible prove records rihanna sospettata spari spirit spirito striscia suspect testimonianza testimony unsealed used utilizzato",
+      "update_count": 0
+    },
+    {
+      "key": "7eda56461c6c9c0f",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_d5db3131-2877-447d-9374-ff1add2e0f24.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 09:00 CET",
+      "published_iso": "2026-12-19T09:00:00",
+      "title_orig": "Ok della commissione Bilancio alla manovra, domani in Aula",
+      "title_it": "Ok della commissione Bilancio alla manovra, domani in Aula",
+      "content_hash": "07bc08e0d18e182e",
+      "title_tokens": "aula bilancio commissione manovra",
+      "all_tokens": "aula bilancio commissione mandato manovra nottata relatori votazioni",
+      "update_count": 0
+    },
+    {
+      "key": "db908739f00feb72",
+      "url_norm": "https://www.techmeme.com/261219/p8",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 09:00 CET",
+      "published_iso": "2026-12-19T09:00:00",
+      "title_orig": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (Rob Copeland/New York Times)",
+      "title_it": "Un profilo di CoreWeave, che paga circa 850 milioni di dollari di interessi trimestrali, ha perso 709 milioni di dollari nel terzo trimestre e prevede di spendere fino a 39 miliardi di dollari quest'anno fiscale, 3 volte le entrate previste (Rob Copeland/New York Times)",
+      "content_hash": "6fa533eec5dd912c",
+      "title_tokens": "39b 709 709m 850 850m circa copeland coreweave dollari entrate expected fino fiscal fiscale interessi interest lost miliardi milioni paga pays perso plans prevede previste profile profilo quarterly quest revenue rob spend spendere terzo times trimestrali trimestre york",
+      "all_tokens": "39b 709 709m 850 850m address alzato atop attico became billionaire brian cima circa copeland coreweave crowd diventato dollari entrate expected few fino fiscal fiscale folla gremita hours interessi interest lost lounge manhattan miliardario miliardi milioni nell officially packed paga pays penthouse perso perspiring plans poche prevede previste profile profilo quarterly quest revenue rivolgersi rob rose spend spendere sudato terzo times trimestrali trimestre ufficialmente venturo visibilmente visibly york",
       "update_count": 0
     }
   ]

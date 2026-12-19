@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-19 09:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Nyt, 'amministrazione Trump spinge iter per 7 miliardi in armi a Israele'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/nyt-amministrazione-trump-spinge-iter-per-7-miliardi-in-armi-a-israele_92ff880a-fcae-4f4c-b867-65cc07b721c6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Documento Dip. Stato, 'notificato a Congresso durante pausa, malgrado no di esponenti Dem'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌐 Scacchiere Globale` ["Lo spirito è appena caduto dal mio corpo" - Dettagli di Rihanna che striscia sul pavimento mentre gli spari colpiscono la casa di Los Angeles in una nuova testimonianza](https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** I documenti giudiziari appena aperti descrivono in dettaglio anche il possibile movente della sospettata e le prove fornite dalle autorità secondo cui avrebbe utilizzato ChatGPT per pianificare l'attacco.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `💶 Macro & Finanza UE` [Ok della commissione Bilancio alla manovra, domani in Aula](https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_d5db3131-2877-447d-9374-ff1add2e0f24.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Ok al mandato ai relatori dopo una nottata di votazioni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Un profilo di CoreWeave, che paga circa 850 milioni di dollari di interessi trimestrali, ha perso 709 milioni di dollari nel terzo trimestre e prevede di spendere fino a 39 miliardi di dollari quest'anno fiscale, 3 volte le entrate previste (Rob Copeland/New York Times)](https://www.techmeme.com/261219/p8#a261219p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Rob Copeland / New York Times: Un profilo di CoreWeave, che paga circa 850 milioni di dollari di interessi trimestrali, ha perso 709 milioni di dollari nel terzo trimestre e prevede di spendere fino a 39 miliardi di dollari quest'anno fiscale, 3 volte le entrate previste — Poche ore dopo essere diventato ufficialmente miliardario, Brian Venturo, visibilmente sudato, si è alzato per rivolgersi a una folla gremita nell'attico in cima a Manhattan...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-19 08:00 CET`_
