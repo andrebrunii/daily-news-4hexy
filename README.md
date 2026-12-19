@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 19 Dicembre 2026
 ### «L’UE non può essere “tenuta all’oscuro” dei rischi legati all’intelligenza; Sanità e dazi, piano per i primi 100 giorni dei dem alla guida · Anthropic afferma che bloccherà la ricerca di preformazione LLM»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-19 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Hamas accusa Eisenkot di 'palese disprezzo' per il cessate il fuoco a Gaza](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/19/hamas-accusa-eisenkot-di-palese-disprezzo-per-il-cessate-il-fuoco-a-gaza_4c7e1237-db61-4374-a503-4d6896850ceb.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo l'annuncio che le forze israeliane rimarranno nell'area per 'un periodo molto lungo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Dune si scusa per i commenti del costumista dopo la cancellazione della première cinese](https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-19 11:00 CET).
+  - 📌 **Sintesi:** Anche i cinema di diverse città cinesi hanno organizzato proiezioni anticipate.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Leal, i botti non sono una tradizione innocente, per gli animali attentati alla vita](https://www.ansa.it/sito/notizie/economia/2026/12/19/leal-i-botti-non-sono-una-tradizione-innocente-per-gli-animali_266e2883-941d-4793-8886-26793b34faaf.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Associazione chiede lo stop e un registro nazionale delle vittime
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🧬 Scienza & Scoperte` [Un popolo misterioso viveva in Arabia 100.000 anni fa: nuovi indizi suggeriscono un'origine africana](https://www.nature.com/articles/d41586-026-04162-0)** — *(Nature Research)*
+  - 📌 **Sintesi:** Gli strumenti di pietra indicano che una popolazione visse in Arabia per un certo periodo: i ricercatori stanno discutendo se siano emigrati dall'Africa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-19 12:00 CET`_

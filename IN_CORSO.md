@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-19 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Hamas accusa Eisenkot di 'palese disprezzo' per il cessate il fuoco a Gaza](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/19/hamas-accusa-eisenkot-di-palese-disprezzo-per-il-cessate-il-fuoco-a-gaza_4c7e1237-db61-4374-a503-4d6896850ceb.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo l'annuncio che le forze israeliane rimarranno nell'area per 'un periodo molto lungo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Dune si scusa per i commenti del costumista dopo la cancellazione della première cinese](https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-19 11:00 CET).
+  - 📌 **Sintesi:** Anche i cinema di diverse città cinesi hanno organizzato proiezioni anticipate.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Leal, i botti non sono una tradizione innocente, per gli animali attentati alla vita](https://www.ansa.it/sito/notizie/economia/2026/12/19/leal-i-botti-non-sono-una-tradizione-innocente-per-gli-animali_266e2883-941d-4793-8886-26793b34faaf.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Associazione chiede lo stop e un registro nazionale delle vittime
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🧬 Scienza & Scoperte` [Un popolo misterioso viveva in Arabia 100.000 anni fa: nuovi indizi suggeriscono un'origine africana](https://www.nature.com/articles/d41586-026-04162-0)** — *(Nature Research)*
+  - 📌 **Sintesi:** Gli strumenti di pietra indicano che una popolazione visse in Arabia per un certo periodo: i ricercatori stanno discutendo se siano emigrati dall'Africa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-19 12:00 CET`_

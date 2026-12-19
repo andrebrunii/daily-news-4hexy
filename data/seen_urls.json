@@ -714,7 +714,11 @@
     "2aa377c503640893": "2026-12-19",
     "2b19dac1e687b49b": "2026-12-19",
     "d54e0edda9ebf67c": "2026-12-19",
-    "32f7390cc09be76b": "2026-12-19"
+    "32f7390cc09be76b": "2026-12-19",
+    "497c16db8504d19c": "2026-12-19",
+    "80f359ead02455cd": "2026-12-19",
+    "c54a305f4192e3f5": "2026-12-19",
+    "c621fbfff1149afd": "2026-12-19"
   },
   "stories": [
     {
@@ -9912,14 +9916,14 @@
       "key": "0f500ec07704918a",
       "url_norm": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
       "date": "2026-12-19",
-      "published_at": "2026-12-19 11:00 CET",
-      "published_iso": "2026-12-19T11:00:00",
+      "published_at": "2026-12-19 13:00 CET",
+      "published_iso": "2026-12-19T13:00:00",
       "title_orig": "Chinese premiere of Dune: Part Three cancelled",
-      "title_it": "Cancellata la première cinese di Dune: Parte Tre",
-      "content_hash": "28bccb8fc42bd601",
-      "title_tokens": "cancellata cancelled chinese cinese dune part premiere première three tre",
-      "all_tokens": "advance anticipate cancellata cancelled chinese cinema cinemas cinese cinesi cities città diverse dune organizzato part premiere première proiezioni pulled screenings several three tre",
-      "update_count": 0
+      "title_it": "Dune si scusa per i commenti del costumista dopo la cancellazione della première cinese",
+      "content_hash": "8998c1f92ef49a47",
+      "title_tokens": "apologises cancellata cancellazione cancelled china chinese cinese commenti comments costume costumista designer dune part premiere première scusa three tre",
+      "all_tokens": "advance anticipate apologises cancellata cancellazione cancelled china chinese cinema cinemas cinese cinesi cities città commenti comments costume costumista designer diverse dune organizzato part premiere première proiezioni pulled screenings scusa several three tre",
+      "update_count": 1
     },
     {
       "key": "99770e25a106a426",
@@ -9997,6 +10001,45 @@
       "content_hash": "446be3ae23fd1ace",
       "title_tokens": "000 100 100b aims ampiamente anti broadly cnbc despite dollari employ impiegare livello locale locally look megafab micron miliardi mira national nazionale near nonostante people persone pianificato planned popolare popular sentiment sentimento sguardo syracuse vicino york",
       "all_tokens": "000 100 100b abandoned abbandonata aims ampiamente anti auto border broadly canadese canadian car circa cnbc confine dare despite dollari employ fabbrica factory impiegare lavoro livello locale locally look megafab micron miglia miles miliardi mira national nazionale near nestlé nonostante people persone pianificato planned popolare popular punta roughly sentiment sentimento sguardo south sud syracuse upstate vicino york",
+      "update_count": 0
+    },
+    {
+      "key": "497c16db8504d19c",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/19/hamas-accusa-eisenkot-di-palese-disprezzo-per-il-cessate-il-fuoco-a-gaza_4c7e1237-db61-4374-a503-4d6896850ceb.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 13:00 CET",
+      "published_iso": "2026-12-19T13:00:00",
+      "title_orig": "Hamas accusa Eisenkot di 'palese disprezzo' per il cessate il fuoco a Gaza",
+      "title_it": "Hamas accusa Eisenkot di 'palese disprezzo' per il cessate il fuoco a Gaza",
+      "content_hash": "faadd0fa73c0ca10",
+      "title_tokens": "accusa cessate disprezzo eisenkot fuoco gaza hamas palese",
+      "all_tokens": "accusa annuncio area cessate disprezzo eisenkot forze fuoco gaza hamas israeliane lungo nell palese periodo rimarranno",
+      "update_count": 0
+    },
+    {
+      "key": "c54a305f4192e3f5",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/leal-i-botti-non-sono-una-tradizione-innocente-per-gli-animali_266e2883-941d-4793-8886-26793b34faaf.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 13:00 CET",
+      "published_iso": "2026-12-19T13:00:00",
+      "title_orig": "Leal, i botti non sono una tradizione innocente, per gli animali attentati alla vita",
+      "title_it": "Leal, i botti non sono una tradizione innocente, per gli animali attentati alla vita",
+      "content_hash": "6775f859359cc24f",
+      "title_tokens": "animali attentati botti innocente leal tradizione vita",
+      "all_tokens": "animali associazione attentati botti chiede innocente leal nazionale registro stop tradizione vita vittime",
+      "update_count": 0
+    },
+    {
+      "key": "c621fbfff1149afd",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04162-0",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 13:00 CET",
+      "published_iso": "2026-12-19T13:00:00",
+      "title_orig": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+      "title_it": "Un popolo misterioso viveva in Arabia 100.000 anni fa: nuovi indizi suggeriscono un'origine africana",
+      "content_hash": "7eebddadcee0bb0d",
+      "title_tokens": "000 100 african africana ago arabia clues hint indizi lived misterioso mystery origin origine people popolo suggeriscono viveva",
+      "all_tokens": "000 100 africa african africana ago arabia certo clues dall debating discutendo emigrati hint indicano indicate indizi lived migrated misterioso mystery origin origine people periodo pietra popolazione popolo population researchers ricercatori siano stanno stone strumenti suggeriscono tools visse viveva",
       "update_count": 0
     }
   ]
