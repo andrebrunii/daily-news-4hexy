@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-19 14:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Inondazioni nell'ovest del Paraguay, sfollate oltre 8mila famiglie indigene](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/inondazioni-nellovest-del-paraguay-sfollate-oltre-8mila-famiglie-indigene_75e2dfaf-9d65-4856-bb4c-4ce066273adf.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'ong Tierraviva denuncia l'emergenza alimentare e chiede interventi urgenti dello Stato
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Gli Stati Uniti affermano che migliaia di rifugiati somali potrebbero essere deportati](https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il Dipartimento di Stato sostiene che i rifugiati somali rappresentano una “minaccia terroristica persistente” per gli Stati Uniti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💻 Tecnologia & Cyber` [Trump mira a cementare regole permissive sul metano per petrolio e gas](https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** L’amministrazione spera di porre fine a una lunga battaglia sulle emissioni delle infrastrutture dei giacimenti petroliferi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `💶 Macro & Finanza UE` [Ciucci, il costo del Ponte sullo Stretto non cambia, è sempre 13,5 miliardi](https://www.ansa.it/sito/notizie/economia/2026/12/19/ciucci-il-costo-del-ponte-sullo-stretto-non-cambia-e-sempre-135_7d7a7fee-f0f3-4d30-95ad-409e7d783535.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** L'ad, nella manovra non ci sono milioni in più per l'opera
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-19 13:00 CET`_

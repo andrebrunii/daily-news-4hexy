@@ -718,7 +718,11 @@
     "497c16db8504d19c": "2026-12-19",
     "80f359ead02455cd": "2026-12-19",
     "c54a305f4192e3f5": "2026-12-19",
-    "c621fbfff1149afd": "2026-12-19"
+    "c621fbfff1149afd": "2026-12-19",
+    "7a76f11de1b613f5": "2026-12-19",
+    "de85d9fb24f5330c": "2026-12-19",
+    "94a92a3630030763": "2026-12-19",
+    "ab29a0ec6880e79c": "2026-12-19"
   },
   "stories": [
     {
@@ -10040,6 +10044,58 @@
       "content_hash": "7eebddadcee0bb0d",
       "title_tokens": "000 100 african africana ago arabia clues hint indizi lived misterioso mystery origin origine people popolo suggeriscono viveva",
       "all_tokens": "000 100 africa african africana ago arabia certo clues dall debating discutendo emigrati hint indicano indicate indizi lived migrated misterioso mystery origin origine people periodo pietra popolazione popolo population researchers ricercatori siano stanno stone strumenti suggeriscono tools visse viveva",
+      "update_count": 0
+    },
+    {
+      "key": "7a76f11de1b613f5",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/inondazioni-nellovest-del-paraguay-sfollate-oltre-8mila-famiglie-indigene_75e2dfaf-9d65-4856-bb4c-4ce066273adf.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 14:00 CET",
+      "published_iso": "2026-12-19T14:00:00",
+      "title_orig": "Inondazioni nell'ovest del Paraguay, sfollate oltre 8mila famiglie indigene",
+      "title_it": "Inondazioni nell'ovest del Paraguay, sfollate oltre 8mila famiglie indigene",
+      "content_hash": "d3f60b13df45a434",
+      "title_tokens": "8mila famiglie indigene inondazioni nell ovest paraguay sfollate",
+      "all_tokens": "8mila alimentare chiede denuncia emergenza famiglie indigene inondazioni interventi nell ong ovest paraguay sfollate tierraviva urgenti",
+      "update_count": 0
+    },
+    {
+      "key": "de85d9fb24f5330c",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 14:00 CET",
+      "published_iso": "2026-12-19T14:00:00",
+      "title_orig": "US says thousands of Somali refugees could be deported",
+      "title_it": "Gli Stati Uniti affermano che migliaia di rifugiati somali potrebbero essere deportati",
+      "content_hash": "490e8594fe70036e",
+      "title_tokens": "affermano deportati deported migliaia potrebbero refugees rifugiati somali thousands uniti",
+      "all_tokens": "affermano claims department deportati deported dipartimento migliaia minaccia persistent persistente potrebbero present rappresentano refugees rifugiati somali sostiene terrorist terroristica thousands threat uniti",
+      "update_count": 0
+    },
+    {
+      "key": "94a92a3630030763",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 14:00 CET",
+      "published_iso": "2026-12-19T14:00:00",
+      "title_orig": "Trump aims to cement lax methane rules for oil and gas",
+      "title_it": "Trump mira a cementare regole permissive sul metano per petrolio e gas",
+      "content_hash": "b8e038901052a365",
+      "title_tokens": "aims cement cementare gas lax metano methane mira oil permissive petrolio regole rules trump",
+      "all_tokens": "administration aims amministrazione battaglia battle cement cementare emissioni emissions end fine gas giacimenti hopes infrastructure infrastrutture lax long lunga metano methane mira oil oilfield permissive petroliferi petrolio porre regole rules spera trump",
+      "update_count": 0
+    },
+    {
+      "key": "ab29a0ec6880e79c",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ciucci-il-costo-del-ponte-sullo-stretto-non-cambia-e-sempre-135_7d7a7fee-f0f3-4d30-95ad-409e7d783535.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 14:00 CET",
+      "published_iso": "2026-12-19T14:00:00",
+      "title_orig": "Ciucci, il costo del Ponte sullo Stretto non cambia, è sempre 13,5 miliardi",
+      "title_it": "Ciucci, il costo del Ponte sullo Stretto non cambia, è sempre 13,5 miliardi",
+      "content_hash": "459625d2077e68de",
+      "title_tokens": "cambia ciucci costo miliardi ponte stretto",
+      "all_tokens": "cambia ciucci costo manovra miliardi milioni opera ponte stretto",
       "update_count": 0
     }
   ]
