@@ -730,7 +730,11 @@
     "a7741fd8c6fd8d9c": "2026-12-19",
     "35105b6e422f619e": "2026-12-19",
     "c2f5828fe6585f66": "2026-12-19",
-    "0e92498b935752e2": "2026-12-19"
+    "0e92498b935752e2": "2026-12-19",
+    "026d58f126343e19": "2026-12-19",
+    "0565afe2859a49bf": "2026-12-19",
+    "4c019caa54f4797b": "2026-12-19",
+    "d4d2f493142de59d": "2026-12-19"
   },
   "stories": [
     {
@@ -10208,6 +10212,58 @@
       "content_hash": "f57b753440426e31",
       "title_tokens": "artificiale bootleg console funzionare got grazie gta intelligenza part pcs riuscita running thanks version versione",
       "all_tokens": "absence analisti analysts artificiale aspettano assenza bootleg console expect fan fans far funzionare future got grazie gta impact impatto intelligenza little minimo official part pcs piattaforma platform release rilascio riuscita running sales thanks ufficiale using utilizzano vendite version versione",
+      "update_count": 0
+    },
+    {
+      "key": "026d58f126343e19",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/ecuador-el-nino-aggrava-lemergenza-74-morti-e-oltre-70mila-case-colpite_2cbb9ce3-da94-4cc5-a8b6-d6b1433fba29.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 17:00 CET",
+      "published_iso": "2026-12-19T17:00:00",
+      "title_orig": "Ecuador, El Niño aggrava l'emergenza: 74 morti e oltre 70mila case colpite",
+      "title_it": "Ecuador, El Niño aggrava l’emergenza: crollano 74 morti e altri 70mila casi",
+      "content_hash": "6b3a3eee00393e34",
+      "title_tokens": "70mila aggrava case colpite crollano ecuador emergenza morti niño",
+      "all_tokens": "70mila aggrava agosto case colpite contano crollano devastano dispersi ecuador emergenza manta morti niño piogge san vicente",
+      "update_count": 0
+    },
+    {
+      "key": "0565afe2859a49bf",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 17:00 CET",
+      "published_iso": "2026-12-19T17:00:00",
+      "title_orig": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "title_it": "Sydney ospiterà l'Earthshot Prize di William per l'ambiente nel 2027",
+      "content_hash": "73116d1c792915bc",
+      "title_tokens": "2027 ambiente earthshot environmental host ospiterà prize sydney william",
+      "all_tokens": "2027 affrontare ambiente challenges earthshot environmental faces frontline galles host linea molte nostro ospiterà pianeta planet prince principe prize region regione sfide sydney wales william",
+      "update_count": 0
+    },
+    {
+      "key": "4c019caa54f4797b",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_8f0d840e-f595-42f0-a534-46f7ed917510.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 17:00 CET",
+      "published_iso": "2026-12-19T17:00:00",
+      "title_orig": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
+      "title_it": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
+      "content_hash": "d049b395f8ef05ab",
+      "title_tokens": "commissione crediti manovra spalma stop superbonus",
+      "all_tokens": "commissione crediti dieci manovra originarie rateizzazione restano salta scadenze spalma stop superbonus",
+      "update_count": 0
+    },
+    {
+      "key": "d4d2f493142de59d",
+      "url_norm": "https://www.techmeme.com/261219/p11",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 17:00 CET",
+      "published_iso": "2026-12-19T17:00:00",
+      "title_orig": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
+      "title_it": "Domande e risposte con il CEO di Axa Thomas Buberl sull'impatto dell'intelligenza artificiale sulla sua compagnia assicurativa e sul settore assicurativo, perché l'utilizzo di modelli cinesi potrebbe diventare \"inevitabile\" e altro ancora (Lee Harris/Financial Times)",
+      "content_hash": "647ebea1d4ff8713",
+      "title_tokens": "artificiale assicurativa assicurativo axa become buberl ceo chinese cinesi compagnia company dell diventare domande financial harris impact impatto industry inevitabile insurance intelligenza lee modelli models potrebbe risposte settore sull thomas times unavoidable using utilizzo",
+      "all_tokens": "anziché apertura argues artificiale assicurativa assicurativo assicurazioni aumentare axa become buberl ceo chinese cinesi compagnia company dell demand diventare domanda domande financial harris impact impatto increase industry inevitabile insurance intelligenza lavoratori lee modelli models openness potrebbe rather reduce ridurre risposte segnala settore signals sostiene sull technology tecnologia thomas times unavoidable using uso utilizzo workers",
       "update_count": 0
     }
   ]

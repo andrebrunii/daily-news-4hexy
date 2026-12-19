@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 19 Dicembre 2026
 ### «La Romania accusa la Russia di aver attaccato tre navi mercantili; L’UE non può essere “tenuta all’oscuro” dei rischi legati · Anthropic afferma che bloccherà la ricerca di preformazione LLM»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-19 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Ecuador, El Niño aggrava l’emergenza: crollano 74 morti e altri 70mila casi](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/ecuador-el-nino-aggrava-lemergenza-74-morti-e-oltre-70mila-case-colpite_2cbb9ce3-da94-4cc5-a8b6-d6b1433fba29.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dal 29 agosto si contano anche 17 dispersi. Nuove piogge devastano Manta e San Vicente
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Sydney ospiterà l'Earthshot Prize di William per l'ambiente nel 2027](https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il Principe di Galles afferma che la regione “è in prima linea in molte delle sfide che il nostro pianeta deve affrontare”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus](https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_8f0d840e-f595-42f0-a534-46f7ed917510.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Salta la rateizzazione in dieci anni, restano le scadenze originarie
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Domande e risposte con il CEO di Axa Thomas Buberl sull'impatto dell'intelligenza artificiale sulla sua compagnia assicurativa e sul settore assicurativo, perché l'utilizzo di modelli cinesi potrebbe diventare "inevitabile" e altro ancora (Lee Harris/Financial Times)](https://www.techmeme.com/261219/p11#a261219p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Lee Harris / Financial Times: domande e risposte con il CEO di Axa Thomas Buberl sull'impatto dell'intelligenza artificiale sulla sua compagnia di assicurazioni e sul settore assicurativo, perché l'uso di modelli cinesi potrebbe diventare "inevitabile" e altro ancora - Thomas Buberl segnala l'apertura ai modelli cinesi e sostiene che la tecnologia potrebbe aumentare anziché ridurre la domanda di lavoratori
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-19 16:00 CET`_
