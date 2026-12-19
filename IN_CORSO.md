@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-19 08:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Fonderie, frenano produzione e ricavi nel terzo trimestre](https://www.ilsole24ore.com/art/fonderie-frenano-produzione-e-ricavi-terzo-trimestre-AJ1HjkqC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Indagine congiunturale Assofond: pesano incertezza e costi energetici. Ma le imprese rimangono fiduciose per il 2027
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Cronaca Europea` [Nuovi hotel in Spagna nel 2027: da Madrid a Ibiza, Valencia e Marbella](https://it.euronews.com/2026/12/19/nuovi-hotel-in-spagna-nel-2027-da-madrid-a-ibiza-valencia-e-marbella)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Che tu stia progettando un weekend in città o una fuga al sole, questi hotel di prossima apertura offrono molte idee per una vacanza in Spagna nel 2027.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: lo staff di Anthropic ha discusso se un giorno l’intelligenza artificiale senziente potrebbe avere diritto ai diritti morali; Anthropic afferma che le discussioni erano di natura speculativa (Cristina Criddle/Financial Times)](https://www.techmeme.com/261219/p5#a261219p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Cristina Criddle / Financial Times: Fonti: Lo staff di Anthropic ha discusso se un giorno l'intelligenza artificiale senziente potrebbe avere diritto ai diritti morali; Anthropic afferma che le discussioni erano di natura speculativa: il personale ha discusso se un giorno l’intelligenza artificiale senziente potrebbe avere diritto a diritti morali e considerazioni sul benessere.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [I paesi stanno correndo per costruire piccoli reattori nucleari. Non sono d'accordo su chi dovrebbe pagare](https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il nucleare è tornato di moda e i governi si stanno rivolgendo a piccoli reattori modulari più economici e più veloci.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-19 07:00 CET`_

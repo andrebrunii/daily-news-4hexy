@@ -694,7 +694,11 @@
     "e53782d2d38e1058": "2026-12-19",
     "318c422d619750a8": "2026-12-19",
     "af400c43d2e99ecb": "2026-12-19",
-    "67d0f0c248c2e5c0": "2026-12-19"
+    "67d0f0c248c2e5c0": "2026-12-19",
+    "425d4afcb42df60b": "2026-12-19",
+    "81f62ddaec2dc6a4": "2026-12-19",
+    "bb53326f6bc0267b": "2026-12-19",
+    "a4c8f55f3f548561": "2026-12-19"
   },
   "stories": [
     {
@@ -9717,6 +9721,58 @@
       "content_hash": "908b60fc7edb058c",
       "title_tokens": "against api arma contains contiene deadly honeybee mortale parasite parassita secret segreta semen sperma weapon",
       "all_tokens": "acidi acids against aiutare api arma bees cause colonie colonies contains contiene damages danneggia deadly defense difesa diffusione discovered fame far fluid fungal fungino gut help honeybee honeybees intestino liquido male maschi minaccia mondo morire mortale natural naturale nosema parasite parassita potrebbe prevenire prevent produce producono protect protective proteggere protettivi researchers ricercatori riverside scientists scienziati scoperto secret segreta semen seminal seminale sorprendente sperma spread starve surprising threatening uncovered weapon worldwide",
+      "update_count": 0
+    },
+    {
+      "key": "425d4afcb42df60b",
+      "url_norm": "https://www.ilsole24ore.com/art/fonderie-frenano-produzione-e-ricavi-terzo-trimestre-aj1hjkqc",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 08:00 CET",
+      "published_iso": "2026-12-19T08:00:00",
+      "title_orig": "Fonderie, frenano produzione e ricavi nel terzo trimestre",
+      "title_it": "Fonderie, frenano produzione e ricavi nel terzo trimestre",
+      "content_hash": "ed55e2f2c439f4d9",
+      "title_tokens": "fonderie frenano produzione ricavi terzo trimestre",
+      "all_tokens": "2027 assofond congiunturale costi energetici fiduciose fonderie frenano imprese incertezza indagine pesano produzione ricavi rimangono terzo trimestre",
+      "update_count": 0
+    },
+    {
+      "key": "81f62ddaec2dc6a4",
+      "url_norm": "https://it.euronews.com/2026/12/19/nuovi-hotel-in-spagna-nel-2027-da-madrid-a-ibiza-valencia-e-marbella",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 08:00 CET",
+      "published_iso": "2026-12-19T08:00:00",
+      "title_orig": "Nuovi hotel in Spagna nel 2027: da Madrid a Ibiza, Valencia e Marbella",
+      "title_it": "Nuovi hotel in Spagna nel 2027: da Madrid a Ibiza, Valencia e Marbella",
+      "content_hash": "308da5e0394e8a98",
+      "title_tokens": "2027 hotel ibiza madrid marbella spagna valencia",
+      "all_tokens": "2027 apertura città fuga hotel ibiza idee madrid marbella molte offrono progettando prossima sole spagna stia vacanza valencia weekend",
+      "update_count": 0
+    },
+    {
+      "key": "bb53326f6bc0267b",
+      "url_norm": "https://www.techmeme.com/261219/p5",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 08:00 CET",
+      "published_iso": "2026-12-19T08:00:00",
+      "title_orig": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
+      "title_it": "Fonti: lo staff di Anthropic ha discusso se un giorno l’intelligenza artificiale senziente potrebbe avere diritto ai diritti morali; Anthropic afferma che le discussioni erano di natura speculativa (Cristina Criddle/Financial Times)",
+      "content_hash": "009bc3760f611806",
+      "title_tokens": "anthropic artificiale criddle cristina diritti diritto discussed discussioni discussions discusso entitled erano financial fonti intelligenza moral morali natura nature potrebbe rights sentient senziente sources speculativa speculative staff times whether",
+      "all_tokens": "anthropic artificiale benessere considerations considerazioni criddle cristina diritti diritto discussed discussioni discussions discusso entitled erano financial fonti intelligenza moral morali natura nature personale potrebbe rights sentient senziente sources speculativa speculative staff times welfare whether",
+      "update_count": 0
+    },
+    {
+      "key": "a4c8f55f3f548561",
+      "url_norm": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 08:00 CET",
+      "published_iso": "2026-12-19T08:00:00",
+      "title_orig": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "title_it": "I paesi stanno correndo per costruire piccoli reattori nucleari. Non sono d'accordo su chi dovrebbe pagare",
+      "content_hash": "c4f9d9294aa1127b",
+      "title_tokens": "accordo build correndo costruire countries disagree dovrebbe nuclear nucleari paesi pagare pay piccoli racing reactors reattori small stanno",
+      "all_tokens": "accordo build cheaper correndo costruire countries disagree dovrebbe economici fashion governi governments moda modular modulari nuclear nucleare nucleari paesi pagare pay piccoli quicker racing reactors reattori rivolgendo small stanno tornato turning veloci",
       "update_count": 0
     }
   ]
