@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 19 Dicembre 2026
 ### «La Romania accusa la Russia di aver attaccato tre navi mercantili; L’UE non può essere “tenuta all’oscuro” dei rischi legati · Anthropic afferma che bloccherà la ricerca di preformazione LLM»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-19 18:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Paola Del Din, l'ultima agente di Churchill si racconta alla Bbc](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/paola-del-din-lultima-agente-di-churchill-si-racconta-alla-bbc_4ee7bc08-35c1-4afb-ae7d-3a23435b626d.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-19 10:00 CET).
+  - 📌 **Sintesi:** La partigiana friulana forse unica 007 superstite della guerra, 'bisogna ricordare'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌐 Scacchiere Globale` [L'Ucraina afferma di aver identificato il sospetto nell'autobomba di Kiev che ha ucciso un generale](https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Le autorità ucraine non hanno reso noto il nome dell'uomo che vogliono accusare in contumacia di reati di terrorismo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [Il piano di Anthropic per bloccare Claude dalla ricerca pre-formazione LLM presuppone che la conoscenza dell'intelligenza artificiale sia un rischio per la società e che l'intelligenza artificiale sia più vicina al suo obiettivo finale di quanto non lo sia (Nathan Lambert/Interconnects AI)](https://www.techmeme.com/261219/p12#a261219p12)** — *(Techmeme)*
+  - 📌 **Sintesi:** Nathan Lambert / Interconnects AI: Il piano di Anthropic per bloccare Claude dalla ricerca pre-formazione LLM presuppone che la conoscenza dell'intelligenza artificiale sia un rischio per la società e che l'intelligenza artificiale sia più vicina al suo obiettivo finale di quanto non sia - Ieri, il cofondatore di Anthropic e responsabile dello scaling, Sam McCandlish, ha pubblicato un aggiornamento, ampliando le loro misure di salvaguardia sulla ricerca sull'intelligenza artificiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💶 Macro & Finanza UE` [Salvini, sono convinto che la norma sull'idroelettrico si possa cambiare](https://www.ansa.it/sito/notizie/economia/2026/12/19/salvini-sono-convinto-che-la-norma-sullidroelettrico-si-possa-cambiare_fbdee8da-a37d-4179-89d0-b2bd7d50f9a9.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il ministro, Regioni del Nord hanno fatto bene a rivolgersi alla Consulta
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-19 17:00 CET`_

@@ -734,7 +734,11 @@
     "026d58f126343e19": "2026-12-19",
     "0565afe2859a49bf": "2026-12-19",
     "4c019caa54f4797b": "2026-12-19",
-    "d4d2f493142de59d": "2026-12-19"
+    "d4d2f493142de59d": "2026-12-19",
+    "3226ac38ff4eeb1b": "2026-12-19",
+    "9c47aae616b30cee": "2026-12-19",
+    "73ddefad83e80f47": "2026-12-19",
+    "3b531980893b9069": "2026-12-19"
   },
   "stories": [
     {
@@ -9880,14 +9884,14 @@
       "key": "452da6a15f1d7ec3",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/la-bbc-intervista-paola-del-din-e-lultima-agente-gb-della-guerra-mondiale_13b8b492-d54d-4011-8241-010bf6d576ea.html",
       "date": "2026-12-19",
-      "published_at": "2026-12-19 10:00 CET",
-      "published_iso": "2026-12-19T10:00:00",
+      "published_at": "2026-12-19 18:00 CET",
+      "published_iso": "2026-12-19T18:00:00",
       "title_orig": "La Bbc intervista Paola Del Din, è l'ultima agente Gb della guerra mondiale",
-      "title_it": "La Bbc intervista Paola Del Din, è l'ultima agente Gb della guerra mondiale",
-      "content_hash": "431cef13b15b8342",
-      "title_tokens": "agente bbc din guerra intervista mondiale paola ultima",
-      "all_tokens": "103 agente bbc bisogna din friulana guerra inglese intervista mondiale paola partigiana ricordare risponde ultima",
-      "update_count": 0
+      "title_it": "Paola Del Din, l'ultima agente di Churchill si racconta alla Bbc",
+      "content_hash": "3e7d47d5a447b8d6",
+      "title_tokens": "agente bbc churchill din guerra intervista mondiale paola racconta ultima",
+      "all_tokens": "007 103 agente bbc bisogna churchill din forse friulana guerra inglese intervista mondiale paola partigiana racconta ricordare risponde superstite ultima unica",
+      "update_count": 1
     },
     {
       "key": "0d30821a186c0d5f",
@@ -10264,6 +10268,45 @@
       "content_hash": "647ebea1d4ff8713",
       "title_tokens": "artificiale assicurativa assicurativo axa become buberl ceo chinese cinesi compagnia company dell diventare domande financial harris impact impatto industry inevitabile insurance intelligenza lee modelli models potrebbe risposte settore sull thomas times unavoidable using utilizzo",
       "all_tokens": "anziché apertura argues artificiale assicurativa assicurativo assicurazioni aumentare axa become buberl ceo chinese cinesi compagnia company dell demand diventare domanda domande financial harris impact impatto increase industry inevitabile insurance intelligenza lavoratori lee modelli models openness potrebbe rather reduce ridurre risposte segnala settore signals sostiene sull technology tecnologia thomas times unavoidable using uso utilizzo workers",
+      "update_count": 0
+    },
+    {
+      "key": "9c47aae616b30cee",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 18:00 CET",
+      "published_iso": "2026-12-19T18:00:00",
+      "title_orig": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "title_it": "L'Ucraina afferma di aver identificato il sospetto nell'autobomba di Kiev che ha ucciso un generale",
+      "content_hash": "ee544ca8a999a9c6",
+      "title_tokens": "autobomba aver bomb car general generale identificato identified kiev killed kyiv nell senior sospetto suspect ucciso ucraina ukraine",
+      "all_tokens": "absentia accusare autobomba autorità aver bomb car charge contumacia dell general generale identificato identified kiev killed kyiv man name nell nome noto offences officials reati released reso senior sospetto suspect terrorism terrorismo ucciso ucraina ucraine ukraine ukrainian uomo vogliono want",
+      "update_count": 0
+    },
+    {
+      "key": "73ddefad83e80f47",
+      "url_norm": "https://www.techmeme.com/261219/p12",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 18:00 CET",
+      "published_iso": "2026-12-19T18:00:00",
+      "title_orig": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+      "title_it": "Il piano di Anthropic per bloccare Claude dalla ricerca pre-formazione LLM presuppone che la conoscenza dell'intelligenza artificiale sia un rischio per la società e che l'intelligenza artificiale sia più vicina al suo obiettivo finale di quanto non lo sia (Nathan Lambert/Interconnects AI)",
+      "content_hash": "38ad866aa40ce1dd",
+      "title_tokens": "anthropic artificiale bloccare block claude closer conoscenza dell endgame finale formazione intelligenza interconnects knowledge lambert llm nathan obiettivo piano plan pre presumes presuppone pretraining research ricerca rischio risk sia societal società vicina",
+      "all_tokens": "aggiornamento ampliando anthropic artificiale bloccare block claude closer cofondatore conoscenza dell endgame expanding finale formazione founder intelligenza interconnects knowledge lambert llm mccandlish misure nathan obiettivo officer piano plan posted pre presumes presuppone pretraining pubblicato research responsabile responsible ricerca rischio risk safeguards salvaguardia sam scaling sia societal società sull update vicina yesterday",
+      "update_count": 0
+    },
+    {
+      "key": "3b531980893b9069",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/salvini-sono-convinto-che-la-norma-sullidroelettrico-si-possa-cambiare_fbdee8da-a37d-4179-89d0-b2bd7d50f9a9.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 18:00 CET",
+      "published_iso": "2026-12-19T18:00:00",
+      "title_orig": "Salvini, sono convinto che la norma sull'idroelettrico si possa cambiare",
+      "title_it": "Salvini, sono convinto che la norma sull'idroelettrico si possa cambiare",
+      "content_hash": "868005434b29c897",
+      "title_tokens": "cambiare convinto idroelettrico norma possa salvini sull",
+      "all_tokens": "bene cambiare consulta convinto idroelettrico ministro nord norma possa regioni rivolgersi salvini sull",
       "update_count": 0
     }
   ]
