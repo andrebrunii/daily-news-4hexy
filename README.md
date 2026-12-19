@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 19 Dicembre 2026
 ### «L’UE non può essere “tenuta all’oscuro” dei rischi legati all’intelligenza; Sanità e dazi, piano per i primi 100 giorni dei dem alla guida · Anthropic afferma che bloccherà la ricerca di preformazione LLM»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--19_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-19 07:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Il rilascio dei nuovi dossier Epstein dovrà affrontare un percorso incerto anche con la nuova legge, dicono gli esperti legali](https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L’amministrazione Trump ha minacciato una battaglia legale sulla nuova legge Epstein – e gli esperti legali dicono che ciò potrebbe ritardare qualsiasi nuova rivelazione sul caso.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇮🇹 Italia & Esteri` [Come fa l’Unione Europea a calcolare una multa?](https://www.ilpost.it/2026/12/18/multe-unione-europea-regole/)** — *(Il Post)*
+  - 📌 **Sintesi:** Per quelle contro le società tecnologiche ci sono metodi un po’ fumosi, e gli importi non sono così alti come sembrano
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Alcuni amministratori delegati stanno assumendo negoziatori e stampando documenti cruciali su carta in mezzo al crescente numero di attacchi hacker; CrowdStrike afferma che gli attacchi informatici assistiti dall'intelligenza artificiale sono aumentati di 91 volte da luglio a novembre (Wall Street Journal)](https://www.techmeme.com/261219/p2#a261219p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Wall Street Journal: alcuni amministratori delegati stanno assumendo negoziatori e stampando documenti cruciali su carta in mezzo al crescente numero di attacchi hacker; CrowdStrike afferma che gli attacchi informatici assistiti dall'intelligenza artificiale sono aumentati di 91 volte da luglio a novembre: i dirigenti stanno assumendo negoziatori e stampano documenti cruciali su carta in mezzo all'aumento degli attacchi informatici. Gli amministratori delegati sono spaventati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [Lo sperma delle api contiene un'arma segreta contro un parassita mortale](https://www.sciencedaily.com/releases/2026/12/261217005639.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto una sorprendente difesa naturale che potrebbe aiutare a proteggere le api da un parassita fungino mortale che minaccia le colonie in tutto il mondo. I ricercatori della UC Riverside hanno scoperto che le api maschi producono acidi protettivi nel loro liquido seminale per prevenire la diffusione del Nosema, un parassita che danneggia l'intestino e può far morire di fame le api.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-19 06:00 CET`_

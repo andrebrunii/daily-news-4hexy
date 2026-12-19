@@ -690,7 +690,11 @@
     "4a215bb7d98de712": "2026-12-19",
     "0ab31c722b623dbc": "2026-12-19",
     "ae9617b598e9ca98": "2026-12-19",
-    "5b75f6706a66ce2b": "2026-12-19"
+    "5b75f6706a66ce2b": "2026-12-19",
+    "e53782d2d38e1058": "2026-12-19",
+    "318c422d619750a8": "2026-12-19",
+    "af400c43d2e99ecb": "2026-12-19",
+    "67d0f0c248c2e5c0": "2026-12-19"
   },
   "stories": [
     {
@@ -9661,6 +9665,58 @@
       "content_hash": "8d5d9650d1e17337",
       "title_tokens": "aerei aereo affinché air aircraft alcuni alta altitude carico compiti consentire detto direct dirigere duties faa faccia fonti funzionari funzionario high meeting nov novembre official officials plans prevede push quota riunione sources spingono times traffic traffico york",
       "all_tokens": "aerei aereo affinché air aircraft alcuni alta altitude carico compiti consentire controllers controllori described descritto detto direct dirigere duties faa faccia fonti funzionari funzionario high human incontro initiative iniziativa leader leaders meeting nov novembre official officials plans prevede push quota recent recente riunione senior sources spingono times traffic traffico umani utilizzare york",
+      "update_count": 0
+    },
+    {
+      "key": "e53782d2d38e1058",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 07:00 CET",
+      "published_iso": "2026-12-19T07:00:00",
+      "title_orig": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "title_it": "Il rilascio dei nuovi dossier Epstein dovrà affrontare un percorso incerto anche con la nuova legge, dicono gli esperti legali",
+      "content_hash": "8f9dacb662a33310",
+      "title_tokens": "affrontare dossier dovrà epstein esperti experts face files incerto law legal legali legge path percorso release rilascio uncertain",
+      "all_tokens": "administration affrontare amministrazione any battaglia case ciò delay dossier dovrà epstein esperti experts face fight files incerto law legal legale legali legge minacciato path percorso potrebbe qualsiasi release revelations rilascio ritardare rivelazione threatened trump uncertain",
+      "update_count": 0
+    },
+    {
+      "key": "318c422d619750a8",
+      "url_norm": "https://www.ilpost.it/2026/12/18/multe-unione-europea-regole",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 07:00 CET",
+      "published_iso": "2026-12-19T07:00:00",
+      "title_orig": "Come fa l’Unione Europea a calcolare una multa?",
+      "title_it": "Come fa l’Unione Europea a calcolare una multa?",
+      "content_hash": "9ec4fb29263c09e3",
+      "title_tokens": "calcolare europea multa unione",
+      "all_tokens": "alti calcolare europea fumosi importi metodi multa sembrano società tecnologiche unione",
+      "update_count": 0
+    },
+    {
+      "key": "af400c43d2e99ecb",
+      "url_norm": "https://www.techmeme.com/261219/p2",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 07:00 CET",
+      "published_iso": "2026-12-19T07:00:00",
+      "title_orig": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal)",
+      "title_it": "Alcuni amministratori delegati stanno assumendo negoziatori e stampando documenti cruciali su carta in mezzo al crescente numero di attacchi hacker; CrowdStrike afferma che gli attacchi informatici assistiti dall'intelligenza artificiale sono aumentati di 91 volte da luglio a novembre (Wall Street Journal)",
+      "content_hash": "2895f0a382d16a5a",
+      "title_tokens": "91x alcuni amministratori artificiale assisted assistiti assumendo attacchi aumentati carta ceos crescente crowdstrike crucial cruciali dall delegati documenti hacker hacks hiring informatici intelligenza journal july luglio mezzo negotiators negoziatori november novembre numero paper printing records rising stampando stanno street surged wall",
+      "all_tokens": "91x alcuni amministratori artificiale assisted assistiti assumendo attacchi aumentati aumento carta ceos crescente crowdstrike crucial cruciali dall delegati dirigenti documenti executives hacker hacks hiring increasing informatici intelligenza journal july luglio mezzo negotiators negoziatori november novembre numero paper printing records rising spaventati spooked stampando stampano stanno street surged wall",
+      "update_count": 0
+    },
+    {
+      "key": "67d0f0c248c2e5c0",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 07:00 CET",
+      "published_iso": "2026-12-19T07:00:00",
+      "title_orig": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "title_it": "Lo sperma delle api contiene un'arma segreta contro un parassita mortale",
+      "content_hash": "908b60fc7edb058c",
+      "title_tokens": "against api arma contains contiene deadly honeybee mortale parasite parassita secret segreta semen sperma weapon",
+      "all_tokens": "acidi acids against aiutare api arma bees cause colonie colonies contains contiene damages danneggia deadly defense difesa diffusione discovered fame far fluid fungal fungino gut help honeybee honeybees intestino liquido male maschi minaccia mondo morire mortale natural naturale nosema parasite parassita potrebbe prevenire prevent produce producono protect protective proteggere protettivi researchers ricercatori riverside scientists scienziati scoperto secret segreta semen seminal seminale sorprendente sperma spread starve surprising threatening uncovered weapon worldwide",
       "update_count": 0
     }
   ]
