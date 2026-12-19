@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 20 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-19 23:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Un altro discorso radicale e sconclusionato di Pete Hegseth](https://www.ilpost.it/2026/12/19/hegseth-bibbie-bambini-confini-pallottole/)** — *(Il Post)*
+  - 📌 **Sintesi:** Ha detto che le sue idee sul futuro dell'America si riassumono in «Bibbie, bambini, confini e pallottole»
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [La miniera di rame angloamericana in Cile ha ordinato di sospendere le operazioni dopo la fuoriuscita](https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L'autorità cilena per l'ambiente ha ordinato alla miniera, a est della capitale, di sospendere i lavori per 10 giorni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Gli occhiali intelligenti con intelligenza artificiale di Amazon aiutano i conducenti a ridurre gli errori di navigazione ed evitare animali domestici ostili; Amazon ha distribuito più di 5.000 coppie nel 2026 e prevede di superarne le 20.000 nel 2027 (Esther Fung/Wall Street Journal)](https://www.techmeme.com/261219/p14#a261219p14)** — *(Techmeme)*
+  - 📌 **Sintesi:** Esther Fung / Wall Street Journal: Gli occhiali intelligenti AI di Amazon stanno aiutando i suoi conducenti a ridurre gli errori di navigazione ed evitare animali domestici ostili; Amazon ha distribuito oltre 5.000 paia nel 2026 e prevede di aggiungerne oltre 20.000 nel 2027: scattano foto sulla porta di casa, aiutano gli autisti a orientarsi e avvisano della presenza di cani nelle vicinanze, il tutto per ridurre i secondi di consegna durante la corsa alle vacanze
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [Recensione: Con Dune Part III, abbiamo una trilogia fantascientifica per secoli](https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Le vibrazioni sono fantastiche. Basta non pensare troppo alle evidenti incongruenze nella trama, l'arco narrativo di Paul Atreides
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-19 22:00 CET`_

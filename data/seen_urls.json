@@ -754,7 +754,11 @@
     "22a1a8e8b289ed95": "2026-12-19",
     "f5a172d6c7575cc0": "2026-12-19",
     "1a404a6c71986192": "2026-12-19",
-    "06ce69cb6fc69638": "2026-12-19"
+    "06ce69cb6fc69638": "2026-12-19",
+    "20d7e9482ccd13a2": "2026-12-19",
+    "7d52c632317fce8b": "2026-12-19",
+    "5dd2a064920b2911": "2026-12-19",
+    "53e60f5f4dd9e11e": "2026-12-19"
   },
   "stories": [
     {
@@ -10531,6 +10535,58 @@
       "content_hash": "1cb792378e43715d",
       "title_tokens": "coast ecco flight florida here marcia primo roadmap space starship tabella volo",
       "all_tokens": "aspettano await coast ecco engine fires flight florida fueling here incendi integration integrazione marcia motore primo rifornimento roadmap shipment space spedizione starship static statici tabella test tests transoceanic transoceanica volo",
+      "update_count": 0
+    },
+    {
+      "key": "20d7e9482ccd13a2",
+      "url_norm": "https://www.ilpost.it/2026/12/19/hegseth-bibbie-bambini-confini-pallottole",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 23:00 CET",
+      "published_iso": "2026-12-19T23:00:00",
+      "title_orig": "Un altro discorso radicale e sconclusionato di Pete Hegseth",
+      "title_it": "Un altro discorso radicale e sconclusionato di Pete Hegseth",
+      "content_hash": "7b026bd115f141e6",
+      "title_tokens": "discorso hegseth pete radicale sconclusionato",
+      "all_tokens": "america bambini bibbie confini dell detto discorso futuro hegseth idee pallottole pete radicale riassumono sconclusionato",
+      "update_count": 0
+    },
+    {
+      "key": "7d52c632317fce8b",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 23:00 CET",
+      "published_iso": "2026-12-19T23:00:00",
+      "title_orig": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "title_it": "La miniera di rame angloamericana in Cile ha ordinato di sospendere le operazioni dopo la fuoriuscita",
+      "content_hash": "3e12f0c9c84d36f0",
+      "title_tokens": "american anglo angloamericana chile cile copper fuoriuscita mine miniera operations operazioni ordered ordinato rame sospendere spill suspend",
+      "all_tokens": "ambiente american anglo angloamericana autorità capital capitale chile cile cilena copper days east environmental est fuoriuscita halt lavori mine miniera operations operazioni ordered ordinato rame sospendere spill suspend watchdog work",
+      "update_count": 0
+    },
+    {
+      "key": "5dd2a064920b2911",
+      "url_norm": "https://www.techmeme.com/261219/p14",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 23:00 CET",
+      "published_iso": "2026-12-19T23:00:00",
+      "title_orig": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+      "title_it": "Gli occhiali intelligenti con intelligenza artificiale di Amazon aiutano i conducenti a ridurre gli errori di navigazione ed evitare animali domestici ostili; Amazon ha distribuito più di 5.000 coppie nel 2026 e prevede di superarne le 20.000 nel 2027 (Esther Fung/Wall Street Journal)",
+      "content_hash": "f485a4d5862f6c6a",
+      "title_tokens": "000 2026 2027 20k aiutano amazon animali artificiale avoid conducenti coppie deployed distribuito domestici drivers errori errors esther evitare fung glasses helping intelligenti intelligenza journal navigational navigazione occhiali ostili pairs pets plans prevede reduce ridurre smart street superarne unfriendly wall",
+      "all_tokens": "000 2026 2027 20k aggiungerne aiutando aiutano amazon animali artificiale autisti avoid avvisano cani casa conducenti consegna coppie corsa deliveries deployed distribuito dogs domestici doorstep drivers durante errori errors esther evitare foto fung glasses help helping holiday intelligenti intelligenza journal navigate navigational navigazione nearby occhiali orientarsi ostili paia pairs pets photos plans porta presenza prevede reduce ridurre rush scattano secondi seconds shave smart snap stanno street superarne unfriendly vacanze vicinanze wall warn",
+      "update_count": 0
+    },
+    {
+      "key": "53e60f5f4dd9e11e",
+      "url_norm": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 23:00 CET",
+      "published_iso": "2026-12-19T23:00:00",
+      "title_orig": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "title_it": "Recensione: Con Dune Part III, abbiamo una trilogia fantascientifica per secoli",
+      "content_hash": "7a9e6fd518cf37e0",
+      "title_tokens": "ages dune fantascientifica iii part recensione review sci secoli trilogia trilogy",
+      "all_tokens": "ages arc arco atreides basta don dune evidenti fantascientifica fantastiche glaring great hard iii incongruenze inconsistencies narrativo part paul pensare plot recensione review sci secoli think trama trilogia trilogy troppo vibes vibrazioni",
       "update_count": 0
     }
   ]
