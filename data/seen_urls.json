@@ -678,7 +678,11 @@
     "3db570ddc1b0f10a": "2026-12-19",
     "afd43614b9648352": "2026-12-19",
     "c42e6b0438bcfbb9": "2026-12-19",
-    "cab6e31dad93e4e6": "2026-12-19"
+    "cab6e31dad93e4e6": "2026-12-19",
+    "a5d18d1b78be3fd7": "2026-12-19",
+    "dad04c057f2824f6": "2026-12-19",
+    "2f28097bee17beed": "2026-12-19",
+    "7f796b9d5a97becf": "2026-12-19"
   },
   "stories": [
     {
@@ -9493,6 +9497,58 @@
       "content_hash": "3a3686be2f564776",
       "title_tokens": "2027 artificiale briefing chat cosa intelligenza serbo store",
       "all_tokens": "2027 accada artificiale ascoltiamo briefing chat ciò conference conferenza cosa hear holds intelligenza neurips pensano prossimo scientists scienziati serbo store think",
+      "update_count": 0
+    },
+    {
+      "key": "a5d18d1b78be3fd7",
+      "url_norm": "https://www.ilpost.it/2026/12/18/croazia-crisi-di-governo-serbi-memoriale",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 04:00 CET",
+      "published_iso": "2026-12-19T04:00:00",
+      "title_orig": "In Croazia c’è una crisi di governo, e la colpa è di un monumento",
+      "title_it": "In Croazia c’è una crisi di governo, e la colpa è di un monumento",
+      "content_hash": "98625907ce3b0419",
+      "title_tokens": "colpa crisi croazia governo monumento",
+      "all_tokens": "colpa crisi croazia famiglia governo guerra memoriale monumento novanta ossia serba uccisa",
+      "update_count": 0
+    },
+    {
+      "key": "dad04c057f2824f6",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/corte-dappello-boccia-il-veto-di-trump-sugli-studenti-stranieri-ad-harvard_734dada9-73d5-4e0d-896f-d8d90e3801bf.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 04:00 CET",
+      "published_iso": "2026-12-19T04:00:00",
+      "title_orig": "Corte d'appello boccia il veto di Trump sugli studenti stranieri ad Harvard",
+      "title_it": "Corte d'appello boccia il veto di Trump sugli studenti stranieri ad Harvard",
+      "content_hash": "b2b6222e4ee1e6c6",
+      "title_tokens": "appello boccia corte harvard stranieri studenti trump veto",
+      "all_tokens": "appello boccia corte decreto harvard introdotto prorogato scaduto stranieri studenti trump veto",
+      "update_count": 0
+    },
+    {
+      "key": "2f28097bee17beed",
+      "url_norm": "https://www.techmeme.com/261218/p46",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 04:00 CET",
+      "published_iso": "2026-12-19T04:00:00",
+      "title_orig": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
+      "title_it": "Anthropic afferma che bloccherà la ricerca di preformazione LLM a partire dal suo prossimo modello Opus e si aspetta che sia \"impopolare\" ma \"la cosa giusta da fare per la sicurezza\" (Sam McCandlish/Anthropic)",
+      "content_hash": "4297346d8e331c64",
+      "title_tokens": "anthropic aspetta bloccherà block cosa expects fare giusta impopolare llm mccandlish model modello opus partire preformazione pretraining prossimo research ricerca right safety sam sia sicurezza starting thing unpopular",
+      "all_tokens": "anthropic artificiale aspetta bloccherà block claude cosa espandendo expanding expects fare garanzie giusta impopolare intelligenza llm mccandlish model modello nostro opus partire preformazione pretraining prossimo research ricerca right safeguards safety sam sia sicurezza starting stiamo sull thing unpopular uso",
+      "update_count": 0
+    },
+    {
+      "key": "7f796b9d5a97becf",
+      "url_norm": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 04:00 CET",
+      "published_iso": "2026-12-19T04:00:00",
+      "title_orig": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "title_it": "La stazione PBS ha imparato “lezioni importanti” dopo aver perso l’accesso a 50 TB di dati",
+      "content_hash": "ead395a3b9db9fb8",
+      "title_tokens": "50tb access accesso aver data dati imparato important importanti learned lessons lezioni losing pbs perso station stazione",
+      "all_tokens": "50tb accedere access accesso aver cloud couldn data dati fantasma fornitore ghosted imparato important importanti learned lessons lezioni losing nine nove pbs perso provider resi riuscite service servizi station stazione",
       "update_count": 0
     }
   ]

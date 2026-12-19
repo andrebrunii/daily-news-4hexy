@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-19 04:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [In Croazia c’è una crisi di governo, e la colpa è di un monumento](https://www.ilpost.it/2026/12/18/croazia-crisi-di-governo-serbi-memoriale/)** — *(Il Post)*
+  - 📌 **Sintesi:** Ossia il memoriale di una famiglia serba uccisa nella guerra degli anni Novanta
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Corte d'appello boccia il veto di Trump sugli studenti stranieri ad Harvard](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/corte-dappello-boccia-il-veto-di-trump-sugli-studenti-stranieri-ad-harvard_734dada9-73d5-4e0d-896f-d8d90e3801bf.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Il decreto che lo ha introdotto è scaduto e non è stato prorogato'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Anthropic afferma che bloccherà la ricerca di preformazione LLM a partire dal suo prossimo modello Opus e si aspetta che sia "impopolare" ma "la cosa giusta da fare per la sicurezza" (Sam McCandlish/Anthropic)](https://www.techmeme.com/261218/p46#a261218p46)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sam McCandlish / Anthropic: Anthropic afferma che bloccherà la ricerca di preformazione LLM a partire dal suo prossimo modello Opus e si aspetta che sia "impopolare" ma "la cosa giusta da fare per la sicurezza" - Stiamo espandendo le garanzie sull'uso di Claude per la ricerca sull'intelligenza artificiale. A partire dal nostro prossimo modello Opus…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `💻 Tecnologia & Cyber` [La stazione PBS ha imparato “lezioni importanti” dopo aver perso l’accesso a 50 TB di dati](https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Nove PBS non sono riuscite ad accedere ai dati dopo che il loro fornitore di servizi cloud li ha resi fantasma.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-19 03:00 CET`_
