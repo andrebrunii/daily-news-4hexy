@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 20 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-20 00:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Due attacchi informatici stanno mandando in crisi il Natale in Australia](https://www.ilpost.it/2026/12/19/attacco-informatico-crisi-natale-australia/)** — *(Il Post)*
+  - 📌 **Sintesi:** Hanno colpito la più grande catena di supermercati del paese: in molti negozi mancano frutta, verdura e carne, e i fornitori non sanno a chi vendere i loro prodotti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Le Fiji prolungano lo stato di calamità mentre El Niño alimenta una grave siccità](https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Anche le forniture idriche sono a rischio, con oltre il 65% delle fonti monitorate del paese a livelli critici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `⚡ Futuro & Deep Tech` [Il download: l’anno dell’intelligenza artificiale in 10 classifiche e la presa della Cina sulle terre rare](https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. Questi 10 grafici mostrano cosa è cambiato nell’intelligenza artificiale nel 2026. È stato un anno pazzesco per l’intelligenza artificiale. La tecnologia viene utilizzata per lanciare massicci attacchi informatici in tutto il mondo, risolvere alcuni...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Per espandere la tua prospettiva, esci dalla storia ed entra nelle sensazioni](https://bigthink.com/perception-box/how-sensory-awareness-and-self-representation-shape-emotional-response/)** — *(Big Think)*
+  - 📌 **Sintesi:** Immagina di far emergere una frustrazione con il tuo partner: vorresti che fossero stati più presenti al lago lo scorso fine settimana, non così tanto al telefono. Senti di esserti espresso abilmente, ma il tuo partner non risponde del tutto come speravi, nonostante "ti abbia ascoltato". Andate avanti e cenate insieme, chiacchierando di altre cose, ma tu...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-19 23:00 CET`_
