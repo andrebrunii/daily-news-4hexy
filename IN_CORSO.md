@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 19 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--19-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-19 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Perù, confermati 14 anni di carcere per l'ex presidente Vizcarra](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/peru-confermati-14-anni-di-carcere-per-lex-presidente-vizcarra_11be46ff-8872-49a7-9cb9-3b3ea288d19f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Respinto il ricorso per corruzione, risarcimento allo Stato di circa 968mila euro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Soldato americano riconosciuto colpevole di frode telematica nella scommessa di 400.000 dollari sulla cacciata di Maduro](https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gannon Ken Van Dyke è stato assolto da altre quattro accuse, compreso l'utilizzo illegale di informazioni riservate per scommettere sulla cattura del leader venezuelano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Lavori a singhiozzo in commissione sulla manovra, attese riformulazioni](https://www.ansa.it/sito/notizie/economia/2026/12/19/lavori-a-singhiozzo-in-commissione-sulla-manovra-attese-riformulazioni_dddaa4ff-e3a4-4bbe-94d7-73a59470c517.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Seduta sospesa da un'ora e mezza dopo l'ultimo voto sull'idroelettrico
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Meta aggiunge una funzionalità chiamata Interessi che consente a Muse di condividere gli interessi degli utenti e le preferenze di acquisto con Facebook e Instagram; è attivo di default per i nuovi utenti (Ina Fried/Axios)](https://www.techmeme.com/261218/p43#a261218p43)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ina Fried / Axios: Meta aggiunge una funzionalità chiamata Interessi che consente a Muse di condividere gli interessi degli utenti e le preferenze di acquisto con Facebook e Instagram; è attivo per impostazione predefinita per i nuovi utenti: Meta sta facendo un passo avanti per trasformare le conversazioni delle persone con il suo agente Muse AI in carburante per la sua attività pubblicitaria, con una mossa annunciata venerdì scorso.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-19 01:00 CET`_
