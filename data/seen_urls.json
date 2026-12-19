@@ -746,7 +746,11 @@
     "ff6868ab9b7bc6bc": "2026-12-19",
     "0f09a24662581d05": "2026-12-19",
     "88af5cf8ab4517c1": "2026-12-19",
-    "f6a3dad6e49d0da3": "2026-12-19"
+    "f6a3dad6e49d0da3": "2026-12-19",
+    "2f878a04d0479fba": "2026-12-19",
+    "053c75f7910f2454": "2026-12-19",
+    "700242e668e975f5": "2026-12-19",
+    "6a809ff232fa6b3c": "2026-12-19"
   },
   "stories": [
     {
@@ -10419,6 +10423,58 @@
       "content_hash": "c837f55ab57cb122",
       "title_tokens": "crans donne economica fondo indipendenza manovra novità",
       "all_tokens": "crans culle donne economica fondo indipendenza manovra milione novità precari ricerca risorse vita",
+      "update_count": 0
+    },
+    {
+      "key": "2f878a04d0479fba",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_9e53d1bd-fb26-42d2-8b5e-d41baa176d69.html",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 21:00 CET",
+      "published_iso": "2026-12-19T21:00:00",
+      "title_orig": "Media, tre i neonati morti di freddo a Gaza da novembre",
+      "title_it": "Media, tre i neonati morti di freddo a Gaza da novembre",
+      "content_hash": "9585ed428c8f6ca2",
+      "title_tokens": "freddo gaza media morti neonati novembre tre",
+      "all_tokens": "freddo gaza media morti neonati novembre tre ultimo",
+      "update_count": 0
+    },
+    {
+      "key": "053c75f7910f2454",
+      "url_norm": "https://www.ilpost.it/2026/12/19/indagini-attentato-morte-importante-generale-ucraino",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 21:00 CET",
+      "published_iso": "2026-12-19T21:00:00",
+      "title_orig": "L’Ucraina ha incriminato un uomo per l’attentato in cui fu ucciso il generale Serhii Sirchenko",
+      "title_it": "L’Ucraina ha incriminato un uomo per l’attentato in cui fu ucciso il generale Serhii Sirchenko",
+      "content_hash": "f89473089fd8e370",
+      "title_tokens": "attentato generale incriminato serhii sirchenko ucciso ucraina uomo",
+      "all_tokens": "attentato generale incriminato serhii sirchenko ucciso ucraina uomo",
+      "update_count": 0
+    },
+    {
+      "key": "700242e668e975f5",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04091-y",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 21:00 CET",
+      "published_iso": "2026-12-19T21:00:00",
+      "title_orig": "The nostalgia trap",
+      "title_it": "La trappola della nostalgia",
+      "content_hash": "0afdc4e24d2f8360",
+      "title_tokens": "nostalgia trap trappola",
+      "all_tokens": "base better design meglio nostalgia progettazione trap trappola",
+      "update_count": 0
+    },
+    {
+      "key": "6a809ff232fa6b3c",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "date": "2026-12-19",
+      "published_at": "2026-12-19 21:00 CET",
+      "published_iso": "2026-12-19T21:00:00",
+      "title_orig": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "title_it": "Gli scienziati scoprono uno strano microbo artico che mangia come un animale e cattura il carbonio come una pianta",
+      "content_hash": "f02537bb28f26315",
+      "title_tokens": "animal animale arctic artico captures carbon carbonio cattura discover eats like mangia microbe microbo pianta plant scientists scienziati scoprono strange strano",
+      "all_tokens": "acetone acque aiutarlo anidride animal animale animali animals appears arctic artiche artico bacterium batterio both captures caratteristiche carbon carbonica carbonio cattura characteristics combina combination combinazione combines dioxide discover eats energia energy evidence extraordinary genetic genetiche harvesting help identificato identified incorporare incorporate insolita like luce mangia metabolism metabolismo microbe microbo newly nutrient nutrienti pianta piante plant plants poor potrebbe povere prosperare prove raccoglie recentemente scientists scienziati scoprono sembra solare sopravvivenza strange strano straordinaria strategia strategy suggeriscono suggests sunlight survival thrive unusual uses usi waters",
       "update_count": 0
     }
   ]
