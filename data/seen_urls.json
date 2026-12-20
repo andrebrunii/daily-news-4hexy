@@ -740,7 +740,11 @@
     "3277e2ed4879ef94": "2026-12-20",
     "e773141840ea9189": "2026-12-20",
     "b3359045e4f45324": "2026-12-20",
-    "0e5004f82e5a9ee1": "2026-12-20"
+    "0e5004f82e5a9ee1": "2026-12-20",
+    "41d139b42ad2bb0f": "2026-12-20",
+    "cc2963453d28aa04": "2026-12-20",
+    "a30baf7f19103b80": "2026-12-20",
+    "591f33a512c07059": "2026-12-20"
   },
   "stories": [
     {
@@ -9808,14 +9812,14 @@
       "key": "9530c982da26270b",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/violenza-e-scene-di-nudo-liran-vieta-gta-6_c8c5f0a4-a87e-457d-8d2a-193143228a75.html",
       "date": "2026-12-20",
-      "published_at": "2026-12-20 07:00 CET",
-      "published_iso": "2026-12-20T07:00:00",
+      "published_at": "2026-12-20 19:00 CET",
+      "published_iso": "2026-12-20T19:00:00",
       "title_orig": "Violenza e scene di nudo, l'Iran vieta Gta 6",
-      "title_it": "Violenza e scene di nudo, l'Iran vieta Gta 6",
-      "content_hash": "5bc2c95ad5640f88",
-      "title_tokens": "gta iran nudo scene vieta violenza",
-      "all_tokens": "deciso ente gta iran iraniano nudo regolamentazione scene videogiochi vieta violenza",
-      "update_count": 0
+      "title_it": "L'Iran vieta la vendita di GTA 6 per violenza e nudità",
+      "content_hash": "17e7191b10f27550",
+      "title_tokens": "bans gta iran nudity nudità nudo sale scene vendita vieta violence violenza",
+      "all_tokens": "autorità bambini bans children convenzionali country deciso ente features gaming gioco gta inadatte iran iraniano nudity nudità nudo paese presenti regolamentazione regulator relationships relazioni sale scene unconventional unsuitable vendita videogiochi vieta violence violenza",
+      "update_count": 1
     },
     {
       "key": "44efdebc2d517637",
@@ -10387,6 +10391,45 @@
       "content_hash": "8b639a5c1922e618",
       "title_tokens": "bill concorrenza farm libera origine usa vendita zurino",
       "all_tokens": "agricole bill concorrenza dell denominazioni export farm fondazione forum italiano libera norme origine presidente usa vendita zurino",
+      "update_count": 0
+    },
+    {
+      "key": "41d139b42ad2bb0f",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/dopo-quella-di-harry-e-meghan-arriva-la-cartolina-di-auguri-di-kate-e-williamnbsp_e9733931-f519-4d5c-936d-8b165723c867.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 19:00 CET",
+      "published_iso": "2026-12-20T19:00:00",
+      "title_orig": "Dopo quella di Harry e Meghan, arriva la cartolina di auguri di Kate e William",
+      "title_it": "Dopo quella di Harry e Meghan, arriva la cartolina di auguri di Kate e William",
+      "content_hash": "c80e985a429c81ca",
+      "title_tokens": "arriva auguri cartolina harry kate meghan william",
+      "all_tokens": "arriva auguri cani cartolina due figli harry kate meghan postata profili social tre william",
+      "update_count": 0
+    },
+    {
+      "key": "a30baf7f19103b80",
+      "url_norm": "https://www.techmeme.com/261220/p14",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 19:00 CET",
+      "published_iso": "2026-12-20T19:00:00",
+      "title_orig": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+      "title_it": "Il Senato approva un pacchetto di esportazione di chip degli AI OVERWATCH, MATCH e Chip Security Acts, che si è bloccato nel disegno di legge della difesa; Lunedì è previsto il voto della Camera (Jake Conley/Yahoo Finance)",
+      "content_hash": "a6eb64a0b548063b",
+      "title_tokens": "acts approva bill bloccato camera chip conley defense difesa disegno esportazione expected export finance house jake legge lunedì match monday overwatch pacchetto package passes previsto security senate senato stalled vote voto yahoo",
+      "all_tokens": "accelerato acts approva bill bills bloccato camera chip conley control controllo defense difesa disegno domenica early esportazione esportazioni expected export fast finance house inviando jake legge leggi legislation legislazione lunedì match mattina monday overwatch pacchetto package passes presto previsto process processo security senate senato sending stalled sunday track uniti votato vote voted voto yahoo",
+      "update_count": 0
+    },
+    {
+      "key": "591f33a512c07059",
+      "url_norm": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 19:00 CET",
+      "published_iso": "2026-12-20T19:00:00",
+      "title_orig": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "title_it": "Quest’anno gli investimenti in dividendi hanno superato l’indice S&P 500. Ecco la lista della spesa per il tuo reddito per il 2027",
+      "content_hash": "cdbadd93285dadc3",
+      "title_tokens": "2027 500 dividend dividendi ecco here income indice investimenti investing list lista quest reddito shopping spesa superato trounced tuo your",
+      "all_tokens": "2027 500 attutire azioni bumps cushion dividend dividendi ecco here income indice investimenti investing list lista market mercato offer offrire pagano paying portafoglio portfolio quest reddito rendimenti returns robust robusti shopping solid solido spesa stocks superato trounced tuo urti your",
       "update_count": 0
     }
   ]
