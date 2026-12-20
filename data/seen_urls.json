@@ -744,7 +744,11 @@
     "41d139b42ad2bb0f": "2026-12-20",
     "cc2963453d28aa04": "2026-12-20",
     "a30baf7f19103b80": "2026-12-20",
-    "591f33a512c07059": "2026-12-20"
+    "591f33a512c07059": "2026-12-20",
+    "98cc22c96a442b8d": "2026-12-20",
+    "c3b0aed9c9ac1b3b": "2026-12-20",
+    "0c6e81596ccfdeff": "2026-12-20",
+    "bcb8aeb3925d1b8a": "2026-12-20"
   },
   "stories": [
     {
@@ -9981,14 +9985,14 @@
       "key": "953f53f177fa8d93",
       "url_norm": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
       "date": "2026-12-20",
-      "published_at": "2026-12-20 10:00 CET",
-      "published_iso": "2026-12-20T10:00:00",
+      "published_at": "2026-12-20 20:00 CET",
+      "published_iso": "2026-12-20T20:00:00",
       "title_orig": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-      "title_it": "Netanyahu chiede la caduta del governo di Eisenkot, mentre le proteste di Tel Aviv diventano nuovamente violente",
-      "content_hash": "682533ca327234d8",
-      "title_tokens": "again aviv caduta calls chiede diventano eisenkot government governo netanyahu nuovamente proteste protests tel toppling turn violent violente",
-      "all_tokens": "acceso again agenti appiccato artificio aviv caduta calls chiede detto diventano eisenkot ferendo fire fireworks fuochi government governo hurled incendio injuring israeli israeliana lanciato lit manifestanti netanyahu nuovamente officers pietre police polizia proteste protesters protests road sei six started stones strada tel toppling turn violent violente",
-      "update_count": 0
+      "title_it": "Violente proteste a Tel Aviv. Golan, 'No all'Intifada di Bibi'",
+      "content_hash": "d87c755551e394b0",
+      "title_tokens": "again aviv bibi caduta calls chiede diventano eisenkot golan government governo intifada netanyahu nuovamente proteste protests tel toppling turn violent violente",
+      "all_tokens": "acceso accordo again agenti appiccato artificio aviv avvia bennett bibi caduta calls chiede detto diventano eisenkot ferendo fire fireworks fuochi golan government governo hurled incendio injuring intifada israeli israeliana iter lanciato leva lit manifestanti marcio netanyahu nuovamente officers pietre police polizia proteste protesters protests road sei six started stones strada tel toppling trump turn ultraortodossi violent violente vola",
+      "update_count": 1
     },
     {
       "key": "0f188900f13d75e8",
@@ -10410,14 +10414,14 @@
       "key": "a30baf7f19103b80",
       "url_norm": "https://www.techmeme.com/261220/p14",
       "date": "2026-12-20",
-      "published_at": "2026-12-20 19:00 CET",
-      "published_iso": "2026-12-20T19:00:00",
+      "published_at": "2026-12-20 20:00 CET",
+      "published_iso": "2026-12-20T20:00:00",
       "title_orig": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
-      "title_it": "Il Senato approva un pacchetto di esportazione di chip degli AI OVERWATCH, MATCH e Chip Security Acts, che si è bloccato nel disegno di legge della difesa; Lunedì è previsto il voto della Camera (Jake Conley/Yahoo Finance)",
-      "content_hash": "a6eb64a0b548063b",
-      "title_tokens": "acts approva bill bloccato camera chip conley defense difesa disegno esportazione expected export finance house jake legge lunedì match monday overwatch pacchetto package passes previsto security senate senato stalled vote voto yahoo",
-      "all_tokens": "accelerato acts approva bill bills bloccato camera chip conley control controllo defense difesa disegno domenica early esportazione esportazioni expected export fast finance house inviando jake legge leggi legislation legislazione lunedì match mattina monday overwatch pacchetto package passes presto previsto process processo security senate senato sending stalled sunday track uniti votato vote voted voto yahoo",
-      "update_count": 0
+      "title_it": "Il Senato approva i progetti di legge sul controllo delle esportazioni di chip nel mezzo dello scandalo Nvidia, inviati alla Camera",
+      "content_hash": "6c9760e4cf739285",
+      "title_tokens": "acts approva approves bill bills bloccato camera chip conley control controllo defense difesa disegno esportazione esportazioni expected export finance house inviati jake legge lunedì match mezzo monday nvidia overwatch pacchetto package passes previsto progetti scandal scandalo security senate senato sends stalled vote voto yahoo",
+      "all_tokens": "accelerato act acts approva approves attentamente bill bills bloccato camera chip closely conley control controllo defense dell difesa disegno domenica early esportazione esportazioni expected export fast finance house include includes inviando inviati jake language legge leggi legislation legislazione linguaggio lunedì match mattina mezzo monday monitorati nvidia overwatch pacchetto package passes presto previsto process processo progetti scandal scandalo security senate senato sending sends stalled sunday track uniti votato vote voted voto watched yahoo",
+      "update_count": 1
     },
     {
       "key": "591f33a512c07059",
@@ -10430,6 +10434,45 @@
       "content_hash": "cdbadd93285dadc3",
       "title_tokens": "2027 500 dividend dividendi ecco here income indice investimenti investing list lista quest reddito shopping spesa superato trounced tuo your",
       "all_tokens": "2027 500 attutire azioni bumps cushion dividend dividendi ecco here income indice investimenti investing list lista market mercato offer offrire pagano paying portafoglio portfolio quest reddito rendimenti returns robust robusti shopping solid solido spesa stocks superato trounced tuo urti your",
+      "update_count": 0
+    },
+    {
+      "key": "cc2963453d28aa04",
+      "url_norm": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 19:00 CET",
+      "published_iso": "2026-12-20T19:00:00",
+      "title_orig": "Iran bans sale of GTA 6 over violence and nudity",
+      "title_it": "L'Iran vieta la vendita di GTA 6 per violenza e nudità",
+      "content_hash": "17e7191b10f27550",
+      "title_tokens": "bans gta iran nudity nudità sale vendita vieta violence violenza",
+      "all_tokens": "autorità bambini bans children convenzionali country features gaming gioco gta inadatte iran nudity nudità paese presenti regolamentazione regulator relationships relazioni sale unconventional unsuitable vendita vieta violence violenza",
+      "update_count": 0
+    },
+    {
+      "key": "98cc22c96a442b8d",
+      "url_norm": "https://www.ilpost.it/2026/12/20/india-pakistan-scontro-fuoco",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 20:00 CET",
+      "published_iso": "2026-12-20T20:00:00",
+      "title_orig": "C’è una nuova crisi diplomatica fra India e Pakistan, per uno scontro a fuoco sul confine",
+      "title_it": "C’è una nuova crisi diplomatica fra India e Pakistan, per uno scontro a fuoco sul confine",
+      "content_hash": "d371fe8b559db097",
+      "title_tokens": "confine crisi diplomatica fuoco india pakistan scontro",
+      "all_tokens": "confine crisi diplomatica fuoco india pakistan scontro",
+      "update_count": 0
+    },
+    {
+      "key": "bcb8aeb3925d1b8a",
+      "url_norm": "https://www.techmeme.com/261220/p16",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 20:00 CET",
+      "published_iso": "2026-12-20T20:00:00",
+      "title_orig": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)",
+      "title_it": "Il runtime JavaScript open source di proprietà di Anthropic Bun viene fornito con la versione 1.5 con un compilatore anticipato che afferma di ridurre l'utilizzo della memoria e della CPU di Claude Code del 40% ciascuno (Paul Sawers/The New Stack)",
+      "content_hash": "91a3a56b4506eafc",
+      "title_tokens": "ahead anthropic anticipato bun ciascuno claude code compilatore compiler cpu cut each fornito javascript memoria memory open owned paul proprietà ridurre runtime sawers ships source stack utilizzo versione viene",
+      "all_tokens": "acquired acquisito ahead anthropic anticipato anticipo arrivato bun ciascuno claude code coming compilatore compiler cpu cut each fornito javascript knew likely memoria memory open owned paul probabilmente proprietà ridurre runtime sapevamo sarebbe sawers scorso shipped ships source spedito stack tempi utilizzo versione viene",
       "update_count": 0
     }
   ]
