@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 20 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-20 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Perù, sale a 22 il bilancio delle vittime della frana a Huancavelica](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/peru-sale-a-22-il-bilancio-delle-vittime-della-frana-a-huancavelica_8521ccb3-e42c-4cf2-bd3b-8b408615a505.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Distrutte 34 abitazioni, 65 quelle danneggiate. Proseguono le ricerche dei dispersi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🌐 Scacchiere Globale` [Nuovi attacchi al ponte di Crimea di Putin bloccano il traffico ferroviario, afferma l'Ucraina](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** I servizi attraverso il ponte sono stati sospesi poiché i funzionari ispezionano la struttura per eventuali danni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `💶 Macro & Finanza UE` [Leonardo Maria Del Vecchio, sui conti di Lmdv Capital sensazionalismo spicciolo](https://www.ansa.it/sito/notizie/economia/2026/12/20/leonardo-maria-del-vecchio-sui-conti-di-lmdv-capital-sensazionalismo-spicciolo_5cb00fc0-4505-4c86-859d-81b4d5e90991.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Imprenditore su X, 'perdita non è stata trovata ma costruita'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Gli esperti politici affermano che i governi europei, il cui settore dell’intelligenza artificiale è di dimensioni modeste, dovrebbero iniziare a studiare modi per sostituire le entrate fiscali sul lavoro se più posti di lavoro venissero automatizzati (Financial Times)](https://www.techmeme.com/261220/p11#a261220p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Gli esperti politici affermano che i governi in Europa, il cui settore dell’intelligenza artificiale è di dimensioni modeste, dovrebbero iniziare a studiare modi per sostituire le entrate fiscali sul lavoro se più posti di lavoro fossero automatizzati – I governi devono “urgentemente” pianificare come sostituire il reddito da lavoro se più posti di lavoro fossero automatizzati, avvertono gli esperti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-20 16:00 CET`_

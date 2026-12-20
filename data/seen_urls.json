@@ -733,7 +733,11 @@
     "e91d6c96d0836f5b": "2026-12-20",
     "e74fbe0168786f3a": "2026-12-20",
     "9a9d346d2acc709d": "2026-12-20",
-    "b07f9cce1d27daed": "2026-12-20"
+    "b07f9cce1d27daed": "2026-12-20",
+    "fba4cbf8d40b3e1b": "2026-12-20",
+    "cb9c079b9f8387e2": "2026-12-20",
+    "3a179fda4a26696d": "2026-12-20",
+    "3277e2ed4879ef94": "2026-12-20"
   },
   "stories": [
     {
@@ -10289,6 +10293,58 @@
       "content_hash": "7bd128e36e372087",
       "title_tokens": "booming corsa espansione forte isn running scarpe shoes sold street venduta viene wall",
       "all_tokens": "alcune aspetto aziende booming bright calzature categoria category companies corsa crescita espansione footwear forte growth indietro industry isn lagged positivo quest rimasti running scarpe seeing settore shoes sold spot stocks street titoli venduta viene visto wall",
+      "update_count": 0
+    },
+    {
+      "key": "fba4cbf8d40b3e1b",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/peru-sale-a-22-il-bilancio-delle-vittime-della-frana-a-huancavelica_8521ccb3-e42c-4cf2-bd3b-8b408615a505.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 17:00 CET",
+      "published_iso": "2026-12-20T17:00:00",
+      "title_orig": "Perù, sale a 22 il bilancio delle vittime della frana a Huancavelica",
+      "title_it": "Perù, sale a 22 il bilancio delle vittime della frana a Huancavelica",
+      "content_hash": "18443dd138e97d6a",
+      "title_tokens": "bilancio frana huancavelica perù sale vittime",
+      "all_tokens": "abitazioni bilancio danneggiate dispersi distrutte frana huancavelica perù proseguono ricerche sale vittime",
+      "update_count": 0
+    },
+    {
+      "key": "cb9c079b9f8387e2",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 17:00 CET",
+      "published_iso": "2026-12-20T17:00:00",
+      "title_orig": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "title_it": "Nuovi attacchi al ponte di Crimea di Putin bloccano il traffico ferroviario, afferma l'Ucraina",
+      "content_hash": "9d5b6e6d35a0de68",
+      "title_tokens": "attacchi bloccano bridge crimea crimean ferroviario fresh halt ponte putin rail strikes traffic traffico ucraina ukraine",
+      "all_tokens": "across attacchi attraverso bloccano bridge crimea crimean damage danni eventuali ferroviario fresh funzionari halt inspect ispezionano officials poiché ponte putin rail services servizi sospesi strikes structure struttura suspended traffic traffico ucraina ukraine",
+      "update_count": 0
+    },
+    {
+      "key": "3a179fda4a26696d",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/20/leonardo-maria-del-vecchio-sui-conti-di-lmdv-capital-sensazionalismo-spicciolo_5cb00fc0-4505-4c86-859d-81b4d5e90991.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 17:00 CET",
+      "published_iso": "2026-12-20T17:00:00",
+      "title_orig": "Leonardo Maria Del Vecchio, sui conti di Lmdv Capital sensazionalismo spicciolo",
+      "title_it": "Leonardo Maria Del Vecchio, sui conti di Lmdv Capital sensazionalismo spicciolo",
+      "content_hash": "421345636703350e",
+      "title_tokens": "capital conti leonardo lmdv maria sensazionalismo spicciolo vecchio",
+      "all_tokens": "capital conti costruita imprenditore leonardo lmdv maria perdita sensazionalismo spicciolo trovata vecchio",
+      "update_count": 0
+    },
+    {
+      "key": "3277e2ed4879ef94",
+      "url_norm": "https://www.techmeme.com/261220/p11",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 17:00 CET",
+      "published_iso": "2026-12-20T17:00:00",
+      "title_orig": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
+      "title_it": "Gli esperti politici affermano che i governi europei, il cui settore dell’intelligenza artificiale è di dimensioni modeste, dovrebbero iniziare a studiare modi per sostituire le entrate fiscali sul lavoro se più posti di lavoro venissero automatizzati (Financial Times)",
+      "content_hash": "458449aef0ef7ad0",
+      "title_tokens": "affermano artificiale automated automatizzati begin dell dimensioni dovrebbero entrate esperti europe europei experts financial fiscali governi governments iniziare intelligenza jobs labor lavoro modest modeste modi policy politici posti replace revenue scale sector settore sostituire studiare studying tax times venissero ways",
+      "all_tokens": "affermano artificiale automated automatizzati avvertono begin dell dimensioni dovrebbero entrate esperti europa europe europei experts financial fiscali fossero game governi governments income iniziare intelligenza jobs labor labour lavoro modest modeste modi pianificare plan policy politici posti reddito replace revenue scale sector settore sostituire studiare studying tax times urgentemente urgently venissero warn ways",
       "update_count": 0
     }
   ]
