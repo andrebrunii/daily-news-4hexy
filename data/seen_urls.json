@@ -685,7 +685,11 @@
     "edf3c8596639c66a": "2026-12-20",
     "5a83991cb592d955": "2026-12-20",
     "5c4c36f65a0a8ce1": "2026-12-20",
-    "9ee52d11999560f2": "2026-12-20"
+    "9ee52d11999560f2": "2026-12-20",
+    "36ddd34a828c88f8": "2026-12-20",
+    "349ecaeabfb90108": "2026-12-20",
+    "3ff65338ad8b1f41": "2026-12-20",
+    "571e2fbbe6bcbd14": "2026-12-20"
   },
   "stories": [
     {
@@ -9617,6 +9621,71 @@
       "content_hash": "4ae21cd2c080586d",
       "title_tokens": "amaro avengers ceo disney doomsday focus fuoco josh mette puts strategia strategy",
       "all_tokens": "affermano alimenteranno amaro analisti analysts avengers ceo coinvolgimento content contenuto disney doomsday engagement engine entrate fine flywheel focus franchise franchises fuel fuoco increased josh legate maggiore mette motore popolari popular puts remains revenue rimane strategia strategy street tied ultimately volano wall",
+      "update_count": 0
+    },
+    {
+      "key": "edf3c8596639c66a",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 04:00 CET",
+      "published_iso": "2026-12-20T04:00:00",
+      "title_orig": "Disordini a Tel Aviv, 45 manifestanti arrestati e 43 agenti feriti",
+      "title_it": "Disordini a Tel Aviv, 45 manifestanti arrestati e 43 agenti feriti",
+      "content_hash": "46efc41a1ad5ecdf",
+      "title_tokens": "agenti arrestati aviv disordini feriti manifestanti tel",
+      "all_tokens": "agenti arrestati autostrada aviv ayalon chiusura disordini feriti manifestanti riaperta sei tel traffico",
+      "update_count": 0
+    },
+    {
+      "key": "36ddd34a828c88f8",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/giordania-nove-persone-giustiziate-per-terrorismo_1587d6f0-2626-49cb-966d-6fa6117eac2a.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 05:00 CET",
+      "published_iso": "2026-12-20T05:00:00",
+      "title_orig": "Giordania, nove persone giustiziate per 'terrorismo'",
+      "title_it": "Giordania, nove persone giustiziate per 'terrorismo'",
+      "content_hash": "6eb09f06db6f3d8e",
+      "title_tokens": "giordania giustiziate nove persone terrorismo",
+      "all_tokens": "attacco chiesa condannati giordania giustiziate impiccati morte nove persone terrorismo tre uomini",
+      "update_count": 0
+    },
+    {
+      "key": "349ecaeabfb90108",
+      "url_norm": "https://www.techmeme.com/261219/p17",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 05:00 CET",
+      "published_iso": "2026-12-20T05:00:00",
+      "title_orig": "At six universities in India, IT hiring of graduates has dropped sharply in 2026's recruitment cycle, by an estimated ~15% at three and as high as 50% at one (Reuters)",
+      "title_it": "In sei università indiane, l'assunzione di laureati in IT è diminuita drasticamente nel ciclo di assunzioni del 2026, di circa il 15% in tre e fino al 50% in una (Reuters)",
+      "content_hash": "59a5953c4e0ab6cd",
+      "title_tokens": "2026 assunzione assunzioni ciclo circa cycle diminuita drasticamente dropped estimated fino graduates high hiring india indiane laureati recruitment reuters sei sharply six three tre universities università",
+      "all_tokens": "2026 assunzione assunzioni bengaluru better ciclo circa cycle decades decenni diminuita drasticamente dropped estimated fino fornito graduates high hiring india indiane informatica informatico job laureati lavoro life london londra migliore parigi paris path provided recruitment reuters sei sharply six strada three tre universities università vita",
+      "update_count": 0
+    },
+    {
+      "key": "3ff65338ad8b1f41",
+      "url_norm": "https://www.nature.com/articles/d41586-026-03778-6",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 05:00 CET",
+      "published_iso": "2026-12-20T05:00:00",
+      "title_orig": "Developing your grant-proposal playbook",
+      "title_it": "Sviluppare il playbook della proposta di sovvenzione",
+      "content_hash": "f3226e078b02df82",
+      "title_tokens": "developing grant playbook proposal proposta sovvenzione sviluppare your",
+      "all_tokens": "application colpire condividono daunting developing domanda grant hitting independent indipendente mark playbook proposal proposta researchers ricercatori scoraggiante scrivere segno share sovvenzione strategie strategies successful successo sviluppare tua writing your",
+      "update_count": 0
+    },
+    {
+      "key": "571e2fbbe6bcbd14",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 05:00 CET",
+      "published_iso": "2026-12-20T05:00:00",
+      "title_orig": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "title_it": "Addio plastica? Gli scienziati sviluppano un supermateriale che rivaleggia con il metallo in termini di resistenza",
+      "content_hash": "039627118c3e25d1",
+      "title_tokens": "addio goodbye grow metal metallo plastic plastica resistenza rivaleggia rivals scientists scienziati strength supermaterial supermateriale sviluppano termini",
+      "all_tokens": "addio advanced alcuni alternative alternatives applications applicazioni avanzata bacteria batteri biodegradabili biodegradable breakthrough coltivare electronics elettronica engineered everyday flessibili flexible foldable generation generazione goodbye grow imballaggi materiali materials metal metalli metallo metals packaging pieghevoli plastic plastica plastics potrebbe progettato quotidiano ranging remain resistenti resistenza rimangono rivaleggia rivals sbloccare scientists scienziati sostenibili strength strong supermaterial supermateriale sustainable sviluppano svolta termini transparent trasparenti unlock uso vanno",
       "update_count": 0
     }
   ]

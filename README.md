@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 20 Dicembre 2026
 ### «I fornitori di olio di palma dell’UE si trovano ad affrontare denunce; Presidente Cuba avverte gli Usa, 'sarà l'inferno se ci attaccano · Un cittadino russo viene condannato a più di 8 anni di prigione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-20 05:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Giordania, nove persone giustiziate per 'terrorismo'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/giordania-nove-persone-giustiziate-per-terrorismo_1587d6f0-2626-49cb-966d-6fa6117eac2a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Tra gli impiccati tre uomini condannati a morte per l'attacco a una chiesa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🤖 IA & Frontiera Tech` [In sei università indiane, l'assunzione di laureati in IT è diminuita drasticamente nel ciclo di assunzioni del 2026, di circa il 15% in tre e fino al 50% in una (Reuters)](https://www.techmeme.com/261219/p17#a261219p17)** — *(Techmeme)*
+  - 📌 **Sintesi:** Reuters: In sei università indiane, l'assunzione di laureati in informatica è diminuita drasticamente nel ciclo di assunzioni del 2026, di circa il 15% in tre e fino al 50% in una — BENGALURU/LONDRA/PARIGI - Per tre decenni, un lavoro informatico ha fornito la strada verso una vita migliore in India.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🧬 Scienza & Scoperte` [Sviluppare il playbook della proposta di sovvenzione](https://www.nature.com/articles/d41586-026-03778-6)** — *(Nature Research)*
+  - 📌 **Sintesi:** Scrivere la tua prima domanda di sovvenzione indipendente può essere scoraggiante. I ricercatori di successo condividono le strategie per colpire nel segno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `🔭 Ricerca & Spazio` [Addio plastica? Gli scienziati sviluppano un supermateriale che rivaleggia con il metallo in termini di resistenza](https://www.sciencedaily.com/releases/2026/12/261216061907.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno progettato i batteri per coltivare materiali biodegradabili che sono resistenti quanto alcuni metalli ma rimangono flessibili, trasparenti e pieghevoli. La svolta potrebbe sbloccare una nuova generazione di alternative sostenibili alla plastica, con applicazioni che vanno dagli imballaggi di uso quotidiano all’elettronica avanzata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-20 04:00 CET`_
