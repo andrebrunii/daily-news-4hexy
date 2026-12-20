@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 20 Dicembre 2026
 ### «Domenica sulla sicurezza: come l'intelligenza artificiale sta cambiando; I fornitori di olio di palma dell’UE si trovano ad affrontare denunce · Un cittadino russo viene condannato a più di 8 anni di prigione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-20 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Bolivia, il presidente Paz promulga la nuova legge sugli investimenti](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/bolivia-il-presidente-paz-promulga-la-nuova-legge-sugli-investimenti_37b88ee9-806b-48ab-9aff-7be4b0f1fc56.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La norma garantisce fino a 30 anni di stabilità contrattuale e punta ad attrarre capitali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Jordan giustizia tre uomini per una sparatoria mortale in una chiesa](https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Sono stati giustiziati insieme ad altri sei in quella che è la più grande esecuzione di massa del Paese in quasi un decennio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Lollobrigida, su Farm Bill spiegheremo la verità anche ai consumatori Usa](https://www.ansa.it/sito/notizie/economia/2026/12/20/lollobrigida-su-farm-bill-spiegheremo-la-verita-anche-ai-consumatori-usa_783d76c2-39ee-4f91-9465-4a5e67aba7a6.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** E' una questione commerciale europea. Già scritto ad Hansen
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🤖 IA & Frontiera Tech` [Uno sguardo al Biohub della Chan Zuckerberg Initiative, che a maggio ha rilasciato un "modello mondiale di biologia delle proteine" open source per promuovere la ricerca medica basata sull'intelligenza artificiale (Harry McCracken/Fast Company)](https://www.techmeme.com/261220/p10#a261220p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Harry McCracken / Fast Company: Uno sguardo al Biohub della Chan Zuckerberg Initiative, che a maggio ha rilasciato un "modello mondiale di biologia delle proteine" open source per promuovere la ricerca medica basata sull'intelligenza artificiale: "Stai scherzando!" — Priscilla Chan ricorda la reazione sbalordita a un video lei e suo marito...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-20 12:00 CET`_

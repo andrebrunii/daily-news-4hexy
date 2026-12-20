@@ -717,7 +717,11 @@
     "fe1a565af3777d6f": "2026-12-20",
     "b4d6b6e47017edbf": "2026-12-20",
     "dceebc9f27570a17": "2026-12-20",
-    "733541ade95e4cbb": "2026-12-20"
+    "733541ade95e4cbb": "2026-12-20",
+    "1f7fd89cb72b9fac": "2026-12-20",
+    "dff0857fe1c7922a": "2026-12-20",
+    "7ac6659d42891ccf": "2026-12-20",
+    "87a37aaa70334c0b": "2026-12-20"
   },
   "stories": [
     {
@@ -10065,6 +10069,58 @@
       "content_hash": "52c08febdcd820a5",
       "title_tokens": "125 125m 30m abbonamenti axios azionaria breymeyer capitale dettaglio dollari guidata iniziale investitori investors led lightspeed mese milioni natalie offers offre raccolto raised research retail ribbit ricerca seed sterling stock subscriptions valuation valutazione",
       "all_tokens": "125 125m 30m abbonamenti alek artificiale axios azionaria azionarie breymeyer capitale ceo dettaglio dollari esclusiva exclusively guidata iniziale intelligenza investitori investors led lightspeed mese milioni million money natalie offers offre post raccolto raised research retail ribbit ricerca ricerche safarov seed sterling stock subscriptions sull valuation valutazione",
+      "update_count": 0
+    },
+    {
+      "key": "1f7fd89cb72b9fac",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/bolivia-il-presidente-paz-promulga-la-nuova-legge-sugli-investimenti_37b88ee9-806b-48ab-9aff-7be4b0f1fc56.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 13:00 CET",
+      "published_iso": "2026-12-20T13:00:00",
+      "title_orig": "Bolivia, il presidente Paz promulga la nuova legge sugli investimenti",
+      "title_it": "Bolivia, il presidente Paz promulga la nuova legge sugli investimenti",
+      "content_hash": "e5a2041e2132678b",
+      "title_tokens": "bolivia investimenti legge paz presidente promulga",
+      "all_tokens": "attrarre bolivia capitali contrattuale fino garantisce investimenti legge norma paz presidente promulga punta stabilità",
+      "update_count": 0
+    },
+    {
+      "key": "dff0857fe1c7922a",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 13:00 CET",
+      "published_iso": "2026-12-20T13:00:00",
+      "title_orig": "Jordan executes three men over deadly church shooting",
+      "title_it": "Jordan giustizia tre uomini per una sparatoria mortale in una chiesa",
+      "content_hash": "afaf5d0694000b90",
+      "title_tokens": "chiesa church deadly executes giustizia jordan men mortale shooting sparatoria three tre uomini",
+      "all_tokens": "alongside biggest chiesa church country deadly decade decennio esecuzione executed executes execution giustizia giustiziati grande insieme jordan mass massa men mortale nearly others paese quasi sei shooting six sparatoria three tre uomini",
+      "update_count": 0
+    },
+    {
+      "key": "7ac6659d42891ccf",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/20/lollobrigida-su-farm-bill-spiegheremo-la-verita-anche-ai-consumatori-usa_783d76c2-39ee-4f91-9465-4a5e67aba7a6.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 13:00 CET",
+      "published_iso": "2026-12-20T13:00:00",
+      "title_orig": "Lollobrigida, su Farm Bill spiegheremo la verità anche ai consumatori Usa",
+      "title_it": "Lollobrigida, su Farm Bill spiegheremo la verità anche ai consumatori Usa",
+      "content_hash": "d9d390553eff6a26",
+      "title_tokens": "bill consumatori farm lollobrigida spiegheremo usa verità",
+      "all_tokens": "bill commerciale consumatori europea farm hansen lollobrigida questione scritto spiegheremo usa verità",
+      "update_count": 0
+    },
+    {
+      "key": "87a37aaa70334c0b",
+      "url_norm": "https://www.techmeme.com/261220/p10",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 13:00 CET",
+      "published_iso": "2026-12-20T13:00:00",
+      "title_orig": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
+      "title_it": "Uno sguardo al Biohub della Chan Zuckerberg Initiative, che a maggio ha rilasciato un \"modello mondiale di biologia delle proteine\" open source per promuovere la ricerca medica basata sull'intelligenza artificiale (Harry McCracken/Fast Company)",
+      "content_hash": "17219ee7a114c6c5",
+      "title_tokens": "advance artificiale basata biohub biologia biology chan company driven fast harry initiative intelligenza look maggio mccracken medica medical model modello mondiale open promuovere protein proteine released research ricerca rilasciato sguardo source sull world zuckerberg",
+      "all_tokens": "advance artificiale basata biohub biologia biology chan company driven fast got harry husband initiative intelligenza joking lei look maggio marito mccracken medica medical model modello mondiale open priscilla promuovere protein proteine reaction reazione released remembering research ricerca ricorda rilasciato sbalordita scherzando sguardo source stai stunned sull video world zuckerberg",
       "update_count": 0
     }
   ]
