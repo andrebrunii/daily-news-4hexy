@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 20 Dicembre 2026
 ### «Domenica sulla sicurezza: come l'intelligenza artificiale sta cambiando; I fornitori di olio di palma dell’UE si trovano ad affrontare denunce · Un cittadino russo viene condannato a più di 8 anni di prigione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-20 18:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` `🔄 AGGIORNAMENTO` [Adolescenti francesi arrestati per aver sventato un attacco terroristico al quartier generale del partito di Mélenchon](https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-20 16:00 CET).
+  - 📌 **Sintesi:** "Ringrazio l'FBI e l'intelligence francese, che hanno reso possibile l'arresto di persone che volevano ucciderci", ha detto il leader del movimento di estrema sinistra France Unbowed.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Brasile, Lula annuncia Audo Faleiro nuovo ministro degli Esteri](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/brasile-lula-annuncia-audo-faleiro-nuovo-ministro-degli-esteri_e2f1ae1a-1047-4721-b2ac-042ea5e5d2a1.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Prenderà il posto di Mauro Vieira nel quarto mandato del presidente brasiliano
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Quest Diagnostics afferma che una violazione rilevata in ottobre ha esposto i dati di circa 2,45 milioni di persone, che potrebbero includere SSN, codici diagnostici, risultati di test di laboratorio e ID assicurativi (Lawrence Abrams/BleepingComputer)](https://www.techmeme.com/261220/p12#a261220p12)** — *(Techmeme)*
+  - 📌 **Sintesi:** Lawrence Abrams / BleepingComputer: Quest Diagnostics afferma che una violazione rilevata in ottobre ha esposto circa 2,45 milioni di dati di persone, che potrebbero includere SSN, codici diagnostici, risultati di test di laboratorio e ID assicurativi: il colosso dei laboratori clinici Quest Diagnostics ha confermato che una violazione dei dati divulgata in ottobre ha esposto i dati personali...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` [Zurino, Farm Bill Usa? 'La concorrenza è libera. L'origine non è in vendita'](https://www.ansa.it/sito/notizie/economia/2026/12/20/zurino-farm-bill-usa-la-concorrenza-e-libera.-lorigine-non-e-in-vendita_a8039bb4-dcbd-457a-b9f0-c0ff6d1a4698.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Presidente Fondazione Forum Italiano dell'Export su nuove norme agricole su denominazioni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-20 17:00 CET`_
