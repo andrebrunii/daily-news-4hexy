@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 20 Dicembre 2026
 ### «Domenica sulla sicurezza: come l'intelligenza artificiale sta cambiando; I fornitori di olio di palma dell’UE si trovano ad affrontare denunce · Un cittadino russo viene condannato a più di 8 anni di prigione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-20 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Golan, 'non permetteremo l'intifada di Netanyahu' e della 'banda di fascisti'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/golan-non-permetteremo-lintifada-di-netanyahu-e-della-banda-di-fascisti_540ec87a-826e-4129-9fc2-8c7be8699fd3.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ministro per la Sicurezza soglio scontri e le violenze contro il governo Eisenkot
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Cronaca Europea` [Yemen, gli Houthi: raid sauditi su Sanaa, almeno dieci morti](https://it.euronews.com/2026/12/20/yemen-gli-houthi-raid-sauditi-su-sanaa-almeno-dieci-morti)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Sabato un attacco saudita ha provocato almeno dieci morti in Yemen. Domenica la coalizione a guida saudita ha dichiarato che gli Houthi hanno lanciato un attacco con droni contro un deposito di gas nella città portuale di Jeddah. Un portavoce della coalizione ha promesso una "risposta ferma"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[3] `💶 Macro & Finanza UE` [Codacons, per Natale spesa da 17,3 miliardi di euro](https://www.ansa.it/sito/notizie/economia/2026/12/20/codacons-per-natale-spesa-da-173-miliardi-di-euro_77afff51-af1b-4497-b6c8-da81a085e261.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Tra alimentari, regali e viaggi conto da 645 euro a famiglia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Il consorzio sovrano giapponese di intelligenza artificiale Noetra, guidato da SoftBank, Sony, Honda e altri, rilascia due modelli fisici di base di intelligenza artificiale e afferma che superano Qwen3 (Nikkei Asia)](https://www.techmeme.com/261220/p6#a261220p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Nikkei Asia: Il consorzio sovrano giapponese di intelligenza artificiale Noetra, guidato da SoftBank, Sony, Honda e altri, rilascia due modelli di base di intelligenza artificiale fisica e afferma che superano Qwen3 - TOKYO - Noetra ha sviluppato modelli di base per robot e altre applicazioni fisiche di intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-20 10:00 CET`_

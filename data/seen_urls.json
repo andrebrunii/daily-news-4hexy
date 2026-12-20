@@ -709,7 +709,11 @@
     "f2e6a7001ba0ba52": "2026-12-20",
     "24a1a4e97a418ccd": "2026-12-20",
     "b05c0a8408ab1162": "2026-12-20",
-    "953f53f177fa8d93": "2026-12-20"
+    "953f53f177fa8d93": "2026-12-20",
+    "0f188900f13d75e8": "2026-12-20",
+    "fbef5b23fdf0ab07": "2026-12-20",
+    "b6f0db9a3892d9f9": "2026-12-20",
+    "5282e2a1ef8f972a": "2026-12-20"
   },
   "stories": [
     {
@@ -9953,6 +9957,58 @@
       "content_hash": "682533ca327234d8",
       "title_tokens": "again aviv caduta calls chiede diventano eisenkot government governo netanyahu nuovamente proteste protests tel toppling turn violent violente",
       "all_tokens": "acceso again agenti appiccato artificio aviv caduta calls chiede detto diventano eisenkot ferendo fire fireworks fuochi government governo hurled incendio injuring israeli israeliana lanciato lit manifestanti netanyahu nuovamente officers pietre police polizia proteste protesters protests road sei six started stones strada tel toppling turn violent violente",
+      "update_count": 0
+    },
+    {
+      "key": "0f188900f13d75e8",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/golan-non-permetteremo-lintifada-di-netanyahu-e-della-banda-di-fascisti_540ec87a-826e-4129-9fc2-8c7be8699fd3.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 11:00 CET",
+      "published_iso": "2026-12-20T11:00:00",
+      "title_orig": "Golan, 'non permetteremo l'intifada di Netanyahu' e della 'banda di fascisti'",
+      "title_it": "Golan, 'non permetteremo l'intifada di Netanyahu' e della 'banda di fascisti'",
+      "content_hash": "16a397f029d988bd",
+      "title_tokens": "banda fascisti golan intifada netanyahu permetteremo",
+      "all_tokens": "banda eisenkot fascisti golan governo intifada ministro netanyahu permetteremo scontri sicurezza soglio violenze",
+      "update_count": 0
+    },
+    {
+      "key": "fbef5b23fdf0ab07",
+      "url_norm": "https://it.euronews.com/2026/12/20/yemen-gli-houthi-raid-sauditi-su-sanaa-almeno-dieci-morti",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 11:00 CET",
+      "published_iso": "2026-12-20T11:00:00",
+      "title_orig": "Yemen, gli Houthi: raid sauditi su Sanaa, almeno dieci morti",
+      "title_it": "Yemen, gli Houthi: raid sauditi su Sanaa, almeno dieci morti",
+      "content_hash": "848fd78f7a267b6e",
+      "title_tokens": "almeno dieci houthi morti raid sanaa sauditi yemen",
+      "all_tokens": "almeno attacco città coalizione deposito dichiarato dieci domenica droni ferma gas guida houthi jeddah lanciato morti portavoce portuale promesso provocato raid risposta sabato sanaa saudita sauditi yemen",
+      "update_count": 0
+    },
+    {
+      "key": "b6f0db9a3892d9f9",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/20/codacons-per-natale-spesa-da-173-miliardi-di-euro_77afff51-af1b-4497-b6c8-da81a085e261.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 11:00 CET",
+      "published_iso": "2026-12-20T11:00:00",
+      "title_orig": "Codacons, per Natale spesa da 17,3 miliardi di euro",
+      "title_it": "Codacons, per Natale spesa da 17,3 miliardi di euro",
+      "content_hash": "fd7b49f364ee29ee",
+      "title_tokens": "codacons euro miliardi natale spesa",
+      "all_tokens": "645 alimentari codacons conto euro famiglia miliardi natale regali spesa viaggi",
+      "update_count": 0
+    },
+    {
+      "key": "5282e2a1ef8f972a",
+      "url_norm": "https://www.techmeme.com/261220/p6",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 11:00 CET",
+      "published_iso": "2026-12-20T11:00:00",
+      "title_orig": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)",
+      "title_it": "Il consorzio sovrano giapponese di intelligenza artificiale Noetra, guidato da SoftBank, Sony, Honda e altri, rilascia due modelli fisici di base di intelligenza artificiale e afferma che superano Qwen3 (Nikkei Asia)",
+      "content_hash": "3d755389155da313",
+      "title_tokens": "artificiale asia base consortium consorzio due fisici foundation giapponese guidato honda intelligenza japanese led modelli models nikkei noetra others outperform physical qwen3 releases rilascia softbank sony sovereign sovrano superano",
+      "all_tokens": "applications applicazioni artificial artificiale asia base consortium consorzio developed due fisica fisiche fisici foundation giapponese guidato honda intelligence intelligenza japanese led modelli models nikkei noetra others outperform physical qwen3 releases rilascia robot robots softbank sony sovereign sovrano superano sviluppato tokyo",
       "update_count": 0
     }
   ]
