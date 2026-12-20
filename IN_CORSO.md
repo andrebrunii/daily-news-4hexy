@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-21 00:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Libano, in 200mila protestano con Hezbollah a Beirut contro il disarmo poi una sparatoria: 2 morti e 5 feriti](https://it.euronews.com/2026/12/20/libano-in-200mila-protestano-con-hezbollah-a-beirut-contro-il-disarmo-poi-una-sparatoria-2)** — *(Euronews Italia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-20 14:00 CET).
+  - 📌 **Sintesi:** Almeno due persone sono morte e 5 sono rimaste ferite in una sparatoria, dopo che circa 200.000 sostenitori di Hezbollah si erano riuniti a Beirut per opporsi ai piani del governo di disarmare il gruppo. Il grande raduno si è svolto dopo quasi tre settimane di proteste contro le autorità libanesi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇮🇹 Italia & Esteri` [Gli Houthi hanno colpito varie strutture energetiche saudite e ora minacciano i porti](https://www.ilpost.it/2026/12/20/houthi-arabia-saudita-attacchi/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [La “nuova fisica del cyber” dell’intelligenza artificiale favorisce gli aggressori; i laboratori di frontiera dovrebbero dedicare più impegno alle difese che agli exploit, e i difensori hanno bisogno di un accesso tempestivo al modello a costo di costo (Satya Nadella/sn scratchpad)](https://www.techmeme.com/261220/p19#a261220p19)** — *(Techmeme)*
+  - 📌 **Sintesi:** Satya Nadella / sn scratchpad: la “nuova fisica del cyber” dell'IA favorisce gli aggressori; i laboratori di frontiera dovrebbero dedicare più impegno alle difese che agli exploit, e i difensori hanno bisogno di un modello di accesso tempestivo e a costo di costo: Jamie Dimon ha recentemente paragonato il pagamento dei laboratori di intelligenza artificiale di frontiera per la difesa informatica all’“acquisto di un estintore dai piromani”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🏦 Mercati Globali` [L’espansione degli oleodotti in Medio Oriente ridurrà la dipendenza dallo Stretto di Hormuz nel 2027](https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La guerra con l’Iran ha distrutto la fiducia nello Stretto di Hormuz. Gli stati del Golfo stanno facendo importanti investimenti per ridurre la loro dipendenza dal passaggio est-ovest.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-20 23:00 CET`_
