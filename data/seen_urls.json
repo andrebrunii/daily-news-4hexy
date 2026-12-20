@@ -748,7 +748,11 @@
     "98cc22c96a442b8d": "2026-12-20",
     "c3b0aed9c9ac1b3b": "2026-12-20",
     "0c6e81596ccfdeff": "2026-12-20",
-    "bcb8aeb3925d1b8a": "2026-12-20"
+    "bcb8aeb3925d1b8a": "2026-12-20",
+    "ec1238aed497b26d": "2026-12-20",
+    "b51b222cb5c376a4": "2026-12-20",
+    "6b1198cadb274d8a": "2026-12-20",
+    "f2036afa8c5dbd2a": "2026-12-20"
   },
   "stories": [
     {
@@ -10473,6 +10477,58 @@
       "content_hash": "91a3a56b4506eafc",
       "title_tokens": "ahead anthropic anticipato bun ciascuno claude code compilatore compiler cpu cut each fornito javascript memoria memory open owned paul proprietà ridurre runtime sawers ships source stack utilizzo versione viene",
       "all_tokens": "acquired acquisito ahead anthropic anticipato anticipo arrivato bun ciascuno claude code coming compilatore compiler cpu cut each fornito javascript knew likely memoria memory open owned paul probabilmente proprietà ridurre runtime sapevamo sarebbe sawers scorso shipped ships source spedito stack tempi utilizzo versione viene",
+      "update_count": 0
+    },
+    {
+      "key": "ec1238aed497b26d",
+      "url_norm": "https://www.ilpost.it/2026/12/20/francia-manifestazioni-polizia-divieti",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 21:00 CET",
+      "published_iso": "2026-12-20T21:00:00",
+      "title_orig": "In Francia la polizia ha fortemente limitato le manifestazioni",
+      "title_it": "In Francia la polizia ha fortemente limitato le manifestazioni",
+      "content_hash": "45963ef23913502a",
+      "title_tokens": "fortemente francia limitato manifestazioni polizia",
+      "all_tokens": "650 70mila 73mila agenti continui controlli cortei disordini evitare fermi fortemente francia impiegati limitato manifestanti manifestazioni ottobre polizia vietati",
+      "update_count": 0
+    },
+    {
+      "key": "b51b222cb5c376a4",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/buffon-bonucci-e-chiellini-a-buenos-aires-per-laddio-di-tevez_9b8bb3cb-b57d-4beb-a0fb-49961f14eee1.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 21:00 CET",
+      "published_iso": "2026-12-20T21:00:00",
+      "title_orig": "Buffon, Bonucci e Chiellini a Buenos Aires per l'addio di Tévez",
+      "title_it": "Buffon, Bonucci e Chiellini a Buenos Aires per l'addio di Tévez",
+      "content_hash": "8c355dd3678430af",
+      "title_tokens": "addio aires bonucci buenos buffon chiellini tévez",
+      "all_tokens": "addio aires apache bombonera bonucci buenos buffon campo chiellini dell festa juventini messi rooney tévez",
+      "update_count": 0
+    },
+    {
+      "key": "6b1198cadb274d8a",
+      "url_norm": "https://www.techmeme.com/261220/p15",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 21:00 CET",
+      "published_iso": "2026-12-20T21:00:00",
+      "title_orig": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)",
+      "title_it": "Jellyfish: la quota di utilizzo di Grok in Grok Build, ex Cursor, dove è diventato l'impostazione predefinita, è scesa dal ~39% di agosto al ~19% di novembre quando gli utenti hanno scelto Claude (Aaron Tilley/The Information)",
+      "content_hash": "16d81b1baa51e2ce",
+      "title_tokens": "aaron agosto august became build chose claude cursor default diventato dove fell formerly grok impostazione information jellyfish november novembre predefinita quando quota scelto scesa share tilley usage users utenti utilizzo",
+      "all_tokens": "aaron acquisto agosto announced annunciato august became began billion build chose claude cursor default diventato dollari dove fell formerly frequentemente frequently giugno grok impostazione information iniziato jellyfish june miliardi model modello november novembre passare predefinita purchase quando quota scelto scesa share spacex startup switching tilley usage users utenti utilizzo",
+      "update_count": 0
+    },
+    {
+      "key": "f2036afa8c5dbd2a",
+      "url_norm": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 21:00 CET",
+      "published_iso": "2026-12-20T21:00:00",
+      "title_orig": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "title_it": "'Dunesday' ha infranto i record di incassi nazionali, ma non è stato all'altezza delle alte aspettative degli analisti",
+      "content_hash": "8009624af05b708a",
+      "title_tokens": "alte altezza analisti analysts aspettative box didn domestic dunesday expectations incassi infranto live lofty nazionali office record records shattered",
+      "all_tokens": "460 alte altezza analisti analysts aspettative avengers boosted botteghino box bros didn disney dollari domestic doomsday dune dunesday estimated expectations fine fino incassi incrementato infranto live lofty marvel milioni million nazionali office part raggiungere record records settimana shattered stimato terza three warner weekend",
       "update_count": 0
     }
   ]
