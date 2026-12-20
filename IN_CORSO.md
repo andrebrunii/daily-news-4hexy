@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 20 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-20 10:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Domenica sulla sicurezza: come l'intelligenza artificiale sta cambiando la guerra - con il generale Michael Vetter](https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-wie-ki-den-krieg-verandert-mit-general-michael-vetter/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La guerra del futuro non sarà vinta solo con i carri armati, ma con gli algoritmi. Mentre tutti parlano di svolta politica, da tempo sul campo di battaglia digitale è in atto una rivoluzione tecnologica. Il modo in cui la Bundeswehr sta reagendo a questi cambiamenti sismici viene analizzato dal generale Michael Vetter, capo della Cyber ​​​​e...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌍 Geopolitica & Mondo` [Eisenkot, 'l'opposizione assuma un atteggiamento responsabile'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/eisenkot-lopposizione-assuma-un-atteggiamento-responsabile_ce1517bf-a3a8-4c6f-b026-6174f0be71fd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Le parole hanno un peso', dice premier a riunione governo, senza menzionare Netanyahu
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Enmacc, il mercato tedesco delle materie prime energetiche e ambientali, ha raccolto 75 milioni di euro guidato da Sixth Street; Enmacc consente agli utenti di utilizzare agenti IA per organizzare operazioni commerciali (Charles Gorrivan/Bloomberg)](https://www.techmeme.com/261220/p7#a261220p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Charles Gorrivan / Bloomberg: Enmacc, il mercato tedesco delle materie prime energetiche e ambientali, ha raccolto 75 milioni di euro guidato da Sixth Street; Enmacc consente agli utenti di implementare agenti IA per organizzare operazioni commerciali: Sixth Street ha guidato un investimento azionario di 75 milioni di euro (80,7 milioni di dollari) in Enmacc, una piattaforma di scambio digitale per prodotti energetici e ambientali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Netanyahu chiede la caduta del governo di Eisenkot, mentre le proteste di Tel Aviv diventano nuovamente violente](https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La polizia israeliana ha detto che i manifestanti hanno lanciato pietre, acceso fuochi d'artificio e appiccato un incendio sulla strada, ferendo sei agenti di polizia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-20 09:00 CET`_

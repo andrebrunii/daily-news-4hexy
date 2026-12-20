@@ -705,7 +705,11 @@
     "7f239fa98c408582": "2026-12-20",
     "cca0864d6905a4e2": "2026-12-20",
     "f1b342845515195d": "2026-12-20",
-    "fcf870521a5b8de3": "2026-12-20"
+    "fcf870521a5b8de3": "2026-12-20",
+    "f2e6a7001ba0ba52": "2026-12-20",
+    "24a1a4e97a418ccd": "2026-12-20",
+    "b05c0a8408ab1162": "2026-12-20",
+    "953f53f177fa8d93": "2026-12-20"
   },
   "stories": [
     {
@@ -9897,6 +9901,58 @@
       "content_hash": "37cc6bf0f8e2f561",
       "title_tokens": "2028 conservatives conservatori corsa divided divisi giovani heats infiamma lancia message messaggio pitches populist populista race vance young",
       "all_tokens": "2028 again americani americans avvicinato big business comuni conservatives conservatori corsa cozying criticato criticized divided divisi essersi establishment everyday expense giovani grandi heats imprese infiamma lancia message messaggio once pitches populist populista race repubblicano republican scapito vance young",
+      "update_count": 0
+    },
+    {
+      "key": "f2e6a7001ba0ba52",
+      "url_norm": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-wie-ki-den-krieg-verandert-mit-general-michael-vetter",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 10:00 CET",
+      "published_iso": "2026-12-20T10:00:00",
+      "title_orig": "Security Sunday: Wie KI den Krieg verändert – mit General Michael Vetter",
+      "title_it": "Domenica sulla sicurezza: come l'intelligenza artificiale sta cambiando la guerra - con il generale Michael Vetter",
+      "content_hash": "ef81fc7c37a501df",
+      "title_tokens": "artificiale cambiando den domenica general generale guerra intelligenza krieg michael mit security sicurezza sta sunday verändert vetter wie",
+      "all_tokens": "abteilung algorithmen algoritmi aller analizzato analysiert armati artificiale atto auf battaglia bundeswehr cambiamenti cambiando campo capo carri cyber dem den der die diese digitale digitalen domenica eine futuro gefechtsfeld general generale gewonnen guerra intelligenza ist krieg leiter längst michael mit modo munde nicht nur panzern parlano politica politische reagendo reagiert revolution rivoluzione security seismischen sich sicurezza sismici sondern sta sunday svolta technologische tecnologica tempo und verändert veränderungen vetter viene vinta vollzieht wie wird während zeitenwende zukunft",
+      "update_count": 0
+    },
+    {
+      "key": "24a1a4e97a418ccd",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/eisenkot-lopposizione-assuma-un-atteggiamento-responsabile_ce1517bf-a3a8-4c6f-b026-6174f0be71fd.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 10:00 CET",
+      "published_iso": "2026-12-20T10:00:00",
+      "title_orig": "Eisenkot, 'l'opposizione assuma un atteggiamento responsabile'",
+      "title_it": "Eisenkot, 'l'opposizione assuma un atteggiamento responsabile'",
+      "content_hash": "991d4d713016522c",
+      "title_tokens": "assuma atteggiamento eisenkot opposizione responsabile",
+      "all_tokens": "assuma atteggiamento eisenkot governo menzionare netanyahu opposizione parole peso premier responsabile riunione",
+      "update_count": 0
+    },
+    {
+      "key": "b05c0a8408ab1162",
+      "url_norm": "https://www.techmeme.com/261220/p7",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 10:00 CET",
+      "published_iso": "2026-12-20T10:00:00",
+      "title_orig": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)",
+      "title_it": "Enmacc, il mercato tedesco delle materie prime energetiche e ambientali, ha raccolto 75 milioni di euro guidato da Sixth Street; Enmacc consente agli utenti di utilizzare agenti IA per organizzare operazioni commerciali (Charles Gorrivan/Bloomberg)",
+      "content_hash": "bfc92362dd1afbac",
+      "title_tokens": "75m agenti agents ambientali arrange based bloomberg charles commerciali commodities consente deploy energetiche energy enmacc environmental euro germany gorrivan guidato led lets marketplace materie mercato milioni operazioni organizzare prime raccolto raised sixth street tedesco trades users utenti utilizzare",
+      "all_tokens": "75m agenti agents ambientali arrange azionario based bloomberg charles commerciali commodities consente deploy digital digitale dollari energetiche energetici energy enmacc environmental equity euro germany gorrivan guidato implementare investimento investment led lets marketplace materie mercato milioni million operazioni organizzare piattaforma platform prime prodotti raccolto raised scambio sixth street tedesco trades trading users utenti utilizzare",
+      "update_count": 0
+    },
+    {
+      "key": "953f53f177fa8d93",
+      "url_norm": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 10:00 CET",
+      "published_iso": "2026-12-20T10:00:00",
+      "title_orig": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+      "title_it": "Netanyahu chiede la caduta del governo di Eisenkot, mentre le proteste di Tel Aviv diventano nuovamente violente",
+      "content_hash": "682533ca327234d8",
+      "title_tokens": "again aviv caduta calls chiede diventano eisenkot government governo netanyahu nuovamente proteste protests tel toppling turn violent violente",
+      "all_tokens": "acceso again agenti appiccato artificio aviv caduta calls chiede detto diventano eisenkot ferendo fire fireworks fuochi government governo hurled incendio injuring israeli israeliana lanciato lit manifestanti netanyahu nuovamente officers pietre police polizia proteste protesters protests road sei six started stones strada tel toppling turn violent violente",
       "update_count": 0
     }
   ]
