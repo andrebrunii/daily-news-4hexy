@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 20 Dicembre 2026
 ### «I fornitori di olio di palma dell’UE si trovano ad affrontare denunce; Presidente Cuba avverte gli Usa, 'sarà l'inferno se ci attaccano · Un cittadino russo viene condannato a più di 8 anni di prigione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-20 08:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Mosca, 'nuovo attacco ucraino al ponte di Kerch in Crimea'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea_cff95928-f45f-4a6e-a3ca-ae9975681f7b.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-18 14:00 CET).
+  - 📌 **Sintesi:** 'Sospeso nuovamente il traffico ferroviarioì. Lanciati oltre 200 fra droni e missili'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌐 Scacchiere Globale` [Il dipartimento degli affari interni australiano è stato colpito dall'ultima ondata di attacchi informatici](https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Nelle ultime settimane diverse organizzazioni sono state colpite da una serie di attacchi informatici in tutto il Paese.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Terray Therapeutics, che utilizza l’intelligenza artificiale per accelerare lo sviluppo di farmaci a piccole molecole, ha raccolto una serie C da 157 milioni di dollari guidata da Apandion, con la partecipazione di Nvidia (Michael Gibney/Fierce Biotech)](https://www.techmeme.com/261220/p8#a261220p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Michael Gibney / Fierce Biotech: Terray Therapeutics, che utilizza l'intelligenza artificiale per accelerare lo sviluppo di farmaci a piccole molecole, ha raccolto una serie C di 157 milioni di dollari guidata da Apandion, con la partecipazione di Nvidia. Terray Therapeutics ha raccolto 157 milioni di dollari in fondi di serie C per ampliare la sua piattaforma di intelligenza artificiale e promuovere lo sviluppo di nuovi farmaci.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Cioccolato, birra e ricambi per auto un tempo alimentavano questo angolo della Rust Belt. Ora arriva la scommessa sui chip AI da 100 miliardi di dollari di Micron](https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Dopo decenni di declino, la Rust Belt di New York si ritrova al centro dello sviluppo dell'intelligenza artificiale. Ma Micron potrà innescare una rinascita?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-20 07:00 CET`_

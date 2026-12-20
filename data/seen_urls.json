@@ -697,7 +697,11 @@
     "1343f9eaa0bc1386": "2026-12-20",
     "9530c982da26270b": "2026-12-20",
     "44efdebc2d517637": "2026-12-20",
-    "5494cc5b2e7e0cc7": "2026-12-20"
+    "5494cc5b2e7e0cc7": "2026-12-20",
+    "3dc29852a7343f0d": "2026-12-20",
+    "7b7241e6350dc727": "2026-12-20",
+    "3e4bbd57092b981b": "2026-12-20",
+    "ba8ec6c7d224f409": "2026-12-20"
   },
   "stories": [
     {
@@ -7489,15 +7493,15 @@
     {
       "key": "d356df8e5e8f33dc",
       "url_norm": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18 14:00 CET",
-      "published_iso": "2026-12-18T14:00:00",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 08:00 CET",
+      "published_iso": "2026-12-20T08:00:00",
       "title_orig": "Ukraine strikes Crimean Bridge again, Russian authorities say",
-      "title_it": "L’Ucraina fa crollare il ponte russo verso la Crimea, dice il funzionario installato da Mosca",
-      "content_hash": "b2e6b47d2089f1cc",
-      "title_tokens": "again authorities autorità bridge colpisce crimea crimean crollare funzionario installato installed mosca moscow official ponte russe russian russo strikes ucraina ukraine",
-      "all_tokens": "again arriva attacco attack authorities autorità bridge brought chiara colpisce comes crimea crimean crollare damage danni down entità extent ferroviari following funzionario installato installed mese mosca moscow official ponte russe russian russo scioperi section seguito services servizi sezione sospesi strike strikes suspended temporaneamente temporarily train ucraina ucraino ukraine ukrainian unclear",
-      "update_count": 1
+      "title_it": "Mosca, 'nuovo attacco ucraino al ponte di Kerch in Crimea'",
+      "content_hash": "f31d53340fe31d5d",
+      "title_tokens": "again attacco authorities autorità bridge colpisce crimea crimean crollare funzionario installato installed kerch mosca moscow official ponte russe russian russo strikes ucraina ucraino ukraine",
+      "all_tokens": "200 again arriva attacco attack authorities autorità bridge brought chiara colpisce comes crimea crimean crollare damage danni down droni entità extent ferroviari ferroviarioì following funzionario installato installed kerch lanciati mese missili mosca moscow nuovamente official ponte russe russian russo scioperi section seguito services servizi sezione sospesi sospeso strike strikes suspended temporaneamente temporarily traffico train ucraina ucraino ukraine ukrainian unclear",
+      "update_count": 2
     },
     {
       "key": "9be13fd4dab2bb65",
@@ -9798,6 +9802,45 @@
       "content_hash": "dd2c89a7cd58cbb8",
       "title_tokens": "ernst mach rivendicazione vindication",
       "all_tokens": "ciò describe descrivere destinata ernst esplosivo explosive finally finalmente fisica litigio mach max meant observe osserviamo physics planck potrebbe quarrel reality realtà risolto rivendicazione settled vindication",
+      "update_count": 0
+    },
+    {
+      "key": "7b7241e6350dc727",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 08:00 CET",
+      "published_iso": "2026-12-20T08:00:00",
+      "title_orig": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "title_it": "Il dipartimento degli affari interni australiano è stato colpito dall'ultima ondata di attacchi informatici",
+      "content_hash": "36ba5cbb4ffe18d8",
+      "title_tokens": "affairs affari attacchi attacks australia australiano colpito cyber dall department dipartimento hit home informatici interni latest ondata ultima wave",
+      "all_tokens": "across affairs affari attacchi attacks australia australiano colpite colpito country cyber dall department dipartimento diverse hit home impacted informatici interni latest number ondata organisations organizzazioni paese recent serie settimane string ultima ultime wave weeks",
+      "update_count": 0
+    },
+    {
+      "key": "3e4bbd57092b981b",
+      "url_norm": "https://www.techmeme.com/261220/p8",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 08:00 CET",
+      "published_iso": "2026-12-20T08:00:00",
+      "title_orig": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
+      "title_it": "Terray Therapeutics, che utilizza l’intelligenza artificiale per accelerare lo sviluppo di farmaci a piccole molecole, ha raccolto una serie C da 157 milioni di dollari guidata da Apandion, con la partecipazione di Nvidia (Michael Gibney/Fierce Biotech)",
+      "content_hash": "98b05965459f15cd",
+      "title_tokens": "157 157m accelerare accelerate apandion artificiale biotech development dollari drug farmaci fierce gibney guidata intelligenza led michael milioni molecole molecule nvidia partecipazione participation piccole raccolto raised serie series small sviluppo terray therapeutics uses utilizza",
+      "all_tokens": "157 157m accelerare accelerate ampliare apandion artificiale biotech development dollari drug drugs farmaci fierce fondi funds gibney guidata intelligenza led michael milioni million molecole molecule nvidia partecipazione participation piattaforma piccole platform promuovere push raccolto raised scale serie series small sviluppo terray therapeutics uses utilizza",
+      "update_count": 0
+    },
+    {
+      "key": "ba8ec6c7d224f409",
+      "url_norm": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 08:00 CET",
+      "published_iso": "2026-12-20T08:00:00",
+      "title_orig": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "title_it": "Cioccolato, birra e ricambi per auto un tempo alimentavano questo angolo della Rust Belt. Ora arriva la scommessa sui chip AI da 100 miliardi di dollari di Micron",
+      "content_hash": "7221a8848ee8f0a2",
+      "title_tokens": "100 alimentavano angolo arriva auto beer belt bet billion birra chip chocolate cioccolato comes corner dollari fueled micron miliardi once parts ricambi rust scommessa tempo",
+      "all_tokens": "100 alimentavano angolo arriva artificiale auto beer belt bet billion birra buildout center centro chip chocolate cioccolato comes corner decades decenni decline declino dell dollari finds fueled innescare intelligenza itself micron miliardi once parts potrà revival ricambi rinascita ritrova rust scommessa spark sviluppo tempo york",
       "update_count": 0
     }
   ]
