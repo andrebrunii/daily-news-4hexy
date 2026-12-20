@@ -721,7 +721,11 @@
     "1f7fd89cb72b9fac": "2026-12-20",
     "dff0857fe1c7922a": "2026-12-20",
     "7ac6659d42891ccf": "2026-12-20",
-    "87a37aaa70334c0b": "2026-12-20"
+    "87a37aaa70334c0b": "2026-12-20",
+    "bd6b12b3bfab0713": "2026-12-20",
+    "b6e41f30cbd429d8": "2026-12-20",
+    "932d77b21784e8d1": "2026-12-20",
+    "6772d66497c60ca2": "2026-12-20"
   },
   "stories": [
     {
@@ -10121,6 +10125,58 @@
       "content_hash": "17219ee7a114c6c5",
       "title_tokens": "advance artificiale basata biohub biologia biology chan company driven fast harry initiative intelligenza look maggio mccracken medica medical model modello mondiale open promuovere protein proteine released research ricerca rilasciato sguardo source sull world zuckerberg",
       "all_tokens": "advance artificiale basata biohub biologia biology chan company driven fast got harry husband initiative intelligenza joking lei look maggio marito mccracken medica medical model modello mondiale open priscilla promuovere protein proteine reaction reazione released remembering research ricerca ricorda rilasciato sbalordita scherzando sguardo source stai stunned sull video world zuckerberg",
+      "update_count": 0
+    },
+    {
+      "key": "bd6b12b3bfab0713",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/oltre-200mila-manifestanti-pro-hezbollah-a-beirut-continueremo_591760de-41b9-4a7a-86ef-996c410ea165.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 14:00 CET",
+      "published_iso": "2026-12-20T14:00:00",
+      "title_orig": "Oltre 200mila manifestanti pro-Hezbollah a Beirut, 'continueremo'",
+      "title_it": "Oltre 200mila manifestanti pro-Hezbollah a Beirut, 'continueremo'",
+      "content_hash": "8bc08ca06025330c",
+      "title_tokens": "200mila beirut continueremo hezbollah manifestanti pro",
+      "all_tokens": "200mila amb beirut chiede continueremo dell discorso espulsione hezbollah leader limiti manifestanti pro protesta qassem usa",
+      "update_count": 0
+    },
+    {
+      "key": "b6e41f30cbd429d8",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 14:00 CET",
+      "published_iso": "2026-12-20T14:00:00",
+      "title_orig": "Vance calls out hecklers as he's booed at conservative conference",
+      "title_it": "Vance richiama i disturbatori mentre viene fischiato durante una conferenza conservatrice",
+      "content_hash": "6d9b1064bb151382",
+      "title_tokens": "booed calls conference conferenza conservative conservatrice disturbatori durante fischiato hecklers richiama vance viene",
+      "all_tokens": "2025 americafest amico arma booed calls caro charlie close colpi conference conferenza conservative conservatrice disturbatori durante fischiato friend fuoco gestita hecklers intervenuto killed kirk organisation organizzato organizzazione point precedentemente president previously richiama run shot speaking turning ucciso usa vance vice vicepresidente viene",
+      "update_count": 0
+    },
+    {
+      "key": "932d77b21784e8d1",
+      "url_norm": "https://bigthink.com/mini-philosophy/the-forgotten-goddess-of-christmas",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 14:00 CET",
+      "published_iso": "2026-12-20T14:00:00",
+      "title_orig": "The forgotten goddess of Christmas",
+      "title_it": "La dea dimenticata del Natale",
+      "content_hash": "8363a5f47752990b",
+      "title_tokens": "christmas dea dimenticata forgotten goddess natale",
+      "all_tokens": "anyway aperti appena apre arrivato avrebbe babbo bambino barely bed boy brother bulging calpestare calze capelli christmas comunque cos dad dea deformi dimenticata disordine door due ecco eddie else esce eyes forgotten fratello gifts giù goddess guarda hair here holds jumps letto look mamma mess minore misshapen mom mostra natale occhi open papà piene porta ragazzo regali room salta santa sbattendo sette seven slams stanco stanza stockings stomp sveglia tired tuo waddles wakes younger your",
+      "update_count": 0
+    },
+    {
+      "key": "6772d66497c60ca2",
+      "url_norm": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 14:00 CET",
+      "published_iso": "2026-12-20T14:00:00",
+      "title_orig": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "title_it": "Cosa ha causato il caldo e le tempeste straordinari del 2026? El Niño è solo una parte della risposta.",
+      "content_hash": "6e2cd469c191082d",
+      "title_tokens": "2026 answer caldo causato cosa drove extraordinary heat niño part risposta storms straordinari tempeste",
+      "all_tokens": "2026 air answer aria average caldo causato celsius cosa dell drove entire extraordinary global globale heat intero media mese niño part risposta storms straordinari superficiale superiore surface temperatura temperature tempeste",
       "update_count": 0
     }
   ]
