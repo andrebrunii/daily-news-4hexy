@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 20 Dicembre 2026
 ### «Domenica sulla sicurezza: come l'intelligenza artificiale sta cambiando; I fornitori di olio di palma dell’UE si trovano ad affrontare denunce · Un cittadino russo viene condannato a più di 8 anni di prigione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-20 16:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Adolescenti francesi arrestati per aver sventato un attacco terroristico al quartier generale del partito di Mélenchon](https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il ministro degli Interni francese ha detto che anche altri funzionari politici e mezzi di informazione sono stati presi di mira dai sospettati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Decine di migliaia di sostenitori di Hezbollah organizzano una protesta di massa nel centro di Beirut](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La protesta dei sostenitori del gruppo armato si inserisce nel contesto del peggior confronto con lo Stato libanese degli ultimi due decenni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Dal Parmesan al Montepulciano, cosa prevede la nuova legge agricola Usa](https://www.ansa.it/sito/notizie/economia/2026/12/20/dal-parmesan-al-montepulciano-cosa-prevede-la-nuova-legge-agricola-usa_c9be3ca1-2fe5-4d1e-b85d-bd1edc90eec2.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** La difesa dei 'nomi comuni' a scapito di Dop e Igp preoccupa l'Europa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🏦 Mercati Globali` [Le scarpe da corsa sono in forte espansione. Wall Street non viene venduta](https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La corsa è stata un aspetto positivo nel settore delle calzature, ma i titoli di alcune aziende che hanno visto una crescita nella categoria sono rimasti indietro quest’anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-20 15:00 CET`_

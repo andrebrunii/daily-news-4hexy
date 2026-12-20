@@ -729,7 +729,11 @@
     "ffacd1006cef12bd": "2026-12-20",
     "dc0f68dc251b56d3": "2026-12-20",
     "f40fa02a8fa96ae0": "2026-12-20",
-    "0f1b260e4404849e": "2026-12-20"
+    "0f1b260e4404849e": "2026-12-20",
+    "e91d6c96d0836f5b": "2026-12-20",
+    "e74fbe0168786f3a": "2026-12-20",
+    "9a9d346d2acc709d": "2026-12-20",
+    "b07f9cce1d27daed": "2026-12-20"
   },
   "stories": [
     {
@@ -10233,6 +10237,58 @@
       "content_hash": "bd30fc11070457a3",
       "title_tokens": "coldiretti complice der italy legalizzano leyen tarocchi usa von",
       "all_tokens": "coldiretti complice der furto identità inaccettabile italy legalizzano leyen multinazionali tarocchi usa valore vantaggio von",
+      "update_count": 0
+    },
+    {
+      "key": "e91d6c96d0836f5b",
+      "url_norm": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 16:00 CET",
+      "published_iso": "2026-12-20T16:00:00",
+      "title_orig": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
+      "title_it": "Adolescenti francesi arrestati per aver sventato un attacco terroristico al quartier generale del partito di Mélenchon",
+      "content_hash": "f5632a8fd4ed2a91",
+      "title_tokens": "adolescenti arrestati arrested attacco attack aver francesi french generale mélenchon partito party quartier sventato teenagers terror terroristico thwarted",
+      "all_tokens": "adolescenti arrestati arrested attacco attack aver detto france francese francesi french funzionari generale informazione interior interni media mezzi minister ministro mira mélenchon officials outlets partito party political politici presi quartier sospettati suspects sventato targeted teenagers terror terroristico thwarted",
+      "update_count": 0
+    },
+    {
+      "key": "e74fbe0168786f3a",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 16:00 CET",
+      "published_iso": "2026-12-20T16:00:00",
+      "title_orig": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "title_it": "Decine di migliaia di sostenitori di Hezbollah organizzano una protesta di massa nel centro di Beirut",
+      "content_hash": "c91931766a1c3028",
+      "title_tokens": "beirut central centro decine hezbollah mass massa migliaia organizzano protest protesta sostenitori stage supporters tens thousands",
+      "all_tokens": "almost armato armed beirut central centro comes confrontation confronto contesto decades decenni decine due group gruppo hezbollah inserisce lebanese libanese mass massa migliaia organizzano peggior protest protesta sostenitori stage supporters tens thousands ultimi worst",
+      "update_count": 0
+    },
+    {
+      "key": "9a9d346d2acc709d",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/20/dal-parmesan-al-montepulciano-cosa-prevede-la-nuova-legge-agricola-usa_c9be3ca1-2fe5-4d1e-b85d-bd1edc90eec2.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 16:00 CET",
+      "published_iso": "2026-12-20T16:00:00",
+      "title_orig": "Dal Parmesan al Montepulciano, cosa prevede la nuova legge agricola Usa",
+      "title_it": "Dal Parmesan al Montepulciano, cosa prevede la nuova legge agricola Usa",
+      "content_hash": "8bd698c9654ebc9f",
+      "title_tokens": "agricola cosa legge montepulciano parmesan prevede usa",
+      "all_tokens": "agricola comuni cosa difesa dop europa igp legge montepulciano nomi parmesan preoccupa prevede scapito usa",
+      "update_count": 0
+    },
+    {
+      "key": "b07f9cce1d27daed",
+      "url_norm": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 16:00 CET",
+      "published_iso": "2026-12-20T16:00:00",
+      "title_orig": "Running shoes are booming. Wall Street isn't sold",
+      "title_it": "Le scarpe da corsa sono in forte espansione. Wall Street non viene venduta",
+      "content_hash": "7bd128e36e372087",
+      "title_tokens": "booming corsa espansione forte isn running scarpe shoes sold street venduta viene wall",
+      "all_tokens": "alcune aspetto aziende booming bright calzature categoria category companies corsa crescita espansione footwear forte growth indietro industry isn lagged positivo quest rimasti running scarpe seeing settore shoes sold spot stocks street titoli venduta viene visto wall",
       "update_count": 0
     }
   ]
