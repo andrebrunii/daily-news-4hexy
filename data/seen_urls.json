@@ -689,7 +689,11 @@
     "36ddd34a828c88f8": "2026-12-20",
     "349ecaeabfb90108": "2026-12-20",
     "3ff65338ad8b1f41": "2026-12-20",
-    "571e2fbbe6bcbd14": "2026-12-20"
+    "571e2fbbe6bcbd14": "2026-12-20",
+    "9f0134f312cc138e": "2026-12-20",
+    "1f3beffc6e9874eb": "2026-12-20",
+    "45badd2bd2715fd3": "2026-12-20",
+    "2b33fe85b55defd9": "2026-12-20"
   },
   "stories": [
     {
@@ -9686,6 +9690,58 @@
       "content_hash": "039627118c3e25d1",
       "title_tokens": "addio goodbye grow metal metallo plastic plastica resistenza rivaleggia rivals scientists scienziati strength supermaterial supermateriale sviluppano termini",
       "all_tokens": "addio advanced alcuni alternative alternatives applications applicazioni avanzata bacteria batteri biodegradabili biodegradable breakthrough coltivare electronics elettronica engineered everyday flessibili flexible foldable generation generazione goodbye grow imballaggi materiali materials metal metalli metallo metals packaging pieghevoli plastic plastica plastics potrebbe progettato quotidiano ranging remain resistenti resistenza rimangono rivaleggia rivals sbloccare scientists scienziati sostenibili strength strong supermaterial supermateriale sustainable sviluppano svolta termini transparent trasparenti unlock uso vanno",
+      "update_count": 0
+    },
+    {
+      "key": "9f0134f312cc138e",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 06:00 CET",
+      "published_iso": "2026-12-20T06:00:00",
+      "title_orig": "Police officers injured as Israel anti-government protests turn violent",
+      "title_it": "Agenti di polizia feriti mentre le proteste antigovernative israeliane diventano violente",
+      "content_hash": "852b7659c3a005be",
+      "title_tokens": "agenti anti antigovernative diventano feriti government injured israel israeliane officers police polizia proteste protests turn violent violente",
+      "all_tokens": "agenti anti antigovernative appelli aviv benjamin calls dell diventano feriti following former government injured israel israeliane migliaia minister ministro netanyahu officers persone piazza police polizia prime primo proteste protests scese seguito streets tel thousands turn violent violente",
+      "update_count": 0
+    },
+    {
+      "key": "1f3beffc6e9874eb",
+      "url_norm": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 06:00 CET",
+      "published_iso": "2026-12-20T06:00:00",
+      "title_orig": "State Department takes systems offline amid cybersecurity investigation",
+      "title_it": "Il Dipartimento di Stato mette i sistemi offline durante le indagini sulla sicurezza informatica",
+      "content_hash": "1bf36fea64de979f",
+      "title_tokens": "cybersecurity department dipartimento durante indagini informatica investigation mette offline sicurezza sistemi systems",
+      "all_tokens": "active arresto attivamente avviene comes critical critico cybersecurity department difetto dipartimento durante exploitation flaw indagini informatica investigation mette momento offline sfruttato shutdown sicurezza sistemi systems viene windows",
+      "update_count": 0
+    },
+    {
+      "key": "45badd2bd2715fd3",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-alla-riapertura-della-rottamazione-quinquies-per-gli-enti-locali_f1f9ae1f-0108-45a8-9a46-67288224c1c9.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 06:00 CET",
+      "published_iso": "2026-12-20T06:00:00",
+      "title_orig": "Manovra, ok alla riapertura della rottamazione quinquies per gli enti locali",
+      "title_it": "Manovra, ok alla riapertura della rottamazione quinquies per gli enti locali",
+      "content_hash": "0b7b9a5919d2b5fd",
+      "title_tokens": "enti locali manovra quinquies riapertura rottamazione",
+      "all_tokens": "2027 adottare comuni delibera dovranno enti locali manovra marzo quinquies regioni riapertura rottamazione",
+      "update_count": 0
+    },
+    {
+      "key": "2b33fe85b55defd9",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 06:00 CET",
+      "published_iso": "2026-12-20T06:00:00",
+      "title_orig": "Serbia seeks international help to investigate factory explosion",
+      "title_it": "La Serbia cerca aiuto internazionale per indagare sull'esplosione di una fabbrica",
+      "content_hash": "6994043a4917f8fd",
+      "title_tokens": "aiuto cerca esplosione explosion fabbrica factory help indagare international internazionale investigate seeks serbia sull",
+      "all_tokens": "accusano aiuto alcuna alleged americani any blame causa cause cerca escludere esplosione explosion fabbrica factory funzionari help indagare international internazionale investigate killed morte officials people persone ruling russe russian seeks serbia spie spies sull",
       "update_count": 0
     }
   ]
