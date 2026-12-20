@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 20 Dicembre 2026
 ### «I fornitori di olio di palma dell’UE si trovano ad affrontare denunce; Presidente Cuba avverte gli Usa, 'sarà l'inferno se ci attaccano · Un cittadino russo viene condannato a più di 8 anni di prigione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-20 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Oltre i chip: l’altra Etna Valley ha le fabbriche, ora cerca i mercati](https://www.ilsole24ore.com/art/ART_oltreichip-AJB6JeqC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Da Bronte alle Aci, dieci comuni contano 1.534 unità locali manifatturiere e 7.858 addetti. Dai dolci agli impianti per le grandi opere, le imprese della provincia di Catania puntano ai clienti dentro e fuori la Sicilia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[2] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Disordini a Tel Aviv nelle proteste anti-Eisenkot, 45 arresti e 43 agenti feriti](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-20 04:00 CET).
+  - 📌 **Sintesi:** L'autostrada Ayalon riaperta al traffico sei ore dopo la chiusura
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [S&P Global: dal 60% all'80% dei data center in India, il secondo mercato più grande dell'Asia, potrebbe trovarsi ad affrontare un elevato stress idrico in questo decennio, a causa della crescente reazione pubblica (Financial Times)](https://www.techmeme.com/261220/p9#a261220p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: S&P Global: dal 60% all'80% dei data center in India, il secondo mercato di data center più grande dell'Asia, potrebbe trovarsi ad affrontare un elevato stress idrico in questo decennio, con la crescente reazione pubblica - La carenza di acqua sottolinea l'ansia per la costruzione di infrastrutture di intelligenza artificiale - Quando il gruppo tecnologico statunitense Amazon ha iniziato a lavorare...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [Vance lancia un messaggio populista ai giovani conservatori divisi mentre la corsa al 2028 si infiamma](https://www.cnbc.com/2026/12/19/vance-young-conservatives.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Vance ha criticato ancora una volta l’establishment repubblicano per essersi avvicinato alle grandi imprese a scapito degli americani comuni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-20 08:00 CET`_
