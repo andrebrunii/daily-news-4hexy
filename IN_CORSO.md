@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-20 23:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Donald Tusk ha un “piano B”](https://www.ilpost.it/2026/12/20/donald-tusk-corte-costituzionale-polonia-veto/)** — *(Il Post)*
+  - 📌 **Sintesi:** Per superare i molti veti del presidente di estrema destra, il primo ministro polacco si è rivolto alla Corte costituzionale: non è detto che funzioni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Media, 'almeno un morto e 4 feriti durante proteste a Beirut'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/media-almeno-un-morto-e-4-feriti-durante-proteste-a-beirut_48f8ea00-014d-4f7d-a02e-82b573dcbd12.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'La vittima era un sostenitore di Hezbollah'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Reazione negativa al blocco di ricerca di preformazione LLM di Anthropic, che esenta i propri modelli: i critici dicono che soffoca la concorrenza, rende il mondo meno sicuro e altro ancora (Tejas Kumar/Tejas's Blog)](https://www.techmeme.com/261220/p18#a261220p18)** — *(Techmeme)*
+  - 📌 **Sintesi:** Tejas Kumar / Blog di Tejas: Contraccolpo al blocco di ricerca sulla preformazione LLM di Anthropic, che esenta i propri modelli: i critici affermano che soffoca la concorrenza, rende il mondo meno sicuro e altro ancora - Il 18 dicembre 2026, Anthropic ha annunciato che il suo prossimo modello Claude Opus bloccherà il lavoro su come grandi modelli linguistici (LLM)...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [SpaceX interrompe il volo di prova di Starship, il razzo più grande mai volato](https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-20 22:00 CET).
+  - 📌 **Sintesi:** SpaceX ha interrotto il tentativo di lancio dopo aver riscontrato una perdita nel sistema di propellente lato terra del razzo, ha detto un rappresentante dell'azienda.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-20 22:00 CET`_

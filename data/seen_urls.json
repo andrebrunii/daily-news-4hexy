@@ -756,7 +756,11 @@
     "d87aeb583f637beb": "2026-12-20",
     "706f28abc9ac6d82": "2026-12-20",
     "86e413034557d236": "2026-12-20",
-    "ca3045c4ec8941e1": "2026-12-20"
+    "ca3045c4ec8941e1": "2026-12-20",
+    "cf45391e114e87ae": "2026-12-20",
+    "dae37417c3463aaf": "2026-12-20",
+    "05a334987c210c39": "2026-12-20",
+    "161f6ecc595a9001": "2026-12-20"
   },
   "stories": [
     {
@@ -10578,13 +10582,52 @@
       "key": "ca3045c4ec8941e1",
       "url_norm": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
       "date": "2026-12-20",
-      "published_at": "2026-12-20 22:00 CET",
-      "published_iso": "2026-12-20T22:00:00",
+      "published_at": "2026-12-20 23:00 CET",
+      "published_iso": "2026-12-20T23:00:00",
       "title_orig": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
-      "title_it": "SpaceX si prepara a lanciare un nuovo volo di prova di Starship, il razzo più grande mai volato",
-      "content_hash": "228ec35c350a12ad",
-      "title_tokens": "ever flight flown grande lanciare largest launch mai prepara prepares prova razzo rocket spacex starship test volato volo",
-      "all_tokens": "avrà both entrambe ever fasi flight flown grande lanciare largest launch mai mark prepara prepares prova razzo recovered recuperato rocket same segnerà spacex stages starship successful successo test volato volo",
+      "title_it": "SpaceX interrompe il volo di prova di Starship, il razzo più grande mai volato",
+      "content_hash": "4b8786c18de6431b",
+      "title_tokens": "aborts ever flight flown grande interrompe lanciare largest launch mai prepara prepares prova razzo rocket spacex starship test volato volo",
+      "all_tokens": "aborted aborts attempt aver avrà azienda both company dell detto entrambe ever fasi finding flight flown grande ground interrompe interrotto lanciare lancio largest lato launch leak mai mark perdita prepara prepares propellant propellente prova rappresentante razzo recovered recuperato representative riscontrato rocket same segnerà side sistema spacex stages starship successful successo system tentativo terra test volato volo",
+      "update_count": 1
+    },
+    {
+      "key": "cf45391e114e87ae",
+      "url_norm": "https://www.ilpost.it/2026/12/20/donald-tusk-corte-costituzionale-polonia-veto",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 23:00 CET",
+      "published_iso": "2026-12-20T23:00:00",
+      "title_orig": "Donald Tusk ha un “piano B”",
+      "title_it": "Donald Tusk ha un “piano B”",
+      "content_hash": "1ea7f0015153eb32",
+      "title_tokens": "donald piano tusk",
+      "all_tokens": "corte costituzionale destra detto donald estrema funzioni ministro piano polacco presidente primo rivolto superare tusk veti",
+      "update_count": 0
+    },
+    {
+      "key": "dae37417c3463aaf",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/media-almeno-un-morto-e-4-feriti-durante-proteste-a-beirut_48f8ea00-014d-4f7d-a02e-82b573dcbd12.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 23:00 CET",
+      "published_iso": "2026-12-20T23:00:00",
+      "title_orig": "Media, 'almeno un morto e 4 feriti durante proteste a Beirut'",
+      "title_it": "Media, 'almeno un morto e 4 feriti durante proteste a Beirut'",
+      "content_hash": "5e81eae931123bbc",
+      "title_tokens": "almeno beirut durante feriti media morto proteste",
+      "all_tokens": "almeno beirut durante feriti hezbollah media morto proteste sostenitore vittima",
+      "update_count": 0
+    },
+    {
+      "key": "05a334987c210c39",
+      "url_norm": "https://www.techmeme.com/261220/p18",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 23:00 CET",
+      "published_iso": "2026-12-20T23:00:00",
+      "title_orig": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog)",
+      "title_it": "Reazione negativa al blocco di ricerca di preformazione LLM di Anthropic, che esenta i propri modelli: i critici dicono che soffoca la concorrenza, rende il mondo meno sicuro e altro ancora (Tejas Kumar/Tejas's Blog)",
+      "content_hash": "d96c0b3b6db39f4b",
+      "title_tokens": "anthropic backlash blocco block blog competition concorrenza critici critics esenta exempts kumar less llm meno modelli models mondo negativa own preformazione pretraining propri reazione rende research ricerca safe sicuro soffoca stifles tejas world",
+      "all_tokens": "2026 affermano announced annunciato anthropic backlash bloccherà blocco block blog claude competition concorrenza contraccolpo critici critics december dicembre esenta exempts grandi kumar language large lavoro less linguistici llm llms meno model modelli modello models mondo negativa opus own preformazione pretraining propri prossimo reazione rende research ricerca safe sicuro soffoca stifles tejas work world",
       "update_count": 0
     }
   ]
