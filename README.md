@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 20 Dicembre 2026
 ### «Domenica sulla sicurezza: come l'intelligenza artificiale sta cambiando; I fornitori di olio di palma dell’UE si trovano ad affrontare denunce · Un cittadino russo viene condannato a più di 8 anni di prigione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-20 12:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [4 morti e decine di feriti in seguito agli attacchi russi sulla città ucraina](https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** La notizia degli attacchi è arrivata mentre Mosca accusava ancora una volta Kiev di aver colpito il ponte Kerch, strategicamente importante in Crimea.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌍 Geopolitica & Mondo` [Media Israele, operazione ieri in Cisgiordania ha sventato un 'attacco complesso'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/media-israele-operazione-ieri-in-cisgiordania-ha-sventato-un-attacco-complesso_5a34b29d-9024-4be9-822a-7af9dea93bfe.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Imminente e diconducibile a Hamas. Ma Idf smentisce che fosse dell'entità del 7 ottobre'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `💶 Macro & Finanza UE` [Fisco sempre più digitale, dalla precompilata all'Ia](https://www.ansa.it/sito/notizie/economia/2026/12/20/fisco-sempre-piu-digitale-dalla-precompilata-allia_03b543d4-81c7-4de8-8d24-c1c3b9aa8ccd.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Fisco Oggi, nel rapporto Ocse le trasformazioni per i contribuenti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Sterling, che offre abbonamenti di ricerca azionaria AI di 30 dollari al mese per gli investitori al dettaglio, ha raccolto un capitale iniziale di 30 milioni di dollari con una valutazione di 125 milioni di dollari guidata da Lightspeed e Ribbit (Natalie Breymeyer/Axios)](https://www.techmeme.com/261220/p5#a261220p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Natalie Breymeyer / Axios: Sterling, che offre abbonamenti di 30 dollari al mese per la ricerca azionaria sull'intelligenza artificiale per gli investitori al dettaglio, ha raccolto un seed di 30 milioni di dollari con una valutazione di 125 milioni di dollari guidata da Lightspeed e Ribbit — Sterling, che offre ricerche azionarie sull'intelligenza artificiale per gli investitori al dettaglio, ha raccolto un seed di 30 milioni di dollari con una valutazione post-money di 125 milioni di dollari, dice in esclusiva ad Axios il CEO Alek Safarov.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-20 11:00 CET`_

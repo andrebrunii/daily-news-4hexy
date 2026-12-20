@@ -713,7 +713,11 @@
     "0f188900f13d75e8": "2026-12-20",
     "fbef5b23fdf0ab07": "2026-12-20",
     "b6f0db9a3892d9f9": "2026-12-20",
-    "5282e2a1ef8f972a": "2026-12-20"
+    "5282e2a1ef8f972a": "2026-12-20",
+    "fe1a565af3777d6f": "2026-12-20",
+    "b4d6b6e47017edbf": "2026-12-20",
+    "dceebc9f27570a17": "2026-12-20",
+    "733541ade95e4cbb": "2026-12-20"
   },
   "stories": [
     {
@@ -10009,6 +10013,58 @@
       "content_hash": "3d755389155da313",
       "title_tokens": "artificiale asia base consortium consorzio due fisici foundation giapponese guidato honda intelligenza japanese led modelli models nikkei noetra others outperform physical qwen3 releases rilascia softbank sony sovereign sovrano superano",
       "all_tokens": "applications applicazioni artificial artificiale asia base consortium consorzio developed due fisica fisiche fisici foundation giapponese guidato honda intelligence intelligenza japanese led modelli models nikkei noetra others outperform physical qwen3 releases rilascia robot robots softbank sony sovereign sovrano superano sviluppato tokyo",
+      "update_count": 0
+    },
+    {
+      "key": "fe1a565af3777d6f",
+      "url_norm": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 12:00 CET",
+      "published_iso": "2026-12-20T12:00:00",
+      "title_orig": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+      "title_it": "4 morti e decine di feriti in seguito agli attacchi russi sulla città ucraina",
+      "content_hash": "b99c1c5a247c85c0",
+      "title_tokens": "attacchi città city dead decine dozens feriti following injured morti russi russian seguito strikes ucraina ukrainian",
+      "all_tokens": "accusava accused again arrivata attacchi attacks aver bridge came città city colpito crimea dead decine dozens feriti following hitting important importante injured kerch kiev kyiv morti mosca moscow notizia once ponte russi russian seguito strategically strategicamente strikes ucraina ukrainian",
+      "update_count": 0
+    },
+    {
+      "key": "b4d6b6e47017edbf",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/media-israele-operazione-ieri-in-cisgiordania-ha-sventato-un-attacco-complesso_5a34b29d-9024-4be9-822a-7af9dea93bfe.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 12:00 CET",
+      "published_iso": "2026-12-20T12:00:00",
+      "title_orig": "Media Israele, operazione ieri in Cisgiordania ha sventato un 'attacco complesso'",
+      "title_it": "Media Israele, operazione ieri in Cisgiordania ha sventato un 'attacco complesso'",
+      "content_hash": "fc1bcc334bc0a5db",
+      "title_tokens": "attacco cisgiordania complesso israele media operazione sventato",
+      "all_tokens": "attacco cisgiordania complesso dell diconducibile entità fosse hamas idf imminente israele media operazione ottobre smentisce sventato",
+      "update_count": 0
+    },
+    {
+      "key": "dceebc9f27570a17",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/20/fisco-sempre-piu-digitale-dalla-precompilata-allia_03b543d4-81c7-4de8-8d24-c1c3b9aa8ccd.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 12:00 CET",
+      "published_iso": "2026-12-20T12:00:00",
+      "title_orig": "Fisco sempre più digitale, dalla precompilata all'Ia",
+      "title_it": "Fisco sempre più digitale, dalla precompilata all'Ia",
+      "content_hash": "32fec8a70ee5f155",
+      "title_tokens": "digitale fisco precompilata",
+      "all_tokens": "contribuenti digitale fisco ocse precompilata rapporto trasformazioni",
+      "update_count": 0
+    },
+    {
+      "key": "733541ade95e4cbb",
+      "url_norm": "https://www.techmeme.com/261220/p5",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 12:00 CET",
+      "published_iso": "2026-12-20T12:00:00",
+      "title_orig": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit (Natalie Breymeyer/Axios)",
+      "title_it": "Sterling, che offre abbonamenti di ricerca azionaria AI di 30 dollari al mese per gli investitori al dettaglio, ha raccolto un capitale iniziale di 30 milioni di dollari con una valutazione di 125 milioni di dollari guidata da Lightspeed e Ribbit (Natalie Breymeyer/Axios)",
+      "content_hash": "52c08febdcd820a5",
+      "title_tokens": "125 125m 30m abbonamenti axios azionaria breymeyer capitale dettaglio dollari guidata iniziale investitori investors led lightspeed mese milioni natalie offers offre raccolto raised research retail ribbit ricerca seed sterling stock subscriptions valuation valutazione",
+      "all_tokens": "125 125m 30m abbonamenti alek artificiale axios azionaria azionarie breymeyer capitale ceo dettaglio dollari esclusiva exclusively guidata iniziale intelligenza investitori investors led lightspeed mese milioni million money natalie offers offre post raccolto raised research retail ribbit ricerca ricerche safarov seed sterling stock subscriptions sull valuation valutazione",
       "update_count": 0
     }
   ]
