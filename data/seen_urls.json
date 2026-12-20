@@ -725,7 +725,11 @@
     "bd6b12b3bfab0713": "2026-12-20",
     "b6e41f30cbd429d8": "2026-12-20",
     "932d77b21784e8d1": "2026-12-20",
-    "6772d66497c60ca2": "2026-12-20"
+    "6772d66497c60ca2": "2026-12-20",
+    "ffacd1006cef12bd": "2026-12-20",
+    "dc0f68dc251b56d3": "2026-12-20",
+    "f40fa02a8fa96ae0": "2026-12-20",
+    "0f1b260e4404849e": "2026-12-20"
   },
   "stories": [
     {
@@ -10177,6 +10181,58 @@
       "content_hash": "6e2cd469c191082d",
       "title_tokens": "2026 answer caldo causato cosa drove extraordinary heat niño part risposta storms straordinari tempeste",
       "all_tokens": "2026 air answer aria average caldo causato celsius cosa dell drove entire extraordinary global globale heat intero media mese niño part risposta storms straordinari superficiale superiore surface temperatura temperature tempeste",
+      "update_count": 0
+    },
+    {
+      "key": "ffacd1006cef12bd",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/media-liran-chiudera-martedi-gli-uffici-pubblici-per-risparmiare-energia_ab677713-bb9e-4c5f-9a6e-9699db887d42.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 15:00 CET",
+      "published_iso": "2026-12-20T15:00:00",
+      "title_orig": "Media, l'Iran chiuderà martedì gli uffici pubblici per risparmiare energia",
+      "title_it": "Media, l'Iran chiuderà martedì gli uffici pubblici per risparmiare energia",
+      "content_hash": "3466e1a74a66c8b2",
+      "title_tokens": "chiuderà energia iran martedì media pubblici risparmiare uffici",
+      "all_tokens": "alcune banche chiuderà chiuse energia iran martedì media pubblici risparmiare uffici",
+      "update_count": 0
+    },
+    {
+      "key": "dc0f68dc251b56d3",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 15:00 CET",
+      "published_iso": "2026-12-20T15:00:00",
+      "title_orig": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "title_it": "Le Maldive affermano di avere documenti che dimostrano rivendicazioni storiche sulle Isole Chagos",
+      "content_hash": "b17120190fa9a01c",
+      "title_tokens": "affermano chagos claim dimostrano documenti documents historic islands isole maldive maldives rivendicazioni showing storiche",
+      "all_tokens": "16th affermano affermazione century chagos claim dating dimostrano documenti documents government governo historic islands isole maldive maldives releases rilascia risalenti rivendicazioni secolo showing sostengano sostiene storica storiche support xvi",
+      "update_count": 0
+    },
+    {
+      "key": "f40fa02a8fa96ae0",
+      "url_norm": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 15:00 CET",
+      "published_iso": "2026-12-20T15:00:00",
+      "title_orig": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "title_it": "Gli Houthi, sostenuti dall’Iran, attaccano la compagnia del gas di Jeddah, afferma la coalizione guidata dall’Arabia Saudita",
+      "content_hash": "bfa8108a7d830ea5",
+      "title_tokens": "arabia attaccano backed coalition coalizione compagnia company dall gas guidata houthi houthis iran jeddah led saudi saudita sostenuti strike",
+      "all_tokens": "affermato arabia arabian attaccano backed città city coalition coalizione colpito compagnia company dall drone gas guidata houthi houthis iran jeddah khazeen led liquefatto liquefied nell occidentale petroleum petrolio port portuale saudi saudita sostenuti strike struck western",
+      "update_count": 0
+    },
+    {
+      "key": "0f1b260e4404849e",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/20/coldiretti-gli-usa-legalizzano-i-tarocchi-del-made-in-italy-von-der_a783d4aa-e114-4a42-b5ac-9c2d5ac3c5b8.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 15:00 CET",
+      "published_iso": "2026-12-20T15:00:00",
+      "title_orig": "Coldiretti, gli Usa legalizzano i tarocchi del made in Italy, von der Leyen complice",
+      "title_it": "Coldiretti, gli Usa legalizzano i tarocchi del made in Italy, von der Leyen complice",
+      "content_hash": "bd30fc11070457a3",
+      "title_tokens": "coldiretti complice der italy legalizzano leyen tarocchi usa von",
+      "all_tokens": "coldiretti complice der furto identità inaccettabile italy legalizzano leyen multinazionali tarocchi usa valore vantaggio von",
       "update_count": 0
     }
   ]

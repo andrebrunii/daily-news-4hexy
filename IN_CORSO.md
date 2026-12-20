@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 20 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-20 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Media, l'Iran chiuderà martedì gli uffici pubblici per risparmiare energia](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/media-liran-chiudera-martedi-gli-uffici-pubblici-per-risparmiare-energia_ab677713-bb9e-4c5f-9a6e-9699db887d42.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Tv di stato: 'Chiuse anche alcune banche'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[2] `🌐 Scacchiere Globale` [Le Maldive affermano di avere documenti che dimostrano rivendicazioni storiche sulle Isole Chagos](https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il suo governo rilascia documenti risalenti al XVI secolo che sostiene sostengano l'affermazione storica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [Gli Houthi, sostenuti dall’Iran, attaccano la compagnia del gas di Jeddah, afferma la coalizione guidata dall’Arabia Saudita](https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La coalizione ha affermato che il drone ha colpito la compagnia di gas di petrolio liquefatto Khazeen nella città portuale di Jeddah, nell'Arabia Saudita occidentale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[4] `💶 Macro & Finanza UE` [Coldiretti, gli Usa legalizzano i tarocchi del made in Italy, von der Leyen complice](https://www.ansa.it/sito/notizie/economia/2026/12/20/coldiretti-gli-usa-legalizzano-i-tarocchi-del-made-in-italy-von-der_a783d4aa-e114-4a42-b5ac-9c2d5ac3c5b8.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Inaccettabile il furto di identità e di valore a vantaggio delle multinazionali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-20 14:00 CET`_
