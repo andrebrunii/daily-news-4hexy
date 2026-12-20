@@ -677,7 +677,11 @@
     "42a4df578aecc573": "2026-12-20",
     "90311c3e4ff27822": "2026-12-20",
     "14e9d4d7327087a4": "2026-12-20",
-    "0f2fc2602350d915": "2026-12-20"
+    "0f2fc2602350d915": "2026-12-20",
+    "a5f3d256693de7d0": "2026-12-20",
+    "598e221e06c9eafb": "2026-12-20",
+    "c4c24cf32ee9cb10": "2026-12-20",
+    "283f79c28f1dfc35": "2026-12-20"
   },
   "stories": [
     {
@@ -9518,6 +9522,58 @@
       "content_hash": "9a5447e49381a1c7",
       "title_tokens": "arresto battute career catapultato catapulted professionale scientists scienziati setbacks success successo",
       "all_tokens": "arresto battute building carattere career catapultato catapulted character childhood costruzione diagnosticata dislessia dyslexia elenco esami exam failures fallimenti incombono infantili large list loom nada negative negativi obstacles ostacoli piano pianoforte professionale raccontati results risultati scientists scienziati setbacks soufi success successo undiagnosed",
+      "update_count": 0
+    },
+    {
+      "key": "a5f3d256693de7d0",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/20/allerta-tempesta-negli-usa-a-natale-traffico-piu-intenso-degli-ultimi_8f656b5e-725a-4bd9-8109-7ee9f100051f.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 03:00 CET",
+      "published_iso": "2026-12-20T03:00:00",
+      "title_orig": "Allerta tempesta negli Usa a Natale, 'traffico più intenso degli ultimi 20 anni'",
+      "title_it": "Allerta tempesta negli Usa a Natale, 'traffico più intenso degli ultimi 20 anni'",
+      "content_hash": "aac05d21137975a1",
+      "title_tokens": "allerta intenso natale tempesta traffico ultimi usa",
+      "all_tokens": "allerta forti intenso milioni natale neve persone potrebbero rallentare spostamenti tempesta temporali traffico ultimi usa vento",
+      "update_count": 0
+    },
+    {
+      "key": "598e221e06c9eafb",
+      "url_norm": "https://www.politico.eu/article/eu-palm-oil-human-rights-deforestation-complaints-new-rules",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 03:00 CET",
+      "published_iso": "2026-12-20T03:00:00",
+      "title_orig": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
+      "title_it": "I fornitori di olio di palma dell’UE si trovano ad affrontare denunce in materia di diritti umani e deforestazione mentre si profilano nuove regole",
+      "content_hash": "7961ee62d38451db",
+      "title_tokens": "affrontare complaints deforestation deforestazione dell denunce diritti face fornitori human loom materia oil olio palm palma profilano regole rights rules suppliers trovano umani",
+      "all_tokens": "abuses abusi acquistare affrontare approvvigionamento aziende blind buying catene chains chiudere companies complaints continuano deforestation deforestazione dell denunce diritti europea eye face fornitori human law legislazione longer loom materia molte occhio oil olio palm palma producers produttori profilano regole rights rischiosi risky rules sensi suppliers supply trovano turn umani",
+      "update_count": 0
+    },
+    {
+      "key": "c4c24cf32ee9cb10",
+      "url_norm": "https://www.techmeme.com/261219/p15",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 03:00 CET",
+      "published_iso": "2026-12-20T03:00:00",
+      "title_orig": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
+      "title_it": "Uno sguardo all'impianto di trattamento delle acque reflue di Shenzhen, alimentato dall'intelligenza artificiale, che tratta 100.000 tonnellate di liquami al giorno con solo sette dipendenti in loco, mentre impianti simili vengono lanciati in tutta la Cina (Gill Plimmer/Financial Times)",
+      "content_hash": "74f9bb975dccff64",
+      "title_tokens": "000 100 100k acque across alimentato artificiale china cina daily dall dipendenti financial gill impianti impianto intelligenza lanciati liquami loco look plant plants plimmer powered reflue roll sette seven sewage sguardo shenzhen similar simili site staff times tonnellate tons tratta trattamento treats tutta vengono wastewater",
+      "all_tokens": "000 100 100k acque across advances alimentato artificiale automated automatizzato china cina completamente country daily dall dipendenti evidenzia financial fully gill highlights idrica impianti impianto intelligenza lanciati liquami loco look paese plant plants plimmer powered progressi reflue roll sette seven sewage sguardo shenzhen similar simili site sotterraneo staff technology tecnologia times tonnellate tons tratta trattamento treats tutta underground vengono wastewater water",
+      "update_count": 0
+    },
+    {
+      "key": "283f79c28f1dfc35",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 03:00 CET",
+      "published_iso": "2026-12-20T03:00:00",
+      "title_orig": "Scientists reveal the hidden cost of losing weight too quickly",
+      "title_it": "Gli scienziati rivelano il costo nascosto della perdita di peso troppo rapida",
+      "content_hash": "bdee360d1403e4f9",
+      "title_tokens": "cost costo hidden losing nascosto perdita peso quickly rapida reveal rivelano scientists scienziati troppo weight",
+      "all_tokens": "accounted affect calorie colpire compared compromettendo compromising cost costo diet dieta discovered doppio early fat following fortemente grasso hidden indesiderato ipocalorica losing loss mean men moderata moderate muscle muscoli nascosto organi organs percentuale perdere perdita peso potentially potenzialmente potrebbe precoce proportion protein proteine qualcosa quickly rapida rappresentano researchers restricted reveal ricercatori rispetto rivelano sacrificare sacrificing scheletrici scientists scienziati scoperto seguono semplice severely significare skeletal troppo twice unwanted uomini velocemente vital vitali weight",
       "update_count": 0
     }
   ]

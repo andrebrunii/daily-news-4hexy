@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Domenica 20 Dicembre 2026
-### «Presidente Cuba avverte gli Usa, 'sarà l'inferno se ci attaccano; La First Lady Melania Trump definisce "bugie" le accuse · Un cittadino russo viene condannato a più di 8 anni di prigione»
+### «I fornitori di olio di palma dell’UE si trovano ad affrontare denunce; Presidente Cuba avverte gli Usa, 'sarà l'inferno se ci attaccano · Un cittadino russo viene condannato a più di 8 anni di prigione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-20 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Allerta tempesta negli Usa a Natale, 'traffico più intenso degli ultimi 20 anni'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/20/allerta-tempesta-negli-usa-a-natale-traffico-piu-intenso-degli-ultimi_8f656b5e-725a-4bd9-8109-7ee9f100051f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Neve, vento e forti temporali potrebbero rallentare gli spostamenti di milioni di persone
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇪🇺 Unione Europea & Policy` [I fornitori di olio di palma dell’UE si trovano ad affrontare denunce in materia di diritti umani e deforestazione mentre si profilano nuove regole](https://www.politico.eu/article/eu-palm-oil-human-rights-deforestation-complaints-new-rules/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Le aziende non possono più chiudere un occhio sugli abusi nelle catene di approvvigionamento di olio di palma ai sensi della legislazione europea, ma molte continuano ad acquistare da produttori rischiosi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Uno sguardo all'impianto di trattamento delle acque reflue di Shenzhen, alimentato dall'intelligenza artificiale, che tratta 100.000 tonnellate di liquami al giorno con solo sette dipendenti in loco, mentre impianti simili vengono lanciati in tutta la Cina (Gill Plimmer/Financial Times)](https://www.techmeme.com/261219/p15#a261219p15)** — *(Techmeme)*
+  - 📌 **Sintesi:** Gill Plimmer / Financial Times: Uno sguardo all'impianto per le acque reflue alimentato dall'intelligenza artificiale di Shenzhen, che tratta 100.000 tonnellate di liquami al giorno con solo sette dipendenti in loco, mentre impianti simili vengono lanciati in tutta la Cina — L'impianto sotterraneo completamente automatizzato per le acque reflue evidenzia i progressi del Paese nella tecnologia idrica
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🔭 Ricerca & Spazio` [Gli scienziati rivelano il costo nascosto della perdita di peso troppo rapida](https://www.sciencedaily.com/releases/2026/12/261216074037.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Perdere peso troppo velocemente potrebbe significare sacrificare qualcosa di più del semplice grasso indesiderato. I ricercatori hanno scoperto che le proteine ​​rappresentano più del doppio della percentuale di perdita di peso precoce negli uomini che seguono una dieta fortemente ipocalorica rispetto a una dieta più moderata. Questa perdita potrebbe colpire i muscoli scheletrici e gli organi vitali, compromettendo potenzialmente...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-20 02:00 CET`_
