@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 20 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-20 07:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Additive 3D, la startup navarra che stampa organi 3D realistici per allenare i chirurghi](https://it.euronews.com/2026/12/20/additive-3d-la-startup-navarra-che-stampa-organi-3d-realistici-per-allenare-i-chirurghi)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** In un'intervista a Euronews, Pablo Larumbe e Álvaro Santamaría spiegano come usano un sistema di IA che analizza immagini mediche per ricreare organi umani con polimeri, silicone, idrogel e una stampante 3D, per scopi formativi e clinici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[2] `🌍 Geopolitica & Mondo` [Violenza e scene di nudo, l'Iran vieta Gta 6](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/violenza-e-scene-di-nudo-liran-vieta-gta-6_c8c5f0a4-a87e-457d-8d2a-193143228a75.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo ha deciso l'ente iraniano di regolamentazione dei videogiochi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Il Ministero della Difesa britannico collabora con la startup di intelligenza artificiale Valarian con sede a Londra per costruire un sistema sicuro per archiviare e condividere informazioni militari sensibili (Sylvia Pfeifer/Financial Times)](https://www.techmeme.com/261220/p2#a261220p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sylvia Pfeifer / Financial Times: Il Ministero della Difesa britannico collabora con la startup londinese di intelligenza artificiale Valarian per costruire un sistema sicuro per archiviare e condividere informazioni militari sensibili: l'accordo del governo britannico con Valarian arriva in un momento in cui aumentano le preoccupazioni sulla dipendenza da fornitori stranieri e sulla preparazione ai conflitti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🏛️ Filosofia & Idee` [La rivendicazione di Ernst Mach?](https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** La fisica è destinata a descrivere la realtà o solo ciò che osserviamo? Il suo litigio esplosivo con Max Planck potrebbe finalmente essere risolto
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-20 06:00 CET`_

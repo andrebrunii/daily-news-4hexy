@@ -693,7 +693,11 @@
     "9f0134f312cc138e": "2026-12-20",
     "1f3beffc6e9874eb": "2026-12-20",
     "45badd2bd2715fd3": "2026-12-20",
-    "2b33fe85b55defd9": "2026-12-20"
+    "2b33fe85b55defd9": "2026-12-20",
+    "1343f9eaa0bc1386": "2026-12-20",
+    "9530c982da26270b": "2026-12-20",
+    "44efdebc2d517637": "2026-12-20",
+    "5494cc5b2e7e0cc7": "2026-12-20"
   },
   "stories": [
     {
@@ -9742,6 +9746,58 @@
       "content_hash": "6994043a4917f8fd",
       "title_tokens": "aiuto cerca esplosione explosion fabbrica factory help indagare international internazionale investigate seeks serbia sull",
       "all_tokens": "accusano aiuto alcuna alleged americani any blame causa cause cerca escludere esplosione explosion fabbrica factory funzionari help indagare international internazionale investigate killed morte officials people persone ruling russe russian seeks serbia spie spies sull",
+      "update_count": 0
+    },
+    {
+      "key": "1343f9eaa0bc1386",
+      "url_norm": "https://it.euronews.com/2026/12/20/additive-3d-la-startup-navarra-che-stampa-organi-3d-realistici-per-allenare-i-chirurghi",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 07:00 CET",
+      "published_iso": "2026-12-20T07:00:00",
+      "title_orig": "Additive 3D, la startup navarra che stampa organi 3D realistici per allenare i chirurghi",
+      "title_it": "Additive 3D, la startup navarra che stampa organi 3D realistici per allenare i chirurghi",
+      "content_hash": "3997010378859e4c",
+      "title_tokens": "additive allenare chirurghi navarra organi realistici stampa startup",
+      "all_tokens": "additive allenare analizza chirurghi clinici euronews formativi idrogel immagini intervista larumbe mediche navarra organi pablo polimeri realistici ricreare santamaría scopi silicone sistema spiegano stampa stampante startup umani usano álvaro",
+      "update_count": 0
+    },
+    {
+      "key": "9530c982da26270b",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/violenza-e-scene-di-nudo-liran-vieta-gta-6_c8c5f0a4-a87e-457d-8d2a-193143228a75.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 07:00 CET",
+      "published_iso": "2026-12-20T07:00:00",
+      "title_orig": "Violenza e scene di nudo, l'Iran vieta Gta 6",
+      "title_it": "Violenza e scene di nudo, l'Iran vieta Gta 6",
+      "content_hash": "5bc2c95ad5640f88",
+      "title_tokens": "gta iran nudo scene vieta violenza",
+      "all_tokens": "deciso ente gta iran iraniano nudo regolamentazione scene videogiochi vieta violenza",
+      "update_count": 0
+    },
+    {
+      "key": "44efdebc2d517637",
+      "url_norm": "https://www.techmeme.com/261220/p2",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 07:00 CET",
+      "published_iso": "2026-12-20T07:00:00",
+      "title_orig": "The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information (Sylvia Pfeifer/Financial Times)",
+      "title_it": "Il Ministero della Difesa britannico collabora con la startup di intelligenza artificiale Valarian con sede a Londra per costruire un sistema sicuro per archiviare e condividere informazioni militari sensibili (Sylvia Pfeifer/Financial Times)",
+      "content_hash": "04f91d4027a774c1",
+      "title_tokens": "archiviare artificiale based britannico build collabora condividere costruire defence difesa financial information informazioni intelligenza london londra militari military ministero ministry partners pfeifer secure sede sensibili sensitive sharing sicuro sistema startup storing sylvia system times valarian",
+      "all_tokens": "accordo archiviare arriva artificiale aumentano based britannico build collabora comes concerns condividere conflict conflitti costruire deal defence difesa dipendenza financial foreign fornitori government governo increase information informazioni intelligenza londinese london londra militari military ministero ministry momento partners pfeifer preoccupazioni preparation preparazione reliance secure sede sensibili sensitive sharing sicuro sistema startup storing stranieri suppliers sylvia system times valarian",
+      "update_count": 0
+    },
+    {
+      "key": "5494cc5b2e7e0cc7",
+      "url_norm": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 07:00 CET",
+      "published_iso": "2026-12-20T07:00:00",
+      "title_orig": "The vindication of Ernst Mach?",
+      "title_it": "La rivendicazione di Ernst Mach?",
+      "content_hash": "dd2c89a7cd58cbb8",
+      "title_tokens": "ernst mach rivendicazione vindication",
+      "all_tokens": "ciò describe descrivere destinata ernst esplosivo explosive finally finalmente fisica litigio mach max meant observe osserviamo physics planck potrebbe quarrel reality realtà risolto rivendicazione settled vindication",
       "update_count": 0
     }
   ]
