@@ -669,7 +669,11 @@
     "dd1e53915c6419c1": "2026-12-20",
     "61087c899edbdf88": "2026-12-20",
     "935511c953e752d8": "2026-12-20",
-    "04c4a7496028676f": "2026-12-20"
+    "04c4a7496028676f": "2026-12-20",
+    "890b2cb90fcd8adb": "2026-12-20",
+    "81b7b9faa869f23b": "2026-12-20",
+    "9db16b98bc74484b": "2026-12-20",
+    "290d687cf24b8f80": "2026-12-20"
   },
   "stories": [
     {
@@ -9406,6 +9410,58 @@
       "content_hash": "e07b13f53c80cb14",
       "title_tokens": "entra esci espandere expand perspective prospettiva sensation sensazioni storia story tua your",
       "all_tokens": "abbia abilmente andate ascoltato avanti bringing cenate chatting chiacchierando cose despite dinner doesn emergere entra esci espandere espresso esserti expand expressed far feel fine fossero frustration frustrazione hearing hoped imagine immagina insieme lago lake move nonostante partner perspective phone present presenti prospettiva quite respond risponde scorso sensation sensazioni senti settimana skillfully speravi storia story tanto telefono things together tua tuo vorresti weekend wish your yourself",
+      "update_count": 0
+    },
+    {
+      "key": "890b2cb90fcd8adb",
+      "url_norm": "https://www.ilpost.it/2026/12/19/storia-camera-lord-riforme",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 01:00 CET",
+      "published_iso": "2026-12-20T01:00:00",
+      "title_orig": "Com’è che la Camera dei Lord britannica ha resistito finora",
+      "title_it": "Com’è che la Camera dei Lord britannica ha resistito finora",
+      "content_hash": "0ce1691e2966a8f3",
+      "title_tokens": "britannica camera com finora lord resistito",
+      "all_tokens": "andy britannica burnham camera com compresa conservato finora lord oppone poteri privilegi radicali resistito riforme secolo ultima",
+      "update_count": 0
+    },
+    {
+      "key": "81b7b9faa869f23b",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 01:00 CET",
+      "published_iso": "2026-12-20T01:00:00",
+      "title_orig": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "title_it": "La First Lady Melania Trump definisce \"bugie\" le accuse del repubblicano anti-Trump su Epstein",
+      "content_hash": "c0da8130490aed55",
+      "title_tokens": "accuse allegations anti bugie calls definisce epstein lady lies melania repubblicano republican trump",
+      "all_tokens": "accusato accuse accused allegations allowing anti because become bugie calls contained contenevano definisce donald embarrassing epstein essersi file files imbarazzanti information informazioni jeffrey lady lies massie melania moglie opposto pubblicazione public relating relativi repubblicano republican resisting thomas trump wife",
+      "update_count": 0
+    },
+    {
+      "key": "9db16b98bc74484b",
+      "url_norm": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 01:00 CET",
+      "published_iso": "2026-12-20T01:00:00",
+      "title_orig": "The Download: Changing Hollywood’s longevity narrative",
+      "title_it": "Il download: cambiare la narrativa della longevità di Hollywood",
+      "content_hash": "1b1ce7adde4881b9",
+      "title_tokens": "cambiare changing download hollywood longevity longevità narrativa narrative",
+      "all_tokens": "accade aged arrivato bad cambiare cattivi cercatori changing character ciò coppia couple daily demi desperate disperati dose download edition edizione età feriali flip fornisce going gruesome guys hollywood lengths livelli longevity longevità meglio mezza middle mondo moore narrativa narrative newsletter nostra personaggio poor povera provides quotidiana raccapriccianti rather ribaltare sceneggiatura script seekers solitamente substance technology tecnologia usually vuole wants weekday went world",
+      "update_count": 0
+    },
+    {
+      "key": "290d687cf24b8f80",
+      "url_norm": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 01:00 CET",
+      "published_iso": "2026-12-20T01:00:00",
+      "title_orig": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+      "title_it": "La polizia arresta centinaia di persone mentre le proteste antigovernative scoppiano in tutta la Francia durante la corsa al Natale",
+      "content_hash": "80697c8da313c56e",
+      "title_tokens": "across anti antigovernative arrest arresta centinaia christmas corsa durante erupt france francia government hundreds natale persone police polizia proteste protests rush scoppiano tutta",
+      "all_tokens": "000 across announced annunciato anti antigovernative arrest arresta centinaia christmas circa corsa dell deployment detto dispiegamento durante earlier erupt estimated forces forze france francia government hundreds interior interno ministero ministry natale people persone police polizia poliziotti precedenza proteste protests rush scese scoppiano security siano sicurezza stima strada streets tutta",
       "update_count": 0
     }
   ]

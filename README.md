@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Domenica 20 Dicembre 2026
-### «Presidente Cuba avverte gli Usa, 'sarà l'inferno se ci attaccano; Due attacchi informatici stanno mandando in crisi il Natale · Il download: l’anno dell’intelligenza artificiale in 10 classifiche»
+### «Presidente Cuba avverte gli Usa, 'sarà l'inferno se ci attaccano; La First Lady Melania Trump definisce "bugie" le accuse · Il download: l’anno dell’intelligenza artificiale in 10 classifiche»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-20 01:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Com’è che la Camera dei Lord britannica ha resistito finora](https://www.ilpost.it/2026/12/19/storia-camera-lord-riforme/)** — *(Il Post)*
+  - 📌 **Sintesi:** Da oltre un secolo si oppone alle riforme più radicali, compresa l'ultima di Andy Burnham, e ha conservato molti privilegi ma pochi poteri
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [La First Lady Melania Trump definisce "bugie" le accuse del repubblicano anti-Trump su Epstein](https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Thomas Massie aveva accusato Donald Trump di essersi opposto alla pubblicazione di file relativi a Jeffrey Epstein perché contenevano informazioni imbarazzanti su sua moglie.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `⚡ Futuro & Deep Tech` [Il download: cambiare la narrativa della longevità di Hollywood](https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. I cercatori di longevità sono solitamente i cattivi. Una coppia vuole ribaltare la sceneggiatura. Povera Demi Moore. O, meglio, il suo personaggio di mezza età in The Substance, che è arrivato a livelli disperati e raccapriccianti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [La polizia arresta centinaia di persone mentre le proteste antigovernative scoppiano in tutta la Francia durante la corsa al Natale](https://www.cnbc.com/2026/12/19/france-anti-government-protests.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Si stima che circa 73.000 persone siano scese in strada, ha detto il Ministero dell'Interno, che in precedenza aveva annunciato il dispiegamento di 70.000 tra poliziotti e forze di sicurezza.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-20 00:00 CET`_
