@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Domenica 20 Dicembre 2026
-### «Presidente Cuba avverte gli Usa, 'sarà l'inferno se ci attaccano; La First Lady Melania Trump definisce "bugie" le accuse · Il download: l’anno dell’intelligenza artificiale in 10 classifiche»
+### «Presidente Cuba avverte gli Usa, 'sarà l'inferno se ci attaccano; La First Lady Melania Trump definisce "bugie" le accuse · Un cittadino russo viene condannato a più di 8 anni di prigione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--20_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-20 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Continuano gli interventi per ristabilire l'ordine pubblico'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇮🇹 Italia & Esteri` [Il governo francese ha approvato la legge di bilancio evitando una crisi](https://www.ilpost.it/2026/12/19/approvazione-legge-bilancio-francia/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🤖 IA & Frontiera Tech` [Un cittadino russo viene condannato a più di 8 anni di prigione negli Stati Uniti per aver aiutato un gruppo sostenuto dal governo russo ad hackerare i sistemi di petrolio e gas negli Stati Uniti e in Europa (Ionut Arghire/SecurityWeek)](https://www.techmeme.com/261219/p16#a261219p16)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ionut Arghire / SecurityWeek: Un cittadino russo viene condannato a più di 8 anni di prigione negli Stati Uniti per aver aiutato un gruppo sostenuto dal governo russo ad hackerare sistemi di petrolio e gas negli Stati Uniti e in Europa — Artem Revenskii ha lavorato con Sector16, un gruppo sponsorizzato dal governo russo, in operazioni di hacking contro sistemi ICS e SCADA.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[4] `🧬 Scienza & Scoperte` [Le battute d'arresto che hanno catapultato questi 14 scienziati verso il successo professionale](https://www.nature.com/articles/d41586-026-04073-0)** — *(Nature Research)*
+  - 📌 **Sintesi:** La dislessia non diagnosticata, i fallimenti agli esami di pianoforte infantili e i risultati negativi incombono in questo elenco di ostacoli alla costruzione del carattere raccontati a Nada Soufi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-20 01:00 CET`_

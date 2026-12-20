@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 20 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--20-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-20 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Continuano gli interventi per ristabilire l'ordine pubblico'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇮🇹 Italia & Esteri` [Il governo francese ha approvato la legge di bilancio evitando una crisi](https://www.ilpost.it/2026/12/19/approvazione-legge-bilancio-francia/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🤖 IA & Frontiera Tech` [Un cittadino russo viene condannato a più di 8 anni di prigione negli Stati Uniti per aver aiutato un gruppo sostenuto dal governo russo ad hackerare i sistemi di petrolio e gas negli Stati Uniti e in Europa (Ionut Arghire/SecurityWeek)](https://www.techmeme.com/261219/p16#a261219p16)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ionut Arghire / SecurityWeek: Un cittadino russo viene condannato a più di 8 anni di prigione negli Stati Uniti per aver aiutato un gruppo sostenuto dal governo russo ad hackerare sistemi di petrolio e gas negli Stati Uniti e in Europa — Artem Revenskii ha lavorato con Sector16, un gruppo sponsorizzato dal governo russo, in operazioni di hacking contro sistemi ICS e SCADA.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[4] `🧬 Scienza & Scoperte` [Le battute d'arresto che hanno catapultato questi 14 scienziati verso il successo professionale](https://www.nature.com/articles/d41586-026-04073-0)** — *(Nature Research)*
+  - 📌 **Sintesi:** La dislessia non diagnosticata, i fallimenti agli esami di pianoforte infantili e i risultati negativi incombono in questo elenco di ostacoli alla costruzione del carattere raccontati a Nada Soufi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-20 01:00 CET`_

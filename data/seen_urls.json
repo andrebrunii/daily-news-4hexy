@@ -673,7 +673,11 @@
     "890b2cb90fcd8adb": "2026-12-20",
     "81b7b9faa869f23b": "2026-12-20",
     "9db16b98bc74484b": "2026-12-20",
-    "290d687cf24b8f80": "2026-12-20"
+    "290d687cf24b8f80": "2026-12-20",
+    "42a4df578aecc573": "2026-12-20",
+    "90311c3e4ff27822": "2026-12-20",
+    "14e9d4d7327087a4": "2026-12-20",
+    "0f2fc2602350d915": "2026-12-20"
   },
   "stories": [
     {
@@ -9462,6 +9466,58 @@
       "content_hash": "80697c8da313c56e",
       "title_tokens": "across anti antigovernative arrest arresta centinaia christmas corsa durante erupt france francia government hundreds natale persone police polizia proteste protests rush scoppiano tutta",
       "all_tokens": "000 across announced annunciato anti antigovernative arrest arresta centinaia christmas circa corsa dell deployment detto dispiegamento durante earlier erupt estimated forces forze france francia government hundreds interior interno ministero ministry natale people persone police polizia poliziotti precedenza proteste protests rush scese scoppiano security siano sicurezza stima strada streets tutta",
+      "update_count": 0
+    },
+    {
+      "key": "42a4df578aecc573",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 02:00 CET",
+      "published_iso": "2026-12-20T02:00:00",
+      "title_orig": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
+      "title_it": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
+      "content_hash": "303f4e529bcfcadf",
+      "title_tokens": "agenti arresti aviv disordini feriti israeliana polizia tel",
+      "all_tokens": "agenti arresti aviv continuano disordini feriti interventi israeliana ordine polizia pubblico ristabilire tel",
+      "update_count": 0
+    },
+    {
+      "key": "90311c3e4ff27822",
+      "url_norm": "https://www.ilpost.it/2026/12/19/approvazione-legge-bilancio-francia",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 02:00 CET",
+      "published_iso": "2026-12-20T02:00:00",
+      "title_orig": "Il governo francese ha approvato la legge di bilancio evitando una crisi",
+      "title_it": "Il governo francese ha approvato la legge di bilancio evitando una crisi",
+      "content_hash": "97ae20f55b4cdf03",
+      "title_tokens": "approvato bilancio crisi evitando francese governo legge",
+      "all_tokens": "approvato bilancio crisi evitando francese governo legge",
+      "update_count": 0
+    },
+    {
+      "key": "14e9d4d7327087a4",
+      "url_norm": "https://www.techmeme.com/261219/p16",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 02:00 CET",
+      "published_iso": "2026-12-20T02:00:00",
+      "title_orig": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)",
+      "title_it": "Un cittadino russo viene condannato a più di 8 anni di prigione negli Stati Uniti per aver aiutato un gruppo sostenuto dal governo russo ad hackerare i sistemi di petrolio e gas negli Stati Uniti e in Europa (Ionut Arghire/SecurityWeek)",
+      "content_hash": "c47e49e8c9421319",
+      "title_tokens": "aiutato arghire aver backed cittadino condannato europa europe gas gets government governo group gruppo hack hackerare helping ionut national oil petrolio prigione prison russian russo securityweek sistemi sostenuto systems uniti viene",
+      "all_tokens": "aiutato arghire artem aver backed cittadino condannato europa europe gas gets government governo group gruppo hack hackerare hacking helping ics ionut lavorato national oil operations operazioni petrolio prigione prison revenskii russian russo scada sector16 securityweek sistemi sostenuto sponsored sponsorizzato systems targeting uniti viene worked",
+      "update_count": 0
+    },
+    {
+      "key": "0f2fc2602350d915",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04073-0",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 02:00 CET",
+      "published_iso": "2026-12-20T02:00:00",
+      "title_orig": "The setbacks that catapulted these 14 scientists to career success",
+      "title_it": "Le battute d'arresto che hanno catapultato questi 14 scienziati verso il successo professionale",
+      "content_hash": "9a5447e49381a1c7",
+      "title_tokens": "arresto battute career catapultato catapulted professionale scientists scienziati setbacks success successo",
+      "all_tokens": "arresto battute building carattere career catapultato catapulted character childhood costruzione diagnosticata dislessia dyslexia elenco esami exam failures fallimenti incombono infantili large list loom nada negative negativi obstacles ostacoli piano pianoforte professionale raccontati results risultati scientists scienziati setbacks soufi success successo undiagnosed",
       "update_count": 0
     }
   ]
