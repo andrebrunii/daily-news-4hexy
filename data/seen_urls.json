@@ -752,7 +752,11 @@
     "ec1238aed497b26d": "2026-12-20",
     "b51b222cb5c376a4": "2026-12-20",
     "6b1198cadb274d8a": "2026-12-20",
-    "f2036afa8c5dbd2a": "2026-12-20"
+    "f2036afa8c5dbd2a": "2026-12-20",
+    "d87aeb583f637beb": "2026-12-20",
+    "706f28abc9ac6d82": "2026-12-20",
+    "86e413034557d236": "2026-12-20",
+    "ca3045c4ec8941e1": "2026-12-20"
   },
   "stories": [
     {
@@ -10529,6 +10533,58 @@
       "content_hash": "8009624af05b708a",
       "title_tokens": "alte altezza analisti analysts aspettative box didn domestic dunesday expectations incassi infranto live lofty nazionali office record records shattered",
       "all_tokens": "460 alte altezza analisti analysts aspettative avengers boosted botteghino box bros didn disney dollari domestic doomsday dune dunesday estimated expectations fine fino incassi incrementato infranto live lofty marvel milioni million nazionali office part raggiungere record records settimana shattered stimato terza three warner weekend",
+      "update_count": 0
+    },
+    {
+      "key": "d87aeb583f637beb",
+      "url_norm": "https://www.ilpost.it/2026/12/20/argentinazo-crisi-25-anni",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 22:00 CET",
+      "published_iso": "2026-12-20T22:00:00",
+      "title_orig": "Venticinque anni fa l’Argentina era nel caos",
+      "title_it": "Venticinque anni fa l’Argentina era nel caos",
+      "content_hash": "31162e55256f09d5",
+      "title_tokens": "argentina caos venticinque",
+      "all_tokens": "2001 argentina cambiarono caos causarono cinque crisi dicembre economica enormi morti presidenti proteste venticinque",
+      "update_count": 0
+    },
+    {
+      "key": "706f28abc9ac6d82",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/strage-nel-risaralda-in-colombia-8-morti-e-7-feriti-in-attacco-armato_f4876118-6dc6-43c4-8227-79bd206263bb.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 22:00 CET",
+      "published_iso": "2026-12-20T22:00:00",
+      "title_orig": "Strage nel Risaralda in Colombia, 8 morti e 7 feriti in attacco armato",
+      "title_it": "Strage nel Risaralda in Colombia, 8 morti e 7 feriti in attacco armato",
+      "content_hash": "2307b7b0c00dffff",
+      "title_tokens": "armato attacco colombia feriti morti risaralda strage",
+      "all_tokens": "armato attacco colombia corso feriti giovani indagini morti risaralda sarebbero strage vittime",
+      "update_count": 0
+    },
+    {
+      "key": "86e413034557d236",
+      "url_norm": "https://www.techmeme.com/261220/p17",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 22:00 CET",
+      "published_iso": "2026-12-20T22:00:00",
+      "title_orig": "Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)",
+      "title_it": "Analisi: la Mongolia interna cinese ha circa 34 GW di capacità di data center impegnata, ma solo circa 4 GW consegnati, poiché le strette connessioni alla rete e le quote di terreno rallentano la costruzione (semianalisi)",
+      "content_hash": "d6616b54f4ebe21d",
+      "title_tokens": "34gw 4gw analisi analysis buildouts capacity capacità center china cinese circa committed connections connessioni consegnati costruzione data delivered grid impegnata inner interna land mongolia poiché quotas quote rallentano rete semianalisi semianalysis slow strette terreno tight",
+      "all_tokens": "34gw 4gw 800 800mw analisi analysis buildouts campus capacity capacità center china cinese circa committed connections connessioni consegnati costruzione costruzioni data delivered dylan eliahou envision everlyn grid impegnata inner inside interna interno jeremie land laoban lettori mongolia nostro ontiveros patel poiché portato quotas quote rallentano rapporto readers rete semianalisi semianalysis slow strette tan terra terreno tight ultimo xiaopeng",
+      "update_count": 0
+    },
+    {
+      "key": "ca3045c4ec8941e1",
+      "url_norm": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20 22:00 CET",
+      "published_iso": "2026-12-20T22:00:00",
+      "title_orig": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
+      "title_it": "SpaceX si prepara a lanciare un nuovo volo di prova di Starship, il razzo più grande mai volato",
+      "content_hash": "228ec35c350a12ad",
+      "title_tokens": "ever flight flown grande lanciare largest launch mai prepara prepares prova razzo rocket spacex starship test volato volo",
+      "all_tokens": "avrà both entrambe ever fasi flight flown grande lanciare largest launch mai mark prepara prepares prova razzo recovered recuperato rocket same segnerà spacex stages starship successful successo test volato volo",
       "update_count": 0
     }
   ]
