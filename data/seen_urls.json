@@ -747,7 +747,11 @@
     "2cc98a42a8352aa0": "2026-12-21",
     "6ed306bcc05eeb79": "2026-12-21",
     "1aa3d464ab27c425": "2026-12-21",
-    "01be4f915279395f": "2026-12-21"
+    "01be4f915279395f": "2026-12-21",
+    "361243a62fc4b738": "2026-12-21",
+    "ad33f4905bfd312e": "2026-12-21",
+    "9139354a727bf20d": "2026-12-21",
+    "cebe68c795e02428": "2026-12-21"
   },
   "stories": [
     {
@@ -10394,6 +10398,58 @@
       "content_hash": "6412f6bf7d186179",
       "title_tokens": "abitudini aging brain cervello common comuni habits invecchiare potrebbero quietly sleep sonno tranquillamente tuo your",
       "all_tokens": "abitudini aging allarme associated associati aumento brain cerebrali cervello collegato common comuni damage danni dementia demenza difficoltà dormire durante fare frequently getting habits health important importanti increased invecchiamento invecchiare linked little long lungo napping potrebbero quietly rischio risk salute scientists scienziati segnali signs sleep sonnellini sonno spesso struggling term termine three tranquillamente tre troppo tuo warning your",
+      "update_count": 0
+    },
+    {
+      "key": "361243a62fc4b738",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/de-la-espriella-incassa-lapprovazione-di-una-dura-riforma-fiscale-in-colombia_fc489a6a-443e-4fd6-b38e-759c2e73d6fb.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 21:00 CET",
+      "published_iso": "2026-12-21T21:00:00",
+      "title_orig": "De la Espriella incassa l'approvazione di una dura riforma fiscale in Colombia",
+      "title_it": "De la Espriella incassa l'approvazione di una dura riforma fiscale in Colombia",
+      "content_hash": "29d283864d52ed13",
+      "title_tokens": "approvazione colombia dura espriella fiscale incassa riforma",
+      "all_tokens": "apparato approvazione colombia conferiti dura espriella fiscale incassa pieni poteri presidente ridurre riforma statale",
+      "update_count": 0
+    },
+    {
+      "key": "ad33f4905bfd312e",
+      "url_norm": "https://www.ilpost.it/2026/12/21/iran-videogiochi-gta-vi-divieto",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 21:00 CET",
+      "published_iso": "2026-12-21T21:00:00",
+      "title_orig": "In Iran è stato vietato il videogioco GTA VI per via dei suoi contenuti violenti",
+      "title_it": "In Iran è stato vietato il videogioco GTA VI per via dei suoi contenuti violenti",
+      "content_hash": "e21f1b123cf4ca88",
+      "title_tokens": "contenuti gta iran videogioco vietato violenti",
+      "all_tokens": "contenuti gta iran videogioco vietato violenti",
+      "update_count": 0
+    },
+    {
+      "key": "9139354a727bf20d",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si_3e63335c-3d79-48d3-913b-20148185861d.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 21:00 CET",
+      "published_iso": "2026-12-21T21:00:00",
+      "title_orig": "Il governo incassa la fiducia alla Camera sulla manovra, 216 i sì",
+      "title_it": "Il governo incassa la fiducia alla Camera sulla manovra, 216 i sì",
+      "content_hash": "5c8ab33dec8d5a35",
+      "title_tokens": "216 camera fiducia governo incassa manovra",
+      "all_tokens": "134 216 astenuti camera fiducia finale governo incassa manovra senato sera testo voto",
+      "update_count": 0
+    },
+    {
+      "key": "cebe68c795e02428",
+      "url_norm": "https://www.techmeme.com/261221/p36",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 21:00 CET",
+      "published_iso": "2026-12-21T21:00:00",
+      "title_orig": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them \"much more intelligent\" for coding, analysis, and design, priced the same as their predecessors (Anthropic)",
+      "title_it": "Anthropic rilascia Claude Opus 5.6 e Sonnet 5.6, definendoli \"molto più intelligenti\" per la codifica, l'analisi e la progettazione, allo stesso prezzo dei loro predecessori (Anthropic)",
+      "content_hash": "53636a576ae71dee",
+      "title_tokens": "analisi analysis anthropic calling claude codifica coding definendoli design intelligent intelligenti opus predecessori predecessors prezzo priced progettazione releases rilascia same sonnet",
+      "all_tokens": "alto analisi analysis anthropic areas aree calling claude codifica coding definendoli design due forti high intelligent intelligenti lanciando launching modelli models opus predecessori predecessors prezzo priced progettazione protezioni releases rilascia rischio risk safeguards same sonnet stiamo strong",
       "update_count": 0
     }
   ]
