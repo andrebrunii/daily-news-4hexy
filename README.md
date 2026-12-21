@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026
-### «Libano, in 200mila protestano con Hezbollah a Beirut contro il disarmo poi; La First Lady Melania Trump definisce "bugie" le accuse repubblicane · La “nuova fisica del cyber” dell’intelligenza artificiale favorisce»
+### «Che anno! Riesame con il team POLITICO; Libano, in 200mila protestano con Hezbollah a Beirut · La “nuova fisica del cyber” dell’intelligenza artificiale favorisce»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-21 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Che anno! Riesame con il team POLITICO](https://www.politico.eu/podcast/berlin-playbook-podcast/was-fur-ein-jahr-ruckblick-mit-dem-politico-team/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il team POLITICO ripercorre insieme il 2026 in questa speciale puntata natalizia. Quasi nulla ha influenzato l’anno tanto quanto la guerra con l’Iran, che ha fatto lievitare i prezzi dell’energia dal 28 febbraio, ha dominato i dibattiti nella coalizione e ha bloccato fino ad oggi lo Stretto di Hormuz. Inoltre un Donald Trump coinvolto nel rapimento di Nicolás [...]
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌍 Geopolitica & Mondo` [Panama, 37 anni dopo l'invasione Usa ancora vittime senza nome](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/panama-37-anni-dopo-linvasione-usa-ancora-vittime-senza-nome_99129ec5-2d20-4487-b9e7-9496877f4e89.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A gennaio scade la Commissione che indaga sui fatti del 1989
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: Nvidia ha detto ai clienti di abbandonare dirigenti e investitori cinesi per abbassare il loro profilo; Jay Puri ha paragonato Nvidia a un produttore di armi, non responsabile di dove vanno i chip (Wall Street Journal)](https://www.techmeme.com/261220/p30#a261220p30)** — *(Techmeme)*
+  - 📌 **Sintesi:** Wall Street Journal: Fonti: Nvidia ha detto ai clienti di abbandonare dirigenti e investitori cinesi per abbassare il loro profilo; Jay Puri ha paragonato Nvidia a un produttore di armi, non responsabile di dove vanno a finire i chip: il mercato del sud-est asiatico era così così finché Nvidia non ha potenziato le vendite ai clienti con legami appena nascosti con la Cina
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🧬 Scienza & Scoperte` [I finanziamenti europei alla ricerca sono a rischio poiché i programmi “secondi classificati” devono affrontare tagli di bilancio](https://www.nature.com/articles/d41586-026-03912-4)** — *(Nature Research)*
+  - 📌 **Sintesi:** I programmi di finanziamento volti a salvare la ricerca eccellente che perde le sovvenzioni del Consiglio europeo della ricerca sono sotto pressione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-21 05:00 CET`_

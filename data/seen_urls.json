@@ -687,7 +687,11 @@
     "6655b0966dc912b5": "2026-12-21",
     "1dce6cde794f67c1": "2026-12-21",
     "3b990acc56439e74": "2026-12-21",
-    "5b6cd64d738d2b39": "2026-12-21"
+    "5b6cd64d738d2b39": "2026-12-21",
+    "de68d1000c77c891": "2026-12-21",
+    "5444e39bf0c7d3df": "2026-12-21",
+    "4472f896236ab2a5": "2026-12-21",
+    "9fb4907ffd1084d1": "2026-12-21"
   },
   "stories": [
     {
@@ -9554,6 +9558,58 @@
       "content_hash": "22596042421cd815",
       "title_tokens": "barisan coalition coalizione malaysia malese minister ministro nasional prime primo ritira sostegno support withdraws",
       "all_tokens": "anwar aver barisan coalition coalizione confidence fiducia government governo ibrahim losing malaysia malese minister ministers ministri ministro nasional perso prime primo ritira ritirerà sostegno support withdraw withdraws",
+      "update_count": 0
+    },
+    {
+      "key": "de68d1000c77c891",
+      "url_norm": "https://www.politico.eu/podcast/berlin-playbook-podcast/was-fur-ein-jahr-ruckblick-mit-dem-politico-team",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 06:00 CET",
+      "published_iso": "2026-12-21T06:00:00",
+      "title_orig": "Was für ein Jahr! Rückblick mit dem POLITICO-Team",
+      "title_it": "Che anno! Riesame con il team POLITICO",
+      "content_hash": "893532b506290b8d",
+      "title_tokens": "dem ein für jahr mit politico riesame rückblick team",
+      "all_tokens": "2026 auf bestimmte bis blickt bloccato blockiert coalizione coinvolto das dazu debatten dell dem der dibattiti die dieser dominato donald ein energia energiepreise entführung etwas faktisch febbraio februar fino für gemeinsam geprägt guerra hat heute hormuz influenzato inoltre insieme iran jahr kaum koalition krieg lievitare mit nach natalizia nicolás nulla oben politico prezzi puntata quasi rapimento riesame ripercorre rückblick seit sonderfolge speciale straße stretto tanto team trieb trump und von weihnachts wie zurück",
+      "update_count": 0
+    },
+    {
+      "key": "5444e39bf0c7d3df",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/panama-37-anni-dopo-linvasione-usa-ancora-vittime-senza-nome_99129ec5-2d20-4487-b9e7-9496877f4e89.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 06:00 CET",
+      "published_iso": "2026-12-21T06:00:00",
+      "title_orig": "Panama, 37 anni dopo l'invasione Usa ancora vittime senza nome",
+      "title_it": "Panama, 37 anni dopo l'invasione Usa ancora vittime senza nome",
+      "content_hash": "ed900a7e316b9f5b",
+      "title_tokens": "invasione nome panama usa vittime",
+      "all_tokens": "1989 commissione fatti gennaio indaga invasione nome panama scade usa vittime",
+      "update_count": 0
+    },
+    {
+      "key": "4472f896236ab2a5",
+      "url_norm": "https://www.techmeme.com/261220/p30",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 06:00 CET",
+      "published_iso": "2026-12-21T06:00:00",
+      "title_orig": "Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)",
+      "title_it": "Fonti: Nvidia ha detto ai clienti di abbandonare dirigenti e investitori cinesi per abbassare il loro profilo; Jay Puri ha paragonato Nvidia a un produttore di armi, non responsabile di dove vanno i chip (Wall Street Journal)",
+      "content_hash": "879bcefe577918d8",
+      "title_tokens": "abbandonare abbassare armi chinese chip chips cinesi clienti customers detto dirigenti dove drop execs fonti gun investitori investors jay journal liable likened lower maker nvidia paragonato produttore profile profilo puri responsabile sources street vanno wall",
+      "all_tokens": "abbandonare abbassare appena armi asia asiatico barely china chinese chip chips cina cinesi clienti concealed customers detto dirigenti dove drop est execs finché finire fonti gun investitori investors jay journal legami liable likened lower maker market mercato nascosti nvidia paragonato potenziato produttore profile profilo puri responsabile sales sources southeast street sud supercharged ties until vanno vendite wall",
+      "update_count": 0
+    },
+    {
+      "key": "9fb4907ffd1084d1",
+      "url_norm": "https://www.nature.com/articles/d41586-026-03912-4",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 06:00 CET",
+      "published_iso": "2026-12-21T06:00:00",
+      "title_orig": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+      "title_it": "I finanziamenti europei alla ricerca sono a rischio poiché i programmi “secondi classificati” devono affrontare tagli di bilancio",
+      "content_hash": "d37522e82ec8fd47",
+      "title_tokens": "affrontare bilancio budget classificati cuts european europei face finanziamenti funding poiché programmi research ricerca rischio runner schemes secondi tagli threat",
+      "all_tokens": "affrontare bilancio budget classificati consiglio council cuts designed eccellente european europei europeo excellent face finanziamenti finanziamento funding grants misses perde poiché pressione pressure programmes programmi rescue research ricerca rischio runner salvare schemes secondi sovvenzioni tagli threat volti",
       "update_count": 0
     }
   ]
