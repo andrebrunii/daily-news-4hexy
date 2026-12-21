@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-21 23:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Gli Stati Uniti dicono all’Europa: fate un accordo sulla sicurezza con Putin o non proteggeremo l’Ucraina](https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Jared Kushner nomina il prezzo da pagare per prendere in considerazione una garanzia di sicurezza americana a Kiev mentre i funzionari europei si oppongono.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌍 Geopolitica & Mondo` [Lanciato lo Starship di Musk](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/21/lanciato-lo-starship-di-musk_ccdcb1a4-a1e2-4106-aeac-b595765b48d7.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il nuovo test denominato Flight 16
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💻 Tecnologia & Cyber` [I programmatori di vibrazioni affrontano il paywall "Year in Sport" di Strava da $ 80](https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Gli sviluppatori stanno trasformando l'esportazione gratuita dei dati in carte condivisibili.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `⚡ Futuro & Deep Tech` [Perché i biologi avvertono che l'intelligenza artificiale sta facendo i conti in anticipo](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Giovedì scorso, Anthropic ha pubblicato più di 250 congetture scientifiche – ipotesi non dimostrate – su tutto, dai geni degli squali alle malattie autoimmuni. Li ha generati istruendo Claude a esaminare i dati genomici disponibili e a trovare cose che...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-21 22:00 CET`_

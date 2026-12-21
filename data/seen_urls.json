@@ -755,7 +755,11 @@
     "b8e83a969209b52d": "2026-12-21",
     "eab891524aa24945": "2026-12-21",
     "395176771706633d": "2026-12-21",
-    "f16b13e88746e2ae": "2026-12-21"
+    "f16b13e88746e2ae": "2026-12-21",
+    "49f0e7d7f1cd10cb": "2026-12-21",
+    "fc54c96691508dbb": "2026-12-21",
+    "44083146fc4147f4": "2026-12-21",
+    "c8aa962224ec5c64": "2026-12-21"
   },
   "stories": [
     {
@@ -10506,6 +10510,58 @@
       "content_hash": "0494368acaab1d4f",
       "title_tokens": "artefatti artifacts autonomo brandom builds cad called chiamati claude condividere consentono dotati edit esportati exported modelli models modificare opus russell share software sonnet standalone techcrunch users utenti",
       "all_tokens": "aggiornamento aggiornato anthropic arriva artefatti artifacts autonomo brandom builds cad called chiamati circa claude comes condividere consentono dotati edit esportati exported lunedì mesi modelli models modificare monday months opus release rilascio roughly russell share software sonnet standalone techcrunch three tre update updated users utenti version versione",
+      "update_count": 0
+    },
+    {
+      "key": "49f0e7d7f1cd10cb",
+      "url_norm": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 23:00 CET",
+      "published_iso": "2026-12-21T23:00:00",
+      "title_orig": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
+      "title_it": "Gli Stati Uniti dicono all’Europa: fate un accordo sulla sicurezza con Putin o non proteggeremo l’Ucraina",
+      "content_hash": "43ba12d61075a835",
+      "title_tokens": "accordo deal europa europe fate protect proteggeremo putin security sicurezza ucraina ukraine uniti won",
+      "all_tokens": "accordo american americana considerazione considering deal europa europe european europei fate funzionari garanzia guarantee jared kiev kushner kyiv names nomina officials oppongono pagare prendere prezzo price protect proteggeremo push putin security sicurezza ucraina ukraine uniti won",
+      "update_count": 0
+    },
+    {
+      "key": "fc54c96691508dbb",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/21/lanciato-lo-starship-di-musk_ccdcb1a4-a1e2-4106-aeac-b595765b48d7.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 23:00 CET",
+      "published_iso": "2026-12-21T23:00:00",
+      "title_orig": "Lanciato lo Starship di Musk",
+      "title_it": "Lanciato lo Starship di Musk",
+      "content_hash": "c508317bfe105212",
+      "title_tokens": "lanciato musk starship",
+      "all_tokens": "denominato flight lanciato musk starship test",
+      "update_count": 0
+    },
+    {
+      "key": "44083146fc4147f4",
+      "url_norm": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 23:00 CET",
+      "published_iso": "2026-12-21T23:00:00",
+      "title_orig": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "title_it": "I programmatori di vibrazioni affrontano il paywall \"Year in Sport\" di Strava da $ 80",
+      "content_hash": "783060be3a5c5d35",
+      "title_tokens": "affrontano coders paywall programmatori sport strava vibe vibrazioni",
+      "all_tokens": "affrontano cards carte coders condivisibili data dati developers esportazione export free gratuita paywall programmatori shareable sport stanno strava sviluppatori trasformando turning vibe vibrazioni",
+      "update_count": 0
+    },
+    {
+      "key": "c8aa962224ec5c64",
+      "url_norm": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 23:00 CET",
+      "published_iso": "2026-12-21T23:00:00",
+      "title_orig": "Why biologists sense an AI reckoning ahead",
+      "title_it": "Perché i biologi avvertono che l'intelligenza artificiale sta facendo i conti in anticipo",
+      "content_hash": "8d621a537a1ef49f",
+      "title_tokens": "ahead anticipo artificiale avvertono biologi biologists conti facendo intelligenza reckoning sense sta",
+      "all_tokens": "250 ahead anthropic anticipo artificiale autoimmune autoimmuni available avvertono biologi biologists claude congetture conjectures conti cose data dati dimostrate diseases disponibili esaminare everything examine facendo find generated generati genes geni genomic genomici giovedì hypotheses instructing intelligenza ipotesi istruendo malattie pubblicato reckoning released scientific scientifiche scorso sense shark squali sta things thursday trovare unproven",
       "update_count": 0
     }
   ]
