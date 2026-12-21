@@ -743,7 +743,11 @@
     "c137893087b28503": "2026-12-21",
     "9b9cdd410849babf": "2026-12-21",
     "648540a046ba30b3": "2026-12-21",
-    "fac60c36f9661cc1": "2026-12-21"
+    "fac60c36f9661cc1": "2026-12-21",
+    "2cc98a42a8352aa0": "2026-12-21",
+    "6ed306bcc05eeb79": "2026-12-21",
+    "1aa3d464ab27c425": "2026-12-21",
+    "01be4f915279395f": "2026-12-21"
   },
   "stories": [
     {
@@ -10338,6 +10342,58 @@
       "content_hash": "c6b3fcb04dde97c6",
       "title_tokens": "2027 bond elevati half higher intravedono maggiori metà obbligazionari professionisti pros rendimenti storia story upside vantaggi yields",
       "all_tokens": "2027 affermano allentamento aumentare bond bonds boost cinque dell due easing elevati favor favore five gestori half higher income incrementare inflation inflazione intravedono lift maggiori managers metà obbligazionari obbligazioni potrebbe potrebbero prezzi prices professionisti pros reddito rendimenti sette seven storia story upside vantaggi yields",
+      "update_count": 0
+    },
+    {
+      "key": "2cc98a42a8352aa0",
+      "url_norm": "https://www.ilsole24ore.com/art/natuzzi-pesa-sul-intero-distretto-divano-chiesta-l-area-crisi-industriale-aj5ghdtc",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 20:00 CET",
+      "published_iso": "2026-12-21T20:00:00",
+      "title_orig": "Natuzzi pesa sul’intero distretto del divano, chiesta l’area di crisi industriale",
+      "title_it": "Natuzzi pesa sul’intero distretto del divano, chiesta l’area di crisi industriale",
+      "content_hash": "eb27a9a6eb4f6465",
+      "title_tokens": "area chiesta crisi distretto divano industriale intero natuzzi pesa",
+      "all_tokens": "area basilicata chiesta crisi distretto divano industriale intero natuzzi pesa puglia",
+      "update_count": 0
+    },
+    {
+      "key": "6ed306bcc05eeb79",
+      "url_norm": "https://www.politico.eu/article/german-carol-singers-wont-sing-for-new-far-right-leader",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 20:00 CET",
+      "published_iso": "2026-12-21T20:00:00",
+      "title_orig": "German carolers won’t sing for new far-right leader",
+      "title_it": "I cantori tedeschi non canteranno per il nuovo leader di estrema destra",
+      "content_hash": "ea7325ffbb8f83e9",
+      "title_tokens": "canteranno cantori carolers destra estrema far german leader right sing tedeschi won",
+      "all_tokens": "afd canteranno cantori carolers destra estrema far german gioia joy leader mondo right sing tedeschi won world",
+      "update_count": 0
+    },
+    {
+      "key": "1aa3d464ab27c425",
+      "url_norm": "https://www.techmeme.com/261221/p34",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 20:00 CET",
+      "published_iso": "2026-12-21T20:00:00",
+      "title_orig": "In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says \"we will work with policymakers to keep AI both open and safe\" (Tripp Mickle/New York Times)",
+      "title_it": "In una nota di fine anno ai dipendenti, Jensen Huang promette una supervisione più rigorosa e afferma che \"lavoreremo con i politici per mantenere l'intelligenza artificiale aperta e sicura\" (Tripp Mickle/New York Times)",
+      "content_hash": "58f8a2a6921f6508",
+      "title_tokens": "aperta artificiale both dipendenti employees end fine huang intelligenza jensen keep lavoreremo mantenere mickle nota note open oversight policymakers politici promette promises rigorosa safe sicura stricter supervisione times tripp work york",
+      "all_tokens": "aperta artificiale both chinese cinese coinvolto dipendenti employees end esortato fine huang intelligence intelligenza involving jensen keep lavoreremo lead maintain mantenere mickle nell nota note open oversight policymakers politici promesso promette promised promises rigorosa safe scandal scandalo sicura stricter supervisione times tripp urged vantaggio work york",
+      "update_count": 0
+    },
+    {
+      "key": "01be4f915279395f",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 20:00 CET",
+      "published_iso": "2026-12-21T20:00:00",
+      "title_orig": "These 3 common sleep habits may be quietly aging your brain",
+      "title_it": "Queste 3 comuni abitudini del sonno potrebbero tranquillamente invecchiare il tuo cervello",
+      "content_hash": "6412f6bf7d186179",
+      "title_tokens": "abitudini aging brain cervello common comuni habits invecchiare potrebbero quietly sleep sonno tranquillamente tuo your",
+      "all_tokens": "abitudini aging allarme associated associati aumento brain cerebrali cervello collegato common comuni damage danni dementia demenza difficoltà dormire durante fare frequently getting habits health important importanti increased invecchiamento invecchiare linked little long lungo napping potrebbero quietly rischio risk salute scientists scienziati segnali signs sleep sonnellini sonno spesso struggling term termine three tranquillamente tre troppo tuo warning your",
       "update_count": 0
     }
   ]
