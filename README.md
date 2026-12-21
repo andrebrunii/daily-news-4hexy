@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026
 ### «L’offensiva di fascino degli Stati Uniti da parte dell’Europa; L’UE si dice preoccupata dalle notizie che collegano la Russia · La “nuova fisica del cyber” dell’intelligenza artificiale favorisce»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-21 18:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Il Belgio sospende l’acquisto di aerei da caccia statunitensi dopo il collasso del governo](https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L'inviato di Washington in Belgio ha avvertito che un ritardo porterebbe ad un aumento dei costi e metterebbe a rischio gli impegni del paese con la NATO.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Kast chiede sanzioni contro la società Anglo American per sversamento miniera in Cile](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/kast-chiede-sanzioni-contro-la-societa-anglo-american-per-sversamento-miniera_2a896f9c-5608-4144-a40d-df3993248588.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Non può rimanere impunita, a Los Bronces situazione di massima gravità'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧬 Scienza & Scoperte` [Rest Ye Merry, Scientists: una canzone per le notizie scientifiche di quest'anno](https://www.nature.com/articles/d41586-026-04166-w)** — *(Nature Research)*
+  - 📌 **Sintesi:** Un anno scientifico in rassegna, in stile canto natalizio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `💻 Tecnologia & Cyber` [Potremmo aver individuato un ammasso delle prime stelle dell'Universo](https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Le prime stelle furono costruite con poco oltre l'idrogeno e l'elio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-21 17:00 CET`_

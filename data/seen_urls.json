@@ -735,7 +735,11 @@
     "7afaf5a61aba958f": "2026-12-21",
     "1aac0687d02f39d1": "2026-12-21",
     "3d23d84d5b68e190": "2026-12-21",
-    "f3a09f1ccfda4941": "2026-12-21"
+    "f3a09f1ccfda4941": "2026-12-21",
+    "4963a89a4e8e6135": "2026-12-21",
+    "47ebd5dde8917120": "2026-12-21",
+    "f2cd37edf86d59d2": "2026-12-21",
+    "e855ff92d78ac889": "2026-12-21"
   },
   "stories": [
     {
@@ -10226,6 +10230,58 @@
       "content_hash": "383aa869eb19b3e0",
       "title_tokens": "accelerati corsi dottorato fast nsf phds pushes science scienze spinge statunitense studenti students track",
       "all_tokens": "accelerati corsi critici critics dottorato dubbio enter entrino fast faster fattibilità foundation lavoro mettono mondo national nsf phds piano plan pushes question science scienze spinge statunitense studenti students track velocemente viability vuole wants workforce",
+      "update_count": 0
+    },
+    {
+      "key": "4963a89a4e8e6135",
+      "url_norm": "https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 18:00 CET",
+      "published_iso": "2026-12-21T18:00:00",
+      "title_orig": "Belgium puts US fighter jet purchase on ice after government collapse",
+      "title_it": "Il Belgio sospende l’acquisto di aerei da caccia statunitensi dopo il collasso del governo",
+      "content_hash": "32b5ad399a7a300b",
+      "title_tokens": "acquisto aerei belgio belgium caccia collapse collasso fighter government governo ice jet purchase puts sospende statunitensi",
+      "all_tokens": "acquisto aerei aumento avvertito belgio belgium caccia collapse collasso commitments cost costi country delay envoy fighter government governo ice impegni increases inviato jet lead metterebbe nato paese porterebbe purchase puts rischio risk ritardo sospende statunitensi warned washington",
+      "update_count": 0
+    },
+    {
+      "key": "47ebd5dde8917120",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/kast-chiede-sanzioni-contro-la-societa-anglo-american-per-sversamento-miniera_2a896f9c-5608-4144-a40d-df3993248588.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 18:00 CET",
+      "published_iso": "2026-12-21T18:00:00",
+      "title_orig": "Kast chiede sanzioni contro la società Anglo American per sversamento miniera in Cile",
+      "title_it": "Kast chiede sanzioni contro la società Anglo American per sversamento miniera in Cile",
+      "content_hash": "16af1612e478b3d9",
+      "title_tokens": "american anglo chiede cile kast miniera sanzioni società sversamento",
+      "all_tokens": "american anglo bronces chiede cile gravità impunita kast los massima miniera rimanere sanzioni situazione società sversamento",
+      "update_count": 0
+    },
+    {
+      "key": "f2cd37edf86d59d2",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04166-w",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 18:00 CET",
+      "published_iso": "2026-12-21T18:00:00",
+      "title_orig": "Rest Ye Merry, Scientists: a song for this year's science news",
+      "title_it": "Rest Ye Merry, Scientists: una canzone per le notizie scientifiche di quest'anno",
+      "content_hash": "0a99de2338bcc03b",
+      "title_tokens": "canzone merry notizie quest rest science scientifiche scientists song",
+      "all_tokens": "canto canzone carol merry natalizio notizie quest rassegna rest review science scientific scientifiche scientifico scientists song stile style",
+      "update_count": 0
+    },
+    {
+      "key": "e855ff92d78ac889",
+      "url_norm": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 18:00 CET",
+      "published_iso": "2026-12-21T18:00:00",
+      "title_orig": "We may have spotted a cluster of the Universe's first stars",
+      "title_it": "Potremmo aver individuato un ammasso delle prime stelle dell'Universo",
+      "content_hash": "a2b5dc01cf5f73a5",
+      "title_tokens": "ammasso aver cluster dell individuato potremmo prime spotted stars stelle universe universo",
+      "all_tokens": "ammasso aver beyond built cluster costruite dell earliest elio furono helium hydrogen idrogeno individuato little potremmo prime spotted stars stelle universe universo",
       "update_count": 0
     }
   ]
