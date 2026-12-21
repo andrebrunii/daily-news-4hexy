@@ -723,7 +723,11 @@
     "7a41f24929041c61": "2026-12-21",
     "68ecf3662616ea15": "2026-12-21",
     "defa53c5d30376dc": "2026-12-21",
-    "a9e6ed824ff35890": "2026-12-21"
+    "a9e6ed824ff35890": "2026-12-21",
+    "b83d4ce26f013b0b": "2026-12-21",
+    "905c766162442be8": "2026-12-21",
+    "7a7834b5fcd69fc4": "2026-12-21",
+    "d0fe466101cc5dc8": "2026-12-21"
   },
   "stories": [
     {
@@ -10058,6 +10062,58 @@
       "content_hash": "39b706bc1f0872be",
       "title_tokens": "allunga bene borsa difesa europa microchip milano passo",
       "all_tokens": "allunga banche bene borsa brillanti difesa europa future microchip milano passo positivi renault rialzo stellantis usa",
+      "update_count": 0
+    },
+    {
+      "key": "b83d4ce26f013b0b",
+      "url_norm": "https://it.euronews.com/2026/12/21/un-anno-dopo-la-nuova-lira-in-siria-inflazione-al-38-e-valuta-in-calo",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 15:00 CET",
+      "published_iso": "2026-12-21T15:00:00",
+      "title_orig": "Un anno dopo la nuova lira in Siria: inflazione al 38% e valuta in calo",
+      "title_it": "Un anno dopo la nuova lira in Siria: inflazione al 38% e valuta in calo",
+      "content_hash": "7400a163c083a91a",
+      "title_tokens": "calo inflazione lira siria valuta",
+      "all_tokens": "110 119 134 157 158 2026 calo cambio circa dicembre dollaro gennaio inflazione lancio lira lire mercato parallelo salito scesa siria ufficiale valuta",
+      "update_count": 0
+    },
+    {
+      "key": "905c766162442be8",
+      "url_norm": "https://www.ilsole24ore.com/art/ansaldo-si-aggiudica-tre-principali-progetti-energetici-asta-germania-ajzehatc",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 15:00 CET",
+      "published_iso": "2026-12-21T15:00:00",
+      "title_orig": "Ansaldo si aggiudica tre dei principali progetti energetici in asta in Germania",
+      "title_it": "Ansaldo si aggiudica tre dei principali progetti energetici in asta in Germania",
+      "content_hash": "d1b563a7b37bd7aa",
+      "title_tokens": "aggiudica ansaldo asta energetici germania principali progetti tre",
+      "all_tokens": "aggiudica aggiudicati annunciato ansaldo asta aste capacità elettrica energetici energia germania gruppo ottenuti pari principali progetti quattro scelta tre",
+      "update_count": 0
+    },
+    {
+      "key": "7a7834b5fcd69fc4",
+      "url_norm": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 15:00 CET",
+      "published_iso": "2026-12-21T15:00:00",
+      "title_orig": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "title_it": "Il download: il problema nascosto del metano nell’intelligenza artificiale e la nostra caccia ai giovani innovatori",
+      "content_hash": "fb91a65fd4eee654",
+      "title_tokens": "artificiale caccia download giovani hidden hunt innovatori innovators intelligenza metano methane nascosto nell nostra problem problema young",
+      "all_tokens": "accade alcune artificiale aziende biggest boom caccia calcolo center ciò companies computing contano corsa counting daily data dell dose download edition edizione engine feriali fornisce garantire giovani going grandi hidden hunt innovatori innovators intelligenza matematica math metano methane mondo motore nascosto nell newsletter nostra potenza power problem problema provides quotidiana race scioccante secure shocking tech technology tecnologia tecnologiche tipo type weekday world young",
+      "update_count": 0
+    },
+    {
+      "key": "d0fe466101cc5dc8",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 15:00 CET",
+      "published_iso": "2026-12-21T15:00:00",
+      "title_orig": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "title_it": "Gli scienziati hanno scoperto i nutrienti mancanti di cui le api hanno bisogno, aumentando le colonie fino a 15 volte",
+      "content_hash": "0ed7ae416b663287",
+      "title_tokens": "api aumentando bees bisogno boosting colonie colonies fino fold found mancanti missing need nutrienti nutrients scientists scienziati scoperto",
+      "all_tokens": "api aumentando bee bees bisogno boosting campo colonie colonies colony consentito correlato developing dimezzato discovered enabled feed field fino fold fornire found halved honeybee improved invernali losses mancanti mangime migliore missing nearly need notevole numero nutrienti nutrients nutrition nutrizione perdite piccoli pollen polline portare potential potenziale prove pupa pupal quasi raise recent recenti related remarkable researchers revealing ricercatori rivelando scientists scienziati scoperto stadio stage superiore supplying sviluppo times trials winter young",
       "update_count": 0
     }
   ]

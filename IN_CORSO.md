@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-21 15:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Un anno dopo la nuova lira in Siria: inflazione al 38% e valuta in calo](https://it.euronews.com/2026/12/21/un-anno-dopo-la-nuova-lira-in-siria-inflazione-al-38-e-valuta-in-calo)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** La nuova lira è scesa sul mercato parallelo da circa 119 per dollaro al lancio, nel gennaio 2026, a 157-158 il 17 dicembre. In parallelo, il cambio ufficiale è salito da circa 110,5 lire a 134,5 lire per dollaro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[2] `📈 Economia & Mercati` [Ansaldo si aggiudica tre dei principali progetti energetici in asta in Germania](https://www.ilsole24ore.com/art/ansaldo-si-aggiudica-tre-principali-progetti-energetici-asta-germania-AJZehAtC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Ansaldo Energia è stata scelta per tre dei quattro principali progetti aggiudicati nelle aste in Germania sulla nuova capacità elettrica. I progetti ottenuti, ha annunciato il gruppo, sono pari a...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[3] `⚡ Futuro & Deep Tech` [Il download: il problema nascosto del metano nell’intelligenza artificiale e la nostra caccia ai giovani innovatori](https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. La scioccante matematica del metano del boom dei data center Nella corsa per garantire la potenza di calcolo dell'intelligenza artificiale, alcune delle più grandi aziende tecnologiche contano su un tipo di motore che...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🔭 Ricerca & Spazio` [Gli scienziati hanno scoperto i nutrienti mancanti di cui le api hanno bisogno, aumentando le colonie fino a 15 volte](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I ricercatori hanno scoperto che fornire i nutrienti mancanti del polline ha consentito alle colonie di api di portare allo stadio di pupa un numero fino a 15 volte superiore di piccoli in via di sviluppo. Prove sul campo più recenti di un mangime correlato hanno quasi dimezzato le perdite di colonie invernali, rivelando il notevole potenziale di una migliore nutrizione delle api.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-21 14:00 CET`_
