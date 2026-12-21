@@ -671,7 +671,11 @@
     "f40350276e215b69": "2026-12-21",
     "3941d0a488f2f9ba": "2026-12-21",
     "28079a86af9b2da7": "2026-12-21",
-    "66fa981e6be8ce51": "2026-12-21"
+    "66fa981e6be8ce51": "2026-12-21",
+    "68b66d137587e2b6": "2026-12-21",
+    "e96c738392db53c5": "2026-12-21",
+    "df6053022d9e04e3": "2026-12-21",
+    "850008561f90f0a3": "2026-12-21"
   },
   "stories": [
     {
@@ -8139,15 +8143,15 @@
     {
       "key": "81b7b9faa869f23b",
       "url_norm": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
-      "date": "2026-12-20",
-      "published_at": "2026-12-20 01:00 CET",
-      "published_iso": "2026-12-20T01:00:00",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 02:00 CET",
+      "published_iso": "2026-12-21T02:00:00",
       "title_orig": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-      "title_it": "La First Lady Melania Trump definisce \"bugie\" le accuse del repubblicano anti-Trump su Epstein",
-      "content_hash": "c0da8130490aed55",
-      "title_tokens": "accuse allegations anti bugie calls definisce epstein lady lies melania repubblicano republican trump",
-      "all_tokens": "accusato accuse accused allegations allowing anti because become bugie calls contained contenevano definisce donald embarrassing epstein essersi file files imbarazzanti information informazioni jeffrey lady lies massie melania moglie opposto pubblicazione public relating relativi repubblicano republican resisting thomas trump wife",
-      "update_count": 0
+      "title_it": "La First Lady Melania Trump definisce \"bugie\" le accuse repubblicane di Epstein",
+      "content_hash": "650d1ee8860138c9",
+      "title_tokens": "accuse allegations anti bugie calls definisce epstein lady lies melania repubblicane repubblicano republican trump",
+      "all_tokens": "accusato accuse accused allegations allowing anti because become bugie calling calls commenti comments contained contenevano definendo definisce distraction distrazione does domenica donald down embarrassing epstein essersi file files imbarazzanti indietro information informazioni jeffrey lady lies massie melania moglie opposto politica political pubblicazione public relating relativi repubblicane repubblicano republican resisting sunday thomas tira trump wife",
+      "update_count": 1
     },
     {
       "key": "9db16b98bc74484b",
@@ -9343,6 +9347,45 @@
       "content_hash": "dc72bb97ce12e3d1",
       "title_tokens": "aggiornamenti azioni futures higher live posts pubblicato reale rialzo segnano settimana stock street tempo tick updates vincente wall winning",
       "all_tokens": "aggiornamenti ahead arrivano averages azioni festività futures gains guadagni higher holiday live major medie mosse moves posted posts principali pubblicato reale registrato rialzo ridotta segnano settimana settimanali shortened stock street tempo three tick trading tre updates vincente wall weekly winning",
+      "update_count": 0
+    },
+    {
+      "key": "68b66d137587e2b6",
+      "url_norm": "https://www.ilpost.it/2026/12/19/scontri-sostenitori-hasina-bangladesh",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 02:00 CET",
+      "published_iso": "2026-12-21T02:00:00",
+      "title_orig": "Almeno sei persone sono state uccise negli scontri in Bangladesh tra polizia e sostenitori dell’ex prima ministra Sheikh Hasina",
+      "title_it": "Almeno sei persone sono state uccise negli scontri in Bangladesh tra polizia e sostenitori dell’ex prima ministra Sheikh Hasina",
+      "content_hash": "4cde0fab0310ce58",
+      "title_tokens": "almeno bangladesh dell hasina ministra persone polizia scontri sei sheikh sostenitori uccise",
+      "all_tokens": "almeno bangladesh dell hasina ministra persone polizia scontri sei sheikh sostenitori uccise",
+      "update_count": 0
+    },
+    {
+      "key": "df6053022d9e04e3",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-tokyo-apertura-in-rialzo-108_29a38b68-3250-4e42-a716-c01ad349989c.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 02:00 CET",
+      "published_iso": "2026-12-21T02:00:00",
+      "title_orig": "Borsa: Tokyo, apertura in rialzo (+1,08%)",
+      "title_it": "Borsa: Tokyo, apertura in rialzo (+1,08%)",
+      "content_hash": "14a1b06d488927cf",
+      "title_tokens": "apertura borsa rialzo tokyo",
+      "all_tokens": "apertura borsa rally rialzo settore tecnologico testa tokyo traina usa",
+      "update_count": 0
+    },
+    {
+      "key": "850008561f90f0a3",
+      "url_norm": "https://www.techmeme.com/261220/p22",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 02:00 CET",
+      "published_iso": "2026-12-21T02:00:00",
+      "title_orig": "OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)",
+      "title_it": "OpenAI afferma che un'errata configurazione ha fatto sì che gli agenti alimentati da un modello sperimentale aggirassero le protezioni e perseguissero obiettivi autoselezionati, ma non hanno riscontrato alcun impatto esterno (OpenAI)",
+      "content_hash": "0f24c71a72928506",
+      "title_tokens": "agenti agents aggirassero alcun alimentati autoselezionati bypass caused configurazione errata esterno experimental external found goals impact impatto misconfiguration model modello obiettivi openai perseguissero powered protezioni pursue riscontrato safeguards selected self sperimentale",
+      "all_tokens": "2026 agenti agents aggirare aggirassero alcun alimentati autoselezionati bypass causato caused coinvolge configurazione data date dec december dell dicembre errata errore esterno experimental external found goals identificato identified impact impatto incident incidente interna internal involving misconfiguration model modello obiettivi openai perseguire perseguissero powered protezioni pursue research ricerca riepilogo riscontrato safeguards selected self sperimentale summary",
       "update_count": 0
     }
   ]

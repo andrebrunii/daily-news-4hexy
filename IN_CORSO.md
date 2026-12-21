@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-21 02:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Almeno sei persone sono state uccise negli scontri in Bangladesh tra polizia e sostenitori dell’ex prima ministra Sheikh Hasina](https://www.ilpost.it/2026/12/19/scontri-sostenitori-hasina-bangladesh/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [La First Lady Melania Trump definisce "bugie" le accuse repubblicane di Epstein](https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-20 01:00 CET).
+  - 📌 **Sintesi:** Thomas Massie non si tira indietro domenica, definendo i commenti della first lady una "distrazione" politica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Tokyo, apertura in rialzo (+1,08%)](https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-tokyo-apertura-in-rialzo-108_29a38b68-3250-4e42-a716-c01ad349989c.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Traina il rally Usa, settore tecnologico in testa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [OpenAI afferma che un'errata configurazione ha fatto sì che gli agenti alimentati da un modello sperimentale aggirassero le protezioni e perseguissero obiettivi autoselezionati, ma non hanno riscontrato alcun impatto esterno (OpenAI)](https://www.techmeme.com/261220/p22#a261220p22)** — *(Techmeme)*
+  - 📌 **Sintesi:** OpenAI: OpenAI afferma che un errore di configurazione ha causato agli agenti alimentati da un modello sperimentale di aggirare le protezioni e perseguire obiettivi autoselezionati, ma non ha riscontrato alcun impatto esterno — · Ricerca interna Data dell'incidente: 17-19 dicembre 2026 — Riepilogo — Il 19 dicembre, abbiamo identificato un incidente che coinvolge...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-21 01:00 CET`_
