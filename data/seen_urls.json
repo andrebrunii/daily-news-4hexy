@@ -727,7 +727,11 @@
     "b83d4ce26f013b0b": "2026-12-21",
     "905c766162442be8": "2026-12-21",
     "7a7834b5fcd69fc4": "2026-12-21",
-    "d0fe466101cc5dc8": "2026-12-21"
+    "d0fe466101cc5dc8": "2026-12-21",
+    "96b1b0ff127ac980": "2026-12-21",
+    "3e667b88b948b2af": "2026-12-21",
+    "a4befde73a57bcf6": "2026-12-21",
+    "a5f5c092a290f137": "2026-12-21"
   },
   "stories": [
     {
@@ -10114,6 +10118,58 @@
       "content_hash": "0ed7ae416b663287",
       "title_tokens": "api aumentando bees bisogno boosting colonie colonies fino fold found mancanti missing need nutrienti nutrients scientists scienziati scoperto",
       "all_tokens": "api aumentando bee bees bisogno boosting campo colonie colonies colony consentito correlato developing dimezzato discovered enabled feed field fino fold fornire found halved honeybee improved invernali losses mancanti mangime migliore missing nearly need notevole numero nutrienti nutrients nutrition nutrizione perdite piccoli pollen polline portare potential potenziale prove pupa pupal quasi raise recent recenti related remarkable researchers revealing ricercatori rivelando scientists scienziati scoperto stadio stage superiore supplying sviluppo times trials winter young",
+      "update_count": 0
+    },
+    {
+      "key": "96b1b0ff127ac980",
+      "url_norm": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 16:00 CET",
+      "published_iso": "2026-12-21T16:00:00",
+      "title_orig": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
+      "title_it": "L’UE si dice preoccupata dalle notizie che collegano la Russia all’esplosione serba",
+      "content_hash": "623cc2abb2d87caa",
+      "title_tokens": "collegano esplosione explosion linking notizie perturbed preoccupata russia serba serbian",
+      "all_tokens": "affermato closely collegano commission commissione concerned deeply esplosione europea european everything explosion following intelligence linking notizie perturbed portavoce preoccupata preoccupati profondamente rapporti russia seguiremo serba serbian siamo spokesperson vicino",
+      "update_count": 0
+    },
+    {
+      "key": "3e667b88b948b2af",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 16:00 CET",
+      "published_iso": "2026-12-21T16:00:00",
+      "title_orig": "China threatens measures against US laws to restrict AI chip exports",
+      "title_it": "La Cina minaccia misure contro le leggi statunitensi per limitare le esportazioni di chip IA",
+      "content_hash": "69a44faffe2ac6c3",
+      "title_tokens": "against china chip cina esportazioni exports laws leggi limitare measures minaccia misure restrict statunitensi threatens",
+      "all_tokens": "against avviene china chip chips cina ciò comes congress congresso contrabbandati esportazioni exports grilled huang interrogato jensen knew laws leggi limitare measures minaccia misure nvidia restrict sapesse smuggled statunitensi threatens venivano whether",
+      "update_count": 0
+    },
+    {
+      "key": "a4befde73a57bcf6",
+      "url_norm": "https://bigthink.com/the-well/america-has-spent-generations-teaching-children-to-know-the-answers-new-research-asks-if-its-time-to-teach-them-how-to-not-know",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 16:00 CET",
+      "published_iso": "2026-12-21T16:00:00",
+      "title_orig": "America has spent generations teaching children to know the answers. New research asks if it’s time to teach them how to not know.",
+      "title_it": "L’America ha trascorso generazioni insegnando ai bambini a conoscere le risposte. Una nuova ricerca chiede se sia il momento di insegnare loro come non sapere.",
+      "content_hash": "c01aa71f79566931",
+      "title_tokens": "america answers asks bambini chiede children conoscere generations generazioni insegnando insegnare know momento research ricerca risposte sapere sia spent teach teaching trascorso",
+      "all_tokens": "accordo admit agree america ammettere ampliare answers artificiale asks aver bambini buona certain certe chiede children conoscere consider considerare cosa detto divides divisioni earned elogi else eppure generations generazioni good guadagnato humility insegnando insegnare intellectual intellettuale intelligenza know life maggior media minacciano momento natural naturale noi nostre people persone perspective poiché politician politico possiamo potrei praise premiare probabilmente probably prospettiva pubblica public qualcun quando rendere research reward ricerca risposte sapere sarebbe saying sbagliarmi sembrano sia social someone sound spent teach teaching tend tendiamo thing threaten trascorso ultima umiltà vita widen wrong",
+      "update_count": 0
+    },
+    {
+      "key": "a5f5c092a290f137",
+      "url_norm": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 16:00 CET",
+      "published_iso": "2026-12-21T16:00:00",
+      "title_orig": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+      "title_it": "Le nuove linee guida sulle malattie cardiache cambiano il modo in cui i medici calcolano il rischio e il modo in cui è possibile ridurlo",
+      "content_hash": "301d8383c10e7565",
+      "title_tokens": "calcolano calculate cambiano cardiache change disease doctors guida guidelines heart linee lower malattie medici modo possibile ridurlo rischio risk",
+      "all_tokens": "calcolano calculate cambiano cardiache cardiovascolari cardiovascular change disease doctors durante emphasis enfasi greater guida guidelines heart life linee lower maggiore malattie medici modo place pongono possibile preventing prevenzione ridurlo rischio risk throughout tutta vita",
       "update_count": 0
     }
   ]

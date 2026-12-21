@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-21 16:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [L’UE si dice preoccupata dalle notizie che collegano la Russia all’esplosione serba](https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** "Siamo profondamente preoccupati per questi rapporti di intelligence e seguiremo tutto molto da vicino", ha affermato un portavoce della Commissione europea.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌐 Scacchiere Globale` [La Cina minaccia misure contro le leggi statunitensi per limitare le esportazioni di chip IA](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Ciò avviene dopo che Jensen Huang di Nvidia è stato interrogato dal Congresso sul fatto se sapesse se i chip venivano contrabbandati in Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [L’America ha trascorso generazioni insegnando ai bambini a conoscere le risposte. Una nuova ricerca chiede se sia il momento di insegnare loro come non sapere.](https://bigthink.com/the-well/america-has-spent-generations-teaching-children-to-know-the-answers-new-research-asks-if-its-time-to-teach-them-how-to-not-know/)** — *(Big Think)*
+  - 📌 **Sintesi:** La maggior parte di noi probabilmente sarebbe d’accordo sul fatto che l’umiltà intellettuale è una buona cosa. Eppure nella vita pubblica tendiamo a premiare le persone che sembrano certe. Quando è stata l’ultima volta che un politico si è guadagnato gli elogi per aver detto “potrei sbagliarmi”? Poiché i social media e l’intelligenza artificiale minacciano di ampliare le nostre divisioni, come possiamo rendere più naturale considerare la prospettiva di qualcun altro e ammettere...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Le nuove linee guida sulle malattie cardiache cambiano il modo in cui i medici calcolano il rischio e il modo in cui è possibile ridurlo](https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Le nuove linee guida pongono maggiore enfasi sulla prevenzione delle malattie cardiovascolari durante tutta la vita.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-21 15:00 CET`_
