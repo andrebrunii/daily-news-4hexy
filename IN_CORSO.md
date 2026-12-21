@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-21 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Lula, 'Non ho nulla contro Trump ma non mi piace la ruffianeria'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/lula-non-ho-nulla-contro-trump-ma-non-mi-piace-la-ruffianeria_1327229c-1f50-45b3-ae6d-9cb040f815ff.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il brasiliano risponde alle critiche per alcuni suoi comportamenti al G20
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [Gli investigatori europei aiutano la Serbia a stabilire la causa dell'esplosione mortale](https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Una squadra di Eurojust aiuterà i pubblici ministeri locali a confrontare sospetti sabotaggi e attacchi di droni provenienti da altre parti d’Europa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `💶 Macro & Finanza UE` [Nuova fumata nera su auto e 'Made in Europe', slitta l'intesa tra i 27 Ue](https://www.ansa.it/sito/notizie/economia/2026/12/21/nuova-fumata-nera-su-auto-e-made-in-europe-slitta-lintesa-tra-i-27-ue_916cc757-1d94-4620-a9d1-7e11d22c61e6.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Entrambi i dossier passano alla presidenza lituana dell'Ue
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🤖 IA & Frontiera Tech` [Sensor Tower: i download di app di astrologia sono aumentati del 100%+ su base annua fino a 190 milioni+ in India nel 2026 fino a novembre, superando per la prima volta le app di appuntamenti, poiché le app basate sull'intelligenza artificiale alimentano la crescita (Jagmeet Singh/TechCrunch)](https://www.techmeme.com/261221/p13#a261221p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jagmeet Singh / TechCrunch: Sensor Tower: i download di app di astrologia sono aumentati del 100%+ su base annua fino a 190 milioni+ in India nel 2026 fino a novembre, superando per la prima volta le app di appuntamenti, poiché le app basate sull'intelligenza artificiale alimentano la crescita: le app di astrologia stanno vivendo un anno eccezionale in India, superando per la prima volta le app di appuntamenti nei download come fortuna digitale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-21 10:00 CET`_

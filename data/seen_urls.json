@@ -707,7 +707,11 @@
     "99030e148a67a989": "2026-12-21",
     "6de86ffca91c8567": "2026-12-21",
     "956ae0cba519b448": "2026-12-21",
-    "3d35e14be7300811": "2026-12-21"
+    "3d35e14be7300811": "2026-12-21",
+    "1950eb9de9bc8ab8": "2026-12-21",
+    "5793e0ad0ac2fcc9": "2026-12-21",
+    "650916a26edadb1d": "2026-12-21",
+    "e4dd6bb76e3f694f": "2026-12-21"
   },
   "stories": [
     {
@@ -9834,6 +9838,58 @@
       "content_hash": "8c88c24b3a64c849",
       "title_tokens": "advancing artificiale avanzando bureaucracy burocrazia ezra frenati held immutato intelligence intelligenza klein lack largely laws leggi maggior mancanza mondo poiché politica politics problemi problems rapidamente rapidly remains rimane sostanzialmente sta times unchanged world york",
       "all_tokens": "advancing artificiale avanzando book bureaucracy burocrazia capitoli chapters demis eccellente eppure excellent ezra frenati hassabis held immutato infinity intelligence intelligenza klein lack largely laws leggi libro machine maggior mallaby mancanza mondo paio pair poiché politica politics problemi problems rapidamente rapidly remains rimane sebastian sostanzialmente sta times unchanged world york",
+      "update_count": 0
+    },
+    {
+      "key": "1950eb9de9bc8ab8",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/lula-non-ho-nulla-contro-trump-ma-non-mi-piace-la-ruffianeria_1327229c-1f50-45b3-ae6d-9cb040f815ff.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 11:00 CET",
+      "published_iso": "2026-12-21T11:00:00",
+      "title_orig": "Lula, 'Non ho nulla contro Trump ma non mi piace la ruffianeria'",
+      "title_it": "Lula, 'Non ho nulla contro Trump ma non mi piace la ruffianeria'",
+      "content_hash": "01a0ba4b08e26640",
+      "title_tokens": "lula nulla piace ruffianeria trump",
+      "all_tokens": "alcuni brasiliano comportamenti critiche g20 lula nulla piace risponde ruffianeria trump",
+      "update_count": 0
+    },
+    {
+      "key": "5793e0ad0ac2fcc9",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 11:00 CET",
+      "published_iso": "2026-12-21T11:00:00",
+      "title_orig": "European investigators to help Serbia establish cause of deadly explosion",
+      "title_it": "Gli investigatori europei aiutano la Serbia a stabilire la causa dell'esplosione mortale",
+      "content_hash": "3a997dadc10070de",
+      "title_tokens": "aiutano causa cause deadly dell esplosione establish european europei explosion help investigatori investigators mortale serbia stabilire",
+      "all_tokens": "aiutano aiuterà attacchi attacks causa cause compare confrontare deadly dell drone droni elsewhere esplosione establish eurojust europa europe european europei explosion help investigatori investigators local locali ministeri mortale prosecutors provenienti pubblici sabotage sabotaggi serbia sospetti squadra stabilire suspected team",
+      "update_count": 0
+    },
+    {
+      "key": "650916a26edadb1d",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/21/nuova-fumata-nera-su-auto-e-made-in-europe-slitta-lintesa-tra-i-27-ue_916cc757-1d94-4620-a9d1-7e11d22c61e6.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 11:00 CET",
+      "published_iso": "2026-12-21T11:00:00",
+      "title_orig": "Nuova fumata nera su auto e 'Made in Europe', slitta l'intesa tra i 27 Ue",
+      "title_it": "Nuova fumata nera su auto e 'Made in Europe', slitta l'intesa tra i 27 Ue",
+      "content_hash": "769aabc3a3446ba7",
+      "title_tokens": "auto europe fumata intesa nera slitta",
+      "all_tokens": "auto dell dossier entrambi europe fumata intesa lituana nera passano presidenza slitta",
+      "update_count": 0
+    },
+    {
+      "key": "e4dd6bb76e3f694f",
+      "url_norm": "https://www.techmeme.com/261221/p13",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 11:00 CET",
+      "published_iso": "2026-12-21T11:00:00",
+      "title_orig": "Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth (Jagmeet Singh/TechCrunch)",
+      "title_it": "Sensor Tower: i download di app di astrologia sono aumentati del 100%+ su base annua fino a 190 milioni+ in India nel 2026 fino a novembre, superando per la prima volta le app di appuntamenti, poiché le app basate sull'intelligenza artificiale alimentano la crescita (Jagmeet Singh/TechCrunch)",
+      "content_hash": "8db76a19a976504e",
+      "title_tokens": "100 190 190m 2026 above alimentano annua app apps appuntamenti artificiale astrologia astrology aumentati basate base crescita dating download downloads fino fuel growth india intelligenza jagmeet milioni november novembre poiché powered rose sensor singh sull superando techcrunch tower yoy",
+      "all_tokens": "100 190 190m 2026 above alimentano annua app apps appuntamenti artificiale astrologia astrology aumentati basate base breakout crescita dating digital digitale download downloads eccezionale fino fortuna fortune fuel growth having india intelligenza jagmeet milioni november novembre poiché powered rose sensor singh stanno sull superando surpassing techcrunch tower vivendo yoy",
       "update_count": 0
     }
   ]
