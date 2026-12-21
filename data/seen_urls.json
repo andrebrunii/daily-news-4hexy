@@ -695,7 +695,11 @@
     "47aba5d5d63c6e7f": "2026-12-21",
     "d0ddc7b59f1be7bb": "2026-12-21",
     "2525bf4d0309bc11": "2026-12-21",
-    "f85235f9e0e3f3af": "2026-12-21"
+    "f85235f9e0e3f3af": "2026-12-21",
+    "08dd2a3cf0d46b60": "2026-12-21",
+    "802f0a34d614174d": "2026-12-21",
+    "f9765310b67fd7bc": "2026-12-21",
+    "dae0636c35c38217": "2026-12-21"
   },
   "stories": [
     {
@@ -9666,6 +9670,58 @@
       "content_hash": "ff0805ef30bae7f8",
       "title_tokens": "attacchi attacks close conferma confirms continuano continue guerra hormuz iran resolving risolvere rubio uniti vicini war",
       "all_tokens": "any asked attacchi attacks chiesto close closer conferma confirms conflict conflitto continuano continue detto fossero fox guerra hormuz interview intervista iran parlando quando resolution resolving risoluzione risolvere rubio speaking uniti vicini war",
+      "update_count": 0
+    },
+    {
+      "key": "08dd2a3cf0d46b60",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 08:00 CET",
+      "published_iso": "2026-12-21T08:00:00",
+      "title_orig": "US braces for storm that could bring Christmas travel disruption",
+      "title_it": "Gli Stati Uniti si preparano alla tempesta che potrebbe causare interruzioni dei viaggi di Natale",
+      "content_hash": "e9602f595fb6ba4f",
+      "title_tokens": "braces bring causare christmas disruption interruzioni natale potrebbe preparano storm tempesta travel uniti viaggi",
+      "all_tokens": "braces bring causare christmas disruption horizon interruzioni milioni millions natale neve orizzonte persone pioggia potenti potrebbe powerful preparano rain settimana snow storm tempesta travel uniti venti viaggi viaggiano winds",
+      "update_count": 0
+    },
+    {
+      "key": "802f0a34d614174d",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/messico-i-partiti-di-opposizione-pan-e-pri-si-alleano-per-la-camera-2027_6609e83f-deee-425c-b6aa-4cc2a2dadc94.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 08:00 CET",
+      "published_iso": "2026-12-21T08:00:00",
+      "title_orig": "Messico, i partiti di opposizione Pan e Pri si alleano per la Camera 2027",
+      "title_it": "Messico, i partiti di opposizione Pan e Pri si alleano per la Camera 2027",
+      "content_hash": "a891c1ce2d5193bb",
+      "title_tokens": "2027 alleano camera messico opposizione pan partiti pri",
+      "all_tokens": "163 2027 accordo alleano camera centro centrodestra collegi governo messico morena opposizione pan partiti partito pri sfida",
+      "update_count": 0
+    },
+    {
+      "key": "f9765310b67fd7bc",
+      "url_norm": "https://bigthink.com/starts-with-a-bang/100-new-gravitational-wave-2026",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 08:00 CET",
+      "published_iso": "2026-12-21T08:00:00",
+      "title_orig": "100 new gravitational wave events to celebrate 2026’s end",
+      "title_it": "100 nuovi eventi di onde gravitazionali per celebrare la fine del 2026",
+      "content_hash": "65b1789175d37e98",
+      "title_tokens": "100 2026 celebrare celebrate end eventi events fine gravitational gravitazionali onde wave",
+      "all_tokens": "100 2000 2000s 2026 aerea aerial arms began bracci brought celebrare celebrate complemented construction costruzione dell detector detectors down due early eastern end eventi events fine fino fondo gravitational gravitazionali hanford hub inizio iniziò integrati interferometer interferometro laser ligo livingston long louisiana lunghi main mostra observatory onde orientale osservatorio peering portato principale rilevatore rilevatori science scientifico scruta shows view vista washington wave",
+      "update_count": 0
+    },
+    {
+      "key": "dae0636c35c38217",
+      "url_norm": "https://www.techmeme.com/261221/p6",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 08:00 CET",
+      "published_iso": "2026-12-21T08:00:00",
+      "title_orig": "Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M (Nick Lichtenberg/Fortune)",
+      "title_it": "Kira, che realizza sistemi di gestione dell'apprendimento tramite agenti e altri sistemi per le scuole, ha raccolto una serie B di 35 milioni di dollari guidata da NEA e Solari, portando il suo finanziamento totale a 57,5 ​​milioni di dollari (Nick Lichtenberg/Fortune)",
+      "content_hash": "20c0c20817e4ec2d",
+      "title_tokens": "35m agenti agentic apprendimento bringing builds dell dollari finanziamento fortune funding gestione guidata kira learning led lichtenberg management milioni nea nick portando raccolto raised realizza schools scuole serie series sistemi solari systems total totale tramite",
+      "all_tokens": "35m agenti agentic andrea apprendimento artificiale attività basa bringing builds business cederanno compiti costruisce dell dollari easy enigma facili finanziamento fortune funding gestione guidata hand impareranno intelligenza kira learn learning led lichtenberg management milioni nea nick nothing nulla pasinetti pensiero portando raccolto raised realizza rendiamo riddle runs schools schoolwork scuole serie series sistemi solari studenti students systems thinking total totale tramite troppo",
       "update_count": 0
     }
   ]

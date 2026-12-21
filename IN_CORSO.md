@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-21 08:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Gli Stati Uniti si preparano alla tempesta che potrebbe causare interruzioni dei viaggi di Natale](https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Pioggia, neve e venti potenti sono all'orizzonte per gli Stati Uniti questa settimana mentre milioni di persone viaggiano per Natale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Messico, i partiti di opposizione Pan e Pri si alleano per la Camera 2027](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/messico-i-partiti-di-opposizione-pan-e-pri-si-alleano-per-la-camera-2027_6609e83f-deee-425c-b6aa-4cc2a2dadc94.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Accordo tra centrodestra e centro in 163 collegi, sfida al partito di governo Morena
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [100 nuovi eventi di onde gravitazionali per celebrare la fine del 2026](https://bigthink.com/starts-with-a-bang/100-new-gravitational-wave-2026/)** — *(Big Think)*
+  - 📌 **Sintesi:** All'inizio degli anni 2000 iniziò la costruzione di LIGO: l'Osservatorio delle onde gravitazionali dell'interferometro laser. Questa vista aerea mostra il principale hub scientifico del rilevatore LIGO Livingston in Louisiana, con una vista che scruta fino in fondo uno dei suoi bracci del rilevatore lunghi 4 km. Integrati da LIGO Hanford nella parte orientale di Washington, questi due rilevatori non solo hanno portato...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Kira, che realizza sistemi di gestione dell'apprendimento tramite agenti e altri sistemi per le scuole, ha raccolto una serie B di 35 milioni di dollari guidata da NEA e Solari, portando il suo finanziamento totale a 57,5 ​​milioni di dollari (Nick Lichtenberg/Fortune)](https://www.techmeme.com/261221/p6#a261221p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Nick Lichtenberg / Fortune: Kira, che costruisce sistemi di gestione dell'apprendimento tramite agenti e altri sistemi per le scuole, ha raccolto una serie B da 35 milioni di dollari guidata da NEA e Solari, portando il suo finanziamento totale a 57,5 ​​milioni di dollari: l'attività di Andrea Pasinetti si basa su un enigma. Se rendiamo i compiti troppo facili, gli studenti cederanno il pensiero all’intelligenza artificiale e non impareranno nulla.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-21 07:00 CET`_
