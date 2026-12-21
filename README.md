@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026
 ### «Libano, in 200mila protestano con Hezbollah a Beirut contro il disarmo poi; In Francia la polizia ha fortemente limitato le manifestazioni · La “nuova fisica del cyber” dell’intelligenza artificiale favorisce»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-21 01:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Vance richiama i disturbatori mentre viene fischiato durante una conferenza conservatrice](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-20 14:00 CET).
+  - 📌 **Sintesi:** Il vicepresidente si scaglia contro i "mordicchiatori di caviglie" mentre i manifestanti tra la folla cantano contro la guerra in Iran.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Record nel giacimento della Petrobras, superati gli 1,3 milioni di barili](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/record-nel-giacimento-della-petrobras-superati-gli-13-milioni-di-barili_c357fc4e-642b-4fd3-a224-9e48464ef198.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Nuovo primato per la riserva di Buzios, nella Bacia de Santos
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Come Artex, creato dal ricercatore cinese Puhua Li per aiutare le aziende a individuare i difetti di rete, è diventato lo strumento di intelligenza artificiale preferito dagli hacker prima che potesse rimuoverlo (Wall Street Journal)](https://www.techmeme.com/261220/p20#a261220p20)** — *(Techmeme)*
+  - 📌 **Sintesi:** Wall Street Journal: Come Artex, che il ricercatore cinese Puhua Li ha creato per aiutare le aziende a individuare i difetti di rete, è diventato lo strumento di intelligenza artificiale preferito dagli hacker prima che potesse rimuoverlo — Un ricercatore noto online come Autumn-27 ha creato lo strumento chiamato Artex per aiutare le aziende a individuare i difetti di rete
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [I futures su azioni segnano un rialzo dopo che Wall Street ha pubblicato la settimana vincente: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le mosse arrivano prima di una settimana di trading ridotta alle festività, dopo che le tre medie principali hanno registrato guadagni settimanali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-21 00:00 CET`_

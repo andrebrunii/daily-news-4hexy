@@ -627,7 +627,7 @@
     "7ac6659d42891ccf": "2026-12-20",
     "87a37aaa70334c0b": "2026-12-20",
     "bd6b12b3bfab0713": "2026-12-20",
-    "b6e41f30cbd429d8": "2026-12-20",
+    "b6e41f30cbd429d8": "2026-12-21",
     "932d77b21784e8d1": "2026-12-20",
     "6772d66497c60ca2": "2026-12-20",
     "ffacd1006cef12bd": "2026-12-20",
@@ -668,7 +668,10 @@
     "6a7d9b42ad8da65b": "2026-12-21",
     "a01196bc38b6a98a": "2026-12-21",
     "f0d66b48df5bb7b7": "2026-12-21",
-    "f40350276e215b69": "2026-12-21"
+    "f40350276e215b69": "2026-12-21",
+    "3941d0a488f2f9ba": "2026-12-21",
+    "28079a86af9b2da7": "2026-12-21",
+    "66fa981e6be8ce51": "2026-12-21"
   },
   "stories": [
     {
@@ -8799,15 +8802,15 @@
     {
       "key": "b6e41f30cbd429d8",
       "url_norm": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-      "date": "2026-12-20",
-      "published_at": "2026-12-20 14:00 CET",
-      "published_iso": "2026-12-20T14:00:00",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 01:00 CET",
+      "published_iso": "2026-12-21T01:00:00",
       "title_orig": "Vance calls out hecklers as he's booed at conservative conference",
       "title_it": "Vance richiama i disturbatori mentre viene fischiato durante una conferenza conservatrice",
-      "content_hash": "6d9b1064bb151382",
+      "content_hash": "d2d7dd31e02e4d7e",
       "title_tokens": "booed calls conference conferenza conservative conservatrice disturbatori durante fischiato hecklers richiama vance viene",
-      "all_tokens": "2025 americafest amico arma booed calls caro charlie close colpi conference conferenza conservative conservatrice disturbatori durante fischiato friend fuoco gestita hecklers intervenuto killed kirk organisation organizzato organizzazione point precedentemente president previously richiama run shot speaking turning ucciso usa vance vice vicepresidente viene",
-      "update_count": 0
+      "all_tokens": "2025 against americafest amico ankle arma biters booed calls cantano caro caviglie chant charlie close colpi conference conferenza conservative conservatrice crowd disturbatori durante fischiato folla friend fuoco gestita guerra hecklers hits intervenuto iran killed kirk manifestanti mordicchiatori organisation organizzato organizzazione point precedentemente president previously protesters richiama run scaglia shot speaking turning ucciso usa vance vice vicepresidente viene war",
+      "update_count": 1
     },
     {
       "key": "932d77b21784e8d1",
@@ -9288,6 +9291,58 @@
       "content_hash": "fb29bfa6f2239fec",
       "title_tokens": "2027 dependence dipendenza east espansione expansions hormuz medio middle oil oleodotti oriente pipeline reduce ridurrà strait stretto",
       "all_tokens": "2027 confidence dependence dipendenza distrutto east espansione est expansions facendo fiducia golfo guerra gulf hormuz importanti investimenti investments iran major making medio middle oil oleodotti oriente ovest passageway passaggio pipeline reduce ridurre ridurrà shattered stanno states strait stretto war west",
+      "update_count": 0
+    },
+    {
+      "key": "6a7d9b42ad8da65b",
+      "url_norm": "https://it.euronews.com/2026/12/20/libano-in-200mila-protestano-con-hezbollah-a-beirut-contro-il-disarmo-poi-una-sparatoria-2",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 00:00 CET",
+      "published_iso": "2026-12-21T00:00:00",
+      "title_orig": "Libano, in 200mila protestano con Hezbollah a Beirut contro il disarmo poi una sparatoria: 2 morti e 5 feriti",
+      "title_it": "Libano, in 200mila protestano con Hezbollah a Beirut contro il disarmo poi una sparatoria: 2 morti e 5 feriti",
+      "content_hash": "94db1d21a8ab827e",
+      "title_tokens": "200mila beirut disarmo feriti hezbollah libano morti protestano sparatoria",
+      "all_tokens": "000 200 200mila almeno autorità beirut circa disarmare disarmo due erano ferite feriti governo grande gruppo hezbollah libanesi libano morte morti opporsi persone piani protestano proteste quasi raduno rimaste riuniti settimane sostenitori sparatoria svolto tre",
+      "update_count": 0
+    },
+    {
+      "key": "3941d0a488f2f9ba",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/record-nel-giacimento-della-petrobras-superati-gli-13-milioni-di-barili_c357fc4e-642b-4fd3-a224-9e48464ef198.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 01:00 CET",
+      "published_iso": "2026-12-21T01:00:00",
+      "title_orig": "Record nel giacimento della Petrobras, superati gli 1,3 milioni di barili",
+      "title_it": "Record nel giacimento della Petrobras, superati gli 1,3 milioni di barili",
+      "content_hash": "c311c22175888adf",
+      "title_tokens": "barili giacimento milioni petrobras record superati",
+      "all_tokens": "bacia barili buzios giacimento milioni petrobras primato record riserva santos superati",
+      "update_count": 0
+    },
+    {
+      "key": "28079a86af9b2da7",
+      "url_norm": "https://www.techmeme.com/261220/p20",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 01:00 CET",
+      "published_iso": "2026-12-21T01:00:00",
+      "title_orig": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal)",
+      "title_it": "Come Artex, creato dal ricercatore cinese Puhua Li per aiutare le aziende a individuare i difetti di rete, è diventato lo strumento di intelligenza artificiale preferito dagli hacker prima che potesse rimuoverlo (Wall Street Journal)",
+      "content_hash": "5abb68fc094bb711",
+      "title_tokens": "aiutare artex artificiale aziende became built chinese cinese companies creato difetti diventato down favorite flaws hacker hackers help individuare intelligenza journal network potesse preferito puhua researcher rete ricercatore rimuoverlo security spot street strumento tool wall",
+      "all_tokens": "aiutare artex artificiale autumn aziende became built called chiamato chinese cinese companies creato difetti diventato down favorite flaws hacker hackers help individuare intelligenza journal known network noto online potesse preferito puhua researcher rete ricercatore rimuoverlo security spot street strumento tool wall",
+      "update_count": 0
+    },
+    {
+      "key": "66fa981e6be8ce51",
+      "url_norm": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 01:00 CET",
+      "published_iso": "2026-12-21T01:00:00",
+      "title_orig": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+      "title_it": "I futures su azioni segnano un rialzo dopo che Wall Street ha pubblicato la settimana vincente: aggiornamenti in tempo reale",
+      "content_hash": "dc72bb97ce12e3d1",
+      "title_tokens": "aggiornamenti azioni futures higher live posts pubblicato reale rialzo segnano settimana stock street tempo tick updates vincente wall winning",
+      "all_tokens": "aggiornamenti ahead arrivano averages azioni festività futures gains guadagni higher holiday live major medie mosse moves posted posts principali pubblicato reale registrato rialzo ridotta segnano settimana settimanali shortened stock street tempo three tick trading tre updates vincente wall weekly winning",
       "update_count": 0
     }
   ]
