@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026
-### «Che anno! Riesame con il team POLITICO; Libano, in 200mila protestano con Hezbollah a Beirut · La “nuova fisica del cyber” dell’intelligenza artificiale favorisce»
+### «L’offensiva di fascino degli Stati Uniti da parte dell’Europa; Che anno! Riesame con il team POLITICO · La “nuova fisica del cyber” dell’intelligenza artificiale favorisce»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-21 07:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Mosca, 'colpito il ponte Vantovy a Zaporizhzhia'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/mosca-colpito-il-ponte-vantovy-a-zaporizhzhia_cc584239-eecf-4f99-83fe-16b57fcc1d50.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ministero della Difesa, 'attaccate anche strutture a Chernomorsk e Odessa'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’offensiva di fascino degli Stati Uniti da parte dell’Europa deve affrontare la realtà](https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I legislatori dell’UE si recheranno a Washington per parlare di commercio, intelligenza artificiale e Ucraina, ma non sono sicuri dell’accoglienza che riceveranno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [BVIO, che costruisce il dispositivo agente personale Violoop X che si collega e controlla i PC degli utenti, ha raccolto un seed di 22 milioni di dollari guidato da Lanchi dopo una campagna Kickstarter di oltre 3,4 milioni di dollari (Abhinaya Prabhu/Tech Funding News)](https://www.techmeme.com/261221/p3#a261221p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Abhinaya Prabhu / Tech Funding News: BVIO, che costruisce il dispositivo agente personale Violoop X che si collega e controlla i PC degli utenti, ha raccolto un seed di 22 milioni di dollari guidato da Lanchi dopo una campagna Kickstarter di oltre 3,4 milioni di dollari — - BVIO Technology ha raccolto 22 milioni di dollari in finanziamenti seed guidati da Lanchi Ventures, con la partecipazione di altri quattro investitori.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [Rubio conferma che gli Stati Uniti non sono vicini a risolvere la guerra con l’Iran mentre continuano gli attacchi a Hormuz](https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Parlando in un'intervista a Fox News, Rubio ha detto "no" quando gli è stato chiesto se gli Stati Uniti fossero più vicini a una risoluzione del conflitto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-21 06:00 CET`_

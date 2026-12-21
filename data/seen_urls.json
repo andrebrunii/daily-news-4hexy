@@ -691,7 +691,11 @@
     "de68d1000c77c891": "2026-12-21",
     "5444e39bf0c7d3df": "2026-12-21",
     "4472f896236ab2a5": "2026-12-21",
-    "9fb4907ffd1084d1": "2026-12-21"
+    "9fb4907ffd1084d1": "2026-12-21",
+    "47aba5d5d63c6e7f": "2026-12-21",
+    "d0ddc7b59f1be7bb": "2026-12-21",
+    "2525bf4d0309bc11": "2026-12-21",
+    "f85235f9e0e3f3af": "2026-12-21"
   },
   "stories": [
     {
@@ -9610,6 +9614,58 @@
       "content_hash": "d37522e82ec8fd47",
       "title_tokens": "affrontare bilancio budget classificati cuts european europei face finanziamenti funding poiché programmi research ricerca rischio runner schemes secondi tagli threat",
       "all_tokens": "affrontare bilancio budget classificati consiglio council cuts designed eccellente european europei europeo excellent face finanziamenti finanziamento funding grants misses perde poiché pressione pressure programmes programmi rescue research ricerca rischio runner salvare schemes secondi sovvenzioni tagli threat volti",
+      "update_count": 0
+    },
+    {
+      "key": "47aba5d5d63c6e7f",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/mosca-colpito-il-ponte-vantovy-a-zaporizhzhia_cc584239-eecf-4f99-83fe-16b57fcc1d50.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 07:00 CET",
+      "published_iso": "2026-12-21T07:00:00",
+      "title_orig": "Mosca, 'colpito il ponte Vantovy a Zaporizhzhia'",
+      "title_it": "Mosca, 'colpito il ponte Vantovy a Zaporizhzhia'",
+      "content_hash": "39f7bd661be9258c",
+      "title_tokens": "colpito mosca ponte vantovy zaporizhzhia",
+      "all_tokens": "attaccate chernomorsk colpito difesa ministero mosca odessa ponte strutture vantovy zaporizhzhia",
+      "update_count": 0
+    },
+    {
+      "key": "d0ddc7b59f1be7bb",
+      "url_norm": "https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 07:00 CET",
+      "published_iso": "2026-12-21T07:00:00",
+      "title_orig": "Europe’s US charm offensive faces reality check",
+      "title_it": "L’offensiva di fascino degli Stati Uniti da parte dell’Europa deve affrontare la realtà",
+      "content_hash": "e4c72729848e618a",
+      "title_tokens": "affrontare charm check dell europa europe faces fascino offensiva offensive reality realtà uniti",
+      "all_tokens": "accoglienza affrontare artificiale charm check commercio dell europa europe faces fascino head intelligenza lawmakers legislatori offensiva offensive parlare reality realtà receive reception recheranno riceveranno sicuri talk trade ucraina ukraine uniti unsure washington",
+      "update_count": 0
+    },
+    {
+      "key": "2525bf4d0309bc11",
+      "url_norm": "https://www.techmeme.com/261221/p3",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 07:00 CET",
+      "published_iso": "2026-12-21T07:00:00",
+      "title_orig": "BVIO, which builds personal agent device Violoop X that plugs into and controls users' PCs, raised a $22M seed led by Lanchi after a $3.4M+ Kickstarter campaign (Abhinaya Prabhu/Tech Funding News)",
+      "title_it": "BVIO, che costruisce il dispositivo agente personale Violoop X che si collega e controlla i PC degli utenti, ha raccolto un seed di 22 milioni di dollari guidato da Lanchi dopo una campagna Kickstarter di oltre 3,4 milioni di dollari (Abhinaya Prabhu/Tech Funding News)",
+      "content_hash": "4c8a70b768a07a72",
+      "title_tokens": "22m abhinaya agent agente builds bvio campagna campaign collega controlla controls costruisce device dispositivo dollari funding guidato kickstarter lanchi led milioni pcs personal personale plugs prabhu raccolto raised seed tech users utenti violoop",
+      "all_tokens": "22m abhinaya agent agente builds bvio campagna campaign collega controlla controls costruisce device dispositivo dollari finanziamenti four funding guidati guidato investitori investors kickstarter lanchi led milioni million partecipazione participating pcs personal personale plugs prabhu quattro raccolto raised seed tech technology users utenti ventures violoop",
+      "update_count": 0
+    },
+    {
+      "key": "f85235f9e0e3f3af",
+      "url_norm": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 07:00 CET",
+      "published_iso": "2026-12-21T07:00:00",
+      "title_orig": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "title_it": "Rubio conferma che gli Stati Uniti non sono vicini a risolvere la guerra con l’Iran mentre continuano gli attacchi a Hormuz",
+      "content_hash": "ff0805ef30bae7f8",
+      "title_tokens": "attacchi attacks close conferma confirms continuano continue guerra hormuz iran resolving risolvere rubio uniti vicini war",
+      "all_tokens": "any asked attacchi attacks chiesto close closer conferma confirms conflict conflitto continuano continue detto fossero fox guerra hormuz interview intervista iran parlando quando resolution resolving risoluzione risolvere rubio speaking uniti vicini war",
       "update_count": 0
     }
   ]
