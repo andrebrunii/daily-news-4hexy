@@ -731,7 +731,11 @@
     "96b1b0ff127ac980": "2026-12-21",
     "3e667b88b948b2af": "2026-12-21",
     "a4befde73a57bcf6": "2026-12-21",
-    "a5f5c092a290f137": "2026-12-21"
+    "a5f5c092a290f137": "2026-12-21",
+    "7afaf5a61aba958f": "2026-12-21",
+    "1aac0687d02f39d1": "2026-12-21",
+    "3d23d84d5b68e190": "2026-12-21",
+    "f3a09f1ccfda4941": "2026-12-21"
   },
   "stories": [
     {
@@ -10170,6 +10174,58 @@
       "content_hash": "301d8383c10e7565",
       "title_tokens": "calcolano calculate cambiano cardiache change disease doctors guida guidelines heart linee lower malattie medici modo possibile ridurlo rischio risk",
       "all_tokens": "calcolano calculate cambiano cardiache cardiovascolari cardiovascular change disease doctors durante emphasis enfasi greater guida guidelines heart life linee lower maggiore malattie medici modo place pongono possibile preventing prevenzione ridurlo rischio risk throughout tutta vita",
+      "update_count": 0
+    },
+    {
+      "key": "7afaf5a61aba958f",
+      "url_norm": "https://www.ilsole24ore.com/art/libri-e-spettacoli-vivo-trainano-consumi-culturali-ajdfpgtc",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 17:00 CET",
+      "published_iso": "2026-12-21T17:00:00",
+      "title_orig": "Libri e spettacoli dal vivo trainano i consumi culturali",
+      "title_it": "Libri e spettacoli dal vivo trainano i consumi culturali",
+      "content_hash": "7583fa8656ce2e16",
+      "title_tokens": "consumi culturali libri spettacoli trainano vivo",
+      "all_tokens": "confcom consumi covid cultura culturali dell economiche impresa inferiore inflazione italia italiani libri metà netto osservatorio pre ragioni rimane rinuncia spesa spettacoli trainano vivo",
+      "update_count": 0
+    },
+    {
+      "key": "1aac0687d02f39d1",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/allarme-contaminazione-nella-patagonia-argentina-per-lincendio-in-una-raffineria_a1c8bd4d-13dd-4c5a-8ce3-14789b69c5de.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 17:00 CET",
+      "published_iso": "2026-12-21T17:00:00",
+      "title_orig": "Allarme contaminazione nella Patagonia argentina per l'incendio in una raffineria",
+      "title_it": "Allarme contaminazione nella Patagonia argentina per l'incendio in una raffineria",
+      "content_hash": "e2c41f0fd21d13d7",
+      "title_tokens": "allarme argentina contaminazione incendio patagonia raffineria",
+      "all_tokens": "allarme argentina comodoro contaminazione fauna impianto incendio patagonia pecom persone preoccupazione raffineria rivadavia sversamenti",
+      "update_count": 0
+    },
+    {
+      "key": "3d23d84d5b68e190",
+      "url_norm": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 17:00 CET",
+      "published_iso": "2026-12-21T17:00:00",
+      "title_orig": "This off-road Aston Martin is Fernando Alonso’s new race car",
+      "title_it": "Questa Aston Martin fuoristrada è la nuova macchina da corsa di Fernando Alonso",
+      "content_hash": "90c539203e5dc7c1",
+      "title_tokens": "alonso aston car corsa fernando fuoristrada macchina martin race road",
+      "all_tokens": "000 almost alonso aston car corsa dimenticare estenuante fernando forget fuoristrada gara grueling ideale macchina martin miglia miles miseria misery quasi race road thing",
+      "update_count": 0
+    },
+    {
+      "key": "f3a09f1ccfda4941",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04133-5",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 17:00 CET",
+      "published_iso": "2026-12-21T17:00:00",
+      "title_orig": "US NSF pushes for fast-track PhDs for science students",
+      "title_it": "La NSF statunitense spinge per corsi di dottorato accelerati per gli studenti di scienze",
+      "content_hash": "383aa869eb19b3e0",
+      "title_tokens": "accelerati corsi dottorato fast nsf phds pushes science scienze spinge statunitense studenti students track",
+      "all_tokens": "accelerati corsi critici critics dottorato dubbio enter entrino fast faster fattibilità foundation lavoro mettono mondo national nsf phds piano plan pushes question science scienze spinge statunitense studenti students track velocemente viability vuole wants workforce",
       "update_count": 0
     }
   ]

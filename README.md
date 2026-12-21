@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026
 ### «L’offensiva di fascino degli Stati Uniti da parte dell’Europa; L’UE si dice preoccupata dalle notizie che collegano la Russia · La “nuova fisica del cyber” dell’intelligenza artificiale favorisce»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-21 17:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Libri e spettacoli dal vivo trainano i consumi culturali](https://www.ilsole24ore.com/art/libri-e-spettacoli-vivo-trainano-consumi-culturali-AJdFPGtC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Osservatorio Impresa Cultura Italia-ConfCom: al netto dell’inflazione la spesa rimane inferiore al pre-Covid. Metà degli italiani rinuncia per ragioni economiche
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `🌍 Geopolitica & Mondo` [Allarme contaminazione nella Patagonia argentina per l'incendio in una raffineria](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/allarme-contaminazione-nella-patagonia-argentina-per-lincendio-in-una-raffineria_a1c8bd4d-13dd-4c5a-8ce3-14789b69c5de.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Preoccupazione per persone e fauna da sversamenti impianto Pecom a Comodoro Rivadavia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💻 Tecnologia & Cyber` [Questa Aston Martin fuoristrada è la nuova macchina da corsa di Fernando Alonso](https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Una gara estenuante di quasi 5.000 miglia è l'ideale per dimenticare la miseria della F1.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` [La NSF statunitense spinge per corsi di dottorato accelerati per gli studenti di scienze](https://www.nature.com/articles/d41586-026-04133-5)** — *(Nature Research)*
+  - 📌 **Sintesi:** La National Science Foundation vuole che gli studenti entrino nel mondo del lavoro più velocemente, ma i critici mettono in dubbio la fattibilità del piano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-21 16:00 CET`_
