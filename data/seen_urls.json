@@ -751,7 +751,11 @@
     "361243a62fc4b738": "2026-12-21",
     "ad33f4905bfd312e": "2026-12-21",
     "9139354a727bf20d": "2026-12-21",
-    "cebe68c795e02428": "2026-12-21"
+    "cebe68c795e02428": "2026-12-21",
+    "b8e83a969209b52d": "2026-12-21",
+    "eab891524aa24945": "2026-12-21",
+    "395176771706633d": "2026-12-21",
+    "f16b13e88746e2ae": "2026-12-21"
   },
   "stories": [
     {
@@ -10450,6 +10454,58 @@
       "content_hash": "53636a576ae71dee",
       "title_tokens": "analisi analysis anthropic calling claude codifica coding definendoli design intelligent intelligenti opus predecessori predecessors prezzo priced progettazione releases rilascia same sonnet",
       "all_tokens": "alto analisi analysis anthropic areas aree calling claude codifica coding definendoli design due forti high intelligent intelligenti lanciando launching modelli models opus predecessori predecessors prezzo priced progettazione protezioni releases rilascia rischio risk safeguards same sonnet stiamo strong",
+      "update_count": 0
+    },
+    {
+      "key": "b8e83a969209b52d",
+      "url_norm": "https://www.politico.eu/sponsored-content/coming-soon-20261203",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 22:00 CET",
+      "published_iso": "2026-12-21T22:00:00",
+      "title_orig": "Coming Soon 20261203",
+      "title_it": "Prossimamente 20261203",
+      "content_hash": "e4a1fb99b696f2d7",
+      "title_tokens": "20261203 coming prossimamente soon",
+      "all_tokens": "20261203 coming prossimamente soon",
+      "update_count": 0
+    },
+    {
+      "key": "eab891524aa24945",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 22:00 CET",
+      "published_iso": "2026-12-21T22:00:00",
+      "title_orig": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "title_it": "Gli ucraini nella “città tormentata” vedono la vita sconvolta dagli attacchi russi",
+      "content_hash": "2b9c8996d07218cf",
+      "title_tokens": "attacchi città city life russi russian sconvolta strikes tormentata tormented ucraini ukrainians upended vedono vita",
+      "all_tokens": "any attacchi attacks aumento città city closer deadly forte front fronte grande increase life line linea major mortali qualsiasi recentemente recently russi russian sconvolta seen sharp strikes tormentata tormented ucraina ucraini ukrainian ukrainians upended vedono vicina visto vita zaporizhzhia",
+      "update_count": 0
+    },
+    {
+      "key": "395176771706633d",
+      "url_norm": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 22:00 CET",
+      "published_iso": "2026-12-21T22:00:00",
+      "title_orig": "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "title_it": "Anthropic e OpenAI annunciano nuovi modelli mentre il dibattito sulla sicurezza si intensifica",
+      "content_hash": "c44df802696d516b",
+      "title_tokens": "announce annunciano anthropic debate dibattito intensifica intensifies modelli models openai safety sicurezza",
+      "all_tokens": "affrontare announce announced annunciano annunciate anthropic arrivano artificiale backlash debate dibattito facing intelligenza intensifica intensifies laboratori labs leading misure modelli models negativa openai principali reazione safeguards safety scorsa settimana sicurezza trova",
+      "update_count": 0
+    },
+    {
+      "key": "f16b13e88746e2ae",
+      "url_norm": "https://www.techmeme.com/261221/p38",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 22:00 CET",
+      "published_iso": "2026-12-21T22:00:00",
+      "title_orig": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)",
+      "title_it": "Claude Opus 5.6 e Sonnet 5.6 sono dotati di artefatti chiamati 3D Builds, che consentono agli utenti di modificare e condividere modelli 3D che possono essere esportati in software CAD autonomo (Russell Brandom/TechCrunch)",
+      "content_hash": "0494368acaab1d4f",
+      "title_tokens": "artefatti artifacts autonomo brandom builds cad called chiamati claude condividere consentono dotati edit esportati exported modelli models modificare opus russell share software sonnet standalone techcrunch users utenti",
+      "all_tokens": "aggiornamento aggiornato anthropic arriva artefatti artifacts autonomo brandom builds cad called chiamati circa claude comes condividere consentono dotati edit esportati exported lunedì mesi modelli models modificare monday months opus release rilascio roughly russell share software sonnet standalone techcrunch three tre update updated users utenti version versione",
       "update_count": 0
     }
   ]

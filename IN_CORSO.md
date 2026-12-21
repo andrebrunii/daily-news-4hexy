@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-21 22:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Prossimamente 20261203](https://www.politico.eu/sponsored-content/coming-soon-20261203/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Gli ucraini nella “città tormentata” vedono la vita sconvolta dagli attacchi russi](https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Zaporizhzhia è più vicina alla linea del fronte di qualsiasi altra grande città ucraina e recentemente ha visto un forte aumento degli attacchi mortali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🏦 Mercati Globali` [Anthropic e OpenAI annunciano nuovi modelli mentre il dibattito sulla sicurezza si intensifica](https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I nuovi modelli dei principali laboratori di intelligenza artificiale arrivano mentre Anthropic si trova ad affrontare una reazione negativa per le nuove misure di sicurezza annunciate la scorsa settimana.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `🤖 IA & Frontiera Tech` [Claude Opus 5.6 e Sonnet 5.6 sono dotati di artefatti chiamati 3D Builds, che consentono agli utenti di modificare e condividere modelli 3D che possono essere esportati in software CAD autonomo (Russell Brandom/TechCrunch)](https://www.techmeme.com/261221/p38#a261221p38)** — *(Techmeme)*
+  - 📌 **Sintesi:** Russell Brandom / TechCrunch: Claude Opus 5.6 e Sonnet 5.6 sono dotati di artefatti chiamati 3D Builds, che consentono agli utenti di modificare e condividere modelli 3D che possono essere esportati in software CAD autonomo — Lunedì, Anthropic ha aggiornato i suoi modelli Sonnet e Opus alla versione 5.6. L’aggiornamento arriva circa tre mesi dopo il rilascio…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-21 21:00 CET`_
