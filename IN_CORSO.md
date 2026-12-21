@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-22 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Vertici Ue, 'deploriamo l'adozione degli Usa del Match Act'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/vertici-ue-deploriamo-ladozione-degli-usa-del-match-act_93b080fa-25ac-47ad-8729-edbbbcbd42e3.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Von der Leyen e Costa: 'troviamo UN accordo prima che entri in vigore'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `📈 Economia & Mercati` [Naldi alla guida di Assaeroporti: «Un solo sistema per affrontare la crescita»](https://www.ilsole24ore.com/art/naldi-guida-assaeroporti-un-solo-sistema-affrontare-crescita-AJx1zTtC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** «Gli aeroporti italiani hanno accolto 230 milioni di passeggeri nel 2025 e supereranno quota 240 milioni quest’anno. La capacità necessaria a sostenere la crescita del traffico nel prossimo decennio dovrà...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💻 Tecnologia & Cyber` [La nuova estensione del browser di EFF riduce Google e Bing a Just the Links](https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Una soluzione alternativa intelligente elimina i riepiloghi AI preservando utili strumenti di ricerca.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🤖 IA & Frontiera Tech` [Elon Musk e SpaceX iniziano a donare azioni SpaceX a Trump Accounts, rispettando un impegno che potrebbe superare i 20 miliardi di dollari; SpaceX afferma che 9,2 milioni di account hanno ricevuto due azioni ciascuno (Theodore Schleifer/New York Times)](https://www.techmeme.com/261221/p44#a261221p44)** — *(Techmeme)*
+  - 📌 **Sintesi:** Theodore Schleifer / New York Times: Elon Musk e SpaceX iniziano a donare azioni SpaceX a Trump Accounts, rispettando un impegno che potrebbe superare i 20 miliardi di dollari; SpaceX afferma che 9,2 milioni di account hanno ricevuto due azioni ciascuno: Elon Musk, l'uomo più ricco del mondo, sta facendo la sua più grande donazione di beneficenza contribuendo con azioni della sua azienda ai conti Trump per i bambini.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-21 23:00 CET`_
