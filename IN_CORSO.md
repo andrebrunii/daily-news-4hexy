@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-23-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-21 19:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Emergenza El Niño lunga sul fiume Paraguay, 25 morti e corso d'acqua a livelli record](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/emergenza-el-nino-lungo-il-fiume-paraguay-25-morti-e-corso-dacqua-a-livelli-record_f83c06b8-595c-4af1-8958-bf9fd88ce728.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Superata storica piena del 1983, migliaia di sfollati. Allerta anche in Argentina
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il governo ceco licenzia il responsabile informatico in seguito ad un attacco informatico al ministero degli Interni](https://www.politico.eu/article/czech-government-fires-cyber-chief-following-interior-ministry-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** "Non siamo soddisfatti di come l'agenzia sia riuscita ad adattarsi alle minacce in rapido cambiamento", ha affermato il primo ministro Andrej Babiš.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft](https://www.ansa.it/sito/notizie/economia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_144d0e90-88f3-4591-9cfd-a05b60739517.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Sotto la lente possibili pratiche commerciali scorrette per modifiche unilaterali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [I rendimenti più elevati sono solo metà della storia. Perché i professionisti obbligazionari intravedono maggiori vantaggi nel 2027](https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I gestori obbligazionari affermano che rendimenti più elevati potrebbero incrementare il reddito nel 2027. Due sono a favore delle obbligazioni da cinque a sette anni, e l’allentamento dell’inflazione potrebbe aumentare i prezzi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-21 18:00 CET`_

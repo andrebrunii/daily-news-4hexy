@@ -739,7 +739,11 @@
     "4963a89a4e8e6135": "2026-12-21",
     "47ebd5dde8917120": "2026-12-21",
     "f2cd37edf86d59d2": "2026-12-21",
-    "e855ff92d78ac889": "2026-12-21"
+    "e855ff92d78ac889": "2026-12-21",
+    "c137893087b28503": "2026-12-21",
+    "9b9cdd410849babf": "2026-12-21",
+    "648540a046ba30b3": "2026-12-21",
+    "fac60c36f9661cc1": "2026-12-21"
   },
   "stories": [
     {
@@ -10282,6 +10286,58 @@
       "content_hash": "a2b5dc01cf5f73a5",
       "title_tokens": "ammasso aver cluster dell individuato potremmo prime spotted stars stelle universe universo",
       "all_tokens": "ammasso aver beyond built cluster costruite dell earliest elio furono helium hydrogen idrogeno individuato little potremmo prime spotted stars stelle universe universo",
+      "update_count": 0
+    },
+    {
+      "key": "c137893087b28503",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/emergenza-el-nino-lungo-il-fiume-paraguay-25-morti-e-corso-dacqua-a-livelli-record_f83c06b8-595c-4af1-8958-bf9fd88ce728.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 19:00 CET",
+      "published_iso": "2026-12-21T19:00:00",
+      "title_orig": "Emergenza El Niño lungo il fiume Paraguay, 25 morti e corso d'acqua a livelli record",
+      "title_it": "Emergenza El Niño lunga sul fiume Paraguay, 25 morti e corso d'acqua a livelli record",
+      "content_hash": "9cbcc2b7ca8f9009",
+      "title_tokens": "acqua corso emergenza fiume livelli lunga lungo morti niño paraguay record",
+      "all_tokens": "1983 acqua allerta argentina corso emergenza fiume livelli lunga lungo migliaia morti niño paraguay piena record sfollati storica superata",
+      "update_count": 0
+    },
+    {
+      "key": "9b9cdd410849babf",
+      "url_norm": "https://www.politico.eu/article/czech-government-fires-cyber-chief-following-interior-ministry-hack",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 19:00 CET",
+      "published_iso": "2026-12-21T19:00:00",
+      "title_orig": "Czech government fires cyber chief following interior ministry hack",
+      "title_it": "Il governo ceco licenzia il responsabile informatico in seguito ad un attacco informatico al ministero degli Interni",
+      "content_hash": "8e9860a280de198f",
+      "title_tokens": "attacco ceco chief cyber czech fires following government governo hack informatico interior interni licenzia ministero ministry responsabile seguito",
+      "all_tokens": "adapt adattarsi affermato agency agenzia andrej attacco babi cambiamento ceco changing chief cyber czech fires following government governo hack informatico interior interni licenzia managed minacce minister ministero ministro ministry prime primo rapidly rapido responsabile riuscita satisfied seguito sia siamo soddisfatti threats",
+      "update_count": 0
+    },
+    {
+      "key": "648540a046ba30b3",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_144d0e90-88f3-4591-9cfd-a05b60739517.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 19:00 CET",
+      "published_iso": "2026-12-21T19:00:00",
+      "title_orig": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
+      "title_it": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
+      "content_hash": "2e9e851364bbcb9b",
+      "title_tokens": "abbonamenti antitrust digitali google istruttoria microsoft servizi",
+      "all_tokens": "abbonamenti antitrust commerciali digitali google istruttoria lente microsoft modifiche possibili pratiche scorrette servizi unilaterali",
+      "update_count": 0
+    },
+    {
+      "key": "fac60c36f9661cc1",
+      "url_norm": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 19:00 CET",
+      "published_iso": "2026-12-21T19:00:00",
+      "title_orig": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+      "title_it": "I rendimenti più elevati sono solo metà della storia. Perché i professionisti obbligazionari intravedono maggiori vantaggi nel 2027",
+      "content_hash": "c6b3fcb04dde97c6",
+      "title_tokens": "2027 bond elevati half higher intravedono maggiori metà obbligazionari professionisti pros rendimenti storia story upside vantaggi yields",
+      "all_tokens": "2027 affermano allentamento aumentare bond bonds boost cinque dell due easing elevati favor favore five gestori half higher income incrementare inflation inflazione intravedono lift maggiori managers metà obbligazionari obbligazioni potrebbe potrebbero prezzi prices professionisti pros reddito rendimenti sette seven storia story upside vantaggi yields",
       "update_count": 0
     }
   ]
