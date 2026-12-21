@@ -699,7 +699,11 @@
     "08dd2a3cf0d46b60": "2026-12-21",
     "802f0a34d614174d": "2026-12-21",
     "f9765310b67fd7bc": "2026-12-21",
-    "dae0636c35c38217": "2026-12-21"
+    "dae0636c35c38217": "2026-12-21",
+    "1b385829bd08c021": "2026-12-21",
+    "d83bb61d0d2576c9": "2026-12-21",
+    "db1e0c2d7e62a68b": "2026-12-21",
+    "195459299fd5aa52": "2026-12-21"
   },
   "stories": [
     {
@@ -9722,6 +9726,58 @@
       "content_hash": "20c0c20817e4ec2d",
       "title_tokens": "35m agenti agentic apprendimento bringing builds dell dollari finanziamento fortune funding gestione guidata kira learning led lichtenberg management milioni nea nick portando raccolto raised realizza schools scuole serie series sistemi solari systems total totale tramite",
       "all_tokens": "35m agenti agentic andrea apprendimento artificiale attività basa bringing builds business cederanno compiti costruisce dell dollari easy enigma facili finanziamento fortune funding gestione guidata hand impareranno intelligenza kira learn learning led lichtenberg management milioni nea nick nothing nulla pasinetti pensiero portando raccolto raised realizza rendiamo riddle runs schools schoolwork scuole serie series sistemi solari studenti students systems thinking total totale tramite troppo",
+      "update_count": 0
+    },
+    {
+      "key": "1b385829bd08c021",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 09:00 CET",
+      "published_iso": "2026-12-21T09:00:00",
+      "title_orig": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "title_it": "Il Regno Unito avverte l’Arabia Saudita che i diplomatici devono rispettare la legge dopo aver denunciato la fuga di due paesi",
+      "content_hash": "b08577017608be87",
+      "title_tokens": "arabia aver avverte country denunciato diplomatici diplomats due fled fuga law legge obey paesi regno rispettare saudi saudita unito warns",
+      "all_tokens": "accuse allegations arabia aver avverte country denunciato diplomatici diplomats donne due fled fuga fuggiti law legge london londra obey paesi rape regno riporta rispettare saudi saudita stupro sun sunday unito warns women",
+      "update_count": 0
+    },
+    {
+      "key": "d83bb61d0d2576c9",
+      "url_norm": "https://www.politico.eu/article/santa-bringing-smart-glasses-privacy-authorities-have-a-warning-for-you",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 09:00 CET",
+      "published_iso": "2026-12-21T09:00:00",
+      "title_orig": "Santa bringing smart glasses? Privacy authorities have a warning for you.",
+      "title_it": "Babbo Natale porta gli occhiali intelligenti? Le autorità sulla privacy hanno un avviso per te.",
+      "content_hash": "d571acbe4ef035e2",
+      "title_tokens": "authorities autorità avviso babbo bringing glasses intelligenti natale occhiali porta privacy santa smart warning",
+      "all_tokens": "authorities autorità avviso babbo bringing dormi dovrebbe glasses intelligenti natale nick occhiali porta privacy santa sleeping smart vederti warning",
+      "update_count": 0
+    },
+    {
+      "key": "db1e0c2d7e62a68b",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-asia-in-rialzo-future-europa-e-usa-positivi-tokyo-158_f0a7080b-b8f6-4181-8fba-9d86ac4034fd.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 09:00 CET",
+      "published_iso": "2026-12-21T09:00:00",
+      "title_orig": "Borsa: Asia in rialzo, future Europa e Usa positivi, Tokyo +1,58%",
+      "title_it": "Borsa: Asia in rialzo, future Europa e Usa positivi, Tokyo +1,58%",
+      "content_hash": "f9a690b49398f4e3",
+      "title_tokens": "asia borsa europa future positivi rialzo tokyo usa",
+      "all_tokens": "arrivo asia borsa chicago consumatori dell europa eurozona fed fiducia future indice positivi rialzo tokyo usa",
+      "update_count": 0
+    },
+    {
+      "key": "195459299fd5aa52",
+      "url_norm": "https://www.techmeme.com/261221/p7",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 09:00 CET",
+      "published_iso": "2026-12-21T09:00:00",
+      "title_orig": "A profile of Tinder co-founder Justin Mateen, who docs show is worth $1B+ after mostly seed investments in 130+ startups, including Kalshi, Deel, and Whop (Alicia Park/Forbes)",
+      "title_it": "Un profilo del co-fondatore di Tinder Justin Mateen, che secondo i documenti vale oltre 1 miliardo di dollari dopo aver investito principalmente in seed in oltre 130 startup, tra cui Kalshi, Deel e Whop (Alicia Park/Forbes)",
+      "content_hash": "dedb6bbde4c51448",
+      "title_tokens": "130 alicia aver deel docs documenti dollari fondatore forbes founder including investito investments justin kalshi mateen miliardo mostly park principalmente profile profilo seed show startup startups tinder vale whop worth",
+      "all_tokens": "130 adam alicia applovin aver billionaire built center centro cofondatore cofounder confidants confidenti costruito deel destra dimostrano docs documenti dollari fedele fondatore forbes foroughi founder group gruppo including investito investments justin kalshi left loyal mateen miliardari miliardo mostly park principalmente profile profilo right seed show sinistra startup startups tinder vale whop worth",
       "update_count": 0
     }
   ]

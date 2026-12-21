@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026
 ### «L’offensiva di fascino degli Stati Uniti da parte dell’Europa; Che anno! Riesame con il team POLITICO · La “nuova fisica del cyber” dell’intelligenza artificiale favorisce»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-21 09:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Il Regno Unito avverte l’Arabia Saudita che i diplomatici devono rispettare la legge dopo aver denunciato la fuga di due paesi](https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il Sun on Sunday riporta che i due diplomatici sono fuggiti dal Regno Unito dopo le accuse di stupro da parte di due donne a Londra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Unione Europea & Policy` [Babbo Natale porta gli occhiali intelligenti? Le autorità sulla privacy hanno un avviso per te.](https://www.politico.eu/article/santa-bringing-smart-glasses-privacy-authorities-have-a-warning-for-you/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Solo St. Nick dovrebbe vederti mentre dormi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Asia in rialzo, future Europa e Usa positivi, Tokyo +1,58%](https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-asia-in-rialzo-future-europa-e-usa-positivi-tokyo-158_f0a7080b-b8f6-4181-8fba-9d86ac4034fd.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** In arrivo l'indice Fed di Chicago e la fiducia consumatori dell'Eurozona
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Un profilo del co-fondatore di Tinder Justin Mateen, che secondo i documenti vale oltre 1 miliardo di dollari dopo aver investito principalmente in seed in oltre 130 startup, tra cui Kalshi, Deel e Whop (Alicia Park/Forbes)](https://www.techmeme.com/261221/p7#a261221p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Alicia Park / Forbes: Un profilo del co-fondatore di Tinder Justin Mateen, che i documenti dimostrano vale più di 1 miliardo di dollari dopo aver investito per lo più in oltre 130 startup, tra cui Kalshi, Deel e Whop — DA SINISTRA A DESTRA: il cofondatore di Tinder Justin Mateen (al centro) ha costruito un gruppo fedele di confidenti miliardari tra cui Adam Foroughi di AppLovin...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-21 08:00 CET`_
