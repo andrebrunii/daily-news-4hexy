@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-21 13:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [BolognaFiere rileva la fiera dell’amaro. Nasce Amaro d’Italia Show](https://www.ilsole24ore.com/art/bolognafiere-rileva-fiera-dell-amaro-nasce-amaro-d-italia-show-AJ4Tl6sC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Prima edizione nella nuova veste, nel febbraio 2027. Si rafforza la strategia di BolognaFiere nel Food&Beverage
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [Eurostar subisce un attacco informatico che colpisce i dati dei clienti](https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L'incidente avviene mentre le persone utilizzeranno i servizi Eurostar per tornare a casa da Natale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🏛️ Filosofia & Idee` [Perso e ritrovato](https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Segui il rifugiato Rohingya che riconnette bambini e genitori divisi nel caos della fuga dalla violenza in Myanmar - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `💶 Macro & Finanza UE` [Il gas scende ai livelli dello scorso 28 agosto al Ttf di Amsterdam](https://www.ansa.it/sito/notizie/economia/2026/12/21/il-gas-scende-ai-livelli-dello-scorso-28-agosto-al-ttf-di-amsterdam_8d877c69-4b89-4d7c-8d1e-89eb245e55ce.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** I contratti future sul mese di gennaio cedono il 7,5% a 66,3 euro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-21 12:00 CET`_

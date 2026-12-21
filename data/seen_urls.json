@@ -715,7 +715,11 @@
     "f1376c1695ae1bc5": "2026-12-21",
     "ba8da72cc14620ce": "2026-12-21",
     "2369bdc6e887297b": "2026-12-21",
-    "1d918eaab035a4ca": "2026-12-21"
+    "1d918eaab035a4ca": "2026-12-21",
+    "e6552d88cb63a524": "2026-12-21",
+    "0a806ec2c04b79ab": "2026-12-21",
+    "faad320926a4cb04": "2026-12-21",
+    "837c709b40c2adce": "2026-12-21"
   },
   "stories": [
     {
@@ -9946,6 +9950,58 @@
       "content_hash": "def4b852ca4a7fb2",
       "title_tokens": "2026 peggiori sei six technologies tecnologie worst",
       "all_tokens": "2026 accensioni annual annuale aziende benvenuti buongiorno calze carbone coal companies course deploying elenco entertain errori gettare hello implementando individuals individui inform informare intrattenere list lista mancate menaces minacce misfires mistakes mit modi nostra ovviamente peggiori pensiamo plop point preoccupanti principali quando review scopo sei six stiano stilato stockings technological technologies technology tecnologia tecnologiche tecnologie think top ways welcome worrisome worst",
+      "update_count": 0
+    },
+    {
+      "key": "e6552d88cb63a524",
+      "url_norm": "https://www.ilsole24ore.com/art/bolognafiere-rileva-fiera-dell-amaro-nasce-amaro-d-italia-show-aj4tl6sc",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 13:00 CET",
+      "published_iso": "2026-12-21T13:00:00",
+      "title_orig": "BolognaFiere rileva la fiera dell’amaro. Nasce Amaro d’Italia Show",
+      "title_it": "BolognaFiere rileva la fiera dell’amaro. Nasce Amaro d’Italia Show",
+      "content_hash": "099d4290c1847759",
+      "title_tokens": "amaro bolognafiere dell fiera italia nasce rileva show",
+      "all_tokens": "2027 amaro beverage bolognafiere dell edizione febbraio fiera food italia nasce rafforza rileva show strategia veste",
+      "update_count": 0
+    },
+    {
+      "key": "0a806ec2c04b79ab",
+      "url_norm": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 13:00 CET",
+      "published_iso": "2026-12-21T13:00:00",
+      "title_orig": "Eurostar suffers cyberattack affecting customer data",
+      "title_it": "Eurostar subisce un attacco informatico che colpisce i dati dei clienti",
+      "content_hash": "906eada97c08dc99",
+      "title_tokens": "affecting attacco clienti colpisce customer cyberattack data dati eurostar informatico subisce suffers",
+      "all_tokens": "affecting attacco avviene casa christmas clienti colpisce comes customer cyberattack data dati eurostar home incident incidente informatico natale people persone services servizi subisce suffers tornare travel using utilizzeranno",
+      "update_count": 0
+    },
+    {
+      "key": "faad320926a4cb04",
+      "url_norm": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 13:00 CET",
+      "published_iso": "2026-12-21T13:00:00",
+      "title_orig": "Lost and found",
+      "title_it": "Perso e ritrovato",
+      "content_hash": "306a9b5ba3e72a47",
+      "title_tokens": "found lost perso ritrovato",
+      "all_tokens": "aeon apart bambini caos chaos children divisi fleeing follow found fuga genitori guarda lost myanmar parents perso reconnects refugee riconnette rifugiato ritrovato rohingya segui torn video violence violenza watch",
+      "update_count": 0
+    },
+    {
+      "key": "837c709b40c2adce",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-gas-scende-ai-livelli-dello-scorso-28-agosto-al-ttf-di-amsterdam_8d877c69-4b89-4d7c-8d1e-89eb245e55ce.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 13:00 CET",
+      "published_iso": "2026-12-21T13:00:00",
+      "title_orig": "Il gas scende ai livelli dello scorso 28 agosto al Ttf di Amsterdam",
+      "title_it": "Il gas scende ai livelli dello scorso 28 agosto al Ttf di Amsterdam",
+      "content_hash": "63de7ccb27681f97",
+      "title_tokens": "agosto amsterdam gas livelli scende scorso ttf",
+      "all_tokens": "agosto amsterdam cedono contratti euro future gas gennaio livelli mese scende scorso ttf",
       "update_count": 0
     }
   ]
