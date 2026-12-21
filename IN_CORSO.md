@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-21 12:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Cina, tre casi di Mers confermati a Urumqi: primi dal 2015](https://it.euronews.com/2026/12/21/cina-tre-casi-di-mers-confermati-a-urumqi-primi-dal-2015)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Secondo le autorità cinesi, tutti e tre i pazienti avevano più di 50 anni e soffrivano di patologie pregresse; uno di loro è deceduto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇮🇹 Italia & Esteri` [Netanyahu sta aizzando le violenze nelle proteste contro il governo israeliano?](https://www.ilpost.it/2026/12/21/netanyahu-manifestazioni-israele/)** — *(Il Post)*
+  - 📌 **Sintesi:** L'ambiguità delle sue parole suggerisce di sì, e gli obiettivi sono soprattutto gli israeliani palestinesi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧬 Scienza & Scoperte` [Sta arrivando l’intelligenza generale artificiale: per domarla serviranno riforme democratiche](https://www.nature.com/articles/d41586-026-04045-4)** — *(Nature Research)*
+  - 📌 **Sintesi:** L’effetto dell’intelligenza artificiale sulle società è motivo di preoccupazione. Ma le tecnologie possono anche aprire nuove strade affinché i cittadini possano prendere decisioni collettive.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `⚡ Futuro & Deep Tech` [Le sei peggiori tecnologie del 2026](https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Buongiorno e benvenuti all'elenco stilato dalla MIT Technologies Review sui principali errori, minacce e mancate accensioni tecnologiche del 2026. Lo scopo della nostra lista annuale dei "peggiori" è intrattenere, informare e, ovviamente, gettare carbone nelle calze di aziende e individui quando pensiamo che stiano implementando la tecnologia in modi più preoccupanti di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-21 11:00 CET`_

@@ -711,7 +711,11 @@
     "1950eb9de9bc8ab8": "2026-12-21",
     "5793e0ad0ac2fcc9": "2026-12-21",
     "650916a26edadb1d": "2026-12-21",
-    "e4dd6bb76e3f694f": "2026-12-21"
+    "e4dd6bb76e3f694f": "2026-12-21",
+    "f1376c1695ae1bc5": "2026-12-21",
+    "ba8da72cc14620ce": "2026-12-21",
+    "2369bdc6e887297b": "2026-12-21",
+    "1d918eaab035a4ca": "2026-12-21"
   },
   "stories": [
     {
@@ -9890,6 +9894,58 @@
       "content_hash": "8db76a19a976504e",
       "title_tokens": "100 190 190m 2026 above alimentano annua app apps appuntamenti artificiale astrologia astrology aumentati basate base crescita dating download downloads fino fuel growth india intelligenza jagmeet milioni november novembre poiché powered rose sensor singh sull superando techcrunch tower yoy",
       "all_tokens": "100 190 190m 2026 above alimentano annua app apps appuntamenti artificiale astrologia astrology aumentati basate base breakout crescita dating digital digitale download downloads eccezionale fino fortuna fortune fuel growth having india intelligenza jagmeet milioni november novembre poiché powered rose sensor singh stanno sull superando surpassing techcrunch tower vivendo yoy",
+      "update_count": 0
+    },
+    {
+      "key": "f1376c1695ae1bc5",
+      "url_norm": "https://it.euronews.com/2026/12/21/cina-tre-casi-di-mers-confermati-a-urumqi-primi-dal-2015",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 12:00 CET",
+      "published_iso": "2026-12-21T12:00:00",
+      "title_orig": "Cina, tre casi di Mers confermati a Urumqi: primi dal 2015",
+      "title_it": "Cina, tre casi di Mers confermati a Urumqi: primi dal 2015",
+      "content_hash": "e08bc1b7b3675695",
+      "title_tokens": "2015 cina confermati mers primi tre urumqi",
+      "all_tokens": "2015 autorità cina cinesi confermati deceduto mers patologie pazienti pregresse primi soffrivano tre urumqi",
+      "update_count": 0
+    },
+    {
+      "key": "ba8da72cc14620ce",
+      "url_norm": "https://www.ilpost.it/2026/12/21/netanyahu-manifestazioni-israele",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 12:00 CET",
+      "published_iso": "2026-12-21T12:00:00",
+      "title_orig": "Netanyahu sta aizzando le violenze nelle proteste contro il governo israeliano?",
+      "title_it": "Netanyahu sta aizzando le violenze nelle proteste contro il governo israeliano?",
+      "content_hash": "9423722960360b3e",
+      "title_tokens": "aizzando governo israeliano netanyahu proteste sta violenze",
+      "all_tokens": "aizzando ambiguità governo israeliani israeliano netanyahu obiettivi palestinesi parole proteste soprattutto sta suggerisce violenze",
+      "update_count": 0
+    },
+    {
+      "key": "2369bdc6e887297b",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04045-4",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 12:00 CET",
+      "published_iso": "2026-12-21T12:00:00",
+      "title_orig": "Artifical general intelligence is coming: taming it will require democratic reforms",
+      "title_it": "Sta arrivando l’intelligenza generale artificiale: per domarla serviranno riforme democratiche",
+      "content_hash": "9be383708522e41c",
+      "title_tokens": "arrivando artifical artificiale coming democratic democratiche domarla general generale intelligence intelligenza reforms require riforme serviranno sta taming",
+      "all_tokens": "affinché aprire arrivando artifical artificiale cause citizens cittadini collective collettive coming concern decisioni decisions dell democratic democratiche domarla effect effetto fresh general generale intelligence intelligenza motivo open possano prendere preoccupazione reforms require riforme routes serviranno societies società sta strade taming technologies tecnologie",
+      "update_count": 0
+    },
+    {
+      "key": "1d918eaab035a4ca",
+      "url_norm": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 12:00 CET",
+      "published_iso": "2026-12-21T12:00:00",
+      "title_orig": "The six worst technologies of 2026",
+      "title_it": "Le sei peggiori tecnologie del 2026",
+      "content_hash": "def4b852ca4a7fb2",
+      "title_tokens": "2026 peggiori sei six technologies tecnologie worst",
+      "all_tokens": "2026 accensioni annual annuale aziende benvenuti buongiorno calze carbone coal companies course deploying elenco entertain errori gettare hello implementando individuals individui inform informare intrattenere list lista mancate menaces minacce misfires mistakes mit modi nostra ovviamente peggiori pensiamo plop point preoccupanti principali quando review scopo sei six stiano stilato stockings technological technologies technology tecnologia tecnologiche tecnologie think top ways welcome worrisome worst",
       "update_count": 0
     }
   ]
