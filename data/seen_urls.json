@@ -703,7 +703,11 @@
     "1b385829bd08c021": "2026-12-21",
     "d83bb61d0d2576c9": "2026-12-21",
     "db1e0c2d7e62a68b": "2026-12-21",
-    "195459299fd5aa52": "2026-12-21"
+    "195459299fd5aa52": "2026-12-21",
+    "99030e148a67a989": "2026-12-21",
+    "6de86ffca91c8567": "2026-12-21",
+    "956ae0cba519b448": "2026-12-21",
+    "3d35e14be7300811": "2026-12-21"
   },
   "stories": [
     {
@@ -9778,6 +9782,58 @@
       "content_hash": "dedb6bbde4c51448",
       "title_tokens": "130 alicia aver deel docs documenti dollari fondatore forbes founder including investito investments justin kalshi mateen miliardo mostly park principalmente profile profilo seed show startup startups tinder vale whop worth",
       "all_tokens": "130 adam alicia applovin aver billionaire built center centro cofondatore cofounder confidants confidenti costruito deel destra dimostrano docs documenti dollari fedele fondatore forbes foroughi founder group gruppo including investito investments justin kalshi left loyal mateen miliardari miliardo mostly park principalmente profile profilo right seed show sinistra startup startups tinder vale whop worth",
+      "update_count": 0
+    },
+    {
+      "key": "99030e148a67a989",
+      "url_norm": "https://www.ilsole24ore.com/art/sicilia-finanziaria-prova-crescita-ajoryxsc",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 10:00 CET",
+      "published_iso": "2026-12-21T10:00:00",
+      "title_orig": "Sicilia, la Finanziaria alla prova della crescita",
+      "title_it": "Sicilia, la Finanziaria alla prova della crescita",
+      "content_hash": "567566fadeb1b1a0",
+      "title_tokens": "crescita finanziaria prova sicilia",
+      "all_tokens": "alcune attraverso aumento contemporaneamente contrastare costi crescita finanziaria fuga giovani imprese incentivare investimenti laureati premi produttività prova provando retribuzioni ridurre sicilia sostenere",
+      "update_count": 0
+    },
+    {
+      "key": "6de86ffca91c8567",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 10:00 CET",
+      "published_iso": "2026-12-21T10:00:00",
+      "title_orig": "Four Seasons singer Frankie Valli has died aged 92",
+      "title_it": "È morto all’età di 92 anni il cantante dei Four Seasons Frankie Valli",
+      "content_hash": "cd450f4ed207e69a",
+      "title_tokens": "aged cantante died età four frankie morto seasons singer valli",
+      "all_tokens": "60s 70s aged american americana cantante died divenne età eyes fame famosa four frankie hits known morto night nota rose seasons singer successi valli",
+      "update_count": 0
+    },
+    {
+      "key": "956ae0cba519b448",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-milano-dimezza-il-rialzo-015-bene-technoprobe-ed-stm_29734dd8-8739-446f-9830-b6eeb02d4372.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 10:00 CET",
+      "published_iso": "2026-12-21T10:00:00",
+      "title_orig": "Borsa: Milano dimezza il rialzo (+0,15%), bene Technoprobe ed Stm",
+      "title_it": "Borsa: Milano dimezza il rialzo (+0,15%), bene Technoprobe ed Stm",
+      "content_hash": "23bd6434c3b9761e",
+      "title_tokens": "bene borsa dimezza milano rialzo stm technoprobe",
+      "all_tokens": "bene bff borsa corre dimezza frenano italgas milano prezzo rialzo stellantis stm technoprobe terna",
+      "update_count": 0
+    },
+    {
+      "key": "3d35e14be7300811",
+      "url_norm": "https://www.techmeme.com/261221/p10",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 10:00 CET",
+      "published_iso": "2026-12-21T10:00:00",
+      "title_orig": "AI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of intelligence (Ezra Klein/New York Times)",
+      "title_it": "L’intelligenza artificiale sta avanzando rapidamente, ma il mondo rimane sostanzialmente immutato, poiché la maggior parte dei problemi sono frenati dalle leggi, dalla burocrazia e dalla politica, non dalla mancanza di intelligence (Ezra Klein/New York Times)",
+      "content_hash": "8c88c24b3a64c849",
+      "title_tokens": "advancing artificiale avanzando bureaucracy burocrazia ezra frenati held immutato intelligence intelligenza klein lack largely laws leggi maggior mancanza mondo poiché politica politics problemi problems rapidamente rapidly remains rimane sostanzialmente sta times unchanged world york",
+      "all_tokens": "advancing artificiale avanzando book bureaucracy burocrazia capitoli chapters demis eccellente eppure excellent ezra frenati hassabis held immutato infinity intelligence intelligenza klein lack largely laws leggi libro machine maggior mallaby mancanza mondo paio pair poiché politica politics problemi problems rapidamente rapidly remains rimane sebastian sostanzialmente sta times unchanged world york",
       "update_count": 0
     }
   ]

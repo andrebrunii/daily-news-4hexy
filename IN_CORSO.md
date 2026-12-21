@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-21 10:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Sicilia, la Finanziaria alla prova della crescita](https://www.ilsole24ore.com/art/sicilia-finanziaria-prova-crescita-AJorYxsC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Ridurre i costi delle imprese, sostenere gli investimenti e incentivare l’aumento delle retribuzioni attraverso i premi di produttività, provando contemporaneamente a contrastare la fuga dei giovani laureati. Sono alcune delle...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [È morto all’età di 92 anni il cantante dei Four Seasons Frankie Valli](https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La cantante americana divenne famosa negli anni '60 e '70 ed era nota per successi come Oh What a Night e Can't Take My Eyes Off You.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Milano dimezza il rialzo (+0,15%), bene Technoprobe ed Stm](https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-milano-dimezza-il-rialzo-015-bene-technoprobe-ed-stm_29734dd8-8739-446f-9830-b6eeb02d4372.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Corre anche Stellantis, frenano Italgas e Terna, non fa prezzo Bff
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [L’intelligenza artificiale sta avanzando rapidamente, ma il mondo rimane sostanzialmente immutato, poiché la maggior parte dei problemi sono frenati dalle leggi, dalla burocrazia e dalla politica, non dalla mancanza di intelligence (Ezra Klein/New York Times)](https://www.techmeme.com/261221/p10#a261221p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ezra Klein / New York Times: L'intelligenza artificiale sta avanzando rapidamente, eppure il mondo rimane sostanzialmente immutato, poiché la maggior parte dei problemi sono frenati dalle leggi, dalla burocrazia e dalla politica, non dalla mancanza di intelligenza - Ci sono un paio di capitoli in "The Infinity Machine", l'eccellente libro di Sebastian Mallaby su Demis Hassabis...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-21 09:00 CET`_
