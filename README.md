@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026
 ### «Libano, in 200mila protestano con Hezbollah a Beirut contro il disarmo poi; La First Lady Melania Trump definisce "bugie" le accuse repubblicane · La “nuova fisica del cyber” dell’intelligenza artificiale favorisce»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--21_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-21 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [La portata online di Lisnard raggiunge quella di Le Pen e Mélenchon, secondo uno studio](https://www.politico.eu/article/lisnard-online-reach-catches-up-le-pen-melenchon-study/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I tre contendenti presidenziali francesi sono molto più avanti rispetto ai loro rivali quando si tratta di influenza online.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[2] `🌐 Scacchiere Globale` [Uno studente di Stanford accusato di stupro è tornato in classe: molti nel campus vogliono sapere perché](https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Ciò arriva dopo che un caso in un’altra università americana d’élite, la Cornell, è diventato virale e ha riacceso una conversazione a livello nazionale sulla violenza sessuale nei campus.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: WeDoctor, la piattaforma sanitaria digitale cinese sostenuta da Tencent, sta valutando la possibilità di rilanciare i suoi piani IPO a Hong Kong per la seconda metà del 2027, raccogliendo potenzialmente fino a 1 miliardo di dollari (Zoe SL Chan/South China Morning Post)](https://www.techmeme.com/261220/p28#a261220p28)** — *(Techmeme)*
+  - 📌 **Sintesi:** Zoe SL Chan / South China Morning Post : Fonti: WeDoctor, la piattaforma sanitaria digitale cinese sostenuta da Tencent, sta valutando la possibilità di rilanciare i suoi piani IPO a Hong Kong per la seconda metà del 2027, raccogliendo potenzialmente fino a 1 miliardo di dollari — WeDoctor, una piattaforma sanitaria digitale sostenuta da Tencent Holdings Ltd, sta valutando la possibilità di rilanciare i suoi piani per un'offerta pubblica iniziale a Hong Kong...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [La coalizione malese Barisan Nasional ritira il sostegno al primo ministro](https://www.cnbc.com/2026/12/21/malaysia-barisan-nasional-coalition-withdraws-support.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La coalizione malese Barisan Nasional ritirerà tutti i suoi ministri dal governo dopo aver perso la fiducia nel primo ministro Anwar Ibrahim.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-21 04:00 CET`_

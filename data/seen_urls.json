@@ -683,7 +683,11 @@
     "3391fe0c26c2670b": "2026-12-21",
     "356c6e4db98a90ad": "2026-12-21",
     "7910bdc87aa3a6ee": "2026-12-21",
-    "105aac1c47491d80": "2026-12-21"
+    "105aac1c47491d80": "2026-12-21",
+    "6655b0966dc912b5": "2026-12-21",
+    "1dce6cde794f67c1": "2026-12-21",
+    "3b990acc56439e74": "2026-12-21",
+    "5b6cd64d738d2b39": "2026-12-21"
   },
   "stories": [
     {
@@ -9498,6 +9502,58 @@
       "content_hash": "f110d53160d932a8",
       "title_tokens": "34m 69m axios based chris computer computers developing dollari easier estensione extension facilmente finanziamento funding israel israele metinko milioni portando quamcore quantistici quantum raccolto raised rendere scalabili scale sede serie series sta sviluppando taking tech tecnologia total totale",
       "all_tokens": "34m 69m alon axios based ceo chris cohen computer computers developer developing dollari easier estensione extension facili facilmente finanziamento fondatore founder funding israel israele metinko milioni million portando pro quamcore quantistici quantum raccolto raised rendere scalabili scalare scale sede serie series sta superconducting superconduttori sviluppando sviluppatore taking tech tecnologia total totale",
+      "update_count": 0
+    },
+    {
+      "key": "6655b0966dc912b5",
+      "url_norm": "https://www.politico.eu/article/lisnard-online-reach-catches-up-le-pen-melenchon-study",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 05:00 CET",
+      "published_iso": "2026-12-21T05:00:00",
+      "title_orig": "Lisnard’s online reach catches up with Le Pen and Mélenchon, study finds",
+      "title_it": "La portata online di Lisnard raggiunge quella di Le Pen e Mélenchon, secondo uno studio",
+      "content_hash": "ca4abb8340c5cb93",
+      "title_tokens": "catches finds lisnard mélenchon online pen portata raggiunge reach studio study",
+      "all_tokens": "ahead avanti catches comes contendenti contenders far finds france francesi influence influenza lisnard mélenchon online pen portata presidential presidenziali quando raggiunge reach rispetto rivali rivals studio study three tratta tre",
+      "update_count": 0
+    },
+    {
+      "key": "1dce6cde794f67c1",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 05:00 CET",
+      "published_iso": "2026-12-21T05:00:00",
+      "title_orig": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "title_it": "Uno studente di Stanford accusato di stupro è tornato in classe: molti nel campus vogliono sapere perché",
+      "content_hash": "eb873cdb8e669b2e",
+      "title_tokens": "accusato campus charged class classe know rape sapere stanford student studente stupro tornato vogliono want",
+      "all_tokens": "accusato americana arriva assault campus case charged ciò class classe comes conversation conversazione cornell diventato elite know livello nationwide nazionale rape reignited riacceso sapere sessuale sexual stanford student studente stupro tornato university università violenza viral virale vogliono want went élite",
+      "update_count": 0
+    },
+    {
+      "key": "3b990acc56439e74",
+      "url_norm": "https://www.techmeme.com/261220/p28",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 05:00 CET",
+      "published_iso": "2026-12-21T05:00:00",
+      "title_orig": "Sources: Tencent-backed Chinese digital healthcare platform WeDoctor is considering reviving its Hong Kong IPO plans for H2 2027, potentially raising up to $1B (Zoe SL Chan/South China Morning Post)",
+      "title_it": "Fonti: WeDoctor, la piattaforma sanitaria digitale cinese sostenuta da Tencent, sta valutando la possibilità di rilanciare i suoi piani IPO a Hong Kong per la seconda metà del 2027, raccogliendo potenzialmente fino a 1 miliardo di dollari (Zoe SL Chan/South China Morning Post)",
+      "content_hash": "b4d46240efdb71ea",
+      "title_tokens": "2027 backed chan china chinese cinese considering digital digitale dollari fino fonti healthcare hong ipo kong metà miliardo morning piani piattaforma plans platform possibilità post potentially potenzialmente raccogliendo raising reviving rilanciare sanitaria seconda sostenuta sources south sta tencent valutando wedoctor zoe",
+      "all_tokens": "2027 backed chan china chinese cinese considering digital digitale dollari fino fonti healthcare holdings hong initial iniziale ipo kong ltd metà miliardo morning offering offerta piani piattaforma plans platform possibilità post potentially potenzialmente pubblica public raccogliendo raising reviving rilanciare sanitaria seconda sostenuta sources south sta tencent valutando wedoctor zoe",
+      "update_count": 0
+    },
+    {
+      "key": "5b6cd64d738d2b39",
+      "url_norm": "https://www.cnbc.com/2026/12/21/malaysia-barisan-nasional-coalition-withdraws-support.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 05:00 CET",
+      "published_iso": "2026-12-21T05:00:00",
+      "title_orig": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
+      "title_it": "La coalizione malese Barisan Nasional ritira il sostegno al primo ministro",
+      "content_hash": "22596042421cd815",
+      "title_tokens": "barisan coalition coalizione malaysia malese minister ministro nasional prime primo ritira sostegno support withdraws",
+      "all_tokens": "anwar aver barisan coalition coalizione confidence fiducia government governo ibrahim losing malaysia malese minister ministers ministri ministro nasional perso prime primo ritira ritirerà sostegno support withdraw withdraws",
       "update_count": 0
     }
   ]
