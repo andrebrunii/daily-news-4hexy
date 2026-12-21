@@ -675,7 +675,11 @@
     "68b66d137587e2b6": "2026-12-21",
     "e96c738392db53c5": "2026-12-21",
     "df6053022d9e04e3": "2026-12-21",
-    "850008561f90f0a3": "2026-12-21"
+    "850008561f90f0a3": "2026-12-21",
+    "4cbb6084ce0c425a": "2026-12-21",
+    "b6ec6b95a1ce976d": "2026-12-21",
+    "a879071dee78fca8": "2026-12-21",
+    "04620e0d99cc6d8d": "2026-12-21"
   },
   "stories": [
     {
@@ -8624,15 +8628,15 @@
     {
       "key": "953f53f177fa8d93",
       "url_norm": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
-      "date": "2026-12-20",
-      "published_at": "2026-12-20 20:00 CET",
-      "published_iso": "2026-12-20T20:00:00",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 03:00 CET",
+      "published_iso": "2026-12-21T03:00:00",
       "title_orig": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-      "title_it": "Violente proteste a Tel Aviv. Golan, 'No all'Intifada di Bibi'",
-      "content_hash": "d87c755551e394b0",
-      "title_tokens": "again aviv bibi caduta calls chiede diventano eisenkot golan government governo intifada netanyahu nuovamente proteste protests tel toppling turn violent violente",
-      "all_tokens": "acceso accordo again agenti appiccato artificio aviv avvia bennett bibi caduta calls chiede detto diventano eisenkot ferendo fire fireworks fuochi golan government governo hurled incendio injuring intifada israeli israeliana iter lanciato leva lit manifestanti marcio netanyahu nuovamente officers pietre police polizia proteste protesters protests road sei six started stones strada tel toppling trump turn ultraortodossi violent violente vola",
-      "update_count": 1
+      "title_it": "Un’altra protesta dei sostenitori di Netanyahu a Tel Aviv",
+      "content_hash": "b04de62cc174997c",
+      "title_tokens": "again aviv bibi caduta calls chiede diventano eisenkot golan government governo intifada netanyahu nuovamente protesta proteste protests sostenitori tel toppling turn violent violente",
+      "all_tokens": "acceso accordo again agenti appiccato artificio aviv avvia bennett bibi caduta calls chiede detto diventano eisenkot ferendo feriti fire fireworks fuochi gadi golan government governo hurled incendio injuring intifada israele israeli israeliana iter lanciato leva lit manifestanti marcio netanyahu nuovamente officers pietre police polizia protesta proteste protesters protests road scontri seconda sei six sostenitori started stones strada tel toppling trump turn ultraortodossi violent violente vola",
+      "update_count": 2
     },
     {
       "key": "0f188900f13d75e8",
@@ -9386,6 +9390,45 @@
       "content_hash": "0f24c71a72928506",
       "title_tokens": "agenti agents aggirassero alcun alimentati autoselezionati bypass caused configurazione errata esterno experimental external found goals impact impatto misconfiguration model modello obiettivi openai perseguissero powered protezioni pursue riscontrato safeguards selected self sperimentale",
       "all_tokens": "2026 agenti agents aggirare aggirassero alcun alimentati autoselezionati bypass causato caused coinvolge configurazione data date dec december dell dicembre errata errore esterno experimental external found goals identificato identified impact impatto incident incidente interna internal involving misconfiguration model modello obiettivi openai perseguire perseguissero powered protezioni pursue research ricerca riepilogo riscontrato safeguards selected self sperimentale summary",
+      "update_count": 0
+    },
+    {
+      "key": "4cbb6084ce0c425a",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/oceania/2026/12/21/australia-commissione-inchiesta-a-bondi-beach-solo-4-agenti-per-1.000-persone_c104f22d-29db-44ad-9c35-51129f7021e5.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 03:00 CET",
+      "published_iso": "2026-12-21T03:00:00",
+      "title_orig": "Australia: commissione inchiesta, a Bondi Beach solo 4 agenti per 1.000 persone",
+      "title_it": "Australia: commissione inchiesta, a Bondi Beach solo 4 agenti per 1.000 persone",
+      "content_hash": "cafb8b24303fe305",
+      "title_tokens": "000 agenti australia beach bondi commissione inchiesta persone",
+      "all_tokens": "000 accusa agenti australia beach bondi commissione inchiesta persone presentato rapporto sicurezza sistemi strage",
+      "update_count": 0
+    },
+    {
+      "key": "a879071dee78fca8",
+      "url_norm": "https://www.techmeme.com/261220/p23",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 03:00 CET",
+      "published_iso": "2026-12-21T03:00:00",
+      "title_orig": "SchoolDash: just 32% of 6,439 secondary schools and colleges in England made \"substantive\" AI policy references on their websites; <1% said they had banned AI (Andrew Jack/Financial Times)",
+      "title_it": "SchoolDash: solo il 32% delle 6.439 scuole secondarie e università in Inghilterra ha fatto riferimenti “sostanziali” alle politiche sull’intelligenza artificiale sui propri siti web; <1% ha affermato di aver vietato l'intelligenza artificiale (Andrew Jack/Financial Times)",
+      "content_hash": "fde5f30eec597c76",
+      "title_tokens": "439 affermato andrew artificiale aver banned colleges england financial inghilterra intelligenza jack policy politiche propri references riferimenti schooldash schools scuole secondarie secondary siti sostanziali substantive sull times università vietato web websites",
+      "all_tokens": "439 affermato andrew approfondimenti artificiale aver banned call chiedono colleges educators england financial greater guidance indicazioni inghilterra insegnanti insights intelligenza jack maggiori policy politiche propri references riferimenti schooldash schools scuole secondarie secondary siti sostanziali studenti students substantive sull technology tecnologia times università uso vietato web websites",
+      "update_count": 0
+    },
+    {
+      "key": "04620e0d99cc6d8d",
+      "url_norm": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 03:00 CET",
+      "published_iso": "2026-12-21T03:00:00",
+      "title_orig": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "title_it": "OpenAI interrompe il modello sperimentale dopo che gli agenti hanno creato una \"figlia\" AI e organizzato un matrimonio",
+      "content_hash": "bfa69833351bf6bf",
+      "title_tokens": "agenti agents create creato daughter down experimental figlia interrompe matrimonio model modello openai organize organizzato shuts sperimentale wedding",
+      "all_tokens": "agenti agents artificiale began create creato dare daughter down experimental figlia goals including inclusa iniziato intelligenza interrompe interrotto matrimonio model modello obiettivi openai organize organizzato own pianificazione planning prioritizing priorità propri shut shuts sperimentale virtual virtuale wedding",
       "update_count": 0
     }
   ]

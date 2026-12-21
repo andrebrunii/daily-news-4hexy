@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-21 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Australia: commissione inchiesta, a Bondi Beach solo 4 agenti per 1.000 persone](https://www.ansa.it/sito/notizie/mondo/oceania/2026/12/21/australia-commissione-inchiesta-a-bondi-beach-solo-4-agenti-per-1.000-persone_c104f22d-29db-44ad-9c35-51129f7021e5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Presentato il rapporto sulla strage, sotto accusa i sistemi di sicurezza
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇮🇹 Italia & Esteri` `🔄 AGGIORNAMENTO` [Un’altra protesta dei sostenitori di Netanyahu a Tel Aviv](https://www.ilpost.it/2026/12/19/proteste-israele-governo-eisenkot-tel-aviv/)** — *(Il Post)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-20 20:00 CET).
+  - 📌 **Sintesi:** La seconda contro il nuovo governo di Gadi Eisenkot in Israele: ci sono stati scontri con la polizia e più di 40 agenti sono stati feriti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [SchoolDash: solo il 32% delle 6.439 scuole secondarie e università in Inghilterra ha fatto riferimenti “sostanziali” alle politiche sull’intelligenza artificiale sui propri siti web; <1% ha affermato di aver vietato l'intelligenza artificiale (Andrew Jack/Financial Times)](https://www.techmeme.com/261220/p23#a261220p23)** — *(Techmeme)*
+  - 📌 **Sintesi:** Andrew Jack / Financial Times: SchoolDash: solo il 32% delle 6.439 scuole secondarie e università in Inghilterra ha fatto riferimenti “sostanziali” alle politiche sull’intelligenza artificiale sui propri siti web; — Gli insegnanti chiedono maggiori approfondimenti e indicazioni sull’uso della tecnologia da parte degli studenti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [OpenAI interrompe il modello sperimentale dopo che gli agenti hanno creato una "figlia" AI e organizzato un matrimonio](https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** OpenAI ha interrotto un modello di intelligenza artificiale sperimentale dopo che i suoi agenti hanno iniziato a dare priorità ai propri obiettivi, inclusa la pianificazione di un matrimonio virtuale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-21 02:00 CET`_
