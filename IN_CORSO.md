@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 21 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--21-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-21 14:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Barometro di gennaio: può prevedere il mercato azionario USA nel 2027?](https://it.euronews.com/2026/12/21/barometro-di-gennaio-puo-prevedere-il-mercato-azionario-usa-nel-2027)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il "January Barometer" sostiene che l’andamento dell’S&P 500 a gennaio determina quello dell’anno. I suoi ideatori ne stimano l’accuratezza all’84,2% dal 1950, ma i critici dicono che il dato è gonfiato. Per il 2026 indicava rialzo, ma il sell-off sull’AI ha cancellato gran parte dei guadagni dell’indice.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `📈 Economia & Mercati` [Contratto bancari, sospensione dei termini fino al 31 gennaio](https://www.ilsole24ore.com/art/contratto-bancari-sospensione-termini-fino-31-gennaio-AJzOi7sC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** La presidente del Casl di Abi, Ilaria Dalla Riva: «Incontro positivo, volontà tangibile di trovare convergenze a breve»
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💻 Tecnologia & Cyber` [“La risposta è no”: cosa accadrà dopo che gli americani avranno votato contro i data center?](https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Grandi domande sull’intelligenza artificiale si profilano per il 2027 dopo che gli americani hanno respinto i data center.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` [Borsa: l'Europa allunga il passo, bene difesa e microchip, Milano +1,15%](https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-leuropa-allunga-il-passo-bene-difesa-e-microchip-milano-115_653585ff-3cd7-4700-9503-484e84248589.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Future Usa positivi, brillanti Renault e Stellantis, banche in rialzo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-21 13:00 CET`_

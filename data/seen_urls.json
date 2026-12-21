@@ -719,7 +719,11 @@
     "e6552d88cb63a524": "2026-12-21",
     "0a806ec2c04b79ab": "2026-12-21",
     "faad320926a4cb04": "2026-12-21",
-    "837c709b40c2adce": "2026-12-21"
+    "837c709b40c2adce": "2026-12-21",
+    "7a41f24929041c61": "2026-12-21",
+    "68ecf3662616ea15": "2026-12-21",
+    "defa53c5d30376dc": "2026-12-21",
+    "a9e6ed824ff35890": "2026-12-21"
   },
   "stories": [
     {
@@ -10002,6 +10006,58 @@
       "content_hash": "63de7ccb27681f97",
       "title_tokens": "agosto amsterdam gas livelli scende scorso ttf",
       "all_tokens": "agosto amsterdam cedono contratti euro future gas gennaio livelli mese scende scorso ttf",
+      "update_count": 0
+    },
+    {
+      "key": "7a41f24929041c61",
+      "url_norm": "https://it.euronews.com/2026/12/21/barometro-di-gennaio-puo-prevedere-il-mercato-azionario-usa-nel-2027",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 14:00 CET",
+      "published_iso": "2026-12-21T14:00:00",
+      "title_orig": "Barometro di gennaio: può prevedere il mercato azionario USA nel 2027?",
+      "title_it": "Barometro di gennaio: può prevedere il mercato azionario USA nel 2027?",
+      "content_hash": "59e20b83c5f36d0f",
+      "title_tokens": "2027 azionario barometro gennaio mercato prevedere usa",
+      "all_tokens": "1950 2026 2027 500 accuratezza andamento azionario barometer barometro cancellato critici dato dell determina gennaio gonfiato gran guadagni ideatori indicava indice january mercato prevedere rialzo sell sostiene stimano sull usa",
+      "update_count": 0
+    },
+    {
+      "key": "68ecf3662616ea15",
+      "url_norm": "https://www.ilsole24ore.com/art/contratto-bancari-sospensione-termini-fino-31-gennaio-ajzoi7sc",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 14:00 CET",
+      "published_iso": "2026-12-21T14:00:00",
+      "title_orig": "Contratto bancari, sospensione dei termini fino al 31 gennaio",
+      "title_it": "Contratto bancari, sospensione dei termini fino al 31 gennaio",
+      "content_hash": "fe3add92bb02b630",
+      "title_tokens": "bancari contratto fino gennaio sospensione termini",
+      "all_tokens": "abi bancari breve casl contratto convergenze fino gennaio ilaria incontro positivo presidente riva sospensione tangibile termini trovare volontà",
+      "update_count": 0
+    },
+    {
+      "key": "defa53c5d30376dc",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 14:00 CET",
+      "published_iso": "2026-12-21T14:00:00",
+      "title_orig": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "title_it": "“La risposta è no”: cosa accadrà dopo che gli americani avranno votato contro i data center?",
+      "content_hash": "8deb4f99d9afda6b",
+      "title_tokens": "accadrà against americani americans answer avranno center centers comes cosa data risposta votato voted",
+      "all_tokens": "2027 accadrà against americani americans answer artificiale avranno beat big center centers comes cosa data domande grandi intelligenza loom profilano questions respinto risposta sull votato voted",
+      "update_count": 0
+    },
+    {
+      "key": "a9e6ed824ff35890",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-leuropa-allunga-il-passo-bene-difesa-e-microchip-milano-115_653585ff-3cd7-4700-9503-484e84248589.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 14:00 CET",
+      "published_iso": "2026-12-21T14:00:00",
+      "title_orig": "Borsa: l'Europa allunga il passo, bene difesa e microchip, Milano +1,15%",
+      "title_it": "Borsa: l'Europa allunga il passo, bene difesa e microchip, Milano +1,15%",
+      "content_hash": "39b706bc1f0872be",
+      "title_tokens": "allunga bene borsa difesa europa microchip milano passo",
+      "all_tokens": "allunga banche bene borsa brillanti difesa europa future microchip milano passo positivi renault rialzo stellantis usa",
       "update_count": 0
     }
   ]
