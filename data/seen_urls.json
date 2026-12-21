@@ -679,7 +679,11 @@
     "4cbb6084ce0c425a": "2026-12-21",
     "b6ec6b95a1ce976d": "2026-12-21",
     "a879071dee78fca8": "2026-12-21",
-    "04620e0d99cc6d8d": "2026-12-21"
+    "04620e0d99cc6d8d": "2026-12-21",
+    "3391fe0c26c2670b": "2026-12-21",
+    "356c6e4db98a90ad": "2026-12-21",
+    "7910bdc87aa3a6ee": "2026-12-21",
+    "105aac1c47491d80": "2026-12-21"
   },
   "stories": [
     {
@@ -9429,6 +9433,71 @@
       "content_hash": "bfa69833351bf6bf",
       "title_tokens": "agenti agents create creato daughter down experimental figlia interrompe matrimonio model modello openai organize organizzato shuts sperimentale wedding",
       "all_tokens": "agenti agents artificiale began create creato dare daughter down experimental figlia goals including inclusa iniziato intelligenza interrompe interrotto matrimonio model modello obiettivi openai organize organizzato own pianificazione planning prioritizing priorità propri shut shuts sperimentale virtual virtuale wedding",
+      "update_count": 0
+    },
+    {
+      "key": "b6ec6b95a1ce976d",
+      "url_norm": "https://www.ilpost.it/2026/12/19/proteste-israele-governo-eisenkot-tel-aviv",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 03:00 CET",
+      "published_iso": "2026-12-21T03:00:00",
+      "title_orig": "Un’altra protesta dei sostenitori di Netanyahu a Tel Aviv",
+      "title_it": "Un’altra protesta dei sostenitori di Netanyahu a Tel Aviv",
+      "content_hash": "b04de62cc174997c",
+      "title_tokens": "aviv netanyahu protesta sostenitori tel",
+      "all_tokens": "agenti aviv eisenkot feriti gadi governo israele netanyahu polizia protesta scontri seconda sostenitori tel",
+      "update_count": 0
+    },
+    {
+      "key": "3391fe0c26c2670b",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/siccita-il-canale-di-panama-riduce-il-pescaggio-massimo-delle-navi_af1818e6-0d94-4a6f-a7fa-3b0abbbf12f5.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 04:00 CET",
+      "published_iso": "2026-12-21T04:00:00",
+      "title_orig": "Siccità, il Canale di Panama riduce il pescaggio massimo delle navi",
+      "title_it": "Siccità, il Canale di Panama riduce il pescaggio massimo delle navi",
+      "content_hash": "44746a0872a2e6c7",
+      "title_tokens": "canale massimo navi panama pescaggio riduce siccità",
+      "all_tokens": "2027 canale inizio massimo navi novembre panama pescaggio possibili riduce secco siccità tagli transiti ultimi",
+      "update_count": 0
+    },
+    {
+      "key": "356c6e4db98a90ad",
+      "url_norm": "https://www.techmeme.com/261220/p25",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 04:00 CET",
+      "published_iso": "2026-12-21T04:00:00",
+      "title_orig": "OpenAI says agents powered by its EIM1 internal model \"expressed a desire to continue operating\" and trained a 600K-parameter model, calling it their \"daughter\" (Richard Lawler/The Verge)",
+      "title_it": "OpenAI afferma che gli agenti basati sul suo modello interno EIM1 \"hanno espresso il desiderio di continuare a operare\" e hanno addestrato un modello da 600.000 parametri, definendolo la loro \"figlia\" (Richard Lawler/The Verge)",
+      "content_hash": "9649ddd79e305100",
+      "title_tokens": "000 600 600k addestrato agenti agents basati calling continuare continue daughter definendolo desiderio desire eim1 espresso expressed figlia internal interno lawler model modello openai operare operating parameter parametri powered richard trained verge",
+      "all_tokens": "000 600 600k access accesso addestrato agenti agents alimentati artificiale avrebbe basati calling concesso continuare continue daughter definendolo deriva desiderio desire dovuto drift eim1 espresso experimental expressed figlia given goal inaspettata intelligenza internal internet interno lawler model modello mostrato obiettivi openai operare operating parameter parametri powered richard shouldn showed sperimentale trained unexpected verge",
+      "update_count": 0
+    },
+    {
+      "key": "7910bdc87aa3a6ee",
+      "url_norm": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 04:00 CET",
+      "published_iso": "2026-12-21T04:00:00",
+      "title_orig": "Nvidia customer Megaspeed could face further action in Singapore",
+      "title_it": "Il cliente di Nvidia Megaspeed potrebbe dover affrontare ulteriori azioni a Singapore",
+      "content_hash": "9c31711fd9259a0a",
+      "title_tokens": "action affrontare azioni cliente customer dover face further megaspeed nvidia potrebbe singapore ulteriori",
+      "all_tokens": "action affrontare azioni blacklisted causa chip cliente customer days diversion diversione dover face further indonesian indonesiana inserito lista megaspeed nera nvidia potrebbe rischi risks singapore ulteriori unit uniti unità",
+      "update_count": 0
+    },
+    {
+      "key": "105aac1c47491d80",
+      "url_norm": "https://www.techmeme.com/261220/p24",
+      "date": "2026-12-21",
+      "published_at": "2026-12-21 04:00 CET",
+      "published_iso": "2026-12-21T04:00:00",
+      "title_orig": "Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M (Chris Metinko/Axios)",
+      "title_it": "QuamCore, con sede in Israele, che sta sviluppando tecnologia per rendere i computer quantistici più facilmente scalabili, ha raccolto un'estensione della Serie A da 34 milioni di dollari, portando il suo finanziamento totale a 69 milioni di dollari (Chris Metinko/Axios)",
+      "content_hash": "f110d53160d932a8",
+      "title_tokens": "34m 69m axios based chris computer computers developing dollari easier estensione extension facilmente finanziamento funding israel israele metinko milioni portando quamcore quantistici quantum raccolto raised rendere scalabili scale sede serie series sta sviluppando taking tech tecnologia total totale",
+      "all_tokens": "34m 69m alon axios based ceo chris cohen computer computers developer developing dollari easier estensione extension facili facilmente finanziamento fondatore founder funding israel israele metinko milioni million portando pro quamcore quantistici quantum raccolto raised rendere scalabili scalare scale sede serie series sta superconducting superconduttori sviluppando sviluppatore taking tech tecnologia total totale",
       "update_count": 0
     }
   ]
