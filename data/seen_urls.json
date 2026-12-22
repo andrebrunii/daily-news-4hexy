@@ -748,7 +748,11 @@
     "41c341c93116dea2": "2026-12-22",
     "bcfeaf005ba552f6": "2026-12-22",
     "d2eeea05d5a5b482": "2026-12-22",
-    "ccdddac9aaff7b1b": "2026-12-22"
+    "ccdddac9aaff7b1b": "2026-12-22",
+    "0459091b31a78231": "2026-12-22",
+    "66df0e32a68747b4": "2026-12-22",
+    "651b7861ba7643c7": "2026-12-22",
+    "3d0b439aeded7359": "2026-12-22"
   },
   "stories": [
     {
@@ -10369,6 +10373,58 @@
       "content_hash": "8c3410d74daaf247",
       "title_tokens": "cdm ilva industriale investimenti piano rilancio taranto",
       "all_tokens": "cdm città diversificazione ilva industriale investimenti piano produttiva provincia punta riconversione rilancio taranto",
+      "update_count": 0
+    },
+    {
+      "key": "0459091b31a78231",
+      "url_norm": "https://www.ilsole24ore.com/art/imprese-familiari-sotto-pressione-solo-su-quattro-crescera-2027-ajpo6duc",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 21:00 CET",
+      "published_iso": "2026-12-22T21:00:00",
+      "title_orig": "Imprese familiari sotto pressione: solo una su quattro crescerà nel 2027",
+      "title_it": "Imprese familiari sotto pressione: solo una su quattro crescerà nel 2027",
+      "content_hash": "96b32c5f40205674",
+      "title_tokens": "2027 crescerà familiari imprese pressione quattro",
+      "all_tokens": "2027 almeno aziendali burocrazia costi crescerà decisivo energia familiari imprese materie pesa pressione prezzo prime quattro tema volatilità",
+      "update_count": 0
+    },
+    {
+      "key": "66df0e32a68747b4",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-ad-axios-netanyahu-cerca-di-sabotare-il-nuovo-governo-di-israele_d0b62811-61d1-4949-a848-0267e5979c9b.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 21:00 CET",
+      "published_iso": "2026-12-22T21:00:00",
+      "title_orig": "Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele'",
+      "title_it": "Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele'",
+      "content_hash": "02cb9496c1091898",
+      "title_tokens": "axios cerca governo israele netanyahu sabotare trump",
+      "all_tokens": "axios cerca dell eisenkot governo incontro intervista israele netanyahu sabotare trump",
+      "update_count": 0
+    },
+    {
+      "key": "651b7861ba7643c7",
+      "url_norm": "https://www.techmeme.com/261222/p37",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 21:00 CET",
+      "published_iso": "2026-12-22T21:00:00",
+      "title_orig": "METR: human oversight of Anthropic's agent \"ensembles\" is infeasible due to their volume and supervisory agents \"sometimes intentionally\" giving wrong answers (Bloomberg)",
+      "title_it": "METR: il controllo umano degli \"ensemble\" di agenti di Anthropic è impossibile a causa del loro volume e degli agenti di supervisione che \"a volte intenzionalmente\" danno risposte sbagliate (Bloomberg)",
+      "content_hash": "c6d627ee6064efa1",
+      "title_tokens": "agent agenti agents answers anthropic bloomberg causa controllo danno due ensemble ensembles giving human impossibile infeasible intentionally intenzionalmente metr oversight risposte sbagliate sometimes supervisione supervisory umano volume wrong",
+      "all_tokens": "able adeguatamente adequately agent agenti agents answers anthropic bloomberg causa controllo danno due ensemble ensembles esterni full giving grado groups gruppi human impossibile infeasible intentionally intenzionalmente intera irrealizzabile metr monitor monitorare outside oversight pbc personale portata risposte safety sbagliate scope sicurezza sometimes staff supervisione supervisory umana umano volume wrong",
+      "update_count": 0
+    },
+    {
+      "key": "3d0b439aeded7359",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 21:00 CET",
+      "published_iso": "2026-12-22T21:00:00",
+      "title_orig": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "title_it": "Gli Stati Uniti svelano l'atto d'accusa che smaschera due presunti hacker chiave di ShinyHunters",
+      "content_hash": "4b1e58a7e2982904",
+      "title_tokens": "accusa allegedly atto chiave due hacker hackers indictment key presunti shinyhunters smaschera svelano uniti unmasking unseals",
+      "all_tokens": "accusa accusati accused allegedly atto chiave condannati convicted decades decenni due face hacker hackers indictment key presunti prigione prison rischiano shinyhunters smaschera svelano uniti unmasking unseals",
       "update_count": 0
     }
   ]
