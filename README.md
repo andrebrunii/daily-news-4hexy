@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 22 Dicembre 2026
 ### «Trump, Putin e l’Europa: quanto sarà sicuro il 2027? Con Wolfgang Ischinger; Politico, 'ultimatum Usa all'Europa, fate accordo con Putin · Un'indagine che ha attirato gli agenti verso un HDD tracciato dal GPS»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-22 07:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Questo piccolo paese sta spingendo per il controllo globale della nicotina](https://www.politico.eu/article/palau-global-nicotine-control/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Palau ha avviato una revisione della classificazione della nicotina dell'Organizzazione mondiale della sanità dopo una "esplosione" nel numero di adolescenti che svapano nel paese.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [I droni che trasportano droga lasciano il Punjab indiano in preda alla paura e alla dipendenza](https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Mentre i droni trasportano l’eroina attraverso il confine dal Pakistan, le famiglie del Punjab indiano perdono i loro figli per overdose.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `💻 Tecnologia & Cyber` [L'astronave di SpaceX è finalmente "operativa"? Sì, con alcune avvertenze.](https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** "Questo veicolo è operativo ed è ora di iniziare davvero a espandersi."
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🤖 IA & Frontiera Tech` [Reflection rilascia Beam 2.0 Base, un modello MoE con parametri 839B, rendendo i suoi pesi disponibili solo attraverso il suo Trusted Access Program, citando rischi per la sicurezza (Carl Franzen/VentureBeat)](https://www.techmeme.com/261222/p2#a261222p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Carl Franzen / VentureBeat: Reflection rilascia Beam 2.0 Base, un modello MoE con parametri 839B, rendendo i suoi pesi disponibili solo attraverso il suo Trusted Access Program, citando rischi per la sicurezza: Reflection non rivendica la proprietà sul modello derivato specializzato di un cliente. — Reflection AI, la startup con sede a New York City che è...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-22 06:00 CET`_

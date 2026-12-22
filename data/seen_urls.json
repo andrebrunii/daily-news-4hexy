@@ -692,7 +692,11 @@
     "81096e4e46aa2e15": "2026-12-22",
     "00c18e271e5cf5c2": "2026-12-22",
     "dbb3ab6a3fac6790": "2026-12-22",
-    "9ca72a4291b2c093": "2026-12-22"
+    "9ca72a4291b2c093": "2026-12-22",
+    "5473fad969426577": "2026-12-22",
+    "2a1788acefa7683e": "2026-12-22",
+    "f0bf6faba02a84a4": "2026-12-22",
+    "976821a166fb43ef": "2026-12-22"
   },
   "stories": [
     {
@@ -9585,6 +9589,58 @@
       "content_hash": "cd964482b84dc6c7",
       "title_tokens": "arte belle contemporanea critici giorgetti manovre",
       "all_tokens": "arte belle bilancio contemporanea critici einaudi giorgetti legge manovre tintoretto vedete",
+      "update_count": 0
+    },
+    {
+      "key": "5473fad969426577",
+      "url_norm": "https://www.politico.eu/article/palau-global-nicotine-control",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 07:00 CET",
+      "published_iso": "2026-12-22T07:00:00",
+      "title_orig": "This tiny country is pushing for global nicotine control",
+      "title_it": "Questo piccolo paese sta spingendo per il controllo globale della nicotina",
+      "content_hash": "f525c0c0baf4a0bf",
+      "title_tokens": "control controllo country global globale nicotina nicotine paese piccolo pushing spingendo sta tiny",
+      "all_tokens": "adolescenti avviato classification classificazione control controllo country dell esplosione explosion global globale health mondiale nicotina nicotine number numero organization organizzazione paese palau piccolo pushing review revisione sanità spingendo sta svapano teens tiny triggered vaping world",
+      "update_count": 0
+    },
+    {
+      "key": "2a1788acefa7683e",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 07:00 CET",
+      "published_iso": "2026-12-22T07:00:00",
+      "title_orig": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "title_it": "I droni che trasportano droga lasciano il Punjab indiano in preda alla paura e alla dipendenza",
+      "content_hash": "9c0970ff82105bb9",
+      "title_tokens": "addiction carrying dipendenza droga drones droni drug fear gripped india indiano lasciano leave paura preda punjab trasportano",
+      "all_tokens": "across addiction attraverso border carrying children confine dipendenza droga drones droni drug eroina famiglie families fear ferry figli gripped heroin india indiano lasciano leave losing overdose pakistan paura perdono preda punjab trasportano",
+      "update_count": 0
+    },
+    {
+      "key": "f0bf6faba02a84a4",
+      "url_norm": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 07:00 CET",
+      "published_iso": "2026-12-22T07:00:00",
+      "title_orig": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "title_it": "L'astronave di SpaceX è finalmente \"operativa\"? Sì, con alcune avvertenze.",
+      "content_hash": "4a3bfa0b252f4a31",
+      "title_tokens": "alcune astronave avvertenze caveats few finally finalmente operational operativa spacex starship yes",
+      "all_tokens": "alcune astronave avvertenze caveats davvero espandersi few finally finalmente iniziare operational operativa operativo really scale spacex starship start vehicle veicolo yes",
+      "update_count": 0
+    },
+    {
+      "key": "976821a166fb43ef",
+      "url_norm": "https://www.techmeme.com/261222/p2",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 07:00 CET",
+      "published_iso": "2026-12-22T07:00:00",
+      "title_orig": "Reflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks (Carl Franzen/VentureBeat)",
+      "title_it": "Reflection rilascia Beam 2.0 Base, un modello MoE con parametri 839B, rendendo i suoi pesi disponibili solo attraverso il suo Trusted Access Program, citando rischi per la sicurezza (Carl Franzen/VentureBeat)",
+      "content_hash": "9a76c475f6cafebc",
+      "title_tokens": "839b access attraverso available base beam carl citando citing disponibili franzen making model modello moe parameter parametri pesi program reflection releases rendendo rilascia rischi risks safety sicurezza trusted venturebeat weights",
+      "all_tokens": "839b access attraverso available base beam carl citando citing city claim cliente customer derivative derivato disponibili does franzen headquartered making model modello moe ownership parameter parametri pesi program proprietà reflection releases rendendo rilascia rischi risks rivendica safety sede sicurezza specialized specializzato startup trusted venturebeat weights york",
       "update_count": 0
     }
   ]
