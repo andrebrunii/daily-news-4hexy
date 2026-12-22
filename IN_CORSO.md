@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-23 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Bolivia, sei morti per le alluvioni nel nord di La Paz e 35 minatori intrappolati](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/bolivia-sei-morti-per-le-alluvioni-nel-nord-di-la-paz-e-35-minatori-intrappolati_d897b311-a337-4749-856c-7dfa500cc0dc.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 450 famiglie colpite da inondazioni e frane. Avviata operazione di soccorso con elicotteri
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [De Matteis: premio di risultato fino a 3170 euro l’anno per ciascun dipendente](https://www.ilsole24ore.com/art/de-matteis-premio-risultato-fino-3170-euro-l-anno-ciascun-dipendente-AJibuWuC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** L’impresa irpina che produce pasta ha siglato con i sindacati il nuovo integrativo che premia le competenze e riconosce flessibilità e disconnessione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏦 Mercati Globali` [Trump lascia aperta la questione se firmerà la legge sul controllo delle esportazioni di chip AI](https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Trump ha risposto “vedremo” quando gli è stato chiesto se firmerà una legislazione bipartisan che restringe i controlli sulle esportazioni statunitensi di chip avanzati di intelligenza artificiale destinati alla Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `💻 Tecnologia & Cyber` [SpaceX ha appena sequestrato il "Santo Graal" della missilistica sulle distese fangose ​​del sud del Texas](https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Si scopre che il Santo Graal della missilistica non è ingioiellato e dorato. È argento e nero.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-22 23:00 CET`_
