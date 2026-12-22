@@ -744,7 +744,11 @@
     "d3a4866c7a2a736c": "2026-12-22",
     "8e0253ad117e92e4": "2026-12-22",
     "de58c82948f3054c": "2026-12-22",
-    "b717f17455012def": "2026-12-22"
+    "b717f17455012def": "2026-12-22",
+    "41c341c93116dea2": "2026-12-22",
+    "bcfeaf005ba552f6": "2026-12-22",
+    "d2eeea05d5a5b482": "2026-12-22",
+    "ccdddac9aaff7b1b": "2026-12-22"
   },
   "stories": [
     {
@@ -10313,6 +10317,58 @@
       "content_hash": "bb9c8259998338ba",
       "title_tokens": "200 aggiudica euro germania icop milioni progetto",
       "all_tokens": "200 acqua aggiudica crossing euro gas germania icop infrastruttura isar milioni pipeline pps progetto systems",
+      "update_count": 0
+    },
+    {
+      "key": "41c341c93116dea2",
+      "url_norm": "https://www.ilsole24ore.com/art/autotrasporto-divieti-circolazione-2027-anita-boccia-calendario-ajzikduc",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 20:00 CET",
+      "published_iso": "2026-12-22T20:00:00",
+      "title_orig": "Autotrasporto, divieti di circolazione 2027: Anita boccia il calendario",
+      "title_it": "Autotrasporto, divieti di circolazione 2027: Anita boccia il calendario",
+      "content_hash": "fc967d37efb2d6f7",
+      "title_tokens": "2027 anita autotrasporto boccia calendario circolazione divieti",
+      "all_tokens": "2027 anita associazione autotrasporto boccia calendario circolazione conducenti confindustria continua conto divieti esigenze filiere merci penalizzare produttive tenere trasporto",
+      "update_count": 0
+    },
+    {
+      "key": "bcfeaf005ba552f6",
+      "url_norm": "https://www.politico.eu/article/cybersecurite-les-autorites-alertent-sur-un-noel-a-risque",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 20:00 CET",
+      "published_iso": "2026-12-22T20:00:00",
+      "title_orig": "Cybersécurité : les autorités alertent sur un Noël à risque",
+      "title_it": "Cybersecurity: le autorità avvertono di un Natale rischioso",
+      "content_hash": "1390f75267b5ece2",
+      "title_tokens": "alertent autorità autorités avvertono cybersecurity cybersécurité les natale noël rischioso risque sur",
+      "all_tokens": "alcune alertent applications artificiale artificielle attacchi attaques aumento autorità autorités avvertono candidature causa certains couper cybersecurity cybersécurité dell des durante esitano hésitent informatici informatiques intelligence intelligenza les leurs multiplient ménager natale noël organismes organizzazioni pausa pendant plus pour preventivamente progressi progrès propri préventivement pubbliche publics raison ridurre rischioso risparmiare risque sur team trêve équipes",
+      "update_count": 0
+    },
+    {
+      "key": "d2eeea05d5a5b482",
+      "url_norm": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 20:00 CET",
+      "published_iso": "2026-12-22T20:00:00",
+      "title_orig": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "title_it": "Il rating del credito di Nvidia è stato tagliato da S&P per potenziali violazioni delle esportazioni e mancanza di supervisione da parte dell'esecutivo",
+      "content_hash": "f721c72edbb3f117",
+      "title_tokens": "credit credito cut dell esecutivo esportazioni executive export lack mancanza nvidia oversight potential potenziali rating supervisione tagliato violations violazioni",
+      "all_tokens": "affermato comportano control controlli corso credit credito cut dell downside esecutivo esportazioni executive export financial finanziari fondamentali forti fundamentals indagini investigations lack mancanza nvidia ongoing oversight pose potential potenziali rating remain ribasso rimangono rischi risks strong supervisione tagliato violations violazioni",
+      "update_count": 0
+    },
+    {
+      "key": "ccdddac9aaff7b1b",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/22/ex-ilva-ok-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-di-taranto_2cb5b8c1-081e-432c-88bc-c02d8420e978.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 20:00 CET",
+      "published_iso": "2026-12-22T20:00:00",
+      "title_orig": "Ex Ilva: Ok del Cdm al Piano degli investimenti per il rilancio industriale di Taranto",
+      "title_it": "Ex Ilva: Ok del Cdm al Piano degli investimenti per il rilancio industriale di Taranto",
+      "content_hash": "8c3410d74daaf247",
+      "title_tokens": "cdm ilva industriale investimenti piano rilancio taranto",
+      "all_tokens": "cdm città diversificazione ilva industriale investimenti piano produttiva provincia punta riconversione rilancio taranto",
       "update_count": 0
     }
   ]
