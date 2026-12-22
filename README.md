@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 22 Dicembre 2026
 ### «Trump, Putin e l’Europa: quanto sarà sicuro il 2027? Con Wolfgang Ischinger; Il mercato dell'auto cresce in Europa, ma l'industria è in crisi · Un'indagine che ha attirato gli agenti verso un HDD tracciato dal GPS»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-22 09:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Axios, 'vittima attentato Teheran era capo progetto armi chimiche'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/axios-vittima-attentato-teheran-era-capo-progetto-armi-chimiche_e4b75097-df52-4307-b27b-d8f318d93c1c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Iran sospetta di Israele, Netanyahu aveva preso di mira quel settore bellico'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌐 Scacchiere Globale` ["Vogliono traumatizzare una generazione": gli iraniani raccontano di un aumento delle torture e delle esecuzioni](https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gruppi per i diritti umani affermano che l’Iran ha intensificato l’uso della tortura contro i detenuti dopo la repressione di gennaio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `💶 Macro & Finanza UE` [Il gas parte in lieve rialzo (+1%) a 69 euro al Megawattora](https://www.ansa.it/sito/notizie/economia/2026/12/22/il-gas-parte-in-lieve-rialzo-1-a-69-euro-al-megawattora_5592b5fc-ad77-4553-983d-53df35f0d384.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Sul mercato di Amsterdam di riferimento per l'Europa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[4] `🤖 IA & Frontiera Tech` [I dati mostrano un rallentamento delle assunzioni entry-level negli Stati Uniti in campi con una maggiore esposizione all’intelligenza artificiale, come lo sviluppo di software; il numero complessivo della forza lavoro rimane forte (New York Times)](https://www.techmeme.com/261222/p6#a261222p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: i dati mostrano un rallentamento delle assunzioni entry-level negli Stati Uniti in settori con maggiore esposizione all’intelligenza artificiale, come lo sviluppo di software; il numero complessivo della forza lavoro rimane forte — Una volta gli economisti dubitavano che l’intelligenza artificiale fosse alla base del difficile mercato del lavoro per i neolaureati. Ma anche gli scettici si stanno convincendo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-22 08:00 CET`_

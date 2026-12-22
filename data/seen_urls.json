@@ -700,7 +700,11 @@
     "cc3ae183873a9e42": "2026-12-22",
     "9effdc948938c2bf": "2026-12-22",
     "b08b8e167f32afa4": "2026-12-22",
-    "cf508a14f3378d74": "2026-12-22"
+    "cf508a14f3378d74": "2026-12-22",
+    "2d66bfe6002e9652": "2026-12-22",
+    "20f11df8fd9e618b": "2026-12-22",
+    "4de4f8dec2175de3": "2026-12-22",
+    "ca91c56ab77a16c0": "2026-12-22"
   },
   "stories": [
     {
@@ -9697,6 +9701,58 @@
       "content_hash": "39a863cb9afced70",
       "title_tokens": "apparecchiature assess cheng china cinese contesto controlli controls convocato cxmt duv equipment esportazioni export financial fonti leng lithography litografia parts pezzi pianificatore planner ricambio scorsa scorte settimana sources spare statale statunitensi stocks summoned times valutare ymtc",
       "all_tokens": "apparecchiature assess attrezzature called cheng chiamati chiave china chip chipmaking cinese contesto controlli controls convocato cxmt duv equipment esportazioni export financial fonti key legislation legislazione leng lithography litografia mira parts pezzi pianificatore planner prese produzione ricambio riferire scorsa scorte settimana sources spare statale statunitensi stocks summoned targeted times valutare ymtc",
+      "update_count": 0
+    },
+    {
+      "key": "2d66bfe6002e9652",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/axios-vittima-attentato-teheran-era-capo-progetto-armi-chimiche_e4b75097-df52-4307-b27b-d8f318d93c1c.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 09:00 CET",
+      "published_iso": "2026-12-22T09:00:00",
+      "title_orig": "Axios, 'vittima attentato Teheran era capo progetto armi chimiche'",
+      "title_it": "Axios, 'vittima attentato Teheran era capo progetto armi chimiche'",
+      "content_hash": "4dbf13279d4ae73f",
+      "title_tokens": "armi attentato axios capo chimiche progetto teheran vittima",
+      "all_tokens": "armi attentato axios bellico capo chimiche iran israele mira netanyahu preso progetto quel settore sospetta teheran vittima",
+      "update_count": 0
+    },
+    {
+      "key": "20f11df8fd9e618b",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 09:00 CET",
+      "published_iso": "2026-12-22T09:00:00",
+      "title_orig": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "title_it": "\"Vogliono traumatizzare una generazione\": gli iraniani raccontano di un aumento delle torture e delle esecuzioni",
+      "content_hash": "cac611611b3d3b15",
+      "title_tokens": "aumento escalating esecuzioni executions generation generazione iraniani iranians raccontano tell torture traumatise traumatizzare vogliono want",
+      "all_tokens": "affermano against aumento crackdown detainees detenuti diritti escalating esecuzioni executions generation generazione gennaio groups gruppi intensificato intensified iran iraniani iranians january raccontano repressione rights since tell tortura torture traumatise traumatizzare umani uso vogliono want",
+      "update_count": 0
+    },
+    {
+      "key": "4de4f8dec2175de3",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/22/il-gas-parte-in-lieve-rialzo-1-a-69-euro-al-megawattora_5592b5fc-ad77-4553-983d-53df35f0d384.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 09:00 CET",
+      "published_iso": "2026-12-22T09:00:00",
+      "title_orig": "Il gas parte in lieve rialzo (+1%) a 69 euro al Megawattora",
+      "title_it": "Il gas parte in lieve rialzo (+1%) a 69 euro al Megawattora",
+      "content_hash": "4a58ef27e6e1a99a",
+      "title_tokens": "euro gas lieve megawattora rialzo",
+      "all_tokens": "amsterdam euro europa gas lieve megawattora mercato rialzo riferimento",
+      "update_count": 0
+    },
+    {
+      "key": "ca91c56ab77a16c0",
+      "url_norm": "https://www.techmeme.com/261222/p6",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 09:00 CET",
+      "published_iso": "2026-12-22T09:00:00",
+      "title_orig": "Data shows a slowdown in US entry-level hiring in fields with major AI exposure, like software development; overall workforce numbers remain strong (New York Times)",
+      "title_it": "I dati mostrano un rallentamento delle assunzioni entry-level negli Stati Uniti in campi con una maggiore esposizione all’intelligenza artificiale, come lo sviluppo di software; il numero complessivo della forza lavoro rimane forte (New York Times)",
+      "content_hash": "c5d62eaa20d392d0",
+      "title_tokens": "artificiale assunzioni campi complessivo data dati development entry esposizione exposure fields forte forza hiring intelligenza lavoro level like maggiore major mostrano numbers numero overall rallentamento remain rimane shows slowdown software strong sviluppo times uniti workforce york",
+      "all_tokens": "artificial artificiale assunzioni base becoming behind campi complessivo convinced convincendo data dati development difficile difficult doubted dubitavano economisti economists entry esposizione exposure fields forte forza fosse graduates hiring intelligence intelligenza labor lavoro level like maggiore major market mercato mostrano neolaureati numbers numero once overall rallentamento remain rimane scettici settori shows skeptics slowdown software stanno strong sviluppo times uniti workforce york",
       "update_count": 0
     }
   ]
