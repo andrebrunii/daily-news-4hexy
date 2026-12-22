@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-22 14:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Turchia, crollo parziale di palazzo di sei piani a Konya: un morto e tre dispersi](https://it.euronews.com/2026/12/22/turchia-crollo-parziale-di-palazzo-di-sei-piani-a-konya-un-morto-e-tre-dispersi)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Nel distretto di Karatay, a Konya, il crollo parziale di un edificio di sei piani con permesso di ristrutturazione ha causato un morto. Nove persone sono state salvate dalle macerie. Proseguono le ricerche di tre dispersi, sei sospetti sono stati fermati
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il presidente della Polonia invoca la riforma di Orwell del 1984 per bloccare il disegno di legge contro la disinformazione russa](https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Nel suo ultimo scontro con il governo di Donald Tusk, Karol Nawrocki ha affermato che la legge è “pericolosa per i cittadini”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [FederlegnoArredo, nel 2026 -3% dell'export 'la sfida è restare competitivi'](https://www.ansa.it/sito/notizie/economia/2026/12/22/federlegnoarredo-nel-2026-3-dellexport-la-sfida-e-restare-competitivi_908a5072-1de0-4d26-b6e8-5ecfa1dd3d0c.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il presidente Vismara, indispensabile lavorare per evitare barriere commerciali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🤖 IA & Frontiera Tech` [Dettagli del valutatore AI Vals che utilizza 200 agenti Codex che eseguono GPT-Ada per creare manualmente un modello linguistico da 100 milioni di parametri Loch Ericht in 73 ore, senza formazione (Geby Jaff/Vals AI)](https://www.techmeme.com/261222/p24#a261222p24)** — *(Techmeme)*
+  - 📌 **Sintesi:** Geby Jaff / Vals AI: il valutatore AI Vals dettaglia l'utilizzo di 200 agenti Codex che eseguono GPT-Ada per creare manualmente un modello linguistico da 100 milioni di parametri Loch Ericht in 73 ore, senza formazione — Problema — La maggior parte dei modelli linguistici che hai utilizzato sono stati addestrati più o meno allo stesso modo. I pesi sono stati ottimizzati utilizzando...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-22 13:00 CET`_

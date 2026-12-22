@@ -720,7 +720,11 @@
     "b2251b1fa08330b3": "2026-12-22",
     "7a12dea92fa9fc73": "2026-12-22",
     "16370f905d4116e0": "2026-12-22",
-    "b4ec1e93ca4df8e7": "2026-12-22"
+    "b4ec1e93ca4df8e7": "2026-12-22",
+    "fe82fa6f5ceec027": "2026-12-22",
+    "a7880796ccc4f505": "2026-12-22",
+    "9dd934b75a90e60b": "2026-12-22",
+    "a0dd429c37422ff0": "2026-12-22"
   },
   "stories": [
     {
@@ -9977,6 +9981,58 @@
       "content_hash": "7b9ba01e66ebbac7",
       "title_tokens": "attesa borsa europa fiducia milano positiva resta usa",
       "all_tokens": "attesa borsa btp bund calmo cresce euro europa fiducia gas milano positiva quota resta spread torna usa",
+      "update_count": 0
+    },
+    {
+      "key": "fe82fa6f5ceec027",
+      "url_norm": "https://it.euronews.com/2026/12/22/turchia-crollo-parziale-di-palazzo-di-sei-piani-a-konya-un-morto-e-tre-dispersi",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 14:00 CET",
+      "published_iso": "2026-12-22T14:00:00",
+      "title_orig": "Turchia, crollo parziale di palazzo di sei piani a Konya: un morto e tre dispersi",
+      "title_it": "Turchia, crollo parziale di palazzo di sei piani a Konya: un morto e tre dispersi",
+      "content_hash": "ee40038a471b4bf0",
+      "title_tokens": "crollo dispersi konya morto palazzo parziale piani sei tre turchia",
+      "all_tokens": "causato crollo dispersi distretto edificio fermati karatay konya macerie morto nove palazzo parziale permesso persone piani proseguono ricerche ristrutturazione salvate sei sospetti tre turchia",
+      "update_count": 0
+    },
+    {
+      "key": "a7880796ccc4f505",
+      "url_norm": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 14:00 CET",
+      "published_iso": "2026-12-22T14:00:00",
+      "title_orig": "Poland’s president invokes Orwell’s 1984 to block bill targeting Russian disinformation",
+      "title_it": "Il presidente della Polonia invoca la riforma di Orwell del 1984 per bloccare il disegno di legge contro la disinformazione russa",
+      "content_hash": "29208e2bc81224ef",
+      "title_tokens": "1984 bill bloccare block disegno disinformation disinformazione invoca invokes legge orwell poland polonia president presidente riforma russa russian targeting",
+      "all_tokens": "1984 affermato bill bloccare block citizens cittadini clash dangerous disegno disinformation disinformazione donald government governo invoca invokes karol latest law legge nawrocki orwell pericolosa poland polonia president presidente riforma russa russian scontro targeting tusk ultimo",
+      "update_count": 0
+    },
+    {
+      "key": "9dd934b75a90e60b",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/22/federlegnoarredo-nel-2026-3-dellexport-la-sfida-e-restare-competitivi_908a5072-1de0-4d26-b6e8-5ecfa1dd3d0c.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 14:00 CET",
+      "published_iso": "2026-12-22T14:00:00",
+      "title_orig": "FederlegnoArredo, nel 2026 -3% dell'export 'la sfida è restare competitivi'",
+      "title_it": "FederlegnoArredo, nel 2026 -3% dell'export 'la sfida è restare competitivi'",
+      "content_hash": "9b17cdba22981b2b",
+      "title_tokens": "2026 competitivi dell export federlegnoarredo restare sfida",
+      "all_tokens": "2026 barriere commerciali competitivi dell evitare export federlegnoarredo indispensabile lavorare presidente restare sfida vismara",
+      "update_count": 0
+    },
+    {
+      "key": "a0dd429c37422ff0",
+      "url_norm": "https://www.techmeme.com/261222/p24",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 14:00 CET",
+      "published_iso": "2026-12-22T14:00:00",
+      "title_orig": "AI evaluator Vals details using 200 Codex agents running GPT-Ada to build 100M-parameter language model Loch Ericht by hand in 73 hours, without training (Geby Jaff/Vals AI)",
+      "title_it": "Dettagli del valutatore AI Vals che utilizza 200 agenti Codex che eseguono GPT-Ada per creare manualmente un modello linguistico da 100 milioni di parametri Loch Ericht in 73 ore, senza formazione (Geby Jaff/Vals AI)",
+      "content_hash": "c4ef272965d482b5",
+      "title_tokens": "100 100m 200 ada agenti agents build codex creare details dettagli ericht eseguono evaluator formazione geby gpt hand hours jaff language linguistico loch manualmente milioni model modello parameter parametri running training using utilizza vals valutatore without",
+      "all_tokens": "100 100m 200 ada addestrati agenti agents build codex creare details dettagli dettaglia ericht eseguono evaluator formazione geby gpt hai hand hours jaff language linguistici linguistico loch maggior manualmente meno milioni model modelli modello models modo optimized ottimizzati parameter parametri pesi problem problema running same trained training used using utilizza utilizzando utilizzato utilizzo vals valutatore weights without",
       "update_count": 0
     }
   ]
