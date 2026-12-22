@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-22 17:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Russia e Ucraina intensificano gli attacchi ai ponti in vista del primo cessate il fuoco di Natale](https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gli attacchi ai ponti avvengono mentre l’Ucraina afferma di aver lanciato con successo un nuovo missile balistico di produzione nazionale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` [Commercio, intelligenza artificiale, Ucraina… gli eurodeputati vogliono persuadere i loro omologhi americani](https://www.politico.eu/article/commerce-ia-ukraine-les-deputes-europeens-veulent-amadouer-leurs-homologues-americains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I parlamentari europei si recheranno a Washington all'inizio del prossimo anno per discutere con i democratici, ora in maggioranza al Congresso. Ma non sanno quale accoglienza riceveranno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🔭 Ricerca & Spazio` [Le rocce lunari sigillate dal 1972 rivelano una firma chimica diversa da qualsiasi altra cosa sulla Terra](https://www.sciencedaily.com/releases/2026/12/261222065140.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati che hanno analizzato i campioni dell'Apollo 17 hanno scoperto una misteriosa firma di zolfo diversa da qualsiasi cosa trovata sulla Terra. Potrebbe rivelare prove dell’antica atmosfera della Luna o preservare tracce chimiche della collisione planetaria che l’ha creata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `💻 Tecnologia & Cyber` [Uh-oh: il Congresso non riafferma più il sostegno al suo razzo preferito](https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Perché sono abbastanza alto, sono abbastanza arancione, ma dannazione, non piaccio più ai senatori.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-22 16:00 CET`_

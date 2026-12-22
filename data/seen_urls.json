@@ -732,7 +732,11 @@
     "643732563ec0bfa0": "2026-12-22",
     "13eae20230618fa0": "2026-12-22",
     "ec339b7677323b96": "2026-12-22",
-    "92553d57920e7f5d": "2026-12-22"
+    "92553d57920e7f5d": "2026-12-22",
+    "06daa98920972af2": "2026-12-22",
+    "30ac786a227f612d": "2026-12-22",
+    "09f62e6864969787": "2026-12-22",
+    "fc1ee181169c957e": "2026-12-22"
   },
   "stories": [
     {
@@ -10132,6 +10136,71 @@
       "content_hash": "d7a20ee82266e7e5",
       "title_tokens": "150 idrogeno nora partcipa progetto spagna sull",
       "all_tokens": "150 commessa complessivo compreso idrogeno milioni nora partcipa progetto spagna sull valore",
+      "update_count": 0
+    },
+    {
+      "key": "643732563ec0bfa0",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 16:00 CET",
+      "published_iso": "2026-12-22T16:00:00",
+      "title_orig": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "title_it": "Il bilancio delle vittime dell'esplosione in Serbia sale a 20 mentre la Russia continua a negare il coinvolgimento",
+      "content_hash": "9db758db92f57237",
+      "title_tokens": "bilancio blast coinvolgimento continua continues death dell deny esplosione involvement negare rises russia sale serbia toll vittime",
+      "all_tokens": "accusations accuse authorities autorità baseless bilancio blast coinvolgimento continua continues cremlino death dell deny escluso esplosione fondamento involvement kremlin negare prive rises ruled russia russian russo sabotage sabotaggio sale serbe serbia serbian toll vittime",
+      "update_count": 0
+    },
+    {
+      "key": "06daa98920972af2",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 17:00 CET",
+      "published_iso": "2026-12-22T17:00:00",
+      "title_orig": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "title_it": "Russia e Ucraina intensificano gli attacchi ai ponti in vista del primo cessate il fuoco di Natale",
+      "content_hash": "b942aeb48555f03f",
+      "title_tokens": "ahead attacchi attacks bridges ceasefire cessate christmas fuoco intensificano natale ponti primo russia step ucraina ukraine vista",
+      "all_tokens": "ahead attacchi attacks aver avvengono balistico ballistic bridges ceasefire cessate christmas domestically fuoco intensificano lanciato launched missile natale nazionale ponti primo produced produzione russia step strikes successfully successo ucraina ukraine vista",
+      "update_count": 0
+    },
+    {
+      "key": "30ac786a227f612d",
+      "url_norm": "https://www.politico.eu/article/commerce-ia-ukraine-les-deputes-europeens-veulent-amadouer-leurs-homologues-americains",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 17:00 CET",
+      "published_iso": "2026-12-22T17:00:00",
+      "title_orig": "Commerce, IA, Ukraine… Les députés européens veulent amadouer leurs homologues américains",
+      "title_it": "Commercio, intelligenza artificiale, Ucraina… gli eurodeputati vogliono persuadere i loro omologhi americani",
+      "content_hash": "c3264d80796568df",
+      "title_tokens": "amadouer americani américains artificiale commerce commercio députés eurodeputati européens homologues intelligenza les leurs omologhi persuadere ucraina ukraine veulent vogliono",
+      "all_tokens": "accoglienza accueil amadouer americani américains année artificiale avec commerce commercio congresso congrès democratici des discutere début démocrates députés désormais eurodeputati europei européens homologues ils inizio intelligenza les leur leurs maggioranza mais majoritaires omologhi parlamentari parlementaires pas persuadere pour prochaine prossimo quel recheranno rendre riceveranno réservé sanno savent sera ucraina ukraine veulent vogliono vont washington échanger",
+      "update_count": 0
+    },
+    {
+      "key": "09f62e6864969787",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 17:00 CET",
+      "published_iso": "2026-12-22T17:00:00",
+      "title_orig": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "title_it": "Le rocce lunari sigillate dal 1972 rivelano una firma chimica diversa da qualsiasi altra cosa sulla Terra",
+      "content_hash": "aea9109907caa92e",
+      "title_tokens": "1972 anything chemical chimica cosa diversa earth firma lunari moon qualsiasi reveal rivelano rocce rocks sealed sigillate signature since terra unlike",
+      "all_tokens": "1972 analizzato analyzing ancient antica anything apollo atmosfera atmosphere campioni chemical chimica chimiche collision collisione cosa creata created dell discovered diversa earth evidence firma found luna lunari misteriosa moon mysterious planetaria planetary potrebbe preservare preserve prove qualsiasi reveal rivelano rivelare rocce rocks samples scientists scienziati scoperto sealed sigillate signature since sulfur terra tracce traces trovata unlike zolfo",
+      "update_count": 0
+    },
+    {
+      "key": "fc1ee181169c957e",
+      "url_norm": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 17:00 CET",
+      "published_iso": "2026-12-22T17:00:00",
+      "title_orig": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+      "title_it": "Uh-oh: il Congresso non riafferma più il sostegno al suo razzo preferito",
+      "content_hash": "df0d2ce128615017",
+      "title_tokens": "congress congresso favorite longer preferito razzo reaffirming riafferma rocket sostegno support",
+      "all_tokens": "abbastanza alto arancione because congress congresso dannazione doggone enough favorite like longer orange piaccio preferito razzo reaffirming riafferma rocket senatori senators sostegno support tall",
       "update_count": 0
     }
   ]
