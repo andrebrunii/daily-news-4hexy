@@ -672,7 +672,11 @@
     "6d48f9832660adbe": "2026-12-22",
     "56458164f9d1c0e5": "2026-12-22",
     "315a96b53d72697a": "2026-12-22",
-    "ba6befe9a47b4b83": "2026-12-22"
+    "ba6befe9a47b4b83": "2026-12-22",
+    "12d45844f928913d": "2026-12-22",
+    "5efa9e800168380f": "2026-12-22",
+    "177ae20f3e64e3dc": "2026-12-22",
+    "a5ea5e9012e34a85": "2026-12-22"
   },
   "stories": [
     {
@@ -9292,6 +9296,71 @@
       "content_hash": "05c3312e4c68fda6",
       "title_tokens": "hominin mirror ominide specchio",
       "all_tokens": "always buono cultura culture doppelganger figura figure good hominin lesser liminal liminale minore mirror natura nature neanderthal nostro ominide pensare specchio think",
+      "update_count": 0
+    },
+    {
+      "key": "56458164f9d1c0e5",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/politico-ultimatum-usa-alleuropa-fate-accordo-con-putin-o-non-proteggeremo_2a04590b-7e79-448f-8bf3-837f00af53a5.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 01:00 CET",
+      "published_iso": "2026-12-22T01:00:00",
+      "title_orig": "Politico, 'ultimatum Usa all'Europa, fate accordo con Putin o non proteggeremo Kiev'",
+      "title_it": "Politico, 'ultimatum Usa all'Europa, fate accordo con Putin o non proteggeremo Kiev'",
+      "content_hash": "d421bf2e9a73afff",
+      "title_tokens": "accordo europa fate kiev politico proteggeremo putin ultimatum usa",
+      "all_tokens": "accordo continente europa fate intesa kiev kushner ordine politico preme proteggeremo putin sicurezza ultimatum usa",
+      "update_count": 0
+    },
+    {
+      "key": "12d45844f928913d",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/eisenkot-in-partenza-per-gli-usa-trump-il-piu-grande-amico-di-israele_9e0b9347-5a13-4076-b8df-c27895ca8b62.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 02:00 CET",
+      "published_iso": "2026-12-22T02:00:00",
+      "title_orig": "Eisenkot in partenza per gli Usa, 'Trump il più grande amico di Israele'",
+      "title_it": "Eisenkot in partenza per gli Usa, 'Trump il più grande amico di Israele'",
+      "content_hash": "3cb21dca75b7d9c5",
+      "title_tokens": "amico eisenkot grande israele partenza trump usa",
+      "all_tokens": "amico comuni eisenkot grande interessi israele israeliano nazionale parleremo partenza premier sicurezza trump usa",
+      "update_count": 0
+    },
+    {
+      "key": "5efa9e800168380f",
+      "url_norm": "https://www.ilpost.it/2026/12/21/thailandia-migranti-isola-disabitata",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 02:00 CET",
+      "published_iso": "2026-12-22T02:00:00",
+      "title_orig": "Più di 120 persone migranti sono state trovate su un’isola disabitata in Thailandia",
+      "title_it": "Più di 120 persone migranti sono state trovate su un’isola disabitata in Thailandia",
+      "content_hash": "6506ac8c71e85064",
+      "title_tokens": "120 disabitata isola migranti persone thailandia trovate",
+      "all_tokens": "120 disabitata isola migranti persone thailandia trovate",
+      "update_count": 0
+    },
+    {
+      "key": "177ae20f3e64e3dc",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/21/armani-porta-in-thailandia-lospitalita-di-lusso-un-hotel-e-residenze-a-bangkok_284947b4-c47f-435d-8f98-7e51f2eb79de.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 02:00 CET",
+      "published_iso": "2026-12-22T02:00:00",
+      "title_orig": "Armani porta in Thailandia l'ospitalità di lusso, un hotel e residenze a Bangkok",
+      "title_it": "Armani porta in Thailandia l'ospitalità di lusso, un hotel e residenze a Bangkok",
+      "content_hash": "696017ae56f8ddd6",
+      "title_tokens": "armani bangkok hotel lusso ospitalità porta residenze thailandia",
+      "all_tokens": "2030 armani bangkok eagle emiratina hills hotel lusso ospitalità porta pronta residenze struttura sviluppata thailandia",
+      "update_count": 0
+    },
+    {
+      "key": "a5ea5e9012e34a85",
+      "url_norm": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 02:00 CET",
+      "published_iso": "2026-12-22T02:00:00",
+      "title_orig": "SpaceX launches Starship in bid for first full rocket recovery",
+      "title_it": "SpaceX lancia Starship nel tentativo di ottenere il primo recupero completo del razzo",
+      "content_hash": "f92709f0eecdf0ca",
+      "title_tokens": "bid completo full lancia launches ottenere primo razzo recovery recupero rocket spacex starship tentativo",
+      "all_tokens": "aiming bid both completo entrambi feat full giant gigantesco impresa lancia lanciato lancio launch launched launches navicella obiettivo ottenere portare precedenti primo pull razzo recovery recupero returning riportando rocket site sito spacecraft spacex spaziale stadi stages starship tentativo termine unprecedented",
       "update_count": 0
     }
   ]

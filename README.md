@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 22 Dicembre 2026
-### «Politico, 'ultimatum Usa all'Europa, fate accordo con Putin; Vertici Ue, 'deploriamo l'adozione degli Usa del Match Act · Perché i biologi avvertono che l'intelligenza artificiale sta facendo»
+### «Politico, 'ultimatum Usa all'Europa, fate accordo con Putin; Eisenkot in partenza per gli Usa, 'Trump il più grande amico · Perché i biologi avvertono che l'intelligenza artificiale sta facendo»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-22 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Eisenkot in partenza per gli Usa, 'Trump il più grande amico di Israele'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/eisenkot-in-partenza-per-gli-usa-trump-il-piu-grande-amico-di-israele_9e0b9347-5a13-4076-b8df-c27895ca8b62.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il premier israeliano, 'parleremo di sicurezza nazionale e interessi comuni'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇮🇹 Italia & Esteri` [Più di 120 persone migranti sono state trovate su un’isola disabitata in Thailandia](https://www.ilpost.it/2026/12/21/thailandia-migranti-isola-disabitata/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Armani porta in Thailandia l'ospitalità di lusso, un hotel e residenze a Bangkok](https://www.ansa.it/sito/notizie/economia/2026/12/21/armani-porta-in-thailandia-lospitalita-di-lusso-un-hotel-e-residenze-a-bangkok_284947b4-c47f-435d-8f98-7e51f2eb79de.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** La nuova struttura pronta nel 2030, sviluppata con l'emiratina Eagle Hills
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🏦 Mercati Globali` [SpaceX lancia Starship nel tentativo di ottenere il primo recupero completo del razzo](https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** SpaceX ha lanciato il suo gigantesco razzo Starship, con l'obiettivo di portare a termine un'impresa senza precedenti riportando entrambi gli stadi della navicella spaziale al sito di lancio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-22 01:00 CET`_
