@@ -740,7 +740,11 @@
     "0d0be540ce97fd9b": "2026-12-22",
     "6287f707f6f17805": "2026-12-22",
     "4218ad3567e4b27e": "2026-12-22",
-    "38effbead142914a": "2026-12-22"
+    "38effbead142914a": "2026-12-22",
+    "d3a4866c7a2a736c": "2026-12-22",
+    "8e0253ad117e92e4": "2026-12-22",
+    "de58c82948f3054c": "2026-12-22",
+    "b717f17455012def": "2026-12-22"
   },
   "stories": [
     {
@@ -10257,6 +10261,58 @@
       "content_hash": "429ae54477c9013b",
       "title_tokens": "accountable agencies agenzie artificiale aziende bianca cai casa companies comportamenti conduct federal federali force hold house identifica identifies illegali intelligenza laws leaked leggi memo nota politico potrebbero responsabili ritenere sophia sull task trapelata unlawful users utenti utilizzare white",
       "all_tokens": "accountable agencies agenzie artificial artificiale aziende bianca cai casa circulating companies comportamenti condotta conduct diffondendo federal federali force hold house identifica identifies identifying illegale illegali intelligence intelligenza laws leaked leggi memo nota page pagine politico potrebbero responsabili ritenere sophia sta sull task trapelata unlawful users utenti utilizzare white",
+      "update_count": 0
+    },
+    {
+      "key": "d3a4866c7a2a736c",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/attesi-5-milioni-di-persone-per-la-notte-di-capodanno-a-rio_6fdd2759-719f-4581-a7da-c5096e5105ab.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 19:00 CET",
+      "published_iso": "2026-12-22T19:00:00",
+      "title_orig": "Attesi 5 milioni di persone per la notte di capodanno a Rio",
+      "title_it": "Attesi 5 milioni di persone per la notte di capodanno a Rio",
+      "content_hash": "1f43e6fec5b4f6c6",
+      "title_tokens": "attesi capodanno milioni notte persone rio",
+      "all_tokens": "640 attesi capodanno copacabana indotto milioni notte persone previsti rio turisti",
+      "update_count": 0
+    },
+    {
+      "key": "8e0253ad117e92e4",
+      "url_norm": "https://www.ilpost.it/2026/12/22/salvador-allende-fotografie-controversia",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 19:00 CET",
+      "published_iso": "2026-12-22T19:00:00",
+      "title_orig": "Chi scattò le ultime foto di Salvador Allende?",
+      "title_it": "Chi scattò le ultime foto di Salvador Allende?",
+      "content_hash": "df4407d667fc3359",
+      "title_tokens": "allende foto salvador scattò ultime",
+      "all_tokens": "allende attribuzione cileno cinquant colpo destituì dibattuta foto mostrano presidente rimane salvador scattò ultime",
+      "update_count": 0
+    },
+    {
+      "key": "de58c82948f3054c",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 19:00 CET",
+      "published_iso": "2026-12-22T19:00:00",
+      "title_orig": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "title_it": "Il Congresso ha semplicemente reso molto più difficile per Trump mantenere la tregua commerciale con la Cina",
+      "content_hash": "829164e6b1a1334a",
+      "title_tokens": "china cina commerciale congress congresso difficile harder keep lot mantenere reso semplicemente trade tregua truce trump",
+      "all_tokens": "calls chiama china cina coercion coercizione commerciale congress congresso controlli controls definisce difficile esportazioni export forte harder keep lot mantenere pacchetto package reso semplicemente strongest tempi trade tregua truce trump",
+      "update_count": 0
+    },
+    {
+      "key": "b717f17455012def",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/22/icop-si-aggiudica-in-germania-progetto-da-200-milioni-di-euro_c0b9c5b0-6397-45a5-a83c-1833ed7272fd.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 19:00 CET",
+      "published_iso": "2026-12-22T19:00:00",
+      "title_orig": "Icop si aggiudica in Germania progetto da 200 milioni di euro",
+      "title_it": "Icop si aggiudica in Germania progetto da 200 milioni di euro",
+      "content_hash": "bb9c8259998338ba",
+      "title_tokens": "200 aggiudica euro germania icop milioni progetto",
+      "all_tokens": "200 acqua aggiudica crossing euro gas germania icop infrastruttura isar milioni pipeline pps progetto systems",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-23-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-22 19:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Attesi 5 milioni di persone per la notte di capodanno a Rio](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/attesi-5-milioni-di-persone-per-la-notte-di-capodanno-a-rio_6fdd2759-719f-4581-a7da-c5096e5105ab.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A Copacabana previsti 2,5 milioni di turisti per un indotto da 640 milioni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇮🇹 Italia & Esteri` [Chi scattò le ultime foto di Salvador Allende?](https://www.ilpost.it/2026/12/22/salvador-allende-fotografie-controversia/)** — *(Il Post)*
+  - 📌 **Sintesi:** Mostrano il presidente cileno nel giorno del colpo di stato che lo destituì, ma dopo oltre cinquant'anni l'attribuzione rimane dibattuta
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💻 Tecnologia & Cyber` [Il Congresso ha semplicemente reso molto più difficile per Trump mantenere la tregua commerciale con la Cina](https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Il Congresso lo definisce “il più forte pacchetto di controlli sulle esportazioni di tutti i tempi”. La Cina la chiama “coercizione”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `💶 Macro & Finanza UE` [Icop si aggiudica in Germania progetto da 200 milioni di euro](https://www.ansa.it/sito/notizie/economia/2026/12/22/icop-si-aggiudica-in-germania-progetto-da-200-milioni-di-euro_c0b9c5b0-6397-45a5-a83c-1833ed7272fd.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** "Isar Crossing", infrastruttura gas e acqua, in jv con PPS Pipeline Systems
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-22 18:00 CET`_
