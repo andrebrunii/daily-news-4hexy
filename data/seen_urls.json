@@ -712,7 +712,11 @@
     "5f7c2a44b3de2a27": "2026-12-22",
     "996467917d81fe9e": "2026-12-22",
     "9651d1b74b4b6dc9": "2026-12-22",
-    "141189cab5f4194e": "2026-12-22"
+    "141189cab5f4194e": "2026-12-22",
+    "d6f3fd7a1b81b48f": "2026-12-22",
+    "7f8dae42605ec6d3": "2026-12-22",
+    "2e8feab9d7282804": "2026-12-22",
+    "0984cc48f6099c78": "2026-12-22"
   },
   "stories": [
     {
@@ -9865,6 +9869,58 @@
       "content_hash": "07e92b71785e3337",
       "title_tokens": "inflazione patuelli pericolo rialzo spaventi tassi vero",
       "all_tokens": "abi dell fisso inflazione italia mutui patuelli pericolo presidente rialzo spaventi tassi tasso vero",
+      "update_count": 0
+    },
+    {
+      "key": "d6f3fd7a1b81b48f",
+      "url_norm": "https://www.ilsole24ore.com/art/campania-aperto-bando-100-milioni-innovazione-e-nuova-occupazione-ajzyogtc",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 12:00 CET",
+      "published_iso": "2026-12-22T12:00:00",
+      "title_orig": "Campania, aperto il bando da 100 milioni per innovazione e nuova occupazione",
+      "title_it": "Campania, aperto il bando da 100 milioni per innovazione e nuova occupazione",
+      "content_hash": "c4ca29409ff96df9",
+      "title_tokens": "100 aperto bando campania innovazione milioni occupazione",
+      "all_tokens": "100 accompagnare alto aperto bando campane campania contenuto destinati imprese incentivi innovativo innovazione investimenti libera milioni occupazione regione settori sostenere strategici sviluppo vuole",
+      "update_count": 0
+    },
+    {
+      "key": "7f8dae42605ec6d3",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/22/possibile-intesa-sulle-isole-chagos-entro-febbraio-tra-port-louis_26e2ab9c-ee44-4920-a278-bc63e4bbca24.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 12:00 CET",
+      "published_iso": "2026-12-22T12:00:00",
+      "title_orig": "Possibile intesa sulle isole Chagos entro febbraio tra Port Louis e Londra",
+      "title_it": "Possibile intesa sulle isole Chagos entro febbraio tra Port Louis e Londra",
+      "content_hash": "85feadcaee5dd787",
+      "title_tokens": "chagos febbraio intesa isole londra louis port possibile",
+      "all_tokens": "chagos colloqui febbraio imposto inizio intesa isole londra louis obiezioni port possibile stop trump usa",
+      "update_count": 0
+    },
+    {
+      "key": "2e8feab9d7282804",
+      "url_norm": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 12:00 CET",
+      "published_iso": "2026-12-22T12:00:00",
+      "title_orig": "AI in science: 5 existential questions, answered",
+      "title_it": "L'intelligenza artificiale nella scienza: 5 domande esistenziali, risposte",
+      "content_hash": "189a1f1fb408e1dc",
+      "title_tokens": "answered artificiale domande esistenziali existential intelligenza questions risposte science scienza",
+      "all_tokens": "adam admirably ammirevole android androide answered arms artificiale asked aspetti aughts bracci brain called carico centrifuga centrifuge cervello chiamava chiesto comportò designed domande esattamente eseguire esistenziali exactly existential facets facts fatti fico fig foglia generated generò genetica genetics intelligenza leaf lievito loaded meccanici mechanical metà mid modo own perform performed primo progettato quando questions research ricerche risposte robot science scientific scientifiche scientifici scienza sconosciuti studiare study three tre unknown yeast",
+      "update_count": 0
+    },
+    {
+      "key": "0984cc48f6099c78",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04182-w",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 12:00 CET",
+      "published_iso": "2026-12-22T12:00:00",
+      "title_orig": "Job satisfaction trends need a closer look",
+      "title_it": "Le tendenze della soddisfazione lavorativa necessitano di uno sguardo più attento",
+      "content_hash": "1d501e2b7feb18a3",
+      "title_tokens": "attento closer job lavorativa look necessitano need satisfaction sguardo soddisfazione tendenze trends",
+      "all_tokens": "attento closer job lavorativa look necessitano need satisfaction sguardo soddisfazione tendenze trends",
       "update_count": 0
     }
   ]

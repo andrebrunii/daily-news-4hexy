@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 22 Dicembre 2026
 ### «Trump, Putin e l’Europa: quanto sarà sicuro il 2027? Con Wolfgang Ischinger; Il mercato dell'auto cresce in Europa, ma l'industria è in crisi · ASML afferma che il MATCH Act non innesca cambiamenti operativi»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-22 12:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Campania, aperto il bando da 100 milioni per innovazione e nuova occupazione](https://www.ilsole24ore.com/art/campania-aperto-bando-100-milioni-innovazione-e-nuova-occupazione-AJzyoGtC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Via libera a incentivi per 100 milioni destinati alle imprese campane: la Regione Campania vuole sostenere investimenti ad alto contenuto innovativo e accompagnare lo sviluppo dei settori strategici per il...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Possibile intesa sulle isole Chagos entro febbraio tra Port Louis e Londra](https://www.ansa.it/sito/notizie/mondo/africa/2026/12/22/possibile-intesa-sulle-isole-chagos-entro-febbraio-tra-port-louis_26e2ab9c-ee44-4920-a278-bc63e4bbca24.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo lo stop imposto dalle obiezioni di Trump, nuovi colloqui con gli Usa a inizio anno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `⚡ Futuro & Deep Tech` [L'intelligenza artificiale nella scienza: 5 domande esistenziali, risposte](https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Il primo robot progettato per eseguire ricerche scientifiche da solo si chiamava Adam. Non esattamente un androide con una foglia di fico, aveva tre bracci meccanici, una centrifuga e un cervello AI carico di fatti scientifici. A metà degli anni '50, quando gli fu chiesto di studiare aspetti sconosciuti della genetica del lievito, Adam si comportò in modo ammirevole: generò...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` [Le tendenze della soddisfazione lavorativa necessitano di uno sguardo più attento](https://www.nature.com/articles/d41586-026-04182-w)** — *(Nature Research)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-22 11:00 CET`_
