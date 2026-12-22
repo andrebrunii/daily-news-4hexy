@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-22 05:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [La mia guida non proprio divertente e non del tutto pratica per sopravvivere in Ucraina in tempo di guerra](https://www.politico.eu/article/ukraine-war-survival-guide-kyiv-journalist/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Interruzioni di corrente, allarmi missilistici e 14 rampe di scale: benvenuti nella mia routine quotidiana.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🇪🇺 Cronaca Europea` [Attacco informatico alla CCIJP: grave fuga di dati per migliaia di giornalisti francesi](https://it.euronews.com/2026/12/21/attacco-informatico-alla-ccijp-grave-fuga-di-dati-per-migliaia-di-giornalisti-francesi)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Un hacker afferma di aver sottratto un database di oltre 6 gigabyte contenente informazioni sull'identità dei giornalisti professionisti: nomi, pseudonimi, indirizzi privati, numeri di telefono e fotografie. La natura dei dati sottratti rende il caso particolarmente preoccupante
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [La FTC statunitense fa causa a Roblox e al suo CEO con l'accusa di aver ingannato i genitori riguardo alla sicurezza della sua piattaforma, in particolare delle funzionalità di chat vocale e di testo (Jody Godoy/Reuters)](https://www.techmeme.com/261221/p50#a261221p50)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jody Godoy / Reuters: La FTC statunitense fa causa a Roblox e al suo CEO per aver presumibilmente ingannato i genitori sulla sicurezza della sua piattaforma, in particolare sulle funzionalità di chat vocale e di testo — Lunedì la Federal Trade Commission statunitense ha citato in giudizio Roblox (RBLX.N) e il suo CEO per aver presumibilmente ingannato i genitori sulla sicurezza della sua piattaforma di videogiochi...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🔭 Ricerca & Spazio` [Sull’Antartide si è formato uno dei buchi dell’ozono più grandi degli ultimi 50 anni](https://www.sciencedaily.com/releases/2026/12/261220024128.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Il buco dell’ozono dell’Antartide è cresciuto fino a raggiungere una delle sue dimensioni più grandi in quasi mezzo secolo, spinto da un vortice polare insolitamente potente e persistente. Eppure le osservazioni satellitari rivelano notizie rassicuranti: il recupero a lungo termine dello strato di ozono rimane sulla buona strada.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-22 04:00 CET`_

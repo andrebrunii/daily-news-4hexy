@@ -684,7 +684,11 @@
     "e82dcb400bb269d8": "2026-12-22",
     "a0874caf2a20ccda": "2026-12-22",
     "f939cdee25be5103": "2026-12-22",
-    "b7aa90117856316e": "2026-12-22"
+    "b7aa90117856316e": "2026-12-22",
+    "c9caa05e7fdb1a0a": "2026-12-22",
+    "eabeb33c6dbc01fe": "2026-12-22",
+    "ce2f194f558d9a44": "2026-12-22",
+    "80630e368e8f6610": "2026-12-22"
   },
   "stories": [
     {
@@ -9473,6 +9477,58 @@
       "content_hash": "0ddcba39886e4f74",
       "title_tokens": "career carriera casella inbox individuare posta sitting spot tua vittorie wins your",
       "all_tokens": "achievements buried career carriera casella easily ecco evidence facilmente find here important importanti inbox individuare mail mails messages messaggi posta prove risultati sepolte sitting spot trovare tua tue tuoi utilizzarli vittorie wins your",
+      "update_count": 0
+    },
+    {
+      "key": "c9caa05e7fdb1a0a",
+      "url_norm": "https://www.politico.eu/article/ukraine-war-survival-guide-kyiv-journalist",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 05:00 CET",
+      "published_iso": "2026-12-22T05:00:00",
+      "title_orig": "My not-so-fun, not entirely practical guide for surviving wartime Ukraine",
+      "title_it": "La mia guida non proprio divertente e non del tutto pratica per sopravvivere in Ucraina in tempo di guerra",
+      "content_hash": "88c7a7258199946c",
+      "title_tokens": "divertente entirely fun guerra guida guide mia practical pratica sopravvivere surviving tempo ucraina ukraine wartime",
+      "all_tokens": "alerts allarmi benvenuti corrente cuts daily divertente entirely flights fun guerra guida guide interruzioni mia missile missilistici power practical pratica quotidiana rampe routine scale sopravvivere stairs surviving tempo ucraina ukraine wartime welcome",
+      "update_count": 0
+    },
+    {
+      "key": "eabeb33c6dbc01fe",
+      "url_norm": "https://it.euronews.com/2026/12/21/attacco-informatico-alla-ccijp-grave-fuga-di-dati-per-migliaia-di-giornalisti-francesi",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 05:00 CET",
+      "published_iso": "2026-12-22T05:00:00",
+      "title_orig": "Attacco informatico alla CCIJP: grave fuga di dati per migliaia di giornalisti francesi",
+      "title_it": "Attacco informatico alla CCIJP: grave fuga di dati per migliaia di giornalisti francesi",
+      "content_hash": "b3dee80a09f9e88d",
+      "title_tokens": "attacco ccijp dati francesi fuga giornalisti grave informatico migliaia",
+      "all_tokens": "attacco aver ccijp contenente database dati fotografie francesi fuga gigabyte giornalisti grave hacker identità indirizzi informatico informazioni migliaia natura nomi numeri particolarmente preoccupante privati professionisti pseudonimi rende sottratti sottratto sull telefono",
+      "update_count": 0
+    },
+    {
+      "key": "ce2f194f558d9a44",
+      "url_norm": "https://www.techmeme.com/261221/p50",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 05:00 CET",
+      "published_iso": "2026-12-22T05:00:00",
+      "title_orig": "The US FTC sues Roblox and its CEO for allegedly deceiving parents about the safety of its platform, especially its text and voice chat features (Jody Godoy/Reuters)",
+      "title_it": "La FTC statunitense fa causa a Roblox e al suo CEO con l'accusa di aver ingannato i genitori riguardo alla sicurezza della sua piattaforma, in particolare delle funzionalità di chat vocale e di testo (Jody Godoy/Reuters)",
+      "content_hash": "85eea67ee1893190",
+      "title_tokens": "accusa allegedly aver causa ceo chat deceiving especially features ftc funzionalità genitori godoy ingannato jody parents particolare piattaforma platform reuters riguardo roblox safety sicurezza statunitense sues testo text vocale voice",
+      "all_tokens": "accusa allegedly aver causa ceo chat citato commission deceiving especially features federal ftc funzionalità game genitori giudizio godoy ingannato jody lunedì monday parents particolare piattaforma platform presumibilmente rblx reuters riguardo roblox safety sicurezza statunitense sued sues testo text trade video videogiochi vocale voice",
+      "update_count": 0
+    },
+    {
+      "key": "80630e368e8f6610",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 05:00 CET",
+      "published_iso": "2026-12-22T05:00:00",
+      "title_orig": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+      "title_it": "Sull’Antartide si è formato uno dei buchi dell’ozono più grandi degli ultimi 50 anni",
+      "content_hash": "180adf9303b9e0b8",
+      "title_tokens": "antarctica antartide biggest buchi dell formato formed grandi holes nearly ozone ozono sull ultimi",
+      "all_tokens": "antarctica antartide ballooned biggest buchi buco buona century cresciuto dell dimensioni driven eppure fino formato formed grandi half hole holes insolitamente largest layer long lungo mezzo nearly notizie observations osservazioni ozone ozono persistent persistente polar polare potente powerful quasi raggiungere rassicuranti reassuring recovery recupero remains reveal rimane rivelano satellitari satellite secolo sizes spinto strada strato sull term termine track ultimi unusually vortex vortice",
       "update_count": 0
     }
   ]
