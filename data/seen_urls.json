@@ -704,7 +704,11 @@
     "2d66bfe6002e9652": "2026-12-22",
     "20f11df8fd9e618b": "2026-12-22",
     "4de4f8dec2175de3": "2026-12-22",
-    "ca91c56ab77a16c0": "2026-12-22"
+    "ca91c56ab77a16c0": "2026-12-22",
+    "3192a6a721eebd4d": "2026-12-22",
+    "4d53ee05d3cf6971": "2026-12-22",
+    "a95587c9df444d28": "2026-12-22",
+    "072056446e3cc947": "2026-12-22"
   },
   "stories": [
     {
@@ -9753,6 +9757,58 @@
       "content_hash": "c5d62eaa20d392d0",
       "title_tokens": "artificiale assunzioni campi complessivo data dati development entry esposizione exposure fields forte forza hiring intelligenza lavoro level like maggiore major mostrano numbers numero overall rallentamento remain rimane shows slowdown software strong sviluppo times uniti workforce york",
       "all_tokens": "artificial artificiale assunzioni base becoming behind campi complessivo convinced convincendo data dati development difficile difficult doubted dubitavano economisti economists entry esposizione exposure fields forte forza fosse graduates hiring intelligence intelligenza labor lavoro level like maggiore major market mercato mostrano neolaureati numbers numero once overall rallentamento remain rimane scettici settori shows skeptics slowdown software stanno strong sviluppo times uniti workforce york",
+      "update_count": 0
+    },
+    {
+      "key": "3192a6a721eebd4d",
+      "url_norm": "https://www.ilsole24ore.com/art/cresce-fiscalita-mobilita-e-trasporti-sfiora-84-miliardi-2026-aje4a9sc",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 10:00 CET",
+      "published_iso": "2026-12-22T10:00:00",
+      "title_orig": "Cresce la fiscalità su mobilità e trasporti, sfiora gli 84 miliardi nel 2026",
+      "title_it": "Cresce la fiscalità su mobilità e trasporti, sfiora gli 84 miliardi nel 2026",
+      "content_hash": "324532d9183e82f3",
+      "title_tokens": "2026 cresce fiscalità miliardi mobilità sfiora trasporti",
+      "all_tokens": "2026 accelerare accompagnarne anfia annuale automotive carico comparto contribuisce cresce crescita dell domanda dovrebbero entrate evidenzia filiera fiscalità generate gettito imprese miliardi misura mobilità presidente reinvestite risorse settore sfiora significativa sostenere trasformazione trasporti vavassori",
+      "update_count": 0
+    },
+    {
+      "key": "4d53ee05d3cf6971",
+      "url_norm": "https://www.ilpost.it/2026/12/22/iran-chiusure-energia",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 10:00 CET",
+      "published_iso": "2026-12-22T10:00:00",
+      "title_orig": "In Iran è di nuovo tutto chiuso",
+      "title_it": "In Iran è di nuovo tutto chiuso",
+      "content_hash": "66d35a43440e1875",
+      "title_tokens": "chiuso iran",
+      "all_tokens": "chiuso energia iran mese pubblici risparmiare scuole terza uffici",
+      "update_count": 0
+    },
+    {
+      "key": "a95587c9df444d28",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-milano-1-guida-leuropa-bene-stellantis-e-le-banche_07aba84b-30b8-4dd2-ab6f-54c9871d540c.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 10:00 CET",
+      "published_iso": "2026-12-22T10:00:00",
+      "title_orig": "Borsa: Milano (+1%) guida l'Europa, bene Stellantis e le banche",
+      "title_it": "Borsa: Milano (+1%) guida l'Europa, bene Stellantis e le banche",
+      "content_hash": "bb9d8d98288e2fb0",
+      "title_tokens": "banche bene borsa europa guida milano stellantis",
+      "all_tokens": "banche bene bettina borsa commerzbank europa guida indietro milano orlopp passo positive stellantis unicredit",
+      "update_count": 0
+    },
+    {
+      "key": "072056446e3cc947",
+      "url_norm": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 10:00 CET",
+      "published_iso": "2026-12-22T10:00:00",
+      "title_orig": "ASML shares fall 3% after House passes bill tightening AI export controls",
+      "title_it": "Le azioni ASML crollano del 3% dopo che la Camera ha approvato un disegno di legge che restringe i controlli sulle esportazioni di AI",
+      "content_hash": "4287b3bc75d515da",
+      "title_tokens": "approvato asml azioni bill camera controlli controls crollano disegno esportazioni export fall house legge passes restringe shares tightening",
+      "all_tokens": "ability alternative alternatives approvato asml assistenza azioni bill camera capacità carenza china chinese chip chipmaking cina cinesi controlli controls crollano disegno esportazioni export fall fornire house legge legislation legislazione limit limitare passes peggiorare potrebbe produzione restringe service shares shortages spur statunitense stimolare strumenti tightening tools worsen",
       "update_count": 0
     }
   ]

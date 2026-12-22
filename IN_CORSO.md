@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-22 10:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Cresce la fiscalità su mobilità e trasporti, sfiora gli 84 miliardi nel 2026](https://www.ilsole24ore.com/art/cresce-fiscalita-mobilita-e-trasporti-sfiora-84-miliardi-2026-AJE4A9sC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il report annuale dell’Anfia (filiera imprese automotive) evidenzia una crescita (+2,1%) del gettito a carico del settore - Presidente Vavassori: «Risorse generate da un comparto che contribuisce in misura così significativa alle entrate dello Stato dovrebbero essere reinvestite per accompagnarne la trasformazione, sostenere la domanda e accelerare il...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇮🇹 Italia & Esteri` [In Iran è di nuovo tutto chiuso](https://www.ilpost.it/2026/12/22/iran-chiusure-energia/)** — *(Il Post)*
+  - 📌 **Sintesi:** Uffici pubblici e scuole, per risparmiare energia: è la terza volta in un mese
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Milano (+1%) guida l'Europa, bene Stellantis e le banche](https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-milano-1-guida-leuropa-bene-stellantis-e-le-banche_07aba84b-30b8-4dd2-ab6f-54c9871d540c.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Positive Unicredit e Commerzbank dopo il passo indietro di Bettina Orlopp
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🏦 Mercati Globali` [Le azioni ASML crollano del 3% dopo che la Camera ha approvato un disegno di legge che restringe i controlli sulle esportazioni di AI](https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** ASML afferma che la legislazione statunitense potrebbe limitare la sua capacità di fornire assistenza agli strumenti di produzione di chip in Cina, peggiorare la carenza di chip e stimolare alternative cinesi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-22 09:00 CET`_
