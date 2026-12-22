@@ -676,7 +676,11 @@
     "12d45844f928913d": "2026-12-22",
     "5efa9e800168380f": "2026-12-22",
     "177ae20f3e64e3dc": "2026-12-22",
-    "a5ea5e9012e34a85": "2026-12-22"
+    "a5ea5e9012e34a85": "2026-12-22",
+    "3b8e446451a5eaf2": "2026-12-22",
+    "8e2c1e771833e5f1": "2026-12-22",
+    "c3cca6c557f8e5cf": "2026-12-22",
+    "ff92758615dfa138": "2026-12-22"
   },
   "stories": [
     {
@@ -9361,6 +9365,58 @@
       "content_hash": "f92709f0eecdf0ca",
       "title_tokens": "bid completo full lancia launches ottenere primo razzo recovery recupero rocket spacex starship tentativo",
       "all_tokens": "aiming bid both completo entrambi feat full giant gigantesco impresa lancia lanciato lancio launch launched launches navicella obiettivo ottenere portare precedenti primo pull razzo recovery recupero returning riportando rocket site sito spacecraft spacex spaziale stadi stages starship tentativo termine unprecedented",
+      "update_count": 0
+    },
+    {
+      "key": "3b8e446451a5eaf2",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/accordo-messico-ue-sheinbaum-amplia-i-tempi-per-la-ratifica-del-senato_61e12acc-9144-42ec-85d9-242ec64c94f6.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 03:00 CET",
+      "published_iso": "2026-12-22T03:00:00",
+      "title_orig": "Accordo Messico-Ue, Sheinbaum amplia i tempi per la ratifica del Senato",
+      "title_it": "Accordo Messico-Ue, Sheinbaum amplia i tempi per la ratifica del Senato",
+      "content_hash": "21bc897d6ef9afc5",
+      "title_tokens": "accordo amplia messico ratifica senato sheinbaum tempi",
+      "all_tokens": "accordo amplia apre capo febbraio indicato marzo messico ratifica senato sheinbaum tempi",
+      "update_count": 0
+    },
+    {
+      "key": "8e2c1e771833e5f1",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 03:00 CET",
+      "published_iso": "2026-12-22T03:00:00",
+      "title_orig": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "title_it": "Grande mosaico rinvenuto nella scuola dove Aristotele insegnò ad Alessandro Magno",
+      "content_hash": "bae0f98794aa209d",
+      "title_tokens": "alessandro alexander aristotele aristotle dove grande great insegnò large magno mosaic mosaico rinvenuto school scuola taught unearthed",
+      "all_tokens": "alessandro alexander aristotele aristotle beautiful belli classica classical cultura culture dell discovery dove epoca grande great greco greece insegnò large magno minister ministro mosaic mosaici mosaico mosaics rinvenuto school scoperta scuola taught unearthed",
+      "update_count": 0
+    },
+    {
+      "key": "c3cca6c557f8e5cf",
+      "url_norm": "https://www.techmeme.com/261221/p48",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 03:00 CET",
+      "published_iso": "2026-12-22T03:00:00",
+      "title_orig": "An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept's Signal tip line for months (Hewa)",
+      "title_it": "Un'indagine che ha attirato gli agenti verso un HDD tracciato dal GPS a Londra ha scoperto che alcuni hacker, probabilmente sostenuti dalla Cina, hanno preso il controllo della linea di punta del segnale di The Intercept per mesi (Hewa)",
+      "content_hash": "da8ea7e371dc85c2",
+      "title_tokens": "agenti alcuni attirato backed china cina controllo finds gps hacker hackers hdd hewa hijacked indagine intercept investigation likely line linea london londra lured mesi months operatives preso probabilmente punta scoperto segnale signal sostenuti tip tracciato tracked",
+      "all_tokens": "agenti alcuni attirato backed canale china cina coinvolto controllo coordinata coordinated finds gps hacker hackers hdd hewa hijacked indagine intercept investigation involving likely line linea london londra lured mesi mira months notizie operation operatives operazione outlet personale personnel preso probabilmente punta scoperto segnalazione segnale signal sofisticata sophisticated sostenuti statunitense targeted tip tracciato tracked",
+      "update_count": 0
+    },
+    {
+      "key": "ff92758615dfa138",
+      "url_norm": "https://bigthink.com/series/conversations/thomas-curran-perfectionism",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 03:00 CET",
+      "published_iso": "2026-12-22T03:00:00",
+      "title_orig": "Perfectionism has been increasing since 1989",
+      "title_it": "Il perfezionismo è in aumento dal 1989",
+      "content_hash": "1e1ab98fc7a0291b",
+      "title_tokens": "1989 aumento increasing perfectionism perfezionismo since",
+      "all_tokens": "1989 aumento better big capire cercare contrario curran decades decenni does featured fenomeno increasing migliori opposite perfectionism perfezionismo presente promette promises psicologo psychologist renderci rising since spent think thomas tracking trascorso video",
       "update_count": 0
     }
   ]

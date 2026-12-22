@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 22 Dicembre 2026
-### «Politico, 'ultimatum Usa all'Europa, fate accordo con Putin; Eisenkot in partenza per gli Usa, 'Trump il più grande amico · Perché i biologi avvertono che l'intelligenza artificiale sta facendo»
+### «Politico, 'ultimatum Usa all'Europa, fate accordo con Putin; Eisenkot in partenza per gli Usa, 'Trump il più grande amico · Un'indagine che ha attirato gli agenti verso un HDD tracciato dal GPS»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-22 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Accordo Messico-Ue, Sheinbaum amplia i tempi per la ratifica del Senato](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/accordo-messico-ue-sheinbaum-amplia-i-tempi-per-la-ratifica-del-senato_61e12acc-9144-42ec-85d9-242ec64c94f6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La capo dello Stato aveva indicato febbraio, ora apre a marzo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Grande mosaico rinvenuto nella scuola dove Aristotele insegnò ad Alessandro Magno](https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il ministro della Cultura greco afferma che la scoperta è "uno dei mosaici più belli" dell'epoca classica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Un'indagine che ha attirato gli agenti verso un HDD tracciato dal GPS a Londra ha scoperto che alcuni hacker, probabilmente sostenuti dalla Cina, hanno preso il controllo della linea di punta del segnale di The Intercept per mesi (Hewa)](https://www.techmeme.com/261221/p48#a261221p48)** — *(Techmeme)*
+  - 📌 **Sintesi:** Hewa: Un'indagine che ha attirato gli agenti verso un HDD tracciato dal GPS a Londra ha scoperto che alcuni hacker, probabilmente sostenuti dalla Cina, hanno preso il controllo della linea di segnalazione di The Intercept per mesi — Un'operazione sofisticata coordinata dalla Cina e che ha coinvolto personale a Londra ha preso di mira The Intercept, un canale di notizie statunitense.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Il perfezionismo è in aumento dal 1989](https://bigthink.com/series/conversations/thomas-curran-perfectionism/)** — *(Big Think)*
+  - 📌 **Sintesi:** Il perfezionismo promette di renderci migliori. Lo psicologo Thomas Curran ha trascorso decenni a cercare di capire perché il fenomeno è in aumento – e perché fa il contrario. Questo video Il perfezionismo è in aumento dal 1989 è presente su Big Think.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-22 02:00 CET`_
