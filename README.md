@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 22 Dicembre 2026
 ### «Trump, Putin e l’Europa: quanto sarà sicuro il 2027? Con Wolfgang Ischinger; Il mercato dell'auto cresce in Europa, ma l'industria è in crisi · ASML afferma che il MATCH Act non innesca cambiamenti operativi»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-22 13:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Prevenire il prevenibile: affrontare le infezioni del tratto urinario associate al catetere](https://www.politico.eu/sponsored-content/preventing-the-preventable-tackling-catheter-associated-utis/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L’Alleanza Europea CAUTI-On, lanciata al Parlamento Europeo, chiede un’azione coordinata per prevenire le infezioni del tratto urinario associate ai cateteri, rafforzare la sicurezza dei pazienti e affrontare la resistenza antimicrobica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Catene di supermercati argentini colpite da cyber attacchi sotto Natale](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/catene-di-supermercati-argentini-colpite-da-cyber-attacchi-sotto-natale_a74d2c32-d908-4fa1-81b0-6ca77d59538b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Vendite online sospese per precauzione proprio nel periodo clou dell'anno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🏛️ Filosofia & Idee` [Mappare le nostre menti dinamiche](https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** La modellazione dell’intero cervello promette una cartografia dei modelli turbolenti ed efficienti che rendono possibili le emozioni e il pensiero
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `💶 Macro & Finanza UE` [Borsa: l'Europa resta positiva in attesa della fiducia Usa, Milano +0,7%](https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-leuropa-resta-positiva-in-attesa-della-fiducia-usa-milano-07_7d112c60-e793-497e-83fe-021c87164932.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Calmo lo spread Btp-Bund, il gas cresce del 2% e torna a quota 70 euro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-22 12:00 CET`_

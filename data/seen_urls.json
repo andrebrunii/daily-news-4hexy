@@ -716,7 +716,11 @@
     "d6f3fd7a1b81b48f": "2026-12-22",
     "7f8dae42605ec6d3": "2026-12-22",
     "2e8feab9d7282804": "2026-12-22",
-    "0984cc48f6099c78": "2026-12-22"
+    "0984cc48f6099c78": "2026-12-22",
+    "b2251b1fa08330b3": "2026-12-22",
+    "7a12dea92fa9fc73": "2026-12-22",
+    "16370f905d4116e0": "2026-12-22",
+    "b4ec1e93ca4df8e7": "2026-12-22"
   },
   "stories": [
     {
@@ -9921,6 +9925,58 @@
       "content_hash": "1d501e2b7feb18a3",
       "title_tokens": "attento closer job lavorativa look necessitano need satisfaction sguardo soddisfazione tendenze trends",
       "all_tokens": "attento closer job lavorativa look necessitano need satisfaction sguardo soddisfazione tendenze trends",
+      "update_count": 0
+    },
+    {
+      "key": "b2251b1fa08330b3",
+      "url_norm": "https://www.politico.eu/sponsored-content/preventing-the-preventable-tackling-catheter-associated-utis",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 13:00 CET",
+      "published_iso": "2026-12-22T13:00:00",
+      "title_orig": "Preventing the preventable: Tackling Catheter-Associated UTIs",
+      "title_it": "Prevenire il prevenibile: affrontare le infezioni del tratto urinario associate al catetere",
+      "content_hash": "4c709a11abbc85d8",
+      "title_tokens": "affrontare associate associated catetere catheter infezioni prevenibile prevenire preventable preventing tackling tratto urinario utis",
+      "all_tokens": "action affrontare alleanza alliance antimicrobial antimicrobica associate associated azione calls catetere cateteri catheter cauti chiede coordinata coordinated europea european europeo infections infezioni lanciata launched parlamento parliament patient pazienti prevenibile prevenire prevent preventable preventing rafforzare resistance resistenza safety sicurezza strengthen tackle tackling tract tratto urinario urinary utis",
+      "update_count": 0
+    },
+    {
+      "key": "7a12dea92fa9fc73",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/catene-di-supermercati-argentini-colpite-da-cyber-attacchi-sotto-natale_a74d2c32-d908-4fa1-81b0-6ca77d59538b.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 13:00 CET",
+      "published_iso": "2026-12-22T13:00:00",
+      "title_orig": "Catene di supermercati argentini colpite da cyber attacchi sotto Natale",
+      "title_it": "Catene di supermercati argentini colpite da cyber attacchi sotto Natale",
+      "content_hash": "c521a303c667e2dc",
+      "title_tokens": "argentini attacchi catene colpite cyber natale supermercati",
+      "all_tokens": "argentini attacchi catene clou colpite cyber dell natale online periodo precauzione sospese supermercati vendite",
+      "update_count": 0
+    },
+    {
+      "key": "16370f905d4116e0",
+      "url_norm": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 13:00 CET",
+      "published_iso": "2026-12-22T13:00:00",
+      "title_orig": "Mapping our dynamic minds",
+      "title_it": "Mappare le nostre menti dinamiche",
+      "content_hash": "e57ec126ebf77af4",
+      "title_tokens": "dinamiche dynamic mappare mapping menti minds nostre",
+      "all_tokens": "brain cartografia cartography cervello dell dinamiche dynamic efficient efficienti emotion emozioni intero mappare mapping menti minds modellazione modelli modelling nostre patterns pensiero possibili possible promette promises rendono thought turbolenti turbulent whole",
+      "update_count": 0
+    },
+    {
+      "key": "b4ec1e93ca4df8e7",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-leuropa-resta-positiva-in-attesa-della-fiducia-usa-milano-07_7d112c60-e793-497e-83fe-021c87164932.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 13:00 CET",
+      "published_iso": "2026-12-22T13:00:00",
+      "title_orig": "Borsa: l'Europa resta positiva in attesa della fiducia Usa, Milano +0,7%",
+      "title_it": "Borsa: l'Europa resta positiva in attesa della fiducia Usa, Milano +0,7%",
+      "content_hash": "7b9ba01e66ebbac7",
+      "title_tokens": "attesa borsa europa fiducia milano positiva resta usa",
+      "all_tokens": "attesa borsa btp bund calmo cresce euro europa fiducia gas milano positiva quota resta spread torna usa",
       "update_count": 0
     }
   ]
