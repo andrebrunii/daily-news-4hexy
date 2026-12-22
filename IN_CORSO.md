@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-22 23:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [San Marino Rtv, terzo anno in utile. Ora la sfida su streaming e cinema](https://www.ilsole24ore.com/art/san-marino-rtv-terzo-anno-utile-ora-sfida-streaming-e-cinema-AJxMVmuC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Per rappresentare San Marino all’Eurovision Song Contest del prossimo anno si sono già fatti avanti più di mille artisti, fra solisti, componenti di gruppi e di duo, da 51 Paesi....
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Trump conferma l'accordo per la vendita di un edificio storico vicino alla Casa Bianca alla fondazione della sua biblioteca](https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** I critici affermano che il prezzo di 25 milioni di dollari è una frazione del valore della sede della Croce Rossa, mentre l’amministrazione Trump afferma che ha rispettato la legge.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🤖 IA & Frontiera Tech` [La CISA ha presentato in ottobre la bozza finale delle norme per la legge sulla segnalazione degli incidenti informatici per le infrastrutture critiche del 2022, dopo anni di ritardi nella sua attuazione (Angus Loten/Wall Street Journal)](https://www.techmeme.com/261222/p42#a261222p42)** — *(Techmeme)*
+  - 📌 **Sintesi:** Angus Loten / Wall Street Journal: CISA ha presentato la bozza finale delle regole per il Cyber ​​Incident Reporting for Critical Infrastructure Act del 2022 in ottobre, dopo anni di ritardi nella sua attuazione — Lunghi ritardi nell'attuazione della legislazione federale che riduce la finestra per la segnalazione di attacchi informatici alle infrastrutture critiche hanno i servizi idrici...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💻 Tecnologia & Cyber` [Aiutanti insoliti: taglia alberi con elicottero e robot ferroviari con motoseghe](https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Chi taglia meglio: i robot giapponesi a doppio braccio o gli elicotteri con seghe circolari?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-22 22:00 CET`_

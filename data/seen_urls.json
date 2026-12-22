@@ -756,7 +756,11 @@
     "9d956e1dc71cbeaa": "2026-12-22",
     "33130486f3817638": "2026-12-22",
     "02f68697e1dbef71": "2026-12-22",
-    "54adf1d07f72cac7": "2026-12-22"
+    "54adf1d07f72cac7": "2026-12-22",
+    "32ae44ee0ebdf2a0": "2026-12-22",
+    "02b6e8c6eb122213": "2026-12-22",
+    "449f2639aa79e451": "2026-12-22",
+    "b86ae9565f44e5f6": "2026-12-22"
   },
   "stories": [
     {
@@ -10481,6 +10485,58 @@
       "content_hash": "7a6db23935833f34",
       "title_tokens": "210 approva camera manovra passa senato testo",
       "all_tokens": "139 210 approva camera contrari manovra passa senato testo voti",
+      "update_count": 0
+    },
+    {
+      "key": "32ae44ee0ebdf2a0",
+      "url_norm": "https://www.ilsole24ore.com/art/san-marino-rtv-terzo-anno-utile-ora-sfida-streaming-e-cinema-ajxmvmuc",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 23:00 CET",
+      "published_iso": "2026-12-22T23:00:00",
+      "title_orig": "San Marino Rtv, terzo anno in utile. Ora la sfida su streaming e cinema",
+      "title_it": "San Marino Rtv, terzo anno in utile. Ora la sfida su streaming e cinema",
+      "content_hash": "a1080bb0742427a7",
+      "title_tokens": "cinema marino rtv san sfida streaming terzo utile",
+      "all_tokens": "artisti avanti cinema componenti contest duo eurovision fatti gruppi marino mille paesi prossimo rappresentare rtv san sfida solisti song streaming terzo utile",
+      "update_count": 0
+    },
+    {
+      "key": "02b6e8c6eb122213",
+      "url_norm": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 23:00 CET",
+      "published_iso": "2026-12-22T23:00:00",
+      "title_orig": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "title_it": "Trump conferma l'accordo per la vendita di un edificio storico vicino alla Casa Bianca alla fondazione della sua biblioteca",
+      "content_hash": "3e51f335de0bd0cc",
+      "title_tokens": "accordo bianca biblioteca building casa conferma confirms deal edificio fondazione foundation historic house library near sell storico trump vendita vicino white",
+      "all_tokens": "25m accordo administration affermano amministrazione bianca biblioteca building casa conferma confirms critici critics croce cross deal dollari edificio followed fondazione foundation fraction frazione headquarters historic house law legge library milioni near prezzo price red rispettato rossa sede sell storico tag trump valore value vendita vicino white",
+      "update_count": 0
+    },
+    {
+      "key": "449f2639aa79e451",
+      "url_norm": "https://www.techmeme.com/261222/p42",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 23:00 CET",
+      "published_iso": "2026-12-22T23:00:00",
+      "title_orig": "CISA submitted the final draft rules for the 2022 Cyber Incident Reporting for Critical Infrastructure Act in October, after years of delays in implementing it (Angus Loten/Wall Street Journal)",
+      "title_it": "La CISA ha presentato in ottobre la bozza finale delle norme per la legge sulla segnalazione degli incidenti informatici per le infrastrutture critiche del 2022, dopo anni di ritardi nella sua attuazione (Angus Loten/Wall Street Journal)",
+      "content_hash": "1c907766930f69ec",
+      "title_tokens": "2022 act angus attuazione bozza cisa critical critiche cyber delays draft final finale implementing incident incidenti informatici infrastructure infrastrutture journal legge loten norme october ottobre presentato reporting ritardi rules segnalazione street submitted wall",
+      "all_tokens": "2022 act angus attacchi attuazione bozza cisa critical critiche cyber cyberattacks delays draft federal federale final finale finestra idrici implementing incident incidenti informatici infrastructure infrastrutture journal legge legislation legislazione long loten lunghi nell norme october ottobre presentato regole reporting riduce ritardi rules segnalazione servizi shortening street submitted utilities wall water window",
+      "update_count": 0
+    },
+    {
+      "key": "b86ae9565f44e5f6",
+      "url_norm": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 23:00 CET",
+      "published_iso": "2026-12-22T23:00:00",
+      "title_orig": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "title_it": "Aiutanti insoliti: taglia alberi con elicottero e robot ferroviari con motoseghe",
+      "content_hash": "b8dcbe318e710c85",
+      "title_tokens": "aiutanti alberi chainsaws elicottero ferroviari helicopter helpers insoliti motoseghe railway robot robots taglia tree trimmers unusual",
+      "all_tokens": "aiutanti alberi arm better braccio chainsaws circolari circular cuts doppio dual elicotteri elicottero ferroviari giapponesi helicopter helicopters helpers insoliti japan meglio motoseghe railway robot robots saws seghe taglia tree trimmers unusual",
       "update_count": 0
     }
   ]
