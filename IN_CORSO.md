@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-22 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Ex ambasciatore Usa in Bolivia accetta revoca cittadinanza, ammette fu agente per Cuba](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/ex-ambasciatore-usa-in-bolivia-accetta-revoca-cittadinanza-ammette-fu-agente-per-cuba_52da6ae5-aa3a-42bb-b3ae-00a8417777da.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Condannato a 15 anni per spiare per L'Avana, corregge data inizio sue attività clandestine
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇪🇺 Unione Europea & Policy` [Il CDC delinea il suo piano per risolvere il problema del morbillo in America](https://www.politico.com/news/2026/12/22/cdc-outlines-its-plan-to-fix-americas-measles-problem-01224274?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il piano per riconquistare lo status di eliminazione del morbillo della nazione include il miglioramento della copertura vaccinale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Ha importanza se Gesù è realmente esistito?](https://bigthink.com/mini-philosophy/does-it-matter-if-jesus-actually-existed/)** — *(Big Think)*
+  - 📌 **Sintesi:** Uno degli argomenti più comuni nei dibattiti sul cristianesimo è l’accuratezza storica della Bibbia. "Aha! Guarda, non ci sono prove di un'alluvione globale." "Non è possibile che Jericho fosse sotto assedio da qualche parte in questo periodo!" Per i cristiani, la domanda più importante, ovviamente, riguarda Gesù. L'uomo esisteva? Probabile. Ha fatto molte delle...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💶 Macro & Finanza UE` [La Camera approva la manovra con 210 sì, il testo passa al Senato](https://www.ansa.it/sito/notizie/economia/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_7628a628-a411-49a4-b9f7-d0d14a3a1d38.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** I voti contrari sono stati 139
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-22 21:00 CET`_

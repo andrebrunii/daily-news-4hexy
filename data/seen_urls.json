@@ -752,7 +752,11 @@
     "0459091b31a78231": "2026-12-22",
     "66df0e32a68747b4": "2026-12-22",
     "651b7861ba7643c7": "2026-12-22",
-    "3d0b439aeded7359": "2026-12-22"
+    "3d0b439aeded7359": "2026-12-22",
+    "9d956e1dc71cbeaa": "2026-12-22",
+    "33130486f3817638": "2026-12-22",
+    "02f68697e1dbef71": "2026-12-22",
+    "54adf1d07f72cac7": "2026-12-22"
   },
   "stories": [
     {
@@ -10425,6 +10429,58 @@
       "content_hash": "4b1e58a7e2982904",
       "title_tokens": "accusa allegedly atto chiave due hacker hackers indictment key presunti shinyhunters smaschera svelano uniti unmasking unseals",
       "all_tokens": "accusa accusati accused allegedly atto chiave condannati convicted decades decenni due face hacker hackers indictment key presunti prigione prison rischiano shinyhunters smaschera svelano uniti unmasking unseals",
+      "update_count": 0
+    },
+    {
+      "key": "9d956e1dc71cbeaa",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/ex-ambasciatore-usa-in-bolivia-accetta-revoca-cittadinanza-ammette-fu-agente-per-cuba_52da6ae5-aa3a-42bb-b3ae-00a8417777da.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 22:00 CET",
+      "published_iso": "2026-12-22T22:00:00",
+      "title_orig": "Ex ambasciatore Usa in Bolivia accetta revoca cittadinanza, ammette fu agente per Cuba",
+      "title_it": "Ex ambasciatore Usa in Bolivia accetta revoca cittadinanza, ammette fu agente per Cuba",
+      "content_hash": "74e965235a8d5519",
+      "title_tokens": "accetta agente ambasciatore ammette bolivia cittadinanza cuba revoca usa",
+      "all_tokens": "accetta agente ambasciatore ammette attività avana bolivia cittadinanza clandestine condannato corregge cuba data inizio revoca spiare usa",
+      "update_count": 0
+    },
+    {
+      "key": "33130486f3817638",
+      "url_norm": "https://www.politico.com/news/2026/12/22/cdc-outlines-its-plan-to-fix-americas-measles-problem-01224274",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 22:00 CET",
+      "published_iso": "2026-12-22T22:00:00",
+      "title_orig": "CDC outlines its plan to fix America’s measles problem",
+      "title_it": "Il CDC delinea il suo piano per risolvere il problema del morbillo in America",
+      "content_hash": "76440ba7c09a8efb",
+      "title_tokens": "america cdc delinea fix measles morbillo outlines piano plan problem problema risolvere",
+      "all_tokens": "america cdc copertura coverage delinea eliminations eliminazione fix immunization improving include includes measles miglioramento morbillo nation nazione outlines piano plan problem problema riconquistare risolvere status vaccinale win",
+      "update_count": 0
+    },
+    {
+      "key": "02f68697e1dbef71",
+      "url_norm": "https://bigthink.com/mini-philosophy/does-it-matter-if-jesus-actually-existed",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 22:00 CET",
+      "published_iso": "2026-12-22T22:00:00",
+      "title_orig": "Does it matter if Jesus actually existed?",
+      "title_it": "Ha importanza se Gesù è realmente esistito?",
+      "content_hash": "291197b3ddf62cb9",
+      "title_tokens": "actually does esistito existed gesù importanza jesus matter realmente",
+      "all_tokens": "accuracy accuratezza actually aha alluvione anywhere argomenti around assedio bibbia bible christianity christians common comuni course cristianesimo cristiani debates dibattiti does domanda esisteva esistito evidence exist existed flood fosse gesù global globale guarda historical important importante importanza jericho jesus likely look lot man matter molte ovviamente periodo possibile probabile prove qualche question realmente riguarda siege storica topics uomo",
+      "update_count": 0
+    },
+    {
+      "key": "54adf1d07f72cac7",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_7628a628-a411-49a4-b9f7-d0d14a3a1d38.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 22:00 CET",
+      "published_iso": "2026-12-22T22:00:00",
+      "title_orig": "La Camera approva la manovra con 210 sì, il testo passa al Senato",
+      "title_it": "La Camera approva la manovra con 210 sì, il testo passa al Senato",
+      "content_hash": "7a6db23935833f34",
+      "title_tokens": "210 approva camera manovra passa senato testo",
+      "all_tokens": "139 210 approva camera contrari manovra passa senato testo voti",
       "update_count": 0
     }
   ]
