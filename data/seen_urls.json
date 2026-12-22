@@ -736,7 +736,11 @@
     "06daa98920972af2": "2026-12-22",
     "30ac786a227f612d": "2026-12-22",
     "09f62e6864969787": "2026-12-22",
-    "fc1ee181169c957e": "2026-12-22"
+    "fc1ee181169c957e": "2026-12-22",
+    "0d0be540ce97fd9b": "2026-12-22",
+    "6287f707f6f17805": "2026-12-22",
+    "4218ad3567e4b27e": "2026-12-22",
+    "38effbead142914a": "2026-12-22"
   },
   "stories": [
     {
@@ -10201,6 +10205,58 @@
       "content_hash": "df0d2ce128615017",
       "title_tokens": "congress congresso favorite longer preferito razzo reaffirming riafferma rocket sostegno support",
       "all_tokens": "abbastanza alto arancione because congress congresso dannazione doggone enough favorite like longer orange piaccio preferito razzo reaffirming riafferma rocket senatori senators sostegno support tall",
+      "update_count": 0
+    },
+    {
+      "key": "0d0be540ce97fd9b",
+      "url_norm": "https://www.politico.eu/article/world-leaders-decry-kushners-panicky-ultimatums-on-ukraine",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 18:00 CET",
+      "published_iso": "2026-12-22T18:00:00",
+      "title_orig": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
+      "title_it": "L’Europa respinge l’ultimatum ucraino di Kushner come “aria fritta”",
+      "content_hash": "a09c7903c7516a71",
+      "title_tokens": "air aria brushes europa europe fritta hot kushner respinge ucraino ukraine ultimatum",
+      "all_tokens": "accolgono accordo air american americane ampio aria aspre brushes critiche criticism deal dell depend dipendono donald envoy europa europe fritta garanzie greets guarantees hot inviato kushner putin respinge security sharp sicurezza suggerimento suggestion trump ucraina ucraino ukraine ultimatum vladimir wider",
+      "update_count": 0
+    },
+    {
+      "key": "6287f707f6f17805",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/22/eni-in-mozambico-programma-nuovo-impianto-galleggiante-di-gnl-tra-piu-grandi_812beaec-77dd-451f-928c-55404fe65eee.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 18:00 CET",
+      "published_iso": "2026-12-22T18:00:00",
+      "title_orig": "Eni in Mozambico programma nuovo impianto galleggiante di Gnl tra più grandi al mondo",
+      "title_it": "Eni in Mozambico programma nuovo impianto galleggiante di Gnl tra più grandi al mondo",
+      "content_hash": "e4f4c7227d1670e8",
+      "title_tokens": "eni galleggiante gnl grandi impianto mondo mozambico programma",
+      "all_tokens": "annue circa dollari eni galleggiante gnl grandi impianto investimento miliardi milioni mondo mozambico produrre programma tonnellate",
+      "update_count": 0
+    },
+    {
+      "key": "4218ad3567e4b27e",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-leuropa-chiude-in-rialzo-francoforte-059_8987a979-9eb7-4839-bf8a-3426b8ef0628.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 18:00 CET",
+      "published_iso": "2026-12-22T18:00:00",
+      "title_orig": "Borsa: l'Europa chiude in rialzo, Francoforte +0,59%",
+      "title_it": "Borsa: l'Europa chiude in rialzo, Francoforte +0,59%",
+      "content_hash": "fdfdbccabf7f2c84",
+      "title_tokens": "borsa chiude europa francoforte rialzo",
+      "all_tokens": "borsa chiude europa francoforte londra parigi rialzo sale",
+      "update_count": 0
+    },
+    {
+      "key": "38effbead142914a",
+      "url_norm": "https://www.techmeme.com/261222/p31",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 18:00 CET",
+      "published_iso": "2026-12-22T18:00:00",
+      "title_orig": "A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)",
+      "title_it": "Una nota trapelata dalla task force sull'intelligenza artificiale della Casa Bianca identifica le leggi federali che le agenzie potrebbero utilizzare per ritenere le aziende e gli utenti responsabili di comportamenti illegali sull'intelligenza artificiale (Sophia Cai/Politico)",
+      "content_hash": "429ae54477c9013b",
+      "title_tokens": "accountable agencies agenzie artificiale aziende bianca cai casa companies comportamenti conduct federal federali force hold house identifica identifies illegali intelligenza laws leaked leggi memo nota politico potrebbero responsabili ritenere sophia sull task trapelata unlawful users utenti utilizzare white",
+      "all_tokens": "accountable agencies agenzie artificial artificiale aziende bianca cai casa circulating companies comportamenti condotta conduct diffondendo federal federali force hold house identifica identifies identifying illegale illegali intelligence intelligenza laws leaked leggi memo nota page pagine politico potrebbero responsabili ritenere sophia sta sull task trapelata unlawful users utenti utilizzare white",
       "update_count": 0
     }
   ]

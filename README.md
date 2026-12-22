@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 22 Dicembre 2026
-### «Bruxelles completa il pagamento di 45 miliardi di euro all’Ucraina a corto; Trump, Putin e l’Europa: quanto sarà sicuro il 2027? Con Wolfgang · ASML afferma che il MATCH Act non innesca cambiamenti operativi»
+### «L’Europa respinge l’ultimatum ucraino di Kushner come “aria fritta”; Bruxelles completa il pagamento di 45 miliardi di euro all’Ucraina · ASML afferma che il MATCH Act non innesca cambiamenti operativi»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-22 18:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [L’Europa respinge l’ultimatum ucraino di Kushner come “aria fritta”](https://www.politico.eu/article/world-leaders-decry-kushners-panicky-ultimatums-on-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Aspre critiche accolgono il suggerimento dell'inviato di Donald Trump secondo cui le garanzie di sicurezza americane per l'Ucraina dipendono da un accordo più ampio con Vladimir Putin.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌍 Geopolitica & Mondo` [Eni in Mozambico programma nuovo impianto galleggiante di Gnl tra più grandi al mondo](https://www.ansa.it/sito/notizie/mondo/africa/2026/12/22/eni-in-mozambico-programma-nuovo-impianto-galleggiante-di-gnl-tra-piu-grandi_812beaec-77dd-451f-928c-55404fe65eee.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Investimento di 6 miliardi di dollari per produrre circa 6 milioni di tonnellate annue
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Borsa: l'Europa chiude in rialzo, Francoforte +0,59%](https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-leuropa-chiude-in-rialzo-francoforte-059_8987a979-9eb7-4839-bf8a-3426b8ef0628.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Parigi sale dello 0,55% e Londra dello 0,45%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Una nota trapelata dalla task force sull'intelligenza artificiale della Casa Bianca identifica le leggi federali che le agenzie potrebbero utilizzare per ritenere le aziende e gli utenti responsabili di comportamenti illegali sull'intelligenza artificiale (Sophia Cai/Politico)](https://www.techmeme.com/261222/p31#a261222p31)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sophia Cai / Politico: Una nota trapelata dalla task force sull'intelligenza artificiale della Casa Bianca identifica le leggi federali che le agenzie potrebbero utilizzare per ritenere le aziende e gli utenti responsabili di una condotta illegale sull'intelligenza artificiale - La task force sull'intelligenza artificiale della Casa Bianca sta diffondendo una nota di 18 pagine che identifica le leggi federali che le agenzie potrebbero utilizzare...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-22 17:00 CET`_
