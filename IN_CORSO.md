@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-22 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Messico, l'italiano Scarano lancia 'Beethoven 200' con la Sinfonica dello Yucatán](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/messico-litaliano-scarano-lancia-beethoven-200-con-la-sinfonica-dello-yucatan_812eb523-4a7d-491c-9cc0-85e425a7b82a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Nel 2027 un anno di musica con 20 concerti e nove composizioni inedite
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Gli attacchi israeliani a Gaza uccidono sette persone, dicono i funzionari sanitari, dopo che Eisenkot ha incontrato il Board of Peace](https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L'esercito israeliano afferma di aver preso di mira i combattenti di Hamas negli attacchi, uno dei quali ha ucciso un bambino che si rifugiava in un edificio chiuso per uffici delle Nazioni Unite.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🏦 Mercati Globali` [Trump afferma che i democratici hanno dato all’Iran un “certificato di speranza” dopo il voto del disegno di legge sulla difesa del Senato](https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Al Senato sono mancati quattro voti per avanzare il disegno di legge annuale sulla difesa mentre i democratici cercavano di limitare l’autorità di Trump nel lanciare ulteriori attacchi contro l’Iran.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🧬 Scienza & Scoperte` [Come individuare le vittorie in carriera nella tua casella di posta](https://www.nature.com/articles/d41586-026-03968-2)** — *(Nature Research)*
+  - 📌 **Sintesi:** Le prove dei tuoi risultati possono facilmente essere sepolte nelle tue e-mail. Ecco come trovare i messaggi importanti e utilizzarli.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-22 03:00 CET`_

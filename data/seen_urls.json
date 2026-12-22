@@ -680,7 +680,11 @@
     "3b8e446451a5eaf2": "2026-12-22",
     "8e2c1e771833e5f1": "2026-12-22",
     "c3cca6c557f8e5cf": "2026-12-22",
-    "ff92758615dfa138": "2026-12-22"
+    "ff92758615dfa138": "2026-12-22",
+    "e82dcb400bb269d8": "2026-12-22",
+    "a0874caf2a20ccda": "2026-12-22",
+    "f939cdee25be5103": "2026-12-22",
+    "b7aa90117856316e": "2026-12-22"
   },
   "stories": [
     {
@@ -9417,6 +9421,58 @@
       "content_hash": "1e1ab98fc7a0291b",
       "title_tokens": "1989 aumento increasing perfectionism perfezionismo since",
       "all_tokens": "1989 aumento better big capire cercare contrario curran decades decenni does featured fenomeno increasing migliori opposite perfectionism perfezionismo presente promette promises psicologo psychologist renderci rising since spent think thomas tracking trascorso video",
+      "update_count": 0
+    },
+    {
+      "key": "e82dcb400bb269d8",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/messico-litaliano-scarano-lancia-beethoven-200-con-la-sinfonica-dello-yucatan_812eb523-4a7d-491c-9cc0-85e425a7b82a.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 04:00 CET",
+      "published_iso": "2026-12-22T04:00:00",
+      "title_orig": "Messico, l'italiano Scarano lancia 'Beethoven 200' con la Sinfonica dello Yucatán",
+      "title_it": "Messico, l'italiano Scarano lancia 'Beethoven 200' con la Sinfonica dello Yucatán",
+      "content_hash": "7bb0d3ad57191943",
+      "title_tokens": "200 beethoven italiano lancia messico scarano sinfonica yucatán",
+      "all_tokens": "200 2027 beethoven composizioni concerti inedite italiano lancia messico musica nove scarano sinfonica yucatán",
+      "update_count": 0
+    },
+    {
+      "key": "a0874caf2a20ccda",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 04:00 CET",
+      "published_iso": "2026-12-22T04:00:00",
+      "title_orig": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "title_it": "Gli attacchi israeliani a Gaza uccidono sette persone, dicono i funzionari sanitari, dopo che Eisenkot ha incontrato il Board of Peace",
+      "content_hash": "59365ff1003dbfb3",
+      "title_tokens": "attacchi board eisenkot funzionari gaza health incontrato israeli israeliani kill meets officials peace persone sanitari sette seven strikes uccidono",
+      "all_tokens": "attacchi aver bambino board building child chiuso closed combattenti edificio eisenkot esercito fighters funzionari gaza hamas health incontrato israel israeli israeliani israeliano kill killed meets military mira nazioni office officials peace persone preso rifugiava sanitari sette seven sheltering strikes targeting uccidono ucciso uffici unite",
+      "update_count": 0
+    },
+    {
+      "key": "f939cdee25be5103",
+      "url_norm": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 04:00 CET",
+      "published_iso": "2026-12-22T04:00:00",
+      "title_orig": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "title_it": "Trump afferma che i democratici hanno dato all’Iran un “certificato di speranza” dopo il voto del disegno di legge sulla difesa del Senato",
+      "content_hash": "7c2990698a427ce9",
+      "title_tokens": "bill certificate certificato dato defense democratici democrats difesa disegno gave hope iran legge senate senato speranza trump vote voto",
+      "all_tokens": "advancing annual annuale attacchi authority autorità avanzare bill cercavano certificate certificato dato defense democratici democrats difesa disegno fell four further gave hope iran lanciare launch legge limitare limits mancati quattro senate senato short sought speranza strikes trump ulteriori vote votes voti voto",
+      "update_count": 0
+    },
+    {
+      "key": "b7aa90117856316e",
+      "url_norm": "https://www.nature.com/articles/d41586-026-03968-2",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 04:00 CET",
+      "published_iso": "2026-12-22T04:00:00",
+      "title_orig": "How to spot the career wins sitting in your inbox",
+      "title_it": "Come individuare le vittorie in carriera nella tua casella di posta",
+      "content_hash": "0ddcba39886e4f74",
+      "title_tokens": "career carriera casella inbox individuare posta sitting spot tua vittorie wins your",
+      "all_tokens": "achievements buried career carriera casella easily ecco evidence facilmente find here important importanti inbox individuare mail mails messages messaggi posta prove risultati sepolte sitting spot trovare tua tue tuoi utilizzarli vittorie wins your",
       "update_count": 0
     }
   ]
