@@ -688,7 +688,11 @@
     "c9caa05e7fdb1a0a": "2026-12-22",
     "eabeb33c6dbc01fe": "2026-12-22",
     "ce2f194f558d9a44": "2026-12-22",
-    "80630e368e8f6610": "2026-12-22"
+    "80630e368e8f6610": "2026-12-22",
+    "81096e4e46aa2e15": "2026-12-22",
+    "00c18e271e5cf5c2": "2026-12-22",
+    "dbb3ab6a3fac6790": "2026-12-22",
+    "9ca72a4291b2c093": "2026-12-22"
   },
   "stories": [
     {
@@ -9529,6 +9533,58 @@
       "content_hash": "180adf9303b9e0b8",
       "title_tokens": "antarctica antartide biggest buchi dell formato formed grandi holes nearly ozone ozono sull ultimi",
       "all_tokens": "antarctica antartide ballooned biggest buchi buco buona century cresciuto dell dimensioni driven eppure fino formato formed grandi half hole holes insolitamente largest layer long lungo mezzo nearly notizie observations osservazioni ozone ozono persistent persistente polar polare potente powerful quasi raggiungere rassicuranti reassuring recovery recupero remains reveal rimane rivelano satellitari satellite secolo sizes spinto strada strato sull term termine track ultimi unusually vortex vortice",
+      "update_count": 0
+    },
+    {
+      "key": "81096e4e46aa2e15",
+      "url_norm": "https://www.politico.eu/podcast/berlin-playbook-podcast/trump-putin-und-europa-wie-sicher-wird-2027-mit-wolfgang-ischinger",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 06:00 CET",
+      "published_iso": "2026-12-22T06:00:00",
+      "title_orig": "Trump, Putin und Europa: Wie sicher wird 2027? Mit Wolfgang Ischinger",
+      "title_it": "Trump, Putin e l’Europa: quanto sarà sicuro il 2027? Con Wolfgang Ischinger",
+      "content_hash": "da2a4d2c438fd629",
+      "title_tokens": "2027 europa ischinger mit putin sicher sicuro trump und wie wird wolfgang",
+      "all_tokens": "2027 als auf aus außenpolitisch bedrückendes berlin bilanz blickt blutige bringt ciò conferenza conflitti das data den deprimente der des dirigendo edizione ein esamina estera europa fällt gebe irrisolti ischinger jahr konflikte langem langjähriger lunga mehr mit monaco münchner natalizia nüchtern playbook playbooks politica porterà presidente putin sanguinosi seconda sehr seine seit sicher sicherheitskonferenz sicurezza sicuro sobria sonderedition speciale steuerten stiamo talvolta teil tempo termini trump und ungelöste valutazione vorsitzender weihnachts wie wir wird wolfgang zum zweiten",
+      "update_count": 0
+    },
+    {
+      "key": "00c18e271e5cf5c2",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 06:00 CET",
+      "published_iso": "2026-12-22T06:00:00",
+      "title_orig": "Two polar bears killed in Iceland after rare sighting in country",
+      "title_it": "Due orsi polari uccisi in Islanda dopo un raro avvistamento nel paese",
+      "content_hash": "ea3bf89dec55f717",
+      "title_tokens": "avvistamento bears country due iceland islanda killed orsi paese polar polari rare raro sighting uccisi",
+      "all_tokens": "animali animals avvistamento bears country cub cucciolo detto due erano iceland imprevedibili islanda killed madre mother orsi paese polar polari police polizia predatori predators rare raro ritiene shot siano sighting thought uccisi unpredictable",
+      "update_count": 0
+    },
+    {
+      "key": "dbb3ab6a3fac6790",
+      "url_norm": "https://www.techmeme.com/261221/p51",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 06:00 CET",
+      "published_iso": "2026-12-22T06:00:00",
+      "title_orig": "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing (Debby Wu/Bloomberg)",
+      "title_it": "Moonshot AI presenta Kimi K3.2 Flash, il suo primo modello Flash, che promuove maggiore velocità, costi inferiori e una migliore elaborazione dei documenti, ricerca ed editing video (Debby Wu/Bloomberg)",
+      "content_hash": "12e067183d194d0d",
+      "title_tokens": "bloomberg costi costs debby document documenti editing elaborazione flash greater improved inferiori kimi lower maggiore migliore model modello moonshot presenta primo processing promuove research ricerca speed touting unveils velocità video",
+      "all_tokens": "accento bloomberg china cinesi cost costi costs debby document documenti editing efficiency efficienza elaborazione emphasis flash greater holdings improved inferiori kimi lower ltd maggiore migliore model modelli modello models momento moonshot pongono presenta presentato primo processing promuove research ricerca speed sull tencent touting unveiled unveils velocità video washington",
+      "update_count": 0
+    },
+    {
+      "key": "9ca72a4291b2c093",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/21/giorgetti-manovre-di-oggi-come-larte-contemporanea-belle-per-i-critici_5725719b-8e80-41df-b7b4-aa5a6cc4a95c.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 06:00 CET",
+      "published_iso": "2026-12-22T06:00:00",
+      "title_orig": "Giorgetti, manovre di oggi come l'arte contemporanea, belle per i critici",
+      "title_it": "Giorgetti, manovre di oggi come l'arte contemporanea, belle per i critici",
+      "content_hash": "cd964482b84dc6c7",
+      "title_tokens": "arte belle contemporanea critici giorgetti manovre",
+      "all_tokens": "arte belle bilancio contemporanea critici einaudi giorgetti legge manovre tintoretto vedete",
       "update_count": 0
     }
   ]

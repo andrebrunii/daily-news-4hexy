@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-22 06:00 CET`_
+
+- **[1] `🇪🇺 Unione Europea & Policy` [Trump, Putin e l’Europa: quanto sarà sicuro il 2027? Con Wolfgang Ischinger](https://www.politico.eu/podcast/berlin-playbook-podcast/trump-putin-und-europa-wie-sicher-wird-2027-mit-wolfgang-ischinger/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Nella seconda edizione speciale natalizia del Berlin Playbook, Wolfgang Ischinger, presidente di lunga data della Conferenza sulla sicurezza di Monaco, esamina un anno deprimente in termini di politica estera e ciò che porterà il 2027. La sua valutazione è sobria: ci sono più conflitti irrisolti e talvolta molto sanguinosi che da molto tempo e ci stiamo dirigendo verso...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [Due orsi polari uccisi in Islanda dopo un raro avvistamento nel paese](https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gli animali, che si ritiene siano la madre e il cucciolo, sono stati uccisi perché erano "predatori imprevedibili", ha detto la polizia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Moonshot AI presenta Kimi K3.2 Flash, il suo primo modello Flash, che promuove maggiore velocità, costi inferiori e una migliore elaborazione dei documenti, ricerca ed editing video (Debby Wu/Bloomberg)](https://www.techmeme.com/261221/p51#a261221p51)** — *(Techmeme)*
+  - 📌 **Sintesi:** Debby Wu / Bloomberg: Moonshot AI presenta Kimi K3.2 Flash, il suo primo modello Flash, che promuove maggiore velocità, costi inferiori e una migliore elaborazione dei documenti, ricerca ed editing video: le cinesi Moonshot AI e Tencent Holdings Ltd. hanno presentato modelli di AI che pongono l'accento sull'efficienza dei costi in un momento in cui Washington...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💶 Macro & Finanza UE` [Giorgetti, manovre di oggi come l'arte contemporanea, belle per i critici](https://www.ansa.it/sito/notizie/economia/2026/12/21/giorgetti-manovre-di-oggi-come-larte-contemporanea-belle-per-i-critici_5725719b-8e80-41df-b7b4-aa5a6cc4a95c.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Se vedete un Tintoretto è la legge di bilancio di Einaudi'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-22 05:00 CET`_
