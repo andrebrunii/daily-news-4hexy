@@ -724,7 +724,11 @@
     "fe82fa6f5ceec027": "2026-12-22",
     "a7880796ccc4f505": "2026-12-22",
     "9dd934b75a90e60b": "2026-12-22",
-    "a0dd429c37422ff0": "2026-12-22"
+    "a0dd429c37422ff0": "2026-12-22",
+    "e680f5908e1842b0": "2026-12-22",
+    "c3853ec41eb67fb9": "2026-12-22",
+    "6cea41d0d301cce2": "2026-12-22",
+    "cbc53dd28b696e02": "2026-12-22"
   },
   "stories": [
     {
@@ -10033,6 +10037,58 @@
       "content_hash": "c4ef272965d482b5",
       "title_tokens": "100 100m 200 ada agenti agents build codex creare details dettagli ericht eseguono evaluator formazione geby gpt hand hours jaff language linguistico loch manualmente milioni model modello parameter parametri running training using utilizza vals valutatore without",
       "all_tokens": "100 100m 200 ada addestrati agenti agents build codex creare details dettagli dettaglia ericht eseguono evaluator formazione geby gpt hai hand hours jaff language linguistici linguistico loch maggior manualmente meno milioni model modelli modello models modo optimized ottimizzati parameter parametri pesi problem problema running same trained training used using utilizza utilizzando utilizzato utilizzo vals valutatore weights without",
+      "update_count": 0
+    },
+    {
+      "key": "e680f5908e1842b0",
+      "url_norm": "https://www.ilsole24ore.com/art/pasini-energia-scelte-europee-e-le-sfide-il-2027-ajr87juc",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 15:00 CET",
+      "published_iso": "2026-12-22T15:00:00",
+      "title_orig": "Pasini: energia, scelte europee e AI le sfide per il 2027",
+      "title_it": "Pasini: energia, scelte europee e AI le sfide per il 2027",
+      "content_hash": "292bbf36663f895f",
+      "title_tokens": "2027 energia europee pasini scelte sfide",
+      "all_tokens": "2026 2027 artificiale complesso confindustria energia europee export fatturato imprese incerto intelligenza lombarde lombardia pasini politiche positivi produzione risultati scelte sfide termini",
+      "update_count": 0
+    },
+    {
+      "key": "c3853ec41eb67fb9",
+      "url_norm": "https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 15:00 CET",
+      "published_iso": "2026-12-22T15:00:00",
+      "title_orig": "Brussels completes €45B payout to cash-strapped Ukraine",
+      "title_it": "Bruxelles completa il pagamento di 45 miliardi di euro all’Ucraina a corto di soldi",
+      "content_hash": "9dff97d7be1030c6",
+      "title_tokens": "45b brussels bruxelles cash completa completes corto euro miliardi pagamento payout soldi strapped ucraina ukraine",
+      "all_tokens": "2027 45b aiutare bellico brussels bruxelles cash completa completes corto dell effort euro finance finanziare help kiev kyiv leader leaders loan miliardi multibillion multimiliardario pagamento payout preparando preparing prestito sforzo soldi stanno strapped ucraina ukraine war",
+      "update_count": 0
+    },
+    {
+      "key": "6cea41d0d301cce2",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/22/subsea7-cede-la-nave-seven-borealis-per-agevolare-nozze-con-saipem_60e097fa-8cfb-452c-8e8a-3a030562f9ee.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 15:00 CET",
+      "published_iso": "2026-12-22T15:00:00",
+      "title_orig": "Subsea7 cede la nave Seven Borealis per agevolare nozze con Saipem",
+      "title_it": "Subsea7 cede la nave Seven Borealis per agevolare nozze con Saipem",
+      "content_hash": "5024c933c336715f",
+      "title_tokens": "agevolare borealis cede nave nozze saipem seven subsea7",
+      "all_tokens": "accordo agevolare borealis brasiliano cade cede linea nave nozze rilievi rispondere saipem seven subsea7",
+      "update_count": 0
+    },
+    {
+      "key": "cbc53dd28b696e02",
+      "url_norm": "https://www.techmeme.com/261222/p27",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 15:00 CET",
+      "published_iso": "2026-12-22T15:00:00",
+      "title_orig": "Xbox says it is investigating a major global Xbox Live outage starting at around 5:30am ET, blocking users from signing into accounts and accessing most games (Jess Weatherbed/The Verge)",
+      "title_it": "Xbox afferma che sta indagando su una grave interruzione globale di Xbox Live a partire dalle 5:30 ET circa, che impedirà agli utenti di accedere agli account e alla maggior parte dei giochi (Jess Weatherbed/The Verge)",
+      "content_hash": "e77568e872d848c6",
+      "title_tokens": "30am accedere accessing account accounts around blocking circa games giochi global globale grave impedirà indagando interruzione investigating jess live maggior major outage partire signing sta starting users utenti verge weatherbed xbox",
+      "all_tokens": "30am accedere access accessing accesso account accounts alcuni around attualmente bloccando blocking circa currently disconnecting disconnettendo experiencing games giochi global globale grave impedirà impedisce indagando interruzione investigating jess live maggior major outage partire signing sta starting users utenti verge vivendo weatherbed xbox",
       "update_count": 0
     }
   ]

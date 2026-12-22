@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-22 15:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Pasini: energia, scelte europee e AI le sfide per il 2027](https://www.ilsole24ore.com/art/pasini-energia-scelte-europee-e-le-sfide-il-2027-AJR87JuC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Energia, politiche europee, Intelligenza Artificiale. Per Confindustria Lombardia, dopo i risultati positivi delle imprese lombarde nel 2026 in termini di produzione, fatturato e export in un anno complesso e incerto,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇪🇺 Unione Europea & Policy` [Bruxelles completa il pagamento di 45 miliardi di euro all’Ucraina a corto di soldi](https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** I leader dell’UE stanno preparando un altro prestito multimiliardario per aiutare Kiev a finanziare il suo sforzo bellico nel 2027.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `💶 Macro & Finanza UE` [Subsea7 cede la nave Seven Borealis per agevolare nozze con Saipem](https://www.ansa.it/sito/notizie/economia/2026/12/22/subsea7-cede-la-nave-seven-borealis-per-agevolare-nozze-con-saipem_60e097fa-8cfb-452c-8e8a-3a030562f9ee.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** In linea con l'accordo con il Cade brasiliano e per rispondere ai rilievi Ue
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Xbox afferma che sta indagando su una grave interruzione globale di Xbox Live a partire dalle 5:30 ET circa, che impedirà agli utenti di accedere agli account e alla maggior parte dei giochi (Jess Weatherbed/The Verge)](https://www.techmeme.com/261222/p27#a261222p27)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jess Weatherbed / The Verge: Xbox afferma che sta indagando su una grave interruzione globale di Xbox Live a partire dalle 5:30 ET circa, che impedisce agli utenti di accedere agli account e alla maggior parte dei giochi - L'interruzione di Xbox sta disconnettendo alcuni utenti e bloccando l'accesso alla "maggior parte dei giochi". - Xbox Live sta attualmente vivendo un...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-22 14:00 CET`_
