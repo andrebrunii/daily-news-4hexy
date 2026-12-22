@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-22 16:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Il bilancio delle vittime dell'esplosione in Serbia sale a 20 mentre la Russia continua a negare il coinvolgimento](https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-20 17:00 CET).
+  - 📌 **Sintesi:** Le autorità serbe non hanno escluso il sabotaggio e il Cremlino afferma che le accuse di coinvolgimento russo sono "prive di fondamento".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `🌍 Geopolitica & Mondo` [Tajani, nostri soldati in Bulgaria a tutela del fianco est, ma non dimenticare il sud](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/22/tajani-nostri-soldati-in-bulgaria-a-tutela-del-fianco-est-ma-non-dimenticare_c685ca89-3303-42cf-957e-2bcaba963910.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il ministro degli Esteri all'incontro con l'omologa bulgara nella base aerea di Bezmer
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💻 Tecnologia & Cyber` [Gli "occhiali pervertiti" sono solo l'inizio dell'incubo della sorveglianza indossabile](https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Le aziende stanno cercando di rendere gli occhiali intelligenti meno inquietanti. Ma non sono gli unici dispositivi che registrano tutto ciò che ti circonda.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💶 Macro & Finanza UE` [De Nora partcipa a un progetto da 150 Mw sull'idrogeno in Spagna](https://www.ansa.it/sito/notizie/economia/2026/12/22/de-nora-partcipa-a-un-progetto-da-150-mw-sullidrogeno-in-spagna_3f8bf642-bde8-4c25-98d8-c7da1508ff06.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Valore complessivo della commessa compreso tra 15 e 20 milioni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-22 15:00 CET`_

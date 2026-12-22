@@ -728,7 +728,11 @@
     "e680f5908e1842b0": "2026-12-22",
     "c3853ec41eb67fb9": "2026-12-22",
     "6cea41d0d301cce2": "2026-12-22",
-    "cbc53dd28b696e02": "2026-12-22"
+    "cbc53dd28b696e02": "2026-12-22",
+    "643732563ec0bfa0": "2026-12-22",
+    "13eae20230618fa0": "2026-12-22",
+    "ec339b7677323b96": "2026-12-22",
+    "92553d57920e7f5d": "2026-12-22"
   },
   "stories": [
     {
@@ -7728,15 +7732,15 @@
     {
       "key": "fba4cbf8d40b3e1b",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/peru-sale-a-22-il-bilancio-delle-vittime-della-frana-a-huancavelica_8521ccb3-e42c-4cf2-bd3b-8b408615a505.html",
-      "date": "2026-12-20",
-      "published_at": "2026-12-20 17:00 CET",
-      "published_iso": "2026-12-20T17:00:00",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 16:00 CET",
+      "published_iso": "2026-12-22T16:00:00",
       "title_orig": "Perù, sale a 22 il bilancio delle vittime della frana a Huancavelica",
-      "title_it": "Perù, sale a 22 il bilancio delle vittime della frana a Huancavelica",
-      "content_hash": "18443dd138e97d6a",
-      "title_tokens": "bilancio frana huancavelica perù sale vittime",
-      "all_tokens": "abitazioni bilancio danneggiate dispersi distrutte frana huancavelica perù proseguono ricerche sale vittime",
-      "update_count": 0
+      "title_it": "Il bilancio delle vittime dell'esplosione in Serbia sale a 20 mentre la Russia continua a negare il coinvolgimento",
+      "content_hash": "9db758db92f57237",
+      "title_tokens": "bilancio blast coinvolgimento continua continues death dell deny esplosione frana huancavelica involvement negare perù rises russia sale serbia toll vittime",
+      "all_tokens": "abitazioni accusations accuse authorities autorità baseless bilancio blast coinvolgimento continua continues cremlino danneggiate death dell deny dispersi distrutte escluso esplosione fondamento frana huancavelica involvement kremlin negare perù prive proseguono ricerche rises ruled russia russian russo sabotage sabotaggio sale serbe serbia serbian toll vittime",
+      "update_count": 1
     },
     {
       "key": "cb9c079b9f8387e2",
@@ -10089,6 +10093,45 @@
       "content_hash": "e77568e872d848c6",
       "title_tokens": "30am accedere accessing account accounts around blocking circa games giochi global globale grave impedirà indagando interruzione investigating jess live maggior major outage partire signing sta starting users utenti verge weatherbed xbox",
       "all_tokens": "30am accedere access accessing accesso account accounts alcuni around attualmente bloccando blocking circa currently disconnecting disconnettendo experiencing games giochi global globale grave impedirà impedisce indagando interruzione investigating jess live maggior major outage partire signing sta starting users utenti verge vivendo weatherbed xbox",
+      "update_count": 0
+    },
+    {
+      "key": "13eae20230618fa0",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/22/tajani-nostri-soldati-in-bulgaria-a-tutela-del-fianco-est-ma-non-dimenticare_c685ca89-3303-42cf-957e-2bcaba963910.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 16:00 CET",
+      "published_iso": "2026-12-22T16:00:00",
+      "title_orig": "Tajani, nostri soldati in Bulgaria a tutela del fianco est, ma non dimenticare il sud",
+      "title_it": "Tajani, nostri soldati in Bulgaria a tutela del fianco est, ma non dimenticare il sud",
+      "content_hash": "62822c1c08e728ab",
+      "title_tokens": "bulgaria dimenticare est fianco nostri soldati sud tajani tutela",
+      "all_tokens": "aerea base bezmer bulgara bulgaria dimenticare est esteri fianco incontro ministro nostri omologa soldati sud tajani tutela",
+      "update_count": 0
+    },
+    {
+      "key": "ec339b7677323b96",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 16:00 CET",
+      "published_iso": "2026-12-22T16:00:00",
+      "title_orig": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+      "title_it": "Gli \"occhiali pervertiti\" sono solo l'inizio dell'incubo della sorveglianza indossabile",
+      "content_hash": "a37d328d88bf1021",
+      "title_tokens": "dell glasses incubo indossabile inizio nightmare occhiali pervert pervertiti sorveglianza start surveillance wearable",
+      "all_tokens": "around aziende cercando circonda ciò companies creepy dell devices dispositivi everything glasses incubo indossabile inizio inquietanti intelligenti less meno nightmare occhiali pervert pervertiti recording registrano rendere smart sorveglianza stanno start surveillance trying unici wearable",
+      "update_count": 0
+    },
+    {
+      "key": "92553d57920e7f5d",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/22/de-nora-partcipa-a-un-progetto-da-150-mw-sullidrogeno-in-spagna_3f8bf642-bde8-4c25-98d8-c7da1508ff06.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 16:00 CET",
+      "published_iso": "2026-12-22T16:00:00",
+      "title_orig": "De Nora partcipa a un progetto da 150 Mw sull'idrogeno in Spagna",
+      "title_it": "De Nora partcipa a un progetto da 150 Mw sull'idrogeno in Spagna",
+      "content_hash": "d7a20ee82266e7e5",
+      "title_tokens": "150 idrogeno nora partcipa progetto spagna sull",
+      "all_tokens": "150 commessa complessivo compreso idrogeno milioni nora partcipa progetto spagna sull valore",
       "update_count": 0
     }
   ]
