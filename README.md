@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 22 Dicembre 2026
-### «Trump, Putin e l’Europa: quanto sarà sicuro il 2027? Con Wolfgang Ischinger; Il mercato dell'auto cresce in Europa, ma l'industria è in crisi · Un'indagine che ha attirato gli agenti verso un HDD tracciato dal GPS»
+### «Trump, Putin e l’Europa: quanto sarà sicuro il 2027? Con Wolfgang Ischinger; Il mercato dell'auto cresce in Europa, ma l'industria è in crisi · ASML afferma che il MATCH Act non innesca cambiamenti operativi»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-22 11:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Istat: a novembre aumento record del 50,3% nei prezzi di energia elettrica e gas](https://www.ilsole24ore.com/art/istat-prezzi-fornitura-energia-e-gas-ancora-a-novembre-503percento-AJvqw5tC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** A novembre, sul mercato interno, la crescita su base annua dei prezzi della fornitura di energia elettrica e gas si conferma «molto sostenuta e in ulteriore accelerazione» segnando +50,3% (da...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[2] `🌍 Geopolitica & Mondo` [Media, 'marines a Guantanamo per esercitazioni di addestramento' (2)](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/media-marines-a-guantanamo-per-esercitazioni-di-addestramento-2_f52a1b66-09b7-4371-8a0c-feb53f3eb0d2.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [ASML afferma che il MATCH Act non innesca cambiamenti operativi immediati, ma minaccia la sua capacità di fornire assistenza agli strumenti in Cina, creando rischi relativi alla proprietà intellettuale e alla catena di fornitura (ASML)](https://www.techmeme.com/261222/p9#a261222p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** ASML: ASML afferma che il MATCH Act non innesca cambiamenti operativi immediati, ma minaccia la sua capacità di fornire strumenti in Cina, creando rischi legati alla proprietà intellettuale e alla catena di fornitura - ASML riconosce il voto del Congresso degli Stati Uniti sul MATCH Act. — Stiamo rivedendo la legislazione e valutando le sue potenziali implicazioni per i nostri clienti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `💶 Macro & Finanza UE` [Patuelli, il rialzo dei tassi non spaventi, il vero pericolo è l'inflazione](https://www.ansa.it/sito/notizie/economia/2026/12/22/patuelli-il-rialzo-dei-tassi-non-spaventi-il-vero-pericolo-e-linflazione_4ce50036-9026-4148-9af6-e4232ff57a55.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Presidente dell'Abi, in Italia mutui a tasso fisso sono il 74%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-22 10:00 CET`_
