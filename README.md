@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 22 Dicembre 2026
-### «Gli Stati Uniti dicono all’Europa: fate un accordo sulla sicurezza; Vertici Ue, 'deploriamo l'adozione degli Usa del Match Act · Perché i biologi avvertono che l'intelligenza artificiale sta facendo»
+### «Politico, 'ultimatum Usa all'Europa, fate accordo con Putin; Vertici Ue, 'deploriamo l'adozione degli Usa del Match Act · Perché i biologi avvertono che l'intelligenza artificiale sta facendo»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--22_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-22 01:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Legge elettorale alla Consulta: da Torino quattro dubbi di costituzionalità sulla nuova riforma](https://it.euronews.com/2026/12/21/legge-elettorale-alla-consulta-da-torino-quattro-dubbi-di-costituzionalita-sulla-nuova-rif)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il Tribunale di Torino ha trasmesso alla Corte costituzionale gli atti sulla nuova legge elettorale, ravvisando quattro possibili violazioni della Carta. Sotto esame premio di maggioranza, parità di genere, raccolta firme e indicazione del premier. La decisione dei giudici potrebbe arrivare a marzo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Politico, 'ultimatum Usa all'Europa, fate accordo con Putin o non proteggeremo Kiev'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/politico-ultimatum-usa-alleuropa-fate-accordo-con-putin-o-non-proteggeremo_2a04590b-7e79-448f-8bf3-837f00af53a5.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-21 23:00 CET).
+  - 📌 **Sintesi:** 'Kushner preme per un'intesa su un nuovo ordine di sicurezza per il continente'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Google lancia le app Antigravity per Android e iOS; non sono attualmente disponibili nello Spazio economico europeo, nel Regno Unito o in Svizzera (Ana Maria Constantin/The Next Web)](https://www.techmeme.com/261221/p47#a261221p47)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ana Maria Constantin / The Next Web: Google lancia le app Antigravity per Android e iOS; non sono attualmente disponibili nello Spazio economico europeo, nel Regno Unito o in Svizzera: l'app di Google per la gestione degli agenti di codifica AI è disponibile su Android e iOS, ma non nello Spazio economico europeo, nel Regno Unito o in Svizzera. Gli utenti gratuiti ora possono eseguire i suoi agenti nel cloud.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏛️ Filosofia & Idee` [L'ominide allo specchio](https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Il nostro doppelganger minore, una figura liminale tra natura e cultura, il Neanderthal è sempre stato “buono con cui pensare”
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-22 00:00 CET`_

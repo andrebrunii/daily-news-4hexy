@@ -668,7 +668,11 @@
     "6e547e9a85ad245b": "2026-12-22",
     "9568d8c48809cfc2": "2026-12-22",
     "dd5c275c4fe45f30": "2026-12-22",
-    "c25ae77e17463a82": "2026-12-22"
+    "c25ae77e17463a82": "2026-12-22",
+    "6d48f9832660adbe": "2026-12-22",
+    "56458164f9d1c0e5": "2026-12-22",
+    "315a96b53d72697a": "2026-12-22",
+    "ba6befe9a47b4b83": "2026-12-22"
   },
   "stories": [
     {
@@ -9150,15 +9154,15 @@
     {
       "key": "49f0e7d7f1cd10cb",
       "url_norm": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21 23:00 CET",
-      "published_iso": "2026-12-21T23:00:00",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 01:00 CET",
+      "published_iso": "2026-12-22T01:00:00",
       "title_orig": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-      "title_it": "Gli Stati Uniti dicono all’Europa: fate un accordo sulla sicurezza con Putin o non proteggeremo l’Ucraina",
-      "content_hash": "43ba12d61075a835",
-      "title_tokens": "accordo deal europa europe fate protect proteggeremo putin security sicurezza ucraina ukraine uniti won",
-      "all_tokens": "accordo american americana considerazione considering deal europa europe european europei fate funzionari garanzia guarantee jared kiev kushner kyiv names nomina officials oppongono pagare prendere prezzo price protect proteggeremo push putin security sicurezza ucraina ukraine uniti won",
-      "update_count": 0
+      "title_it": "Politico, 'ultimatum Usa all'Europa, fate accordo con Putin o non proteggeremo Kiev'",
+      "content_hash": "d421bf2e9a73afff",
+      "title_tokens": "accordo deal europa europe fate kiev politico protect proteggeremo putin security sicurezza ucraina ukraine ultimatum uniti usa won",
+      "all_tokens": "accordo american americana considerazione considering continente deal europa europe european europei fate funzionari garanzia guarantee intesa jared kiev kushner kyiv names nomina officials oppongono ordine pagare politico preme prendere prezzo price protect proteggeremo push putin security sicurezza ucraina ukraine ultimatum uniti usa won",
+      "update_count": 1
     },
     {
       "key": "fc54c96691508dbb",
@@ -9249,6 +9253,45 @@
       "content_hash": "817af48cff094e86",
       "title_tokens": "20b account accounts azioni begin ciascuno dollari donare donating due each elon fulfilling impegno iniziano miliardi milioni musk pledge potrebbe received ricevuto rispettando schleifer shares spacex superare theodore times top trump york",
       "all_tokens": "20b account accounts azienda azioni bambini begin beneficenza charitable children ciascuno company conti contribuendo contributing dollari donare donating donation donazione due each elon facendo fulfilling grande impegno iniziano largest making man miliardi milioni mondo musk pledge potrebbe received ricco ricevuto richest rispettando schleifer shares spacex sta superare theodore times top trump uomo world york",
+      "update_count": 0
+    },
+    {
+      "key": "6d48f9832660adbe",
+      "url_norm": "https://it.euronews.com/2026/12/21/legge-elettorale-alla-consulta-da-torino-quattro-dubbi-di-costituzionalita-sulla-nuova-rif",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 01:00 CET",
+      "published_iso": "2026-12-22T01:00:00",
+      "title_orig": "Legge elettorale alla Consulta: da Torino quattro dubbi di costituzionalità sulla nuova riforma",
+      "title_it": "Legge elettorale alla Consulta: da Torino quattro dubbi di costituzionalità sulla nuova riforma",
+      "content_hash": "92c863e8cb30a983",
+      "title_tokens": "consulta costituzionalità dubbi elettorale legge quattro riforma torino",
+      "all_tokens": "arrivare atti carta consulta corte costituzionale costituzionalità decisione dubbi elettorale esame firme genere giudici indicazione legge maggioranza marzo parità possibili potrebbe premier premio quattro raccolta ravvisando riforma torino trasmesso tribunale violazioni",
+      "update_count": 0
+    },
+    {
+      "key": "315a96b53d72697a",
+      "url_norm": "https://www.techmeme.com/261221/p47",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 01:00 CET",
+      "published_iso": "2026-12-22T01:00:00",
+      "title_orig": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web)",
+      "title_it": "Google lancia le app Antigravity per Android e iOS; non sono attualmente disponibili nello Spazio economico europeo, nel Regno Unito o in Svizzera (Ana Maria Constantin/The Next Web)",
+      "content_hash": "f202f917022e1b57",
+      "title_tokens": "ana android antigravity app apps area attualmente available constantin currently disponibili economic economico european europeo google ios lancia launches maria regno spazio svizzera switzerland unito web",
+      "all_tokens": "agenti agents ana android antigravity app apps area attualmente available cloud codifica coding constantin currently disponibili economic economico eea eseguire european europeo free gestione google gratuiti ios lancia launches managing maria regno run spazio svizzera switzerland unito users utenti web",
+      "update_count": 0
+    },
+    {
+      "key": "ba6befe9a47b4b83",
+      "url_norm": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 01:00 CET",
+      "published_iso": "2026-12-22T01:00:00",
+      "title_orig": "The hominin in the mirror",
+      "title_it": "L'ominide allo specchio",
+      "content_hash": "05c3312e4c68fda6",
+      "title_tokens": "hominin mirror ominide specchio",
+      "all_tokens": "always buono cultura culture doppelganger figura figure good hominin lesser liminal liminale minore mirror natura nature neanderthal nostro ominide pensare specchio think",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-22 01:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Legge elettorale alla Consulta: da Torino quattro dubbi di costituzionalità sulla nuova riforma](https://it.euronews.com/2026/12/21/legge-elettorale-alla-consulta-da-torino-quattro-dubbi-di-costituzionalita-sulla-nuova-rif)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il Tribunale di Torino ha trasmesso alla Corte costituzionale gli atti sulla nuova legge elettorale, ravvisando quattro possibili violazioni della Carta. Sotto esame premio di maggioranza, parità di genere, raccolta firme e indicazione del premier. La decisione dei giudici potrebbe arrivare a marzo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Politico, 'ultimatum Usa all'Europa, fate accordo con Putin o non proteggeremo Kiev'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/politico-ultimatum-usa-alleuropa-fate-accordo-con-putin-o-non-proteggeremo_2a04590b-7e79-448f-8bf3-837f00af53a5.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-21 23:00 CET).
+  - 📌 **Sintesi:** 'Kushner preme per un'intesa su un nuovo ordine di sicurezza per il continente'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Google lancia le app Antigravity per Android e iOS; non sono attualmente disponibili nello Spazio economico europeo, nel Regno Unito o in Svizzera (Ana Maria Constantin/The Next Web)](https://www.techmeme.com/261221/p47#a261221p47)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ana Maria Constantin / The Next Web: Google lancia le app Antigravity per Android e iOS; non sono attualmente disponibili nello Spazio economico europeo, nel Regno Unito o in Svizzera: l'app di Google per la gestione degli agenti di codifica AI è disponibile su Android e iOS, ma non nello Spazio economico europeo, nel Regno Unito o in Svizzera. Gli utenti gratuiti ora possono eseguire i suoi agenti nel cloud.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏛️ Filosofia & Idee` [L'ominide allo specchio](https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Il nostro doppelganger minore, una figura liminale tra natura e cultura, il Neanderthal è sempre stato “buono con cui pensare”
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-22 00:00 CET`_
