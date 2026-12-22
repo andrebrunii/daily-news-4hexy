@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 22 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--22-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-22 08:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Accordo Ceb-Icsc, prestito da 150 milioni per impianti sportivi e culturali](https://www.ilsole24ore.com/art/accordo-ceb-icsc-prestito-150-milioni-impianti-sportivi-e-culturali-AJm2YZtC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Un contratto di finanziamento da 150 milioni di euro a sostegno degli investimenti negli impianti sportivi e culturali pubblici in tutta Italia. È quanto prevede l’accordo tra Banca di Sviluppo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[2] `🇪🇺 Cronaca Europea` [Il mercato dell'auto cresce in Europa, ma l'industria è in crisi: ecco perché](https://it.euronews.com/2026/12/22/il-mercato-dellauto-cresce-in-europa-ma-lindustria-e-in-crisi-ecco-perche)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Le immatricolazioni europee crescono del 7,3% a novembre, ma la concorrenza cinese e la transizione elettrica mettono sotto pressione i costruttori. Stellantis perde quote di mercato
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🏦 Mercati Globali` [Il CEO di Nvidia Jensen Huang promette di lavorare "instancabilmente" per riconquistare la fiducia. Ecco la sua lettera di ferie ai dipendenti](https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Jensen Huang dice ai dipendenti Nvidia "Lavorerò instancabilmente per riconquistare la vostra fiducia". Ecco la lettera completa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: la scorsa settimana il pianificatore statale cinese ha convocato CXMT e YMTC per valutare le loro scorte di apparecchiature di litografia DUV e pezzi di ricambio nel contesto dei nuovi controlli sulle esportazioni statunitensi (Cheng Leng/Financial Times)](https://www.techmeme.com/261222/p4#a261222p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Cheng Leng / Financial Times: Fonti: il pianificatore statale cinese ha convocato CXMT e YMTC la scorsa settimana per valutare le loro scorte di apparecchiature di litografia DUV e pezzi di ricambio nel contesto dei nuovi controlli sulle esportazioni statunitensi - CXMT e YMTC sono stati chiamati a riferire sulle scorte di attrezzature chiave per la produzione di chip prese di mira dalla legislazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-22 07:00 CET`_

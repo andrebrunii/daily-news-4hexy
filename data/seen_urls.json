@@ -696,7 +696,11 @@
     "5473fad969426577": "2026-12-22",
     "2a1788acefa7683e": "2026-12-22",
     "f0bf6faba02a84a4": "2026-12-22",
-    "976821a166fb43ef": "2026-12-22"
+    "976821a166fb43ef": "2026-12-22",
+    "cc3ae183873a9e42": "2026-12-22",
+    "9effdc948938c2bf": "2026-12-22",
+    "b08b8e167f32afa4": "2026-12-22",
+    "cf508a14f3378d74": "2026-12-22"
   },
   "stories": [
     {
@@ -9641,6 +9645,58 @@
       "content_hash": "9a76c475f6cafebc",
       "title_tokens": "839b access attraverso available base beam carl citando citing disponibili franzen making model modello moe parameter parametri pesi program reflection releases rendendo rilascia rischi risks safety sicurezza trusted venturebeat weights",
       "all_tokens": "839b access attraverso available base beam carl citando citing city claim cliente customer derivative derivato disponibili does franzen headquartered making model modello moe ownership parameter parametri pesi program proprietà reflection releases rendendo rilascia rischi risks rivendica safety sede sicurezza specialized specializzato startup trusted venturebeat weights york",
+      "update_count": 0
+    },
+    {
+      "key": "cc3ae183873a9e42",
+      "url_norm": "https://www.ilsole24ore.com/art/accordo-ceb-icsc-prestito-150-milioni-impianti-sportivi-e-culturali-ajm2yztc",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 08:00 CET",
+      "published_iso": "2026-12-22T08:00:00",
+      "title_orig": "Accordo Ceb-Icsc, prestito da 150 milioni per impianti sportivi e culturali",
+      "title_it": "Accordo Ceb-Icsc, prestito da 150 milioni per impianti sportivi e culturali",
+      "content_hash": "a0646c13a84a1b04",
+      "title_tokens": "150 accordo ceb culturali icsc impianti milioni prestito sportivi",
+      "all_tokens": "150 accordo banca ceb contratto culturali euro finanziamento icsc impianti investimenti italia milioni prestito prevede pubblici sostegno sportivi sviluppo tutta",
+      "update_count": 0
+    },
+    {
+      "key": "9effdc948938c2bf",
+      "url_norm": "https://it.euronews.com/2026/12/22/il-mercato-dellauto-cresce-in-europa-ma-lindustria-e-in-crisi-ecco-perche",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 08:00 CET",
+      "published_iso": "2026-12-22T08:00:00",
+      "title_orig": "Il mercato dell'auto cresce in Europa, ma l'industria è in crisi: ecco perché",
+      "title_it": "Il mercato dell'auto cresce in Europa, ma l'industria è in crisi: ecco perché",
+      "content_hash": "638e33efcaf01dae",
+      "title_tokens": "auto cresce crisi dell ecco europa industria mercato",
+      "all_tokens": "auto cinese concorrenza costruttori cresce crescono crisi dell ecco elettrica europa europee immatricolazioni industria mercato mettono novembre perde pressione quote stellantis transizione",
+      "update_count": 0
+    },
+    {
+      "key": "b08b8e167f32afa4",
+      "url_norm": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 08:00 CET",
+      "published_iso": "2026-12-22T08:00:00",
+      "title_orig": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "title_it": "Il CEO di Nvidia Jensen Huang promette di lavorare \"instancabilmente\" per riconquistare la fiducia. Ecco la sua lettera di ferie ai dipendenti",
+      "content_hash": "f089da8a0acd9188",
+      "title_tokens": "ceo dipendenti ecco employees ferie fiducia here holiday huang instancabilmente jensen lavorare letter lettera nvidia promette regain riconquistare tirelessly trust vows work",
+      "all_tokens": "ceo completa dipendenti earn ecco employees ferie fiducia full here holiday huang instancabilmente jensen lavorare lavorerò letter lettera nvidia promette regain riconquistare tirelessly trust vostra vows work your",
+      "update_count": 0
+    },
+    {
+      "key": "cf508a14f3378d74",
+      "url_norm": "https://www.techmeme.com/261222/p4",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22 08:00 CET",
+      "published_iso": "2026-12-22T08:00:00",
+      "title_orig": "Sources: China's state planner summoned CXMT and YMTC last week to assess their stocks of DUV lithography equipment and spare parts amid new US export controls (Cheng Leng/Financial Times)",
+      "title_it": "Fonti: la scorsa settimana il pianificatore statale cinese ha convocato CXMT e YMTC per valutare le loro scorte di apparecchiature di litografia DUV e pezzi di ricambio nel contesto dei nuovi controlli sulle esportazioni statunitensi (Cheng Leng/Financial Times)",
+      "content_hash": "39a863cb9afced70",
+      "title_tokens": "apparecchiature assess cheng china cinese contesto controlli controls convocato cxmt duv equipment esportazioni export financial fonti leng lithography litografia parts pezzi pianificatore planner ricambio scorsa scorte settimana sources spare statale statunitensi stocks summoned times valutare ymtc",
+      "all_tokens": "apparecchiature assess attrezzature called cheng chiamati chiave china chip chipmaking cinese contesto controlli controls convocato cxmt duv equipment esportazioni export financial fonti key legislation legislazione leng lithography litografia mira parts pezzi pianificatore planner prese produzione ricambio riferire scorsa scorte settimana sources spare statale statunitensi stocks summoned targeted times valutare ymtc",
       "update_count": 0
     }
   ]
