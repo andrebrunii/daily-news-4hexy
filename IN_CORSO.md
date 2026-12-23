@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-23 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Milei, 'nel 2027 120 miliardi contro ogni tentativo destabilizzatore'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/milei-nel-2027-120-miliardi-contro-ogni-tentativo-destabilizzatore_4b529f4d-ed32-451b-bb12-763d3e6005fc.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Nel messaggio di fine anno il presidente difende l'aggiustamento e accusa l'opposizione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇮🇹 Italia & Esteri` [L’Ucraina ha infine un nuovo ambasciatore a Washington](https://www.ilpost.it/2026/12/22/ucraina-ambasciatore-washington/)** — *(Il Post)*
+  - 📌 **Sintesi:** L’incarico, solitamente prestigioso e molto ambito, era vacante da agosto perché nessuno voleva avere a che fare con Trump
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🤖 IA & Frontiera Tech` [Bitcoin e Zcash aumentano dopo che Anthropic ha pubblicato "note approssimative" sulla crittografia, inclusa una recensione di Claude su una proposta di aggiornamento post-quantistico per Bitcoin (Muyao Shen/Bloomberg)](https://www.techmeme.com/261222/p49#a261222p49)** — *(Techmeme)*
+  - 📌 **Sintesi:** Muyao Shen / Bloomberg: Bitcoin e Zcash aumentano dopo che Anthropic ha pubblicato "note approssimative" sulla crittografia, inclusa una recensione di Claude su una proposta di aggiornamento post-quantistico per Bitcoin — Bitcoin si è ripreso dopo che Anthropic ha pubblicato una ricerca su GitHub, una popolare piattaforma di collaborazione per sviluppatori di software...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` [Qual è la funzione della coscienza? La risposta potrebbe modellare l’intelligenza artificiale](https://www.nature.com/articles/d41586-026-04185-7)** — *(Nature Research)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-23 01:00 CET`_
