@@ -735,7 +735,11 @@
     "7159bd2c8926dd59": "2026-12-23",
     "77bc0a15fd585ef9": "2026-12-23",
     "55b405a80b9deca4": "2026-12-23",
-    "8272b6457c6f87bf": "2026-12-23"
+    "8272b6457c6f87bf": "2026-12-23",
+    "89d60424c69ade45": "2026-12-23",
+    "0cf896f22af9ecb0": "2026-12-23",
+    "f6da32c8578123ca": "2026-12-23",
+    "0344c239c398f4a8": "2026-12-23"
   },
   "stories": [
     {
@@ -10161,6 +10165,58 @@
       "content_hash": "27b2babe1751c396",
       "title_tokens": "nasa settimana starship texas trionfo triumph victory vittoria",
       "all_tokens": "absurd assurdo bisogno lander lunar lunare nasa needs potrebbe settimana starship succeed successo texas trionfo triumph victory vittoria",
+      "update_count": 0
+    },
+    {
+      "key": "89d60424c69ade45",
+      "url_norm": "https://it.euronews.com/2026/12/23/teheran-vuole-tenere-il-controllo-dello-stretto-di-hormuz-a-lungo-avverte-ex-sottosegretar",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 18:00 CET",
+      "published_iso": "2026-12-23T18:00:00",
+      "title_orig": "Teheran vuole tenere il controllo dello stretto di Hormuz a lungo, avverte ex sottosegretario USA all'energia",
+      "title_it": "Teheran vuole tenere il controllo dello stretto di Hormuz a lungo, avverte ex sottosegretario USA all'energia",
+      "content_hash": "1f16da4f225685aa",
+      "title_tokens": "avverte controllo energia hormuz lungo sottosegretario stretto teheran tenere usa vuole",
+      "all_tokens": "acqua amos aperto avverte controllo cruciale dichiarato energia euronews forte grazie hochstein hormuz iran lungo militare presenza rinuncerà sottosegretario statunitense stretto teheran tenere usa vuole",
+      "update_count": 0
+    },
+    {
+      "key": "0cf896f22af9ecb0",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 18:00 CET",
+      "published_iso": "2026-12-23T18:00:00",
+      "title_orig": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "title_it": "Hollywood ricorda lo “straordinario” Clint Eastwood dopo la sua morte all'età di 96 anni",
+      "content_hash": "c8525955e3ee5ffc",
+      "title_tokens": "aged clint death eastwood età extraordinary hollywood morte remembers ricorda straordinario",
+      "all_tokens": "acclaimed acclamato actor aged among arnold attore clint death director eastwood età extraordinary hollywood morte omaggio paying regista remembers rendono ricorda schwarzenegger star stars straordinario tribute",
+      "update_count": 0
+    },
+    {
+      "key": "f6da32c8578123ca",
+      "url_norm": "https://www.nature.com/articles/s41586-026-11569-2",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 18:00 CET",
+      "published_iso": "2026-12-23T18:00:00",
+      "title_orig": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+      "title_it": "Stabilizzante della funzione di lavoro basso mediante fenossidi basici per fotovoltaico organico",
+      "content_hash": "e310754828e10dd0",
+      "title_tokens": "basic basici basso fenossidi fotovoltaico function funzione lavoro low mediante organic organico phenoxides photovoltaics stabilizing stabilizzante work",
+      "all_tokens": "basic basici basso fenossidi fotovoltaico function funzione lavoro low mediante organic organico phenoxides photovoltaics stabilizing stabilizzante work",
+      "update_count": 0
+    },
+    {
+      "key": "0344c239c398f4a8",
+      "url_norm": "https://bigthink.com/mind-behavior/ai-is-the-left-hemispheres-ultimate-machine",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 18:00 CET",
+      "published_iso": "2026-12-23T18:00:00",
+      "title_orig": "AI is the left hemisphere’s ultimate machine",
+      "title_it": "L’intelligenza artificiale è la macchina definitiva dell’emisfero sinistro",
+      "content_hash": "1007c1cc8c01215a",
+      "title_tokens": "artificiale definitiva dell emisfero hemisphere intelligenza left macchina machine sinistro ultimate",
+      "all_tokens": "accolto artificiale beh cannot conduttore conversation conversazione cosa cose debate definitiva dell dibattito discussing discusso earlier emisfero esperienza ever experience found giovane hemisphere himself host iain inaspettato inizio inner intelligenza interiore laboratorio laboratory left macchina machine mai mcgilchrist measured met misurate observed osservate podcast popolare popular quest reality realtà scetticismo sei significance significato sinistro skepticism things trovato ultimate unexpected used utilizzate well young",
       "update_count": 0
     }
   ]
