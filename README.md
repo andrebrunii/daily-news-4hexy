@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026
 ### «Come esce l’economia tedesca dalla crisi?; L’UE è a corto di opzioni per respingere i freni alle esportazioni · Trump afferma che il disegno di legge sull'esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-23 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Tajani lancia fase 2 di Food for Gaza, 'andrò nella Striscia per consegnare aiuti'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/tajani-lancia-fase-2-di-food-for-gaza-andro-nella-striscia-per_8101d258-de2e-476c-99c4-6f82b26b0911.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Se le condizioni lo consentono, intendo recarmi personalmente'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `📈 Economia & Mercati` [Natale a tavola, un italiano su tre fatica a evitare gli sprechi alimentari: le strategie anti-spreco](https://www.ilsole24ore.com/art/natale-2026-strategie-anti-spreco-e-tradizione-dell-abbondanza-AJfwEHuC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Le famiglie numerose sono le più esposte agli eccessi, mentre cresce l’interesse per le applicazioni digitali e l’intelligenza artificiale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `💻 Tecnologia & Cyber` [Il camion elettrico di Slate da meno di 25.000 dollari entra in produzione](https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Ora è il momento di vedere quanti di questi preordini si trasformano in ordini reali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💶 Macro & Finanza UE` [Toyota aumenta la produzione globale 2027 del 3% a 10 milioni di veicoli](https://www.ansa.it/sito/notizie/economia/2026/12/23/toyota-aumenta-la-produzione-globale-2027-del-3-a-10-milioni-di-veicoli_783a4126-2e03-47ec-bef7-44173ca66ddb.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Trainano gli ibridi: previsto il record di 5,3 milioni di unità
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-23 15:00 CET`_

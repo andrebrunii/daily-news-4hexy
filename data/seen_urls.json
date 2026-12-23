@@ -727,7 +727,11 @@
     "179330f5c958a73f": "2026-12-23",
     "f438c84a61ca9019": "2026-12-23",
     "07e8e1b48eab625f": "2026-12-23",
-    "2e245da32c1e5f59": "2026-12-23"
+    "2e245da32c1e5f59": "2026-12-23",
+    "b907aeb786fad7b4": "2026-12-23",
+    "c2990a1a75c2d4fa": "2026-12-23",
+    "2c8c508d742f983b": "2026-12-23",
+    "f0ab2683635b84bc": "2026-12-23"
   },
   "stories": [
     {
@@ -10062,6 +10066,58 @@
       "content_hash": "c7b5ed2980dfd75a",
       "title_tokens": "accelerated accelerato core dimostra fed high inflation inflazione massimo measure misura preferita preferred raggiungendo shows three tre ultimi",
       "all_tokens": "accelerated accelerato annua aumentata base core dimostra dow economisti economists expected fed flat high inflation inflazione intervistati jones massimo measure mese misura november novembre pce polled preferita preferred prevedevano raggiungendo rimasta rise sarebbe shows stabile three tre ultimi",
+      "update_count": 0
+    },
+    {
+      "key": "b907aeb786fad7b4",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/tajani-lancia-fase-2-di-food-for-gaza-andro-nella-striscia-per_8101d258-de2e-476c-99c4-6f82b26b0911.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 16:00 CET",
+      "published_iso": "2026-12-23T16:00:00",
+      "title_orig": "Tajani lancia fase 2 di Food for Gaza, 'andrò nella Striscia per consegnare aiuti'",
+      "title_it": "Tajani lancia fase 2 di Food for Gaza, 'andrò nella Striscia per consegnare aiuti'",
+      "content_hash": "0101ec75f71f0818",
+      "title_tokens": "aiuti andrò consegnare fase food gaza lancia striscia tajani",
+      "all_tokens": "aiuti andrò condizioni consegnare consentono fase food gaza intendo lancia personalmente recarmi striscia tajani",
+      "update_count": 0
+    },
+    {
+      "key": "c2990a1a75c2d4fa",
+      "url_norm": "https://www.ilsole24ore.com/art/natale-2026-strategie-anti-spreco-e-tradizione-dell-abbondanza-ajfwehuc",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 16:00 CET",
+      "published_iso": "2026-12-23T16:00:00",
+      "title_orig": "Natale a tavola, un italiano su tre fatica a evitare gli sprechi alimentari: le strategie anti-spreco",
+      "title_it": "Natale a tavola, un italiano su tre fatica a evitare gli sprechi alimentari: le strategie anti-spreco",
+      "content_hash": "e4b798d35e144b5b",
+      "title_tokens": "alimentari anti evitare fatica italiano natale sprechi spreco strategie tavola tre",
+      "all_tokens": "alimentari anti applicazioni artificiale cresce digitali eccessi esposte evitare famiglie fatica intelligenza interesse italiano natale numerose sprechi spreco strategie tavola tre",
+      "update_count": 0
+    },
+    {
+      "key": "2c8c508d742f983b",
+      "url_norm": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 16:00 CET",
+      "published_iso": "2026-12-23T16:00:00",
+      "title_orig": "Slate's sub-$25k electric truck goes into production",
+      "title_it": "Il camion elettrico di Slate da meno di 25.000 dollari entra in produzione",
+      "content_hash": "806843d07151e2e3",
+      "title_tokens": "000 25k camion dollari electric elettrico entra goes meno production produzione slate sub truck",
+      "all_tokens": "000 25k camion dollari electric elettrico entra goes meno momento orders ordini preorders preordini production produzione real reali slate sub trasformano truck turn vedere",
+      "update_count": 0
+    },
+    {
+      "key": "f0ab2683635b84bc",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/23/toyota-aumenta-la-produzione-globale-2027-del-3-a-10-milioni-di-veicoli_783a4126-2e03-47ec-bef7-44173ca66ddb.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 16:00 CET",
+      "published_iso": "2026-12-23T16:00:00",
+      "title_orig": "Toyota aumenta la produzione globale 2027 del 3% a 10 milioni di veicoli",
+      "title_it": "Toyota aumenta la produzione globale 2027 del 3% a 10 milioni di veicoli",
+      "content_hash": "c130bf675f2bfb2e",
+      "title_tokens": "2027 aumenta globale milioni produzione toyota veicoli",
+      "all_tokens": "2027 aumenta globale ibridi milioni previsto produzione record toyota trainano unità veicoli",
       "update_count": 0
     }
   ]
