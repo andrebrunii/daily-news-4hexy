@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026
-### «Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele; Trump conferma l'accordo per la vendita di un edificio storico vicino · METR: il controllo umano degli "ensemble" di agenti di Anthropic»
+### «Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele; Trump, 'nessun piano immediato per l'Iran · Trump afferma che il disegno di legge sull'esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-23 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, 'nessun piano immediato per l'Iran'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente Usa dopo l'incontro con Eisenkot, 'vediamo cosa succederà'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇪🇺 Unione Europea & Policy` [Le dimissioni chiamano il perseguitato Mitsotakis mentre il caso dello spyware greco si surriscalda](https://www.politico.eu/article/greek-prime-minister-mitsotakis-faces-new-calls-to-resign-as-spyware-case-heats-up/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Il primo ministro greco è sotto crescente pressione a causa dello scandalo “Predator”, che perseguita il suo governo da anni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Trump afferma che il disegno di legge sull'esportazione di chip approvato dal Congresso all'unanimità potrebbe far scendere le azioni dei chip "in modo molto sostanziale" e dice "vedremo" quando gli viene chiesto se lo firmerà (Wall Street Journal)](https://www.techmeme.com/261222/p47#a261222p47)** — *(Techmeme)*
+  - 📌 **Sintesi:** Wall Street Journal: Trump afferma che il disegno di legge sull'esportazione di chip approvato dal Congresso all'unanimità potrebbe far scendere le azioni dei chip "in modo molto sostanziale", e dice "vedremo" quando gli viene chiesto se lo firmerà — Il presidente dice che il disegno di legge approvato dal Congresso potrebbe danneggiare l'industria dei chip degli Stati Uniti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `💻 Tecnologia & Cyber` [La NASA programma passeggiate spaziali di emergenza per la stazione spaziale a causa di un problema termico](https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Storicamente, la NASA si è mossa rapidamente per affrontare i problemi relativi al sistema di raffreddamento.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-23 00:00 CET`_
