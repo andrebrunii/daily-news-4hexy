@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-24 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Perù, il presidente Fujimori si dimette contro Trump a causa dell’emergenza El Niño](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/peru-la-presidente-fujimori-rinuncia-allincontro-con-trump-per-lemergenza-el-nino_2a8ec474-8766-4c41-90b0-2698b3c962ff.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Resterà nel Paese per coordinare gli interventi contro le conseguenze delle piogge
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌐 Scacchiere Globale` [Il maltempo si abbatte sugli Stati Uniti nel giorno più trafficato prima di Natale](https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Avvisi di bufera di neve sono in vigore in gran parte degli Stati Uniti centrali, con la minaccia di inondazioni improvvise e tornado nel sud.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💻 Tecnologia & Cyber` [Di fronte alle indagini del Congresso, SpaceX descrive in dettaglio le sue restrizioni su Starlink in Ucraina](https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** SpaceX afferma che l'Air Force è d'accordo con le sue restrizioni sulle comunicazioni dei droni ucraini.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `💶 Macro & Finanza UE` [Borsa: rialzo pre-natalizio a Milano (+1,1%), balzo di Stellantis](https://www.ansa.it/sito/notizie/economia/2026/12/23/borsa-rialzo-pre-natalizio-a-milano-11-balzo-di-stellantis_5ac47af7-a305-4428-a2c3-ff8cc8751f6c.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Bene Unipol, Fincantieri e Cucinelli, deboli Nexi ed Eni, realizzi su Bff
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-23 23:00 CET`_
