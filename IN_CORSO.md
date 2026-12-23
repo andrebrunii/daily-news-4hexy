@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-23 23:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Il numero di persone morte per la frana di lunedì in Perù è salito a 54](https://www.ilpost.it/2026/12/23/il-numero-di-persone-morte-per-la-frana-di-lunedi-in-peru-e-salito-a-54/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Brasile, Lula annuncia dieci ministri, Camilo Santana coordinerà il governo](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/brasile-lula-annuncia-dieci-ministri-camilo-santana-coordinera-il-governo_d0ee7a94-2fd1-4b1d-b951-5a9270a07c1d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Occuperà il dicastero della Casa Civil, confermati anche Hoffmann, Boulos e Rui Costa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [Stati Uniti e Cina estendono la tregua commerciale di sei mesi mentre Trump valuta il conto delle esportazioni di chip AI](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Gli Stati Uniti e la Cina hanno concordato di estendere la tregua commerciale fino al 10 luglio, mentre il presidente Donald Trump valuta la legislazione che inasprisce i controlli sulle esportazioni di chip di intelligenza artificiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🤖 IA & Frontiera Tech` `🔄 AGGIORNAMENTO` [Analisi: OpenAI dovrà far fronte a un costo di elaborazione stimato di oltre 90 miliardi di dollari nel 2027 e di 120-160 miliardi di dollari nel 2028, aggiungendo pressione all’IPO a causa dello stallo della crescita dei ricavi; ha 130 miliardi di dollari in contanti (Le informazioni)](https://www.techmeme.com/261223/p32#a261223p32)** — *(Techmeme)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-23 02:00 CET).
+  - 📌 **Sintesi:** Le informazioni: Analisi: OpenAI dovrà far fronte a una spesa di calcolo stimata di oltre 90 miliardi di dollari nel 2027 e di 120-160 miliardi di dollari nel 2028, aggiungendo pressione all'IPO a causa dello stallo della crescita dei ricavi; ha 130 miliardi di dollari in contanti - Quando OpenAI all'inizio di quest'anno ha presentato un piano ambizioso per spendere 750 miliardi di dollari fino al 2030 in capacità di calcolo per addestrare e gestire la sua intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-23 22:00 CET`_
