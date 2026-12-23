@@ -743,7 +743,11 @@
     "bc2f6e7fd26763cf": "2026-12-23",
     "484263e585766117": "2026-12-23",
     "2df91259c8de1bd9": "2026-12-23",
-    "a91ab4cc2bbd1b67": "2026-12-23"
+    "a91ab4cc2bbd1b67": "2026-12-23",
+    "b396abc435b7fdd9": "2026-12-23",
+    "a9b5e1ff0aa853e8": "2026-12-23",
+    "01ac8c7296259286": "2026-12-23",
+    "4bed830b371a005b": "2026-12-23"
   },
   "stories": [
     {
@@ -10273,6 +10277,58 @@
       "content_hash": "d256b910d33427b2",
       "title_tokens": "000 adulti adults clues giovani indizi iniziando late nearly offers offre quasi starting statine statins stiamo studio study tardi troppo young",
       "all_tokens": "000 abbassare adulti adults alto arco cardiovascolari cardiovascular cholesterol cinque clues colesterolo collegato cuore earlier eventi events findings five giovani heart high indizi iniziando iniziare late life linked lower lowering maggiori major meaningful minor nearly nell offer offers offre offrire potrebbe precocemente protection protezione quasi regolare regular rischio risk risultati significativa starting statin statine statins stiamo studio study suggeriscono suggest tardi trattamento treatment troppo uso vita young",
+      "update_count": 0
+    },
+    {
+      "key": "b396abc435b7fdd9",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/brasile-anche-la-corte-suprema-nel-mirino-della-rete-di-aspiranti-attentatori_f23f20a9-df8a-4d6f-a540-c9b39c1566b1.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 20:00 CET",
+      "published_iso": "2026-12-23T20:00:00",
+      "title_orig": "Brasile, anche la Corte suprema nel mirino della rete di aspiranti attentatori",
+      "title_it": "Brasile, anche la Corte suprema nel mirino della rete di aspiranti attentatori",
+      "content_hash": "76fd5a5da77ac38c",
+      "title_tokens": "aspiranti attentatori brasile corte mirino rete suprema",
+      "all_tokens": "aspiranti attentatori brasile corte durante giudici incendiare insediamento lula minacce mirino morte piani rete sede suprema",
+      "update_count": 0
+    },
+    {
+      "key": "a9b5e1ff0aa853e8",
+      "url_norm": "https://www.ilpost.it/2026/12/23/stati-uniti-mandano-soldati-guantanamo-tensioni-cuba",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 20:00 CET",
+      "published_iso": "2026-12-23T20:00:00",
+      "title_orig": "Gli Stati Uniti prevedono di mandare più soldati a Guantanamo: da giorni sembra possibile un intervento militare a Cuba",
+      "title_it": "Gli Stati Uniti prevedono di mandare più soldati a Guantanamo: da giorni sembra possibile un intervento militare a Cuba",
+      "content_hash": "3aec05c2c3d45b16",
+      "title_tokens": "cuba guantanamo intervento mandare militare possibile prevedono sembra soldati uniti",
+      "all_tokens": "cuba guantanamo intervento mandare militare possibile prevedono sembra soldati uniti",
+      "update_count": 0
+    },
+    {
+      "key": "01ac8c7296259286",
+      "url_norm": "https://www.nature.com/articles/d41586-026-03924-0",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 20:00 CET",
+      "published_iso": "2026-12-23T20:00:00",
+      "title_orig": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
+      "title_it": "Scarpe da ginnastica che cigolano e un grosso gatto di Schrödinger: i punti salienti del Nature Podcast del 2026",
+      "content_hash": "7e35bf4d7f4137c8",
+      "title_tokens": "2026 big cat cigolano gatto ginnastica grosso highlights nature podcast punti salienti scarpe schrödinger sneakers squeaky",
+      "all_tokens": "2026 alcune big cat cigolano gatto ginnastica grosso highlights importanti mesi months nature past podcast punti salienti scarpe schrödinger select seleziona sneakers squeaky standout storie stories team ultimi",
+      "update_count": 0
+    },
+    {
+      "key": "4bed830b371a005b",
+      "url_norm": "https://bigthink.com/series/the-big-think-interview/experts-purpose-life",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 20:00 CET",
+      "published_iso": "2026-12-23T20:00:00",
+      "title_orig": "We asked every Big Think expert the same question for a year",
+      "title_it": "Abbiamo posto la stessa domanda a ogni esperto di Big Think per un anno",
+      "content_hash": "673fc7b1b135d9aa",
+      "title_tokens": "asked big domanda esperto every expert posto question same think",
+      "all_tokens": "asked atomi atoms big call came chiamano corso cos course domanda elementi elements esperti esperto every expert fatte filosofi fisici forged forgiato goes granite granito inside interno life maggiori nearly ognuno older philosophers physicists posto presenti quasi quegli question rocce rocks same scientist scienziato sedersi show sisters sit sorelle star stella stessi think visit visitare vita yosemite",
       "update_count": 0
     }
   ]
