@@ -747,7 +747,11 @@
     "b396abc435b7fdd9": "2026-12-23",
     "a9b5e1ff0aa853e8": "2026-12-23",
     "01ac8c7296259286": "2026-12-23",
-    "4bed830b371a005b": "2026-12-23"
+    "4bed830b371a005b": "2026-12-23",
+    "5ab14419b6e5f3e7": "2026-12-23",
+    "1e1d9b640b0cc1b0": "2026-12-23",
+    "1997302b6188e9af": "2026-12-23",
+    "23be779c2d5a3017": "2026-12-23"
   },
   "stories": [
     {
@@ -10329,6 +10333,58 @@
       "content_hash": "673fc7b1b135d9aa",
       "title_tokens": "asked big domanda esperto every expert posto question same think",
       "all_tokens": "asked atomi atoms big call came chiamano corso cos course domanda elementi elements esperti esperto every expert fatte filosofi fisici forged forgiato goes granite granito inside interno life maggiori nearly ognuno older philosophers physicists posto presenti quasi quegli question rocce rocks same scientist scienziato sedersi show sisters sit sorelle star stella stessi think visit visitare vita yosemite",
+      "update_count": 0
+    },
+    {
+      "key": "5ab14419b6e5f3e7",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/cile-il-governo-ordina-la-chiusura-della-miniera-di-anglo-american_8353ed0b-40b1-43ae-9106-11a0568b456a.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 21:00 CET",
+      "published_iso": "2026-12-23T21:00:00",
+      "title_orig": "Cile, il governo ordina la chiusura della miniera di Anglo-American",
+      "title_it": "Cile, il governo ordina la chiusura della miniera di Anglo-American",
+      "content_hash": "b838fac20f557a30",
+      "title_tokens": "american anglo chiusura cile governo miniera ordina",
+      "all_tokens": "american anglo chiusura cile fiume governo grave mapocho miniera ordina sostanze sversamento tossiche",
+      "update_count": 0
+    },
+    {
+      "key": "1e1d9b640b0cc1b0",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 21:00 CET",
+      "published_iso": "2026-12-23T21:00:00",
+      "title_orig": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "title_it": "I sostenitori di Hezbollah interrompono l'accesso all'aeroporto di Beirut mentre le proteste si intensificano",
+      "content_hash": "c3a9ebfaa277595f",
+      "title_tokens": "access accesso aeroporto airport beirut disrupt hezbollah intensificano intensify interrompono proteste protests sostenitori supporters",
+      "all_tokens": "access accesso aeroporto against airport beirut bloccano block città city demonstrations disarmament disarmo disrupt disrupting hezbollah intensificano intensify interrompendo interrompono manifestanti manifestazioni proteste protesters protests roads sostenitori strade supporters",
+      "update_count": 0
+    },
+    {
+      "key": "1997302b6188e9af",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/23/nellultima-seduta-prenatalizia-piazza-affari-porta-a-14-i-guadagni-del-2026_ae60216f-91f1-4ac7-aa97-21a9cf7646df.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 21:00 CET",
+      "published_iso": "2026-12-23T21:00:00",
+      "title_orig": "Nell'ultima seduta prenatalizia Piazza Affari porta a +14% i guadagni del 2026",
+      "title_it": "Nell'ultima seduta prenatalizia Piazza Affari porta a +14% i guadagni del 2026",
+      "content_hash": "eed4a3303b0cfedc",
+      "title_tokens": "2026 affari guadagni nell piazza porta prenatalizia seduta ultima",
+      "all_tokens": "2026 affari davanti europa finale fine guadagni nell piazza porta prenatalizia rush seduta stoccolma ultima",
+      "update_count": 0
+    },
+    {
+      "key": "23be779c2d5a3017",
+      "url_norm": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 21:00 CET",
+      "published_iso": "2026-12-23T21:00:00",
+      "title_orig": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+      "title_it": "L'S&P 500 guadagna, scrollandosi di dosso un rapporto sull'inflazione elevata, mentre i mercati cercano di continuare la ripresa di fine anno: aggiornamenti in tempo reale",
+      "content_hash": "e3082866e9311d9e",
+      "title_tokens": "500 aggiornamenti cercano continuare continue dosso elevata end fine gains guadagna hot inflation inflazione live look markets mercati rapporto reale rebound ripresa scrollandosi shaking sull tempo updates",
+      "all_tokens": "500 aggiornamenti cercano continuare continue core data dati dosso elevata end fine gains guadagna guardano high hot indice inflation inflazione investitori investors live look looking markets massimi mercati mercoledì mostrano passati past rally rapporto reale rebound resumed ripresa rose salito scrollandosi shaking showing sull tempo three tre updates wednesday",
       "update_count": 0
     }
   ]
