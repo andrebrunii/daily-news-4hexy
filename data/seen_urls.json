@@ -739,7 +739,11 @@
     "89d60424c69ade45": "2026-12-23",
     "0cf896f22af9ecb0": "2026-12-23",
     "f6da32c8578123ca": "2026-12-23",
-    "0344c239c398f4a8": "2026-12-23"
+    "0344c239c398f4a8": "2026-12-23",
+    "bc2f6e7fd26763cf": "2026-12-23",
+    "484263e585766117": "2026-12-23",
+    "2df91259c8de1bd9": "2026-12-23",
+    "a91ab4cc2bbd1b67": "2026-12-23"
   },
   "stories": [
     {
@@ -10217,6 +10221,58 @@
       "content_hash": "1007c1cc8c01215a",
       "title_tokens": "artificiale definitiva dell emisfero hemisphere intelligenza left macchina machine sinistro ultimate",
       "all_tokens": "accolto artificiale beh cannot conduttore conversation conversazione cosa cose debate definitiva dell dibattito discussing discusso earlier emisfero esperienza ever experience found giovane hemisphere himself host iain inaspettato inizio inner intelligenza interiore laboratorio laboratory left macchina machine mai mcgilchrist measured met misurate observed osservate podcast popolare popular quest reality realtà scetticismo sei significance significato sinistro skepticism things trovato ultimate unexpected used utilizzate well young",
+      "update_count": 0
+    },
+    {
+      "key": "bc2f6e7fd26763cf",
+      "url_norm": "https://www.ilsole24ore.com/art/cresce-l-allarme-fabbriche-stellantis-pressing-vista-tavolo-auto-gennaio-ajdjugvc",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 19:00 CET",
+      "published_iso": "2026-12-23T19:00:00",
+      "title_orig": "Cresce l’allarme sulle fabbriche Stellantis, pressing in vista del tavolo auto a gennaio",
+      "title_it": "Cresce l’allarme sulle fabbriche Stellantis, pressing in vista del tavolo auto a gennaio",
+      "content_hash": "2c913307b4e66c69",
+      "title_tokens": "allarme auto cresce fabbriche gennaio pressing stellantis tavolo vista",
+      "all_tokens": "allarme anfia auto cirio confrontarsi cresce critica fabbriche fase federauto gennaio governo incognite incontrano manovra ministro mirafori misura molise motus nessuna piemonte presidenti pressing roberti scrivono settore sostegno stellantis tavolo termoli unrae urso vista",
+      "update_count": 0
+    },
+    {
+      "key": "484263e585766117",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/harry-ha-spostato-la-residenza-da-usa-a-gb-e-tornato-per-restare_94176e52-336d-4be5-840c-056d41805bc4.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 19:00 CET",
+      "published_iso": "2026-12-23T19:00:00",
+      "title_orig": "Harry ha spostato la residenza da Usa a Gb, 'è tornato per restare'",
+      "title_it": "Harry ha spostato la residenza da Usa a Gb, 'è tornato per restare'",
+      "content_hash": "1523bae795efee0e",
+      "title_tokens": "harry residenza restare spostato tornato usa",
+      "all_tokens": "casa documenti fanno harry regno residenza restare spostato sun tornato usa visionati",
+      "update_count": 0
+    },
+    {
+      "key": "2df91259c8de1bd9",
+      "url_norm": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 19:00 CET",
+      "published_iso": "2026-12-23T19:00:00",
+      "title_orig": "The problem with crop-based jet fuel",
+      "title_it": "Il problema con il carburante per aerei a base vegetale",
+      "content_hash": "7e2caf9ff9d2b318",
+      "title_tokens": "aerei base based carburante crop fuel jet problem problema vegetale",
+      "all_tokens": "aerei alcuni alimentare alternative alternatives aviation aviazione base based basically because carburante carburanti colture corn crop crops doubled eco ecologiche fantastico friendly fuel fuels great grow jet like mais nell nostri ottenuti past planes potessimo potrebbero power prezzi prices problem problema produrre promessa promise raddoppiati saf safs sarebbe seem sembrare semplicemente soia sostanzialmente sostenibili soybeans sustainable ultimo vegetale wouldn",
+      "update_count": 0
+    },
+    {
+      "key": "a91ab4cc2bbd1b67",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 19:00 CET",
+      "published_iso": "2026-12-23T19:00:00",
+      "title_orig": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+      "title_it": "Stiamo iniziando le statine troppo tardi? Uno studio su quasi 20.000 giovani adulti offre indizi",
+      "content_hash": "d256b910d33427b2",
+      "title_tokens": "000 adulti adults clues giovani indizi iniziando late nearly offers offre quasi starting statine statins stiamo studio study tardi troppo young",
+      "all_tokens": "000 abbassare adulti adults alto arco cardiovascolari cardiovascular cholesterol cinque clues colesterolo collegato cuore earlier eventi events findings five giovani heart high indizi iniziando iniziare late life linked lower lowering maggiori major meaningful minor nearly nell offer offers offre offrire potrebbe precocemente protection protezione quasi regolare regular rischio risk risultati significativa starting statin statine statins stiamo studio study suggeriscono suggest tardi trattamento treatment troppo uso vita young",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026
 ### «Come esce l’economia tedesca dalla crisi?; L’UE è a corto di opzioni per respingere i freni alle esportazioni · Trump afferma che il disegno di legge sull'esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-23 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Cresce l’allarme sulle fabbriche Stellantis, pressing in vista del tavolo auto a gennaio](https://www.ilsole24ore.com/art/cresce-l-allarme-fabbriche-stellantis-pressing-vista-tavolo-auto-gennaio-AJDJuGvC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** I presidenti di Piemonte (Cirio) e Molise (Roberti) incontrano il ministro Urso per confrontarsi sulle incognite per Mirafori e Termoli - Anfia, Unrae, Federauto e Motus-E scrivono al Governo: «Nessuna misura nella Manovra a sostegno del settore in una fase critica»
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🌍 Geopolitica & Mondo` [Harry ha spostato la residenza da Usa a Gb, 'è tornato per restare'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/harry-ha-spostato-la-residenza-da-usa-a-gb-e-tornato-per-restare_94176e52-336d-4be5-840c-056d41805bc4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Documenti visionati dal Sun. Una fonte, 'fanno del Regno la loro casa'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `⚡ Futuro & Deep Tech` [Il problema con il carburante per aerei a base vegetale](https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** I prezzi del carburante per aerei sono sostanzialmente raddoppiati nell’ultimo anno. Non sarebbe fantastico se potessimo semplicemente... produrre più carburante per alimentare i nostri aerei? Questa è la promessa di alcuni carburanti sostenibili per l’aviazione, o SAF, che possono essere ottenuti da colture come mais e soia. Ma anche se queste alternative potrebbero sembrare ecologiche perché sono...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [Stiamo iniziando le statine troppo tardi? Uno studio su quasi 20.000 giovani adulti offre indizi](https://www.sciencedaily.com/releases/2026/12/261223070714.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Uno studio su quasi 20.000 adulti ad alto rischio sotto i 40 anni ha collegato l’uso regolare di statine a un minor rischio di eventi cardiovascolari maggiori nell’arco di cinque anni. I risultati suggeriscono che iniziare il trattamento per abbassare il colesterolo precocemente nella vita potrebbe offrire una protezione significativa del cuore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-23 18:00 CET`_
