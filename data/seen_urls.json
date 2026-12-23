@@ -704,7 +704,11 @@
     "01944acf46dfc994": "2026-12-23",
     "d5ae1fc78d62c2fb": "2026-12-23",
     "a7063654735e2ef7": "2026-12-23",
-    "44a82df5cddea739": "2026-12-23"
+    "44a82df5cddea739": "2026-12-23",
+    "4f2d197ea24af109": "2026-12-23",
+    "708d4f2560a2f32d": "2026-12-23",
+    "12638d929d0bff3e": "2026-12-23",
+    "3ed4b6c890bc5cda": "2026-12-23"
   },
   "stories": [
     {
@@ -9740,6 +9744,58 @@
       "content_hash": "ab918e3ef454f0e3",
       "title_tokens": "cacciamine intermarine leonardo marina militare sesto vendono",
       "all_tokens": "aree bonifica cacciamine critiche infrastrutture intermarine leonardo marina militare minate navi sesto sorveglianza specializzate vendono",
+      "update_count": 0
+    },
+    {
+      "key": "4f2d197ea24af109",
+      "url_norm": "https://it.euronews.com/2026/12/23/svizzera-proposto-il-limite-di-80-kmh-in-autostrada-per-risparmiare-diesel",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 10:00 CET",
+      "published_iso": "2026-12-23T10:00:00",
+      "title_orig": "Svizzera, proposto il limite di 80 km/h in autostrada per risparmiare diesel",
+      "title_it": "Svizzera, proposto il limite di 80 km/h in autostrada per risparmiare diesel",
+      "content_hash": "5b12aa58ebd85571",
+      "title_tokens": "autostrada diesel limite proposto risparmiare svizzera",
+      "all_tokens": "120 aumento autostrada carburanti cercano controllare crisi diesel energetica finora forte governi limite prezzi proposto risparmiare soluzioni svizzera tempi velocità vige",
+      "update_count": 0
+    },
+    {
+      "key": "708d4f2560a2f32d",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/kiev-raid-russo-su-ponte-nord-330mila-senza-elettricita_4dd735d1-053c-4e17-b7d9-adabe75ef5c8.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 10:00 CET",
+      "published_iso": "2026-12-23T10:00:00",
+      "title_orig": "Kiev, raid russo su ponte nord, 330mila senza elettricità",
+      "title_it": "Kiev, raid russo su ponte nord, 330mila senza elettricità",
+      "content_hash": "b58f2e20666f2e91",
+      "title_tokens": "330mila elettricità kiev nord ponte raid russo",
+      "all_tokens": "330mila dieci elettricità kiev morti nord ponte raid russo tregua ucraina vigilia",
+      "update_count": 0
+    },
+    {
+      "key": "12638d929d0bff3e",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/23/corte-conti-con-spending-review-risparmi-attesi-32-miliardi-nel-2023_429a7282-dc2a-4ccc-90ba-eff17a6deb7a.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 10:00 CET",
+      "published_iso": "2026-12-23T10:00:00",
+      "title_orig": "Corte Conti, con spending review risparmi attesi 32 miliardi nel 2023-28",
+      "title_it": "Corte Conti, con spending review risparmi attesi 32 miliardi nel 2023-28",
+      "content_hash": "47b7aa475c5864e7",
+      "title_tokens": "2023 attesi conti corte miliardi review risparmi spending",
+      "all_tokens": "2023 attesi conti corte doppi europea media miliardi protezione review risparmi rispetto sociale spending spesa valori",
+      "update_count": 0
+    },
+    {
+      "key": "3ed4b6c890bc5cda",
+      "url_norm": "https://www.techmeme.com/261223/p5",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 10:00 CET",
+      "published_iso": "2026-12-23T10:00:00",
+      "title_orig": "PoliceAI, a police oversight body in England and Wales, says officers using AI transcription software spent more time checking for errors than they saved (Robert Wright/Financial Times)",
+      "title_it": "PoliceAI, un organo di controllo della polizia in Inghilterra e Galles, afferma che gli agenti che utilizzano software di trascrizione AI hanno trascorso più tempo a controllare gli errori di quanto ne hanno risparmiato (Robert Wright/Financial Times)",
+      "content_hash": "9200c9e120b12974",
+      "title_tokens": "agenti body checking controllare controllo england errori errors financial galles inghilterra officers organo oversight police policeai polizia risparmiato robert saved software spent tempo times transcription trascorso trascrizione using utilizzano wales wright",
+      "all_tokens": "agenti automated automatizzati body checking controllare controllo documenti documents england errori errors financial galles inghilterra officers organo oversight police policeai polizia presenza risparmiano risparmiato robert save saved software spend spent technology tecnologia tempo times transcription trascorrono trascorso trascrizione using utilizzando utilizzano verificare verifying wales wright",
       "update_count": 0
     }
   ]

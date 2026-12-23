@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026
 ### «Come esce l’economia tedesca dalla crisi?; L’UE è a corto di opzioni per respingere i freni alle esportazioni · Trump afferma che il disegno di legge sull'esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-23 10:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Svizzera, proposto il limite di 80 km/h in autostrada per risparmiare diesel](https://it.euronews.com/2026/12/23/svizzera-proposto-il-limite-di-80-kmh-in-autostrada-per-risparmiare-diesel)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** In tempi di forte aumento dei prezzi dei carburanti, molti governi cercano soluzioni per controllare la crisi energetica. In Svizzera vige finora un limite di velocità di 120 km/h in autostrada
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Kiev, raid russo su ponte nord, 330mila senza elettricità](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/kiev-raid-russo-su-ponte-nord-330mila-senza-elettricita_4dd735d1-053c-4e17-b7d9-adabe75ef5c8.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dieci morti in Ucraina in 48 ore alla vigilia della tregua
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[3] `💶 Macro & Finanza UE` [Corte Conti, con spending review risparmi attesi 32 miliardi nel 2023-28](https://www.ansa.it/sito/notizie/economia/2026/12/23/corte-conti-con-spending-review-risparmi-attesi-32-miliardi-nel-2023_429a7282-dc2a-4ccc-90ba-eff17a6deb7a.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Ma valori spesa protezione sociale doppi rispetto a media europea
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [PoliceAI, un organo di controllo della polizia in Inghilterra e Galles, afferma che gli agenti che utilizzano software di trascrizione AI hanno trascorso più tempo a controllare gli errori di quanto ne hanno risparmiato (Robert Wright/Financial Times)](https://www.techmeme.com/261223/p5#a261223p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Robert Wright / Financial Times: PoliceAI, un organo di controllo della polizia in Inghilterra e Galles, afferma che gli agenti che utilizzano software di trascrizione AI hanno trascorso più tempo a verificare la presenza di errori di quanto ne hanno risparmiato: gli agenti in Inghilterra e Galles trascorrono più tempo a verificare documenti automatizzati di quanto risparmiano utilizzando la tecnologia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-23 09:00 CET`_
