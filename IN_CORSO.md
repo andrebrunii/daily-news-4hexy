@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-23 05:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Peggiorano gli indicatori delle imprese in Piemonte per il 2027](https://www.ilsole24ore.com/art/peggiorano-indicatori-imprese-piemonte-il-2027-AJx8VDuC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** A Torino saldo negativo per produzione, ordini e redditività, in calo da 10 trimestri, 14 se si guarda alle mille imprese piemontesi del campione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’Italia riapre un oscuro caso della Guerra Fredda: l’omicidio del regista Pasolini](https://www.politico.eu/article/italy-cold-war-cold-case-pier-paolo-pasolini-murder/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Gli amici e i sostenitori del regista sospettavano da tempo una dimensione politica nella sua brutale uccisione nel 1975.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [Roblox accetta di pagare 11,1 milioni di dollari e di modificare le pratiche commerciali per risolvere una causa intentata da Montana's AG sul suo presunto ruolo nella creazione di una piattaforma che ha danneggiato i minori (Victoria Eavis/Montana Free Press)](https://www.techmeme.com/261222/p52#a261222p52)** — *(Techmeme)*
+  - 📌 **Sintesi:** Victoria Eavis / Montana Free Press: Roblox accetta di pagare 11,1 milioni di dollari e di modificare le pratiche commerciali per risolvere una causa intentata dall'AG del Montana sul suo presunto ruolo nella creazione di una piattaforma che ha danneggiato i minori — Il Montana Online Safety Council potrebbe controllare 11,1 milioni di dollari, ma un giudice sta prima facendo domande.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [Il potenziamento di una proteina aiuta il cervello a eliminare le proprie placche di Alzheimer](https://www.sciencedaily.com/releases/2026/12/261221073127.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno sbloccato un meccanismo naturale di pulizia del cervello che rimuove le placche esistenti correlate all'Alzheimer e preserva la funzione cognitiva nei topi. La scoperta potrebbe aprire la strada a terapie che sfruttano le straordinarie capacità delle cellule di supporto del cervello.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-23 04:00 CET`_

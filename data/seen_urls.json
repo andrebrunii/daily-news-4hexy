@@ -684,7 +684,11 @@
     "9a9a8cea18908463": "2026-12-23",
     "d1755818d55b1484": "2026-12-23",
     "5f519b4035924dbb": "2026-12-23",
-    "42e71709c48b5428": "2026-12-23"
+    "42e71709c48b5428": "2026-12-23",
+    "6873bd2a51ed1404": "2026-12-23",
+    "1ae285675ac2943d": "2026-12-23",
+    "fdc095f125317706": "2026-12-23",
+    "97daa0f8efe5c3be": "2026-12-23"
   },
   "stories": [
     {
@@ -9447,6 +9451,71 @@
       "content_hash": "5f3da389a76bb9f7",
       "title_tokens": "2025 2026 action alcuna azione comitato commerce commercio entity estate fino fonti including inclusa interagency interagenzia intrapreso journal list megaspeed names nell nomi november novembre panel robbie sources street suggerito suggested summer until wall whelan",
       "all_tokens": "2025 2026 action agencies agenzie alcuna aziende azione causando causing comitato commerce commercio companies delayed dozens dozzine entity estate fino fonti funzionari including inclusa interagency interagenzia intrapreso journal list megaspeed names nell nomi november novembre officials panel raccomandato recommended rifts ritardato robbie sources spaccature street suggerito suggested summer until wall whelan",
+      "update_count": 0
+    },
+    {
+      "key": "5f519b4035924dbb",
+      "url_norm": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 04:00 CET",
+      "published_iso": "2026-12-23T04:00:00",
+      "title_orig": "Trump says 'no immediate plan' for new military action against Iran",
+      "title_it": "Trump afferma che “nessun piano immediato” per una nuova azione militare contro l’Iran",
+      "content_hash": "fd4a76cca6661474",
+      "title_tokens": "action against azione immediate immediato iran militare military nessun piano plan trump",
+      "all_tokens": "action against attacchi azione benjamin eisenkot gadi hours immediate immediato incontro iran israeli israeliano meeting militare military minister ministro nessun netanyahu parlato piano plan poche prime primo sollecitato spoke strikes trump urged",
+      "update_count": 0
+    },
+    {
+      "key": "6873bd2a51ed1404",
+      "url_norm": "https://www.ilsole24ore.com/art/peggiorano-indicatori-imprese-piemonte-il-2027-ajx8vduc",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 05:00 CET",
+      "published_iso": "2026-12-23T05:00:00",
+      "title_orig": "Peggiorano gli indicatori delle imprese in Piemonte per il 2027",
+      "title_it": "Peggiorano gli indicatori delle imprese in Piemonte per il 2027",
+      "content_hash": "517c74e086065624",
+      "title_tokens": "2027 imprese indicatori peggiorano piemonte",
+      "all_tokens": "2027 calo campione guarda imprese indicatori mille negativo ordini peggiorano piemonte piemontesi produzione redditività saldo torino trimestri",
+      "update_count": 0
+    },
+    {
+      "key": "1ae285675ac2943d",
+      "url_norm": "https://www.politico.eu/article/italy-cold-war-cold-case-pier-paolo-pasolini-murder",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 05:00 CET",
+      "published_iso": "2026-12-23T05:00:00",
+      "title_orig": "Italy reopens a murky Cold War cold case: The murder of filmmaker Pasolini",
+      "title_it": "L’Italia riapre un oscuro caso della Guerra Fredda: l’omicidio del regista Pasolini",
+      "content_hash": "f49a125e8fd2a2b7",
+      "title_tokens": "case cold filmmaker fredda guerra italia italy murder murky omicidio oscuro pasolini regista reopens riapre war",
+      "all_tokens": "1975 amici brutal brutale case cold dimension dimensione director filmmaker fredda friends guerra italia italy long murder murky omicidio oscuro pasolini politica political regista reopens riapre slaying sospettavano sostenitori supporters suspected tempo uccisione war",
+      "update_count": 0
+    },
+    {
+      "key": "fdc095f125317706",
+      "url_norm": "https://www.techmeme.com/261222/p52",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 05:00 CET",
+      "published_iso": "2026-12-23T05:00:00",
+      "title_orig": "Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana's AG over its alleged role in creating a platform that harmed minors (Victoria Eavis/Montana Free Press)",
+      "title_it": "Roblox accetta di pagare 11,1 milioni di dollari e di modificare le pratiche commerciali per risolvere una causa intentata da Montana's AG sul suo presunto ruolo nella creazione di una piattaforma che ha danneggiato i minori (Victoria Eavis/Montana Free Press)",
+      "content_hash": "9b32b4f01a32098a",
+      "title_tokens": "accetta agrees alleged business causa change commerciali creating creazione danneggiato dollari eavis free harmed intentata lawsuit milioni minori minors modificare montana pagare pay piattaforma platform practices pratiche press presunto risolvere roblox role ruolo settle victoria",
+      "all_tokens": "accetta agrees alleged asking business causa change commerciali control controllare council creating creazione dall danneggiato dollari domande eavis facendo free giudice harmed intentata judge lawsuit milioni million minori minors modificare montana online pagare pay piattaforma platform potrebbe practices pratiche press presunto questions risolvere roblox role ruolo safety settle sta victoria",
+      "update_count": 0
+    },
+    {
+      "key": "97daa0f8efe5c3be",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 05:00 CET",
+      "published_iso": "2026-12-23T05:00:00",
+      "title_orig": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+      "title_it": "Il potenziamento di una proteina aiuta il cervello a eliminare le proprie placche di Alzheimer",
+      "content_hash": "3d8e2c541e54180b",
+      "title_tokens": "aiuta alzheimer boosting brain cervello clear eliminare helps own placche plaques potenziamento proprie protein proteina",
+      "all_tokens": "abilities aiuta alzheimer aprire boosting brain capacità cells cellule cervello cleanup clear cognitiva cognitive correlate discovery eliminare esistenti existing function funzione harness helps meccanismo mechanism mice natural naturale own pave placche plaques potenziamento potrebbe preserva preserves proprie protein proteina pulizia related remarkable removes rimuove sbloccato scientists scienziati scoperta sfruttano strada straordinarie support supporto terapie therapies topi unlocked",
       "update_count": 0
     }
   ]
