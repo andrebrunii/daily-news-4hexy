@@ -692,7 +692,11 @@
     "ff6e1d7927c5056a": "2026-12-23",
     "0ac61411d35fa97b": "2026-12-23",
     "9d5b2dd005b36972": "2026-12-23",
-    "c13b0e4667aff741": "2026-12-23"
+    "c13b0e4667aff741": "2026-12-23",
+    "a45d0f383d66e059": "2026-12-23",
+    "fc5f1791280c9f3b": "2026-12-23",
+    "c166ea7e46fedd8b": "2026-12-23",
+    "42658b9da9fee60f": "2026-12-23"
   },
   "stories": [
     {
@@ -9572,6 +9576,58 @@
       "content_hash": "615cd22a5b7765ce",
       "title_tokens": "dell esperti experts humanizing matrimonio mostra openai rapporto rischi risks shows umanizzazione wedding",
       "all_tokens": "answers artificiale cose dell esperti essa experts fiducia humanizing influenzare intelligenza limiti limits male matrimonio mostra obscure openai oscurare oversees people persone quando rapporto rischi risks risponde sets shape shows sostengono stabilisce supervisiona things trust umanizzazione uso vanno wedding wrong",
+      "update_count": 0
+    },
+    {
+      "key": "a45d0f383d66e059",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/mosca-abbattuti-852-droni-ucraini-prima-della-tregua-di-natale-2_f21bdba8-d85a-47fa-981d-0e113f92a044.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 07:00 CET",
+      "published_iso": "2026-12-23T07:00:00",
+      "title_orig": "Mosca, abbattuti 852 droni ucraini prima della tregua di Natale (2)",
+      "title_it": "Mosca, abbattuti 852 droni ucraini prima della tregua di Natale (2)",
+      "content_hash": "beffb969c0d7a2ae",
+      "title_tokens": "852 abbattuti droni mosca natale tregua ucraini",
+      "all_tokens": "852 abbattuti crimea diretti droni mosca natale regioni russe tregua ucraini ventina",
+      "update_count": 0
+    },
+    {
+      "key": "fc5f1791280c9f3b",
+      "url_norm": "https://www.politico.eu/podcast/berlin-playbook-podcast/wie-macht-man-eine-brennpunktschule-zum-vorzeigeprojekt-mit-dem-schulleiter-des-jahres-dr-bjorn-niesen",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 07:00 CET",
+      "published_iso": "2026-12-23T07:00:00",
+      "title_orig": "Wie macht man eine Brennpunktschule zum Vorzeigeprojekt? Mit dem Schulleiter des Jahres Dr. Björn Nießen",
+      "title_it": "Come si fa a trasformare una scuola hotspot in un progetto vetrina? Con il Preside dell'anno Dr. Björn Nießen",
+      "content_hash": "64bb722f2e6fe71f",
+      "title_tokens": "björn brennpunktschule dell dem des eine hotspot jahres macht man mit nießen preside progetto schulleiter scuola trasformare vetrina vorzeigeprojekt wie zum",
+      "all_tokens": "auf aus bemerkenswerter bild bildungssystems björn brennpunktschule calo caratterizzano comportamentali comunale cortili das dell dem des deutschen doch edifici educativo ehemaligen ein eine einer einst fatiscenti gebäude gelingt gemeinschaftsschule gewalt hotspot immagine jahres leistungen lui macht man marode mit nießen notevole oft pluripremiato preisgekröntes preside problemi progetto prägen record rekordzeit rendimento schulhof schulleiter scolastici scuola selbst sinkende sistema spesso svolta tedesco tempi thüringer trasformare trasformata turingia turnaround und verhaltensauffälliger verifica vetrina viene violenza vorzeigeprojekt wie wird zum",
+      "update_count": 0
+    },
+    {
+      "key": "c166ea7e46fedd8b",
+      "url_norm": "https://www.techmeme.com/261223/p2",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 07:00 CET",
+      "published_iso": "2026-12-23T07:00:00",
+      "title_orig": "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh's \"Hot\" list (JFrog Security Research)",
+      "title_it": "I ricercatori descrivono nei dettagli una campagna che utilizza oltre 8.000 abilità di codifica AI dannose per fornire un infostealer di Windows, con alcune spinte in cima all'elenco \"Hot\" di skills.sh (JFrog Security Research)",
+      "content_hash": "96d875c56563f82e",
+      "title_tokens": "000 abilità alcune campagna campaign cima codifica coding dannose deliver descrivono detail dettagli elenco fornire hot infostealer jfrog list malicious pushed research researchers ricercatori security skills spinte top using utilizza windows",
+      "all_tokens": "000 abilità add agent agente agenti agents aggiungi alcune campagna campaign cima codifica coding cosa dannose deliver descrivono detail dettagli dica easy elenco esegue facili fidarsi fornire hot infostealer install installare jfrog legge list malicious markdown pushed qualunque reads research researchers ricercatori runs security skills spinte top trust using utilizza whatever windows",
+      "update_count": 0
+    },
+    {
+      "key": "42658b9da9fee60f",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/22/via-libera-definitivo-del-cdm-alla-riforma-della-legge-quadro_3353fec8-3938-4c70-89b0-68d106f6301e.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 07:00 CET",
+      "published_iso": "2026-12-23T07:00:00",
+      "title_orig": "Via libera definitivo del Cdm alla riforma della legge quadro sull'artigianato",
+      "title_it": "Via libera definitivo del Cdm alla riforma della legge quadro sull'artigianato",
+      "content_hash": "5b7f98b92ccf85fd",
+      "title_tokens": "artigianato cdm definitivo legge libera quadro riforma sull",
+      "all_tokens": "artigianato attesa cdm definitivo legge libera momento quadro riforma storico sull urso",
       "update_count": 0
     }
   ]

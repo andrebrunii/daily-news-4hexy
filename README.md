@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026
 ### «Come esce l’economia tedesca dalla crisi?; L’UE è a corto di opzioni per respingere i freni alle esportazioni · Trump afferma che il disegno di legge sull'esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-23 07:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Mosca, abbattuti 852 droni ucraini prima della tregua di Natale (2)](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/mosca-abbattuti-852-droni-ucraini-prima-della-tregua-di-natale-2_f21bdba8-d85a-47fa-981d-0e113f92a044.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Diretti su una ventina di regioni russe e della Crimea'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇪🇺 Unione Europea & Policy` [Come si fa a trasformare una scuola hotspot in un progetto vetrina? Con il Preside dell'anno Dr. Björn Nießen](https://www.politico.eu/podcast/berlin-playbook-podcast/wie-macht-man-eine-brennpunktschule-zum-vorzeigeprojekt-mit-dem-schulleiter-des-jahres-dr-bjorn-niesen/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Edifici fatiscenti, rendimento in calo e violenza nei cortili scolastici spesso caratterizzano l’immagine del sistema educativo tedesco. Ma in una scuola comunale della Turingia si verifica una svolta notevole: un'ex scuola hotspot viene trasformata in un progetto vetrina pluripremiato in tempi record. Il preside Dr. Björn Nießen, che una volta aveva lui stesso problemi comportamentali...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [I ricercatori descrivono nei dettagli una campagna che utilizza oltre 8.000 abilità di codifica AI dannose per fornire un infostealer di Windows, con alcune spinte in cima all'elenco "Hot" di skills.sh (JFrog Security Research)](https://www.techmeme.com/261223/p2#a261223p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** JFrog Security Research: i ricercatori descrivono nei dettagli una campagna che utilizza oltre 8.000 abilità di codifica AI dannose per fornire un infostealer di Windows, con alcune spinte in cima all'elenco "Hot" di skills.sh: le abilità per gli agenti di codifica sono facili da installare e di cui fidarsi. Ne aggiungi uno e l'agente legge il suo Markdown ed esegue qualunque cosa dica il Markdown.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` [Via libera definitivo del Cdm alla riforma della legge quadro sull'artigianato](https://www.ansa.it/sito/notizie/economia/2026/12/22/via-libera-definitivo-del-cdm-alla-riforma-della-legge-quadro_3353fec8-3938-4c70-89b0-68d106f6301e.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Urso, 'Momento storico, riforma attesa da oltre 40 anni'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-23 06:00 CET`_
