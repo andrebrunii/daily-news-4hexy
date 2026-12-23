@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-23 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Operazione contro la tratta in America Latina, 155 arresti e 255 persone salvate](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/operazione-contro-la-tratta-in-america-latina-155-arresti-e-255-persone-salvate_c1a55e89-ca30-4c93-af19-1b2b8995898c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Coinvolte le polizie di 14 Paesi con il sostegno di Interpol, Ameripol ed El Paccto 2.0
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇮🇹 Italia & Esteri` [I microchip di Nvidia sono finiti persino in Iran](https://www.ilpost.it/2026/12/23/chip-nvidia-droni-iran/)** — *(Il Post)*
+  - 📌 **Sintesi:** Secondo il New York Times sono stati trovati dentro a droni usati per attaccare le basi statunitensi in Medio Oriente
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [Palo Alto Networks accetta di acquistare Terra Security, fondata due anni fa, i cui agenti di intelligenza artificiale simulano attacchi informatici per trovare difetti, dicono le fonti, per circa 550 milioni di dollari; Terra ha raccolto 38 milioni di dollari (Meir Orbach/CTech)](https://www.techmeme.com/261223/p29#a261223p29)** — *(Techmeme)*
+  - 📌 **Sintesi:** Meir Orbach / CTech: Palo Alto Networks accetta di acquistare Terra Security, azienda di due anni fa, i cui agenti di intelligenza artificiale simulano attacchi informatici per trovare difetti, dicono le fonti per circa 550 milioni di dollari; Terra ha raccolto 38 milioni di dollari — Il colosso della sicurezza informatica ha confermato il suo accordo per l'acquisizione della società israeliana, i cui agenti di intelligenza artificiale simulano attacchi informatici nel mondo reale e testano continuamente le difese aziendali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `💻 Tecnologia & Cyber` [Una delle missioni planetarie più intricate mai colpite dalla sua stessa complessità](https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** L’incapacità di BepiColombo di abbandonare il suo scudo solare potrebbe avere un impatto limitato sul ritorno scientifico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-23 21:00 CET`_

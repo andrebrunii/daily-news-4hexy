@@ -751,7 +751,11 @@
     "5ab14419b6e5f3e7": "2026-12-23",
     "1e1d9b640b0cc1b0": "2026-12-23",
     "1997302b6188e9af": "2026-12-23",
-    "23be779c2d5a3017": "2026-12-23"
+    "23be779c2d5a3017": "2026-12-23",
+    "090df06f79ed3f50": "2026-12-23",
+    "1173cdfe9f7cc2e1": "2026-12-23",
+    "55f5e712645d2398": "2026-12-23",
+    "c4e566def67481ac": "2026-12-23"
   },
   "stories": [
     {
@@ -10385,6 +10389,58 @@
       "content_hash": "e3082866e9311d9e",
       "title_tokens": "500 aggiornamenti cercano continuare continue dosso elevata end fine gains guadagna hot inflation inflazione live look markets mercati rapporto reale rebound ripresa scrollandosi shaking sull tempo updates",
       "all_tokens": "500 aggiornamenti cercano continuare continue core data dati dosso elevata end fine gains guadagna guardano high hot indice inflation inflazione investitori investors live look looking markets massimi mercati mercoledì mostrano passati past rally rapporto reale rebound resumed ripresa rose salito scrollandosi shaking showing sull tempo three tre updates wednesday",
+      "update_count": 0
+    },
+    {
+      "key": "090df06f79ed3f50",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/operazione-contro-la-tratta-in-america-latina-155-arresti-e-255-persone-salvate_c1a55e89-ca30-4c93-af19-1b2b8995898c.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 22:00 CET",
+      "published_iso": "2026-12-23T22:00:00",
+      "title_orig": "Operazione contro la tratta in America Latina, 155 arresti e 255 persone salvate",
+      "title_it": "Operazione contro la tratta in America Latina, 155 arresti e 255 persone salvate",
+      "content_hash": "8412f901316f8ae7",
+      "title_tokens": "155 255 america arresti latina operazione persone salvate tratta",
+      "all_tokens": "155 255 america ameripol arresti coinvolte interpol latina operazione paccto paesi persone polizie salvate sostegno tratta",
+      "update_count": 0
+    },
+    {
+      "key": "1173cdfe9f7cc2e1",
+      "url_norm": "https://www.ilpost.it/2026/12/23/chip-nvidia-droni-iran",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 22:00 CET",
+      "published_iso": "2026-12-23T22:00:00",
+      "title_orig": "I microchip di Nvidia sono finiti persino in Iran",
+      "title_it": "I microchip di Nvidia sono finiti persino in Iran",
+      "content_hash": "e2cb9ae7f2de386d",
+      "title_tokens": "finiti iran microchip nvidia persino",
+      "all_tokens": "attaccare basi dentro droni finiti iran medio microchip nvidia oriente persino statunitensi times trovati usati york",
+      "update_count": 0
+    },
+    {
+      "key": "55f5e712645d2398",
+      "url_norm": "https://www.techmeme.com/261223/p29",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 22:00 CET",
+      "published_iso": "2026-12-23T22:00:00",
+      "title_orig": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
+      "title_it": "Palo Alto Networks accetta di acquistare Terra Security, fondata due anni fa, i cui agenti di intelligenza artificiale simulano attacchi informatici per trovare difetti, dicono le fonti, per circa 550 milioni di dollari; Terra ha raccolto 38 milioni di dollari (Meir Orbach/CTech)",
+      "content_hash": "8819890d08a14f52",
+      "title_tokens": "38m 550 550m accetta acquistare agenti agents agrees alto artificiale attacchi buy circa ctech cyberattacks difetti dollari due find flaws fondata fonti informatici intelligenza meir milioni networks orbach palo raccolto raised security simulano simulate sources terra trovare",
+      "all_tokens": "38m 550 550m accetta accordo acquire acquisizione acquistare agenti agents agreement agrees alto artificiale attacchi azienda aziendali buy circa colosso company confermato confirmed continuamente continuously corporate ctech cyberattacks cybersecurity defenses difese difetti dollari due find flaws fondata fonti giant informatica informatici intelligenza israeli israeliana meir milioni mondo networks orbach palo raccolto raised real reale security sicurezza simulano simulate società sources terra test testano trovare world",
+      "update_count": 0
+    },
+    {
+      "key": "c4e566def67481ac",
+      "url_norm": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 22:00 CET",
+      "published_iso": "2026-12-23T22:00:00",
+      "title_orig": "One of the most intricate planetary missions ever stung by its own complexity",
+      "title_it": "Una delle missioni planetarie più intricate mai colpite dalla sua stessa complessità",
+      "content_hash": "47799e92f9129e6c",
+      "title_tokens": "colpite complessità complexity ever intricate mai missioni missions own planetarie planetary stung",
+      "all_tokens": "abbandonare bepicolombo colpite complessità complexity ditch ever failure impacts impatto incapacità intricate limitato limited mai missioni missions own planetarie planetary potrebbe return ritorno scientific scientifico scudo solare stung sunshield",
       "update_count": 0
     }
   ]
