@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-23 13:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Ucraina, missili russi su Kiev prima della tregua di Natale: almeno 10 morti](https://it.euronews.com/2026/12/23/ucraina-missili-russi-su-kiev-prima-della-tregua-di-natale-almeno-10-morti)** — *(Euronews Italia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-23 08:00 CET).
+  - 📌 **Sintesi:** Mosca ha lanciato quasi 30 missili balistici sulla capitale, provocando interruzioni di elettricità e riscaldamento. Colpita anche Zaporizhzhia, dove sono morte almeno sei persone
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[2] `📈 Economia & Mercati` [Ferrero Italia cresce del 4,4% e aumenta le quote di mercato grazie ai nuovi prodotti](https://www.ilsole24ore.com/art/ferrero-italia-cresce-44percento-e-aumenta-quote-mercato-grazie-nuovi-prodotti-AJMd88uC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il bilancio chiuso al 31 agosto scorso registra ricavi pari a 1.933 milioni di euro e 125 milioni di investimenti nei quattro stabilimenti italiani del Gruppo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[3] `🏛️ Filosofia & Idee` [Penny, ecco](https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Sulla costa selvaggia della California, un novantenne dallo spirito libero saluta la vecchiaia con poesie persiane e pianoforte improvvisato - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `💶 Macro & Finanza UE` [Pichetto, disponibilità da Comuni e Regioni a ospitare centrale nucleare](https://www.ansa.it/sito/notizie/economia/2026/12/23/pichetto-disponibilita-da-comuni-e-regioni-a-ospitare-centrale-nucleare_47c8bdfc-7d1f-491e-8d51-a96e299de2dd.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Manifestata al ministro. "Ci sono aree più sensibili nel paese"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-23 12:00 CET`_

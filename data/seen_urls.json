@@ -715,7 +715,11 @@
     "79cd5af461061909": "2026-12-23",
     "c11fe30f54cb521b": "2026-12-23",
     "f73543147b55973d": "2026-12-23",
-    "9dfa6292dc69ff3d": "2026-12-23"
+    "9dfa6292dc69ff3d": "2026-12-23",
+    "0cf93d4e28205bd4": "2026-12-23",
+    "3439a0186b968ad3": "2026-12-23",
+    "03b7c842183810bb": "2026-12-23",
+    "bb37b172e476321a": "2026-12-23"
   },
   "stories": [
     {
@@ -9666,14 +9670,14 @@
       "key": "4345e86ee265092d",
       "url_norm": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
       "date": "2026-12-23",
-      "published_at": "2026-12-23 08:00 CET",
-      "published_iso": "2026-12-23T08:00:00",
+      "published_at": "2026-12-23 13:00 CET",
+      "published_iso": "2026-12-23T13:00:00",
       "title_orig": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-      "title_it": "Attacchi aerei russi uccidono almeno sette persone in Ucraina alla vigilia del cessate il fuoco di Natale",
-      "content_hash": "552b996165586e47",
-      "title_tokens": "aerei air almeno attacchi ceasefire cessate christmas eve fuoco kill least natale persone russi russian sette seven strikes uccidono ucraina ukraine vigilia",
-      "all_tokens": "aerei air almeno attacchi attacks begin bridges ceasefire ceasefires cessate christmas due eve fuoco hour hours inizio intensificato kill least natale persone ponti precedenti primo russi russian sette seven sides stepped strikes three tre uccidono ucraina ukraine vigilia",
-      "update_count": 0
+      "title_it": "Ucraina, missili russi su Kiev prima della tregua di Natale: almeno 10 morti",
+      "content_hash": "e5893eb59e0a6a4c",
+      "title_tokens": "aerei air almeno attacchi ceasefire cessate christmas eve fuoco kiev kill least missili morti natale persone russi russian sette seven strikes tregua uccidono ucraina ukraine vigilia",
+      "all_tokens": "aerei air almeno attacchi attacks balistici begin bridges capitale ceasefire ceasefires cessate christmas colpita dove due elettricità eve fuoco hour hours inizio intensificato interruzioni kiev kill lanciato least missili morte morti mosca natale persone ponti precedenti primo provocando quasi riscaldamento russi russian sei sette seven sides stepped strikes three tre tregua uccidono ucraina ukraine vigilia zaporizhzhia",
+      "update_count": 1
     },
     {
       "key": "a663fc528e1065f7",
@@ -9894,6 +9898,45 @@
       "content_hash": "631569fda927ef2c",
       "title_tokens": "bess campania edison progetto zelestra",
       "all_tokens": "100 400 accumulo batterie bess campania costruiscono edison energetico mwh progetto sistema zelestra",
+      "update_count": 0
+    },
+    {
+      "key": "3439a0186b968ad3",
+      "url_norm": "https://www.ilsole24ore.com/art/ferrero-italia-cresce-44percento-e-aumenta-quote-mercato-grazie-nuovi-prodotti-ajmd88uc",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 13:00 CET",
+      "published_iso": "2026-12-23T13:00:00",
+      "title_orig": "Ferrero Italia cresce del 4,4% e aumenta le quote di mercato grazie ai nuovi prodotti",
+      "title_it": "Ferrero Italia cresce del 4,4% e aumenta le quote di mercato grazie ai nuovi prodotti",
+      "content_hash": "86ae51ddede4bd82",
+      "title_tokens": "aumenta cresce ferrero grazie italia mercato prodotti quote",
+      "all_tokens": "125 933 agosto aumenta bilancio chiuso cresce euro ferrero grazie gruppo investimenti italia italiani mercato milioni pari prodotti quattro quote registra ricavi scorso stabilimenti",
+      "update_count": 0
+    },
+    {
+      "key": "03b7c842183810bb",
+      "url_norm": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 13:00 CET",
+      "published_iso": "2026-12-23T13:00:00",
+      "title_orig": "Penny, here",
+      "title_it": "Penny, ecco",
+      "content_hash": "1767b783e0a35e4b",
+      "title_tokens": "ecco here penny",
+      "all_tokens": "aeon age california coast costa ecco free greets guarda here improvised improvvisato libero nonagenarian novantenne penny persian persiane piano pianoforte poesie poetry saluta selvaggia spirited spirito vecchiaia video watch wild",
+      "update_count": 0
+    },
+    {
+      "key": "bb37b172e476321a",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/23/pichetto-disponibilita-da-comuni-e-regioni-a-ospitare-centrale-nucleare_47c8bdfc-7d1f-491e-8d51-a96e299de2dd.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 13:00 CET",
+      "published_iso": "2026-12-23T13:00:00",
+      "title_orig": "Pichetto, disponibilità da Comuni e Regioni a ospitare centrale nucleare",
+      "title_it": "Pichetto, disponibilità da Comuni e Regioni a ospitare centrale nucleare",
+      "content_hash": "1c5c7ed6b0ea6c03",
+      "title_tokens": "centrale comuni disponibilità nucleare ospitare pichetto regioni",
+      "all_tokens": "aree centrale comuni disponibilità manifestata ministro nucleare ospitare paese pichetto regioni sensibili",
       "update_count": 0
     }
   ]
