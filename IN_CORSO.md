@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-23 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [America Latina, nel 2026 rimesse ricevute salgono del 4,5% a 180,9 miliardi di dollari](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/america-latina-nel-2026-rimesse-ricevute-salgono-del-45-a-1809-miliardi_589ce34a-597f-40bf-b84f-788b260a1b5a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Per la Bid il Messico è il primo destinatario, cala il potere d'acquisto reale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Cosa sappiamo del nuovo missile balistico ucraino](https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il presidente Zelenskyj afferma che un missile balistico sviluppato nel paese ha colpito con successo per la prima volta un obiettivo russo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Un'analisi mostra come World Liberty Financial abbia incanalato 366 milioni di dollari verso portafogli crittografici associati a Trump e ai suoi figli, inclusi più di 256 milioni di dollari al presidente (ProPublica)](https://www.techmeme.com/261222/p50#a261222p50)** — *(Techmeme)*
+  - 📌 **Sintesi:** ProPublica: Un'analisi mostra come World Liberty Financial abbia incanalato 366 milioni di dollari verso portafogli di criptovalute associati a Trump e ai suoi figli, inclusi più di 256 milioni di dollari al presidente — Reporting Highlights — Quasi come Venmo: le transazioni appena scoperte mostrano come l'azienda di criptovaluta dei Trump abbia servito da canale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🏦 Mercati Globali` [All’interno del modello di “difesa totale” dei paesi nordici, come il resto del mondo se ne accorge](https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Attacchi informatici e sabotaggi spingono gli alleati della NATO a studiare il modello nordico di “difesa totale”, basato su cooperazione, resilienza e preparazione a lungo termine.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-23 02:00 CET`_

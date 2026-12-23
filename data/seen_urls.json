@@ -676,7 +676,11 @@
     "a5956e1a17912422": "2026-12-23",
     "ff5045918b125f89": "2026-12-23",
     "83863380c5cf4bfe": "2026-12-23",
-    "5e95f06c76e02e11": "2026-12-23"
+    "5e95f06c76e02e11": "2026-12-23",
+    "05e107ad69003f70": "2026-12-23",
+    "7a690ac1fedae0b4": "2026-12-23",
+    "38962cad9d129998": "2026-12-23",
+    "c1c6bdefbd7a6e4d": "2026-12-23"
   },
   "stories": [
     {
@@ -9348,6 +9352,58 @@
       "content_hash": "8542faf411ae57e4",
       "title_tokens": "answer artificiale consciousness coscienza function funzione intelligenza modellare potrebbe qual risposta shape",
       "all_tokens": "answer artificiale consciousness coscienza function funzione intelligenza modellare potrebbe qual risposta shape",
+      "update_count": 0
+    },
+    {
+      "key": "05e107ad69003f70",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/america-latina-nel-2026-rimesse-ricevute-salgono-del-45-a-1809-miliardi_589ce34a-597f-40bf-b84f-788b260a1b5a.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 03:00 CET",
+      "published_iso": "2026-12-23T03:00:00",
+      "title_orig": "America Latina, nel 2026 rimesse ricevute salgono del 4,5% a 180,9 miliardi di dollari",
+      "title_it": "America Latina, nel 2026 rimesse ricevute salgono del 4,5% a 180,9 miliardi di dollari",
+      "content_hash": "6afbe9af7ac7a768",
+      "title_tokens": "180 2026 america dollari latina miliardi ricevute rimesse salgono",
+      "all_tokens": "180 2026 acquisto america bid cala destinatario dollari latina messico miliardi potere primo reale ricevute rimesse salgono",
+      "update_count": 0
+    },
+    {
+      "key": "7a690ac1fedae0b4",
+      "url_norm": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 03:00 CET",
+      "published_iso": "2026-12-23T03:00:00",
+      "title_orig": "What we know about Ukraine's new ballistic missile",
+      "title_it": "Cosa sappiamo del nuovo missile balistico ucraino",
+      "content_hash": "c804de86c5e60fd6",
+      "title_tokens": "balistico ballistic cosa know missile sappiamo ucraino ukraine",
+      "all_tokens": "balistico ballistic claims colpito cosa country developed hit know missile obiettivo paese president presidente russian russo sappiamo successfully successo sviluppato target ucraino ukraine zelensky zelenskyj",
+      "update_count": 0
+    },
+    {
+      "key": "38962cad9d129998",
+      "url_norm": "https://www.techmeme.com/261222/p50",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 03:00 CET",
+      "published_iso": "2026-12-23T03:00:00",
+      "title_orig": "An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president (ProPublica)",
+      "title_it": "Un'analisi mostra come World Liberty Financial abbia incanalato 366 milioni di dollari verso portafogli crittografici associati a Trump e ai suoi figli, inclusi più di 256 milioni di dollari al presidente (ProPublica)",
+      "content_hash": "d95267fdec2b3019",
+      "title_tokens": "256 256m 366 366m abbia analisi analysis associated associati crittografici crypto dollari figli financial funneled incanalato including inclusi liberty milioni mostra portafogli president presidente propublica shows sons trump wallets world",
+      "all_tokens": "256 256m 366 366m abbia almost analisi analysis appena associated associati azienda canale conduit criptovaluta criptovalute crittografici crypto dollari figli financial firm funneled highlights incanalato including inclusi liberty like milioni mostra mostrano newly portafogli president presidente propublica quasi reporting scoperte served servito show shows sons transactions transazioni trump trumps uncovered venmo wallets world",
+      "update_count": 0
+    },
+    {
+      "key": "c1c6bdefbd7a6e4d",
+      "url_norm": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 03:00 CET",
+      "published_iso": "2026-12-23T03:00:00",
+      "title_orig": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+      "title_it": "All’interno del modello di “difesa totale” dei paesi nordici, come il resto del mondo se ne accorge",
+      "content_hash": "1aded776c387a63a",
+      "title_tokens": "accorge defense difesa inside interno model modello mondo nordici nordics notice paesi rest resto total totale world",
+      "all_tokens": "accorge alleati allies attacchi basato based cooperation cooperazione cyberattacks defense difesa informatici inside interno long lungo model modello mondo nato nordic nordici nordico nordics notice paesi preparation preparazione push resilience resilienza rest resto sabotage sabotaggi spingono studiare study term termine total totale world",
       "update_count": 0
     }
   ]
