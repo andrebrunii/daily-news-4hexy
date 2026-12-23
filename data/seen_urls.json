@@ -688,7 +688,11 @@
     "6873bd2a51ed1404": "2026-12-23",
     "1ae285675ac2943d": "2026-12-23",
     "fdc095f125317706": "2026-12-23",
-    "97daa0f8efe5c3be": "2026-12-23"
+    "97daa0f8efe5c3be": "2026-12-23",
+    "ff6e1d7927c5056a": "2026-12-23",
+    "0ac61411d35fa97b": "2026-12-23",
+    "9d5b2dd005b36972": "2026-12-23",
+    "c13b0e4667aff741": "2026-12-23"
   },
   "stories": [
     {
@@ -9516,6 +9520,58 @@
       "content_hash": "3d8e2c541e54180b",
       "title_tokens": "aiuta alzheimer boosting brain cervello clear eliminare helps own placche plaques potenziamento proprie protein proteina",
       "all_tokens": "abilities aiuta alzheimer aprire boosting brain capacità cells cellule cervello cleanup clear cognitiva cognitive correlate discovery eliminare esistenti existing function funzione harness helps meccanismo mechanism mice natural naturale own pave placche plaques potenziamento potrebbe preserva preserves proprie protein proteina pulizia related remarkable removes rimuove sbloccato scientists scienziati scoperta sfruttano strada straordinarie support supporto terapie therapies topi unlocked",
+      "update_count": 0
+    },
+    {
+      "key": "ff6e1d7927c5056a",
+      "url_norm": "https://it.euronews.com/2026/12/23/muore-a-96-anni-clint-eastwood-attore-e-regista-icona-di-hollywood",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 06:00 CET",
+      "published_iso": "2026-12-23T06:00:00",
+      "title_orig": "Muore a 96 anni Clint Eastwood, attore e regista icona di Hollywood",
+      "title_it": "Muore a 96 anni Clint Eastwood, attore e regista icona di Hollywood",
+      "content_hash": "0d56d5d838e8ee6c",
+      "title_tokens": "attore clint eastwood hollywood icona muore regista",
+      "all_tokens": "100 attore baby clint dollar eastwood eroe famiglia film hollywood icona million morto muore oscar portavoce regista ridefinito riferito times unforgiven vinto western york",
+      "update_count": 0
+    },
+    {
+      "key": "0ac61411d35fa97b",
+      "url_norm": "https://www.politico.eu/podcast/berlin-playbook-podcast/wie-kommt-die-deutsche-wirtschaft-aus-der-krise",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 06:00 CET",
+      "published_iso": "2026-12-23T06:00:00",
+      "title_orig": "Wie kommt die deutsche Wirtschaft aus der Krise?",
+      "title_it": "Come esce l’economia tedesca dalla crisi?",
+      "content_hash": "315c2c435a77f833",
+      "title_tokens": "aus crisi der deutsche die economia esce kommt krise tedesca wie wirtschaft",
+      "all_tokens": "antwort auf aus bemerkenswerte bundesregierung cancelliera cerca china comune concorrenza condizioni crisi dell dem der deutsche die distribuzione drohender druck economia ein eine einer esce europa evidente federale forte gemeinsamen governo imminente industria industrie kanzler katherina kommt krise marktmacht massiv mercato mettendo ministro nach notevole offenbart pechino pekings potere pressione reiche risposta rollenverteilung ruoli schock setzen shock sich sleali stanno sucht tedesca und unfaire unter von wettbewerbsbedingungen wie wirtschaft wirtschaftsministerin während zwischen",
+      "update_count": 0
+    },
+    {
+      "key": "9d5b2dd005b36972",
+      "url_norm": "https://www.techmeme.com/261222/p55",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 06:00 CET",
+      "published_iso": "2026-12-23T06:00:00",
+      "title_orig": "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (Carly Page/The Register)",
+      "title_it": "Ivanti mette offline l'intera piattaforma IT Service Management (ITSM) ospitata sul cloud dopo che un attacco basato sull'intelligenza artificiale ha consentito agli hacker di accedere alle credenziali IT dei clienti (Carly Page/The Register)",
+      "content_hash": "a042214740425771",
+      "title_tokens": "accedere access artificiale attacco attack basato carly clienti cloud consentito credentials credenziali customers entire gives hacker hackers hosted intelligenza intera itsm ivanti management mette offline ospitata page piattaforma platform powered register service sull",
+      "all_tokens": "accedere access ambienti application applicazione artificiale attacco attack basato carly clienti cloud consentito credentials credenziali customers dell entire environments frugare gives hacker hackers hosted intelligenza intera itsm ivanti management mette microsoft offline ospitata page piattaforma platform powered register restoration rifle ripristino rubate service servizio stolen sull tempistica timeline used utilizzate",
+      "update_count": 0
+    },
+    {
+      "key": "c13b0e4667aff741",
+      "url_norm": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 06:00 CET",
+      "published_iso": "2026-12-23T06:00:00",
+      "title_orig": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+      "title_it": "Il rapporto sul “matrimonio” di OpenAI mostra i rischi dell’umanizzazione dell’IA, dicono gli esperti",
+      "content_hash": "615cd22a5b7765ce",
+      "title_tokens": "dell esperti experts humanizing matrimonio mostra openai rapporto rischi risks shows umanizzazione wedding",
+      "all_tokens": "answers artificiale cose dell esperti essa experts fiducia humanizing influenzare intelligenza limiti limits male matrimonio mostra obscure openai oscurare oversees people persone quando rapporto rischi risks risponde sets shape shows sostengono stabilisce supervisiona things trust umanizzazione uso vanno wedding wrong",
       "update_count": 0
     }
   ]

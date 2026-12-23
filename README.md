@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026
-### «L’UE è a corto di opzioni per respingere i freni alle esportazioni di chip; L’Italia riapre un oscuro caso della Guerra Fredda: l’omicidio · Trump afferma che il disegno di legge sull'esportazione di chip»
+### «Come esce l’economia tedesca dalla crisi?; L’UE è a corto di opzioni per respingere i freni alle esportazioni · Trump afferma che il disegno di legge sull'esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-23 06:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Muore a 96 anni Clint Eastwood, attore e regista icona di Hollywood](https://it.euronews.com/2026/12/23/muore-a-96-anni-clint-eastwood-attore-e-regista-icona-di-hollywood)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** L'attore e regista è morto, ha riferito un portavoce della famiglia al New York Times. Con oltre 100 film, ha ridefinito l'eroe western e vinto Oscar per "Unforgiven" e "Million Dollar Baby".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Unione Europea & Policy` [Come esce l’economia tedesca dalla crisi?](https://www.politico.eu/podcast/berlin-playbook-podcast/wie-kommt-die-deutsche-wirtschaft-aus-der-krise/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** L’imminente “China Shock 2.0” e condizioni di concorrenza sleali stanno mettendo l’industria tedesca sotto forte pressione. Mentre l'Europa cerca una risposta comune al potere di mercato di Pechino, nel governo federale è evidente una notevole distribuzione dei ruoli tra la Cancelliera e il Ministro dell'Economia Katherina Reiche. Come quello dell'UE...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Ivanti mette offline l'intera piattaforma IT Service Management (ITSM) ospitata sul cloud dopo che un attacco basato sull'intelligenza artificiale ha consentito agli hacker di accedere alle credenziali IT dei clienti (Carly Page/The Register)](https://www.techmeme.com/261222/p55#a261222p55)** — *(Techmeme)*
+  - 📌 **Sintesi:** Carly Page / The Register: Ivanti mette offline l'intera piattaforma IT Service Management (ITSM) ospitata sul cloud dopo che un attacco basato sull'intelligenza artificiale ha consentito agli hacker di accedere alle credenziali IT dei clienti: credenziali dell'applicazione rubate utilizzate per frugare negli ambienti Microsoft dei clienti, senza tempistica per il ripristino del servizio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [Il rapporto sul “matrimonio” di OpenAI mostra i rischi dell’umanizzazione dell’IA, dicono gli esperti](https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Gli esperti sostengono che l’umanizzazione dell’intelligenza artificiale può influenzare la fiducia delle persone in essa e oscurare chi ne stabilisce i limiti, ne supervisiona l’uso e risponde quando le cose vanno male.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-23 05:00 CET`_
