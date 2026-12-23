@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026
 ### «Come esce l’economia tedesca dalla crisi?; L’UE è a corto di opzioni per respingere i freni alle esportazioni · Trump afferma che il disegno di legge sull'esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-23 11:00 CET`_
+
+- **[1] `📈 Economia & Mercati` `🔄 AGGIORNAMENTO` [Niente più barbabietole, rischia la chiusura l’ultimo zuccherificio rimasto in Italia](https://www.ilsole24ore.com/art/niente-piu-barbabietole-rischia-chiusura-l-ultimo-zuccherificio-rimasto-italia-AJNKeduC)** — *(Il Sole 24 Ore)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-23 09:00 CET).
+  - 📌 **Sintesi:** Tra cambiamento climatico e boom dei costi energetici produzione non più sostenibile. Corsa contro il tempo per evitare la chiusura dell’impianto e salvare 200 posti di lavoro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Lula indagato per presunto abuso di potere in campagna elettorale](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/lula-indagato-per-presunto-abuso-di-potere-in-campagna-elettorale_e6760c01-2cca-47c2-9700-15aad175a4c4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La magistratura ha accolto due denunce presentate dall'opposizione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🧬 Scienza & Scoperte` ["Tutti potrebbero diventare un investigatore privato": il capo della ricerca di Google spiega come l'intelligenza artificiale sta cambiando la scienza](https://www.nature.com/articles/d41586-026-04157-x)** — *(Nature Research)*
+  - 📌 **Sintesi:** Yossi Matias sostiene che i sistemi accademici dovranno adattarsi al modo in cui l’intelligenza artificiale sta accelerando la scoperta.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💶 Macro & Finanza UE` [Fondo Italiano d'Investimento scommette sul Pesto di Pra', acquisito il 60%](https://www.ansa.it/sito/notizie/economia/2026/12/23/fondo-italiano-dinvestimento-scommette-sul-pesto-di-pra-acquisito-il-60_016a348e-454f-4cd2-ae89-86d2412b1c48.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Nuove serre hi-tech e stabilimento per ampliare produzione, accelera su estero
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-23 10:00 CET`_

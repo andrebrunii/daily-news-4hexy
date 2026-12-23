@@ -708,7 +708,10 @@
     "4f2d197ea24af109": "2026-12-23",
     "708d4f2560a2f32d": "2026-12-23",
     "12638d929d0bff3e": "2026-12-23",
-    "3ed4b6c890bc5cda": "2026-12-23"
+    "3ed4b6c890bc5cda": "2026-12-23",
+    "3e9659269c29416e": "2026-12-23",
+    "b4409116d6c54942": "2026-12-23",
+    "3df2f1987e8ee616": "2026-12-23"
   },
   "stories": [
     {
@@ -9711,14 +9714,14 @@
       "key": "d5ae1fc78d62c2fb",
       "url_norm": "https://www.ilsole24ore.com/art/niente-piu-barbabietole-rischia-chiusura-l-ultimo-zuccherificio-rimasto-italia-ajnkeduc",
       "date": "2026-12-23",
-      "published_at": "2026-12-23 09:00 CET",
-      "published_iso": "2026-12-23T09:00:00",
+      "published_at": "2026-12-23 11:00 CET",
+      "published_iso": "2026-12-23T11:00:00",
       "title_orig": "Niente più barbabietole, rischia la chiusura l’ultimo zuccherificio rimasto in Italia",
       "title_it": "Niente più barbabietole, rischia la chiusura l’ultimo zuccherificio rimasto in Italia",
-      "content_hash": "e2f2421edd6ce8f8",
+      "content_hash": "1cf48118f01bb730",
       "title_tokens": "barbabietole chiusura italia niente rimasto rischia ultimo zuccherificio",
-      "all_tokens": "5mila barbabietola barbabietole chiusura coltivare corsa dell ettari evitare fino gennaio individuare infatti italia niente rimasto rischia tempo ultimo zuccherificio zucchero",
-      "update_count": 0
+      "all_tokens": "200 5mila barbabietola barbabietole boom cambiamento chiusura climatico coltivare corsa costi dell energetici ettari evitare fino gennaio impianto individuare infatti italia lavoro niente posti produzione rimasto rischia salvare sostenibile tempo ultimo zuccherificio zucchero",
+      "update_count": 1
     },
     {
       "key": "a7063654735e2ef7",
@@ -9796,6 +9799,45 @@
       "content_hash": "9200c9e120b12974",
       "title_tokens": "agenti body checking controllare controllo england errori errors financial galles inghilterra officers organo oversight police policeai polizia risparmiato robert saved software spent tempo times transcription trascorso trascrizione using utilizzano wales wright",
       "all_tokens": "agenti automated automatizzati body checking controllare controllo documenti documents england errori errors financial galles inghilterra officers organo oversight police policeai polizia presenza risparmiano risparmiato robert save saved software spend spent technology tecnologia tempo times transcription trascorrono trascorso trascrizione using utilizzando utilizzano verificare verifying wales wright",
+      "update_count": 0
+    },
+    {
+      "key": "3e9659269c29416e",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/lula-indagato-per-presunto-abuso-di-potere-in-campagna-elettorale_e6760c01-2cca-47c2-9700-15aad175a4c4.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 11:00 CET",
+      "published_iso": "2026-12-23T11:00:00",
+      "title_orig": "Lula indagato per presunto abuso di potere in campagna elettorale",
+      "title_it": "Lula indagato per presunto abuso di potere in campagna elettorale",
+      "content_hash": "1f3524a8bc316967",
+      "title_tokens": "abuso campagna elettorale indagato lula potere presunto",
+      "all_tokens": "abuso accolto campagna dall denunce due elettorale indagato lula magistratura opposizione potere presentate presunto",
+      "update_count": 0
+    },
+    {
+      "key": "b4409116d6c54942",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04157-x",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 11:00 CET",
+      "published_iso": "2026-12-23T11:00:00",
+      "title_orig": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "title_it": "\"Tutti potrebbero diventare un investigatore privato\": il capo della ricerca di Google spiega come l'intelligenza artificiale sta cambiando la scienza",
+      "content_hash": "45c79cbc6cb8db6f",
+      "title_tokens": "artificiale become cambiando capo changing chief diventare everybody google intelligenza investigatore potrebbero privato research ricerca science scienza spiega sta",
+      "all_tokens": "academic accademici accelerando accelerating adapt adattarsi artificial artificiale become cambiando capo changing chief discovery diventare dovranno everybody google intelligence intelligenza investigatore matias modo need potrebbero privato research ricerca science scienza scoperta sistemi sostiene spiega sta systems ways yossi",
+      "update_count": 0
+    },
+    {
+      "key": "3df2f1987e8ee616",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/23/fondo-italiano-dinvestimento-scommette-sul-pesto-di-pra-acquisito-il-60_016a348e-454f-4cd2-ae89-86d2412b1c48.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 11:00 CET",
+      "published_iso": "2026-12-23T11:00:00",
+      "title_orig": "Fondo Italiano d'Investimento scommette sul Pesto di Pra', acquisito il 60%",
+      "title_it": "Fondo Italiano d'Investimento scommette sul Pesto di Pra', acquisito il 60%",
+      "content_hash": "4f920b32a6c75965",
+      "title_tokens": "acquisito fondo investimento italiano pesto pra scommette",
+      "all_tokens": "accelera acquisito ampliare estero fondo investimento italiano pesto pra produzione scommette serre stabilimento tech",
       "update_count": 0
     }
   ]
