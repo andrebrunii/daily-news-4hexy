@@ -731,7 +731,11 @@
     "b907aeb786fad7b4": "2026-12-23",
     "c2990a1a75c2d4fa": "2026-12-23",
     "2c8c508d742f983b": "2026-12-23",
-    "f0ab2683635b84bc": "2026-12-23"
+    "f0ab2683635b84bc": "2026-12-23",
+    "7159bd2c8926dd59": "2026-12-23",
+    "77bc0a15fd585ef9": "2026-12-23",
+    "55b405a80b9deca4": "2026-12-23",
+    "8272b6457c6f87bf": "2026-12-23"
   },
   "stories": [
     {
@@ -9682,14 +9686,14 @@
       "key": "4345e86ee265092d",
       "url_norm": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
       "date": "2026-12-23",
-      "published_at": "2026-12-23 13:00 CET",
-      "published_iso": "2026-12-23T13:00:00",
+      "published_at": "2026-12-23 17:00 CET",
+      "published_iso": "2026-12-23T17:00:00",
       "title_orig": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-      "title_it": "Ucraina, missili russi su Kiev prima della tregua di Natale: almeno 10 morti",
-      "content_hash": "e5893eb59e0a6a4c",
-      "title_tokens": "aerei air almeno attacchi ceasefire cessate christmas eve fuoco kiev kill least missili morti natale persone russi russian sette seven strikes tregua uccidono ucraina ukraine vigilia",
-      "all_tokens": "aerei air almeno attacchi attacks balistici begin bridges capitale ceasefire ceasefires cessate christmas colpita dove due elettricità eve fuoco hour hours inizio intensificato interruzioni kiev kill lanciato least missili morte morti mosca natale persone ponti precedenti primo provocando quasi riscaldamento russi russian sei sette seven sides stepped strikes three tre tregua uccidono ucraina ukraine vigilia zaporizhzhia",
-      "update_count": 1
+      "title_it": "Attacchi russi uccidono almeno 14 persone in Ucraina mentre si avvicina il cessate il fuoco di Natale",
+      "content_hash": "0f695e416b5441fa",
+      "title_tokens": "aerei air almeno approaches attacchi avvicina ceasefire cessate christmas eve fuoco kiev kill least missili morti natale persone russi russian sette seven strikes tregua uccidono ucraina ukraine vigilia",
+      "all_tokens": "aerei air almeno approaches attacchi attacco attack attacks avvicina balistici begin bridges capitale ceasefire ceasefires cessate christmas colpita corrente cut daughters dove due elettricità eve figlie fuoco hour hours include inizio intensificato interruzioni kiev kill killed kyiv lanciato least madre migliaia missili morte morti mosca mother natale persone ponti power precedenti primo prolungato provocando quasi riscaldamento russi russian sei sette seven sides stepped strikes sustained tagliato thousands three tre tregua uccidono uccise ucraina ukraine vigilia zaporizhzhia",
+      "update_count": 2
     },
     {
       "key": "a663fc528e1065f7",
@@ -10118,6 +10122,45 @@
       "content_hash": "c130bf675f2bfb2e",
       "title_tokens": "2027 aumenta globale milioni produzione toyota veicoli",
       "all_tokens": "2027 aumenta globale ibridi milioni previsto produzione record toyota trainano unità veicoli",
+      "update_count": 0
+    },
+    {
+      "key": "77bc0a15fd585ef9",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/stubb-la-guerra-si-combatte-vicino-ai-nostri-confini_1923f7ec-45b1-49d9-9831-7a052565b9f0.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 17:00 CET",
+      "published_iso": "2026-12-23T17:00:00",
+      "title_orig": "Stubb, 'la guerra si combatte vicino ai nostri confini'",
+      "title_it": "Stubb, 'la guerra si combatte vicino ai nostri confini'",
+      "content_hash": "2682c5d0a25b8b08",
+      "title_tokens": "combatte confini guerra nostri stubb vicino",
+      "all_tokens": "abbattimento combatte confini corso finlandese guerra indagine nostri presidente sospetto stubb velivolo vicino",
+      "update_count": 0
+    },
+    {
+      "key": "55b405a80b9deca4",
+      "url_norm": "https://bigthink.com/books/hungarian-literature",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 17:00 CET",
+      "published_iso": "2026-12-23T17:00:00",
+      "title_orig": "Hungarian literature and the beauty of getting lost in translation",
+      "title_it": "La letteratura ungherese e la bellezza di perdersi nella traduzione",
+      "content_hash": "e79887a1f0926010",
+      "title_tokens": "beauty bellezza getting hungarian letteratura literature lost perdersi traduzione translation ungherese",
+      "all_tokens": "adventurous america avventurosi basically beauty bellezza capirti choose collaterale cresciuto effect effetto english eppure feeling foreigners getting grew having hungarian imparare inglese interessante interesting language learn letteratura lingua literature live lost madre mai mother myself nessuno never nobody parlando parlo perdersi possa quando really sceglieranno sensazione sense side sostanzialmente speak speaking stranieri tongue traduco traduzione translate translation understand ungherese unica unique vaga vague veramente vivo",
+      "update_count": 0
+    },
+    {
+      "key": "8272b6457c6f87bf",
+      "url_norm": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 17:00 CET",
+      "published_iso": "2026-12-23T17:00:00",
+      "title_orig": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "title_it": "Il trionfo di Starship in Texas questa settimana è una vittoria anche per la NASA",
+      "content_hash": "27b2babe1751c396",
+      "title_tokens": "nasa settimana starship texas trionfo triumph victory vittoria",
+      "all_tokens": "absurd assurdo bisogno lander lunar lunare nasa needs potrebbe settimana starship succeed successo texas trionfo triumph victory vittoria",
       "update_count": 0
     }
   ]

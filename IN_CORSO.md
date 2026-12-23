@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-23 17:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Attacchi russi uccidono almeno 14 persone in Ucraina mentre si avvicina il cessate il fuoco di Natale](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-23 13:00 CET).
+  - 📌 **Sintesi:** Tra le persone uccise ci sono una madre e le sue due figlie a Zaporizhzhia, mentre un attacco prolungato a Kiev ha tagliato la corrente a migliaia di persone.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌍 Geopolitica & Mondo` [Stubb, 'la guerra si combatte vicino ai nostri confini'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/stubb-la-guerra-si-combatte-vicino-ai-nostri-confini_1923f7ec-45b1-49d9-9831-7a052565b9f0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Presidente finlandese dopo l'abbattimento di un velivolo sospetto, 'in corso un'indagine'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [La letteratura ungherese e la bellezza di perdersi nella traduzione](https://bigthink.com/books/hungarian-literature/)** — *(Big Think)*
+  - 📌 **Sintesi:** Sono cresciuto parlando ungherese, una lingua che solo gli stranieri più avventurosi sceglieranno di imparare. Un effetto collaterale interessante di avere una lingua madre così unica è la vaga sensazione che nessuno possa veramente capirti. Quando parlo in inglese – vivo in America – sostanzialmente mi traduco in inglese. Eppure, ho la sensazione che non ho mai...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `💻 Tecnologia & Cyber` [Il trionfo di Starship in Texas questa settimana è una vittoria anche per la NASA](https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Starship potrebbe essere un assurdo lander lunare, ma la NASA ne ha bisogno per avere successo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-23 16:00 CET`_
