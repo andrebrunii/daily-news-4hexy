@@ -719,7 +719,11 @@
     "0cf93d4e28205bd4": "2026-12-23",
     "3439a0186b968ad3": "2026-12-23",
     "03b7c842183810bb": "2026-12-23",
-    "bb37b172e476321a": "2026-12-23"
+    "bb37b172e476321a": "2026-12-23",
+    "5229508b239461e4": "2026-12-23",
+    "13ae674dc132b672": "2026-12-23",
+    "7a63d964622d5b53": "2026-12-23",
+    "b3eb48413a39acdb": "2026-12-23"
   },
   "stories": [
     {
@@ -9937,6 +9941,71 @@
       "content_hash": "1c5c7ed6b0ea6c03",
       "title_tokens": "centrale comuni disponibilità nucleare ospitare pichetto regioni",
       "all_tokens": "aree centrale comuni disponibilità manifestata ministro nucleare ospitare paese pichetto regioni sensibili",
+      "update_count": 0
+    },
+    {
+      "key": "0cf93d4e28205bd4",
+      "url_norm": "https://it.euronews.com/2026/12/23/ucraina-missili-russi-su-kiev-prima-della-tregua-di-natale-almeno-10-morti",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 13:00 CET",
+      "published_iso": "2026-12-23T13:00:00",
+      "title_orig": "Ucraina, missili russi su Kiev prima della tregua di Natale: almeno 10 morti",
+      "title_it": "Ucraina, missili russi su Kiev prima della tregua di Natale: almeno 10 morti",
+      "content_hash": "e5893eb59e0a6a4c",
+      "title_tokens": "almeno kiev missili morti natale russi tregua ucraina",
+      "all_tokens": "almeno balistici capitale colpita dove elettricità interruzioni kiev lanciato missili morte morti mosca natale persone provocando quasi riscaldamento russi sei tregua ucraina zaporizhzhia",
+      "update_count": 0
+    },
+    {
+      "key": "5229508b239461e4",
+      "url_norm": "https://www.ilpost.it/2026/12/23/argentina-kirchner-milei",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 14:00 CET",
+      "published_iso": "2026-12-23T14:00:00",
+      "title_orig": "In Argentina Cristina Kirchner non vuole farsi da parte",
+      "title_it": "In Argentina Cristina Kirchner non vuole farsi da parte",
+      "content_hash": "18477e2b0becc9d0",
+      "title_tokens": "argentina cristina farsi kirchner vuole",
+      "all_tokens": "argentina bel candidarsi cedere cristina destra farsi kirchner leadership milei movimento ostina peronista presidente vantaggio vuole",
+      "update_count": 0
+    },
+    {
+      "key": "13ae674dc132b672",
+      "url_norm": "https://it.euronews.com/2026/12/23/raid-pakistani-in-afghanistan-kabul-denuncia-12-civili-uccisi-islamabad-parla-di-19-milita",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 14:00 CET",
+      "published_iso": "2026-12-23T14:00:00",
+      "title_orig": "Raid pakistani in Afghanistan: Kabul denuncia 12 civili uccisi, Islamabad parla di 19 militanti",
+      "title_it": "Raid pakistani in Afghanistan: Kabul denuncia 12 civili uccisi, Islamabad parla di 19 militanti",
+      "content_hash": "b2ca3c538b6312bd",
+      "title_tokens": "afghanistan civili denuncia islamabad kabul militanti pakistani parla raid uccisi",
+      "all_tokens": "afghanistan assalto attacchi aumentano bilanci civili danno denuncia discordanti due islamabad kabul militanti minerario mortale paesi pakistan pakistani parla progetto raid tensioni uccisi ultimi vittime",
+      "update_count": 0
+    },
+    {
+      "key": "7a63d964622d5b53",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 14:00 CET",
+      "published_iso": "2026-12-23T14:00:00",
+      "title_orig": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "title_it": "L’amministratore di Trump cita BAAJA per respingere la causa sui cimiteri della tribù di Washington",
+      "content_hash": "bcd7041f22872a18",
+      "title_tokens": "admin amministratore baaja burial causa cimiteri cita cites dismiss grounds lawsuit respingere tribe tribù trump washington",
+      "all_tokens": "admin amministratore ancestral ancestrali baaja burial case causa cimiteri cita cites cultural culturali damaged danneggiato dismiss effect entrasse filed grounds intentato lands law lawsuit legge lummi mesi months nation remains resources respingere resti risorse telecom telecomunicazioni terre tribe tribù trump vigore washington went",
+      "update_count": 0
+    },
+    {
+      "key": "b3eb48413a39acdb",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/23/per-natale-boom-dellusato-4.500-le-aziende-del-vintage_6f280efa-e048-4626-b980-293feb3f6551.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 14:00 CET",
+      "published_iso": "2026-12-23T14:00:00",
+      "title_orig": "Per Natale boom dell'usato, 4.500 le aziende del vintage",
+      "title_it": "Per Natale boom dell'usato, 4.500 le aziende del vintage",
+      "content_hash": "8b0e65ad902fe159",
+      "title_tokens": "500 aziende boom dell natale usato vintage",
+      "all_tokens": "500 accessori aziende boom comparto dell metà natale unioncamere usato valgono vestiti vintage",
       "update_count": 0
     }
   ]

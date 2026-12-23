@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026
 ### «Come esce l’economia tedesca dalla crisi?; L’UE è a corto di opzioni per respingere i freni alle esportazioni · Trump afferma che il disegno di legge sull'esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-23 14:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [In Argentina Cristina Kirchner non vuole farsi da parte](https://www.ilpost.it/2026/12/23/argentina-kirchner-milei/)** — *(Il Post)*
+  - 📌 **Sintesi:** L'ex presidente peronista non può candidarsi ma si ostina a non cedere la leadership del suo movimento: per la destra di Milei è un bel vantaggio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Cronaca Europea` [Raid pakistani in Afghanistan: Kabul denuncia 12 civili uccisi, Islamabad parla di 19 militanti](https://it.euronews.com/2026/12/23/raid-pakistani-in-afghanistan-kabul-denuncia-12-civili-uccisi-islamabad-parla-di-19-milita)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Gli ultimi attacchi aumentano le tensioni tra i due Paesi dopo un assalto mortale a un progetto minerario in Pakistan, mentre le parti danno bilanci discordanti delle vittime
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💻 Tecnologia & Cyber` [L’amministratore di Trump cita BAAJA per respingere la causa sui cimiteri della tribù di Washington](https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Lummi Nation ha intentato causa 7 mesi prima che la legge entrasse in vigore dopo che le telecomunicazioni avevano danneggiato resti e risorse culturali nelle terre ancestrali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `💶 Macro & Finanza UE` [Per Natale boom dell'usato, 4.500 le aziende del vintage](https://www.ansa.it/sito/notizie/economia/2026/12/23/per-natale-boom-dellusato-4.500-le-aziende-del-vintage_6f280efa-e048-4626-b980-293feb3f6551.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Unioncamere, vestiti e accessori valgono la metà del comparto
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-23 13:00 CET`_
