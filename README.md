@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026
 ### «Come esce l’economia tedesca dalla crisi?; L’UE è a corto di opzioni per respingere i freni alle esportazioni · Trump afferma che il disegno di legge sull'esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-23 08:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Media, due morti e 18 feriti in un massiccio attacco russo su Kiev](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/media-due-morti-e-18-feriti-in-un-massiccio-attacco-russo-su-kiev_0491cc16-ad65-4ab3-ba3f-43d954a8a0f2.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Danneggiati edifici e infrastrutture. Raid prima della tregua di Natale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Attacchi aerei russi uccidono almeno sette persone in Ucraina alla vigilia del cessate il fuoco di Natale](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Nelle ore precedenti l’inizio del primo dei tre cessate il fuoco di 48 ore, le due parti hanno intensificato gli attacchi anche ai ponti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🏦 Mercati Globali` [Gli investimenti folli di Nvidia da 70 miliardi di dollari nel 2026 accrescono la dipendenza delle aziende di intelligenza artificiale dai produttori di chip](https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Al gigante dei chip è stato dato il soprannome di “banca centrale dell’intelligenza artificiale”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🤖 IA & Frontiera Tech` [Anthropic afferma che la sua iniziativa OSS Scanner ha iscritto 594 progetti open source e inviato 85.077 report sulle vulnerabilità, con i manutentori che hanno risolto 21.337 problemi (Anthropic)](https://www.techmeme.com/261223/p1#a261223p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Anthropic: Anthropic afferma che la sua iniziativa OSS Scanner ha registrato 594 progetti open source e inviato 85.077 report sulle vulnerabilità, con i manutentori che hanno applicato patch a 21.337 problemi — A ottobre abbiamo rilasciato OSS Scanner, uno strumento gratuito e opzionale che utilizza i nostri modelli più capaci per trovare vulnerabilità nei progetti open source e suggerire patch.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-23 07:00 CET`_

@@ -696,7 +696,11 @@
     "a45d0f383d66e059": "2026-12-23",
     "fc5f1791280c9f3b": "2026-12-23",
     "c166ea7e46fedd8b": "2026-12-23",
-    "42658b9da9fee60f": "2026-12-23"
+    "42658b9da9fee60f": "2026-12-23",
+    "76e4e28263f9be6c": "2026-12-23",
+    "4345e86ee265092d": "2026-12-23",
+    "a663fc528e1065f7": "2026-12-23",
+    "dea85825886e2518": "2026-12-23"
   },
   "stories": [
     {
@@ -9628,6 +9632,58 @@
       "content_hash": "5b7f98b92ccf85fd",
       "title_tokens": "artigianato cdm definitivo legge libera quadro riforma sull",
       "all_tokens": "artigianato attesa cdm definitivo legge libera momento quadro riforma storico sull urso",
+      "update_count": 0
+    },
+    {
+      "key": "76e4e28263f9be6c",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/media-due-morti-e-18-feriti-in-un-massiccio-attacco-russo-su-kiev_0491cc16-ad65-4ab3-ba3f-43d954a8a0f2.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 08:00 CET",
+      "published_iso": "2026-12-23T08:00:00",
+      "title_orig": "Media, due morti e 18 feriti in un massiccio attacco russo su Kiev",
+      "title_it": "Media, due morti e 18 feriti in un massiccio attacco russo su Kiev",
+      "content_hash": "ba1d0108359190f8",
+      "title_tokens": "attacco due feriti kiev massiccio media morti russo",
+      "all_tokens": "attacco danneggiati due edifici feriti infrastrutture kiev massiccio media morti natale raid russo tregua",
+      "update_count": 0
+    },
+    {
+      "key": "4345e86ee265092d",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 08:00 CET",
+      "published_iso": "2026-12-23T08:00:00",
+      "title_orig": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "title_it": "Attacchi aerei russi uccidono almeno sette persone in Ucraina alla vigilia del cessate il fuoco di Natale",
+      "content_hash": "552b996165586e47",
+      "title_tokens": "aerei air almeno attacchi ceasefire cessate christmas eve fuoco kill least natale persone russi russian sette seven strikes uccidono ucraina ukraine vigilia",
+      "all_tokens": "aerei air almeno attacchi attacks begin bridges ceasefire ceasefires cessate christmas due eve fuoco hour hours inizio intensificato kill least natale persone ponti precedenti primo russi russian sette seven sides stepped strikes three tre uccidono ucraina ukraine vigilia",
+      "update_count": 0
+    },
+    {
+      "key": "a663fc528e1065f7",
+      "url_norm": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 08:00 CET",
+      "published_iso": "2026-12-23T08:00:00",
+      "title_orig": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "title_it": "Gli investimenti folli di Nvidia da 70 miliardi di dollari nel 2026 accrescono la dipendenza delle aziende di intelligenza artificiale dai produttori di chip",
+      "content_hash": "ac57bf90274fe5b4",
+      "title_tokens": "2026 accrescono artificiale aziende billion chip chipmaker companies deepens dipendenza dollari folli intelligenza investimenti investment miliardi nvidia produttori reliance spree",
+      "all_tokens": "2026 accrescono artificiale aziende banca bank billion central centrale chip chipmaker companies dato deepens dell dipendenza dollari folli giant gigante given intelligenza investimenti investment miliardi nickname nvidia produttori reliance soprannome spree",
+      "update_count": 0
+    },
+    {
+      "key": "dea85825886e2518",
+      "url_norm": "https://www.techmeme.com/261223/p1",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 08:00 CET",
+      "published_iso": "2026-12-23T08:00:00",
+      "title_orig": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues (Anthropic)",
+      "title_it": "Anthropic afferma che la sua iniziativa OSS Scanner ha iscritto 594 progetti open source e inviato 85.077 report sulle vulnerabilità, con i manutentori che hanno risolto 21.337 problemi (Anthropic)",
+      "content_hash": "51296bd1d4c71d96",
+      "title_tokens": "077 337 594 anthropic enrolled initiative iniziativa inviato iscritto issues maintainers manutentori open oss patching problemi progetti projects risolto scanner sent source vulnerability vulnerabilità",
+      "all_tokens": "077 337 594 anthropic applicato capable capaci enrolled find free gratuito initiative iniziativa inviato iscritto issues maintainers manutentori modelli models nostri october open opt opzionale oss ottobre patch patches patching problemi progetti projects registrato released rilasciato risolto scanner sent source strumento suggerire suggest tool trovare uses utilizza vulnerabilities vulnerability vulnerabilità",
       "update_count": 0
     }
   ]
