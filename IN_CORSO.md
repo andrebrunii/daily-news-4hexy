@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-23 12:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Il numero delle persone morte a causa dell’esplosione in Serbia è passato da 16 a 20](https://www.ilpost.it/2026/12/22/esplosione-serbia-persone-morte-20/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Cronaca Europea` [Mobilità del lavoro nell'Unione europea, una risorsa chiave per l'economia europea](https://it.euronews.com/2026/12/23/mobilita-del-lavoro-nellunione-europea-una-risorsa-chiave-per-leconomia-europea)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** L'Europa vuole rafforzare la mobilità transfrontaliera, ancora bassa. Ciò pesa sull'economia del blocco, mentre la popolazione in età lavorativa dovrebbe calare del 13% entro il 2060
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `⚡ Futuro & Deep Tech` [Le tecniche di questo astrofisico potrebbero rivelare le primissime stelle](https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Seiji Fujimoto è arrivato a Copenaghen nel pieno dell'inverno del 2019, poco prima dello scoppio della pandemia di covid-19. Con solo poche ore di luce solare al giorno, è stata una transizione snervante dalla sua casa in Giappone. “Avevo molta paura”, dice. "Non conoscevo nessuno." Ma era qui, come post-dottorato...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💶 Macro & Finanza UE` [Edison e Zelestra, progetto Bess in Campania](https://www.ansa.it/sito/notizie/economia/2026/12/23/edison-e-zelestra-progetto-bess-in-campania_2d55a42e-f261-422d-9d5e-cf4e9388c257.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Costruiscono un sistema di accumulo energetico a batterie da 100 MW / 400 MWh
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-23 11:00 CET`_
