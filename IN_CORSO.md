@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-23 09:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Stonehenge, druidi e visitatori salutano la prima alba dopo il solstizio d'inverno](https://it.euronews.com/video/2026/12/23/stonehenge-druidi-e-visitatori-salutano-la-prima-alba-dopo-il-solstizio-dinverno)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Druidi e visitatori hanno accolto il primo sorgere del sole dopo il solstizio d’inverno a Stonehenge con canti, rituali e riflessioni sulla rinascita e giorni più luminosi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [Niente più barbabietole, rischia la chiusura l’ultimo zuccherificio rimasto in Italia](https://www.ilsole24ore.com/art/niente-piu-barbabietole-rischia-chiusura-l-ultimo-zuccherificio-rimasto-italia-AJNKeduC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** È corsa contro il tempo per evitare la chiusura dell’ultimo zuccherificio d’Italia. C’è tempo, infatti, fino al 16 gennaio per individuare i 5mila ettari da coltivare a barbabietola da zucchero...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Le prove più convincenti contro la materia oscura sono semplicemente svanite](https://bigthink.com/starts-with-a-bang/evidence-against-dark-matter-evaporated/)** — *(Big Think)*
+  - 📌 **Sintesi:** Anche se mettiamo insieme tutto ciò che sappiamo sulla materia normale dell’Universo – stelle, pianeti, gas, polvere, buchi neri, plasma e altro – i conti del cosmo semplicemente non tornano. Se si include solo la materia normale e si calcola ciò che ci aspettiamo che accada secondo la nostra teoria della gravità, tutti i tipi di fenomeni mostrano una discrepanza tra teoria e osservazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[4] `💶 Macro & Finanza UE` [Intermarine e Leonardo vendono il sesto 'cacciamine' alla Marina Militare](https://www.ansa.it/sito/notizie/economia/2026/12/23/intermarine-e-leonardo-vendono-il-sesto-cacciamine-alla-marina-militare_39bf31dc-1e68-467c-bb97-6105e13e1a34.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Navi specializzate nella bonifica delle aree minate e sorveglianza infrastrutture critiche
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-23 08:00 CET`_

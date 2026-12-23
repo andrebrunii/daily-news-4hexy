@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026
 ### «Come esce l’economia tedesca dalla crisi?; L’UE è a corto di opzioni per respingere i freni alle esportazioni · Trump afferma che il disegno di legge sull'esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--23_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-23 09:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Stonehenge, druidi e visitatori salutano la prima alba dopo il solstizio d'inverno](https://it.euronews.com/video/2026/12/23/stonehenge-druidi-e-visitatori-salutano-la-prima-alba-dopo-il-solstizio-dinverno)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Druidi e visitatori hanno accolto il primo sorgere del sole dopo il solstizio d’inverno a Stonehenge con canti, rituali e riflessioni sulla rinascita e giorni più luminosi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [Niente più barbabietole, rischia la chiusura l’ultimo zuccherificio rimasto in Italia](https://www.ilsole24ore.com/art/niente-piu-barbabietole-rischia-chiusura-l-ultimo-zuccherificio-rimasto-italia-AJNKeduC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** È corsa contro il tempo per evitare la chiusura dell’ultimo zuccherificio d’Italia. C’è tempo, infatti, fino al 16 gennaio per individuare i 5mila ettari da coltivare a barbabietola da zucchero...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Le prove più convincenti contro la materia oscura sono semplicemente svanite](https://bigthink.com/starts-with-a-bang/evidence-against-dark-matter-evaporated/)** — *(Big Think)*
+  - 📌 **Sintesi:** Anche se mettiamo insieme tutto ciò che sappiamo sulla materia normale dell’Universo – stelle, pianeti, gas, polvere, buchi neri, plasma e altro – i conti del cosmo semplicemente non tornano. Se si include solo la materia normale e si calcola ciò che ci aspettiamo che accada secondo la nostra teoria della gravità, tutti i tipi di fenomeni mostrano una discrepanza tra teoria e osservazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[4] `💶 Macro & Finanza UE` [Intermarine e Leonardo vendono il sesto 'cacciamine' alla Marina Militare](https://www.ansa.it/sito/notizie/economia/2026/12/23/intermarine-e-leonardo-vendono-il-sesto-cacciamine-alla-marina-militare_39bf31dc-1e68-467c-bb97-6105e13e1a34.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Navi specializzate nella bonifica delle aree minate e sorveglianza infrastrutture critiche
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-23 08:00 CET`_

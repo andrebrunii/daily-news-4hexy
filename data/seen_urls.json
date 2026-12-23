@@ -700,7 +700,11 @@
     "76e4e28263f9be6c": "2026-12-23",
     "4345e86ee265092d": "2026-12-23",
     "a663fc528e1065f7": "2026-12-23",
-    "dea85825886e2518": "2026-12-23"
+    "dea85825886e2518": "2026-12-23",
+    "01944acf46dfc994": "2026-12-23",
+    "d5ae1fc78d62c2fb": "2026-12-23",
+    "a7063654735e2ef7": "2026-12-23",
+    "44a82df5cddea739": "2026-12-23"
   },
   "stories": [
     {
@@ -9684,6 +9688,58 @@
       "content_hash": "51296bd1d4c71d96",
       "title_tokens": "077 337 594 anthropic enrolled initiative iniziativa inviato iscritto issues maintainers manutentori open oss patching problemi progetti projects risolto scanner sent source vulnerability vulnerabilità",
       "all_tokens": "077 337 594 anthropic applicato capable capaci enrolled find free gratuito initiative iniziativa inviato iscritto issues maintainers manutentori modelli models nostri october open opt opzionale oss ottobre patch patches patching problemi progetti projects registrato released rilasciato risolto scanner sent source strumento suggerire suggest tool trovare uses utilizza vulnerabilities vulnerability vulnerabilità",
+      "update_count": 0
+    },
+    {
+      "key": "01944acf46dfc994",
+      "url_norm": "https://it.euronews.com/video/2026/12/23/stonehenge-druidi-e-visitatori-salutano-la-prima-alba-dopo-il-solstizio-dinverno",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 09:00 CET",
+      "published_iso": "2026-12-23T09:00:00",
+      "title_orig": "Stonehenge, druidi e visitatori salutano la prima alba dopo il solstizio d'inverno",
+      "title_it": "Stonehenge, druidi e visitatori salutano la prima alba dopo il solstizio d'inverno",
+      "content_hash": "14b5a46000a8819d",
+      "title_tokens": "alba druidi inverno salutano solstizio stonehenge visitatori",
+      "all_tokens": "accolto alba canti druidi inverno luminosi primo riflessioni rinascita rituali salutano sole solstizio sorgere stonehenge visitatori",
+      "update_count": 0
+    },
+    {
+      "key": "d5ae1fc78d62c2fb",
+      "url_norm": "https://www.ilsole24ore.com/art/niente-piu-barbabietole-rischia-chiusura-l-ultimo-zuccherificio-rimasto-italia-ajnkeduc",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 09:00 CET",
+      "published_iso": "2026-12-23T09:00:00",
+      "title_orig": "Niente più barbabietole, rischia la chiusura l’ultimo zuccherificio rimasto in Italia",
+      "title_it": "Niente più barbabietole, rischia la chiusura l’ultimo zuccherificio rimasto in Italia",
+      "content_hash": "e2f2421edd6ce8f8",
+      "title_tokens": "barbabietole chiusura italia niente rimasto rischia ultimo zuccherificio",
+      "all_tokens": "5mila barbabietola barbabietole chiusura coltivare corsa dell ettari evitare fino gennaio individuare infatti italia niente rimasto rischia tempo ultimo zuccherificio zucchero",
+      "update_count": 0
+    },
+    {
+      "key": "a7063654735e2ef7",
+      "url_norm": "https://bigthink.com/starts-with-a-bang/evidence-against-dark-matter-evaporated",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 09:00 CET",
+      "published_iso": "2026-12-23T09:00:00",
+      "title_orig": "The strongest evidence against dark matter just evaporated",
+      "title_it": "Le prove più convincenti contro la materia oscura sono semplicemente svanite",
+      "content_hash": "675c0c136c031471",
+      "title_tokens": "against convincenti dark evaporated evidence materia matter oscura prove semplicemente strongest svanite",
+      "all_tokens": "accada add against aspettiamo black buchi calcola calculate ciò combine conti convincenti cosmo cosmos dark dell discrepanza display doesn dust evaporated everything evidence expect fenomeni gas gravity gravità happen holes include insieme know materia matter mettiamo mismatch mostrano neri normal normale nostra observation oscura osservazione phenomena pianeti planets plasma polvere prove sappiamo semplicemente sorts stars stelle strongest svanite teoria theory tipi tornano universe universo",
+      "update_count": 0
+    },
+    {
+      "key": "44a82df5cddea739",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/23/intermarine-e-leonardo-vendono-il-sesto-cacciamine-alla-marina-militare_39bf31dc-1e68-467c-bb97-6105e13e1a34.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 09:00 CET",
+      "published_iso": "2026-12-23T09:00:00",
+      "title_orig": "Intermarine e Leonardo vendono il sesto 'cacciamine' alla Marina Militare",
+      "title_it": "Intermarine e Leonardo vendono il sesto 'cacciamine' alla Marina Militare",
+      "content_hash": "ab918e3ef454f0e3",
+      "title_tokens": "cacciamine intermarine leonardo marina militare sesto vendono",
+      "all_tokens": "aree bonifica cacciamine critiche infrastrutture intermarine leonardo marina militare minate navi sesto sorveglianza specializzate vendono",
       "update_count": 0
     }
   ]
