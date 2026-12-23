@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 23 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--23-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-23 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Colombia, De La Espriella rinuncia alla riunione dello Scudo delle Americhe](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/colombia-de-la-espriella-rinuncia-alla-riunione-dello-scudo-delle-americhe_0d73d3b1-ed66-4c7e-99fe-75d7bb582c02.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il 29 dicembre da Trump andrà il vice Restrepo, il presidente resta nel Paese
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇪🇺 Unione Europea & Policy` [L’UE è a corto di opzioni per respingere i freni alle esportazioni di chip statunitensi](https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)** — *(Politico Europe)*
+  - 📌 **Sintesi:** Bruxelles non prevede ritorsioni immediate e spera ancora che il dialogo possa prevalere.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[3] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Trump afferma che “nessun piano immediato” per una nuova azione militare contro l’Iran](https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-23 01:00 CET).
+  - 📌 **Sintesi:** Trump ha parlato dopo il suo primo incontro con il primo ministro israeliano Gadi Eisenkot, poche ore dopo che Benjamin Netanyahu aveva sollecitato nuovi attacchi contro l’Iran.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: un comitato interagenzia ha suggerito 20-30 nomi per l'Entity List di Commerce nell'estate 2025, inclusa Megaspeed; Il commercio non ha intrapreso alcuna azione fino a novembre 2026 (Robbie Whelan/Wall Street Journal)](https://www.techmeme.com/261222/p51#a261222p51)** — *(Techmeme)*
+  - 📌 **Sintesi:** Robbie Whelan / Wall Street Journal: Fonti: un panel interagenzia ha suggerito 20-30 nomi per l'Entity List di Commerce nell'estate 2025, inclusa Megaspeed; Il commercio non ha intrapreso alcuna azione fino a novembre 2026: il comitato interagenzia ha raccomandato dozzine di aziende, ma i funzionari hanno ritardato l’azione, causando spaccature tra le agenzie
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-23 03:00 CET`_

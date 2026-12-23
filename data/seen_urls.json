@@ -680,7 +680,11 @@
     "05e107ad69003f70": "2026-12-23",
     "7a690ac1fedae0b4": "2026-12-23",
     "38962cad9d129998": "2026-12-23",
-    "c1c6bdefbd7a6e4d": "2026-12-23"
+    "c1c6bdefbd7a6e4d": "2026-12-23",
+    "9a9a8cea18908463": "2026-12-23",
+    "d1755818d55b1484": "2026-12-23",
+    "5f519b4035924dbb": "2026-12-23",
+    "42e71709c48b5428": "2026-12-23"
   },
   "stories": [
     {
@@ -9254,14 +9258,14 @@
       "key": "5cf746e15f682d42",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html",
       "date": "2026-12-23",
-      "published_at": "2026-12-23 01:00 CET",
-      "published_iso": "2026-12-23T01:00:00",
+      "published_at": "2026-12-23 04:00 CET",
+      "published_iso": "2026-12-23T04:00:00",
       "title_orig": "Trump, 'nessun piano immediato per l'Iran'",
-      "title_it": "Trump, 'nessun piano immediato per l'Iran'",
-      "content_hash": "3aa3fcf846a7525e",
-      "title_tokens": "immediato iran nessun piano trump",
-      "all_tokens": "cosa eisenkot immediato incontro iran nessun piano presidente succederà trump usa vediamo",
-      "update_count": 0
+      "title_it": "Trump afferma che “nessun piano immediato” per una nuova azione militare contro l’Iran",
+      "content_hash": "fd4a76cca6661474",
+      "title_tokens": "action against azione immediate immediato iran militare military nessun piano plan trump",
+      "all_tokens": "action against attacchi azione benjamin cosa eisenkot gadi hours immediate immediato incontro iran israeli israeliano meeting militare military minister ministro nessun netanyahu parlato piano plan poche presidente prime primo sollecitato spoke strikes succederà trump urged usa vediamo",
+      "update_count": 1
     },
     {
       "key": "44c33b3cbfbf80c5",
@@ -9404,6 +9408,45 @@
       "content_hash": "1aded776c387a63a",
       "title_tokens": "accorge defense difesa inside interno model modello mondo nordici nordics notice paesi rest resto total totale world",
       "all_tokens": "accorge alleati allies attacchi basato based cooperation cooperazione cyberattacks defense difesa informatici inside interno long lungo model modello mondo nato nordic nordici nordico nordics notice paesi preparation preparazione push resilience resilienza rest resto sabotage sabotaggi spingono studiare study term termine total totale world",
+      "update_count": 0
+    },
+    {
+      "key": "9a9a8cea18908463",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/colombia-de-la-espriella-rinuncia-alla-riunione-dello-scudo-delle-americhe_0d73d3b1-ed66-4c7e-99fe-75d7bb582c02.html",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 04:00 CET",
+      "published_iso": "2026-12-23T04:00:00",
+      "title_orig": "Colombia, De La Espriella rinuncia alla riunione dello Scudo delle Americhe",
+      "title_it": "Colombia, De La Espriella rinuncia alla riunione dello Scudo delle Americhe",
+      "content_hash": "ca9001aa7b2b289d",
+      "title_tokens": "americhe colombia espriella rinuncia riunione scudo",
+      "all_tokens": "americhe andrà colombia dicembre espriella paese presidente resta restrepo rinuncia riunione scudo trump vice",
+      "update_count": 0
+    },
+    {
+      "key": "d1755818d55b1484",
+      "url_norm": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 04:00 CET",
+      "published_iso": "2026-12-23T04:00:00",
+      "title_orig": "EU runs short of options to fend off US chip export curbs",
+      "title_it": "L’UE è a corto di opzioni per respingere i freni alle esportazioni di chip statunitensi",
+      "content_hash": "e568bbe7f793b103",
+      "title_tokens": "chip corto curbs esportazioni export fend freni options opzioni respingere runs short statunitensi",
+      "all_tokens": "brussels bruxelles chip corto curbs dialogo dialogue esportazioni export fend freni hopes immediate options opzioni plans possa prevail prevalere prevede respingere retaliation ritorsioni runs short spera statunitensi",
+      "update_count": 0
+    },
+    {
+      "key": "42e71709c48b5428",
+      "url_norm": "https://www.techmeme.com/261222/p51",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23 04:00 CET",
+      "published_iso": "2026-12-23T04:00:00",
+      "title_orig": "Sources: an interagency panel suggested 20-30 names for Commerce's Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 (Robbie Whelan/Wall Street Journal)",
+      "title_it": "Fonti: un comitato interagenzia ha suggerito 20-30 nomi per l'Entity List di Commerce nell'estate 2025, inclusa Megaspeed; Il commercio non ha intrapreso alcuna azione fino a novembre 2026 (Robbie Whelan/Wall Street Journal)",
+      "content_hash": "5f3da389a76bb9f7",
+      "title_tokens": "2025 2026 action alcuna azione comitato commerce commercio entity estate fino fonti including inclusa interagency interagenzia intrapreso journal list megaspeed names nell nomi november novembre panel robbie sources street suggerito suggested summer until wall whelan",
+      "all_tokens": "2025 2026 action agencies agenzie alcuna aziende azione causando causing comitato commerce commercio companies delayed dozens dozzine entity estate fino fonti funzionari including inclusa interagency interagenzia intrapreso journal list megaspeed names nell nomi november novembre officials panel raccomandato recommended rifts ritardato robbie sources spaccature street suggerito suggested summer until wall whelan",
       "update_count": 0
     }
   ]
