@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-24 10:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Leader E5 ed Ue, 'bene la tregua in Ucraina, sia estesa fino all'8 gennaio'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/leader-e5-ed-ue-bene-la-tregua-in-ucraina-sia-estesa-fino-all8-gennaio_f21b6106-458b-4beb-a8c0-7481b16d0a89.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Opportunità unica per una pace duratura, lo stop alle ostilità può essere prorogato'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌐 Scacchiere Globale` [Il "divorzio del secolo" della Corea del Sud si conclude con la conferma da parte del tribunale di un accordo da 700 milioni di dollari](https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La sentenza pone fine alla battaglia legale durata nove anni tra il presidente del Gruppo SK e la sua ex moglie.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Borsa: l'Europa apre in lieve aumento, Londra +0,3%](https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-apre-in-lieve-aumento-londra-03_227c186f-e1b8-41f7-8600-0855690ea2ad.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Chiuse Milano e Francoforte, ferme anche le contrattazioni sui titoli di Stato
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Come Amazon ha abbandonato Artificial, il suo film da 45 milioni di dollari che criticava Sam Altman, dopo che Andy Jassy lo aveva visto e aveva discusso della sua eliminazione con il capo dello studio Mike Hopkins (Wall Street Journal)](https://www.techmeme.com/261224/p11#a261224p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Wall Street Journal: Come Amazon ha abbandonato Artificial, il suo film da 45 milioni di dollari che criticava Sam Altman, dopo che Andy Jassy lo aveva visto e aveva discusso della sua eliminazione con il capo dello studio Mike Hopkins — Lo stretto rapporto del colosso della tecnologia con OpenAI era in contrasto con la feroce rappresentazione del fondatore Sam Altman in "Artificial", ripresa da uno studio più piccolo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-24 09:00 CET`_

@@ -705,7 +705,11 @@
     "45c118bcd6a56835": "2026-12-24",
     "75fb557a9b836823": "2026-12-24",
     "203e4e56540f1e76": "2026-12-24",
-    "3f00c89d775dda47": "2026-12-24"
+    "3f00c89d775dda47": "2026-12-24",
+    "c058a9714998ef8f": "2026-12-24",
+    "9a1904df901f37e7": "2026-12-24",
+    "5ae53a8d2e7e410a": "2026-12-24",
+    "2fde4bc51ad7d67c": "2026-12-24"
   },
   "stories": [
     {
@@ -9767,6 +9771,58 @@
       "content_hash": "08f199f62bb18bf3",
       "title_tokens": "140 2023 abigail aziende azioni bank boom buybacks cavalcano center chip data deutsche dollari end engineering financial fine firms hardware hit ingegneria level livello miliardi proprie raggiunto riacquisti riding september settembre stock times tobias",
       "all_tokens": "140 2023 abigail aziende azioni bank big boom buybacks calo cavalcano center chip chipmakers companies data decline deutsche dollari end engineering financial fine firms hardware hit hyperscaler hyperscalers ingegneria level livello miliardi produttori proprie raggiunto replaced repurchases riacquisti riding september settembre sfruttato società sostituito stock tech times tobias",
+      "update_count": 0
+    },
+    {
+      "key": "c058a9714998ef8f",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/leader-e5-ed-ue-bene-la-tregua-in-ucraina-sia-estesa-fino-all8-gennaio_f21b6106-458b-4beb-a8c0-7481b16d0a89.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 10:00 CET",
+      "published_iso": "2026-12-24T10:00:00",
+      "title_orig": "Leader E5 ed Ue, 'bene la tregua in Ucraina, sia estesa fino all'8 gennaio'",
+      "title_it": "Leader E5 ed Ue, 'bene la tregua in Ucraina, sia estesa fino all'8 gennaio'",
+      "content_hash": "809b4603067ecc4f",
+      "title_tokens": "bene estesa fino gennaio leader sia tregua ucraina",
+      "all_tokens": "bene duratura estesa fino gennaio leader opportunità ostilità pace prorogato sia stop tregua ucraina unica",
+      "update_count": 0
+    },
+    {
+      "key": "9a1904df901f37e7",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 10:00 CET",
+      "published_iso": "2026-12-24T10:00:00",
+      "title_orig": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "title_it": "Il \"divorzio del secolo\" della Corea del Sud si conclude con la conferma da parte del tribunale di un accordo da 700 milioni di dollari",
+      "content_hash": "86805ddce181fce8",
+      "title_tokens": "700 700m accordo century closes conclude conferma confirms corea court divorce divorzio dollari korea milioni secolo settlement south sud tribunale",
+      "all_tokens": "700 700m accordo battaglia battle century chairman closes conclude conferma confirms corea court divorce divorzio dollari durata ends fine group gruppo korea legal legale milioni moglie nine nove pone presidente ruling secolo sentenza settlement south sud tribunale wife",
+      "update_count": 0
+    },
+    {
+      "key": "5ae53a8d2e7e410a",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-apre-in-lieve-aumento-londra-03_227c186f-e1b8-41f7-8600-0855690ea2ad.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 10:00 CET",
+      "published_iso": "2026-12-24T10:00:00",
+      "title_orig": "Borsa: l'Europa apre in lieve aumento, Londra +0,3%",
+      "title_it": "Borsa: l'Europa apre in lieve aumento, Londra +0,3%",
+      "content_hash": "a53dbd7f46ca2e50",
+      "title_tokens": "apre aumento borsa europa lieve londra",
+      "all_tokens": "apre aumento borsa chiuse contrattazioni europa ferme francoforte lieve londra milano titoli",
+      "update_count": 0
+    },
+    {
+      "key": "2fde4bc51ad7d67c",
+      "url_norm": "https://www.techmeme.com/261224/p11",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 10:00 CET",
+      "published_iso": "2026-12-24T10:00:00",
+      "title_orig": "How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal)",
+      "title_it": "Come Amazon ha abbandonato Artificial, il suo film da 45 milioni di dollari che criticava Sam Altman, dopo che Andy Jassy lo aveva visto e aveva discusso della sua eliminazione con il capo dello studio Mike Hopkins (Wall Street Journal)",
+      "content_hash": "ed68d6610d54f948",
+      "title_tokens": "45m abbandonato altman amazon andy artificial capo chief critical criticava discussed discusso dollari dropped eliminazione film getting hopkins jassy journal mike milioni rid sam street studio visto wall watched",
+      "all_tokens": "45m abbandonato altman amazon andy artificial capo chief close colosso contrasto critical criticava discussed discusso dollari dropped eliminazione feroce film fondatore founder getting giant hopkins jassy journal mike milioni odds openai piccolo picked portrayal rapporto rappresentazione relationship rid ripresa sam scathing smaller street stretto studio tech tecnologia visto wall watched",
       "update_count": 0
     }
   ]
