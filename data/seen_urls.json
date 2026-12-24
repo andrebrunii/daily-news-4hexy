@@ -669,7 +669,11 @@
     "b1d3e0e56697c075": "2026-12-24",
     "2a3fab5acb424f08": "2026-12-24",
     "a29bf33286a3572a": "2026-12-24",
-    "e868997240e1c3ea": "2026-12-24"
+    "e868997240e1c3ea": "2026-12-24",
+    "e9a0bd3bb1ec4889": "2026-12-24",
+    "22a7ff8b8da9e257": "2026-12-24",
+    "43a55421490071a2": "2026-12-24",
+    "974bbd618beb8f27": "2026-12-24"
   },
   "stories": [
     {
@@ -9263,6 +9267,58 @@
       "content_hash": "c75a8d37f538bad6",
       "title_tokens": "balzo borsa milano natalizio pre rialzo stellantis",
       "all_tokens": "balzo bene bff borsa cucinelli deboli eni fincantieri milano natalizio nexi pre realizzi rialzo stellantis unipol",
+      "update_count": 0
+    },
+    {
+      "key": "e9a0bd3bb1ec4889",
+      "url_norm": "https://it.euronews.com/video/2026/12/23/finlandia-villaggio-di-babbo-natale-sul-circolo-polare-ultimi-preparativi-di-natale",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 01:00 CET",
+      "published_iso": "2026-12-24T01:00:00",
+      "title_orig": "Finlandia, villaggio di Babbo Natale sul Circolo Polare: ultimi preparativi di Natale",
+      "title_it": "Finlandia, villaggio di Babbo Natale sul Circolo Polare: ultimi preparativi di Natale",
+      "content_hash": "be115f5343deb4e4",
+      "title_tokens": "babbo circolo finlandia natale polare preparativi ultimi villaggio",
+      "all_tokens": "babbo circolo finlandese finlandia grande innevati lapponia mondo natale notte nutre paesaggi polare preparativi prova renne rovaniemi slitta sta tradizionale ultimando ultimi viaggio vigilia villaggio vista",
+      "update_count": 0
+    },
+    {
+      "key": "22a7ff8b8da9e257",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/onu-a-haiti-340mila-persone-hanno-bisogno-di-aiuti-urgenti_2ce167c5-c8f2-4b55-9a82-431c9da81473.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 01:00 CET",
+      "published_iso": "2026-12-24T01:00:00",
+      "title_orig": "Onu, a Haiti 340mila persone hanno bisogno di aiuti urgenti",
+      "title_it": "Onu, a Haiti 340mila persone hanno bisogno di aiuti urgenti",
+      "content_hash": "297b5e48d2cf7ae2",
+      "title_tokens": "340mila aiuti bisogno haiti onu persone urgenti",
+      "all_tokens": "340mila 39mila aiuti armate bande bisogno carrefour haiti offensiva onu persone sfollati urgenti",
+      "update_count": 0
+    },
+    {
+      "key": "43a55421490071a2",
+      "url_norm": "https://www.techmeme.com/261223/p35",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 01:00 CET",
+      "published_iso": "2026-12-24T01:00:00",
+      "title_orig": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)",
+      "title_it": "Presentazione: SK Hynix prevede di investire 10 miliardi di dollari in un nuovo fondo esterno incentrato su intelligenza artificiale e chip, pagando in rate trimestrali in contanti nel corso del 2027 (Shinhye Kang/Bloomberg)",
+      "content_hash": "e325053a5d8e34b9",
+      "title_tokens": "10b 2027 artificiale bloomberg cash chip chips contanti corso dollari esterno external filing focused fondo fund hynix incentrato installments intelligenza invest investire kang miliardi pagando paying plans presentazione prevede quarterly rate shinhye trimestrali",
+      "all_tokens": "10b 2027 artificial artificiale billion bloomberg cash chip chips contanti corso documentazione dollari esterno external filing focused fondo fund hynix inc incentrato installments intelligence intelligenza invest investimento investire investment kang miliardi pagando paying plans presentazione prevede quarterly rate semiconductors semiconduttori shinhye trilioni trillion trimestrali won",
+      "update_count": 0
+    },
+    {
+      "key": "974bbd618beb8f27",
+      "url_norm": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 01:00 CET",
+      "published_iso": "2026-12-24T01:00:00",
+      "title_orig": "In Memoriam: Clint Eastwood",
+      "title_it": "In memoria: Clint Eastwood",
+      "content_hash": "fe76f2cd36c4af39",
+      "title_tokens": "clint eastwood memoria memoriam",
+      "all_tokens": "actor ars attore clint defunto director dozen dozzina eastwood favorite film grande great late memoria memoriam movies nostri omaggio pays preferiti regista rende tribute",
       "update_count": 0
     }
   ]

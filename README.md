@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026
-### «Il maltempo si abbatte sugli Stati Uniti nel giorno più trafficato; I microchip di Nvidia sono finiti persino in Iran · Palo Alto Networks accetta di acquistare Terra Security, fondata due»
+### «Il maltempo si abbatte sugli Stati Uniti nel giorno più trafficato; I microchip di Nvidia sono finiti persino in Iran · Presentazione: SK Hynix prevede di investire 10 miliardi di dollari»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-24 01:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Finlandia, villaggio di Babbo Natale sul Circolo Polare: ultimi preparativi di Natale](https://it.euronews.com/video/2026/12/23/finlandia-villaggio-di-babbo-natale-sul-circolo-polare-ultimi-preparativi-di-natale)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Babbo Natale sta ultimando i preparativi per il suo tradizionale viaggio della Vigilia di Natale in tutto il mondo. Nei paesaggi innevati di Rovaniemi, in Lapponia finlandese, nutre le sue renne e prova la slitta in vista della grande notte.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Onu, a Haiti 340mila persone hanno bisogno di aiuti urgenti](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/onu-a-haiti-340mila-persone-hanno-bisogno-di-aiuti-urgenti_2ce167c5-c8f2-4b55-9a82-431c9da81473.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Oltre 39mila sfollati dopo l'offensiva contro le bande armate a Carrefour
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Presentazione: SK Hynix prevede di investire 10 miliardi di dollari in un nuovo fondo esterno incentrato su intelligenza artificiale e chip, pagando in rate trimestrali in contanti nel corso del 2027 (Shinhye Kang/Bloomberg)](https://www.techmeme.com/261223/p35#a261223p35)** — *(Techmeme)*
+  - 📌 **Sintesi:** Shinhye Kang / Bloomberg: Documentazione: SK Hynix prevede di investire 10 miliardi di dollari in un nuovo fondo esterno incentrato su intelligenza artificiale e chip, pagando in rate trimestrali in contanti nel corso del 2027 — SK Hynix Inc. prevede di investire 13,4 trilioni di won (10 miliardi di dollari) in un nuovo fondo di investimento incentrato su intelligenza artificiale e semiconduttori...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [In memoria: Clint Eastwood](https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Ars rende omaggio al defunto, grande attore/regista con una dozzina dei nostri film preferiti di Eastwood.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-24 00:00 CET`_
