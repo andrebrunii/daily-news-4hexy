@@ -748,7 +748,11 @@
     "3bdeeb8d58a62576": "2026-12-24",
     "9b3600a40591c1a6": "2026-12-24",
     "f98bae3e6fa7dd6e": "2026-12-24",
-    "df0d4c72a1af6d1c": "2026-12-24"
+    "df0d4c72a1af6d1c": "2026-12-24",
+    "e3810cf67b27eb73": "2026-12-24",
+    "d85a1835a486987a": "2026-12-24",
+    "14598d59a02cdde4": "2026-12-24",
+    "939a75f824a0e0bf": "2026-12-24"
   },
   "stories": [
     {
@@ -9842,14 +9846,14 @@
       "key": "5ae53a8d2e7e410a",
       "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-apre-in-lieve-aumento-londra-03_227c186f-e1b8-41f7-8600-0855690ea2ad.html",
       "date": "2026-12-24",
-      "published_at": "2026-12-24 10:00 CET",
-      "published_iso": "2026-12-24T10:00:00",
+      "published_at": "2026-12-24 21:00 CET",
+      "published_iso": "2026-12-24T21:00:00",
       "title_orig": "Borsa: l'Europa apre in lieve aumento, Londra +0,3%",
-      "title_it": "Borsa: l'Europa apre in lieve aumento, Londra +0,3%",
-      "content_hash": "a53dbd7f46ca2e50",
-      "title_tokens": "apre aumento borsa europa lieve londra",
-      "all_tokens": "apre aumento borsa chiuse contrattazioni europa ferme francoforte lieve londra milano titoli",
-      "update_count": 0
+      "title_it": "Borsa: Londra chiude in leggero aumento, Ftse 100 +0,3%",
+      "content_hash": "457f6fc80e1c0cc1",
+      "title_tokens": "100 apre aumento borsa chiude europa ftse leggero lieve londra",
+      "all_tokens": "100 942 apre aumento borsa chiude chiuse contrattazioni europa ferme francoforte ftse indice leggero lieve londra milano principali punti titoli",
+      "update_count": 1
     },
     {
       "key": "2fde4bc51ad7d67c",
@@ -10317,6 +10321,45 @@
       "content_hash": "88db9589e94af866",
       "title_tokens": "animal celebra celebrate creature creatures natura nature oddballs selvagge stravaganti wacky wild",
       "all_tokens": "animal celebra celebrate creature creatures dell docuserie docuseries esilarante hilarious narrates natgeo natura nature oddballs racconta reynolds ryan scorso seguito selvagge sequel sorta sorts stravaganti underdogs wacky wild",
+      "update_count": 0
+    },
+    {
+      "key": "e3810cf67b27eb73",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/lultimo-saluto-di-sanchez-alle-truppe-allestero-e-stato-un-onore_85712bca-8ca4-4ef0-9b74-ecf86d05b41b.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 21:00 CET",
+      "published_iso": "2026-12-24T21:00:00",
+      "title_orig": "L'ultimo saluto di Sanchez alle truppe all'estero, 'è stato un onore'",
+      "title_it": "L'ultimo saluto di Sanchez alle truppe all'estero, 'è stato un onore'",
+      "content_hash": "5e3d15abb9bf445d",
+      "title_tokens": "estero onore saluto sanchez truppe ultimo",
+      "all_tokens": "auguri congeda estero messaggi militari onore premier saluto sanchez spagnolo truppe ultimo",
+      "update_count": 0
+    },
+    {
+      "key": "d85a1835a486987a",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 21:00 CET",
+      "published_iso": "2026-12-24T21:00:00",
+      "title_orig": "Belgium's king uses Christmas message to call for end to political crisis",
+      "title_it": "Il re del Belgio usa il messaggio di Natale per chiedere la fine della crisi politica",
+      "content_hash": "d7b5e26c188db842",
+      "title_tokens": "belgio belgium call chiedere christmas crisi crisis end fine king message messaggio natale politica political usa uses",
+      "all_tokens": "accusa accuses belgio belgium bene call chiedere christmas common comune crisi crisis dimissioni discorso end filippo fine following good interessi interests king message messaggio minister ministro natale partisan philippe politica political prevailing prevalere prime primo resignation seguito speech usa uses",
+      "update_count": 0
+    },
+    {
+      "key": "14598d59a02cdde4",
+      "url_norm": "https://www.techmeme.com/261224/p23",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 21:00 CET",
+      "published_iso": "2026-12-24T21:00:00",
+      "title_orig": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)",
+      "title_it": "Il governatore Kathy Hochul firma una legge che limita lo sviluppo di grandi data center a New York, creando alcune delle regole sui data center più severe negli Stati Uniti (Benjamin Oreskes/New York Times)",
+      "content_hash": "2a9f44bc67861ada",
+      "title_tokens": "alcune benjamin center centers creando creating data development firma gov governatore grandi hochul kathy large law legge limita oreskes regole restricts rules severe signs stringent sviluppo times uniti york",
+      "all_tokens": "alcune alimentare artificial artificiale benjamin center centers construction costruzione country creando creating crescita data dell development firma gov governatore grandi growth hochul intelligence intelligenza kathy large law legge limita necessari needed norme oreskes paese power rapid rapida regolamenta regole regulating restricts rules severe signs strictest stringent sviluppo technology tecnologia times uniti york",
       "update_count": 0
     }
   ]
