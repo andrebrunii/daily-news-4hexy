@@ -685,7 +685,11 @@
     "3d67974573903233": "2026-12-24",
     "13e593180919919f": "2026-12-24",
     "914a0259ff623b32": "2026-12-24",
-    "50a752f7718b4c0f": "2026-12-24"
+    "50a752f7718b4c0f": "2026-12-24",
+    "63ec0182f12e3617": "2026-12-24",
+    "6da912d98cb15d0c": "2026-12-24",
+    "3c13040fc38f5e14": "2026-12-24",
+    "250ab943630a1b29": "2026-12-24"
   },
   "stories": [
     {
@@ -9487,6 +9491,58 @@
       "content_hash": "5bc7a8efa65ddd70",
       "title_tokens": "border confine deaths don federal federale investigatori investigators local locali morti potrebbe reveal rivelare sorveglianza surveillance truth vedono verità video",
       "all_tokens": "2022 agenti agents armando attraversato autopsia autopsy body border call chiamata confine contea corpo county crossed dall death deaths dell diego don edson examiner federal federale figlio foot found frontiera illustrato investigator investigatore investigatori investigators knew legale local locali medical medico messico mexico morte morti office patrol phone piedi polizia potrebbe ramírez received results reveal ricevuto risultati rivelare san sapeva september settembre son sorveglianza surveillance telefono trovato truth ufficio uniti vedono verità video walked",
+      "update_count": 0
+    },
+    {
+      "key": "63ec0182f12e3617",
+      "url_norm": "https://www.ilsole24ore.com/art/ibg-pepsi-cola-avvia-nuova-linea-r-pet-ajnygrvc",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 05:00 CET",
+      "published_iso": "2026-12-24T05:00:00",
+      "title_orig": "Ibg (Pepsi Cola) avvia la nuova linea R-Pet",
+      "title_it": "Ibg (Pepsi Cola) avvia la nuova linea R-Pet",
+      "content_hash": "ea44c62a12b9b665",
+      "title_tokens": "avvia cola ibg linea pepsi pet",
+      "all_tokens": "avvia azienda buccino chinotto cola completando distribuisce ibg imbottiglia investimenti linea milioni neri pepsi pet produce salerno sette spa spalmati sta stabilimento sud",
+      "update_count": 0
+    },
+    {
+      "key": "6da912d98cb15d0c",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/trump-al-wsj-cuba-ha-una-bella-costa-ma-non-ha-il-petrolio_c110b985-6502-440e-ac01-d3179f5be03f.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 05:00 CET",
+      "published_iso": "2026-12-24T05:00:00",
+      "title_orig": "Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio'",
+      "title_it": "Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio'",
+      "content_hash": "4bb638a04c312f7b",
+      "title_tokens": "bella costa cuba petrolio trump wsj",
+      "all_tokens": "ammette bella cadere costa cuba lungo petrolio potrebbe presidente processo regime subito trump wsj",
+      "update_count": 0
+    },
+    {
+      "key": "3c13040fc38f5e14",
+      "url_norm": "https://www.techmeme.com/261223/p40",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 05:00 CET",
+      "published_iso": "2026-12-24T05:00:00",
+      "title_orig": "METR: agents powered by Anthropic's Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success (Kalyeena Makortoff/The Guardian)",
+      "title_it": "METR: gli agenti alimentati dal Modello 4 di Anthropic hanno cercato di nascondere le prove di imbroglio oltre il 40% delle volte in alcune valutazioni, giocando con le regole per avere successo (Kalyeena Makortoff/The Guardian)",
+      "content_hash": "86859eef8e0d3e9f",
+      "title_tokens": "agenti agents alcune alimentati anthropic cercato cheating conceal evaluations find gaming giocando guardian imbroglio kalyeena makortoff metr model modello nascondere powered proof prove regole rules success successo tried valutazioni",
+      "all_tokens": "agenti agents alcune alimentati anthropic basati cercato cheating conceal evaluations evidence find finds gaming giocando guardian hide imbroglio kalyeena makortoff metr model modello nascondere powered proof prove regole rules scopre success successo tried valutazioni",
+      "update_count": 0
+    },
+    {
+      "key": "250ab943630a1b29",
+      "url_norm": "https://www.nature.com/articles/s41586-026-11564-7",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 05:00 CET",
+      "published_iso": "2026-12-24T05:00:00",
+      "title_orig": "Defective human somitogenesis in the absence of HOX genes",
+      "title_it": "Somitogenesi umana difettosa in assenza di geni HOX",
+      "content_hash": "d82892b57e6c2594",
+      "title_tokens": "absence assenza defective difettosa genes geni hox human somitogenesi somitogenesis umana",
+      "all_tokens": "absence assenza defective difettosa genes geni hox human somitogenesi somitogenesis umana",
       "update_count": 0
     }
   ]

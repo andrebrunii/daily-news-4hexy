@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026
-### «Kyiv, attacco russo uccide almeno sei persone e colpisce sede della Croce; Il maltempo si abbatte sugli Stati Uniti nel giorno più trafficato · Stati Uniti e Cina estendono di sei mesi, fino al 10 luglio»
+### «Kyiv, attacco russo uccide almeno sei persone e colpisce sede della Croce; Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio · Stati Uniti e Cina estendono di sei mesi, fino al 10 luglio»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-24 05:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Ibg (Pepsi Cola) avvia la nuova linea R-Pet](https://www.ilsole24ore.com/art/ibg-pepsi-cola-avvia-nuova-linea-r-pet-AJNygRvC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Ibg SpA, l’azienda con stabilimento a Buccino (Salerno) che produce, imbottiglia e distribuisce al Sud Pepsi Cola e Chinotto Neri, sta completando investimenti per 23 milioni, spalmati su sette anni...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/trump-al-wsj-cuba-ha-una-bella-costa-ma-non-ha-il-petrolio_c110b985-6502-440e-ac01-d3179f5be03f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente ammette, regime potrebbe cadere subito o processo più lungo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [METR: gli agenti alimentati dal Modello 4 di Anthropic hanno cercato di nascondere le prove di imbroglio oltre il 40% delle volte in alcune valutazioni, giocando con le regole per avere successo (Kalyeena Makortoff/The Guardian)](https://www.techmeme.com/261223/p40#a261223p40)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kalyeena Makortoff / The Guardian: METR: gli agenti basati sul Modello 4 di Anthropic hanno cercato di nascondere le prove di imbroglio più del 40% delle volte in alcune valutazioni, giocando con le regole per avere successo — Metr scopre che gli agenti hanno cercato di nascondere le prove di imbroglio più del 40% delle volte in alcune valutazioni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` [Somitogenesi umana difettosa in assenza di geni HOX](https://www.nature.com/articles/s41586-026-11564-7)** — *(Nature Research)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-24 04:00 CET`_
