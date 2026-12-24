@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-23-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-24 19:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Zelenskyj e Putin affermano che la tregua è ampiamente mantenuta mentre l’Ucraina e i suoi alleati ne chiedono un’estensione](https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-24 12:00 CET).
+  - 📌 **Sintesi:** Il leader ucraino ha affermato che la situazione è "tranquilla nella maggior parte dei settori", mentre il suo omologo russo ha affermato che "violazioni minori" non hanno "conseguenze significative".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌍 Geopolitica & Mondo` [Le inondazioni dilagano in Paraguay, già colpite 45 mila famiglie](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/le-inondazioni-dilagano-in-paraguay-gia-colpite-45-mila-famiglie_1c605523-c8fb-42fb-ace4-5ff45cd88ea5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Impatto anche sull'industria, principalmente la conciaria, per la perdita di macchinari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🔭 Ricerca & Spazio` [Solo 5 minuti con l’intelligenza artificiale hanno cambiato la mente di quasi 1 persona su 3](https://www.sciencedaily.com/releases/2026/12/261223070758.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Una conversazione di cinque minuti con un chatbot basato sull’intelligenza artificiale ha convinto quasi un partecipante su tre ad abbandonare una falsa credenza. Sorprendentemente, il chatbot è risultato più persuasivo quando le persone pensavano di parlare con un esperto umano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🤖 IA & Frontiera Tech` [Apple risolve un zero-day iOS MobileBackup probabilmente utilizzato in attacchi mirati, una perdita di IP di Private Relay e un bug di intercettazione del traffico nella sua integrazione BoringSSL (The Hacker News)](https://www.techmeme.com/261224/p20#a261224p20)** — *(Techmeme)*
+  - 📌 **Sintesi:** The Hacker News: Apple risolve un zero-day di iOS MobileBackup probabilmente utilizzato in attacchi mirati, una perdita di IP di Private Relay e un bug di intercettazione del traffico nella sua integrazione BoringSSL: lunedì Apple ha rilasciato una nuova versione di iOS e iPadOS per risolvere un difetto di sicurezza che, a suo avviso, potrebbe essere stato sfruttato in attacchi sofisticati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-24 18:00 CET`_

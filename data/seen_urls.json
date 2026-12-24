@@ -740,7 +740,11 @@
     "afaefcf6ed7868af": "2026-12-24",
     "6debe2eef6778204": "2026-12-24",
     "b6a30687a808c929": "2026-12-24",
-    "ecc4595199c089d0": "2026-12-24"
+    "ecc4595199c089d0": "2026-12-24",
+    "e793b4d486c7fc9a": "2026-12-24",
+    "19ddcbcaed92441d": "2026-12-24",
+    "a0d948a58be34a66": "2026-12-24",
+    "8f9b4f1296e2c466": "2026-12-24"
   },
   "stories": [
     {
@@ -9912,14 +9916,14 @@
       "key": "30954ecc364d2c6e",
       "url_norm": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
       "date": "2026-12-24",
-      "published_at": "2026-12-24 12:00 CET",
-      "published_iso": "2026-12-24T12:00:00",
+      "published_at": "2026-12-24 19:00 CET",
+      "published_iso": "2026-12-24T19:00:00",
       "title_orig": "Ukraine and European allies call for 48-hour truce to be extended",
-      "title_it": "L’Ucraina e gli alleati europei chiedono una proroga della tregua di 48 ore",
-      "content_hash": "7d2485328cb0dc4a",
-      "title_tokens": "alleati allies call chiedono european europei extended hour proroga tregua truce ucraina ukraine",
-      "all_tokens": "alleati allies along attuale call ceasefire cessate chiedono current diverse due european europei extended france francia fuoco hour including insieme kiev kyiv longer nations nazioni prolungato propongono propose proroga regno settimane several tregua truce ucraina ukraine unito venga weeks",
-      "update_count": 0
+      "title_it": "Zelenskyj e Putin affermano che la tregua è ampiamente mantenuta mentre l’Ucraina e i suoi alleati ne chiedono un’estensione",
+      "content_hash": "c672a3c6cf52d2d1",
+      "title_tokens": "affermano alleati allies ampiamente call chiedono estensione european europei extended extension holding hour largely mantenuta proroga putin tregua truce ucraina ukraine zelensky zelenskyj",
+      "all_tokens": "affermano affermato alleati allies along ampiamente attuale call calm ceasefire cessate chiedono conseguenze consequence counterpart current diverse due estensione european europei extended extension france francia fuoco holding hour including insieme kiev kyiv largely leader longer maggior mantenuta minor minori nations nazioni omologo prolungato propongono propose proroga putin regno russian russo sectors settimane settori several significant significative situation situazione tranquilla tregua truce ucraina ucraino ukraine ukrainian unito venga violations violazioni weeks zelensky zelenskyj",
+      "update_count": 1
     },
     {
       "key": "b7ee9674a855e92c",
@@ -10231,6 +10235,45 @@
       "content_hash": "09deb567af6aee1a",
       "title_tokens": "cos foolish insensato rischio risk",
       "all_tokens": "banali better cambiano capire changing cos ecco essi everybody foolish here insensato life migliore modo radically radicalmente rischi rischio risk risks siano trivial understand valutano vita weighs whether",
+      "update_count": 0
+    },
+    {
+      "key": "19ddcbcaed92441d",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/le-inondazioni-dilagano-in-paraguay-gia-colpite-45-mila-famiglie_1c605523-c8fb-42fb-ace4-5ff45cd88ea5.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 19:00 CET",
+      "published_iso": "2026-12-24T19:00:00",
+      "title_orig": "Le inondazioni dilagano in Paraguay, già colpite 45 mila famiglie",
+      "title_it": "Le inondazioni dilagano in Paraguay, già colpite 45 mila famiglie",
+      "content_hash": "0c148b80b268edf1",
+      "title_tokens": "colpite dilagano famiglie inondazioni mila paraguay",
+      "all_tokens": "colpite conciaria dilagano famiglie impatto industria inondazioni macchinari mila paraguay perdita principalmente sull",
+      "update_count": 0
+    },
+    {
+      "key": "a0d948a58be34a66",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 19:00 CET",
+      "published_iso": "2026-12-24T19:00:00",
+      "title_orig": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "title_it": "Solo 5 minuti con l’intelligenza artificiale hanno cambiato la mente di quasi 1 persona su 3",
+      "content_hash": "cf710403a2f84770",
+      "title_tokens": "artificiale cambiato changed intelligenza mente minds minutes minuti nearly people persona quasi",
+      "all_tokens": "abandon abbandonare artificiale basato belief cambiato changed chatbot cinque conversation conversazione convinced convinto credenza esperto expert falsa false five human intelligenza mente minds minute minutes minuti nearly parlare partecipante participants pensavano people persona persone persuasive persuasivo quando quasi risultato sorprendentemente speaking sull surprisingly thought three tre umano",
+      "update_count": 0
+    },
+    {
+      "key": "8f9b4f1296e2c466",
+      "url_norm": "https://www.techmeme.com/261224/p20",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 19:00 CET",
+      "published_iso": "2026-12-24T19:00:00",
+      "title_orig": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)",
+      "title_it": "Apple risolve un zero-day iOS MobileBackup probabilmente utilizzato in attacchi mirati, una perdita di IP di Private Relay e un bug di intercettazione del traffico nella sua integrazione BoringSSL (The Hacker News)",
+      "content_hash": "c243cbe972c47306",
+      "title_tokens": "apple attacchi attacks boringssl bug fixes hacker integration integrazione interception intercettazione ios leak mirati mobilebackup perdita possibly private probabilmente relay risolve targeted traffic traffico used utilizzato zero",
+      "all_tokens": "address apple attacchi attacks avviso boringssl bug difetto exploited fixes flaw hacker integration integrazione interception intercettazione ios ipados leak lunedì mirati mobilebackup monday perdita possibly potrebbe private probabilmente relay released rilasciato risolve risolvere security sfruttato sicurezza sofisticati sophisticated targeted traffic traffico used utilizzato version versione zero",
       "update_count": 0
     }
   ]
