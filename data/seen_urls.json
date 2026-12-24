@@ -724,7 +724,11 @@
     "bf3735b96c90b39e": "2026-12-24",
     "671da78c89b8d7a9": "2026-12-24",
     "d3c4eea2b70babb0": "2026-12-24",
-    "c27db4d1e3122cdb": "2026-12-24"
+    "c27db4d1e3122cdb": "2026-12-24",
+    "5eab894b500c5e58": "2026-12-24",
+    "639944b91ed04110": "2026-12-24",
+    "2d8037599950a3c9": "2026-12-24",
+    "0fb2555a807b3943": "2026-12-24"
   },
   "stories": [
     {
@@ -10020,6 +10024,58 @@
       "content_hash": "10e32481b2a56601",
       "title_tokens": "aggiornamenti azionari babbo bet futures gain guadagnano investitori investors live natale rally reale ridotta santa scommettono session sessione shortened stock tempo updates",
       "all_tokens": "aggiornamenti azionari babbo bet chilly china chip cina commerciale conditions condizioni disgelo encouraged estesa extended fredde futures gain guadagnano incoraggiati increasingly investitori investors live natale piccolo rally rappresenta reale ridotta santa scambi scommettono session sessione shortened small stock tempo thaw trade tregua truce uniti updates",
+      "update_count": 0
+    },
+    {
+      "key": "5eab894b500c5e58",
+      "url_norm": "https://it.euronews.com/2026/12/24/portogallo-piu-persone-che-vivono-sole-e-meno-famiglie-con-figli",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 15:00 CET",
+      "published_iso": "2026-12-24T15:00:00",
+      "title_orig": "Portogallo, più persone che vivono sole e meno famiglie con figli",
+      "title_it": "Portogallo, più persone che vivono sole e meno famiglie con figli",
+      "content_hash": "1a227d36f7a1e8c9",
+      "title_tokens": "famiglie figli meno persone portogallo sole vivono",
+      "all_tokens": "composto dati famiglie ffms figli meno metà natale nucleo persona persone piccole portogallo quattro sola sole tre vigilia vive vivono",
+      "update_count": 0
+    },
+    {
+      "key": "639944b91ed04110",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/il-brasile-denuncia-le-minacce-usa-su-cuba-un-intervento-aggraverebbe-la-crisi_67098537-54a1-420e-9b9b-49a85df95bc5.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 15:00 CET",
+      "published_iso": "2026-12-24T15:00:00",
+      "title_orig": "Il Brasile denuncia le minacce Usa su Cuba, 'un intervento aggraverebbe la crisi'",
+      "title_it": "Il Brasile denuncia le minacce Usa su Cuba, 'un intervento aggraverebbe la crisi'",
+      "content_hash": "3ca9dccc70b8862b",
+      "title_tokens": "aggraverebbe brasile crisi cuba denuncia intervento minacce usa",
+      "all_tokens": "aggraverebbe assedio blocco brasile crisi critica cuba denuncia economico energetico esercitazioni governo intervento lula militari minacce usa",
+      "update_count": 0
+    },
+    {
+      "key": "2d8037599950a3c9",
+      "url_norm": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 15:00 CET",
+      "published_iso": "2026-12-24T15:00:00",
+      "title_orig": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "title_it": "La migliore tecnologia del 2026 non era quella che le aziende volevano che comprassi",
+      "content_hash": "4cd26e7cfb9e2c33",
+      "title_tokens": "2026 aziende best buy companies comprassi migliore stuff tech tecnologia volevano wanted wasn",
+      "all_tokens": "2026 aziende best buy cheap companies comprassi custom doing duraturo economico enduring farlo firmware hardware joy migliore personalizzato piacere soli stuff tech tecnologia volevano wanted wasn yourself",
+      "update_count": 0
+    },
+    {
+      "key": "0fb2555a807b3943",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-conclude-in-lieve-crescita-francoforte-04_6be6dfe9-173e-485d-9ea9-fb20248571e5.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 15:00 CET",
+      "published_iso": "2026-12-24T15:00:00",
+      "title_orig": "Borsa: l'Europa conclude in lieve crescita, Francoforte +0,4%",
+      "title_it": "Borsa: l'Europa conclude in lieve crescita, Francoforte +0,4%",
+      "content_hash": "f82b72a9e2c48858",
+      "title_tokens": "borsa conclude crescita europa francoforte lieve",
+      "all_tokens": "borsa conclude contrattazioni crescita europa ferme francoforte lieve madrid parigi solide titoli",
       "update_count": 0
     }
   ]

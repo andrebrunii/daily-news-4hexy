@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026
 ### «Tregua natalizia di due giorni tra Ucraina e Russia in vigore dopo pesanti; L’Ucraina e gli alleati europei chiedono una proroga della tregua · Stati Uniti e Cina estendono di sei mesi, fino al 10 luglio»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-24 15:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Portogallo, più persone che vivono sole e meno famiglie con figli](https://it.euronews.com/2026/12/24/portogallo-piu-persone-che-vivono-sole-e-meno-famiglie-con-figli)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** In Portogallo le famiglie sono sempre più piccole: un nucleo su quattro è composto da una sola persona e tre su quattro non hanno figli. Secondo dati FFMS alla vigilia di Natale, oltre metà di chi vive solo ha 65 anni o più
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Il Brasile denuncia le minacce Usa su Cuba, 'un intervento aggraverebbe la crisi'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/il-brasile-denuncia-le-minacce-usa-su-cuba-un-intervento-aggraverebbe-la-crisi_67098537-54a1-420e-9b9b-49a85df95bc5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il governo Lula critica esercitazioni militari, assedio energetico e blocco economico
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `💻 Tecnologia & Cyber` [La migliore tecnologia del 2026 non era quella che le aziende volevano che comprassi](https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Hardware economico, firmware personalizzato e il piacere duraturo di farlo da soli.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` [Borsa: l'Europa conclude in lieve crescita, Francoforte +0,4%](https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-conclude-in-lieve-crescita-francoforte-04_6be6dfe9-173e-485d-9ea9-fb20248571e5.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Solide anche Madrid e Parigi, ferme le contrattazioni sui titoli di Stato
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-24 14:00 CET`_
