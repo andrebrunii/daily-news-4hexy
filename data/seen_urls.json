@@ -752,7 +752,11 @@
     "e3810cf67b27eb73": "2026-12-24",
     "d85a1835a486987a": "2026-12-24",
     "14598d59a02cdde4": "2026-12-24",
-    "939a75f824a0e0bf": "2026-12-24"
+    "939a75f824a0e0bf": "2026-12-24",
+    "20e557514fab1021": "2026-12-24",
+    "42a37d25a41985cd": "2026-12-24",
+    "e35fe9ca60b6bc21": "2026-12-24",
+    "d39236302dc7a2e8": "2026-12-24"
   },
   "stories": [
     {
@@ -10360,6 +10364,71 @@
       "content_hash": "2a9f44bc67861ada",
       "title_tokens": "alcune benjamin center centers creando creating data development firma gov governatore grandi hochul kathy large law legge limita oreskes regole restricts rules severe signs stringent sviluppo times uniti york",
       "all_tokens": "alcune alimentare artificial artificiale benjamin center centers construction costruzione country creando creating crescita data dell development firma gov governatore grandi growth hochul intelligence intelligenza kathy large law legge limita necessari needed norme oreskes paese power rapid rapida regolamenta regole regulating restricts rules severe signs strictest stringent sviluppo technology tecnologia times uniti york",
+      "update_count": 0
+    },
+    {
+      "key": "939a75f824a0e0bf",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-londra-chiude-in-leggero-aumento-ftse-100-03_65e51566-f637-4eb1-b2c6-8a1e56d7069c.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 21:00 CET",
+      "published_iso": "2026-12-24T21:00:00",
+      "title_orig": "Borsa: Londra chiude in leggero aumento, Ftse 100 +0,3%",
+      "title_it": "Borsa: Londra chiude in leggero aumento, Ftse 100 +0,3%",
+      "content_hash": "457f6fc80e1c0cc1",
+      "title_tokens": "100 aumento borsa chiude ftse leggero londra",
+      "all_tokens": "100 942 aumento borsa chiude ftse indice leggero londra principali punti titoli",
+      "update_count": 0
+    },
+    {
+      "key": "20e557514fab1021",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/ecuador-noboa-rinuncia-al-vertice-di-trump-priorita-allemergenza-el-nino_70c14d32-7c56-43d0-9f6c-c1225f3b616e.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 22:00 CET",
+      "published_iso": "2026-12-24T22:00:00",
+      "title_orig": "Ecuador, Noboa rinuncia al vertice di Trump, 'priorità all'emergenza El Nino",
+      "title_it": "Ecuador, Noboa rinuncia al vertice di Trump, 'priorità all'emergenza El Nino",
+      "content_hash": "9e994e88c29b370a",
+      "title_tokens": "ecuador emergenza nino noboa priorità rinuncia trump vertice",
+      "all_tokens": "357mila causato colpite ecuador emergenza morti nino noboa persone piogge priorità rinuncia trump vertice",
+      "update_count": 0
+    },
+    {
+      "key": "42a37d25a41985cd",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 22:00 CET",
+      "published_iso": "2026-12-24T22:00:00",
+      "title_orig": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "title_it": "La NASA condivide l'immagine dell'ammasso stellare \"Albero di Natale\" alla vigilia delle vacanze",
+      "content_hash": "db80643edb291cf7",
+      "title_tokens": "albero ammasso christmas cluster condivide dell eve holiday image immagine nasa natale shares star stellare tree vacanze vigilia",
+      "all_tokens": "albero ammasso attraverso brillavano chandra christmas cloud cluster colorati coloured condivide dall dell detected dust eve gas holiday image immagine nasa natale nube observatory ornamenti ornaments osservatorio polvere resembling rilevate scintillanti shares shining simili star stars stellare stelle tree twinkling vacanze vigilia",
+      "update_count": 0
+    },
+    {
+      "key": "e35fe9ca60b6bc21",
+      "url_norm": "https://www.techmeme.com/261224/p24",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 22:00 CET",
+      "published_iso": "2026-12-24T22:00:00",
+      "title_orig": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+      "title_it": "SOCRadar: gli hacker hanno utilizzato agenti IA, per lo più tramite lo strumento open source ARTEX, per attaccare o sondare 51 organizzazioni governative statunitensi e violare tre fornitori della difesa (Greg Otto/CyberScoop)",
+      "content_hash": "85a65134d2935965",
+      "title_tokens": "agenti agents artex attaccare attack break cyberscoop defense difesa fornitori governative government greg hacker hackers mostly open organizations organizzazioni otto probe socradar sondare source statunitensi strumento suppliers three tool tramite tre used utilizzato violare",
+      "all_tokens": "agenti agents artex attaccare attack break campagne campaigns cinque cyberscoop defense detailed dettagliato difesa esseri five fornitori governative government gran greg hacker hackers hacking humans irrompere lavoro mostly obiettivi open organizations organizzazioni otto picked principalmente probe record registro researchers ricercatori scelto scoperto socradar sondare source statunitensi strumento suppliers svolto targets three tool tramite tre umani uncovered used utilizzato violare work",
+      "update_count": 0
+    },
+    {
+      "key": "d39236302dc7a2e8",
+      "url_norm": "https://www.nature.com/articles/d41586-026-03609-8",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 22:00 CET",
+      "published_iso": "2026-12-24T22:00:00",
+      "title_orig": "Ancient teeth in southern China are from an unresolved hominin lineage",
+      "title_it": "I denti antichi nel sud della Cina provengono da una stirpe di ominidi irrisolta",
+      "content_hash": "eb8ccb5e63bdb940",
+      "title_tokens": "ancient antichi china cina denti hominin irrisolta lineage ominidi provengono southern stirpe sud teeth unresolved",
+      "all_tokens": "100 104 500 600 800 ago almeno ancient antichi arcaico archaic asia china cina dating denisova denisovan denti different diverse due durante east findings fossil fossili found hominin indicano indicate irrisolta irrisolto late least lignaggio lineage lived medio meridionale middle nell ominide ominidi orientale pleistocene popolazioni populations potrebbero precedentemente previously provengono provenienti provenire risalente risalenti risultati southern stirpe subtropical subtropicale sud superiore teeth trovati unresolved vivevano",
       "update_count": 0
     }
   ]

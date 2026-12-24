@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-24 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Ecuador, Noboa rinuncia al vertice di Trump, 'priorità all'emergenza El Nino](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/ecuador-noboa-rinuncia-al-vertice-di-trump-priorita-allemergenza-el-nino_70c14d32-7c56-43d0-9f6c-c1225f3b616e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Le piogge hanno causato 89 morti e oltre 357mila persone colpite
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌐 Scacchiere Globale` [La NASA condivide l'immagine dell'ammasso stellare "Albero di Natale" alla vigilia delle vacanze](https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Le stelle, simili a ornamenti colorati e scintillanti, sono state rilevate mentre brillavano attraverso una nube di gas e polvere dall'Osservatorio Chandra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[3] `🤖 IA & Frontiera Tech` [SOCRadar: gli hacker hanno utilizzato agenti IA, per lo più tramite lo strumento open source ARTEX, per attaccare o sondare 51 organizzazioni governative statunitensi e violare tre fornitori della difesa (Greg Otto/CyberScoop)](https://www.techmeme.com/261224/p24#a261224p24)** — *(Techmeme)*
+  - 📌 **Sintesi:** Greg Otto / CyberScoop: SOCRadar: gli hacker hanno utilizzato agenti IA, principalmente tramite lo strumento open source ARTEX, per attaccare o sondare 51 organizzazioni governative statunitensi e irrompere in tre fornitori della difesa — I ricercatori hanno scoperto un registro dettagliato di cinque campagne di hacking in cui gli esseri umani hanno scelto gli obiettivi e gli agenti IA hanno svolto gran parte del lavoro...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `🧬 Scienza & Scoperte` [I denti antichi nel sud della Cina provengono da una stirpe di ominidi irrisolta](https://www.nature.com/articles/d41586-026-03609-8)** — *(Nature Research)*
+  - 📌 **Sintesi:** Sono stati trovati denti fossili di Denisova risalenti ad almeno 104.500-42.600 anni fa, e altri due denti provenienti dalla Cina meridionale subtropicale potrebbero provenire da un lignaggio ominide arcaico precedentemente irrisolto risalente a più di 100.800 anni fa. I risultati indicano che diverse popolazioni di ominidi vivevano nell’Asia orientale durante il Pleistocene medio e superiore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-24 21:00 CET`_
