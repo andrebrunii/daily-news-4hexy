@@ -736,7 +736,11 @@
     "06a8f9e5a50c125a": "2026-12-24",
     "65e91759f0c1cd05": "2026-12-24",
     "2652a31e15cf3f47": "2026-12-24",
-    "5d4bcc7b43b47bf1": "2026-12-24"
+    "5d4bcc7b43b47bf1": "2026-12-24",
+    "afaefcf6ed7868af": "2026-12-24",
+    "6debe2eef6778204": "2026-12-24",
+    "b6a30687a808c929": "2026-12-24",
+    "ecc4595199c089d0": "2026-12-24"
   },
   "stories": [
     {
@@ -10175,6 +10179,58 @@
       "content_hash": "1aa59b091c60edc8",
       "title_tokens": "2027 ari avvertimenti bills bipartisan causare cause china chip cina commerciale cut despite earths eliminare guerra hawkins lawmakers legge legislatori minacce nonostante politico potrebbero preparando preparing proposta rare stanno statunitensi terre threats trade trump war warnings",
       "all_tokens": "2027 affermano already ari avvertimenti bills bipartisan both causare cause china chip chips cina commerciale cut despite earths eliminare entrambi fatture guerra hawkins lawmakers legge legislatori lining minacce neither nonostante parties partiti politico potrebbero preparando preparing president presidente proposta prossimo rare segnale severe signal stanno statunitensi tagliare terre threats tougher trade trump war warnings",
+      "update_count": 0
+    },
+    {
+      "key": "afaefcf6ed7868af",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/lula-conclude-il-terzo-mandato-con-piu-disapprovazione-che-gradimento_8be48473-7d37-4f65-943a-a65bfb8b6875.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 18:00 CET",
+      "published_iso": "2026-12-24T18:00:00",
+      "title_orig": "Lula conclude il terzo mandato con più disapprovazione che gradimento",
+      "title_it": "Lula conclude il terzo mandato con più disapprovazione che gradimento",
+      "content_hash": "af715a22be02c7ae",
+      "title_tokens": "conclude disapprovazione gradimento lula mandato terzo",
+      "all_tokens": "brasiliani conclude disapprovazione giudizi gradimento livello lula mandato peggior positivi terzo",
+      "update_count": 0
+    },
+    {
+      "key": "6debe2eef6778204",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 18:00 CET",
+      "published_iso": "2026-12-24T18:00:00",
+      "title_orig": "Sale of Meta smart glasses banned in Netherlands",
+      "title_it": "Nei Paesi Bassi è vietata la vendita degli occhiali intelligenti Meta",
+      "content_hash": "24560d7a08e8d6e6",
+      "title_tokens": "banned bassi glasses intelligenti meta netherlands occhiali paesi sale smart vendita vietata",
+      "all_tokens": "affermando appeal assessment banned basava based bassi decision decisione detto errata glasses incorrect intelligenti meta netherlands occhiali paesi presenterà privacy prodotti products protections ricorso sale saying smart tutela valutazione vendita vietata",
+      "update_count": 0
+    },
+    {
+      "key": "b6a30687a808c929",
+      "url_norm": "https://www.techmeme.com/261224/p19",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 18:00 CET",
+      "published_iso": "2026-12-24T18:00:00",
+      "title_orig": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
+      "title_it": "OpenAI condivide dettagli e immagini del matrimonio di gruppo dei suoi 17 agenti EIM-1 tenutosi in un gioco 3D da loro creato, con un'opera e ospiti tra cui il suo capo scienziato (Times of India)",
+      "content_hash": "8e7eb79e18fcffa8",
+      "title_tokens": "agenti agents built capo chief condivide creato details dettagli eim game gioco group gruppo guests held images immagini including india matrimonio openai opera ospiti scientist scienziato shares tenutosi times wedding",
+      "all_tokens": "agenti agents built capo chief condivide condiviso costruito creato details dettagli eim foto game gioco group gruppo guests held images immagini including india knot lago lake matrimonio openai opera ospiti own photos pictures prime scientist scienziato shared shares sposano stessi tenutosi tie times virtual virtuale wedding",
+      "update_count": 0
+    },
+    {
+      "key": "ecc4595199c089d0",
+      "url_norm": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 18:00 CET",
+      "published_iso": "2026-12-24T18:00:00",
+      "title_orig": "What is a non-foolish risk?",
+      "title_it": "Cos’è un rischio non insensato?",
+      "content_hash": "09deb567af6aee1a",
+      "title_tokens": "cos foolish insensato rischio risk",
+      "all_tokens": "banali better cambiano capire changing cos ecco essi everybody foolish here insensato life migliore modo radically radicalmente rischi rischio risk risks siano trivial understand valutano vita weighs whether",
       "update_count": 0
     }
   ]

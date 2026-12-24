@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026
 ### «Tregua natalizia di due giorni tra Ucraina e Russia in vigore dopo pesanti; L’Ucraina e gli alleati europei chiedono una proroga della tregua · Stati Uniti e Cina estendono di sei mesi, fino al 10 luglio»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-24 18:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Lula conclude il terzo mandato con più disapprovazione che gradimento](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/lula-conclude-il-terzo-mandato-con-piu-disapprovazione-che-gradimento_8be48473-7d37-4f65-943a-a65bfb8b6875.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Giudizi positivi solo per il 36% dei brasiliani, peggior livello di sempre
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Nei Paesi Bassi è vietata la vendita degli occhiali intelligenti Meta](https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Meta ha detto che presenterà ricorso, affermando che la decisione si basava su "una valutazione errata" dei suoi prodotti e della tutela della privacy.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [OpenAI condivide dettagli e immagini del matrimonio di gruppo dei suoi 17 agenti EIM-1 tenutosi in un gioco 3D da loro creato, con un'opera e ospiti tra cui il suo capo scienziato (Times of India)](https://www.techmeme.com/261224/p19#a261224p19)** — *(Techmeme)*
+  - 📌 **Sintesi:** Times of India: OpenAI condivide dettagli e immagini del matrimonio di gruppo dei suoi 17 agenti EIM-1 tenutosi in un gioco 3D da loro costruito, con un'opera e ospiti tra cui il suo capo scienziato — Prime foto del matrimonio AI: gli agenti di OpenAI si sposano in un lago virtuale — OpenAI ha condiviso le foto del matrimonio dei suoi stessi agenti AI...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏛️ Filosofia & Idee` [Cos’è un rischio non insensato?](https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Tutti valutano i rischi, siano essi banali o quelli che cambiano la vita. Ecco un modo radicalmente migliore per capire cos’è il rischio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-24 17:00 CET`_
