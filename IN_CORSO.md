@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-25 00:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Trump dice che deciderà nelle prossime settimane se attaccare Cuba](https://www.ilpost.it/2026/12/24/trump-decisione-attacco-cuba/)** — *(Il Post)*
+  - 📌 **Sintesi:** Dopo che da giorni sembrano intensificarsi preparativi militari statunitensi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌍 Geopolitica & Mondo` [Cile, allarme per lattughe irrigate con acque del Mapocho dopo il caso Anglo American](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/cile-allarme-per-lattughe-irrigate-con-acque-del-mapocho-dopo_cbbd20dd-23fd-44bc-84b4-8e2345fedcd0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Rilevata una concentrazione di rame superiore ai limiti. Sospese le vendite
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🏦 Mercati Globali` [Lo "Spy Sheikh" degli Emirati Arabi Uniti cede il 49% della partecipazione nella banca di criptovalute proposta dalla famiglia Trump, dice una fonte](https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il disinvestimento arriva mentre i democratici si preparano a indagare sugli investimenti degli Emirati Arabi Uniti nella World Liberty Financial di Trump e sulle successive decisioni politiche degli Stati Uniti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Ajeya Cotra di METR, riflettendo sulla stesura del suo rapporto di valutazione sull'allineamento antropico, afferma che l'industria dell'intelligenza artificiale sta producendo rischi più velocemente di quanto possa essere valutato (Ajeya Cotra/@ajeya_cotra)](https://www.techmeme.com/261224/p25#a261224p25)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ajeya Cotra / @ajeya_cotra: Ajeya Cotra di METR, riflettendo sulla stesura del suo rapporto di valutazione dell'allineamento antropico, afferma che l'industria dell'intelligenza artificiale sta producendo rischi più velocemente di quanto possa essere valutato — Quando rifletto sulla mia esperienza nel guidare la stesura di questo rapporto, ho due sensazioni. Primo: questo era il vero affare.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-24 23:00 CET`_
