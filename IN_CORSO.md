@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-24 16:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [SpaceX di Musk afferma di aver limitato la velocità dei satelliti in Ucraina a causa della guerra dei droni](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** In una dichiarazione, la società ha giustificato la sua decisione sostenendo che l’Ucraina era impegnata in una “vasta” attività non autorizzata di droni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌍 Geopolitica & Mondo` [A San Salvador una 'Villa Navidena' per accogliere i visitatori con musica e attività](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/a-san-salvador-una-villa-navidena-per-accogliere-i-visitatori-con-musica_35c06949-44fe-4067-9781-1b07c0c8f928.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'iniziativa per i festeggiamenti di Natale e fine anno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Le azioni salgono mentre gli investitori scommettono sul rally di Babbo Natale in sessione abbreviata: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-24 14:00 CET).
+  - 📌 **Sintesi:** Giovedì le azioni statunitensi hanno registrato un rialzo poiché gli investitori scommettono che la ripresa di fine anno continuerà durante i pochi giorni noti per il rally stagionale di "Babbo Natale".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💶 Macro & Finanza UE` [Urso incontra Cappellano, impegno per ricollocare i precari di Mirafiori](https://www.ansa.it/sito/notizie/economia/2026/12/24/urso-incontra-cappellano-impegno-per-ricollocare-i-precari-di-mirafiori_bb020fd4-4124-4c58-8fe3-d26eecada496.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Mimit, 'nuovo incontro con Stellantis prima del 22 gennaio, focus sul Piano Italia'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-24 15:00 CET`_

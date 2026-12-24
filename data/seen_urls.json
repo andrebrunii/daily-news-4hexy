@@ -728,7 +728,11 @@
     "5eab894b500c5e58": "2026-12-24",
     "639944b91ed04110": "2026-12-24",
     "2d8037599950a3c9": "2026-12-24",
-    "0fb2555a807b3943": "2026-12-24"
+    "0fb2555a807b3943": "2026-12-24",
+    "ac8f96002accdbd5": "2026-12-24",
+    "03476cd74a3a8753": "2026-12-24",
+    "8f896c14baa84bae": "2026-12-24",
+    "96ffdab8ef4be6c6": "2026-12-24"
   },
   "stories": [
     {
@@ -10017,14 +10021,14 @@
       "key": "c27db4d1e3122cdb",
       "url_norm": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
       "date": "2026-12-24",
-      "published_at": "2026-12-24 14:00 CET",
-      "published_iso": "2026-12-24T14:00:00",
+      "published_at": "2026-12-24 16:00 CET",
+      "published_iso": "2026-12-24T16:00:00",
       "title_orig": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
-      "title_it": "I futures azionari guadagnano mentre gli investitori scommettono sul rally di Babbo Natale in una sessione ridotta: aggiornamenti in tempo reale",
-      "content_hash": "10e32481b2a56601",
-      "title_tokens": "aggiornamenti azionari babbo bet futures gain guadagnano investitori investors live natale rally reale ridotta santa scommettono session sessione shortened stock tempo updates",
-      "all_tokens": "aggiornamenti azionari babbo bet chilly china chip cina commerciale conditions condizioni disgelo encouraged estesa extended fredde futures gain guadagnano incoraggiati increasingly investitori investors live natale piccolo rally rappresenta reale ridotta santa scambi scommettono session sessione shortened small stock tempo thaw trade tregua truce uniti updates",
-      "update_count": 0
+      "title_it": "Le azioni salgono mentre gli investitori scommettono sul rally di Babbo Natale in sessione abbreviata: aggiornamenti in tempo reale",
+      "content_hash": "ecd118b15a693532",
+      "title_tokens": "abbreviata aggiornamenti azionari azioni babbo bet claus futures gain guadagnano investitori investors live natale rally reale ridotta rise salgono santa scommettono session sessione shortened stock stocks tempo updates",
+      "all_tokens": "abbreviata aggiornamenti azionari azioni babbo bet chilly china chip cina claus comeback commerciale conditions condizioni continue continuerà days disgelo durante encouraged end equities estesa extended few fine fredde futures gain giovedì guadagnano higher incoraggiati increasingly investitori investors known live natale noti piccolo poiché rally rappresenta reale registrato rialzo ridotta ripresa rise salgono santa scambi scommettono seasonal session sessione shortened small stagionale statunitensi stock stocks tempo thaw thursday trade tregua truce uniti updates",
+      "update_count": 1
     },
     {
       "key": "5eab894b500c5e58",
@@ -10076,6 +10080,45 @@
       "content_hash": "f82b72a9e2c48858",
       "title_tokens": "borsa conclude crescita europa francoforte lieve",
       "all_tokens": "borsa conclude contrattazioni crescita europa ferme francoforte lieve madrid parigi solide titoli",
+      "update_count": 0
+    },
+    {
+      "key": "ac8f96002accdbd5",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 16:00 CET",
+      "published_iso": "2026-12-24T16:00:00",
+      "title_orig": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "title_it": "SpaceX di Musk afferma di aver limitato la velocità dei satelliti in Ucraina a causa della guerra dei droni",
+      "content_hash": "abdf0e2d193e7f37",
+      "title_tokens": "aver causa drone droni guerra limitato musk restricted satellite satelliti spacex speeds ucraina ukraine velocità warfare",
+      "all_tokens": "activity attività autorizzata aver causa claiming company decision decisione dichiarazione drone droni engaged extensive giustificato guerra impegnata justified limitato musk restricted satellite satelliti società sostenendo spacex speeds statement ucraina ukraine unauthorised vasta velocità warfare",
+      "update_count": 0
+    },
+    {
+      "key": "03476cd74a3a8753",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/a-san-salvador-una-villa-navidena-per-accogliere-i-visitatori-con-musica_35c06949-44fe-4067-9781-1b07c0c8f928.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 16:00 CET",
+      "published_iso": "2026-12-24T16:00:00",
+      "title_orig": "A San Salvador una 'Villa Navidena' per accogliere i visitatori con musica e attività",
+      "title_it": "A San Salvador una 'Villa Navidena' per accogliere i visitatori con musica e attività",
+      "content_hash": "aa2395a925e6ed57",
+      "title_tokens": "accogliere attività musica navidena salvador san villa visitatori",
+      "all_tokens": "accogliere attività festeggiamenti fine iniziativa musica natale navidena salvador san villa visitatori",
+      "update_count": 0
+    },
+    {
+      "key": "96ffdab8ef4be6c6",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/24/urso-incontra-cappellano-impegno-per-ricollocare-i-precari-di-mirafiori_bb020fd4-4124-4c58-8fe3-d26eecada496.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 16:00 CET",
+      "published_iso": "2026-12-24T16:00:00",
+      "title_orig": "Urso incontra Cappellano, impegno per ricollocare i precari di Mirafiori",
+      "title_it": "Urso incontra Cappellano, impegno per ricollocare i precari di Mirafiori",
+      "content_hash": "dacf52f90b6bd99d",
+      "title_tokens": "cappellano impegno incontra mirafiori precari ricollocare urso",
+      "all_tokens": "cappellano focus gennaio impegno incontra incontro italia mimit mirafiori piano precari ricollocare stellantis urso",
       "update_count": 0
     }
   ]
