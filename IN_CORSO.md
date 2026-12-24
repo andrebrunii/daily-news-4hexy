@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-24 23:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Khalifa Haftar ha annunciato il passaggio della carica di capo dell’esercito della Libia orientale al figlio Saddam](https://www.ilpost.it/2026/12/24/khalifa-haftar-passaggio-capo-esercito-libia-saddam/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Argentina, depositi privati in dollari superano i 45 miliardi, un record dal 2001](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/argentina-depositi-privati-in-dollari-superano-i-45-miliardi-un-record-dal-2001_51c37f72-e555-414b-9207-5d9bd6786eef.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A dicembre sono cresciuti di 2,2 miliardi, secondo i dati della Banca centrale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[3] `🤖 IA & Frontiera Tech` [Il Pentagono lancia una strategia informatica che mira a integrare più profondamente gli appaltatori privati ​​nelle sue operazioni di attacco informatico tramite "Cyber ​​Effects as a Service" (Dustin Volz/New York Times)](https://www.techmeme.com/261224/p22#a261224p22)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dustin Volz / New York Times: Il Pentagono pubblica una strategia informatica che mira a incorporare più profondamente gli appaltatori privati ​​nelle sue operazioni di attacco informatico tramite “Cyber ​​Effects as a Service” – Una nuova strategia del Pentagono mira a sfruttare in modo più aggressivo le armi digitali in guerra e sviluppare relazioni più profonde con gli appaltatori informatici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `🏦 Mercati Globali` [L’intelligenza artificiale armata rende la sicurezza informatica la mia priorità nel 2027, afferma il primo investitore di Airbnb Rick Heitzmann](https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il fondatore e partner di FirstMark Capital, Rick Heitzmann, afferma che sta investendo in modo aggressivo in titoli di sicurezza informatica a causa dell'aumento vertiginoso degli attacchi guidati dall'intelligenza artificiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-24 22:00 CET`_

@@ -756,7 +756,11 @@
     "20e557514fab1021": "2026-12-24",
     "42a37d25a41985cd": "2026-12-24",
     "e35fe9ca60b6bc21": "2026-12-24",
-    "d39236302dc7a2e8": "2026-12-24"
+    "d39236302dc7a2e8": "2026-12-24",
+    "d4af7b8041e07954": "2026-12-24",
+    "862e0862632b58cd": "2026-12-24",
+    "bf9fc2c610eca91c": "2026-12-24",
+    "eec3a05e67b97331": "2026-12-24"
   },
   "stories": [
     {
@@ -10429,6 +10433,58 @@
       "content_hash": "eb8ccb5e63bdb940",
       "title_tokens": "ancient antichi china cina denti hominin irrisolta lineage ominidi provengono southern stirpe sud teeth unresolved",
       "all_tokens": "100 104 500 600 800 ago almeno ancient antichi arcaico archaic asia china cina dating denisova denisovan denti different diverse due durante east findings fossil fossili found hominin indicano indicate irrisolta irrisolto late least lignaggio lineage lived medio meridionale middle nell ominide ominidi orientale pleistocene popolazioni populations potrebbero precedentemente previously provengono provenienti provenire risalente risalenti risultati southern stirpe subtropical subtropicale sud superiore teeth trovati unresolved vivevano",
+      "update_count": 0
+    },
+    {
+      "key": "d4af7b8041e07954",
+      "url_norm": "https://www.ilpost.it/2026/12/24/khalifa-haftar-passaggio-capo-esercito-libia-saddam",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 23:00 CET",
+      "published_iso": "2026-12-24T23:00:00",
+      "title_orig": "Khalifa Haftar ha annunciato il passaggio della carica di capo dell’esercito della Libia orientale al figlio Saddam",
+      "title_it": "Khalifa Haftar ha annunciato il passaggio della carica di capo dell’esercito della Libia orientale al figlio Saddam",
+      "content_hash": "0bbf1668a7e4f55f",
+      "title_tokens": "annunciato capo carica dell esercito figlio haftar khalifa libia orientale passaggio saddam",
+      "all_tokens": "annunciato capo carica dell esercito figlio haftar khalifa libia orientale passaggio saddam",
+      "update_count": 0
+    },
+    {
+      "key": "862e0862632b58cd",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/argentina-depositi-privati-in-dollari-superano-i-45-miliardi-un-record-dal-2001_51c37f72-e555-414b-9207-5d9bd6786eef.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 23:00 CET",
+      "published_iso": "2026-12-24T23:00:00",
+      "title_orig": "Argentina, depositi privati in dollari superano i 45 miliardi, un record dal 2001",
+      "title_it": "Argentina, depositi privati in dollari superano i 45 miliardi, un record dal 2001",
+      "content_hash": "32c8589d897369dd",
+      "title_tokens": "2001 argentina depositi dollari miliardi privati record superano",
+      "all_tokens": "2001 argentina banca centrale cresciuti dati depositi dicembre dollari miliardi privati record superano",
+      "update_count": 0
+    },
+    {
+      "key": "bf9fc2c610eca91c",
+      "url_norm": "https://www.techmeme.com/261224/p22",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 23:00 CET",
+      "published_iso": "2026-12-24T23:00:00",
+      "title_orig": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)",
+      "title_it": "Il Pentagono lancia una strategia informatica che mira a integrare più profondamente gli appaltatori privati ​​nelle sue operazioni di attacco informatico tramite \"Cyber ​​Effects as a Service\" (Dustin Volz/New York Times)",
+      "content_hash": "7e3f5ae96fc05773",
+      "title_tokens": "aims appaltatori attacco contractors cyber cyberattack deeply dustin effects embed informatica informatico integrare lancia mira operations operazioni pentagon pentagono private privati profondamente releases service strategia strategy times tramite volz york",
+      "all_tokens": "aggressively aggressivo aims appaltatori armi attacco contractors cyber cyberattack deeper deeply develop digital digitali dustin effects embed guerra incorporare informatica informatici informatico integrare lancia leverage mira modo operations operazioni pentagon pentagono private privati profondamente profonde pubblica relationships relazioni releases service sfruttare strategia strategy sviluppare times tramite volz war weapons york",
+      "update_count": 0
+    },
+    {
+      "key": "eec3a05e67b97331",
+      "url_norm": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 23:00 CET",
+      "published_iso": "2026-12-24T23:00:00",
+      "title_orig": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "title_it": "L’intelligenza artificiale armata rende la sicurezza informatica la mia priorità nel 2027, afferma il primo investitore di Airbnb Rick Heitzmann",
+      "content_hash": "029b58c87435bc2d",
+      "title_tokens": "2027 airbnb armata artificiale cybersecurity early heitzmann informatica intelligenza investitore investor mia play primo priorità rende rick sicurezza top weaponized",
+      "all_tokens": "2027 aggressively aggressivo airbnb armata artificiale attacchi attacks aumento capital causa cybersecurity dall dell driven due early firstmark fondatore founder guidati heitzmann informatica intelligenza investendo investing investitore investor meteoric mia modo names partner play primo priorità rende rick rise sicurezza sta titoli top vertiginoso weaponized",
       "update_count": 0
     }
   ]
