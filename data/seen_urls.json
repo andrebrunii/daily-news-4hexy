@@ -717,7 +717,11 @@
     "30954ecc364d2c6e": "2026-12-24",
     "b7ee9674a855e92c": "2026-12-24",
     "c9d96f1a51d2f211": "2026-12-24",
-    "429a25567141d871": "2026-12-24"
+    "429a25567141d871": "2026-12-24",
+    "ecacfb2ab8db7efd": "2026-12-24",
+    "b0af26da2f2a8425": "2026-12-24",
+    "131cef11bab09f8a": "2026-12-24",
+    "bf3735b96c90b39e": "2026-12-24"
   },
   "stories": [
     {
@@ -7678,15 +7682,15 @@
     {
       "key": "06daa98920972af2",
       "url_norm": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22 17:00 CET",
-      "published_iso": "2026-12-22T17:00:00",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 13:00 CET",
+      "published_iso": "2026-12-24T13:00:00",
       "title_orig": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "title_it": "Russia e Ucraina intensificano gli attacchi ai ponti in vista del primo cessate il fuoco di Natale",
-      "content_hash": "b942aeb48555f03f",
-      "title_tokens": "ahead attacchi attacks bridges ceasefire cessate christmas fuoco intensificano natale ponti primo russia step ucraina ukraine vista",
-      "all_tokens": "ahead attacchi attacks aver avvengono balistico ballistic bridges ceasefire cessate christmas domestically fuoco intensificano lanciato launched missile natale nazionale ponti primo produced produzione russia step strikes successfully successo ucraina ukraine vista",
-      "update_count": 0
+      "title_it": "Mosca, '346 violazioni del cessate il fuoco da parte ucraina'",
+      "content_hash": "deb48a4f7e4a3a35",
+      "title_tokens": "346 ahead attacchi attacks bridges ceasefire cessate christmas fuoco intensificano mosca natale ponti primo russia step ucraina ukraine violazioni vista",
+      "all_tokens": "346 ahead artiglieria attacchi attacks aver avvengono balistico ballistic bombardamenti bridges ceasefire cessate christmas continuano domestically droni fuoco intensificano lanciato launched missile mosca natale nazionale ponti primo produced produzione russia step strikes successfully successo ucraina ukraine violazioni vista",
+      "update_count": 1
     },
     {
       "key": "30ac786a227f612d",
@@ -9278,14 +9282,14 @@
       "key": "2a3fab5acb424f08",
       "url_norm": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
       "date": "2026-12-24",
-      "published_at": "2026-12-24 00:00 CET",
-      "published_iso": "2026-12-24T00:00:00",
+      "published_at": "2026-12-24 13:00 CET",
+      "published_iso": "2026-12-24T13:00:00",
       "title_orig": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "title_it": "Il maltempo si abbatte sugli Stati Uniti nel giorno più trafficato prima di Natale",
-      "content_hash": "1aeeb9b348b5f140",
-      "title_tokens": "abbatte across busiest christmas maltempo natale severe sweeps trafficato travel uniti weather",
-      "all_tokens": "abbatte across avvisi blizzard bufera busiest central centrali christmas flash flooding gran improvvise inondazioni large maltempo minaccia natale neve parts place severe south sud sweeps threat tornado tornadoes trafficato travel uniti vigore warnings weather",
-      "update_count": 0
+      "title_it": "Una vigilia di Natale tempestosa e ulteriori interruzioni dei viaggi si prospettano per milioni di americani",
+      "content_hash": "f3ea2b52d6bc908f",
+      "title_tokens": "abbatte across ahead americani americans busiest christmas disruption eve interruzioni maltempo milioni millions natale prospettano severe stormy sweeps tempestosa trafficato travel ulteriori uniti viaggi vigilia weather",
+      "all_tokens": "abbatte across ahead allarmi americani americans avvisi blizzard bufera busiest cancellati cancelled centinaia central centrali christmas delayed disruption east est eve flash flights flood flooding forti gran heavy hundreds improvvise inondazioni interruzioni large maltempo milioni millions minaccia natale neve nord north ovest parts piogge place poiché prospettano rain ritardati severe south stormy sud sveglieranno sweeps tempestosa threat tornado tornadoes trafficato travel ulteriori uniti verranno viaggi vigilia vigore voli wake warnings weather west",
+      "update_count": 1
     },
     {
       "key": "a29bf33286a3572a",
@@ -9935,6 +9939,32 @@
       "content_hash": "a558d21de07cfba1",
       "title_tokens": "accesso comunità energetiche incentivi semplificato",
       "all_tokens": "accesso comunità energetiche favorre impianti incentivi pichetto realizzazione semplificato vogliamo",
+      "update_count": 0
+    },
+    {
+      "key": "131cef11bab09f8a",
+      "url_norm": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 13:00 CET",
+      "published_iso": "2026-12-24T13:00:00",
+      "title_orig": "Gatorville",
+      "title_it": "Gatorville",
+      "content_hash": "2a92fe617da4edba",
+      "title_tokens": "gatorville",
+      "all_tokens": "adolescenza aeon beyond bodhi bond brother colorado desert deserto enters entra fratellino gatorville guarda high legame lei life lily little mutevole nell ponder riflettono shifting teens video vita watch",
+      "update_count": 0
+    },
+    {
+      "key": "bf3735b96c90b39e",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/24/ft-gli-usa-pronti-a-vendere-45-miliardi-di-dollari-di-gnl-allue-2_a8612f66-6474-4402-ade7-0eb5f4a3dc71.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 13:00 CET",
+      "published_iso": "2026-12-24T13:00:00",
+      "title_orig": "Ft, gli Usa pronti a vendere 45 miliardi di dollari di Gnl all'Ue (2)",
+      "title_it": "Ft, gli Usa pronti a vendere 45 miliardi di dollari di Gnl all'Ue (2)",
+      "content_hash": "ff7aa3201c1f77d5",
+      "title_tokens": "dollari gnl miliardi pronti usa vendere",
+      "all_tokens": "arrivare belga dollari dovrebbe gas gnl intervista miliardi pronti terminale usa vendere white zeebrugge",
       "update_count": 0
     }
   ]

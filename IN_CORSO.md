@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,24 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-24 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Mosca, '346 violazioni del cessate il fuoco da parte ucraina'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/mosca-346-violazioni-del-cessate-il-fuoco-da-parte-ucraina_52459959-2d91-4fa8-8474-5d3840c44dc8.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-22 17:00 CET).
+  - 📌 **Sintesi:** 'Continuano i bombardamenti di artiglieria e gli attacchi di droni'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Una vigilia di Natale tempestosa e ulteriori interruzioni dei viaggi si prospettano per milioni di americani](https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-24 00:00 CET).
+  - 📌 **Sintesi:** Il nord-est e il nord-ovest degli Stati Uniti si sveglieranno con forti piogge e allarmi di inondazioni poiché altri centinaia di voli verranno ritardati o cancellati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏛️ Filosofia & Idee` [Gatorville](https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Mentre Lily entra nell'adolescenza, lei e il suo fratellino Bodhi riflettono sul loro legame mutevole e sulla vita oltre il deserto del Colorado - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `💶 Macro & Finanza UE` [Ft, gli Usa pronti a vendere 45 miliardi di dollari di Gnl all'Ue (2)](https://www.ansa.it/sito/notizie/economia/2026/12/24/ft-gli-usa-pronti-a-vendere-45-miliardi-di-dollari-di-gnl-allue-2_a8612f66-6474-4402-ade7-0eb5f4a3dc71.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Intervista a White, il gas dovrebbe arrivare nel terminale belga di Zeebrugge
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-24 12:00 CET`_
