@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026
-### «Il maltempo si abbatte sugli Stati Uniti nel giorno più trafficato; I microchip di Nvidia sono finiti persino in Iran · Presentazione: SK Hynix prevede di investire 10 miliardi di dollari»
+### «Kyiv, attacco russo uccide almeno sei persone e colpisce sede della Croce; Il maltempo si abbatte sugli Stati Uniti nel giorno più trafficato · Presentazione: SK Hynix prevede di investire 10 miliardi di dollari»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-24 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Bolivia, 17 minatori salvati dalla miniera allagata a Sorata](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/bolivia-17-minatori-salvati-dalla-miniera-allagata-a-sorata_de2c30b4-8253-46c4-a280-d9d26ed5fbbd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Altri dieci lavoratori restano intrappolati. Il presidente Rodrigo Paz, 'sono vivi'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Cronaca Europea` [Kyiv, attacco russo uccide almeno sei persone e colpisce sede della Croce Rossa](https://it.euronews.com/video/2026/12/23/kyiv-attacco-russo-uccide-almeno-sei-persone-e-colpisce-sede-della-croce-rossa)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Attacchi russi hanno ucciso almeno 17 persone in Ucraina e lasciato oltre 330.000 residenti di Kiev senza corrente, mercoledì, poche ore prima di una tregua di Natale mediata dagli USA. Un drone russo ha colpito la sede della Croce Rossa, causando un incendio e il lieve ferimento di un dipendente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Roblox accetta di pagare 75 milioni di dollari e di attuare riforme sulla sicurezza dei bambini per risolvere la causa del novembre 2025 della Texas AG in cui si accusava di aver travisato le sue misure di sicurezza (Alejandro Serrano/The Texas Tribune)](https://www.techmeme.com/261223/p37#a261223p37)** — *(Techmeme)*
+  - 📌 **Sintesi:** Alejandro Serrano / The Texas Tribune: Roblox accetta di pagare 75 milioni di dollari e di attuare riforme sulla sicurezza dei bambini per risolvere la causa del novembre 2025 della Texas AG in cui si accusava di aver travisato le sue misure di sicurezza - La fine delle cause legali mirate a problemi di privacy contro la popolare comunità online e le Tre Grandi case automobilistiche arriva...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `⚡ Futuro & Deep Tech` [Guarda i dati alla base della nostra indagine sulle morti alla frontiera](https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** La nostra indagine sul motivo per cui le persone muoiono laddove alcune delle tecnologie di sorveglianza più avanzate del paese sorvegliano il confine tra Stati Uniti e Messico ha significato che abbiamo lavorato con molti dati. Ora, il MIT Technology Review sta rendendo questi dati accessibili affinché altri possano analizzarli e svilupparli. Riteniamo che queste informazioni possano essere ampiamente utili a una varietà di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-24 01:00 CET`_

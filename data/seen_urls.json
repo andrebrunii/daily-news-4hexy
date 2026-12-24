@@ -673,7 +673,11 @@
     "e9a0bd3bb1ec4889": "2026-12-24",
     "22a7ff8b8da9e257": "2026-12-24",
     "43a55421490071a2": "2026-12-24",
-    "974bbd618beb8f27": "2026-12-24"
+    "974bbd618beb8f27": "2026-12-24",
+    "ef99b728c0a1efc7": "2026-12-24",
+    "1b55c82149dd002d": "2026-12-24",
+    "2bbdfbb4044e5651": "2026-12-24",
+    "599d26b398f0b5de": "2026-12-24"
   },
   "stories": [
     {
@@ -9319,6 +9323,58 @@
       "content_hash": "fe76f2cd36c4af39",
       "title_tokens": "clint eastwood memoria memoriam",
       "all_tokens": "actor ars attore clint defunto director dozen dozzina eastwood favorite film grande great late memoria memoriam movies nostri omaggio pays preferiti regista rende tribute",
+      "update_count": 0
+    },
+    {
+      "key": "ef99b728c0a1efc7",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/bolivia-17-minatori-salvati-dalla-miniera-allagata-a-sorata_de2c30b4-8253-46c4-a280-d9d26ed5fbbd.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 02:00 CET",
+      "published_iso": "2026-12-24T02:00:00",
+      "title_orig": "Bolivia, 17 minatori salvati dalla miniera allagata a Sorata",
+      "title_it": "Bolivia, 17 minatori salvati dalla miniera allagata a Sorata",
+      "content_hash": "23931190f5da73df",
+      "title_tokens": "allagata bolivia minatori miniera salvati sorata",
+      "all_tokens": "allagata bolivia dieci intrappolati lavoratori minatori miniera paz presidente restano rodrigo salvati sorata vivi",
+      "update_count": 0
+    },
+    {
+      "key": "1b55c82149dd002d",
+      "url_norm": "https://it.euronews.com/video/2026/12/23/kyiv-attacco-russo-uccide-almeno-sei-persone-e-colpisce-sede-della-croce-rossa",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 02:00 CET",
+      "published_iso": "2026-12-24T02:00:00",
+      "title_orig": "Kyiv, attacco russo uccide almeno sei persone e colpisce sede della Croce Rossa",
+      "title_it": "Kyiv, attacco russo uccide almeno sei persone e colpisce sede della Croce Rossa",
+      "content_hash": "cbb624d77619411a",
+      "title_tokens": "almeno attacco colpisce croce kyiv persone rossa russo sede sei uccide",
+      "all_tokens": "000 330 almeno attacchi attacco causando colpisce colpito corrente croce dipendente drone ferimento incendio kiev kyiv lasciato lieve mediata mercoledì natale persone poche residenti rossa russi russo sede sei tregua uccide ucciso ucraina usa",
+      "update_count": 0
+    },
+    {
+      "key": "2bbdfbb4044e5651",
+      "url_norm": "https://www.techmeme.com/261223/p37",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 02:00 CET",
+      "published_iso": "2026-12-24T02:00:00",
+      "title_orig": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (Alejandro Serrano/The Texas Tribune)",
+      "title_it": "Roblox accetta di pagare 75 milioni di dollari e di attuare riforme sulla sicurezza dei bambini per risolvere la causa del novembre 2025 della Texas AG in cui si accusava di aver travisato le sue misure di sicurezza (Alejandro Serrano/The Texas Tribune)",
+      "content_hash": "289c01543e94b789",
+      "title_tokens": "2025 75m accetta accusava agrees alejandro alleging attuare aver bambini causa child dollari implement lawsuit measures milioni misrepresented misure november novembre pagare pay reforms riforme risolvere roblox safety serrano settle sicurezza texas travisato tribune",
+      "all_tokens": "2025 75m accetta accusava against agrees alejandro alleging arriva attuare automaker automobilistiche aver bambini big case causa cause child comes community comunità concerns dollari end fine grandi implement lawsuit lawsuits legali measures milioni mirate misrepresented misure november novembre online pagare pay popolare popular privacy problemi reforms riforme risolvere roblox safety serrano settle sicurezza targeting texas three travisato tre tribune",
+      "update_count": 0
+    },
+    {
+      "key": "599d26b398f0b5de",
+      "url_norm": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 02:00 CET",
+      "published_iso": "2026-12-24T02:00:00",
+      "title_orig": "See the data behind our investigation of deaths at the border",
+      "title_it": "Guarda i dati alla base della nostra indagine sulle morti alla frontiera",
+      "content_hash": "2a130a83b7deac5f",
+      "title_tokens": "base behind border data dati deaths frontiera guarda indagine investigation morti nostra",
+      "all_tokens": "accessibili accessible advanced affinché alcune ampiamente analizzarli analyze avanzate base behind believe border broadly build confine country data dati deaths dying frontiera guarda indagine information informazioni investigation laddove lavorato lots making meant messico mexico mit morti motivo muoiono nostra others paese people persone possano rendendo review riteniamo significato sorvegliano sorveglianza sta surveillance svilupparli technology tecnologie uniti upon useful utili variety varietà watches worked",
       "update_count": 0
     }
   ]
