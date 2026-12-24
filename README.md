@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026
 ### «Kyiv, attacco russo uccide almeno sei persone e colpisce sede della Croce; Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio · Stati Uniti e Cina estendono di sei mesi, fino al 10 luglio»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-24 07:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Carlos Slim resta il più ricco in America Latina con 121 miliardi di dollari](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/carlos-slim-resta-il-piu-ricco-in-america-latina-con-121-miliardi_0fae3777-4808-4fc1-9301-98775eda2040.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Stima Forbes di dicembre dopo i 125 miliardi registrati nella lista di marzo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` ['Orinatoio di massa': le feste di Natale dei viaggiatori con lo zaino in spalla lasciano le spiagge di Sydney con i postumi di una sbornia trasandata](https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La tensione sulle feste alimentate dall’alcol e sulle montagne di rifiuti lasciati alle spalle è in aumento da anni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Dichiarazione: i pubblici ministeri di Singapore presenteranno accuse penali il 28 dicembre contro Megaspeed, la società al centro dello scandalo del contrabbando di chip Nvidia (Yuan Gao/Bloomberg)](https://www.techmeme.com/261224/p2#a261224p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Yuan Gao / Bloomberg: Documentazione: i pubblici ministeri di Singapore presenteranno accuse penali il 28 dicembre contro Megaspeed, la società al centro dello scandalo del contrabbando di chip Nvidia — Singapore sta portando avanti accuse penali contro Megaspeed International Pte, la società al centro di uno scandalo del contrabbando di chip...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [Dal boom KOSPI all'intelligenza artificiale K-pop: come la tecnologia ha rimodellato la Corea del Sud nel 2026](https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il boom dell’intelligenza artificiale in Corea del Sud ha rimodellato la retribuzione dei lavoratori dei chip, ha attirato gli studenti verso lauree in semiconduttori e ha introdotto l’intelligenza artificiale nei servizi pubblici e nella cultura pop.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-24 06:00 CET`_

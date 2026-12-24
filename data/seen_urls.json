@@ -693,7 +693,11 @@
     "8af3165bc0d49f09": "2026-12-24",
     "bf3c0a67c56032eb": "2026-12-24",
     "49b3b7c152cc36bc": "2026-12-24",
-    "e50e34da495a687c": "2026-12-24"
+    "e50e34da495a687c": "2026-12-24",
+    "78d8d728070428c0": "2026-12-24",
+    "08b42c4572415631": "2026-12-24",
+    "37dfbe868d7eacf2": "2026-12-24",
+    "209acd74dee0bab6": "2026-12-24"
   },
   "stories": [
     {
@@ -9599,6 +9603,58 @@
       "content_hash": "da00331b771faaa4",
       "title_tokens": "106 btp bund chiude punti rialzo spread tedeschi",
       "all_tokens": "106 annuo btp bund chiude guadagna italiano punti rendimento rialzo spread tedeschi",
+      "update_count": 0
+    },
+    {
+      "key": "78d8d728070428c0",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/carlos-slim-resta-il-piu-ricco-in-america-latina-con-121-miliardi_0fae3777-4808-4fc1-9301-98775eda2040.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 07:00 CET",
+      "published_iso": "2026-12-24T07:00:00",
+      "title_orig": "Carlos Slim resta il più ricco in America Latina con 121 miliardi di dollari",
+      "title_it": "Carlos Slim resta il più ricco in America Latina con 121 miliardi di dollari",
+      "content_hash": "1789f72e1bb87070",
+      "title_tokens": "121 america carlos dollari latina miliardi resta ricco slim",
+      "all_tokens": "121 125 america carlos dicembre dollari forbes latina lista marzo miliardi registrati resta ricco slim stima",
+      "update_count": 0
+    },
+    {
+      "key": "08b42c4572415631",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 07:00 CET",
+      "published_iso": "2026-12-24T07:00:00",
+      "title_orig": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "title_it": "'Orinatoio di massa': le feste di Natale dei viaggiatori con lo zaino in spalla lasciano le spiagge di Sydney con i postumi di una sbornia trasandata",
+      "content_hash": "41d2db4a9248d48c",
+      "title_tokens": "backpacker beaches christmas feste hangover lasciano leaving mass massa natale orinatoio parties postumi sbornia spalla spiagge sydney trasandata trashy urinal viaggiatori zaino",
+      "all_tokens": "alcohol alcol alimentate aumento backpacker beaches behind building christmas dall feste fuelled hangover lasciano lasciati leaving left litter mass massa montagne mountains natale orinatoio parties postumi rifiuti sbornia spalla spalle spiagge sydney tension tensione trasandata trashy urinal viaggiatori zaino",
+      "update_count": 0
+    },
+    {
+      "key": "37dfbe868d7eacf2",
+      "url_norm": "https://www.techmeme.com/261224/p2",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 07:00 CET",
+      "published_iso": "2026-12-24T07:00:00",
+      "title_orig": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (Yuan Gao/Bloomberg)",
+      "title_it": "Dichiarazione: i pubblici ministeri di Singapore presenteranno accuse penali il 28 dicembre contro Megaspeed, la società al centro dello scandalo del contrabbando di chip Nvidia (Yuan Gao/Bloomberg)",
+      "content_hash": "ea010d5fbc0800ee",
+      "title_tokens": "accuse against bloomberg center centro charges chip company contrabbando criminal december dicembre dichiarazione file filing gao megaspeed ministeri nvidia penali presenteranno prosecutors pubblici scandal scandalo set singapore smuggling società yuan",
+      "all_tokens": "accuse against avanti bloomberg bringing center centro charges chip company contrabbando criminal december dicembre dichiarazione documentazione file filing gao international megaspeed ministeri nvidia penali portando presenteranno prosecutors pte pubblici scandal scandalo set singapore smuggling società sta yuan",
+      "update_count": 0
+    },
+    {
+      "key": "209acd74dee0bab6",
+      "url_norm": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 07:00 CET",
+      "published_iso": "2026-12-24T07:00:00",
+      "title_orig": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "title_it": "Dal boom KOSPI all'intelligenza artificiale K-pop: come la tecnologia ha rimodellato la Corea del Sud nel 2026",
+      "content_hash": "bd88d9774244ba61",
+      "title_tokens": "2026 artificiale boom corea intelligenza korea kospi pop reshaped rimodellato south sud technology tecnologia",
+      "all_tokens": "2026 artificiale attirato boom brought chip corea cultura culture degrees dell drew intelligenza introdotto korea kospi lauree lavoratori pay pop pubblici public reshaped retribuzione rimodellato semiconductor semiconduttori services servizi south studenti students sud technology tecnologia workers",
       "update_count": 0
     }
   ]
