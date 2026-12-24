@@ -721,7 +721,10 @@
     "ecacfb2ab8db7efd": "2026-12-24",
     "b0af26da2f2a8425": "2026-12-24",
     "131cef11bab09f8a": "2026-12-24",
-    "bf3735b96c90b39e": "2026-12-24"
+    "bf3735b96c90b39e": "2026-12-24",
+    "671da78c89b8d7a9": "2026-12-24",
+    "d3c4eea2b70babb0": "2026-12-24",
+    "c27db4d1e3122cdb": "2026-12-24"
   },
   "stories": [
     {
@@ -9841,14 +9844,14 @@
       "key": "aa9947bb91393462",
       "url_norm": "https://www.ilsole24ore.com/art/batterie-erg-edison-e-sonnedix-operazioni-piu-500-megawatt-un-giorno-aj2jctvc",
       "date": "2026-12-24",
-      "published_at": "2026-12-24 11:00 CET",
-      "published_iso": "2026-12-24T11:00:00",
+      "published_at": "2026-12-24 14:00 CET",
+      "published_iso": "2026-12-24T14:00:00",
       "title_orig": "Batterie, per Erg, Edison e Sonnedix operazioni per più di 500 megawatt in un giorno",
       "title_it": "Batterie, per Erg, Edison e Sonnedix operazioni per più di 500 megawatt in un giorno",
-      "content_hash": "d8773f58a4352561",
+      "content_hash": "bde55c16e903219b",
       "title_tokens": "500 batterie edison erg megawatt operazioni sonnedix",
-      "all_tokens": "2028 500 annunci arrivano assegnato asta batterie dell dicembre edison elettrica erg gestore indomani infatti megawatt mercato nazionale operazioni record rete sonnedix terna tre",
-      "update_count": 0
+      "all_tokens": "100 162 2028 250 500 acquistato annunci arrivano assegnato assicurata asta basilicata batterie campano capacità costruirà dell dicembre due edison elettrica energy erg gestore impianti impianto indomani infatti intera megawatt mercato nazionale operazioni progetto provincia record rete roma sicilia sonnedix spagnola sphera terna totale tre valmontone zelestra",
+      "update_count": 1
     },
     {
       "key": "e1edc744974a5209",
@@ -9965,6 +9968,58 @@
       "content_hash": "ff7aa3201c1f77d5",
       "title_tokens": "dollari gnl miliardi pronti usa vendere",
       "all_tokens": "arrivare belga dollari dovrebbe gas gnl intervista miliardi pronti terminale usa vendere white zeebrugge",
+      "update_count": 0
+    },
+    {
+      "key": "ecacfb2ab8db7efd",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/mosca-346-violazioni-del-cessate-il-fuoco-da-parte-ucraina_52459959-2d91-4fa8-8474-5d3840c44dc8.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 13:00 CET",
+      "published_iso": "2026-12-24T13:00:00",
+      "title_orig": "Mosca, '346 violazioni del cessate il fuoco da parte ucraina'",
+      "title_it": "Mosca, '346 violazioni del cessate il fuoco da parte ucraina'",
+      "content_hash": "deb48a4f7e4a3a35",
+      "title_tokens": "346 cessate fuoco mosca ucraina violazioni",
+      "all_tokens": "346 artiglieria attacchi bombardamenti cessate continuano droni fuoco mosca ucraina violazioni",
+      "update_count": 0
+    },
+    {
+      "key": "671da78c89b8d7a9",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/zelensky-maggior-parte-del-fronte-calmo-ma-alcune-violazioni-russe-della_5962de86-86ef-471f-accb-dc700f669401.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 14:00 CET",
+      "published_iso": "2026-12-24T14:00:00",
+      "title_orig": "Zelensky, 'maggior parte del fronte calmo, ma alcune violazioni russe della tregua'",
+      "title_it": "Zelensky, 'maggior parte del fronte calmo, ma alcune violazioni russe della tregua'",
+      "content_hash": "7251ba174a128fb4",
+      "title_tokens": "alcune calmo fronte maggior russe tregua violazioni zelensky",
+      "all_tokens": "alcune calmo feriti fronte maggior russe tregua violazioni vittime zelensky",
+      "update_count": 0
+    },
+    {
+      "key": "d3c4eea2b70babb0",
+      "url_norm": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 14:00 CET",
+      "published_iso": "2026-12-24T14:00:00",
+      "title_orig": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "title_it": "Abbiamo fatto alcune grandi previsioni per il 2026 nel volo spaziale. Come abbiamo fatto?",
+      "content_hash": "0387f4e73ef76a17",
+      "title_tokens": "2026 alcune big grandi predictions previsioni spaceflight spaziale volo",
+      "all_tokens": "2026 accadere alcune aspettando big cose grandi happen pensavamo potessero predictions previsioni spaceflight spaziale stiamo things thought volo waiting",
+      "update_count": 0
+    },
+    {
+      "key": "c27db4d1e3122cdb",
+      "url_norm": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 14:00 CET",
+      "published_iso": "2026-12-24T14:00:00",
+      "title_orig": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
+      "title_it": "I futures azionari guadagnano mentre gli investitori scommettono sul rally di Babbo Natale in una sessione ridotta: aggiornamenti in tempo reale",
+      "content_hash": "10e32481b2a56601",
+      "title_tokens": "aggiornamenti azionari babbo bet futures gain guadagnano investitori investors live natale rally reale ridotta santa scommettono session sessione shortened stock tempo updates",
+      "all_tokens": "aggiornamenti azionari babbo bet chilly china chip cina commerciale conditions condizioni disgelo encouraged estesa extended fredde futures gain guadagnano incoraggiati increasingly investitori investors live natale piccolo rally rappresenta reale ridotta santa scambi scommettono session sessione shortened small stock tempo thaw trade tregua truce uniti updates",
       "update_count": 0
     }
   ]

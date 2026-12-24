@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026
 ### «Tregua natalizia di due giorni tra Ucraina e Russia in vigore dopo pesanti; L’Ucraina e gli alleati europei chiedono una proroga della tregua · Stati Uniti e Cina estendono di sei mesi, fino al 10 luglio»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-24 14:00 CET`_
+
+- **[1] `📈 Economia & Mercati` `🔄 AGGIORNAMENTO` [Batterie, per Erg, Edison e Sonnedix operazioni per più di 500 megawatt in un giorno](https://www.ilsole24ore.com/art/batterie-erg-edison-e-sonnedix-operazioni-piu-500-megawatt-un-giorno-AJ2JctvC)** — *(Il Sole 24 Ore)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-24 11:00 CET).
+  - 📌 **Sintesi:** Erg costruirà due impianti, uno in Basilicata e uno in Sicilia, per un totale di 162 MW; Edison si è assicurata per 15 anni l’intera capacità di un impianto campano da 100 MW che costruirà la spagnola Zelestra; a Valmontone, in provincia di Roma, Sonnedix ha acquistato da Sphera Energy il progetto di un impianto da 250 MW
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Zelensky, 'maggior parte del fronte calmo, ma alcune violazioni russe della tregua'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/zelensky-maggior-parte-del-fronte-calmo-ma-alcune-violazioni-russe-della_5962de86-86ef-471f-accb-dc700f669401.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Anche vittime e feriti'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💻 Tecnologia & Cyber` [Abbiamo fatto alcune grandi previsioni per il 2026 nel volo spaziale. Come abbiamo fatto?](https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Stiamo ancora aspettando 14 delle 20 cose che pensavamo potessero accadere nel 2026.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [I futures azionari guadagnano mentre gli investitori scommettono sul rally di Babbo Natale in una sessione ridotta: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Gli investitori sono incoraggiati dalla tregua commerciale estesa, che rappresenta un piccolo disgelo nelle condizioni sempre più fredde tra gli scambi di chip tra Stati Uniti e Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-24 13:00 CET`_
