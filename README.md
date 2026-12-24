@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026
 ### «Tregua natalizia di due giorni tra Ucraina e Russia in vigore dopo pesanti; L’Ucraina e gli alleati europei chiedono una proroga della tregua · Stati Uniti e Cina estendono di sei mesi, fino al 10 luglio»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-24 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Pizzaballa: 'Nessun'arma può estinguere il desiderio di vita a Gaza'](https://www.ansa.it/sito/notizie/mondo/africa/2026/12/24/pizzaballa-nessunarma-puo-estinguere-il-desiderio-di-vita-a-gaza_7b6f490d-7a99-418a-a489-603b5e4edd22.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Da Betlemme: 'Dobbiamo essere la loro voce ma oggi celebriamo la speranza del Natale'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Almeno 19 persone uccise in un attentato suicida al funerale in Pakistan](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Secondo quanto riportato dai media locali, il bilancio delle vittime dell'esplosione nella provincia di Khyber Pakhtunkhwa potrebbe aumentare ulteriormente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `💻 Tecnologia & Cyber` [Una navicella spaziale ha osservato la Terra per vedere come individuare gli oceani sugli esopianeti](https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Osservare la Terra dalla navicella spaziale per capire come sono i pianeti viventi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🤖 IA & Frontiera Tech` [I legislatori statunitensi stanno preparando una proposta di legge bipartisan sui chip per il 2027, nonostante gli avvertimenti di Trump che potrebbero causare una guerra commerciale e le minacce della Cina di eliminare le terre rare (Ari Hawkins/Politico)](https://www.techmeme.com/261224/p18#a261224p18)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ari Hawkins / Politico: I legislatori statunitensi stanno preparando delle fatture bipartisan sui chip per il 2027 nonostante gli avvertimenti di Trump che potrebbero causare una guerra commerciale e le minacce della Cina di tagliare le terre rare – I legislatori di entrambi i partiti affermano che stanno già preparando fatture sui chip ancora più severe per il prossimo anno – un segnale che né il presidente…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-24 16:00 CET`_

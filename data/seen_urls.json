@@ -732,7 +732,11 @@
     "ac8f96002accdbd5": "2026-12-24",
     "03476cd74a3a8753": "2026-12-24",
     "8f896c14baa84bae": "2026-12-24",
-    "96ffdab8ef4be6c6": "2026-12-24"
+    "96ffdab8ef4be6c6": "2026-12-24",
+    "06a8f9e5a50c125a": "2026-12-24",
+    "65e91759f0c1cd05": "2026-12-24",
+    "2652a31e15cf3f47": "2026-12-24",
+    "5d4bcc7b43b47bf1": "2026-12-24"
   },
   "stories": [
     {
@@ -10119,6 +10123,58 @@
       "content_hash": "dacf52f90b6bd99d",
       "title_tokens": "cappellano impegno incontra mirafiori precari ricollocare urso",
       "all_tokens": "cappellano focus gennaio impegno incontra incontro italia mimit mirafiori piano precari ricollocare stellantis urso",
+      "update_count": 0
+    },
+    {
+      "key": "06a8f9e5a50c125a",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/24/pizzaballa-nessunarma-puo-estinguere-il-desiderio-di-vita-a-gaza_7b6f490d-7a99-418a-a489-603b5e4edd22.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 17:00 CET",
+      "published_iso": "2026-12-24T17:00:00",
+      "title_orig": "Pizzaballa: 'Nessun'arma può estinguere il desiderio di vita a Gaza'",
+      "title_it": "Pizzaballa: 'Nessun'arma può estinguere il desiderio di vita a Gaza'",
+      "content_hash": "61383e60be560ada",
+      "title_tokens": "arma desiderio estinguere gaza nessun pizzaballa vita",
+      "all_tokens": "arma betlemme celebriamo desiderio dobbiamo estinguere gaza natale nessun pizzaballa speranza vita voce",
+      "update_count": 0
+    },
+    {
+      "key": "65e91759f0c1cd05",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 17:00 CET",
+      "published_iso": "2026-12-24T17:00:00",
+      "title_orig": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "title_it": "Almeno 19 persone uccise in un attentato suicida al funerale in Pakistan",
+      "content_hash": "69f1c96d85f645c3",
+      "title_tokens": "almeno attentato bombing funeral funerale killed least pakistan people persone suicida suicide uccise",
+      "all_tokens": "almeno attentato aumentare bilancio bombing death dell esplosione explosion funeral funerale further khyber killed least local locali media pakhtunkhwa pakistan people persone potrebbe province provincia riportato rise suggest suicida suicide toll uccise ulteriormente vittime",
+      "update_count": 0
+    },
+    {
+      "key": "2652a31e15cf3f47",
+      "url_norm": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 17:00 CET",
+      "published_iso": "2026-12-24T17:00:00",
+      "title_orig": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "title_it": "Una navicella spaziale ha osservato la Terra per vedere come individuare gli oceani sugli esopianeti",
+      "content_hash": "f95633bb7ecb3afb",
+      "title_tokens": "earth esopianeti exoplanets individuare looked navicella oceani oceans osservato spacecraft spaziale spot terra vedere",
+      "all_tokens": "capire earth esopianeti exoplanets individuare like living look looked navicella oceani oceans osservare osservato pianeti planets spacecraft spaziale spot terra understand vedere viventi watching",
+      "update_count": 0
+    },
+    {
+      "key": "5d4bcc7b43b47bf1",
+      "url_norm": "https://www.techmeme.com/261224/p18",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 17:00 CET",
+      "published_iso": "2026-12-24T17:00:00",
+      "title_orig": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (Ari Hawkins/Politico)",
+      "title_it": "I legislatori statunitensi stanno preparando una proposta di legge bipartisan sui chip per il 2027, nonostante gli avvertimenti di Trump che potrebbero causare una guerra commerciale e le minacce della Cina di eliminare le terre rare (Ari Hawkins/Politico)",
+      "content_hash": "1aa59b091c60edc8",
+      "title_tokens": "2027 ari avvertimenti bills bipartisan causare cause china chip cina commerciale cut despite earths eliminare guerra hawkins lawmakers legge legislatori minacce nonostante politico potrebbero preparando preparing proposta rare stanno statunitensi terre threats trade trump war warnings",
+      "all_tokens": "2027 affermano already ari avvertimenti bills bipartisan both causare cause china chip chips cina commerciale cut despite earths eliminare entrambi fatture guerra hawkins lawmakers legge legislatori lining minacce neither nonostante parties partiti politico potrebbero preparando preparing president presidente proposta prossimo rare segnale severe signal stanno statunitensi tagliare terre threats tougher trade trump war warnings",
       "update_count": 0
     }
   ]
