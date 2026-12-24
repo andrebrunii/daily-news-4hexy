@@ -681,7 +681,11 @@
     "3607ec39646a7b17": "2026-12-24",
     "990c5c0643d14cf5": "2026-12-24",
     "a4437bb137e855e0": "2026-12-24",
-    "bd13563fd31a1d89": "2026-12-24"
+    "bd13563fd31a1d89": "2026-12-24",
+    "3d67974573903233": "2026-12-24",
+    "13e593180919919f": "2026-12-24",
+    "914a0259ff623b32": "2026-12-24",
+    "50a752f7718b4c0f": "2026-12-24"
   },
   "stories": [
     {
@@ -9418,6 +9422,71 @@
       "content_hash": "4d04a80b19091601",
       "title_tokens": "2027 affrontare aumenti bitcoin challenge ciclo concerns cycle demand domanda dovrà dura faces four hikes importante institutional istituzionale major metteranno poiché preoccupazioni prova quadriennale quantistiche quantum rate tassi test",
       "all_tokens": "2027 affrontare aumenti bets bitcoin challenge ciclo computing concerns cycle demand domanda dovrà dura faces fed four hikes importante informatica institutional investitori investors istituzionale major messo metteranno poiché possibile possible preoccupazioni prova quadriennale quantistica quantistiche quantum rate rebound rimbalzo scommesse sull tassi test valutano weigh",
+      "update_count": 0
+    },
+    {
+      "key": "a4437bb137e855e0",
+      "url_norm": "https://www.techmeme.com/261223/p38",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 03:00 CET",
+      "published_iso": "2026-12-24T03:00:00",
+      "title_orig": "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 (Reuters)",
+      "title_it": "Stati Uniti e Cina estendono di sei mesi, fino al 10 luglio, la tregua commerciale del 2025, che limita le tariffe e mantiene le forniture di terre rare e altri minerali agli Stati Uniti (Reuters)",
+      "content_hash": "b374abdb0146cb37",
+      "title_tokens": "2025 caps china cina commerciale earths estendono extend fino forniture july limita luglio maintains mantiene mesi minerali minerals months rare reuters sei six supplies tariffe tariffs terre trade tregua truce uniti",
+      "all_tokens": "2025 administration agreed amministrazione caps china cina commerciale concordato detto earths estendono extend extension fino forniture july limita luglio maintains mantiene mercoledì mesi minerali minerals months proroga rare reuters sei six states supplies tariffe tariffs terre trade tregua truce trump united uniti wednesday",
+      "update_count": 0
+    },
+    {
+      "key": "3d67974573903233",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_27626773-c4e6-4e1e-9c02-7ace93dd797e.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 04:00 CET",
+      "published_iso": "2026-12-24T04:00:00",
+      "title_orig": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
+      "title_it": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
+      "content_hash": "75abdafed31f1ce3",
+      "title_tokens": "arabia attacchi houthi saudita segno tre",
+      "all_tokens": "arabia attacchi centrale colpita distillazione elettrica houthi raffineria riad saudita segno torre tre",
+      "update_count": 0
+    },
+    {
+      "key": "13e593180919919f",
+      "url_norm": "https://it.euronews.com/2026/12/23/oms-i-vaccini-covid-19-restano-efficaci-contro-malattia-grave-e-morte",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 04:00 CET",
+      "published_iso": "2026-12-24T04:00:00",
+      "title_orig": "Oms: i vaccini Covid-19 restano efficaci contro malattia grave e morte",
+      "title_it": "Oms: i vaccini Covid-19 restano efficaci contro malattia grave e morte",
+      "content_hash": "458a30543c24a379",
+      "title_tokens": "covid efficaci grave malattia morte oms restano vaccini",
+      "all_tokens": "cambiamenti circolanti composizione consultivo covid dell efficaci esistenti grave gruppo immunitarie infezione malattia monitora morte oms proteggano restano risposte tecnico vaccinazione vaccini varianti virus",
+      "update_count": 0
+    },
+    {
+      "key": "914a0259ff623b32",
+      "url_norm": "https://www.techmeme.com/261223/p39",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 04:00 CET",
+      "published_iso": "2026-12-24T04:00:00",
+      "title_orig": "Larry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 (Alicia Park/Forbes)",
+      "title_it": "Il patrimonio netto di Larry Ellison è sceso di ~$86 miliardi a circa $159 miliardi nel 2026, guidato da un calo del 40% delle azioni Oracle, una brusca inversione rispetto a ~$400 miliardi nel settembre 2025 (Alicia Park/Forbes)",
+      "content_hash": "7febaae5be6301ce",
+      "title_tokens": "159 159b 2025 2026 400 400b 86b alicia azioni brusca calo circa driven drop ellison estimated fell forbes guidato inversione larry miliardi net netto oracle park patrimonio reversal rispetto sceso september settembre shares sharp worth",
+      "all_tokens": "159 159b 2025 2026 400 400b 86b alicia artificiale azioni began brusca calo circa concludendo dall driven drop ellison esperienza estimated experience fell forbes generata generated guidato iniziato intelligenza inversione larry learn miliardi net netto oracle park patrimonio poorer povero reversal rispetto saperne sceso september settembre shares sharp sta vocale voice worth wrapping",
+      "update_count": 0
+    },
+    {
+      "key": "50a752f7718b4c0f",
+      "url_norm": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 04:00 CET",
+      "published_iso": "2026-12-24T04:00:00",
+      "title_orig": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "title_it": "Il video della sorveglianza federale potrebbe rivelare la verità sulle morti al confine. Ma gli investigatori locali non lo vedono.",
+      "content_hash": "5bc7a8efa65ddd70",
+      "title_tokens": "border confine deaths don federal federale investigatori investigators local locali morti potrebbe reveal rivelare sorveglianza surveillance truth vedono verità video",
+      "all_tokens": "2022 agenti agents armando attraversato autopsia autopsy body border call chiamata confine contea corpo county crossed dall death deaths dell diego don edson examiner federal federale figlio foot found frontiera illustrato investigator investigatore investigatori investigators knew legale local locali medical medico messico mexico morte morti office patrol phone piedi polizia potrebbe ramírez received results reveal ricevuto risultati rivelare san sapeva september settembre son sorveglianza surveillance telefono trovato truth ufficio uniti vedono verità video walked",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026
 ### «Kyiv, attacco russo uccide almeno sei persone e colpisce sede della Croce; Il maltempo si abbatte sugli Stati Uniti nel giorno più trafficato · Stati Uniti e Cina estendono di sei mesi, fino al 10 luglio»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--24_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-24 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Houthi, 'a segno tre attacchi contro l'Arabia Saudita'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_27626773-c4e6-4e1e-9c02-7ace93dd797e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Colpita centrale elettrica, torre distillazione e raffineria di Riad'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Cronaca Europea` [Oms: i vaccini Covid-19 restano efficaci contro malattia grave e morte](https://it.euronews.com/2026/12/23/oms-i-vaccini-covid-19-restano-efficaci-contro-malattia-grave-e-morte)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il gruppo tecnico consultivo dell'OMS sulla composizione dei vaccini contro il COVID-19 monitora i cambiamenti delle varianti circolanti, le risposte immunitarie a infezione e vaccinazione e quanto i vaccini esistenti proteggano dal virus.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Il patrimonio netto di Larry Ellison è sceso di ~$86 miliardi a circa $159 miliardi nel 2026, guidato da un calo del 40% delle azioni Oracle, una brusca inversione rispetto a ~$400 miliardi nel settembre 2025 (Alicia Park/Forbes)](https://www.techmeme.com/261223/p39#a261223p39)** — *(Techmeme)*
+  - 📌 **Sintesi:** Alicia Park / Forbes: Il patrimonio netto di Larry Ellison è sceso di ~$86 miliardi a circa $159 miliardi nel 2026, guidato da un calo del 40% delle azioni Oracle, una brusca inversione rispetto a ~$400 miliardi nel settembre 2025 — Questa esperienza vocale è generata dall'intelligenza artificiale. Saperne di più. — Ellison sta concludendo l’anno molto più povero di come lo aveva iniziato…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `⚡ Futuro & Deep Tech` [Il video della sorveglianza federale potrebbe rivelare la verità sulle morti al confine. Ma gli investigatori locali non lo vedono.](https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Dopo la morte di suo figlio, Armando Ramírez ha ricevuto una chiamata dall'ufficio del medico legale della contea di San Diego. L'investigatore al telefono ha illustrato a Ramírez i risultati dell'autopsia. Ramírez sapeva che suo figlio Edson aveva attraversato a piedi il confine tra Stati Uniti e Messico nel settembre 2022, che gli agenti della polizia di frontiera avevano trovato il suo corpo nel...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-24 03:00 CET`_
