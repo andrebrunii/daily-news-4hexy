@@ -701,7 +701,11 @@
     "6d27ea3bfb801b4b": "2026-12-24",
     "ce1e6681ce1f7a85": "2026-12-24",
     "893c7364ca21bffa": "2026-12-24",
-    "10790df3efcd2db6": "2026-12-24"
+    "10790df3efcd2db6": "2026-12-24",
+    "45c118bcd6a56835": "2026-12-24",
+    "75fb557a9b836823": "2026-12-24",
+    "203e4e56540f1e76": "2026-12-24",
+    "3f00c89d775dda47": "2026-12-24"
   },
   "stories": [
     {
@@ -9711,6 +9715,58 @@
       "content_hash": "d1e1f491faa1c109",
       "title_tokens": "acquisisce canadese essilorluxottica gruppo look vision",
       "all_tokens": "acquisisce canadese clinica essilorluxottica gruppo look milleri pratica valorizzeremo vision wearable",
+      "update_count": 0
+    },
+    {
+      "key": "45c118bcd6a56835",
+      "url_norm": "https://www.ilsole24ore.com/art/fomas-shopping-hi-tech-e-investimenti-corsa-ajycjjvc",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 09:00 CET",
+      "published_iso": "2026-12-24T09:00:00",
+      "title_orig": "Fomas, shopping hi tech e investimenti in corsa",
+      "title_it": "Fomas, shopping hi tech e investimenti in corsa",
+      "content_hash": "225f948db8728d9e",
+      "title_tokens": "corsa fomas investimenti shopping tech",
+      "all_tokens": "accelerare acquisendo avremmo corsa diversamente fomas guzzoni impiegato interno investimenti jacopo know modo nostro presidente settore shopping sviluppare tech tecnologie",
+      "update_count": 0
+    },
+    {
+      "key": "75fb557a9b836823",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/anche-la-presidente-del-costa-rica-salta-la-cena-dello-scudo-delle_35b8bde3-b539-4e53-9692-89b51bb39093.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 09:00 CET",
+      "published_iso": "2026-12-24T09:00:00",
+      "title_orig": "Anche la presidente del Costa Rica salta la cena dello Scudo delle Americhe",
+      "title_it": "Anche la presidente del Costa Rica salta la cena dello Scudo delle Americhe",
+      "content_hash": "ef1578f82358d0be",
+      "title_tokens": "americhe cena costa presidente rica salta scudo",
+      "all_tokens": "americhe cena costa douglas estero familiari impegni invia presidente rica salta scudo soto trump vice",
+      "update_count": 0
+    },
+    {
+      "key": "203e4e56540f1e76",
+      "url_norm": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 09:00 CET",
+      "published_iso": "2026-12-24T09:00:00",
+      "title_orig": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "title_it": "L’intelligenza artificiale sta accelerando gli attacchi informatici: gli esperti avvertono che danni ancora maggiori potrebbero verificarsi nel 2027",
+      "content_hash": "cbec9be31f94b952",
+      "title_tokens": "2027 accelerando accelerating artificiale attacchi avvertono cyberattacks damage danni esperti experts informatici intelligenza maggiori potrebbero sta verificarsi warn",
+      "all_tokens": "2026 2027 accelerando accelerating aggressori aiutato artificiale attacchi attackers avvertono cyberattacks cybersecurity damage danni duro esperti experts faster helped informatica informatici intelligenza maggiori move muoversi potrebbero sicurezza sta test tougher velocemente verificarsi warn",
+      "update_count": 0
+    },
+    {
+      "key": "3f00c89d775dda47",
+      "url_norm": "https://www.techmeme.com/261224/p12",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 09:00 CET",
+      "published_iso": "2026-12-24T09:00:00",
+      "title_orig": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias/Financial Times)",
+      "title_it": "Deutsche Bank: i riacquisti di azioni proprie da parte di aziende di chip, hardware e ingegneria che cavalcano il boom dei data center hanno raggiunto i 140,5 miliardi di dollari entro la fine di settembre, oltre 4 volte il livello del 2023 (Abigail Tobias/Financial Times)",
+      "content_hash": "08f199f62bb18bf3",
+      "title_tokens": "140 2023 abigail aziende azioni bank boom buybacks cavalcano center chip data deutsche dollari end engineering financial fine firms hardware hit ingegneria level livello miliardi proprie raggiunto riacquisti riding september settembre stock times tobias",
+      "all_tokens": "140 2023 abigail aziende azioni bank big boom buybacks calo cavalcano center chip chipmakers companies data decline deutsche dollari end engineering financial fine firms hardware hit hyperscaler hyperscalers ingegneria level livello miliardi produttori proprie raggiunto replaced repurchases riacquisti riding september settembre sfruttato società sostituito stock tech times tobias",
       "update_count": 0
     }
   ]

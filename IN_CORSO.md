@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-24 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Fomas, shopping hi tech e investimenti in corsa](https://www.ilsole24ore.com/art/fomas-shopping-hi-tech-e-investimenti-corsa-AJyCjJvC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** «E’ un modo per accelerare in un settore in corsa, acquisendo know how e tecnologie che diversamente avremmo impiegato anni a sviluppare al nostro interno». Per Jacopo Guzzoni, presidente e...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Anche la presidente del Costa Rica salta la cena dello Scudo delle Americhe](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/anche-la-presidente-del-costa-rica-salta-la-cena-dello-scudo-delle_35b8bde3-b539-4e53-9692-89b51bb39093.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Invia il vice Douglas Soto da Trump, sarà all'estero per impegni familiari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🏦 Mercati Globali` [L’intelligenza artificiale sta accelerando gli attacchi informatici: gli esperti avvertono che danni ancora maggiori potrebbero verificarsi nel 2027](https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** L’intelligenza artificiale ha aiutato gli aggressori a muoversi più velocemente nel 2026. Gli esperti di sicurezza informatica avvertono che nel 2027 ci sarà un test più duro.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `🤖 IA & Frontiera Tech` [Deutsche Bank: i riacquisti di azioni proprie da parte di aziende di chip, hardware e ingegneria che cavalcano il boom dei data center hanno raggiunto i 140,5 miliardi di dollari entro la fine di settembre, oltre 4 volte il livello del 2023 (Abigail Tobias/Financial Times)](https://www.techmeme.com/261224/p12#a261224p12)** — *(Techmeme)*
+  - 📌 **Sintesi:** Abigail Tobias / Financial Times: Deutsche Bank: i riacquisti di azioni proprie da parte di aziende di chip, hardware e ingegneria che hanno sfruttato il boom dei data center hanno raggiunto i 140,5 miliardi di dollari entro la fine di settembre, oltre 4 volte il livello del 2023 - I produttori di chip e le società di hardware hanno sostituito il calo dei riacquisti da parte degli "hyperscaler" di Big Tech.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-24 08:00 CET`_
