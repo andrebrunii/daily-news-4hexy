@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-24 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Esportazioni del Messico +44,3% annuo a novembre spinte dall'elettronica](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/esportazioni-del-messico-443-annuo-a-novembre-spinte-dallelettronica_4c98ae87-841d-41c1-a653-51cdc8e55bea.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Crescita massima dal 2021 e avanzo a 1,26 miliardi di dollari, ma frena l'auto
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇮🇹 Italia & Esteri` [Anche in Myanmar il governo ha annunciato una tregua di Natale con i ribelli](https://www.ilpost.it/2026/12/23/myanmar-tregua-natale-2026/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` `🔄 AGGIORNAMENTO` [Stati Uniti e Cina estendono di sei mesi, fino al 10 luglio, la tregua commerciale del 2025, che limita le tariffe e mantiene le forniture di terre rare e altri minerali agli Stati Uniti (Reuters)](https://www.techmeme.com/261223/p38#a261223p38)** — *(Techmeme)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-23 23:00 CET).
+  - 📌 **Sintesi:** Reuters: Stati Uniti e Cina estendono di sei mesi, fino al 10 luglio, la tregua commerciale del 2025, che limita le tariffe e mantiene le forniture di terre rare e altri minerali agli Stati Uniti — Gli Stati Uniti e la Cina hanno concordato una proroga di sei mesi della loro tregua commerciale, ha detto mercoledì l'amministrazione Trump...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🏦 Mercati Globali` [Il ciclo quadriennale di Bitcoin dovrà affrontare una prova importante nel 2027, poiché gli aumenti dei tassi e le preoccupazioni quantistiche metteranno a dura prova la domanda istituzionale](https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il ciclo quadriennale di Bitcoin sarà messo alla prova nel 2027, mentre gli investitori valutano un possibile rimbalzo, le scommesse sugli aumenti dei tassi della Fed e le preoccupazioni sull’informatica quantistica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-24 02:00 CET`_

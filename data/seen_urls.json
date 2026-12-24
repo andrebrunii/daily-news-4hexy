@@ -677,7 +677,11 @@
     "ef99b728c0a1efc7": "2026-12-24",
     "1b55c82149dd002d": "2026-12-24",
     "2bbdfbb4044e5651": "2026-12-24",
-    "599d26b398f0b5de": "2026-12-24"
+    "599d26b398f0b5de": "2026-12-24",
+    "3607ec39646a7b17": "2026-12-24",
+    "990c5c0643d14cf5": "2026-12-24",
+    "a4437bb137e855e0": "2026-12-24",
+    "bd13563fd31a1d89": "2026-12-24"
   },
   "stories": [
     {
@@ -9198,15 +9202,15 @@
     {
       "key": "8a6dd1af9dc8ec22",
       "url_norm": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "date": "2026-12-23",
-      "published_at": "2026-12-23 23:00 CET",
-      "published_iso": "2026-12-23T23:00:00",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 03:00 CET",
+      "published_iso": "2026-12-24T03:00:00",
       "title_orig": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "title_it": "Stati Uniti e Cina estendono la tregua commerciale di sei mesi mentre Trump valuta il conto delle esportazioni di chip AI",
-      "content_hash": "bd3c3dc8bf20679f",
-      "title_tokens": "bill china chip cina commerciale conto esportazioni estendono export extend mesi months sei six trade tregua truce trump uniti valuta weighs",
-      "all_tokens": "agreed artificiale bill china chip cina commerciale concordato conto controlli controls donald esportazioni estendere estendono export extend fino inasprisce intelligenza july legislation legislazione luglio mesi months president presidente sei six tightening trade tregua truce trump uniti valuta weighs",
-      "update_count": 0
+      "title_it": "Stati Uniti e Cina estendono di sei mesi, fino al 10 luglio, la tregua commerciale del 2025, che limita le tariffe e mantiene le forniture di terre rare e altri minerali agli Stati Uniti (Reuters)",
+      "content_hash": "b374abdb0146cb37",
+      "title_tokens": "2025 bill caps china chip cina commerciale conto earths esportazioni estendono export extend fino forniture july limita luglio maintains mantiene mesi minerali minerals months rare reuters sei six supplies tariffe tariffs terre trade tregua truce trump uniti valuta weighs",
+      "all_tokens": "2025 administration agreed amministrazione artificiale bill caps china chip cina commerciale concordato conto controlli controls detto donald earths esportazioni estendere estendono export extend extension fino forniture inasprisce intelligenza july legislation legislazione limita luglio maintains mantiene mercoledì mesi minerali minerals months president presidente proroga rare reuters sei six states supplies tariffe tariffs terre tightening trade tregua truce trump united uniti valuta wednesday weighs",
+      "update_count": 1
     },
     {
       "key": "3f91f2ff1421dfcd",
@@ -9375,6 +9379,45 @@
       "content_hash": "2a130a83b7deac5f",
       "title_tokens": "base behind border data dati deaths frontiera guarda indagine investigation morti nostra",
       "all_tokens": "accessibili accessible advanced affinché alcune ampiamente analizzarli analyze avanzate base behind believe border broadly build confine country data dati deaths dying frontiera guarda indagine information informazioni investigation laddove lavorato lots making meant messico mexico mit morti motivo muoiono nostra others paese people persone possano rendendo review riteniamo significato sorvegliano sorveglianza sta surveillance svilupparli technology tecnologie uniti upon useful utili variety varietà watches worked",
+      "update_count": 0
+    },
+    {
+      "key": "3607ec39646a7b17",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/esportazioni-del-messico-443-annuo-a-novembre-spinte-dallelettronica_4c98ae87-841d-41c1-a653-51cdc8e55bea.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 03:00 CET",
+      "published_iso": "2026-12-24T03:00:00",
+      "title_orig": "Esportazioni del Messico +44,3% annuo a novembre spinte dall'elettronica",
+      "title_it": "Esportazioni del Messico +44,3% annuo a novembre spinte dall'elettronica",
+      "content_hash": "f680d993858cc12a",
+      "title_tokens": "annuo dall elettronica esportazioni messico novembre spinte",
+      "all_tokens": "2021 annuo auto avanzo crescita dall dollari elettronica esportazioni frena massima messico miliardi novembre spinte",
+      "update_count": 0
+    },
+    {
+      "key": "990c5c0643d14cf5",
+      "url_norm": "https://www.ilpost.it/2026/12/23/myanmar-tregua-natale-2026",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 03:00 CET",
+      "published_iso": "2026-12-24T03:00:00",
+      "title_orig": "Anche in Myanmar il governo ha annunciato una tregua di Natale con i ribelli",
+      "title_it": "Anche in Myanmar il governo ha annunciato una tregua di Natale con i ribelli",
+      "content_hash": "746d234d5ee2a5dd",
+      "title_tokens": "annunciato governo myanmar natale ribelli tregua",
+      "all_tokens": "annunciato governo myanmar natale ribelli tregua",
+      "update_count": 0
+    },
+    {
+      "key": "bd13563fd31a1d89",
+      "url_norm": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 03:00 CET",
+      "published_iso": "2026-12-24T03:00:00",
+      "title_orig": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "title_it": "Il ciclo quadriennale di Bitcoin dovrà affrontare una prova importante nel 2027, poiché gli aumenti dei tassi e le preoccupazioni quantistiche metteranno a dura prova la domanda istituzionale",
+      "content_hash": "4d04a80b19091601",
+      "title_tokens": "2027 affrontare aumenti bitcoin challenge ciclo concerns cycle demand domanda dovrà dura faces four hikes importante institutional istituzionale major metteranno poiché preoccupazioni prova quadriennale quantistiche quantum rate tassi test",
+      "all_tokens": "2027 affrontare aumenti bets bitcoin challenge ciclo computing concerns cycle demand domanda dovrà dura faces fed four hikes importante informatica institutional investitori investors istituzionale major messo metteranno poiché possibile possible preoccupazioni prova quadriennale quantistica quantistiche quantum rate rebound rimbalzo scommesse sull tassi test valutano weigh",
       "update_count": 0
     }
   ]
