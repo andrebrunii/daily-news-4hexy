@@ -697,7 +697,11 @@
     "78d8d728070428c0": "2026-12-24",
     "08b42c4572415631": "2026-12-24",
     "37dfbe868d7eacf2": "2026-12-24",
-    "209acd74dee0bab6": "2026-12-24"
+    "209acd74dee0bab6": "2026-12-24",
+    "6d27ea3bfb801b4b": "2026-12-24",
+    "ce1e6681ce1f7a85": "2026-12-24",
+    "893c7364ca21bffa": "2026-12-24",
+    "10790df3efcd2db6": "2026-12-24"
   },
   "stories": [
     {
@@ -9655,6 +9659,58 @@
       "content_hash": "bd88d9774244ba61",
       "title_tokens": "2026 artificiale boom corea intelligenza korea kospi pop reshaped rimodellato south sud technology tecnologia",
       "all_tokens": "2026 artificiale attirato boom brought chip corea cultura culture degrees dell drew intelligenza introdotto korea kospi lauree lavoratori pay pop pubblici public reshaped retribuzione rimodellato semiconductor semiconduttori services servizi south studenti students sud technology tecnologia workers",
+      "update_count": 0
+    },
+    {
+      "key": "6d27ea3bfb801b4b",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 08:00 CET",
+      "published_iso": "2026-12-24T08:00:00",
+      "title_orig": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "title_it": "Tregua natalizia di due giorni tra Ucraina e Russia in vigore dopo pesanti bombardamenti",
+      "content_hash": "80138dc57fc180a2",
+      "title_tokens": "bombardamenti bombardment ceasefire christmas due force heavy natalizia pesanti russia tregua ucraina ukraine vigore",
+      "all_tokens": "bombardamenti bombardment bring ceasefire christmas due end fine force guerra heavy hoping natalizia nationwide nazionale pesanti porti primavera relief russia since sollievo sperano spring tregua truce ucraina ucraini ukraine ukrainians vigore war",
+      "update_count": 0
+    },
+    {
+      "key": "ce1e6681ce1f7a85",
+      "url_norm": "https://www.ilpost.it/2026/12/23/rapper-50-cent-grazia-reati",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 08:00 CET",
+      "published_iso": "2026-12-24T08:00:00",
+      "title_orig": "Il rapper statunitense 50 Cent ha ricevuto la grazia per due condanne di 32 anni fa per possesso e spaccio di sostanze stupefacenti",
+      "title_it": "Il rapper statunitense 50 Cent ha ricevuto la grazia per due condanne di 32 anni fa per possesso e spaccio di sostanze stupefacenti",
+      "content_hash": "e649f193496bc114",
+      "title_tokens": "cent condanne due grazia possesso rapper ricevuto sostanze spaccio statunitense stupefacenti",
+      "all_tokens": "cent condanne due grazia possesso rapper ricevuto sostanze spaccio statunitense stupefacenti",
+      "update_count": 0
+    },
+    {
+      "key": "893c7364ca21bffa",
+      "url_norm": "https://bigthink.com/starts-with-a-bang/quantum-supremacy-explained",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 08:00 CET",
+      "published_iso": "2026-12-24T08:00:00",
+      "title_orig": "Quantum computers: useless until quantum advantage arrives",
+      "title_it": "Computer quantistici: inutili finché non arriva il vantaggio quantistico",
+      "content_hash": "9405e5560c4ab924",
+      "title_tokens": "advantage arriva arrives computer computers finché inutili quantistici quantistico quantum until useless vantaggio",
+      "all_tokens": "100 advantage arriva arrives bag bicchiere biglie blu blue borsa colorate colored computer computers dall definitivamente definitively deterministic deterministico either esperienza everyday experience finché floor frantumi glass green importa independent indipendente indipendentemente integro inutili marbles matter measurable measure misurabile misuri mondo nostra observe observer oppure osservatore osservi pavimento quando quantistici quantistico quantum quotidiana red regardless rosso shattered table tavolo three tre tua unbroken until useless vantaggio verde whether world your",
+      "update_count": 0
+    },
+    {
+      "key": "10790df3efcd2db6",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/24/essilorluxottica-acquisisce-il-gruppo-canadese-new-look-vision_be6a10ad-ec7e-496f-b6e2-5cd66e97b15f.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 08:00 CET",
+      "published_iso": "2026-12-24T08:00:00",
+      "title_orig": "EssilorLuxottica acquisisce il gruppo canadese New Look Vision",
+      "title_it": "EssilorLuxottica acquisisce il gruppo canadese New Look Vision",
+      "content_hash": "d1e1f491faa1c109",
+      "title_tokens": "acquisisce canadese essilorluxottica gruppo look vision",
+      "all_tokens": "acquisisce canadese clinica essilorluxottica gruppo look milleri pratica valorizzeremo vision wearable",
       "update_count": 0
     }
   ]

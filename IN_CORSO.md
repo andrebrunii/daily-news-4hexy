@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-24 08:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Tregua natalizia di due giorni tra Ucraina e Russia in vigore dopo pesanti bombardamenti](https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gli ucraini sperano che la prima tregua nazionale dalla primavera porti un po’ di sollievo alla fine di un altro anno di guerra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🇮🇹 Italia & Esteri` [Il rapper statunitense 50 Cent ha ricevuto la grazia per due condanne di 32 anni fa per possesso e spaccio di sostanze stupefacenti](https://www.ilpost.it/2026/12/23/rapper-50-cent-grazia-reati/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Computer quantistici: inutili finché non arriva il vantaggio quantistico](https://bigthink.com/starts-with-a-bang/quantum-supremacy-explained/)** — *(Big Think)*
+  - 📌 **Sintesi:** Nella nostra esperienza quotidiana, il mondo è misurabile al 100%, deterministico e indipendente dall’osservatore. Il bicchiere o è sul tavolo integro, oppure è sul pavimento in frantumi, indipendentemente da quando o anche se lo misuri o lo osservi. Le tre biglie nella tua borsa sono definitivamente colorate di rosso, verde e blu, e non importa...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `💶 Macro & Finanza UE` [EssilorLuxottica acquisisce il gruppo canadese New Look Vision](https://www.ansa.it/sito/notizie/economia/2026/12/24/essilorluxottica-acquisisce-il-gruppo-canadese-new-look-vision_be6a10ad-ec7e-496f-b6e2-5cd66e97b15f.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Milleri, 'lo valorizzeremo anche con l'Ai nella pratica clinica e nei wearable'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-24 07:00 CET`_
