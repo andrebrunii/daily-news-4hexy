@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-24 11:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Batterie, per Erg, Edison e Sonnedix operazioni per più di 500 megawatt in un giorno](https://www.ilsole24ore.com/art/batterie-erg-edison-e-sonnedix-operazioni-piu-500-megawatt-un-giorno-AJ2JctvC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** I tre annunci arrivano all’indomani dell’asta record di Terna per il 2028. Il 22 dicembre il gestore della rete elettrica nazionale ha infatti assegnato più di 44 GW sul mercato...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Shakira annulla due concerti del suo tour in Brasile](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/shakira-annulla-due-concerti-del-suo-tour-in-brasile_4fbe78ed-a3a5-41ec-9388-971833c9eeb7.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Per 'problemi legati alle infrastrutture', secondo gli organizzatori
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Il gas inverte la rotta e scende (-2,4%) sotto i 65 euro al Megawattora](https://www.ansa.it/sito/notizie/economia/2026/12/24/il-gas-inverte-la-rotta-e-scende-24-sotto-i-65-euro-al-megawattora_1d48136b-8548-45e6-b700-a1cd8ce3cb2b.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il metano ritocca i minimi da agosto
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[4] `🏦 Mercati Globali` [Il controverso giacimento petrolifero di Rosebank in Gran Bretagna evidenzia una tensione energetica globale](https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il giacimento petrolifero di Rosebank nel Mare del Nord è diventato un test su come i governi bilanciano l’economia e il cambiamento climatico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-24 10:00 CET`_

@@ -709,7 +709,11 @@
     "c058a9714998ef8f": "2026-12-24",
     "9a1904df901f37e7": "2026-12-24",
     "5ae53a8d2e7e410a": "2026-12-24",
-    "2fde4bc51ad7d67c": "2026-12-24"
+    "2fde4bc51ad7d67c": "2026-12-24",
+    "aa9947bb91393462": "2026-12-24",
+    "e1edc744974a5209": "2026-12-24",
+    "42e3882cdd1e14a5": "2026-12-24",
+    "5f496b542c17aa38": "2026-12-24"
   },
   "stories": [
     {
@@ -9823,6 +9827,58 @@
       "content_hash": "ed68d6610d54f948",
       "title_tokens": "45m abbandonato altman amazon andy artificial capo chief critical criticava discussed discusso dollari dropped eliminazione film getting hopkins jassy journal mike milioni rid sam street studio visto wall watched",
       "all_tokens": "45m abbandonato altman amazon andy artificial capo chief close colosso contrasto critical criticava discussed discusso dollari dropped eliminazione feroce film fondatore founder getting giant hopkins jassy journal mike milioni odds openai piccolo picked portrayal rapporto rappresentazione relationship rid ripresa sam scathing smaller street stretto studio tech tecnologia visto wall watched",
+      "update_count": 0
+    },
+    {
+      "key": "aa9947bb91393462",
+      "url_norm": "https://www.ilsole24ore.com/art/batterie-erg-edison-e-sonnedix-operazioni-piu-500-megawatt-un-giorno-aj2jctvc",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 11:00 CET",
+      "published_iso": "2026-12-24T11:00:00",
+      "title_orig": "Batterie, per Erg, Edison e Sonnedix operazioni per più di 500 megawatt in un giorno",
+      "title_it": "Batterie, per Erg, Edison e Sonnedix operazioni per più di 500 megawatt in un giorno",
+      "content_hash": "d8773f58a4352561",
+      "title_tokens": "500 batterie edison erg megawatt operazioni sonnedix",
+      "all_tokens": "2028 500 annunci arrivano assegnato asta batterie dell dicembre edison elettrica erg gestore indomani infatti megawatt mercato nazionale operazioni record rete sonnedix terna tre",
+      "update_count": 0
+    },
+    {
+      "key": "e1edc744974a5209",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/shakira-annulla-due-concerti-del-suo-tour-in-brasile_4fbe78ed-a3a5-41ec-9388-971833c9eeb7.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 11:00 CET",
+      "published_iso": "2026-12-24T11:00:00",
+      "title_orig": "Shakira annulla due concerti del suo tour in Brasile",
+      "title_it": "Shakira annulla due concerti del suo tour in Brasile",
+      "content_hash": "379e30ea819f653d",
+      "title_tokens": "annulla brasile concerti due shakira tour",
+      "all_tokens": "annulla brasile concerti due infrastrutture legati organizzatori problemi shakira tour",
+      "update_count": 0
+    },
+    {
+      "key": "42e3882cdd1e14a5",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/24/il-gas-inverte-la-rotta-e-scende-24-sotto-i-65-euro-al-megawattora_1d48136b-8548-45e6-b700-a1cd8ce3cb2b.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 11:00 CET",
+      "published_iso": "2026-12-24T11:00:00",
+      "title_orig": "Il gas inverte la rotta e scende (-2,4%) sotto i 65 euro al Megawattora",
+      "title_it": "Il gas inverte la rotta e scende (-2,4%) sotto i 65 euro al Megawattora",
+      "content_hash": "224bac7cad82f4c2",
+      "title_tokens": "euro gas inverte megawattora rotta scende",
+      "all_tokens": "agosto euro gas inverte megawattora metano minimi ritocca rotta scende",
+      "update_count": 0
+    },
+    {
+      "key": "5f496b542c17aa38",
+      "url_norm": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 11:00 CET",
+      "published_iso": "2026-12-24T11:00:00",
+      "title_orig": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "title_it": "Il controverso giacimento petrolifero di Rosebank in Gran Bretagna evidenzia una tensione energetica globale",
+      "content_hash": "66791adda223731c",
+      "title_tokens": "bretagna britain controversial controverso energetica energy evidenzia field giacimento global globale gran highlights oil petrolifero rosebank tension tensione",
+      "all_tokens": "balance become bilanciano bretagna britain cambiamento change climate climatico controversial controverso diventato economia economy energetica energy evidenzia field giacimento global globale governi governments gran highlights mare nord north oil petrolifero rosebank sea tension tensione test",
       "update_count": 0
     }
   ]
