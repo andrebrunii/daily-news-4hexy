@@ -744,7 +744,11 @@
     "e793b4d486c7fc9a": "2026-12-24",
     "19ddcbcaed92441d": "2026-12-24",
     "a0d948a58be34a66": "2026-12-24",
-    "8f9b4f1296e2c466": "2026-12-24"
+    "8f9b4f1296e2c466": "2026-12-24",
+    "3bdeeb8d58a62576": "2026-12-24",
+    "9b3600a40591c1a6": "2026-12-24",
+    "f98bae3e6fa7dd6e": "2026-12-24",
+    "df0d4c72a1af6d1c": "2026-12-24"
   },
   "stories": [
     {
@@ -10033,14 +10037,14 @@
       "key": "c27db4d1e3122cdb",
       "url_norm": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
       "date": "2026-12-24",
-      "published_at": "2026-12-24 16:00 CET",
-      "published_iso": "2026-12-24T16:00:00",
+      "published_at": "2026-12-24 20:00 CET",
+      "published_iso": "2026-12-24T20:00:00",
       "title_orig": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
-      "title_it": "Le azioni salgono mentre gli investitori scommettono sul rally di Babbo Natale in sessione abbreviata: aggiornamenti in tempo reale",
-      "content_hash": "ecd118b15a693532",
-      "title_tokens": "abbreviata aggiornamenti azionari azioni babbo bet claus futures gain guadagnano investitori investors live natale rally reale ridotta rise salgono santa scommettono session sessione shortened stock stocks tempo updates",
-      "all_tokens": "abbreviata aggiornamenti azionari azioni babbo bet chilly china chip cina claus comeback commerciale conditions condizioni continue continuerà days disgelo durante encouraged end equities estesa extended few fine fredde futures gain giovedì guadagnano higher incoraggiati increasingly investitori investors known live natale noti piccolo poiché rally rappresenta reale registrato rialzo ridotta ripresa rise salgono santa scambi scommettono seasonal session sessione shortened small stagionale statunitensi stock stocks tempo thaw thursday trade tregua truce uniti updates",
-      "update_count": 1
+      "title_it": "Le azioni chiudono in rialzo in una sessione abbreviata, alimentando le speranze per il rally di Babbo Natale fino a fine anno",
+      "content_hash": "3217c2982554b1ba",
+      "title_tokens": "abbreviata aggiornamenti alimentando azionari azioni babbo bet chiudono claus close end fine fino fueling futures gain guadagnano higher hopes investitori investors live natale rally reale rialzo ridotta rise salgono santa scommettono session sessione shortened speranze stock stocks tempo updates",
+      "all_tokens": "abbreviata aggiornamenti alimentando azionari azioni babbo bet chilly china chip chiudono chiuso cina claus close closed comeback commerciale conditions condizioni continue continuerà days disgelo durante encouraged end equities estesa extended few fine fino fredde fueling futures gain giovedì guadagnano higher hopes incoraggiati increasingly investitori investors known live natale noti piccolo poiché rally rappresenta reale registrato rialzo ridotta ripresa rise salgono santa scambi scommettono seasonal session sessione shortened small speranze stagionale statunitensi stock stocks tempo thaw thursday trade tregua truce uniti updates",
+      "update_count": 2
     },
     {
       "key": "5eab894b500c5e58",
@@ -10274,6 +10278,45 @@
       "content_hash": "c243cbe972c47306",
       "title_tokens": "apple attacchi attacks boringssl bug fixes hacker integration integrazione interception intercettazione ios leak mirati mobilebackup perdita possibly private probabilmente relay risolve targeted traffic traffico used utilizzato zero",
       "all_tokens": "address apple attacchi attacks avviso boringssl bug difetto exploited fixes flaw hacker integration integrazione interception intercettazione ios ipados leak lunedì mirati mobilebackup monday perdita possibly potrebbe private probabilmente relay released rilasciato risolve risolvere security sfruttato sicurezza sofisticati sophisticated targeted traffic traffico used utilizzato version versione zero",
+      "update_count": 0
+    },
+    {
+      "key": "3bdeeb8d58a62576",
+      "url_norm": "https://it.euronews.com/2026/12/24/macron-annuncia-accesso-accelerato-al-rasonque-per-i-malati-di-cancro-al-pancreas-in-franc",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 20:00 CET",
+      "published_iso": "2026-12-24T20:00:00",
+      "title_orig": "Macron annuncia accesso accelerato al Rasonque per i malati di cancro al pancreas in Francia",
+      "title_it": "Macron annuncia accesso accelerato al Rasonque per i malati di cancro al pancreas in Francia",
+      "content_hash": "051d16b77c701814",
+      "title_tokens": "accelerato accesso annuncia cancro francia macron malati pancreas rasonque",
+      "all_tokens": "accelerato accesso affetta annuncia autorizzato cancro copertura francesi francia inaccessibile macron malati mobilitazione nell novembre paecht pancreas pazienti rasonque sanitario sbloccata sistema situazione trattamento tumore valérie",
+      "update_count": 0
+    },
+    {
+      "key": "9b3600a40591c1a6",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/24/maltempo-negli-usa-centinaia-di-voli-cancellati-per-il-vento-e-la-pioggia_d9798702-1bc3-46a4-aab0-e050218bf92f.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 20:00 CET",
+      "published_iso": "2026-12-24T20:00:00",
+      "title_orig": "Maltempo negli Usa, centinaia di voli cancellati per il vento e la pioggia",
+      "title_it": "Maltempo negli Usa, centinaia di voli cancellati per il vento e la pioggia",
+      "content_hash": "5ed073b58c86c6bb",
+      "title_tokens": "cancellati centinaia maltempo pioggia usa vento voli",
+      "all_tokens": "000 250 buio cancellati centinaia circa costa maltempo orientale persone pioggia ritardo usa vento voli",
+      "update_count": 0
+    },
+    {
+      "key": "f98bae3e6fa7dd6e",
+      "url_norm": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 20:00 CET",
+      "published_iso": "2026-12-24T20:00:00",
+      "title_orig": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "title_it": "Celebra le creature selvagge e stravaganti della natura con Animal Oddballs",
+      "content_hash": "88db9589e94af866",
+      "title_tokens": "animal celebra celebrate creature creatures natura nature oddballs selvagge stravaganti wacky wild",
+      "all_tokens": "animal celebra celebrate creature creatures dell docuserie docuseries esilarante hilarious narrates natgeo natura nature oddballs racconta reynolds ryan scorso seguito selvagge sequel sorta sorts stravaganti underdogs wacky wild",
       "update_count": 0
     }
   ]
