@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 24 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--24-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-24 06:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Amenduni diversifica nell’inox, rilevata Tis](https://www.ilsole24ore.com/art/amenduni-diversifica-nell-inox-rilevata-tis-AJ441ivC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Operazione da 15 milioni, focus su prodotti di nicchiaad alto valore aggiunto
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇮🇹 Italia & Esteri` [Il primo obiettivo russo colpito da un missile balistico ucraino](https://www.ilpost.it/2026/12/23/missili-balistici-ucraini-fire-point/)** — *(Il Post)*
+  - 📌 **Sintesi:** Quindi non arrivato dall'estero: è un successo per l'industria bellica ucraina, che sta già lavorando per produrne uno ancora più potente
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🔭 Ricerca & Spazio` [Uno strano cancro contagioso si sta diffondendo da un pesce all'altro](https://www.sciencedaily.com/releases/2026/12/261222065129.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto un cancro straordinariamente insolito che si diffonde direttamente tra i pesci gatto, con cellule tumorali viventi che si comportano come parassiti infettivi. La malattia potrebbe esistere da secoli e suggerisce che i tumori contagiosi potrebbero essere più diffusi in natura di quanto si pensasse in precedenza.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `💶 Macro & Finanza UE` [Lo spread tra Btp e Bund tedeschi chiude in rialzo a 106,2 punti](https://www.ansa.it/sito/notizie/economia/2026/12/23/lo-spread-tra-btp-e-bund-tedeschi-chiude-in-rialzo-a-1062-punti_a620b815-ac3d-4254-b51f-e2954d787bcc.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il rendimento annuo italiano guadagna 3,8 punti al 4,32%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-24 05:00 CET`_

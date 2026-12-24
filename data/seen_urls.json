@@ -689,7 +689,11 @@
     "63ec0182f12e3617": "2026-12-24",
     "6da912d98cb15d0c": "2026-12-24",
     "3c13040fc38f5e14": "2026-12-24",
-    "250ab943630a1b29": "2026-12-24"
+    "250ab943630a1b29": "2026-12-24",
+    "8af3165bc0d49f09": "2026-12-24",
+    "bf3c0a67c56032eb": "2026-12-24",
+    "49b3b7c152cc36bc": "2026-12-24",
+    "e50e34da495a687c": "2026-12-24"
   },
   "stories": [
     {
@@ -9543,6 +9547,58 @@
       "content_hash": "d82892b57e6c2594",
       "title_tokens": "absence assenza defective difettosa genes geni hox human somitogenesi somitogenesis umana",
       "all_tokens": "absence assenza defective difettosa genes geni hox human somitogenesi somitogenesis umana",
+      "update_count": 0
+    },
+    {
+      "key": "8af3165bc0d49f09",
+      "url_norm": "https://www.ilsole24ore.com/art/amenduni-diversifica-nell-inox-rilevata-tis-aj441ivc",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 06:00 CET",
+      "published_iso": "2026-12-24T06:00:00",
+      "title_orig": "Amenduni diversifica nell’inox, rilevata Tis",
+      "title_it": "Amenduni diversifica nell’inox, rilevata Tis",
+      "content_hash": "f6fdb30b7da0d3a3",
+      "title_tokens": "amenduni diversifica inox nell rilevata tis",
+      "all_tokens": "aggiunto alto amenduni diversifica focus inox milioni nell nicchiaad operazione prodotti rilevata tis valore",
+      "update_count": 0
+    },
+    {
+      "key": "bf3c0a67c56032eb",
+      "url_norm": "https://www.ilpost.it/2026/12/23/missili-balistici-ucraini-fire-point",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 06:00 CET",
+      "published_iso": "2026-12-24T06:00:00",
+      "title_orig": "Il primo obiettivo russo colpito da un missile balistico ucraino",
+      "title_it": "Il primo obiettivo russo colpito da un missile balistico ucraino",
+      "content_hash": "5cb759e04f62cce0",
+      "title_tokens": "balistico colpito missile obiettivo primo russo ucraino",
+      "all_tokens": "arrivato balistico bellica colpito dall estero industria lavorando missile obiettivo potente primo produrne quindi russo sta successo ucraina ucraino",
+      "update_count": 0
+    },
+    {
+      "key": "49b3b7c152cc36bc",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 06:00 CET",
+      "published_iso": "2026-12-24T06:00:00",
+      "title_orig": "A bizarre contagious cancer is spreading from fish to fish",
+      "title_it": "Uno strano cancro contagioso si sta diffondendo da un pesce all'altro",
+      "content_hash": "f0abdd97cda05e0a",
+      "title_tokens": "bizarre cancer cancro contagioso contagious diffondendo fish pesce spreading sta strano",
+      "all_tokens": "behaving bizarre cancer cancers cancro catfish cells cellule centuries comportano contagiosi contagioso contagious diffonde diffondendo diffusi directly direttamente discovered disease esistere existed fish gatto infectious infettivi insolito like living malattia natura nature parasites parassiti pensasse pesce pesci potrebbe potrebbero precedenza previously remarkably scientists scienziati scoperto secoli spreading spreads sta strano straordinariamente suggerisce suggests thought tumor tumorali tumori unusual viventi widespread",
+      "update_count": 0
+    },
+    {
+      "key": "e50e34da495a687c",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/23/lo-spread-tra-btp-e-bund-tedeschi-chiude-in-rialzo-a-1062-punti_a620b815-ac3d-4254-b51f-e2954d787bcc.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 06:00 CET",
+      "published_iso": "2026-12-24T06:00:00",
+      "title_orig": "Lo spread tra Btp e Bund tedeschi chiude in rialzo a 106,2 punti",
+      "title_it": "Lo spread tra Btp e Bund tedeschi chiude in rialzo a 106,2 punti",
+      "content_hash": "da00331b771faaa4",
+      "title_tokens": "106 btp bund chiude punti rialzo spread tedeschi",
+      "all_tokens": "106 annuo btp bund chiude guadagna italiano punti rendimento rialzo spread tedeschi",
       "update_count": 0
     }
   ]
