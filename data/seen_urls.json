@@ -713,7 +713,11 @@
     "aa9947bb91393462": "2026-12-24",
     "e1edc744974a5209": "2026-12-24",
     "42e3882cdd1e14a5": "2026-12-24",
-    "5f496b542c17aa38": "2026-12-24"
+    "5f496b542c17aa38": "2026-12-24",
+    "30954ecc364d2c6e": "2026-12-24",
+    "b7ee9674a855e92c": "2026-12-24",
+    "c9d96f1a51d2f211": "2026-12-24",
+    "429a25567141d871": "2026-12-24"
   },
   "stories": [
     {
@@ -9879,6 +9883,58 @@
       "content_hash": "66791adda223731c",
       "title_tokens": "bretagna britain controversial controverso energetica energy evidenzia field giacimento global globale gran highlights oil petrolifero rosebank tension tensione",
       "all_tokens": "balance become bilanciano bretagna britain cambiamento change climate climatico controversial controverso diventato economia economy energetica energy evidenzia field giacimento global globale governi governments gran highlights mare nord north oil petrolifero rosebank sea tension tensione test",
+      "update_count": 0
+    },
+    {
+      "key": "30954ecc364d2c6e",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 12:00 CET",
+      "published_iso": "2026-12-24T12:00:00",
+      "title_orig": "Ukraine and European allies call for 48-hour truce to be extended",
+      "title_it": "L’Ucraina e gli alleati europei chiedono una proroga della tregua di 48 ore",
+      "content_hash": "7d2485328cb0dc4a",
+      "title_tokens": "alleati allies call chiedono european europei extended hour proroga tregua truce ucraina ukraine",
+      "all_tokens": "alleati allies along attuale call ceasefire cessate chiedono current diverse due european europei extended france francia fuoco hour including insieme kiev kyiv longer nations nazioni prolungato propongono propose proroga regno settimane several tregua truce ucraina ukraine unito venga weeks",
+      "update_count": 0
+    },
+    {
+      "key": "b7ee9674a855e92c",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/cremlino-a-zelensky-non-e-stata-discussa-unestensione-della-tregua_58d441fc-7316-4cb4-858b-bfb380153250.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 12:00 CET",
+      "published_iso": "2026-12-24T12:00:00",
+      "title_orig": "Cremlino a Zelensky, 'non è stata discussa un'estensione della tregua'",
+      "title_it": "Cremlino a Zelensky, 'non è stata discussa un'estensione della tregua'",
+      "content_hash": "37bc1fd35765fbb0",
+      "title_tokens": "cremlino discussa estensione tregua zelensky",
+      "all_tokens": "cremlino discussa estensione tregua zelensky",
+      "update_count": 0
+    },
+    {
+      "key": "c9d96f1a51d2f211",
+      "url_norm": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 12:00 CET",
+      "published_iso": "2026-12-24T12:00:00",
+      "title_orig": "AI is giving people an extreme case of future shock",
+      "title_it": "L’intelligenza artificiale sta offrendo alle persone un caso estremo di shock futuro",
+      "content_hash": "6aff15d8fba6e6b6",
+      "title_tokens": "artificiale case estremo extreme future futuro giving intelligenza offrendo people persone shock sta",
+      "all_tokens": "600 agosto anthropic artificiale august away beach case city claude conference conferenza diventata duramente enjoyed estremo extreme figlio future futuro giocare giving godeva history hopkins hyman intelligenza johns lavorava louis maryland ocean offrendo organizing organizzando people person persone playing professor professore quality qualità rested riposava sarebbe scorso shock software son spiaggia sta storia sull tempo toiling turn university",
+      "update_count": 0
+    },
+    {
+      "key": "429a25567141d871",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/24/comunita-energetiche-semplificato-laccesso-agli-incentivi_6cb8e530-be5d-46b3-9c39-104dbdfadf3c.html",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24 12:00 CET",
+      "published_iso": "2026-12-24T12:00:00",
+      "title_orig": "Comunità energetiche, semplificato l'accesso agli incentivi",
+      "title_it": "Comunità energetiche, semplificato l'accesso agli incentivi",
+      "content_hash": "a558d21de07cfba1",
+      "title_tokens": "accesso comunità energetiche incentivi semplificato",
+      "all_tokens": "accesso comunità energetiche favorre impianti incentivi pichetto realizzazione semplificato vogliamo",
       "update_count": 0
     }
   ]
