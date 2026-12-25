@@ -745,7 +745,11 @@
     "5a30f0b0bd8d3d5c": "2026-12-25",
     "13e80a942d16a72c": "2026-12-25",
     "13585a635a06546c": "2026-12-25",
-    "84396df6e780a174": "2026-12-25"
+    "84396df6e780a174": "2026-12-25",
+    "8cb0f3825ba73161": "2026-12-25",
+    "8485075dc4ec3ddf": "2026-12-25",
+    "576ff6fe77fd5352": "2026-12-25",
+    "31c8b7c0c9085e81": "2026-12-25"
   },
   "stories": [
     {
@@ -8109,15 +8113,15 @@
     {
       "key": "2a3fab5acb424f08",
       "url_norm": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24 13:00 CET",
-      "published_iso": "2026-12-24T13:00:00",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 20:00 CET",
+      "published_iso": "2026-12-25T20:00:00",
       "title_orig": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "title_it": "Una vigilia di Natale tempestosa e ulteriori interruzioni dei viaggi si prospettano per milioni di americani",
-      "content_hash": "f3ea2b52d6bc908f",
-      "title_tokens": "abbatte across ahead americani americans busiest christmas disruption eve interruzioni maltempo milioni millions natale prospettano severe stormy sweeps tempestosa trafficato travel ulteriori uniti viaggi vigilia weather",
-      "all_tokens": "abbatte across ahead allarmi americani americans avvisi blizzard bufera busiest cancellati cancelled centinaia central centrali christmas delayed disruption east est eve flash flights flood flooding forti gran heavy hundreds improvvise inondazioni interruzioni large maltempo milioni millions minaccia natale neve nord north ovest parts piogge place poiché prospettano rain ritardati severe south stormy sud sveglieranno sweeps tempestosa threat tornado tornadoes trafficato travel ulteriori uniti verranno viaggi vigilia vigore voli wake warnings weather west",
-      "update_count": 1
+      "title_it": "Neve, vento e piogge torrenziali, il maltempo si abbatte sugli Stati Uniti a Natale",
+      "content_hash": "db66f2c67d54150f",
+      "title_tokens": "abbatte across ahead americani americans busiest christmas disruption eve interruzioni maltempo milioni millions natale neve piogge prospettano severe stormy sweeps tempestosa torrenziali trafficato travel ulteriori uniti vento viaggi vigilia weather",
+      "all_tokens": "038 306 abbatte across ahead allarmi americani americans avvisi blizzard bufera busiest cancellati cancellazioni cancelled centinaia central centrali christmas delayed disruption east est eve flash flights flood flooding forti gran heavy hundreds improvvise inondazioni interruzioni large maltempo milioni millions minaccia natale neve nord north ovest parts piogge place poiché prospettano rain ripercussioni ritardati ritardi severe south stormy sud sveglieranno sweeps tempestosa threat tornado tornadoes torrenziali trafficato trasporti travel ulteriori uniti vento verranno viaggi vigilia vigore voli wake warnings weather west",
+      "update_count": 2
     },
     {
       "key": "a29bf33286a3572a",
@@ -10288,6 +10292,45 @@
       "content_hash": "4ab84dd53bee8a9f",
       "title_tokens": "000 2026 50k aziende bolla bubble china chiuso cinese closed companies due expected financial humanoid industria industry mostrando nearly past prevede quasi robot robots segni ship showing signs spedire sta times ultimi umanoidi",
       "all_tokens": "000 2026 50k aziende backflipping began bolla boxe boxing bubble capriole centinaia china chiuso cinese cinesi closed companies crescita due expected facendo financial fino grande growing high humanoid hundreds indietro industria industry iniziato milioni millions mostrando nearly past prevede quasi raggiungere ranghi ranks rapida rapidly robot robots segni ship showing signs spedire sta times ultimi umanoidi",
+      "update_count": 0
+    },
+    {
+      "key": "8485075dc4ec3ddf",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 20:00 CET",
+      "published_iso": "2026-12-25T20:00:00",
+      "title_orig": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "title_it": "L'influencer sudafricana Sbahle Mpisane, 33 anni, trovata morta a Johannesburg",
+      "content_hash": "86667f95011a05cf",
+      "title_tokens": "african dead found influencer johannesburg morta mpisane sbahle south sudafricana trovata",
+      "all_tokens": "accoltellato african dead fitness found influencer johannesburg morta mpisane police polizia reality sbahle south stabbed star sudafricana trovata",
+      "update_count": 0
+    },
+    {
+      "key": "576ff6fe77fd5352",
+      "url_norm": "https://bigthink.com/the-well/the-classroom-skill-were-forgetting-to-teach",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 20:00 CET",
+      "published_iso": "2026-12-25T20:00:00",
+      "title_orig": "America has spent generations teaching children to know the answers. New research asks if it’s time to teach them how to not know.",
+      "title_it": "L’America ha trascorso generazioni insegnando ai bambini a conoscere le risposte. Una nuova ricerca chiede se sia il momento di insegnare loro come non sapere.",
+      "content_hash": "c01aa71f79566931",
+      "title_tokens": "america answers asks bambini chiede children conoscere generations generazioni insegnando insegnare know momento research ricerca risposte sapere sia spent teach teaching trascorso",
+      "all_tokens": "accordo admit agree america ammettere ampliare answers artificiale asks aver bambini buona certain certe chiede children conoscere consider considerare cosa detto divides divisioni earned elogi else eppure generations generazioni good guadagnato humility insegnando insegnare intellectual intellettuale intelligenza know life maggior media minacciano momento natural naturale noi nostre people persone perspective poiché politician politico possiamo potrei praise premiare probabilmente probably prospettiva pubblica public qualcun quando rendere research reward ricerca risposte sapere sarebbe saying sbagliarmi sembrano sia social someone sound spent teach teaching tend tendiamo thing threaten trascorso ultima umiltà vita widen wrong",
+      "update_count": 0
+    },
+    {
+      "key": "31c8b7c0c9085e81",
+      "url_norm": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 20:00 CET",
+      "published_iso": "2026-12-25T20:00:00",
+      "title_orig": "Hundreds of papers include randomly generated data",
+      "title_it": "Centinaia di articoli includono dati generati casualmente",
+      "content_hash": "f8ffedbdc5127f6e",
+      "title_tokens": "articoli casualmente centinaia data dati generated generati hundreds include includono papers randomly",
+      "all_tokens": "articoli autentici cases casuali casualmente centinaia data dati generated generati genuine hundreds include includono papers present presenta random randomly sottoinsieme subset though tuttavia",
       "update_count": 0
     }
   ]
