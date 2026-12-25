@@ -734,7 +734,11 @@
     "8f47a59ccc1efaa3": "2026-12-25",
     "8191bdd48720d622": "2026-12-25",
     "85a553783e10bf48": "2026-12-25",
-    "722022d6423d0a57": "2026-12-25"
+    "722022d6423d0a57": "2026-12-25",
+    "a2c5a04fe914dbd7": "2026-12-25",
+    "28b04851077aac53": "2026-12-25",
+    "5dff70da8093488e": "2026-12-25",
+    "1475fb32eadfec63": "2026-12-25"
   },
   "stories": [
     {
@@ -10134,6 +10138,58 @@
       "content_hash": "f8c12ab9ac251394",
       "title_tokens": "finally finalmente galassia galaxy incontaminata lead porterà prime pristine stars stelle",
       "all_tokens": "any atomi atomic atomico atoms avvenivano avvenute bang big ciò composed composto contents contenuto cosmic cosmico created creati deep elio few finally finalmente formassero formed fraction frazione fuori furono galassia galaxy helium hydrogen idrogeno incontaminata interactions interazioni lead led minutes minuti mostly neutral neutri nuclear nucleari number numero occurred passato past place porterà portò prime primi principalmente pristine profondo sostanziale stars stelle substantial uniche universe universo",
+      "update_count": 0
+    },
+    {
+      "key": "a2c5a04fe914dbd7",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_e1f0a749-6c80-4609-9653-d35d88235468.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 17:00 CET",
+      "published_iso": "2026-12-25T17:00:00",
+      "title_orig": "Re Carlo III, 'le nuove tecnologie non devono eclissare la nostra umanità'",
+      "title_it": "Re Carlo III, 'le nuove tecnologie non devono eclissare la nostra umanità'",
+      "content_hash": "84690c2e460453cc",
+      "title_tokens": "carlo eclissare iii nostra tecnologie umanità",
+      "all_tokens": "britannico carlo eclissare highgrove house iii messaggio natale nostra preregistrato sovrano tecnologie tradizionale umanità",
+      "update_count": 0
+    },
+    {
+      "key": "28b04851077aac53",
+      "url_norm": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 17:00 CET",
+      "published_iso": "2026-12-25T17:00:00",
+      "title_orig": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "title_it": "Le tempeste negli Stati Uniti lasciano oltre 200.000 persone senza elettricità e interrompono i viaggi il giorno di Natale",
+      "content_hash": "c2551b19815ffea0",
+      "title_tokens": "000 200 christmas disrupted elettricità interrompono lasciano leave natale persone power storms tempeste travel uniti viaggi without",
+      "all_tokens": "000 200 239 cancellati cancelled centinaia christmas circa clienti coast corrente costa customers disrupted east elettrica elettricità flights hundreds interrompono lasciano leave lost mainly natale orientale perso persone power soprattutto storms tempeste travel uniti viaggi voli without",
+      "update_count": 0
+    },
+    {
+      "key": "5dff70da8093488e",
+      "url_norm": "https://www.techmeme.com/261225/p10",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 17:00 CET",
+      "published_iso": "2026-12-25T17:00:00",
+      "title_orig": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+      "title_it": "Fonti: Amazon è in trattative per connettersi con gli agenti AI di OpenAI e Meta; i dirigenti sono diffidenti nei confronti di Meta riguardo alla condivisione dei dati e alla prospettiva che addebiti commissioni (Rafe Rosner-Uddin/Financial Times)",
+      "content_hash": "1f11d8cfa6517e5e",
+      "title_tokens": "addebiti agenti agents amazon charging commissioni commissions condivisione confronti connect connettersi data dati diffidenti dirigenti execs financial fonti meta openai prospect prospettiva rafe riguardo rosner sharing sources talks times trattative uddin wary",
+      "all_tokens": "addebiti agent agente agenti agents amazon charging collaborando collegamenti commerce commissioni commissions condivisione confronti connect connettersi consigliare data dati dell diffidenti dirigenti discussing discutendo ecommerce execs financial fonti giant gigante ins instinct meta openai partnering prodotti products prospect prospettiva rafe recommend riguarda riguardo rosner sharing sources sta talks tie times trattative uddin wary",
+      "update_count": 0
+    },
+    {
+      "key": "1475fb32eadfec63",
+      "url_norm": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 17:00 CET",
+      "published_iso": "2026-12-25T17:00:00",
+      "title_orig": "Plato’s ship of state",
+      "title_it": "La nave dello stato di Platone",
+      "content_hash": "9d0398d578ff6445",
+      "title_tokens": "nave plato platone ship",
+      "all_tokens": "aeon art arte dall familiar familiare governata guarda nave navigation navigazione persuasion persuasione piuttosto plato platone potere power rather ruled ship sound suona video watch",
       "update_count": 0
     }
   ]

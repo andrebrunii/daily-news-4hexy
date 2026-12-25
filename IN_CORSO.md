@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-25 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Re Carlo III, 'le nuove tecnologie non devono eclissare la nostra umanità'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_e1f0a749-6c80-4609-9653-d35d88235468.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Tradizionale messaggio di Natale del sovrano britannico preregistrato a Highgrove House
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Le tempeste negli Stati Uniti lasciano oltre 200.000 persone senza elettricità e interrompono i viaggi il giorno di Natale](https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Circa 239.000 clienti hanno perso la corrente elettrica, soprattutto sulla costa orientale, e centinaia di voli sono stati cancellati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: Amazon è in trattative per connettersi con gli agenti AI di OpenAI e Meta; i dirigenti sono diffidenti nei confronti di Meta riguardo alla condivisione dei dati e alla prospettiva che addebiti commissioni (Rafe Rosner-Uddin/Financial Times)](https://www.techmeme.com/261225/p10#a261225p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Rafe Rosner-Uddin / Financial Times: Fonti: Amazon è in trattative per connettersi con gli agenti AI di OpenAI e Meta; i dirigenti sono diffidenti nei confronti di Meta per quanto riguarda la condivisione dei dati e la prospettiva che addebiti commissioni: il gigante dell'e-commerce sta collaborando con l'agente AI Instinct per consigliare i prodotti Amazon e discutendo collegamenti con Meta e OpenAI
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏛️ Filosofia & Idee` [La nave dello stato di Platone](https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Per Platone, lo stato era una nave governata dal potere della persuasione piuttosto che dall’arte della navigazione – ti suona familiare? - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-25 16:00 CET`_
