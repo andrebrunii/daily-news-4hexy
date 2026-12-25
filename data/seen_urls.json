@@ -674,7 +674,11 @@
     "12d9593fa9d276e4": "2026-12-25",
     "3af99de497389682": "2026-12-25",
     "a20a341a173c468e": "2026-12-25",
-    "224568a950b444a0": "2026-12-25"
+    "224568a950b444a0": "2026-12-25",
+    "047ae27bc31e0991": "2026-12-25",
+    "fb27bf57cd9bcc79": "2026-12-25",
+    "aeab750727f96f25": "2026-12-25",
+    "6cff00eafc870078": "2026-12-25"
   },
   "stories": [
     {
@@ -9307,6 +9311,58 @@
       "content_hash": "4dc9a26b2e5a36df",
       "title_tokens": "across brings chirurgiche competenze continenti continents expertise porta robotic robotica surgical telechirurgia telesurgery",
       "all_tokens": "access accesso across administration angola brings chirurgiche chirurgici clinical clinico competenze complications complicazioni continenti continents controllati controlled demonstrate dieci dimostrano distanza done drug durante eseguiti espandere expand expertise fattibilità feasibility food interventi operations operazioni overseen porta potential potenziale procedura procedure prospective prospettico prostata prostate remotely robot robotic robotica robots segnalate siano states statunitense studio supervisionato surgeries surgical telechirurgia telesurgery ten transcontinental transcontinentale trial united uniti",
+      "update_count": 0
+    },
+    {
+      "key": "047ae27bc31e0991",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_4d620401-7e5c-4ba4-aaf8-46ccdfc9332e.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 02:00 CET",
+      "published_iso": "2026-12-25T02:00:00",
+      "title_orig": "Trump, 'parlato con Putin e Zelensky, speriamo che accordo regga'",
+      "title_it": "Trump, 'parlato con Putin e Zelensky, speriamo che accordo regga'",
+      "content_hash": "682c0422c8688bb3",
+      "title_tokens": "accordo parlato putin regga speriamo trump zelensky",
+      "all_tokens": "accordo cessate cosa fantastico fuoco mantenere ottima parlato putin regga sarebbe speriamo tregua trump zelensky",
+      "update_count": 0
+    },
+    {
+      "key": "fb27bf57cd9bcc79",
+      "url_norm": "https://www.ilpost.it/2026/12/24/sta-arrivando-3",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 02:00 CET",
+      "published_iso": "2026-12-25T02:00:00",
+      "title_orig": "Sta arrivando",
+      "title_it": "Sta arrivando",
+      "content_hash": "aae8a0450df17c60",
+      "title_tokens": "arrivando sta",
+      "all_tokens": "addobbi arrivando atmosfera entrare fotografie giro mondo natalizi nell preparativi sta",
+      "update_count": 0
+    },
+    {
+      "key": "aeab750727f96f25",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 02:00 CET",
+      "published_iso": "2026-12-25T02:00:00",
+      "title_orig": "Scientists discover a surprisingly human trait in baboons",
+      "title_it": "Gli scienziati scoprono una caratteristica sorprendentemente umana nei babbuini",
+      "content_hash": "216c0a032f2a4655",
+      "title_tokens": "babbuini baboons caratteristica discover human scientists scienziati scoprono sorprendentemente surprisingly trait umana",
+      "all_tokens": "alcune alimentari animal animale apprendimento babbuini baboons caratteristica challenging compiti curiosity curiosità deeper discover discovery due easy facili favor favore find food form forma gave gratificante human impegnativi inherently intrinsecamente learning monkeys potentially potenzialmente potrebbero profonda repeatedly revealing rewarding rewards ricompense rinunciato ripetutamente rivelando scientists scienziati scimmie scoperta scoprono sorprendente sorprendentemente suggerisce suggests surprising surprisingly tasks trait trovare umana",
+      "update_count": 0
+    },
+    {
+      "key": "6cff00eafc870078",
+      "url_norm": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 02:00 CET",
+      "published_iso": "2026-12-25T02:00:00",
+      "title_orig": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+      "title_it": "I rendimenti dei titoli del Tesoro sono cambiati poco poiché gli investitori valutano il livello di inflazione e lo stato dell’economia",
+      "content_hash": "dbeb5b61db349ffa",
+      "title_tokens": "cambiati changed dell economia economy inflation inflazione investitori investors level little livello poiché rendimenti tesoro titoli treasury valutano weigh yields",
+      "all_tokens": "cambiati changed christmas dell early economia economy ends eve giovedì inflation inflazione investitori investors level little livello natale poiché presto rendimenti rimasti termina tesoro thursday titoli trading treasury valutano vigilia weigh yields",
       "update_count": 0
     }
   ]

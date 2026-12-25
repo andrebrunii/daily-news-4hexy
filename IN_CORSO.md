@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-25 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, 'parlato con Putin e Zelensky, speriamo che accordo regga'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_4d620401-7e5c-4ba4-aaf8-46ccdfc9332e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Ottima cosa il cessate il fuoco, sarebbe fantastico mantenere la tregua'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇮🇹 Italia & Esteri` [Sta arrivando](https://www.ilpost.it/2026/12/24/sta-arrivando-3/)** — *(Il Post)*
+  - 📌 **Sintesi:** Fotografie di addobbi e preparativi natalizi in giro per il mondo, per entrare nell'atmosfera
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🔭 Ricerca & Spazio` [Gli scienziati scoprono una caratteristica sorprendentemente umana nei babbuini](https://www.sciencedaily.com/releases/2026/12/261222065115.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Due babbuini hanno ripetutamente rinunciato a facili ricompense alimentari in favore di compiti più impegnativi. La sorprendente scoperta suggerisce che alcune scimmie potrebbero trovare l’apprendimento intrinsecamente gratificante, rivelando una forma potenzialmente più profonda di curiosità animale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🏦 Mercati Globali` [I rendimenti dei titoli del Tesoro sono cambiati poco poiché gli investitori valutano il livello di inflazione e lo stato dell’economia](https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Giovedì i rendimenti dei titoli del Tesoro sono rimasti poco cambiati poiché gli investitori valutano il livello di inflazione e lo stato dell’economia. Il trading termina presto per la vigilia di Natale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-25 01:00 CET`_
