@@ -694,7 +694,11 @@
     "ec030fdc8f33c6d0": "2026-12-25",
     "311e26c0a32ecd1d": "2026-12-25",
     "02b5d0230b1a0f1d": "2026-12-25",
-    "f139d5f04e142e3b": "2026-12-25"
+    "f139d5f04e142e3b": "2026-12-25",
+    "124071f81bb2eaf8": "2026-12-25",
+    "9e671c5773d833e3": "2026-12-25",
+    "8ce2a7eca8425682": "2026-12-25",
+    "39d7091c7b021b30": "2026-12-25"
   },
   "stories": [
     {
@@ -9587,6 +9591,58 @@
       "content_hash": "25aed2da173a0d1e",
       "title_tokens": "artificiale biologia biology calcoli dell download intelligenza peggiori reckoning sull tech tecnologia worst",
       "all_tokens": "2026 accade annual annuale artificiale biologia biology calcoli ciò daily dell dose download edition edizione elenco errori fallimenti feriali fornisce going intelligenza list menaces minacce misfires mistakes mit mondo newsletter nostra nostro peggiori point principali provides punto quotidiana reckoning review sei six stilare stilato sull tech technological technologies technology tecnologia tecnologici tecnologie tempo top weekday world worst",
+      "update_count": 0
+    },
+    {
+      "key": "124071f81bb2eaf8",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/25/trump-cuba-non-deve-avere-armi-nulla-che-possa-minacciare_3b2db7ac-aa42-45a1-9532-e8a1710f9a9c.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 07:00 CET",
+      "published_iso": "2026-12-25T07:00:00",
+      "title_orig": "Trump, 'Cuba non deve avere armi, nulla che possa minacciare minimamente gli Usa'",
+      "title_it": "Trump, 'Cuba non deve avere armi, nulla che possa minacciare minimamente gli Usa'",
+      "content_hash": "1f2cab4187e256b5",
+      "title_tokens": "armi cuba minacciare minimamente nulla possa trump usa",
+      "all_tokens": "armi cuba debole fallita mai minacciare minimamente nazione nessun nulla possa presidente trump usa",
+      "update_count": 0
+    },
+    {
+      "key": "9e671c5773d833e3",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 07:00 CET",
+      "published_iso": "2026-12-25T07:00:00",
+      "title_orig": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "title_it": "Mentre la leader deposta del Bangladesh afferma che tornerà da un momento all'altro, la gente teme la violenza",
+      "content_hash": "8347b2ced763d420",
+      "title_tokens": "any bangladesh deposta fear gente leader minute momento ousted people return teme tornerà violence violenza",
+      "all_tokens": "against any bangladesh colpevole condannata crimes crimini death deposta fear found gente giudicata guilty hasina humanity insiste insists leader minute momento morte nonostante ousted people return sentenced sheikh sia spite teme tornerà umanità violence violenza",
+      "update_count": 0
+    },
+    {
+      "key": "8ce2a7eca8425682",
+      "url_norm": "https://www.techmeme.com/261225/p1",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 07:00 CET",
+      "published_iso": "2026-12-25T07:00:00",
+      "title_orig": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
+      "title_it": "Come Supermicro, uno dei clienti più vecchi e più grandi di Nvidia, è diventato uno dei suoi maggiori debiti, accusato dagli Stati Uniti di facilitare il contrabbando di chip in Cina (New York Times)",
+      "content_hash": "bca58dd21ae91a77",
+      "title_tokens": "accusato accused became biggest china chip cina clienti contrabbando customers debiti diventato facilitare facilitating grandi largest liabilities maggiori nvidia oldest smuggling supermicro times uniti vecchi york",
+      "all_tokens": "1993 accusato accused april aprile became biggest china chip cina clienti contrabbando cresciuti customers debiti decades decenni diventato facilitare facilitating fianco fondato founded grandi huang jensen largest liabilities maggiori micro nell nvidia oldest rose side silicon smuggling super supermicro three times tre uniti valley vecchi york",
+      "update_count": 0
+    },
+    {
+      "key": "39d7091c7b021b30",
+      "url_norm": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 07:00 CET",
+      "published_iso": "2026-12-25T07:00:00",
+      "title_orig": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+      "title_it": "I titoli azionari cinesi si avviano verso la settimana peggiore degli ultimi due mesi, poiché le misure restrittive sui chip statunitensi hanno colpito il sentiment",
+      "content_hash": "e915b86bbe3a1f38",
+      "title_tokens": "avviano azionari china chip cinesi colpito curbs due head hit mesi misure months peggiore poiché restrittive sentiment settimana statunitensi stocks tighter titoli ultimi worst",
+      "all_tokens": "appetite avviano azionari blue china chinese chip chips cinesi colpito curbs dampened due durante fell freno friday head hit lose mesi misure months peggiore perdere poiché poised pronte propensione prospect prospettiva restrittive rischio risk scese sentiment settimana severo smorzato statunitensi stocks tighter titoli ultimi venerdì worst",
       "update_count": 0
     }
   ]

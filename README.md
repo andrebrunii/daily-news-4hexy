@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026
-### «Il Papa prega per la “pace del Natale” mentre dura la tregua tra Ucraina; L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa · Ajeya Cotra di METR, riflettendo sulla stesura del suo rapporto»
+### «Il Papa prega per la “pace del Natale” mentre dura la tregua tra Ucraina; L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa · Come Supermicro, uno dei clienti più vecchi e più grandi di Nvidia»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-25 07:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, 'Cuba non deve avere armi, nulla che possa minacciare minimamente gli Usa'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/25/trump-cuba-non-deve-avere-armi-nulla-che-possa-minacciare_3b2db7ac-aa42-45a1-9532-e8a1710f9a9c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'E' una nazione debole e fallita, in 60 anni nessun presidente ha mai fatto nulla'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌐 Scacchiere Globale` [Mentre la leader deposta del Bangladesh afferma che tornerà da un momento all'altro, la gente teme la violenza](https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Sheikh Hasina insiste che tornerà, nonostante sia stata condannata a morte dopo essere stata giudicata colpevole di crimini contro l'umanità.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Come Supermicro, uno dei clienti più vecchi e più grandi di Nvidia, è diventato uno dei suoi maggiori debiti, accusato dagli Stati Uniti di facilitare il contrabbando di chip in Cina (New York Times)](https://www.techmeme.com/261225/p1#a261225p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: Come Supermicro, uno dei clienti più vecchi e più grandi di Nvidia, è diventato uno dei suoi maggiori debiti, accusato dagli Stati Uniti di facilitare il contrabbando di chip in Cina — Per tre decenni, Nvidia e Super Micro sono cresciuti fianco a fianco nella Silicon Valley. — Jensen Huang ha fondato Nvidia nell'aprile 1993.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🏦 Mercati Globali` [I titoli azionari cinesi si avviano verso la settimana peggiore degli ultimi due mesi, poiché le misure restrittive sui chip statunitensi hanno colpito il sentiment](https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Venerdì le blue chip cinesi sono scese, pronte a perdere il 2% durante la settimana, poiché la prospettiva di un più severo freno ai chip statunitensi ha smorzato la propensione al rischio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-25 06:00 CET`_
