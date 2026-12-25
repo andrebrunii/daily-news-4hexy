@@ -757,7 +757,11 @@
     "1188048795934bc0": "2026-12-25",
     "a36e59733ddd9f16": "2026-12-25",
     "e160ab465bb8afb7": "2026-12-25",
-    "e090ed9835dccf33": "2026-12-25"
+    "e090ed9835dccf33": "2026-12-25",
+    "07885c2f5e8c97eb": "2026-12-25",
+    "17c949a94fdf2b14": "2026-12-25",
+    "9afc02a2dac91158": "2026-12-25",
+    "7f0c9babd338d0f0": "2026-12-25"
   },
   "stories": [
     {
@@ -10443,6 +10447,58 @@
       "content_hash": "b82b9f60255c6b9a",
       "title_tokens": "aprile fissato hamas israele scadenza smantellare",
       "all_tokens": "aprile creeremo eisenkot fissato forum guerra hamas incentrato incontro israele netanyahu obiettivi scadenza smantellare strategico trump usa vede",
+      "update_count": 0
+    },
+    {
+      "key": "07885c2f5e8c97eb",
+      "url_norm": "https://www.ilpost.it/2026/12/25/pakistan-vieta-al-jazeera-assalto-miniera-reko-diq",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 23:00 CET",
+      "published_iso": "2026-12-25T23:00:00",
+      "title_orig": "Il Pakistan ha vietato ad Al Jazeera di operare nel paese, per come ha coperto la notizia dell’assalto a una miniera a inizio dicembre",
+      "title_it": "Il Pakistan ha vietato ad Al Jazeera di operare nel paese, per come ha coperto la notizia dell’assalto a una miniera a inizio dicembre",
+      "content_hash": "7d555a35db08c006",
+      "title_tokens": "assalto coperto dell dicembre inizio jazeera miniera notizia operare paese pakistan vietato",
+      "all_tokens": "assalto coperto dell dicembre inizio jazeera miniera notizia operare paese pakistan vietato",
+      "update_count": 0
+    },
+    {
+      "key": "17c949a94fdf2b14",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 23:00 CET",
+      "published_iso": "2026-12-25T23:00:00",
+      "title_orig": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "title_it": "La tregua natalizia tra Russia e Ucraina si conclude senza notizie di grandi scioperi",
+      "content_hash": "0073a2d51e06fce5",
+      "title_tokens": "christmas conclude ends grandi major natalizia notizie russia scioperi strikes tregua truce ucraina ukraine",
+      "all_tokens": "breve brokered capodanno ceasefire cessate christmas conclude covering earlier ends fuoco grandi inizio major mediati mese natale natalizia notizie orthodox ortodosso primo riguardanti russia scioperi short strikes three tre tregua truce ucraina ukraine uniti",
+      "update_count": 0
+    },
+    {
+      "key": "9afc02a2dac91158",
+      "url_norm": "https://www.techmeme.com/261225/p13",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 23:00 CET",
+      "published_iso": "2026-12-25T23:00:00",
+      "title_orig": "New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)",
+      "title_it": "I nuovi controlli statunitensi sulle esportazioni di chip potrebbero ritardare la strategia di Xi Jinping di dominio mondiale attraverso la supremazia tecno-industriale, riducendo il rischio di un’invasione di Taiwan (Noah Smith/Noahpinion)",
+      "content_hash": "4a023268f6f079ff",
+      "title_tokens": "attraverso chip controlli controls delay domination dominio esportazioni export industrial industriale invasion invasione jinping lowering mondiale noah noahpinion potrebbero riducendo rischio risk ritardare smith statunitensi strategia strategy supremacy supremazia taiwan techno tecno world",
+      "all_tokens": "anything approvare approvato attraverso both camera chip congress congresso control controlli controllo controls delay domination dominio esportazioni export house industrial industriale invasion invasione jinping lowering measures misure mondiale noah noahpinion pass passed potrebbero qualcosa raft raramente rarely riducendo rischio risk ritardare senate senato serie sia smith statunitensi strategia strategy supremacy supremazia taiwan techno tecno unanimità unanimously vede world",
+      "update_count": 0
+    },
+    {
+      "key": "7f0c9babd338d0f0",
+      "url_norm": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 23:00 CET",
+      "published_iso": "2026-12-25T23:00:00",
+      "title_orig": "Structural limits",
+      "title_it": "Limiti strutturali",
+      "content_hash": "fd6a7217471fcd71",
+      "title_tokens": "limiti limits structural strutturali",
+      "all_tokens": "alphafold artificiale capire cosa dell dono folds forma gift grande greatest intelligenza limiti limits piega predicting prevedere protein proteina same science scienza shape structural strutturali understanding",
       "update_count": 0
     }
   ]
