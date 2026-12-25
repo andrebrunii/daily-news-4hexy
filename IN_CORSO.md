@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-25 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa a scappare'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/25/lavana-trump-noi-siamo-pronti-ad-affrontarlo-nessuno-pensa-a-scappare_29ebdf8e-9ddb-4ad7-b11b-42f6bf2e4206.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ambasciatore Cuba all'Onu alla Cbs, 'dubito militari Usa sull'isola nel 2027'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌐 Scacchiere Globale` [La domanda di contanti aumenta in Canada dopo l’allarme di un attacco informatico](https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Alcuni canadesi hanno segnalato problemi nel prelevare contanti dopo che Ottawa ha consigliato ai residenti di tenerne un po’ a portata di mano nel caso in cui un attacco informatico o un’interruzione digitale interrompessero l’online banking.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Archiviazione: lo staff di Meta ha discusso di come le risposte dell'intelligenza artificiale potrebbero danneggiare i siti utilizzati per la formazione; uno ha detto "stiamo beneficiando dei loro contenuti senza condividerne i benefici ($$)" (Dominic Preston/The Verge)](https://www.techmeme.com/261224/p26#a261224p26)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dominic Preston / The Verge: Archiviazione: lo staff di Meta ha discusso di come le risposte dell'intelligenza artificiale potrebbero danneggiare i siti utilizzati per la formazione; uno ha detto "stiamo beneficiando dei loro contenuti senza condividerne i benefici ($$)" - Un documento non redatto della causa legale della rivista Entrepreneur rivela che Meta conosceva il rischio che rappresentava per i siti web.﻿
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` [Esposto del Codacons all'Antitrust sul caso Gucci Marmont](https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** L'associazione cita la ceo Bellettini: 'Abbiamo fregato il consumatore'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-25 02:00 CET`_

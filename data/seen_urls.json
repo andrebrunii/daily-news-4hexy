@@ -678,7 +678,11 @@
     "047ae27bc31e0991": "2026-12-25",
     "fb27bf57cd9bcc79": "2026-12-25",
     "aeab750727f96f25": "2026-12-25",
-    "6cff00eafc870078": "2026-12-25"
+    "6cff00eafc870078": "2026-12-25",
+    "3518cfe835bf52c3": "2026-12-25",
+    "a9c3f4022bac96ef": "2026-12-25",
+    "db374adc4caaf87a": "2026-12-25",
+    "0ec23b1c006f416c": "2026-12-25"
   },
   "stories": [
     {
@@ -9363,6 +9367,58 @@
       "content_hash": "dbeb5b61db349ffa",
       "title_tokens": "cambiati changed dell economia economy inflation inflazione investitori investors level little livello poiché rendimenti tesoro titoli treasury valutano weigh yields",
       "all_tokens": "cambiati changed christmas dell early economia economy ends eve giovedì inflation inflazione investitori investors level little livello natale poiché presto rendimenti rimasti termina tesoro thursday titoli trading treasury valutano vigilia weigh yields",
+      "update_count": 0
+    },
+    {
+      "key": "3518cfe835bf52c3",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/25/lavana-trump-noi-siamo-pronti-ad-affrontarlo-nessuno-pensa-a-scappare_29ebdf8e-9ddb-4ad7-b11b-42f6bf2e4206.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 03:00 CET",
+      "published_iso": "2026-12-25T03:00:00",
+      "title_orig": "L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa a scappare'",
+      "title_it": "L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa a scappare'",
+      "content_hash": "4a6ec5cbdc5a77fd",
+      "title_tokens": "affrontarlo avana nessuno noi pensa pronti scappare siamo trump",
+      "all_tokens": "2027 affrontarlo ambasciatore avana cbs cuba dubito isola militari nessuno noi onu pensa pronti scappare siamo sull trump usa",
+      "update_count": 0
+    },
+    {
+      "key": "a9c3f4022bac96ef",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 03:00 CET",
+      "published_iso": "2026-12-25T03:00:00",
+      "title_orig": "Demand for cash jumps in Canada after cyber-attack warning",
+      "title_it": "La domanda di contanti aumenta in Canada dopo l’allarme di un attacco informatico",
+      "content_hash": "922196a6d1035d1b",
+      "title_tokens": "allarme attacco attack aumenta canada cash contanti cyber demand domanda informatico jumps warning",
+      "all_tokens": "advised alcuni allarme attacco attack aumenta banking canada canadesi canadians case cash consigliato contanti cyber demand digital digitale disrupted domanda hand informatico interrompessero interruzione jumps keep mano online ottawa outage portata prelevare problemi problems residenti residents segnalato tenerne warning withdrawing",
+      "update_count": 0
+    },
+    {
+      "key": "db374adc4caaf87a",
+      "url_norm": "https://www.techmeme.com/261224/p26",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 03:00 CET",
+      "published_iso": "2026-12-25T03:00:00",
+      "title_orig": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
+      "title_it": "Archiviazione: lo staff di Meta ha discusso di come le risposte dell'intelligenza artificiale potrebbero danneggiare i siti utilizzati per la formazione; uno ha detto \"stiamo beneficiando dei loro contenuti senza condividerne i benefici ($$)\" (Dominic Preston/The Verge)",
+      "content_hash": "819a5381cd6e0390",
+      "title_tokens": "answers archiviazione artificiale benefici beneficiando benefits benefitting condividerne content contenuti danneggiare dell detto discussed discusso dominic filing formazione hurt intelligenza meta potrebbero preston risposte sharing sites siti staff stiamo training used utilizzati verge without",
+      "all_tokens": "answers archiviazione artificiale benefici beneficiando benefits benefitting causa condividerne conosceva content contenuti danneggiare dell detto discussed discusso documento dominic entrepreneur filing formazione hurt intelligenza knew lawsuit legale magazine meta posed potrebbero preston rappresentava redatto reveals rischio risk risposte rivela rivista sharing sites siti staff stiamo training unredacted used utilizzati verge web websites without",
+      "update_count": 0
+    },
+    {
+      "key": "0ec23b1c006f416c",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 03:00 CET",
+      "published_iso": "2026-12-25T03:00:00",
+      "title_orig": "Esposto del Codacons all'Antitrust sul caso Gucci Marmont",
+      "title_it": "Esposto del Codacons all'Antitrust sul caso Gucci Marmont",
+      "content_hash": "1f2e2fc0c31ae5cc",
+      "title_tokens": "antitrust codacons esposto gucci marmont",
+      "all_tokens": "antitrust associazione bellettini ceo cita codacons consumatore esposto fregato gucci marmont",
       "update_count": 0
     }
   ]
