@@ -706,7 +706,11 @@
     "4554894398088705": "2026-12-25",
     "94b87b2f483c6fa2": "2026-12-25",
     "c80912f64e1dfbfb": "2026-12-25",
-    "3176816d9dfe39ca": "2026-12-25"
+    "3176816d9dfe39ca": "2026-12-25",
+    "8692e51845557aa0": "2026-12-25",
+    "e4b59ece5d1d9596": "2026-12-25",
+    "208c4a682b0e8ba1": "2026-12-25",
+    "d4b367e1e17d1096": "2026-12-25"
   },
   "stories": [
     {
@@ -9755,6 +9759,58 @@
       "content_hash": "c6483a557a74fb95",
       "title_tokens": "android apre article articoli cubbins digital dwayne editor esclusiva exclusive follow ios lancia opens precedentemente premium presto previously pubblicazione publishing redesigned riprogettato rolls seguirà soon trends users utenti viewer visualizzatore",
       "all_tokens": "android apre article articoli blog cubbins devi digital digitali durata dwayne editor esclusiva esso exclusive follow form free gratuito ios iphone lancia length long longer lunga lungo opens pagare pay post precedentemente premium presto previously prossimamente pubblicare pubblicazione publish publishing redesigned riprogettato rolls seguirà soon strumento tendenze tool trends usare users utenti viewer visualizzatore",
+      "update_count": 0
+    },
+    {
+      "key": "8692e51845557aa0",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_03ef217f-6038-4574-86df-34372b9b6588.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 10:00 CET",
+      "published_iso": "2026-12-25T10:00:00",
+      "title_orig": "Pechino agli Usa, 'cessi le minacce di ricorso alla forza contro Cuba'",
+      "title_it": "Pechino agli Usa, 'cessi le minacce di ricorso alla forza contro Cuba'",
+      "content_hash": "5879420261edf31b",
+      "title_tokens": "cessi cuba forza minacce pechino ricorso usa",
+      "all_tokens": "affermazioni avviare cessi cuba eventualità forza militari minacce operazioni pechino ricorso sull trump usa",
+      "update_count": 0
+    },
+    {
+      "key": "e4b59ece5d1d9596",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/24/mazzuca-confindustria-sui-risultati-della-zes-costruiamo-una-politica-industriale_0a5bacca-e394-4393-b4e8-2aa7f490f50c.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 10:00 CET",
+      "published_iso": "2026-12-25T10:00:00",
+      "title_orig": "Mazzuca (Confindustria), 'sui risultati della Zes costruiamo una politica industriale'",
+      "title_it": "Mazzuca (Confindustria), 'sui risultati della Zes costruiamo una politica industriale'",
+      "content_hash": "15f10e59ac797330",
+      "title_tokens": "confindustria costruiamo industriale mazzuca politica risultati zes",
+      "all_tokens": "confindustria costruiamo credito divari fino imposta industriale leva mazzuca politica resti riduzione risultati specifica sud zes",
+      "update_count": 0
+    },
+    {
+      "key": "208c4a682b0e8ba1",
+      "url_norm": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 10:00 CET",
+      "published_iso": "2026-12-25T10:00:00",
+      "title_orig": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+      "title_it": "Il primo ministro israeliano Eisenkot parla con i principali democratici Jeffries e Schumer per ripristinare i rapporti",
+      "content_hash": "21dfacc250073c45",
+      "title_tokens": "democratici democrats eisenkot israeli israeliano jeffries ministro parla primo principali rapporti reset ripristinare schumer speaks ties top",
+      "all_tokens": "camera democratici democrats eisenkot gadi giovedì house israeli israeliano jeffries massimi minister ministro parla parlato prime primo principali rapporti rappresentanti representatives reset ripristinare schumer senate senato speaks spoke thursday ties top uniti",
+      "update_count": 0
+    },
+    {
+      "key": "d4b367e1e17d1096",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/araghchi-la-riapertura-di-hormuz-dipende-dallo-stop-dellaggressione-usa_eb628192-3d10-4b58-9eac-8a79c473c975.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 10:00 CET",
+      "published_iso": "2026-12-25T10:00:00",
+      "title_orig": "Araghchi, la riapertura di Hormuz dipende dallo stop dell'aggressione Usa",
+      "title_it": "Araghchi, la riapertura di Hormuz dipende dallo stop dell'aggressione Usa",
+      "content_hash": "3e9acd3112cc22d0",
+      "title_tokens": "aggressione araghchi dell dipende hormuz riapertura stop usa",
+      "all_tokens": "aggressione araghchi atto azioni dell difesa dipende esteri hormuz legittima ministro riapertura stop teheran usa",
       "update_count": 0
     }
   ]

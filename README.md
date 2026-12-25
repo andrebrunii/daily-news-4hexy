@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026
 ### «Il Papa prega per la “pace del Natale” mentre dura la tregua tra Ucraina; L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa · Come Supermicro, uno dei clienti più vecchi e più grandi di Nvidia»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-25 10:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Pechino agli Usa, 'cessi le minacce di ricorso alla forza contro Cuba'](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_03ef217f-6038-4574-86df-34372b9b6588.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo le affermazioni di Trump sull'eventualità di avviare operazioni militari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `💶 Macro & Finanza UE` [Mazzuca (Confindustria), 'sui risultati della Zes costruiamo una politica industriale'](https://www.ansa.it/sito/notizie/economia/2026/12/24/mazzuca-confindustria-sui-risultati-della-zes-costruiamo-una-politica-industriale_0a5bacca-e394-4393-b4e8-2aa7f490f50c.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Il credito d'imposta resti leva specifica per il Sud fino alla riduzione dei divari'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏦 Mercati Globali` [Il primo ministro israeliano Eisenkot parla con i principali democratici Jeffries e Schumer per ripristinare i rapporti](https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Giovedì i massimi democratici della Camera dei rappresentanti e del Senato degli Stati Uniti hanno parlato con il nuovo primo ministro israeliano Gadi Eisenkot.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🌍 Geopolitica & Mondo` [Araghchi, la riapertura di Hormuz dipende dallo stop dell'aggressione Usa](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/araghchi-la-riapertura-di-hormuz-dipende-dallo-stop-dellaggressione-usa_eb628192-3d10-4b58-9eac-8a79c473c975.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ministro Esteri: 'Le azioni di Teheran un atto di legittima difesa'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-25 09:00 CET`_
