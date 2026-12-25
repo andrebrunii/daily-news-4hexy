@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-25 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [La regina Camilla assente alla funzione natalizia, 'ha l'influenza'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/la-regina-camilla-assente-alla-funzione-natalizia-ha-linfluenza_2e61ba31-bb23-4269-9dc5-a9b808843352.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Attesa per il tradizionale videomessaggio di auguri di Carlo III
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `⚡ Futuro & Deep Tech` [Piccoli tracker stanno svelando la vita degli insetti](https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** In un'app sul suo telefono, Jaret Daniels poteva vedere la linea di piccoli punti blu diretta a nord dalla Florida centrale. Cominciarono vicino a Gainesville e spuntarono di nuovo vicino ad Atlanta, nel Tennessee orientale, e infine nel sud-est dell'Ohio. Daniels, un entomologo dell'Università della Florida, stava osservando una singola farfalla monarca migrare verso nord,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🤖 IA & Frontiera Tech` [Papa Leone XIV mette in guardia dai rischi dell'intelligenza artificiale nel suo sermone di Natale, denunciando "la tendenza a sottomettere la vita umana agli interessi economici e alla ricerca del potere" (Joshua McElwee/Reuters)](https://www.techmeme.com/261225/p4#a261225p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Joshua McElwee / Reuters: Papa Leone XIV mette in guardia dai rischi posti dall’intelligenza artificiale nel suo sermone di Natale, denunciando “la tendenza a soggiogare la vita umana agli interessi economici e alla ricerca del potere” – Papa Leone ha messo in guardia dai rischi posti dall’intelligenza artificiale nel suo sermone di Natale di venerdì e ha denunciato gli interessi economici…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🌍 Geopolitica & Mondo` [Kiev, oltre 2.000 abitazioni nella capitale senza riscaldamento](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/kiev-oltre-2.000-abitazioni-nella-capitale-senza-riscaldamento_c707048b-a0b3-48f9-9c05-c70dee762585.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Ci vorranno dai 5 ai 7 giorni per ripristinare l'impianto centralizzato'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-25 11:00 CET`_

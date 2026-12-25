@@ -714,7 +714,11 @@
     "dc2cc6a9859962b1": "2026-12-25",
     "2924be804aa6ef6c": "2026-12-25",
     "c0f1a0d4e6b20787": "2026-12-25",
-    "2936ced981470351": "2026-12-25"
+    "2936ced981470351": "2026-12-25",
+    "7addeda07832d4ef": "2026-12-25",
+    "49780d0ceba33206": "2026-12-25",
+    "1cd52eea9736a2fb": "2026-12-25",
+    "7a494f808c93f3fc": "2026-12-25"
   },
   "stories": [
     {
@@ -9867,6 +9871,58 @@
       "content_hash": "ecda5d31e700a550",
       "title_tokens": "dark materia matter oscura ricerca search",
       "all_tokens": "actually aeon awful cosa dark don galassie galaxies guarda holding insieme know lot materia matter moltissimo oscura qualcosa realtà ricerca sappiamo search something tiene together tratta video watch",
+      "update_count": 0
+    },
+    {
+      "key": "7addeda07832d4ef",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/la-regina-camilla-assente-alla-funzione-natalizia-ha-linfluenza_2e61ba31-bb23-4269-9dc5-a9b808843352.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 12:00 CET",
+      "published_iso": "2026-12-25T12:00:00",
+      "title_orig": "La regina Camilla assente alla funzione natalizia, 'ha l'influenza'",
+      "title_it": "La regina Camilla assente alla funzione natalizia, 'ha l'influenza'",
+      "content_hash": "0376595ddf09e350",
+      "title_tokens": "assente camilla funzione influenza natalizia regina",
+      "all_tokens": "assente attesa auguri camilla carlo funzione iii influenza natalizia regina tradizionale videomessaggio",
+      "update_count": 0
+    },
+    {
+      "key": "49780d0ceba33206",
+      "url_norm": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 12:00 CET",
+      "published_iso": "2026-12-25T12:00:00",
+      "title_orig": "Tiny trackers are unlocking the lives of insects",
+      "title_it": "Piccoli tracker stanno svelando la vita degli insetti",
+      "content_hash": "a2d6cb54c708cf16",
+      "title_tokens": "insects insetti lives piccoli stanno svelando tiny tracker trackers unlocking vita",
+      "all_tokens": "again app atlanta blu blue butterfly central centrale cominciarono daniels dell diretta dots eastern entomologist entomologo est farfalla finally florida gainesville heading infine insects insetti jaret line linea lives migrare migrate monarca monarch near nord north ohio orientale osservando phone piccoli popped poteva punti single singola small southeastern spuntarono stanno started stava sud svelando telefono tennessee tiny tracker trackers university università unlocking vedere vicino vita watching",
+      "update_count": 0
+    },
+    {
+      "key": "1cd52eea9736a2fb",
+      "url_norm": "https://www.techmeme.com/261225/p4",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 12:00 CET",
+      "published_iso": "2026-12-25T12:00:00",
+      "title_orig": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
+      "title_it": "Papa Leone XIV mette in guardia dai rischi dell'intelligenza artificiale nel suo sermone di Natale, denunciando \"la tendenza a sottomettere la vita umana agli interessi economici e alla ricerca del potere\" (Joshua McElwee/Reuters)",
+      "content_hash": "d06c234cb5f523bc",
+      "title_tokens": "artificiale christmas decrying dell denunciando economic economici guardia human intelligenza interessi interests joshua leo leone life mcelwee mette natale papa pope potere power pursuit reuters ricerca rischi risks sermon sermone sottomettere subjugate tendency tendenza umana vita warns xiv",
+      "all_tokens": "artificial artificiale christmas dall decried decrying dell denunciando denunciato economic economici friday guardia human intelligence intelligenza interessi interests joshua leo leone life mcelwee messo mette natale papa pope posed posti potere power pursuit reuters ricerca rischi risks sermon sermone soggiogare sottomettere subjugate tendency tendenza umana venerdì vita warned warns xiv",
+      "update_count": 0
+    },
+    {
+      "key": "7a494f808c93f3fc",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/kiev-oltre-2.000-abitazioni-nella-capitale-senza-riscaldamento_c707048b-a0b3-48f9-9c05-c70dee762585.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 12:00 CET",
+      "published_iso": "2026-12-25T12:00:00",
+      "title_orig": "Kiev, oltre 2.000 abitazioni nella capitale senza riscaldamento",
+      "title_it": "Kiev, oltre 2.000 abitazioni nella capitale senza riscaldamento",
+      "content_hash": "f94a9db91b46ee02",
+      "title_tokens": "000 abitazioni capitale kiev riscaldamento",
+      "all_tokens": "000 abitazioni capitale centralizzato impianto kiev ripristinare riscaldamento vorranno",
       "update_count": 0
     }
   ]
