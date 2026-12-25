@@ -686,7 +686,11 @@
     "096eb1de76e57f65": "2026-12-25",
     "946949491d8b6352": "2026-12-25",
     "9cf144cccf9205ec": "2026-12-25",
-    "2585aa17d2e92a23": "2026-12-25"
+    "2585aa17d2e92a23": "2026-12-25",
+    "6c334713be831f47": "2026-12-25",
+    "b15285d3d87d5074": "2026-12-25",
+    "61ac3a7ae300e1a2": "2026-12-25",
+    "f5835a25496c0154": "2026-12-25"
   },
   "stories": [
     {
@@ -9475,6 +9479,58 @@
       "content_hash": "74b7d8aa9d9db1df",
       "title_tokens": "aggiornamento cuts diabete diabetes diet dieta mediterranea mediterranean riduce rischio risk semplice simple upgrade",
       "all_tokens": "aggiornamento aiutare cambiamenti changes clinical clinico combat combattere combinata combined crescente crisi crisis cuts diabete diabetes diet dieta durato enhanced esercizio evidenziano exercise findings fisico global globale growing health help highlight importante lifestyle major mediterranea mediterranean moderate moderato modest modesti potenziata potrebbero professional professionale reduced relativamente relatively ridotto riduce rischio risk risultati sanitaria sei semplice simple six stile studio support supporto tipo trial type upgrade vita",
+      "update_count": 0
+    },
+    {
+      "key": "6c334713be831f47",
+      "url_norm": "https://www.ilpost.it/2026/12/24/biblioteca-presidenziale-joe-biden-problemi",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 05:00 CET",
+      "published_iso": "2026-12-25T05:00:00",
+      "title_orig": "La biblioteca presidenziale di Joe Biden sta partendo malissimo",
+      "title_it": "La biblioteca presidenziale di Joe Biden sta partendo malissimo",
+      "content_hash": "0d0844ae9516825c",
+      "title_tokens": "biblioteca biden joe malissimo partendo presidenziale sta",
+      "all_tokens": "biblioteca biden dovrebbe istituzione joe malissimo modi opponendo ospitarla partendo presidenziale problema sta unico",
+      "update_count": 0
+    },
+    {
+      "key": "b15285d3d87d5074",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/sisma-in-venezuela-uno-studio-indipendente-quintuplica-il-numero-delle-vittime_79bfd136-ac36-4dbf-895d-19374a4980b3.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 05:00 CET",
+      "published_iso": "2026-12-25T05:00:00",
+      "title_orig": "Sisma in Venezuela, uno studio indipendente quintuplica il numero delle vittime",
+      "title_it": "Sisma in Venezuela, uno studio indipendente quintuplica il numero delle vittime",
+      "content_hash": "2b312ebff59060fe",
+      "title_tokens": "indipendente numero quintuplica sisma studio venezuela vittime",
+      "all_tokens": "400 800 almeno anova causato feriti indipendente morti numero policy quintuplica research sisma studio venezuela vittime",
+      "update_count": 0
+    },
+    {
+      "key": "61ac3a7ae300e1a2",
+      "url_norm": "https://www.techmeme.com/261224/p27",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 05:00 CET",
+      "published_iso": "2026-12-25T05:00:00",
+      "title_orig": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule (Bloomberg)",
+      "title_it": "Fonti: SoftBank ha sospeso i suoi piani per quotare SB Energy; i dirigenti stanno esplorando piani di backup nel caso in cui il data center da 500 miliardi di dollari di SB Energy nell'Ohio rimanga in ritardo rispetto al programma (Bloomberg)",
+      "content_hash": "40317be53e9adc02",
+      "title_tokens": "500 500b backup behind bloomberg case center data dirigenti dollari energy esplorando executives exploring falls fonti list miliardi nell ohio paused piani plans programma quotare rimanga rispetto ritardo schedule softbank sospeso sources stanno",
+      "all_tokens": "500 500b backup bankrolling behind bloomberg case center complica complicates corp data dell dirigenti dollari energy esplorando executives exploring falls finanziamento fondatore fonti founder group list listing masayoshi miliardi nell ohio paused piani plans progetto programma project quotare quotazione rimanga rispetto ritardo schedule softbank son sospeso sources stalled stallo stanno",
+      "update_count": 0
+    },
+    {
+      "key": "f5835a25496c0154",
+      "url_norm": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 05:00 CET",
+      "published_iso": "2026-12-25T05:00:00",
+      "title_orig": "America's relationships and global order will be tested in 2027's electoral supercycle",
+      "title_it": "Le relazioni americane e l’ordine globale saranno messi alla prova nel superciclo elettorale del 2027",
+      "content_hash": "2a9f5859b4ec25bc",
+      "title_tokens": "2027 america americane electoral elettorale global globale messi order ordine prova relationships relazioni superciclo supercycle tested",
+      "all_tokens": "2026 2027 america americane cacciata cruciale data electoral elettorale elezioni global globale government governo longstanding lunga mandato messi metà midterms order ordine ousting pivotal politica politics prova relationships relazioni spagna spain superciclo supercycle tested uniti",
       "update_count": 0
     }
   ]

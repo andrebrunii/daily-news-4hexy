@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026
 ### «L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa a scappare; La NASA condivide l'immagine dell'ammasso stellare "Albero di Natale · Ajeya Cotra di METR, riflettendo sulla stesura del suo rapporto»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-25 05:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [La biblioteca presidenziale di Joe Biden sta partendo malissimo](https://www.ilpost.it/2026/12/24/biblioteca-presidenziale-joe-biden-problemi/)** — *(Il Post)*
+  - 📌 **Sintesi:** L’istituzione che dovrebbe ospitarla si sta opponendo in tutti i modi, e non è l’unico problema
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Sisma in Venezuela, uno studio indipendente quintuplica il numero delle vittime](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/sisma-in-venezuela-uno-studio-indipendente-quintuplica-il-numero-delle-vittime_79bfd136-ac36-4dbf-895d-19374a4980b3.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Per Anova Policy Research ha causato almeno 34.800 morti e 20.400 feriti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti: SoftBank ha sospeso i suoi piani per quotare SB Energy; i dirigenti stanno esplorando piani di backup nel caso in cui il data center da 500 miliardi di dollari di SB Energy nell'Ohio rimanga in ritardo rispetto al programma (Bloomberg)](https://www.techmeme.com/261224/p27#a261224p27)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Fonti: SoftBank ha sospeso i suoi piani per quotare SB Energy; i dirigenti stanno esplorando piani di backup nel caso in cui il data center da 500 miliardi di dollari di SB Energy nell'Ohio rimanga in ritardo rispetto al programma: la quotazione in stallo di SB Energy complica il finanziamento del progetto del data center dell'Ohio. — Masayoshi Son, fondatore di SoftBank Group Corp.…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Le relazioni americane e l’ordine globale saranno messi alla prova nel superciclo elettorale del 2027](https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Dalle elezioni di metà mandato degli Stati Uniti alla cacciata del governo di lunga data della Spagna, il 2026 è stato un anno cruciale nella politica globale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-25 04:00 CET`_
