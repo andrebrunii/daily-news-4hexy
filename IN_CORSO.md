@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-25 04:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Una miniera di rame ha causato un disastro ambientale in Cile](https://www.ilpost.it/2026/12/24/mapocho-disastro-ambientale-cile-miniera/)** — *(Il Post)*
+  - 📌 **Sintesi:** Ci sono stati sversamenti tossici nel fiume Mapocho, che attraversa la capitale Santiago e fornisce acqua potabile a mezzo milione di persone
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [La passeggiata spaziale della vigilia di Natale è stata interrotta da un connettore "schizzinoso" sulla Stazione Spaziale Internazionale](https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Due astronauti fluttuarono fuori per la missione urgente ma non riuscirono a scollegare una delle quattro linee dell'ammoniaca sulla pompa del liquido di raffreddamento guasta.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🏦 Mercati Globali` [Il rame si trova ad affrontare un gap di investimenti minerari di 332 miliardi di dollari anche se i prezzi diminuiscono](https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il rame ha toccato il minimo di un anno a metà dicembre. Sono necessari 332 miliardi di dollari in nuovi investimenti minerari per colmare il divario di offerta previsto entro il 2050.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🔭 Ricerca & Spazio` [Questo semplice aggiornamento alla dieta mediterranea riduce il rischio di diabete del 31%](https://www.sciencedaily.com/releases/2026/12/261222034052.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** In un importante studio clinico durato sei anni, una dieta mediterranea potenziata combinata con un esercizio fisico moderato e un supporto professionale ha ridotto il rischio di diabete di tipo 2 del 31%. I risultati evidenziano come cambiamenti relativamente modesti nello stile di vita potrebbero aiutare a combattere una crescente crisi sanitaria globale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-25 03:00 CET`_

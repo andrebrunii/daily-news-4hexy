@@ -682,7 +682,11 @@
     "3518cfe835bf52c3": "2026-12-25",
     "a9c3f4022bac96ef": "2026-12-25",
     "db374adc4caaf87a": "2026-12-25",
-    "0ec23b1c006f416c": "2026-12-25"
+    "0ec23b1c006f416c": "2026-12-25",
+    "096eb1de76e57f65": "2026-12-25",
+    "946949491d8b6352": "2026-12-25",
+    "9cf144cccf9205ec": "2026-12-25",
+    "2585aa17d2e92a23": "2026-12-25"
   },
   "stories": [
     {
@@ -9419,6 +9423,58 @@
       "content_hash": "1f2e2fc0c31ae5cc",
       "title_tokens": "antitrust codacons esposto gucci marmont",
       "all_tokens": "antitrust associazione bellettini ceo cita codacons consumatore esposto fregato gucci marmont",
+      "update_count": 0
+    },
+    {
+      "key": "096eb1de76e57f65",
+      "url_norm": "https://www.ilpost.it/2026/12/24/mapocho-disastro-ambientale-cile-miniera",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 04:00 CET",
+      "published_iso": "2026-12-25T04:00:00",
+      "title_orig": "Una miniera di rame ha causato un disastro ambientale in Cile",
+      "title_it": "Una miniera di rame ha causato un disastro ambientale in Cile",
+      "content_hash": "1988eb191920031e",
+      "title_tokens": "ambientale causato cile disastro miniera rame",
+      "all_tokens": "acqua ambientale attraversa capitale causato cile disastro fiume fornisce mapocho mezzo milione miniera persone potabile rame santiago sversamenti tossici",
+      "update_count": 0
+    },
+    {
+      "key": "946949491d8b6352",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 04:00 CET",
+      "published_iso": "2026-12-25T04:00:00",
+      "title_orig": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "title_it": "La passeggiata spaziale della vigilia di Natale è stata interrotta da un connettore \"schizzinoso\" sulla Stazione Spaziale Internazionale",
+      "content_hash": "cd4d09bb44eefbd3",
+      "title_tokens": "christmas connector connettore disrupted eve finicky international internazionale interrotta natale passeggiata schizzinoso space spacewalk spaziale station stazione vigilia",
+      "all_tokens": "ammonia ammoniaca astronauti astronauts christmas connector connettore coolant dell disconnect disrupted due eve failing finicky floated fluttuarono four fuori guasta international internazionale interrotta linee lines liquido mission missione natale outside passeggiata pompa pump quattro raffreddamento riuscirono schizzinoso scollegare space spacewalk spaziale station stazione urgent urgente vigilia",
+      "update_count": 0
+    },
+    {
+      "key": "9cf144cccf9205ec",
+      "url_norm": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 04:00 CET",
+      "published_iso": "2026-12-25T04:00:00",
+      "title_orig": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "title_it": "Il rame si trova ad affrontare un gap di investimenti minerari di 332 miliardi di dollari anche se i prezzi diminuiscono",
+      "content_hash": "ef183a3470403871",
+      "title_tokens": "332 affrontare billion copper diminuiscono dollari faces gap investimenti investment miliardi minerari mining prezzi prices rame slide trova",
+      "all_tokens": "2050 332 affrontare billion close colmare copper december dicembre diminuiscono divario dollari faces gap hit investimenti investment low metà mid miliardi mine minerari minimo mining necessari needed offerta previsto prezzi prices projected rame slide supply toccato trova",
+      "update_count": 0
+    },
+    {
+      "key": "2585aa17d2e92a23",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 04:00 CET",
+      "published_iso": "2026-12-25T04:00:00",
+      "title_orig": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+      "title_it": "Questo semplice aggiornamento alla dieta mediterranea riduce il rischio di diabete del 31%",
+      "content_hash": "74b7d8aa9d9db1df",
+      "title_tokens": "aggiornamento cuts diabete diabetes diet dieta mediterranea mediterranean riduce rischio risk semplice simple upgrade",
+      "all_tokens": "aggiornamento aiutare cambiamenti changes clinical clinico combat combattere combinata combined crescente crisi crisis cuts diabete diabetes diet dieta durato enhanced esercizio evidenziano exercise findings fisico global globale growing health help highlight importante lifestyle major mediterranea mediterranean moderate moderato modest modesti potenziata potrebbero professional professionale reduced relativamente relatively ridotto riduce rischio risk risultati sanitaria sei semplice simple six stile studio support supporto tipo trial type upgrade vita",
       "update_count": 0
     }
   ]
