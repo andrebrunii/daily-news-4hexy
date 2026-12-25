@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026
-### «Russia e Ucraina La tregua di Natale resta, ma il Cremlino resiste; L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa · Come Supermicro, uno dei clienti più vecchi e più grandi di Nvidia»
+### «La Cina mette in guardia dal caos economico globale a causa della legge; Russia e Ucraina La tregua di Natale resta, ma il Cremlino resiste · Come Supermicro, uno dei clienti più vecchi e più grandi di Nvidia»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-25 16:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Ungheria, per la prima volta la grande distribuzione natalizia di cibo a Budapest è al chiuso](https://it.euronews.com/2026/12/25/ungheria-per-la-prima-volta-la-grande-distribuzione-natalizia-di-cibo-a-budapest-e-al-chiu)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** I devoti di Krishna in Ungheria offrono pasti a 3.000 persone in tre giorni. In fila non ci sono più solo senzatetto e poveri, ma anche pensionati, disoccupati e famiglie numerose. Per loro un pasto caldo a Natale è un aiuto enorme
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [La Cina mette in guardia dal caos economico globale a causa della legge statunitense sui chip](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Trump ha riconosciuto che la legislazione “probabilmente causerebbe una guerra commerciale su larga scala, e anche peggio”.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🤖 IA & Frontiera Tech` [Coinbase afferma che gli aggressori hanno sfruttato un bug per rubare una "piccola quantità" di contanti aziendali, non di fondi dei clienti, dopo che un analista ha segnalato prelievi di circa 80 milioni di dollari (Helen Partz/Cointelegraph)](https://www.techmeme.com/261225/p9#a261225p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Helen Partz / Cointelegraph: Coinbase afferma che gli aggressori hanno sfruttato un bug per rubare una "piccola quantità" di contanti aziendali, non fondi dei clienti, dopo che un analista ha segnalato prelievi di circa 80 milioni di dollari. Cointelegraph è impegnata a favore di un giornalismo indipendente e trasparente. Questo articolo di notizie è prodotto in conformità...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [La galassia più incontaminata ci porterà finalmente alle prime stelle?](https://bigthink.com/starts-with-a-bang/most-pristine-galaxy-first-stars/)** — *(Big Think)*
+  - 📌 **Sintesi:** Là fuori, nel profondo passato cosmico, furono creati per la prima volta gli atomi neutri. Prima che si formassero le stelle, le uniche interazioni nucleari avvenute avvenivano nei primi minuti dopo il Big Bang. Ciò portò a un universo il cui contenuto atomico era composto principalmente da idrogeno con una frazione sostanziale di elio (8% in numero di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-25 15:00 CET`_
