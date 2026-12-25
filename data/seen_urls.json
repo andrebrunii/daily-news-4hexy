@@ -698,7 +698,11 @@
     "124071f81bb2eaf8": "2026-12-25",
     "9e671c5773d833e3": "2026-12-25",
     "8ce2a7eca8425682": "2026-12-25",
-    "39d7091c7b021b30": "2026-12-25"
+    "39d7091c7b021b30": "2026-12-25",
+    "52032b1125c76b22": "2026-12-25",
+    "f30f5fb73f9eb9a1": "2026-12-25",
+    "add2ec4c0a6342cd": "2026-12-25",
+    "2de67474293983ed": "2026-12-25"
   },
   "stories": [
     {
@@ -9643,6 +9647,58 @@
       "content_hash": "e915b86bbe3a1f38",
       "title_tokens": "avviano azionari china chip cinesi colpito curbs due head hit mesi misure months peggiore poiché restrittive sentiment settimana statunitensi stocks tighter titoli ultimi worst",
       "all_tokens": "appetite avviano azionari blue china chinese chip chips cinesi colpito curbs dampened due durante fell freno friday head hit lose mesi misure months peggiore perdere poiché poised pronte propensione prospect prospettiva restrittive rischio risk scese sentiment settimana severo smorzato statunitensi stocks tighter titoli ultimi venerdì worst",
+      "update_count": 0
+    },
+    {
+      "key": "52032b1125c76b22",
+      "url_norm": "https://www.ilsole24ore.com/art/tv-sfida-conquistare-pubblico-passa-informazione-e-dirette-aj3xtluc",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 08:00 CET",
+      "published_iso": "2026-12-25T08:00:00",
+      "title_orig": "Tv, la sfida per conquistare il pubblico passa da informazione e dirette",
+      "title_it": "Tv, la sfida per conquistare il pubblico passa da informazione e dirette",
+      "content_hash": "0e6711febb0ab7ad",
+      "title_tokens": "conquistare dirette informazione passa pubblico sfida",
+      "all_tokens": "ascolti cinque conquistare davanti dieci dirette guardare informazione italiani leader messi milioni passa programma pubblicità pubblico quest sanremo sere sfida succedeva televisore venticinque",
+      "update_count": 0
+    },
+    {
+      "key": "f30f5fb73f9eb9a1",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 08:00 CET",
+      "published_iso": "2026-12-25T08:00:00",
+      "title_orig": "Australian mainland set for first white Christmas in 20 years",
+      "title_it": "Il continente australiano si prepara per il primo bianco Natale in 20 anni",
+      "content_hash": "2eda752db6264d78",
+      "title_tokens": "australian australiano bianco christmas continente mainland natale prepara primo set white",
+      "all_tokens": "alcune aumentano australian australiano bianco christmas continente estive flurries galles mainland natale nevoso parts prepara primo prospect prospettiva raffiche raise rare raro set snowy south sud summer wales white",
+      "update_count": 0
+    },
+    {
+      "key": "add2ec4c0a6342cd",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04180-y",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 08:00 CET",
+      "published_iso": "2026-12-25T08:00:00",
+      "title_orig": "Climate change is causing more clouds to form at night — amplifying global warming",
+      "title_it": "Il cambiamento climatico sta causando la formazione di più nuvole durante la notte, amplificando il riscaldamento globale",
+      "content_hash": "f030d2aff7b963c4",
+      "title_tokens": "amplificando amplifying cambiamento causando causing change climate climatico clouds durante form formazione global globale night notte nuvole riscaldamento sta warming",
+      "all_tokens": "alta altitude amplificando amplifying cambiamento causando causing change climate climatico clouds durante feedback form formazione global globale high maggior meccanismo mechanism night notte numero nuvole potrebbe quota rappresentare represent riscaldamento sta tendenza trend tropici tropics warming",
+      "update_count": 0
+    },
+    {
+      "key": "2de67474293983ed",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 08:00 CET",
+      "published_iso": "2026-12-25T08:00:00",
+      "title_orig": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "title_it": "L’UNESCO avverte che uno tsunami nel Mediterraneo è inevitabile",
+      "content_hash": "23a4ada0ea311863",
+      "title_tokens": "avverte inevitabile inevitable mediterranean mediterraneo tsunami unesco warns",
+      "all_tokens": "acque adottando agguato alcune almost avverte avvertito beneath capable coastal communities comunità costiere devastante devastating earthquake european europee evento evidenziano grado hazards highlights importanti inevitabile inevitable less lurking major mediterranean mediterraneo meno minutes minuti misure onde potentially potenzialmente prepararsi prepare previsti projected quasi raggiungere reaching recent recenti region regione research ricerche rischi riva shore stanno steps taking tempi terremoti timeframe tsunami unesco warned warns waters waves within",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-25 08:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Tv, la sfida per conquistare il pubblico passa da informazione e dirette](https://www.ilsole24ore.com/art/tv-sfida-conquistare-pubblico-passa-informazione-e-dirette-AJ3XTluC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Per venticinque volte quest’anno più di dieci milioni di italiani si sono messi davanti al televisore a guardare la pubblicità. Succedeva nelle cinque sere di Sanremo (programma leader di ascolti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Il continente australiano si prepara per il primo bianco Natale in 20 anni](https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Le raffiche estive in alcune parti del Nuovo Galles del Sud aumentano la prospettiva di un raro Natale nevoso.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧬 Scienza & Scoperte` [Il cambiamento climatico sta causando la formazione di più nuvole durante la notte, amplificando il riscaldamento globale](https://www.nature.com/articles/d41586-026-04180-y)** — *(Nature Research)*
+  - 📌 **Sintesi:** Una tendenza ad un maggior numero di nuvole ad alta quota durante la notte ai tropici potrebbe rappresentare un nuovo meccanismo di feedback sul riscaldamento climatico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🔭 Ricerca & Spazio` [L’UNESCO avverte che uno tsunami nel Mediterraneo è inevitabile](https://www.sciencedaily.com/releases/2026/12/261221073211.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** L’UNESCO ha avvertito che uno tsunami nel Mediterraneo è quasi inevitabile entro i tempi previsti, mentre recenti ricerche evidenziano i rischi di terremoti in agguato sotto le acque della regione. Con alcune onde in grado di raggiungere la riva in meno di 10 minuti, le comunità costiere europee stanno adottando misure importanti per prepararsi a un evento potenzialmente devastante...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-25 07:00 CET`_
