@@ -753,7 +753,11 @@
     "0b425b2c645e36a0": "2026-12-25",
     "39bf2acfa028685a": "2026-12-25",
     "7b64825d7a8cce1a": "2026-12-25",
-    "3a2218729911d157": "2026-12-25"
+    "3a2218729911d157": "2026-12-25",
+    "1188048795934bc0": "2026-12-25",
+    "a36e59733ddd9f16": "2026-12-25",
+    "e160ab465bb8afb7": "2026-12-25",
+    "e090ed9835dccf33": "2026-12-25"
   },
   "stories": [
     {
@@ -10374,6 +10378,71 @@
       "content_hash": "b534b5e3286e3540",
       "title_tokens": "188 azioni bitmine defends difende dollari ether forti lee losses milioni million pacchetto package pay perdite retributivo shares steep subiscono suffer tom",
       "all_tokens": "188 azioni bitmine circa defends difende dollari down ether fallen forti lee losses milioni million pacchetto package pay perdite quest retributivo sceso shares steep subiscono suffer tom",
+      "update_count": 0
+    },
+    {
+      "key": "39bf2acfa028685a",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 21:00 CET",
+      "published_iso": "2026-12-25T21:00:00",
+      "title_orig": "DR Congo floods kill at least 115 in Kinshasa",
+      "title_it": "Le inondazioni della Repubblica Democratica del Congo uccidono almeno 115 persone a Kinshasa",
+      "content_hash": "bb9d9397107c1bd0",
+      "title_tokens": "115 almeno congo democratica floods inondazioni kill kinshasa least persone repubblica uccidono",
+      "all_tokens": "115 alcune almeno annegate buildings collapsed congo crollo democratica drowned edifici electrocuted floods fulminate funzionari inondazioni kill killed kinshasa least officials others persone repubblica rimaste settimana uccidono uccise victims vittime",
+      "update_count": 0
+    },
+    {
+      "key": "1188048795934bc0",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/helsinki-aereo-militare-russo-sospettato-di-aver-violato-spazio-aereo-stasera_fa44b997-2f2f-4f07-974f-d1c7a4f81fa9.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 22:00 CET",
+      "published_iso": "2026-12-25T22:00:00",
+      "title_orig": "Helsinki, aereo militare russo sospettato di aver violato spazio aereo stasera",
+      "title_it": "Helsinki, aereo militare russo sospettato di aver violato spazio aereo stasera",
+      "content_hash": "9b441555e1730f57",
+      "title_tokens": "aereo aver helsinki militare russo sospettato spazio stasera violato",
+      "all_tokens": "aereo aver costa finlandia golfo helsinki largo militare porvoo russo sospettato spazio stasera violato",
+      "update_count": 0
+    },
+    {
+      "key": "a36e59733ddd9f16",
+      "url_norm": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 22:00 CET",
+      "published_iso": "2026-12-25T22:00:00",
+      "title_orig": "MIT Technology Review’s most popular stories of 2026",
+      "title_it": "Le storie più popolari del 2026 del MIT Technology Review",
+      "content_hash": "2f008c2248a51493",
+      "title_tokens": "2026 mit popolari popular review storie stories technology",
+      "all_tokens": "2026 abbonati bambini busy campus conversations conversazioni covering crime criminalità dive due editori editors emergenti emerging engineering eravamo esclusive eventi events exclusive giornalisti hosted ideas idee immergerci impegnati impossibili impossible incessantemente ingegneria innovation innovazione issues kids magazine mit natura nature newsroom nostra numeri occupava ospitato popolari popular pubblicavamo published redazione relentlessly reporters review riservata riviste roundtables serie series storie stories subscriber technology tecnologie virtual virtuali",
+      "update_count": 0
+    },
+    {
+      "key": "e160ab465bb8afb7",
+      "url_norm": "https://www.cnbc.com/video/2026/12/16/why-perfume-is-holding-up-better-than-fashion-in-the-luxury-slowdown.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 22:00 CET",
+      "published_iso": "2026-12-25T22:00:00",
+      "title_orig": "Why perfume is holding up better than fashion in the luxury slowdown",
+      "title_it": "Perché il profumo regge meglio della moda nel rallentamento del lusso",
+      "content_hash": "bc2bed2f29f76bde",
+      "title_tokens": "better fashion holding lusso luxury meglio moda perfume profumo rallentamento regge slowdown",
+      "all_tokens": "acquirenti affordable better brands charlotte cnbc conveniente costosi demand dimostrando dior domanda entrare esplora everyday explores fashion fragrance holding layering like lusso luxury marchi meglio moda modo offers offra ones perfume pricier profumi profumo proving rallenta rallentamento reed regge resilient resilienti scents shoppers slowdown slows sovrappongono stanno",
+      "update_count": 0
+    },
+    {
+      "key": "e090ed9835dccf33",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 22:00 CET",
+      "published_iso": "2026-12-25T22:00:00",
+      "title_orig": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
+      "title_it": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
+      "content_hash": "b82b9f60255c6b9a",
+      "title_tokens": "aprile fissato hamas israele scadenza smantellare",
+      "all_tokens": "aprile creeremo eisenkot fissato forum guerra hamas incentrato incontro israele netanyahu obiettivi scadenza smantellare strategico trump usa vede",
       "update_count": 0
     }
   ]

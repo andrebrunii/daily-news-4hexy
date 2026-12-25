@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 26 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-25 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Helsinki, aereo militare russo sospettato di aver violato spazio aereo stasera](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/helsinki-aereo-militare-russo-sospettato-di-aver-violato-spazio-aereo-stasera_fa44b997-2f2f-4f07-974f-d1c7a4f81fa9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Sopra il Golfo di Finlandia, a largo della costa di Porvoo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[2] `⚡ Futuro & Deep Tech` [Le storie più popolari del 2026 del MIT Technology Review](https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Come redazione che si occupava di tecnologie emergenti, nel 2026 eravamo incessantemente impegnati. Pubblicavamo numeri di riviste su innovazione, criminalità, natura, ingegneria, bambini e idee impossibili. Abbiamo ospitato 13 conversazioni virtuali esclusive con giornalisti ed editori nella nostra serie riservata agli abbonati, Roundtables, e abbiamo ospitato due eventi nel campus del MIT. Prima di immergerci in...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🏦 Mercati Globali` [Perché il profumo regge meglio della moda nel rallentamento del lusso](https://www.cnbc.com/video/2026/12/16/why-perfume-is-holding-up-better-than-fashion-in-the-luxury-slowdown.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Mentre la domanda di moda di lusso rallenta, i profumi si stanno dimostrando più resilienti. Charlotte Reed della CNBC esplora come il profumo offra un modo più conveniente per entrare in marchi di lusso come Dior e perché gli acquirenti sovrappongono i profumi di tutti i giorni con altri più costosi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🌍 Geopolitica & Mondo` ['Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Eisenkot vede Netanyahu dopo l'incontro con Trump, 'con gli Usa creeremo un forum strategico incentrato su obiettivi di guerra'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-25 21:00 CET`_
