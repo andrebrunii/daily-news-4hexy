@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026
 ### «Il Papa prega per la “pace del Natale” mentre dura la tregua tra Ucraina; L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa · Come Supermicro, uno dei clienti più vecchi e più grandi di Nvidia»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-25 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa](https://www.ansa.it/sito/notizie/mondo/africa/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_39069bc8-57f3-453e-bfb5-fab12f1fd08b.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Crollate diverse abitazioni, le piogge torrenziali si sono abbattute nei giorni scorsi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🤖 IA & Frontiera Tech` [Nitarshan Rajkumar di Anthropic ha utilizzato Opus 5.6 per individuare il luccichio di un test nucleare cinese in una foto dell'Apollo 8 del 1968, forse l'unica immagine del genere presa dall'orbita (Zeyi Yang/New York Times)](https://www.techmeme.com/261225/p3#a261225p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Zeyi Yang / New York Times: Nitarshan Rajkumar di Anthropic ha utilizzato Opus 5.6 per individuare il luccichio di un test nucleare cinese in una foto dell'Apollo 8 del 1968, forse l'unica immagine del genere presa dall'orbita — Mentre l'Apollo 8, di ritorno dalla luna, scattava una foto della Terra, ha catturato il luccichio di un test nucleare cinese...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[3] `💻 Tecnologia & Cyber` ["Evitate gli americanismi": sommerso dalle denunce di intelligenza artificiale, il giudice britannico suggerisce suggerimenti migliori](https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Senza buoni suggerimenti, l’intelligenza artificiale scrive troppe parole troppo velocemente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏛️ Filosofia & Idee` [La ricerca della materia oscura](https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Qualcosa tiene insieme le galassie e ne sappiamo moltissimo, ma non sappiamo ancora di cosa si tratta in realtà - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-25 10:00 CET`_

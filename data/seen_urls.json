@@ -710,7 +710,11 @@
     "8692e51845557aa0": "2026-12-25",
     "e4b59ece5d1d9596": "2026-12-25",
     "208c4a682b0e8ba1": "2026-12-25",
-    "d4b367e1e17d1096": "2026-12-25"
+    "d4b367e1e17d1096": "2026-12-25",
+    "dc2cc6a9859962b1": "2026-12-25",
+    "2924be804aa6ef6c": "2026-12-25",
+    "c0f1a0d4e6b20787": "2026-12-25",
+    "2936ced981470351": "2026-12-25"
   },
   "stories": [
     {
@@ -9811,6 +9815,58 @@
       "content_hash": "3e9acd3112cc22d0",
       "title_tokens": "aggressione araghchi dell dipende hormuz riapertura stop usa",
       "all_tokens": "aggressione araghchi atto azioni dell difesa dipende esteri hormuz legittima ministro riapertura stop teheran usa",
+      "update_count": 0
+    },
+    {
+      "key": "dc2cc6a9859962b1",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_39069bc8-57f3-453e-bfb5-fab12f1fd08b.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 11:00 CET",
+      "published_iso": "2026-12-25T11:00:00",
+      "title_orig": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
+      "title_it": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
+      "content_hash": "7a251568f5927472",
+      "title_tokens": "115 almeno dispersi inondazioni kinshasa morti",
+      "all_tokens": "115 abbattute abitazioni almeno crollate dispersi diverse inondazioni kinshasa morti piogge scorsi torrenziali",
+      "update_count": 0
+    },
+    {
+      "key": "2924be804aa6ef6c",
+      "url_norm": "https://www.techmeme.com/261225/p3",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 11:00 CET",
+      "published_iso": "2026-12-25T11:00:00",
+      "title_orig": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
+      "title_it": "Nitarshan Rajkumar di Anthropic ha utilizzato Opus 5.6 per individuare il luccichio di un test nucleare cinese in una foto dell'Apollo 8 del 1968, forse l'unica immagine del genere presa dall'orbita (Zeyi Yang/New York Times)",
+      "content_hash": "d19b01b799ddcc8a",
+      "title_tokens": "1968 anthropic apollo chinese cinese dall dell forse foto genere glint image immagine individuare luccichio nitarshan nuclear nucleare opus orbit orbita photo possibly presa rajkumar spot taken test times unica used utilizzato yang york zeyi",
+      "all_tokens": "1968 anthropic apollo captured catturato chinese cinese dall dell earth forse foto genere glint image immagine individuare luccichio luna moon nitarshan nuclear nucleare opus orbit orbita photo possibly presa rajkumar returning ritorno scattava spot taken terra test times unica used utilizzato yang york zeyi",
+      "update_count": 0
+    },
+    {
+      "key": "c0f1a0d4e6b20787",
+      "url_norm": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 11:00 CET",
+      "published_iso": "2026-12-25T11:00:00",
+      "title_orig": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "title_it": "\"Evitate gli americanismi\": sommerso dalle denunce di intelligenza artificiale, il giudice britannico suggerisce suggerimenti migliori",
+      "content_hash": "21d1273d668e54ce",
+      "title_tokens": "americanismi americanisms artificiale avoid better britannico complaints denunce drowning evitate giudice intelligenza judge migliori prompts sommerso suggerimenti suggerisce suggests",
+      "all_tokens": "americanismi americanisms artificiale avoid better britannico buoni complaints denunce drowning evitate giudice good intelligenza judge migliori parole prompts quickly scrive sommerso suggerimenti suggerisce suggests troppe troppo velocemente without words writes",
+      "update_count": 0
+    },
+    {
+      "key": "2936ced981470351",
+      "url_norm": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 11:00 CET",
+      "published_iso": "2026-12-25T11:00:00",
+      "title_orig": "The search for dark matter",
+      "title_it": "La ricerca della materia oscura",
+      "content_hash": "ecda5d31e700a550",
+      "title_tokens": "dark materia matter oscura ricerca search",
+      "all_tokens": "actually aeon awful cosa dark don galassie galaxies guarda holding insieme know lot materia matter moltissimo oscura qualcosa realtà ricerca sappiamo search something tiene together tratta video watch",
       "update_count": 0
     }
   ]
