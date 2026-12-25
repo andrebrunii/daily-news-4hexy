@@ -726,7 +726,11 @@
     "c22baaae46d018b0": "2026-12-25",
     "590af38645f5f0a5": "2026-12-25",
     "b91f71a6b3793e58": "2026-12-25",
-    "14a5962cba2c7932": "2026-12-25"
+    "14a5962cba2c7932": "2026-12-25",
+    "3524f071d8e911ad": "2026-12-25",
+    "7b3c3f619b128868": "2026-12-25",
+    "dde067ea18a1f8a4": "2026-12-25",
+    "c3521c6fc8a33104": "2026-12-25"
   },
   "stories": [
     {
@@ -10022,6 +10026,58 @@
       "content_hash": "e080a138f6d7a118",
       "title_tokens": "betting billions boom credit credito giapponesi india indiano japan megabanche megabanks miliardi scommettono",
       "all_tokens": "bancari banking bets betting billion billions boom cautela cautiously credit credito crescita dell dollar dollari espansione expansion eye finanziatori giants giapponesi giganti growth guardano india indiano japan lenders making market megabanche megabanks mercato miliardi occidentali scommettendo scommettono stanno western",
+      "update_count": 0
+    },
+    {
+      "key": "3524f071d8e911ad",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/putin-firma-un-decreto-sulla-coscrizione-militare-nel-2027_422ac798-2f31-4820-9b6a-96a376d5f5c2.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 15:00 CET",
+      "published_iso": "2026-12-25T15:00:00",
+      "title_orig": "Putin firma un decreto sulla coscrizione militare nel 2027",
+      "title_it": "Putin firma un decreto sulla coscrizione militare nel 2027",
+      "content_hash": "9bb7af11257c8d11",
+      "title_tokens": "2027 coscrizione decreto firma militare putin",
+      "all_tokens": "000 2027 286 coscrizione decreto firma militare putin riguarderà russi",
+      "update_count": 0
+    },
+    {
+      "key": "7b3c3f619b128868",
+      "url_norm": "https://www.techmeme.com/261225/p7",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 15:00 CET",
+      "published_iso": "2026-12-25T15:00:00",
+      "title_orig": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
+      "title_it": "Fonti: il Frontier Model Forum sta coordinando la conformità delle aziende di intelligenza artificiale con l'accordo volontario sulla sicurezza di Trump, avvalendosi di consulenti esterni per formalizzare il proprio lavoro (The Information)",
+      "content_hash": "3824654c70e1c259",
+      "title_tokens": "accord accordo artificiale avvalendosi aziende compliance conformità consulenti coordinando coordinating counsel esterni firms fonti formalize formalizzare forum frontier information intelligenza lavoro model outside retaining safety sicurezza sources sta trump volontario voluntary work",
+      "all_tokens": "abandoned abbandonato accord accordo artificiale autoregolamentazione avvalendosi aziende bianca casa compliance conformità consulenti coordinando coordinating counsel creare create dell develop effort esterni firms fonti formalize formalizzare forum frontier house industria industry information informazioni intelligenza lavoro mesi model months organization organizzazione outside regulatory retaining safety self sforzo sicurezza sources sta standard standards sviluppare trump volontario voluntary white work",
+      "update_count": 0
+    },
+    {
+      "key": "dde067ea18a1f8a4",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 15:00 CET",
+      "published_iso": "2026-12-25T15:00:00",
+      "title_orig": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "title_it": "Gli scienziati di Stanford scoprono un pesce sorprendente che potrebbe invertire i segni dell'invecchiamento",
+      "content_hash": "b84c6262abca786e",
+      "title_tokens": "aging dell discover invecchiamento invertire pesce potrebbe reverse scientists scienziati scoprono seafood segni signs sorprendente stanford surprising",
+      "all_tokens": "age aged aging aiutare anziani ascidie brain cervello cognitive cognitivo composti compounds crescita decline declino dell discover età findings found giovanili growth hair help improved infiammazione inflammation invecchiamento invertire legato memoria memory mice migliorato naturali naturally occurring peli pesce plasmalogeni plasmalogens potentially potenzialmente potrebbe potrebbero presenti promote promuovere reduced regeneration related reverse ridotto rigenerazione risultati scientists scienziati scoprono sea seafood segni signs sorprendente squirts stanford stimolato stimulated suggeriscono suggest surprising topi youthful",
+      "update_count": 0
+    },
+    {
+      "key": "c3521c6fc8a33104",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/costa-e-von-der-leyen-solidarieta-a-helsinki-proteggeremo-ogni-angolo-dellunione_0b1ab8cc-259a-4de7-991d-3729f0eaa3fd.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 15:00 CET",
+      "published_iso": "2026-12-25T15:00:00",
+      "title_orig": "Costa e von der Leyen, 'solidarietà a Helsinki, proteggeremo ogni angolo dell'Unione'",
+      "title_it": "Costa e von der Leyen, 'solidarietà a Helsinki, proteggeremo ogni angolo dell'Unione'",
+      "content_hash": "d1f2025ee6a8b14f",
+      "title_tokens": "angolo costa dell der helsinki leyen proteggeremo solidarietà unione von",
+      "all_tokens": "angolo avventate azioni commissione costa dell der helsinki inaccettabili leyen presidente proteggeremo provocazioni solidarietà unione von",
       "update_count": 0
     }
   ]

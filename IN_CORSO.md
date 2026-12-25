@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-25 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Putin firma un decreto sulla coscrizione militare nel 2027](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/putin-firma-un-decreto-sulla-coscrizione-militare-nel-2027_422ac798-2f31-4820-9b6a-96a376d5f5c2.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Riguarderà 286.000 russi, tra i 18 e i 30 anni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🤖 IA & Frontiera Tech` [Fonti: il Frontier Model Forum sta coordinando la conformità delle aziende di intelligenza artificiale con l'accordo volontario sulla sicurezza di Trump, avvalendosi di consulenti esterni per formalizzare il proprio lavoro (The Information)](https://www.techmeme.com/261225/p7#a261225p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Le informazioni: Fonti: il Frontier Model Forum sta coordinando la conformità delle aziende di intelligenza artificiale con l'accordo volontario di Trump sulla sicurezza, avvalendosi di consulenti esterni per formalizzare il proprio lavoro - Mesi dopo che la Casa Bianca ha abbandonato lo sforzo di creare un'organizzazione di autoregolamentazione per l'industria dell'intelligenza artificiale per sviluppare standard di sicurezza...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🔭 Ricerca & Spazio` [Gli scienziati di Stanford scoprono un pesce sorprendente che potrebbe invertire i segni dell'invecchiamento](https://www.sciencedaily.com/releases/2026/12/261221061308.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I composti naturali presenti nelle ascidie hanno migliorato la memoria, ridotto l’infiammazione del cervello e stimolato la crescita dei peli giovanili nei topi anziani. I risultati suggeriscono che i plasmalogeni potrebbero potenzialmente aiutare a invertire il declino cognitivo legato all’età e promuovere la rigenerazione del cervello.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `🌍 Geopolitica & Mondo` [Costa e von der Leyen, 'solidarietà a Helsinki, proteggeremo ogni angolo dell'Unione'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/costa-e-von-der-leyen-solidarieta-a-helsinki-proteggeremo-ogni-angolo-dellunione_0b1ab8cc-259a-4de7-991d-3729f0eaa3fd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La presidente della Commissione Ue: 'Azioni avventate inaccettabili, sono provocazioni'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-25 14:00 CET`_
