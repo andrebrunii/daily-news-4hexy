@@ -749,7 +749,11 @@
     "8cb0f3825ba73161": "2026-12-25",
     "8485075dc4ec3ddf": "2026-12-25",
     "576ff6fe77fd5352": "2026-12-25",
-    "31c8b7c0c9085e81": "2026-12-25"
+    "31c8b7c0c9085e81": "2026-12-25",
+    "0b425b2c645e36a0": "2026-12-25",
+    "39bf2acfa028685a": "2026-12-25",
+    "7b64825d7a8cce1a": "2026-12-25",
+    "3a2218729911d157": "2026-12-25"
   },
   "stories": [
     {
@@ -9856,14 +9860,14 @@
       "key": "dc2cc6a9859962b1",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_39069bc8-57f3-453e-bfb5-fab12f1fd08b.html",
       "date": "2026-12-25",
-      "published_at": "2026-12-25 11:00 CET",
-      "published_iso": "2026-12-25T11:00:00",
+      "published_at": "2026-12-25 21:00 CET",
+      "published_iso": "2026-12-25T21:00:00",
       "title_orig": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
-      "title_it": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
-      "content_hash": "7a251568f5927472",
-      "title_tokens": "115 almeno dispersi inondazioni kinshasa morti",
-      "all_tokens": "115 abbattute abitazioni almeno crollate dispersi diverse inondazioni kinshasa morti piogge scorsi torrenziali",
-      "update_count": 0
+      "title_it": "Le inondazioni della Repubblica Democratica del Congo uccidono almeno 115 persone a Kinshasa",
+      "content_hash": "bb9d9397107c1bd0",
+      "title_tokens": "115 almeno congo democratica dispersi floods inondazioni kill kinshasa least morti persone repubblica uccidono",
+      "all_tokens": "115 abbattute abitazioni alcune almeno annegate buildings collapsed congo crollate crollo democratica dispersi diverse drowned edifici electrocuted floods fulminate funzionari inondazioni kill killed kinshasa least morti officials others persone piogge repubblica rimaste scorsi settimana torrenziali uccidono uccise victims vittime",
+      "update_count": 1
     },
     {
       "key": "2924be804aa6ef6c",
@@ -10331,6 +10335,45 @@
       "content_hash": "f8ffedbdc5127f6e",
       "title_tokens": "articoli casualmente centinaia data dati generated generati hundreds include includono papers randomly",
       "all_tokens": "articoli autentici cases casuali casualmente centinaia data dati generated generati genuine hundreds include includono papers present presenta random randomly sottoinsieme subset though tuttavia",
+      "update_count": 0
+    },
+    {
+      "key": "0b425b2c645e36a0",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/idf-demoliti-5-tunnel-di-hezbollah-nella-zona-cuscinetto-nel-sud-del_ee749f3e-237b-416d-9975-b93193e6ff5b.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 21:00 CET",
+      "published_iso": "2026-12-25T21:00:00",
+      "title_orig": "Idf, 'demoliti 5 tunnel di Hezbollah nella zona cuscinetto nel sud del Libano'",
+      "title_it": "Idf, 'demoliti 5 tunnel di Hezbollah nella zona cuscinetto nel sud del Libano'",
+      "content_hash": "8b5cff80f1c1829b",
+      "title_tokens": "cuscinetto demoliti hezbollah idf libano sud tunnel zona",
+      "all_tokens": "150 alloggi armi attrezzature circa cuscinetto demoliti hezbollah idf libano lungo mediche metri ospitavano sud tunnel zona",
+      "update_count": 0
+    },
+    {
+      "key": "7b64825d7a8cce1a",
+      "url_norm": "https://www.techmeme.com/261225/p12",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 21:00 CET",
+      "published_iso": "2026-12-25T21:00:00",
+      "title_orig": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
+      "title_it": "Google trova una backdoor vecchia di un anno nell'utility Linux Anacron che consente agli aggressori locali di ottenere l'accesso root; è stato distribuito nella pre-release Debian e Ubuntu 26.10 stabile (Lawrence Abrams/BleepingComputer)",
+      "content_hash": "542f12da9e4f2872",
+      "title_tokens": "abrams access accesso aggressori anacron attackers backdoor bleepingcomputer consente debian distribuito finds gain google lawrence lets linux local locali nell ottenere pre release root shipped stabile stable trova ubuntu utility vecchia",
+      "all_tokens": "abrams access accesso actors aggressori ago anacron attackers autori backdoor bleepingcomputer consente consentire debian discovered distribuito finds gain google inserita lawrence lets linux local locali minacce nell ottenere pacchetti packages planted potrebbe pre release researchers ricercatori root scoperto security shipped sicurezza stabile stable threat trova ubuntu utility vecchia versione",
+      "update_count": 0
+    },
+    {
+      "key": "3a2218729911d157",
+      "url_norm": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 21:00 CET",
+      "published_iso": "2026-12-25T21:00:00",
+      "title_orig": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "title_it": "Tom Lee difende il pacchetto retributivo Bitmine da 188 milioni di dollari mentre azioni ed ether subiscono forti perdite",
+      "content_hash": "b534b5e3286e3540",
+      "title_tokens": "188 azioni bitmine defends difende dollari ether forti lee losses milioni million pacchetto package pay perdite retributivo shares steep subiscono suffer tom",
+      "all_tokens": "188 azioni bitmine circa defends difende dollari down ether fallen forti lee losses milioni million pacchetto package pay perdite quest retributivo sceso shares steep subiscono suffer tom",
       "update_count": 0
     }
   ]
