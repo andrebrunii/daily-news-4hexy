@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-25 18:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Media, 'ministro della Difesa chiede al procuratore generale un'indagine su Netanyahu'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_4db3e3ca-0864-4881-910e-0480b67e3ffd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Avrebbe illegalmente preparato l'apparato di sicurezza per un attacco all'Iran'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Le tempeste negli Stati Uniti lasciano oltre 200.000 persone senza elettricità e interrompono i viaggi il giorno di Natale](https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-25 17:00 CET).
+  - 📌 **Sintesi:** Il nord-est è stato il più colpito e finora circa 1.500 voli sono stati ritardati e altri 350 cancellati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[3] `🏦 Mercati Globali` [La Finlandia afferma che l’oggetto abbattuto all’inizio di questa settimana era probabilmente un missile da crociera russo](https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La Finlandia ha detto venerdì che un oggetto abbattuto nel suo spazio aereo due giorni fa era molto probabile che fosse un missile da crociera russo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `🤖 IA & Frontiera Tech` [La Cina minaccia “contromisure risolute” se Trump firmerà la legge sul controllo dei chip; Trump in precedenza aveva minimizzato i rischi, affermando che “io e la Cina abbiamo un buon rapporto” (Reuters)](https://www.techmeme.com/261225/p8#a261225p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Reuters: La Cina minaccia “contromisure risolute” se Trump firmerà la legge sul controllo dei chip; Trump in precedenza aveva minimizzato i rischi, dicendo che “la Cina e io abbiamo un buon rapporto” – il presidente degli Stati Uniti Donald Trump ha dichiarato giovedì che firmerà una legislazione che inasprisce le restrizioni all’accesso della Cina…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-25 17:00 CET`_
