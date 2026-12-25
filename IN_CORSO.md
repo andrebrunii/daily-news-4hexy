@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-25 14:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Venezuela, Natale tra le macerie dei terremoti: le famiglie ricordano le vittime](https://it.euronews.com/2026/12/25/venezuela-natale-tra-le-macerie-dei-terremoti-le-famiglie-ricordano-le-vittime)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Circa 400 persone si sono riunite la vigilia di Natale a La Guaira per rendere omaggio ai loro cari, sei mesi dopo i due terremoti che hanno devastato la costa venezuelana
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Russia e Ucraina La tregua di Natale resta, ma il Cremlino resiste alle richieste di prorogarla](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-25 06:00 CET).
+  - 📌 **Sintesi:** Entrambe le parti si sono accusate a vicenda di violazioni, ma nessuna delle due ha segnalato attacchi importanti durante il secondo dei tre brevi cessate il fuoco.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` [Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'](https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_1a816e3d-e3df-40e4-a952-1f9d54288784.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Sottrazione di alcuni dati relativi a transazioni di pagamento'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🏦 Mercati Globali` [Le megabanche giapponesi scommettono miliardi sul boom del credito indiano](https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I giganti bancari giapponesi stanno scommettendo miliardi di dollari sulla crescita dell'India mentre i finanziatori occidentali guardano con cautela all'espansione del mercato.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-25 13:00 CET`_

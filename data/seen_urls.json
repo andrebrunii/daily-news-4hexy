@@ -722,7 +722,11 @@
     "23fd7c7dd69e5232": "2026-12-25",
     "4e0b69751d566fc2": "2026-12-25",
     "883f0b2e43b68438": "2026-12-25",
-    "fad9720a6e31fc89": "2026-12-25"
+    "fad9720a6e31fc89": "2026-12-25",
+    "c22baaae46d018b0": "2026-12-25",
+    "590af38645f5f0a5": "2026-12-25",
+    "b91f71a6b3793e58": "2026-12-25",
+    "14a5962cba2c7932": "2026-12-25"
   },
   "stories": [
     {
@@ -9569,14 +9573,14 @@
       "key": "ec030fdc8f33c6d0",
       "url_norm": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
       "date": "2026-12-25",
-      "published_at": "2026-12-25 06:00 CET",
-      "published_iso": "2026-12-25T06:00:00",
+      "published_at": "2026-12-25 14:00 CET",
+      "published_iso": "2026-12-25T14:00:00",
       "title_orig": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "title_it": "Il Papa prega per la “pace del Natale” mentre dura la tregua tra Ucraina e Russia",
-      "content_hash": "b6f4aab9661d58fc",
-      "title_tokens": "christmas dura holds natale pace papa peace pope prays prega russia tregua truce ucraina ukraine",
-      "all_tokens": "ampiamente appears arrivano ceasefire cessate christmas commenti comments dura fuoco holding holds hour largely natale natalizio pace papa peace pontefice pontiff pope prays prega reggere russia sembra tregua truce ucraina ukraine",
-      "update_count": 0
+      "title_it": "Russia e Ucraina La tregua di Natale resta, ma il Cremlino resiste alle richieste di prorogarla",
+      "content_hash": "1be05c95650f1ba6",
+      "title_tokens": "calls christmas cremlino dura extend holds kremlin natale pace papa peace pope prays prega prorogarla resiste resists resta richieste russia tregua truce ucraina ukraine",
+      "all_tokens": "accusate accused ampiamente appears arrivano attacchi both brevi calls ceasefire ceasefires cessate christmas commenti comments cremlino due dura durante each entrambe extend fuoco holding holds hour importanti kremlin largely major natale natalizio neither nessuna pace papa peace pontefice pontiff pope prays prega prorogarla reggere resiste resists resta richieste russia second segnalato sembra short sides strikes three tre tregua truce ucraina ukraine vicenda violations violazioni",
+      "update_count": 1
     },
     {
       "key": "311e26c0a32ecd1d",
@@ -9979,6 +9983,45 @@
       "content_hash": "4b083032e24f6f15",
       "title_tokens": "000 860 860k artificiale attacco basato breached circa coreano customs data dati declaration dichiarazione doganale esponendo estimated exposing hack informatico intelligenza korea online people personal personali persone powered reuters service servizio sistema sospetto sull suspected system traveler viaggiatori violato",
       "all_tokens": "000 860 860k agency agenzia artificiale attacco basato breached circa corea coreano customs data dati declaration dichiarato dichiarazione doganale esponendo estimated exposing friday hack informatico intelligenza korea online people personal personali persone powered reuters service servizio sistema sospetto south sud sull suspected system traveler travellers venerdì viaggiatori violato",
+      "update_count": 0
+    },
+    {
+      "key": "c22baaae46d018b0",
+      "url_norm": "https://it.euronews.com/2026/12/25/venezuela-natale-tra-le-macerie-dei-terremoti-le-famiglie-ricordano-le-vittime",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 14:00 CET",
+      "published_iso": "2026-12-25T14:00:00",
+      "title_orig": "Venezuela, Natale tra le macerie dei terremoti: le famiglie ricordano le vittime",
+      "title_it": "Venezuela, Natale tra le macerie dei terremoti: le famiglie ricordano le vittime",
+      "content_hash": "c70a6be0145d114e",
+      "title_tokens": "famiglie macerie natale ricordano terremoti venezuela vittime",
+      "all_tokens": "400 cari circa costa devastato due famiglie guaira macerie mesi natale omaggio persone rendere ricordano riunite sei terremoti venezuela venezuelana vigilia vittime",
+      "update_count": 0
+    },
+    {
+      "key": "b91f71a6b3793e58",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_1a816e3d-e3df-40e4-a952-1f9d54288784.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 14:00 CET",
+      "published_iso": "2026-12-25T14:00:00",
+      "title_orig": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
+      "title_it": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
+      "content_hash": "f16cd3302841d069",
+      "title_tokens": "accesso autorizzato nexi nostri rilevato sistemi",
+      "all_tokens": "accesso alcuni autorizzato dati nexi nostri pagamento relativi rilevato sistemi sottrazione transazioni",
+      "update_count": 0
+    },
+    {
+      "key": "14a5962cba2c7932",
+      "url_norm": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 14:00 CET",
+      "published_iso": "2026-12-25T14:00:00",
+      "title_orig": "Japan’s megabanks are betting billions on India’s credit boom",
+      "title_it": "Le megabanche giapponesi scommettono miliardi sul boom del credito indiano",
+      "content_hash": "e080a138f6d7a118",
+      "title_tokens": "betting billions boom credit credito giapponesi india indiano japan megabanche megabanks miliardi scommettono",
+      "all_tokens": "bancari banking bets betting billion billions boom cautela cautiously credit credito crescita dell dollar dollari espansione expansion eye finanziatori giants giapponesi giganti growth guardano india indiano japan lenders making market megabanche megabanks mercato miliardi occidentali scommettendo scommettono stanno western",
       "update_count": 0
     }
   ]
