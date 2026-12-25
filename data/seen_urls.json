@@ -718,7 +718,11 @@
     "7addeda07832d4ef": "2026-12-25",
     "49780d0ceba33206": "2026-12-25",
     "1cd52eea9736a2fb": "2026-12-25",
-    "7a494f808c93f3fc": "2026-12-25"
+    "7a494f808c93f3fc": "2026-12-25",
+    "23fd7c7dd69e5232": "2026-12-25",
+    "4e0b69751d566fc2": "2026-12-25",
+    "883f0b2e43b68438": "2026-12-25",
+    "fad9720a6e31fc89": "2026-12-25"
   },
   "stories": [
     {
@@ -9923,6 +9927,58 @@
       "content_hash": "f94a9db91b46ee02",
       "title_tokens": "000 abitazioni capitale kiev riscaldamento",
       "all_tokens": "000 abitazioni capitale centralizzato impianto kiev ripristinare riscaldamento vorranno",
+      "update_count": 0
+    },
+    {
+      "key": "23fd7c7dd69e5232",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 13:00 CET",
+      "published_iso": "2026-12-25T13:00:00",
+      "title_orig": "Stubb, 'il drone abbattuto la notte del 23 dicembre era un missile russo'",
+      "title_it": "Stubb, 'il drone abbattuto la notte del 23 dicembre era un missile russo'",
+      "content_hash": "5425a9557b885aef",
+      "title_tokens": "abbattuto dicembre drone missile notte russo stubb",
+      "all_tokens": "abbattuto attacco dicembre drone finlandia fosse mirato missile notte presidente riteniamo russo stubb",
+      "update_count": 0
+    },
+    {
+      "key": "4e0b69751d566fc2",
+      "url_norm": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 13:00 CET",
+      "published_iso": "2026-12-25T13:00:00",
+      "title_orig": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "title_it": "Il mio rilevatore di fumo è scaduto come un cartone di latte: i tuoi gadget per le vacanze non devono farlo",
+      "content_hash": "19ed7359246e0128",
+      "title_tokens": "alarm carton cartone don expired farlo fumo gadget gadgets holiday latte like milk mio rilevatore scaduto smoke tuoi vacanze your",
+      "all_tokens": "alarm carton cartone don durante expired farlo festività fumo gadget gadgets gift give holiday latte like milk mio natalizie regala repairability rilevatore riparabilità scaduto season smoke tuoi vacanze your",
+      "update_count": 0
+    },
+    {
+      "key": "883f0b2e43b68438",
+      "url_norm": "https://www.techmeme.com/261225/p6",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 13:00 CET",
+      "published_iso": "2026-12-25T13:00:00",
+      "title_orig": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
+      "title_it": "Plaud, produttore di dispositivi di registrazione AI, ha raccolto una serie A di 73 milioni di dollari da investitori tra cui Vertex e Carbide con una valutazione di 1 miliardo di dollari; ha 3 milioni di utenti e 8 mila clienti aziendali (Aaron Mok/Inc)",
+      "content_hash": "db9f04a29cedb6ca",
+      "title_tokens": "73m aaron aziendali business carbide clienti customers device dispositivi dollari inc including investitori investors maker mila miliardo milioni mok plaud produttore raccolto raised recording registrazione serie series users utenti valuation valutazione vertex",
+      "all_tokens": "000 73m aaron app approach approccio apps aziendali business carbide clienti compete competere customers device dispositivi dollari esclusivo exclusive granola hardware inc incentrato including investitori investors like maker mila miliardo milioni million mok plaud produttore raccolto raised recording registrazione serie series sull users utenti valuation valutazione vertex",
+      "update_count": 0
+    },
+    {
+      "key": "fad9720a6e31fc89",
+      "url_norm": "https://www.techmeme.com/261225/p5",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 13:00 CET",
+      "published_iso": "2026-12-25T13:00:00",
+      "title_orig": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
+      "title_it": "Il servizio doganale coreano afferma che un sospetto attacco informatico basato sull'intelligenza artificiale ha violato il suo sistema di dichiarazione dei viaggiatori online, esponendo i dati personali di circa 860.000 persone (Reuters)",
+      "content_hash": "4b083032e24f6f15",
+      "title_tokens": "000 860 860k artificiale attacco basato breached circa coreano customs data dati declaration dichiarazione doganale esponendo estimated exposing hack informatico intelligenza korea online people personal personali persone powered reuters service servizio sistema sospetto sull suspected system traveler viaggiatori violato",
+      "all_tokens": "000 860 860k agency agenzia artificiale attacco basato breached circa corea coreano customs data dati declaration dichiarato dichiarazione doganale esponendo estimated exposing friday hack informatico intelligenza korea online people personal personali persone powered reuters service servizio sistema sospetto south sud sull suspected system traveler travellers venerdì viaggiatori violato",
       "update_count": 0
     }
   ]

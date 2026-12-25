@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026
 ### «Il Papa prega per la “pace del Natale” mentre dura la tregua tra Ucraina; L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa · Come Supermicro, uno dei clienti più vecchi e più grandi di Nvidia»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-25 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Stubb, 'il drone abbattuto la notte del 23 dicembre era un missile russo'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Presidente: 'Per ora non riteniamo fosse un attacco mirato alla Finlandia'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `💻 Tecnologia & Cyber` [Il mio rilevatore di fumo è scaduto come un cartone di latte: i tuoi gadget per le vacanze non devono farlo](https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Durante le festività natalizie, regala la riparabilità.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🤖 IA & Frontiera Tech` [Plaud, produttore di dispositivi di registrazione AI, ha raccolto una serie A di 73 milioni di dollari da investitori tra cui Vertex e Carbide con una valutazione di 1 miliardo di dollari; ha 3 milioni di utenti e 8 mila clienti aziendali (Aaron Mok/Inc)](https://www.techmeme.com/261225/p6#a261225p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Aaron Mok / Inc: Plaud, produttore di dispositivi di registrazione AI, ha raccolto una serie A di 73 milioni di dollari da investitori tra cui Vertex e Carbide con una valutazione di 1 miliardo di dollari; ha 3 milioni di utenti e 8.000 clienti aziendali - Esclusivo: Plaud ha raccolto una serie A di 73 milioni di dollari. Il suo approccio incentrato sull'hardware può competere con app come Granola?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🤖 IA & Frontiera Tech` [Il servizio doganale coreano afferma che un sospetto attacco informatico basato sull'intelligenza artificiale ha violato il suo sistema di dichiarazione dei viaggiatori online, esponendo i dati personali di circa 860.000 persone (Reuters)](https://www.techmeme.com/261225/p5#a261225p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Reuters: Il servizio doganale coreano afferma che un sospetto attacco informatico basato sull'intelligenza artificiale ha violato il suo sistema di dichiarazione online dei viaggiatori, esponendo i dati personali di circa 860.000 persone - L'agenzia doganale della Corea del Sud ha dichiarato venerdì che un sospetto attacco informatico basato sull'intelligenza artificiale ha violato il suo sistema di dichiarazione online per i viaggiatori...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-25 12:00 CET`_
