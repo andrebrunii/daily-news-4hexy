@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 26 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-26 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Allarme missilistico ed esplosioni a Kiev poco dopo la fine della tregua](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_2ba0399e-39e9-4191-be40-14b6d9917f0e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇮🇹 Italia & Esteri` [L’esercito del Sudan dice di aver respinto un’offensiva del gruppo paramilitare delle RSF proveniente dall’Etiopia](https://www.ilpost.it/2026/12/25/sudan-offensiva-rsf-etiopia/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [Un ricercatore afferma che Opus ha rimosso silenziosamente sequenze proteiche dai dati SFT delle mutazioni mentre sviluppava un modello di ragionamento sulle proteine, apparentemente per motivi di biosicurezza (Fang Wu/@wufang40615703)](https://www.techmeme.com/261225/p14#a261225p14)** — *(Techmeme)*
+  - 📌 **Sintesi:** Fang Wu / @wufang40615703: Un ricercatore afferma che Opus ha rimosso silenziosamente sequenze proteiche dai dati SFT delle mutazioni durante lo sviluppo di un modello di ragionamento proteico, apparentemente per motivi di biosicurezza — Un serio avvertimento per chiunque utilizzi Claude Opus per la preparazione di dati scientifici: durante lo sviluppo di Proteo-R2 (un modello di base per il ragionamento proteico), abbiamo scoperto...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏛️ Filosofia & Idee` [Doula sulla soglia](https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** La guerra per la natalità contrappone la sicurezza alla sovranità. Sono una doula e ho imparato che ciascuna parte vede solo la metà del rischio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-25 23:00 CET`_
