@@ -741,7 +741,11 @@
     "1475fb32eadfec63": "2026-12-25",
     "efaf14bc24957ec9": "2026-12-25",
     "555de1248ac2dcb5": "2026-12-25",
-    "a6025c2e0386b21f": "2026-12-25"
+    "a6025c2e0386b21f": "2026-12-25",
+    "5a30f0b0bd8d3d5c": "2026-12-25",
+    "13e80a942d16a72c": "2026-12-25",
+    "13585a635a06546c": "2026-12-25",
+    "84396df6e780a174": "2026-12-25"
   },
   "stories": [
     {
@@ -10232,6 +10236,58 @@
       "content_hash": "792163759b1e31d3",
       "title_tokens": "affermando bill buon china chip cina controllo controls contromisure countermeasures down earlier firmerà good legge minaccia minimizzato played precedenza rapporto relationship resolute reuters rischi risks risolute saying signs threatens trump",
       "all_tokens": "access accesso affermando bill buon china chip cina controllo controls contromisure countermeasures dicendo dichiarato donald down earlier firmerà giovedì good inasprisce legge legislation legislazione minaccia minimizzato played precedenza president presidente rapporto relationship resolute restrictions restrizioni reuters rischi risks risolute saying sign signs threatens thursday tightening trump uniti",
+      "update_count": 0
+    },
+    {
+      "key": "5a30f0b0bd8d3d5c",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/25/trump-auguri-di-buon-natale-a-tutti-tranne-che-ai-ladri-e-agli-assassini_6f7e46e1-b654-4f39-805a-2d7fef5fb577.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 19:00 CET",
+      "published_iso": "2026-12-25T19:00:00",
+      "title_orig": "Trump, 'auguri di Buon Natale a tutti, tranne che ai ladri e agli assassini'",
+      "title_it": "Trump, 'auguri di Buon Natale a tutti, tranne che ai ladri e agli assassini'",
+      "content_hash": "04cf3dc41b5c40c1",
+      "title_tokens": "assassini auguri buon ladri natale tranne trump",
+      "all_tokens": "assassini auguri buon ladri momento natale onorato precedenti presidente storia tranne trump vostro",
+      "update_count": 0
+    },
+    {
+      "key": "13e80a942d16a72c",
+      "url_norm": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 19:00 CET",
+      "published_iso": "2026-12-25T19:00:00",
+      "title_orig": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "title_it": "Papa Leone prega per i bambini in Ucraina, Gaza e Sudan nella benedizione natalizia",
+      "content_hash": "66a5f12dea3520fa",
+      "title_tokens": "bambini benedizione blessing children christmas gaza leo leone natalizia papa pope prays prega sudan ucraina ukraine",
+      "all_tokens": "bambini benedizione blessing children christmas conflicts conflitti corso darkness dell experienced gaza homeless leo leone lonely natalizia ongoing oscurità papa parlato persone pontefice pontiff pope prays prega senzatetto sole spoke sudan ucraina ukraine vissuti well",
+      "update_count": 0
+    },
+    {
+      "key": "13585a635a06546c",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 19:00 CET",
+      "published_iso": "2026-12-25T19:00:00",
+      "title_orig": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
+      "title_it": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
+      "content_hash": "633360d9c87a02f0",
+      "title_tokens": "coinvolto incidente informatico mila nexi transazioni",
+      "all_tokens": "clienti coinvolto incidente informati informatico interessati mila nexi transazioni vicenda",
+      "update_count": 0
+    },
+    {
+      "key": "84396df6e780a174",
+      "url_norm": "https://www.techmeme.com/261225/p11",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 19:00 CET",
+      "published_iso": "2026-12-25T19:00:00",
+      "title_orig": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
+      "title_it": "L’industria cinese dei robot umanoidi, che prevede di spedire oltre 50.000 robot nel 2026, sta mostrando segni di bolla; quasi 30 aziende hanno chiuso negli ultimi due anni (Financial Times)",
+      "content_hash": "4ab84dd53bee8a9f",
+      "title_tokens": "000 2026 50k aziende bolla bubble china chiuso cinese closed companies due expected financial humanoid industria industry mostrando nearly past prevede quasi robot robots segni ship showing signs spedire sta times ultimi umanoidi",
+      "all_tokens": "000 2026 50k aziende backflipping began bolla boxe boxing bubble capriole centinaia china chiuso cinese cinesi closed companies crescita due expected facendo financial fino grande growing high humanoid hundreds indietro industria industry iniziato milioni millions mostrando nearly past prevede quasi raggiungere ranghi ranks rapida rapidly robot robots segni ship showing signs spedire sta times ultimi umanoidi",
       "update_count": 0
     }
   ]

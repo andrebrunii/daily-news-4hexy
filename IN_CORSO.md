@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-23-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-25 19:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, 'auguri di Buon Natale a tutti, tranne che ai ladri e agli assassini'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/25/trump-auguri-di-buon-natale-a-tutti-tranne-che-ai-ladri-e-agli-assassini_6f7e46e1-b654-4f39-805a-2d7fef5fb577.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Onorato di essere il vostro Presidente in questo momento senza precedenti nella storia'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌐 Scacchiere Globale` [Papa Leone prega per i bambini in Ucraina, Gaza e Sudan nella benedizione natalizia](https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il pontefice ha parlato dell'oscurità dei conflitti in corso, così come di quelli vissuti dalle persone sole e dai senzatetto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `💶 Macro & Finanza UE` [Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'](https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Già informati tutti i clienti interessati dalla vicenda'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [L’industria cinese dei robot umanoidi, che prevede di spedire oltre 50.000 robot nel 2026, sta mostrando segni di bolla; quasi 30 aziende hanno chiuso negli ultimi due anni (Financial Times)](https://www.techmeme.com/261225/p11#a261225p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: L'industria cinese dei robot umanoidi, che prevede di spedire oltre 50.000 robot nel 2026, sta mostrando segni di bolla; quasi 30 aziende hanno chiuso negli ultimi due anni: i ranghi cinesi in rapida crescita di robot umanoidi hanno iniziato il 2026 alla grande, facendo boxe e facendo capriole all'indietro fino a raggiungere centinaia di milioni...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-25 18:00 CET`_
