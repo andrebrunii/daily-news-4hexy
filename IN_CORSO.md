@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-25 09:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Idf, uccisi tre terroristi di Hamas nei recenti attacchi su Gaza](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/idf-uccisi-tre-terroristi-di-hamas-nei-recenti-attacchi-su-gaza_75004e15-e3ac-48ca-ac0d-96af22fb74bd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Secondo l'esercito avevano parte all'assalto del 7 ottobre
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌐 Scacchiere Globale` [Importante attivista anti-sanzioni dello Zimbabwe ucciso a colpi di arma da fuoco in Sud Africa](https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il quarantenne ha condotto una campagna contro le sanzioni, anche se ultimamente è stato più critico nei confronti del presidente dello Zimbabwe.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Chiedi a Ethan: il Multiverso contiene infinite copie di noi?](https://bigthink.com/starts-with-a-bang/how-many-copies-in-the-multiverse/)** — *(Big Think)*
+  - 📌 **Sintesi:** Quando osserviamo l'Universo, scopriamo che anche se ci limitiamo a ciò che possiamo osservare, l'Universo stesso è assolutamente straordinario. Ci sono trilioni e trilioni di galassie presenti al suo interno, sparse per diverse decine di miliardi di anni luce nello spazio. Più lontano, oltre i limiti osservabili del nostro orizzonte cosmico, c'è...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `🤖 IA & Frontiera Tech` [X apre la pubblicazione degli articoli, precedentemente esclusiva degli utenti Premium, a tutti gli utenti e lancia un visualizzatore ed editor riprogettato su iOS, con Android che seguirà presto (Dwayne Cubbins/Digital Trends)](https://www.techmeme.com/261225/p2#a261225p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dwayne Cubbins / Tendenze digitali: X apre la pubblicazione di articoli, precedentemente esclusiva per gli utenti Premium, a tutti gli utenti e lancia un visualizzatore ed editor riprogettato su iOS, con Android che seguirà presto: lo strumento di lunga durata di X è ora gratuito da usare, con un nuovo editor su iPhone e Android prossimamente. — Non devi più pagare X per pubblicare un post lungo un blog su di esso.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-25 08:00 CET`_

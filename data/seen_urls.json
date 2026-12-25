@@ -702,7 +702,11 @@
     "52032b1125c76b22": "2026-12-25",
     "f30f5fb73f9eb9a1": "2026-12-25",
     "add2ec4c0a6342cd": "2026-12-25",
-    "2de67474293983ed": "2026-12-25"
+    "2de67474293983ed": "2026-12-25",
+    "4554894398088705": "2026-12-25",
+    "94b87b2f483c6fa2": "2026-12-25",
+    "c80912f64e1dfbfb": "2026-12-25",
+    "3176816d9dfe39ca": "2026-12-25"
   },
   "stories": [
     {
@@ -9699,6 +9703,58 @@
       "content_hash": "23a4ada0ea311863",
       "title_tokens": "avverte inevitabile inevitable mediterranean mediterraneo tsunami unesco warns",
       "all_tokens": "acque adottando agguato alcune almost avverte avvertito beneath capable coastal communities comunità costiere devastante devastating earthquake european europee evento evidenziano grado hazards highlights importanti inevitabile inevitable less lurking major mediterranean mediterraneo meno minutes minuti misure onde potentially potenzialmente prepararsi prepare previsti projected quasi raggiungere reaching recent recenti region regione research ricerche rischi riva shore stanno steps taking tempi terremoti timeframe tsunami unesco warned warns waters waves within",
+      "update_count": 0
+    },
+    {
+      "key": "4554894398088705",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/idf-uccisi-tre-terroristi-di-hamas-nei-recenti-attacchi-su-gaza_75004e15-e3ac-48ca-ac0d-96af22fb74bd.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 09:00 CET",
+      "published_iso": "2026-12-25T09:00:00",
+      "title_orig": "Idf, uccisi tre terroristi di Hamas nei recenti attacchi su Gaza",
+      "title_it": "Idf, uccisi tre terroristi di Hamas nei recenti attacchi su Gaza",
+      "content_hash": "9c48a02bafa3b82f",
+      "title_tokens": "attacchi gaza hamas idf recenti terroristi tre uccisi",
+      "all_tokens": "assalto attacchi esercito gaza hamas idf ottobre recenti terroristi tre uccisi",
+      "update_count": 0
+    },
+    {
+      "key": "94b87b2f483c6fa2",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 09:00 CET",
+      "published_iso": "2026-12-25T09:00:00",
+      "title_orig": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "title_it": "Importante attivista anti-sanzioni dello Zimbabwe ucciso a colpi di arma da fuoco in Sud Africa",
+      "content_hash": "577c605c32fcc9ac",
+      "title_tokens": "activist africa anti arma attivista colpi dead fuoco importante prominent sanctions sanzioni shot south sud ucciso zimbabwe zimbabwean",
+      "all_tokens": "activist africa against anti arma attivista campagna campaigned colpi condotto confronti critical critico dead fuoco importante late president presidente prominent quarantenne sanctions sanzioni shot south sud though ucciso ultimamente zimbabwe zimbabwean",
+      "update_count": 0
+    },
+    {
+      "key": "c80912f64e1dfbfb",
+      "url_norm": "https://bigthink.com/starts-with-a-bang/how-many-copies-in-the-multiverse",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 09:00 CET",
+      "published_iso": "2026-12-25T09:00:00",
+      "title_orig": "Ask Ethan: Does the Multiverse contain infinite copies of us?",
+      "title_it": "Chiedi a Ethan: il Multiverso contiene infinite copie di noi?",
+      "content_hash": "4201a70adf32819e",
+      "title_tokens": "ask chiedi contain contiene copie copies does ethan infinite multiverse multiverso noi",
+      "all_tokens": "absolutely across ask assolutamente beyond billions chiedi ciò contain contiene copie copies cosmic cosmico decine diverse does ethan farther find galassie galaxies horizon infinite interno itself light limiti limitiamo limits lontano look luce miliardi multiverse multiverso noi nostro observable observe orizzonte osservabili osservare osserviamo ourselves possiamo present presenti quando restrict scopriamo several space sparse spazio straordinario strewn tens tremendous trilioni trillions universe universo upon within",
+      "update_count": 0
+    },
+    {
+      "key": "3176816d9dfe39ca",
+      "url_norm": "https://www.techmeme.com/261225/p2",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 09:00 CET",
+      "published_iso": "2026-12-25T09:00:00",
+      "title_orig": "X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (Dwayne Cubbins/Digital Trends)",
+      "title_it": "X apre la pubblicazione degli articoli, precedentemente esclusiva degli utenti Premium, a tutti gli utenti e lancia un visualizzatore ed editor riprogettato su iOS, con Android che seguirà presto (Dwayne Cubbins/Digital Trends)",
+      "content_hash": "c6483a557a74fb95",
+      "title_tokens": "android apre article articoli cubbins digital dwayne editor esclusiva exclusive follow ios lancia opens precedentemente premium presto previously pubblicazione publishing redesigned riprogettato rolls seguirà soon trends users utenti viewer visualizzatore",
+      "all_tokens": "android apre article articoli blog cubbins devi digital digitali durata dwayne editor esclusiva esso exclusive follow form free gratuito ios iphone lancia length long longer lunga lungo opens pagare pay post precedentemente premium presto previously prossimamente pubblicare pubblicazione publish publishing redesigned riprogettato rolls seguirà soon strumento tendenze tool trends usare users utenti viewer visualizzatore",
       "update_count": 0
     }
   ]
