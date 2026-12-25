@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--25-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-25 01:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` ["Siamo in costante allerta per il combattimento": Natale inquieto vicino al fronte ucraino mentre inizia il cessate il fuoco](https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Le truppe vicino a Sumy hanno detto alla BBC che non esiteranno ad agire se le forze russe sembrassero prepararsi ad attaccare.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [In Sudafrica un fulmine ha ucciso 6 persone e ne ha ferite almeno 11 durante un torneo di calcio](https://www.ilpost.it/2026/12/24/sudafrica-fulmine-uccide-sei-persone-11-feriti/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `⚡ Futuro & Deep Tech` [Il download: la crisi esistenziale dell’intelligenza artificiale nella scienza e il diritto alla conoscenza](https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. Come l'intelligenza artificiale sta creando una crisi esistenziale nella scienza L'intelligenza artificiale ha investito la scienza, registrando scoperte e suscitando preoccupazione tra alcuni ricercatori. Il suo progresso anticipa un’epoca in cui le macchine saranno così...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🧬 Scienza & Scoperte` [La telechirurgia robotica porta competenze chirurgiche in tutti i continenti](https://www.nature.com/articles/d41586-026-03946-8)** — *(Nature Research)*
+  - 📌 **Sintesi:** In uno studio clinico prospettico supervisionato dalla Food and Drug Administration statunitense, dieci interventi chirurgici alla prostata sono stati eseguiti in Angola da robot controllati a distanza dagli Stati Uniti, senza che siano state segnalate complicazioni durante o dopo la procedura. Queste operazioni dimostrano la fattibilità della telechirurgia transcontinentale e il suo potenziale per espandere l’accesso a...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-25 00:00 CET`_

@@ -670,7 +670,11 @@
     "da5c5217e19003d6": "2026-12-25",
     "14bdd3da35ccba39": "2026-12-25",
     "3b2095b4e43eb18c": "2026-12-25",
-    "89827f09b7f41025": "2026-12-25"
+    "89827f09b7f41025": "2026-12-25",
+    "12d9593fa9d276e4": "2026-12-25",
+    "3af99de497389682": "2026-12-25",
+    "a20a341a173c468e": "2026-12-25",
+    "224568a950b444a0": "2026-12-25"
   },
   "stories": [
     {
@@ -9251,6 +9255,58 @@
       "content_hash": "a234be8338be72af",
       "title_tokens": "ajeya alignment allineamento anthropic antropico artificiale assessed assessment cotra dell faster industria industry intelligenza metr possa producendo producing rapporto reflecting riflettendo rischi risk sta stesura sull valutato valutazione velocemente writing",
       "all_tokens": "affare ajeya alignment allineamento anthropic antropico artificiale assessed assessment cotra deal dell due esperienza experience faster feelings guidare industria industry intelligenza leading metr mia possa primo producendo producing quando rapporto real reflect reflecting riflettendo rifletto rischi risk sensazioni sta stesura sull valutato valutazione velocemente vero writing",
+      "update_count": 0
+    },
+    {
+      "key": "12d9593fa9d276e4",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 01:00 CET",
+      "published_iso": "2026-12-25T01:00:00",
+      "title_orig": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "title_it": "\"Siamo in costante allerta per il combattimento\": Natale inquieto vicino al fronte ucraino mentre inizia il cessate il fuoco",
+      "content_hash": "e5937cdfb6bbbfaa",
+      "title_tokens": "alert allerta begins ceasefire cessate christmas combat combattimento constant costante front fronte fuoco inizia inquieto line natale near siamo ucraino ukraine uneasy vicino",
+      "all_tokens": "act agire alert allerta appear attaccare attack bbc begins ceasefire cessate christmas combat combattimento constant costante detto esiteranno forces forze front fronte fuoco hesitate inizia inquieto line natale near prepararsi preparing russe russian sembrassero siamo sumy tell troops truppe ucraino ukraine uneasy vicino won",
+      "update_count": 0
+    },
+    {
+      "key": "3af99de497389682",
+      "url_norm": "https://www.ilpost.it/2026/12/24/sudafrica-fulmine-uccide-sei-persone-11-feriti",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 01:00 CET",
+      "published_iso": "2026-12-25T01:00:00",
+      "title_orig": "In Sudafrica un fulmine ha ucciso 6 persone e ne ha ferite almeno 11 durante un torneo di calcio",
+      "title_it": "In Sudafrica un fulmine ha ucciso 6 persone e ne ha ferite almeno 11 durante un torneo di calcio",
+      "content_hash": "e8152d2e8a8b5000",
+      "title_tokens": "almeno calcio durante ferite fulmine persone sudafrica torneo ucciso",
+      "all_tokens": "almeno calcio durante ferite fulmine persone sudafrica torneo ucciso",
+      "update_count": 0
+    },
+    {
+      "key": "a20a341a173c468e",
+      "url_norm": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 01:00 CET",
+      "published_iso": "2026-12-25T01:00:00",
+      "title_orig": "The Download: Science’s existential AI crisis and the right to know",
+      "title_it": "Il download: la crisi esistenziale dell’intelligenza artificiale nella scienza e il diritto alla conoscenza",
+      "content_hash": "26400a8d95fe7270",
+      "title_tokens": "artificiale conoscenza crisi crisis dell diritto download esistenziale existential intelligenza know right science scienza",
+      "all_tokens": "accade across alcuni among anticipa anticipates artificiale ciò conoscenza creando creating crisi crisis daily dell diritto discoveries dose download edition edizione epoca esistenziale existential feriali fornisce going igniting intelligenza investito know logging macchine machines mondo newsletter nostra preoccupazione progress progresso provides quotidiana registrando researchers ricercatori right science scienza scoperte sta suscitando swept technology tecnologia weekday world worry",
+      "update_count": 0
+    },
+    {
+      "key": "224568a950b444a0",
+      "url_norm": "https://www.nature.com/articles/d41586-026-03946-8",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 01:00 CET",
+      "published_iso": "2026-12-25T01:00:00",
+      "title_orig": "Robotic telesurgery brings surgical expertise across continents",
+      "title_it": "La telechirurgia robotica porta competenze chirurgiche in tutti i continenti",
+      "content_hash": "4dc9a26b2e5a36df",
+      "title_tokens": "across brings chirurgiche competenze continenti continents expertise porta robotic robotica surgical telechirurgia telesurgery",
+      "all_tokens": "access accesso across administration angola brings chirurgiche chirurgici clinical clinico competenze complications complicazioni continenti continents controllati controlled demonstrate dieci dimostrano distanza done drug durante eseguiti espandere expand expertise fattibilità feasibility food interventi operations operazioni overseen porta potential potenziale procedura procedure prospective prospettico prostata prostate remotely robot robotic robotica robots segnalate siano states statunitense studio supervisionato surgeries surgical telechirurgia telesurgery ten transcontinental transcontinentale trial united uniti",
       "update_count": 0
     }
   ]
