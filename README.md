@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Venerdì 25 Dicembre 2026
-### «L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa a scappare; La NASA condivide l'immagine dell'ammasso stellare "Albero di Natale · Ajeya Cotra di METR, riflettendo sulla stesura del suo rapporto»
+### «Il Papa prega per la “pace del Natale” mentre dura la tregua tra Ucraina; L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa · Ajeya Cotra di METR, riflettendo sulla stesura del suo rapporto»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--25_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-25 06:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Il Papa prega per la “pace del Natale” mentre dura la tregua tra Ucraina e Russia](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** I commenti del pontefice arrivano mentre il cessate il fuoco natalizio di 48 ore tra Russia e Ucraina sembra ampiamente reggere.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Media, 'violenti scontri a Taiz in Yemen tra Houthi e coalizione saudita'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/media-violenti-scontri-a-taiz-in-yemen-tra-houthi-e-coalizione-saudita_c9a5f591-a80d-4a90-93b1-6e8e4c96d2e9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Almeno 325 miliziani sono stati uccisi e oltre 570 feriti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Il paradosso della scelta che rovina il romanticismo moderno](https://bigthink.com/series/full-interview/modern-dating-emba/)** — *(Big Think)*
+  - 📌 **Sintesi:** Christine Emba traccia le forze che spingono gli uomini fuori dal lavoro e dalle aule scolastiche verso figure come Jordan Peterson e Andrew Tate, quindi esamina come le app di appuntamenti hanno sostituito la comunità con un mazzo infinito di estranei. Prendendo spunto dalle “morti della disperazione” di Angus Deaton, dalla recinzione di Chesterton e dall’idea di natalità di Hannah Arendt, sostiene che i sessi fioriscono o…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `⚡ Futuro & Deep Tech` [Il download: i peggiori calcoli dell’anno sull’intelligenza artificiale della tecnologia e della biologia](https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Questa è l'edizione di oggi di The Download, la nostra newsletter nei giorni feriali che fornisce una dose quotidiana di ciò che accade nel mondo della tecnologia. Le sei peggiori tecnologie del 2026 È tempo di stilare l'elenco stilato dal MIT Technology Review dei principali errori, minacce e fallimenti tecnologici del 2026. Il punto del nostro elenco annuale dei "peggiori" è...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-25 05:00 CET`_

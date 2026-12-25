@@ -690,7 +690,11 @@
     "6c334713be831f47": "2026-12-25",
     "b15285d3d87d5074": "2026-12-25",
     "61ac3a7ae300e1a2": "2026-12-25",
-    "f5835a25496c0154": "2026-12-25"
+    "f5835a25496c0154": "2026-12-25",
+    "ec030fdc8f33c6d0": "2026-12-25",
+    "311e26c0a32ecd1d": "2026-12-25",
+    "02b5d0230b1a0f1d": "2026-12-25",
+    "f139d5f04e142e3b": "2026-12-25"
   },
   "stories": [
     {
@@ -9531,6 +9535,58 @@
       "content_hash": "2a9f5859b4ec25bc",
       "title_tokens": "2027 america americane electoral elettorale global globale messi order ordine prova relationships relazioni superciclo supercycle tested",
       "all_tokens": "2026 2027 america americane cacciata cruciale data electoral elettorale elezioni global globale government governo longstanding lunga mandato messi metà midterms order ordine ousting pivotal politica politics prova relationships relazioni spagna spain superciclo supercycle tested uniti",
+      "update_count": 0
+    },
+    {
+      "key": "ec030fdc8f33c6d0",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 06:00 CET",
+      "published_iso": "2026-12-25T06:00:00",
+      "title_orig": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "title_it": "Il Papa prega per la “pace del Natale” mentre dura la tregua tra Ucraina e Russia",
+      "content_hash": "b6f4aab9661d58fc",
+      "title_tokens": "christmas dura holds natale pace papa peace pope prays prega russia tregua truce ucraina ukraine",
+      "all_tokens": "ampiamente appears arrivano ceasefire cessate christmas commenti comments dura fuoco holding holds hour largely natale natalizio pace papa peace pontefice pontiff pope prays prega reggere russia sembra tregua truce ucraina ukraine",
+      "update_count": 0
+    },
+    {
+      "key": "311e26c0a32ecd1d",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/media-violenti-scontri-a-taiz-in-yemen-tra-houthi-e-coalizione-saudita_c9a5f591-a80d-4a90-93b1-6e8e4c96d2e9.html",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 06:00 CET",
+      "published_iso": "2026-12-25T06:00:00",
+      "title_orig": "Media, 'violenti scontri a Taiz in Yemen tra Houthi e coalizione saudita'",
+      "title_it": "Media, 'violenti scontri a Taiz in Yemen tra Houthi e coalizione saudita'",
+      "content_hash": "04a316bc7a305b03",
+      "title_tokens": "coalizione houthi media saudita scontri taiz violenti yemen",
+      "all_tokens": "325 570 almeno coalizione feriti houthi media miliziani saudita scontri taiz uccisi violenti yemen",
+      "update_count": 0
+    },
+    {
+      "key": "02b5d0230b1a0f1d",
+      "url_norm": "https://bigthink.com/series/full-interview/modern-dating-emba",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 06:00 CET",
+      "published_iso": "2026-12-25T06:00:00",
+      "title_orig": "The paradox of choice ruining modern romance",
+      "title_it": "Il paradosso della scelta che rovina il romanticismo moderno",
+      "content_hash": "cc14eb1078884ed1",
+      "title_tokens": "choice modern moderno paradosso paradox romance romanticismo rovina ruining scelta",
+      "all_tokens": "andrew angus app apps appuntamenti arendt argues aule chesterton choice christine classrooms community comunità dall dating deaths deaton deck despair disperazione drawing emba endless esamina estranei examines fence figure figures fioriscono flourish forces forze fuori hannah idea infinito jobs jordan lavoro like mazzo men modern moderno morti natality natalità paradosso paradox peterson prendendo pulling quindi recinzione replaced romance romanticismo rovina ruining scelta scolastiche sessi sexes sostiene sostituito spingono spunto strangers tate toward traccia traces uomini",
+      "update_count": 0
+    },
+    {
+      "key": "f139d5f04e142e3b",
+      "url_norm": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning",
+      "date": "2026-12-25",
+      "published_at": "2026-12-25 06:00 CET",
+      "published_iso": "2026-12-25T06:00:00",
+      "title_orig": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "title_it": "Il download: i peggiori calcoli dell’anno sull’intelligenza artificiale della tecnologia e della biologia",
+      "content_hash": "25aed2da173a0d1e",
+      "title_tokens": "artificiale biologia biology calcoli dell download intelligenza peggiori reckoning sull tech tecnologia worst",
+      "all_tokens": "2026 accade annual annuale artificiale biologia biology calcoli ciò daily dell dose download edition edizione elenco errori fallimenti feriali fornisce going intelligenza list menaces minacce misfires mistakes mit mondo newsletter nostra nostro peggiori point principali provides punto quotidiana reckoning review sei six stilare stilato sull tech technological technologies technology tecnologia tecnologici tecnologie tempo top weekday world worst",
       "update_count": 0
     }
   ]
