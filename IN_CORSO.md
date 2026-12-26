@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 26 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-26 03:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Berlino, tuffo di Natale a 3,5°C per i nuotatori del lago Orankesee](https://it.euronews.com/video/2026/12/25/berlino-tuffo-di-natale-a-35c-per-i-nuotatori-del-lago-orankesee)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** All'Orankesee di Berlino, il club 'Seals' mantiene la tradizione del gelido tuffo di Natale, con un medico novantenne e nuovi arrivati che sfidano le acque a 3,5 °C.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [Perché la Corea del Nord spedisce meno armi via mare alla Russia?](https://www.ilpost.it/2026/12/25/spedizioni-armi-nordcoreane-russia-guerra-ucraina/)** — *(Il Post)*
+  - 📌 **Sintesi:** Potrebbe dipendere da un nuovo ponte, dai droni o dai rapporti un po' peggiorati
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Gli influencer descrivono in dettaglio le difficoltà finanziarie poiché la creazione di contenuti è diventata meno redditizia a causa di un mercato saturo, di algoritmi modificati e di marchi che offrono tariffe più basse (Angelina Chapin/The Cut)](https://www.techmeme.com/261225/p15#a261225p15)** — *(Techmeme)*
+  - 📌 **Sintesi:** Angelina Chapin / The Cut: Gli influencer descrivono in dettaglio le difficoltà finanziarie man mano che la creazione di contenuti è diventata meno redditizia a causa di un mercato saturo, di algoritmi modificati e di marchi che offrono tariffe più basse. Non molto tempo fa, chiunque avesse un iPhone e una personalità poteva accumulare un discreto seguito sui social media e iniziare a fare soldi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏛️ Filosofia & Idee` [Le foreste sentono?](https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Dalle reti familiari alla saggezza dell'età, lo studio dell'intelligenza delle piante sta ora mettendo alla prova i limiti della scienza occidentale - di Aeon Video Watch su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-26 02:00 CET`_

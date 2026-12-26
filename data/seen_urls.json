@@ -678,7 +678,11 @@
     "48771aab13467a66": "2026-12-26",
     "f6b7c98f27f9658f": "2026-12-26",
     "ce236bbbfe666f01": "2026-12-26",
-    "f02844a751503fbb": "2026-12-26"
+    "f02844a751503fbb": "2026-12-26",
+    "688e498968d42b45": "2026-12-26",
+    "7d3def060325f2a5": "2026-12-26",
+    "46eb669a807eede7": "2026-12-26",
+    "d5a814496d3cc988": "2026-12-26"
   },
   "stories": [
     {
@@ -9337,6 +9341,58 @@
       "content_hash": "b1103bc733e0eb93",
       "title_tokens": "australia estate natale neve",
       "all_tokens": "australia causando estate giro gradi insoliti natale neve paio problemi scese temperature venti",
+      "update_count": 0
+    },
+    {
+      "key": "688e498968d42b45",
+      "url_norm": "https://it.euronews.com/video/2026/12/25/berlino-tuffo-di-natale-a-35c-per-i-nuotatori-del-lago-orankesee",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 03:00 CET",
+      "published_iso": "2026-12-26T03:00:00",
+      "title_orig": "Berlino, tuffo di Natale a 3,5°C per i nuotatori del lago Orankesee",
+      "title_it": "Berlino, tuffo di Natale a 3,5°C per i nuotatori del lago Orankesee",
+      "content_hash": "d5a5e08c23fab272",
+      "title_tokens": "berlino lago natale nuotatori orankesee tuffo",
+      "all_tokens": "acque arrivati berlino club gelido lago mantiene medico natale novantenne nuotatori orankesee seals sfidano tradizione tuffo",
+      "update_count": 0
+    },
+    {
+      "key": "7d3def060325f2a5",
+      "url_norm": "https://www.ilpost.it/2026/12/25/spedizioni-armi-nordcoreane-russia-guerra-ucraina",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 03:00 CET",
+      "published_iso": "2026-12-26T03:00:00",
+      "title_orig": "Perché la Corea del Nord spedisce meno armi via mare alla Russia?",
+      "title_it": "Perché la Corea del Nord spedisce meno armi via mare alla Russia?",
+      "content_hash": "05205df684044a26",
+      "title_tokens": "armi corea mare meno nord russia spedisce",
+      "all_tokens": "armi corea dipendere droni mare meno nord peggiorati ponte potrebbe rapporti russia spedisce",
+      "update_count": 0
+    },
+    {
+      "key": "46eb669a807eede7",
+      "url_norm": "https://www.techmeme.com/261225/p15",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 03:00 CET",
+      "published_iso": "2026-12-26T03:00:00",
+      "title_orig": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)",
+      "title_it": "Gli influencer descrivono in dettaglio le difficoltà finanziarie poiché la creazione di contenuti è diventata meno redditizia a causa di un mercato saturo, di algoritmi modificati e di marchi che offrono tariffe più basse (Angelina Chapin/The Cut)",
+      "content_hash": "85b6a75d831b7bfd",
+      "title_tokens": "algorithms algoritmi angelina basse became brands causa changed chapin content contenuti creation creazione cut descrivono detail dettaglio difficoltà diventata due financial finanziarie influencer influencers less lower lucrative marchi market meno mercato modificati offering offrono poiché rates redditizia saturated saturo struggles tariffe",
+      "all_tokens": "accumulare ago algorithms algoritmi angelina anyone avesse basse became brands causa changed chapin chiunque content contenuti creation creazione cut decent descrivono detail dettaglio difficoltà discreto diventata due fare financial finanziarie following influencer influencers iniziare iphone less long lower lucrative making man mano marchi market media meno mercato modificati money offering offrono personality personalità poiché poteva rack rates redditizia saturated saturo seguito social soldi start struggles tariffe tempo",
+      "update_count": 0
+    },
+    {
+      "key": "d5a814496d3cc988",
+      "url_norm": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 03:00 CET",
+      "published_iso": "2026-12-26T03:00:00",
+      "title_orig": "Do forests feel?",
+      "title_it": "Le foreste sentono?",
+      "content_hash": "bfdbeaf3ec7f8161",
+      "title_tokens": "feel foreste forests sentono",
+      "all_tokens": "aeon age dell età familiari family feel foreste forests intelligence intelligenza limiti limits mettendo networks occidentale piante plant prova reti saggezza science scienza sentono sta studio study testing video watch western wisdom",
       "update_count": 0
     }
   ]
