@@ -737,7 +737,11 @@
     "e47886a65ddfa6ac": "2026-12-26",
     "bdc5b61a015be488": "2026-12-26",
     "ba91b17a13193214": "2026-12-26",
-    "ce2d7ec3f75ecf1f": "2026-12-26"
+    "ce2d7ec3f75ecf1f": "2026-12-26",
+    "806e844815a68e8e": "2026-12-26",
+    "d5ea82c11cebb6a9": "2026-12-26",
+    "6f97e3e6191cffdc": "2026-12-26",
+    "f3397407141d4048": "2026-12-26"
   },
   "stories": [
     {
@@ -10111,6 +10115,58 @@
       "content_hash": "f3fda1f0e57d652a",
       "title_tokens": "360 advice chats claude dropped gave gemini gpt guardian ian initial medical patients pushed safe sample simulated study",
       "all_tokens": "360 advice chats claude dropped found gave gemini gpt guardian ian initial medical models patients positions prompted provided pushed resisted reverted safe sample several simulated study tests unsafe users using",
+      "update_count": 0
+    },
+    {
+      "key": "806e844815a68e8e",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/lula-annuncia-che-tornera-al-wef-di-davos-dopo-20-anni-di-assenza_11ad220c-9dbe-4f78-a586-074a5ca1dae5.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 18:00 CET",
+      "published_iso": "2026-12-26T18:00:00",
+      "title_orig": "Lula annuncia che tornerà al Wef di Davos dopo 20 anni di assenza",
+      "title_it": "Lula annuncia che tornerà al Wef di Davos dopo 20 anni di assenza",
+      "content_hash": "7ccf1efe2f718092",
+      "title_tokens": "annuncia assenza davos lula tornerà wef",
+      "all_tokens": "annuncia assenza davos lula mondiale parlare ricconi situazione tornerà vado vertice wef",
+      "update_count": 0
+    },
+    {
+      "key": "d5ea82c11cebb6a9",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 18:00 CET",
+      "published_iso": "2026-12-26T18:00:00",
+      "title_orig": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "title_it": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "content_hash": "62b52fe97be685e9",
+      "title_tokens": "ahead bangladesh border grows hasina planned return sheikh town unrest",
+      "all_tokens": "activists ahead awami bangladesh barricades boost border erect grows hasina league planned police return security sheikh town unrest",
+      "update_count": 0
+    },
+    {
+      "key": "6f97e3e6191cffdc",
+      "url_norm": "https://bigthink.com/history-society/ai-is-making-everything-sound-the-same",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 18:00 CET",
+      "published_iso": "2026-12-26T18:00:00",
+      "title_orig": "AI is making everything sound the same",
+      "title_it": "AI is making everything sound the same",
+      "content_hash": "4cb8536fef33080e",
+      "title_tokens": "everything making same sound",
+      "all_tokens": "000 attract busy consolation deezer detection every everything half human independent june making music own played receiving royalties same sang screen site song sound streaming streams technology tracks tunes uploaded uses wrote",
+      "update_count": 0
+    },
+    {
+      "key": "f3397407141d4048",
+      "url_norm": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 18:00 CET",
+      "published_iso": "2026-12-26T18:00:00",
+      "title_orig": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "title_it": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "content_hash": "19fe448c650ffbc6",
+      "title_tokens": "cuba fears grow navy spotted strike warship",
+      "all_tokens": "christmas cruise cuba eve fears grow military navy officials options passengers possible ship spotted strike warship weighed",
       "update_count": 0
     }
   ]

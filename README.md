@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 26 Dicembre 2026
 ### «La Finlandia accusa la Russia di una nuova violazione dello spazio aereo; Giappone, via libera a cifra record di 77,3 miliardi per la difesa · Si prevede che il chip crunch peggiorerà nel 2027 mentre Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-26 18:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Lula annuncia che tornerà al Wef di Davos dopo 20 anni di assenza](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/lula-annuncia-che-tornera-al-wef-di-davos-dopo-20-anni-di-assenza_11ad220c-9dbe-4f78-a586-074a5ca1dae5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Vado al vertice dei ricconi per parlare della situazione mondiale'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return](https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [AI is making everything sound the same](https://bigthink.com/history-society/ai-is-making-everything-sound-the-same/)** — *(Big Think)*
+  - 📌 **Sintesi:** The independent music streaming site Deezer uses its own AI detection technology to screen every song uploaded. On a busy day in June, it reported receiving about 90,000 tracks that no human wrote, played, or sang — more than half of all music uploaded. It may be some consolation that these tunes attract only 1–3% of streams (and no royalties). But the...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🏦 Mercati Globali` [U.S. Navy warship spotted off Cuba as fears of a strike grow](https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-26 17:00 CET`_
