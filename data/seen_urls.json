@@ -726,7 +726,11 @@
     "6ea3c1e09a6c45b5": "2026-12-26",
     "a1e07db57ec1275b": "2026-12-26",
     "9647c0fa1fd86fbd": "2026-12-26",
-    "32279a56216ac0fe": "2026-12-26"
+    "32279a56216ac0fe": "2026-12-26",
+    "c7ff0aada1e316c2": "2026-12-26",
+    "246fe7882ece8ad0": "2026-12-26",
+    "1ea2f48a1bfad71b": "2026-12-26",
+    "4ff2e7db3e2a4148": "2026-12-26"
   },
   "stories": [
     {
@@ -9957,6 +9961,71 @@
       "content_hash": "97b22a7710741b2e",
       "title_tokens": "2019 casa cittadini italia proprietà punti quasi vive",
       "all_tokens": "2010 2019 casa case cittadini diminuiti eurostat italia paese prezzi proprietà punti quasi unico vive",
+      "update_count": 0
+    },
+    {
+      "key": "a1e07db57ec1275b",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 14:00 CET",
+      "published_iso": "2026-12-26T14:00:00",
+      "title_orig": "Al Jazeera network banned from operating in Pakistan",
+      "title_it": "Alla rete Al Jazeera è stato vietato di operare in Pakistan",
+      "content_hash": "8e9b9d1ae76548a0",
+      "title_tokens": "banned jazeera network operare operating pakistan rete vietato",
+      "all_tokens": "attacco attack banned because broadcaster causa copertura coverage emittente fatta freedom jazeera libertà militant militante mina mossa move network operare operating pakistan part press rete sostiene stampa undermines vietato",
+      "update_count": 0
+    },
+    {
+      "key": "c7ff0aada1e316c2",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/zelensky-oltre-3mila-edifici-a-kiev-senza-riscaldamento-dopo-i-raid-russi_a60a74d6-64af-43cc-bbe9-066f15d28c8c.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 15:00 CET",
+      "published_iso": "2026-12-26T15:00:00",
+      "title_orig": "Zelensky, 'oltre 3mila edifici a Kiev senza riscaldamento dopo i raid russi'",
+      "title_it": "Zelensky, 'oltre 3mila edifici a Kiev senza riscaldamento dopo i raid russi'",
+      "content_hash": "0b11d6e82e12d2d5",
+      "title_tokens": "3mila edifici kiev raid riscaldamento russi zelensky",
+      "all_tokens": "3mila deliberatamente diplomatici edifici facendo kiev putin raid riscaldamento russi screditare sforzi sta zelensky",
+      "update_count": 0
+    },
+    {
+      "key": "246fe7882ece8ad0",
+      "url_norm": "https://www.ilsole24ore.com/art/aerospazio-crescita-anche-prossimi-anni-grande-opportunita-l-italia-ajuoltxc",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 15:00 CET",
+      "published_iso": "2026-12-26T15:00:00",
+      "title_orig": "«Aerospazio in crescita anche nei prossimi anni: grande opportunità per l’Italia»",
+      "title_it": "«Aerospazio in crescita anche nei prossimi anni: grande opportunità per l’Italia»",
+      "content_hash": "5d7db23242af7a24",
+      "title_tokens": "aerospazio crescita grande italia opportunità prossimi",
+      "all_tokens": "abitativo aerospazio capacità confindustria crescita delega esserci filiera giorgio grande industriale italia lunare marsiaj migliore modulo nasa nostra opportunità pensi prossimi realizzare riconoscimento sceglie vicepresidente",
+      "update_count": 0
+    },
+    {
+      "key": "1ea2f48a1bfad71b",
+      "url_norm": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 15:00 CET",
+      "published_iso": "2026-12-26T15:00:00",
+      "title_orig": "Buffett's children remain in control at Berkshire... for now",
+      "title_it": "I figli di Buffett mantengono il controllo del Berkshire... per ora",
+      "content_hash": "cb6f813935bb212e",
+      "title_tokens": "berkshire buffett children control controllo figli mantengono remain",
+      "all_tokens": "azioni azionisti berkshire buffett children control controllo estate figli hathaway mantengono nearly official owner potere power proprietario quasi rappresentano remain representing shareholders shares ufficiale voting voto warren",
+      "update_count": 0
+    },
+    {
+      "key": "4ff2e7db3e2a4148",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 15:00 CET",
+      "published_iso": "2026-12-26T15:00:00",
+      "title_orig": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "title_it": "L'amore è cieco Il Sudafrica alimenta il dibattito sul pagamento del prezzo della sposa",
+      "content_hash": "de44e92b93f9c4ee",
+      "title_tokens": "africa alimenta amore blind bride cieco debate dibattito fuels love pagamento paying prezzo prices south sposa sudafrica",
+      "all_tokens": "africa alcuni alimenta amore argue blind bride cieco debate dibattito donne far feeling fuels leave lobola love others owned pagamento pagare part paying possedute prezzo prices sentire sostengono south sposa sudafrica tradition tradizione women",
       "update_count": 0
     }
   ]

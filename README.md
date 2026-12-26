@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 26 Dicembre 2026
 ### «La Russia riprende gli attacchi in tutta l’Ucraina dopo la fine; Giappone, via libera a cifra record di 77,3 miliardi per la difesa · Media statali cinesi: l'Amministrazione nazionale cinese dei dati»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-26 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Zelensky, 'oltre 3mila edifici a Kiev senza riscaldamento dopo i raid russi'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/zelensky-oltre-3mila-edifici-a-kiev-senza-riscaldamento-dopo-i-raid-russi_a60a74d6-64af-43cc-bbe9-066f15d28c8c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Putin sta facendo deliberatamente di tutto per screditare gli sforzi diplomatici'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `📈 Economia & Mercati` [«Aerospazio in crescita anche nei prossimi anni: grande opportunità per l’Italia»](https://www.ilsole24ore.com/art/aerospazio-crescita-anche-prossimi-anni-grande-opportunita-l-italia-AJuoLTxC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Pensi alla Nasa, che sceglie l’Italia per realizzare il modulo abitativo lunare. Quale migliore riconoscimento può esserci della capacità della nostra filiera industriale? Giorgio Marsiaj, vicepresidente di Confindustria con delega...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [I figli di Buffett mantengono il controllo del Berkshire... per ora](https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** L'Estate di Warren E. Buffett è ora il proprietario ufficiale delle azioni di Berkshire Hathaway che rappresentano quasi il 30% del potere di voto degli azionisti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🌐 Scacchiere Globale` [L'amore è cieco Il Sudafrica alimenta il dibattito sul pagamento del prezzo della sposa](https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Mentre alcuni dicono che fa parte della tradizione, altri sostengono che pagare la lobola può far sentire le donne possedute.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-26 14:00 CET`_
