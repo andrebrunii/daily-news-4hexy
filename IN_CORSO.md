@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 26 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,24 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-26 06:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Gli scioperi in Russia lasciano gran parte di Kiev senza acqua dopo la fine del cessate il fuoco di Natale, afferma il sindaco della città](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-26 01:00 CET).
+  - 📌 **Sintesi:** Almeno 11 persone sono rimaste ferite e la fornitura d'acqua è stata interrotta in tutta la parte orientale della capitale dell'Ucraina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🇮🇹 Italia & Esteri` [L’aeroporto internazionale di Tripoli ha riaperto dopo 12 anni](https://www.ilpost.it/2026/12/25/aeroporto-tripoli-riapre-12-anni-dopo/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🇮🇹 Italia & Esteri` [È arrivato](https://www.ilpost.it/2026/12/25/foto-natale-mondo-2026/)** — *(Il Post)*
+  - 📌 **Sintesi:** Le foto di Natale dal mondo, e i tradizionali auguri del Post
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🇮🇹 Italia & Esteri` `🔄 AGGIORNAMENTO` [Per ora la tregua di Natale tra Ucraina e Russia sta reggendo](https://www.ilpost.it/2026/12/25/tregua-natale-russia-ucraina-regge/)** — *(Il Post)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-24 13:00 CET).
+  - 📌 **Sintesi:** Continuano però a esserci violazioni e accuse reciproche
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-26 05:00 CET`_

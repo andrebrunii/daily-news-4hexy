@@ -690,7 +690,11 @@
     "f25a858ec7505526": "2026-12-26",
     "cc9022721c700765": "2026-12-26",
     "5fc0a3b0b6eb8602": "2026-12-26",
-    "d8fbe1825f0e8abd": "2026-12-26"
+    "d8fbe1825f0e8abd": "2026-12-26",
+    "a9683af10f7bb3c6": "2026-12-26",
+    "c230542f6cdf3c07": "2026-12-26",
+    "48a253807bb1e483": "2026-12-26",
+    "4f6d19b6b3758edb": "2026-12-26"
   },
   "stories": [
     {
@@ -5233,15 +5237,15 @@
     {
       "key": "06daa98920972af2",
       "url_norm": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24 13:00 CET",
-      "published_iso": "2026-12-24T13:00:00",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 06:00 CET",
+      "published_iso": "2026-12-26T06:00:00",
       "title_orig": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "title_it": "Mosca, '346 violazioni del cessate il fuoco da parte ucraina'",
-      "content_hash": "deb48a4f7e4a3a35",
-      "title_tokens": "346 ahead attacchi attacks bridges ceasefire cessate christmas fuoco intensificano mosca natale ponti primo russia step ucraina ukraine violazioni vista",
-      "all_tokens": "346 ahead artiglieria attacchi attacks aver avvengono balistico ballistic bombardamenti bridges ceasefire cessate christmas continuano domestically droni fuoco intensificano lanciato launched missile mosca natale nazionale ponti primo produced produzione russia step strikes successfully successo ucraina ukraine violazioni vista",
-      "update_count": 1
+      "title_it": "Per ora la tregua di Natale tra Ucraina e Russia sta reggendo",
+      "content_hash": "56ae1f27716624dd",
+      "title_tokens": "346 ahead attacchi attacks bridges ceasefire cessate christmas fuoco intensificano mosca natale ponti primo reggendo russia sta step tregua ucraina ukraine violazioni vista",
+      "all_tokens": "346 accuse ahead artiglieria attacchi attacks aver avvengono balistico ballistic bombardamenti bridges ceasefire cessate christmas continuano domestically droni esserci fuoco intensificano lanciato launched missile mosca natale nazionale però ponti primo produced produzione reciproche reggendo russia sta step strikes successfully successo tregua ucraina ukraine violazioni vista",
+      "update_count": 2
     },
     {
       "key": "30ac786a227f612d",
@@ -9173,14 +9177,14 @@
       "key": "17c949a94fdf2b14",
       "url_norm": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
       "date": "2026-12-26",
-      "published_at": "2026-12-26 01:00 CET",
-      "published_iso": "2026-12-26T01:00:00",
+      "published_at": "2026-12-26 06:00 CET",
+      "published_iso": "2026-12-26T06:00:00",
       "title_orig": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "title_it": "La Russia lancia un attacco missilistico su Kiev dopo la scadenza del cessate il fuoco di Natale",
-      "content_hash": "2c933227f63c2bd0",
-      "title_tokens": "attacco attack ceasefire cessate christmas conclude ends expires fuoco grandi kiev kyiv lancia launches major missile missilistico natale natalizia notizie russia scadenza scioperi strikes tregua truce ucraina ukraine",
-      "all_tokens": "attacco attack breve brokered capodanno ceasefire cessate christmas città city conclude covering earlier ends esplosioni expires explosions fuoco grandi inizio invitando kiev klitschko kyiv lancia launches major mayor mediati mese missile missilistico natale natalizia notizie orthodox ortodosso primo residenti residents riferito riguardanti ripararsi russia scadenza scioperi shelter short sindaco strikes three tre tregua truce ucraina ukraine uniti urging vitaly",
-      "update_count": 1
+      "title_it": "Gli scioperi in Russia lasciano gran parte di Kiev senza acqua dopo la fine del cessate il fuoco di Natale, afferma il sindaco della città",
+      "content_hash": "2232ba8fa8041093",
+      "title_tokens": "acqua attacco attack ceasefire cessate christmas città city conclude ends expires fine fuoco gran grandi kiev kyiv lancia lasciano launches leave major mayor missile missilistico natale natalizia notizie russia scadenza scioperi sindaco strikes tregua truce ucraina ukraine water without",
+      "all_tokens": "acqua almeno attacco attack breve brokered capital capitale capodanno ceasefire cessate christmas città city conclude covering cut dell earlier eastern ends entire esplosioni expires explosions ferite fine fornitura fuoco gran grandi inizio injured interrotta invitando kiev klitschko kyiv lancia lasciano launches least leave major mayor mediati mese missile missilistico natale natalizia notizie orientale orthodox ortodosso part people persone primo residenti residents riferito riguardanti rimaste ripararsi russia scadenza scioperi shelter short sindaco strikes supply three tre tregua truce tutta ucraina ukraine uniti urging vitaly water without",
+      "update_count": 2
     },
     {
       "key": "9afc02a2dac91158",
@@ -9505,6 +9509,32 @@
       "content_hash": "3d687b6300f0da96",
       "title_tokens": "bagagli ciberattacco cresce dati espone frodi iberia passeggeri rischio sistema",
       "all_tokens": "alcuni attacco bagagli biglietto carte ciberattacco compagnia compromesse consegna cresce dati esclude espone esposto frodi iberia indirizzi informatico numeri pagamento passeggeri password rischio siano sistema telefono",
+      "update_count": 0
+    },
+    {
+      "key": "c230542f6cdf3c07",
+      "url_norm": "https://www.ilpost.it/2026/12/25/aeroporto-tripoli-riapre-12-anni-dopo",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 06:00 CET",
+      "published_iso": "2026-12-26T06:00:00",
+      "title_orig": "L’aeroporto internazionale di Tripoli ha riaperto dopo 12 anni",
+      "title_it": "L’aeroporto internazionale di Tripoli ha riaperto dopo 12 anni",
+      "content_hash": "65d3db56b2e4593a",
+      "title_tokens": "aeroporto internazionale riaperto tripoli",
+      "all_tokens": "aeroporto internazionale riaperto tripoli",
+      "update_count": 0
+    },
+    {
+      "key": "48a253807bb1e483",
+      "url_norm": "https://www.ilpost.it/2026/12/25/foto-natale-mondo-2026",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 06:00 CET",
+      "published_iso": "2026-12-26T06:00:00",
+      "title_orig": "È arrivato",
+      "title_it": "È arrivato",
+      "content_hash": "934b677f13aa0161",
+      "title_tokens": "arrivato",
+      "all_tokens": "arrivato auguri foto mondo natale post tradizionali",
       "update_count": 0
     }
   ]
