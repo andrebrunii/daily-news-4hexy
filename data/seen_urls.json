@@ -757,7 +757,11 @@
     "b541814bf58b2074": "2026-12-26",
     "55e8d84cde3ae89b": "2026-12-26",
     "f65dcec4467af626": "2026-12-26",
-    "0b8999f22e95904f": "2026-12-26"
+    "0b8999f22e95904f": "2026-12-26",
+    "fa1d388c0240402f": "2026-12-26",
+    "2bc54c8faf95684d": "2026-12-26",
+    "6504e3e35834a1cd": "2026-12-26",
+    "817cba257fe9dfce": "2026-12-26"
   },
   "stories": [
     {
@@ -10352,6 +10356,58 @@
       "content_hash": "819169e85e1936b9",
       "title_tokens": "carnevale concorrenti regina rio russa sorpresa",
       "all_tokens": "balla carnevale concorrenti diventati regina rio russa samba social sorpresa subito video virali",
+      "update_count": 0
+    },
+    {
+      "key": "fa1d388c0240402f",
+      "url_norm": "https://www.ilpost.it/2026/12/26/aeroporto-beirut-hezbollah",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 23:00 CET",
+      "published_iso": "2026-12-26T23:00:00",
+      "title_orig": "Hezbollah ha bloccato l’aeroporto di Beirut in un’altra manifestazione contro il governo libanese",
+      "title_it": "Hezbollah ha bloccato l’aeroporto di Beirut in un’altra manifestazione contro il governo libanese",
+      "content_hash": "bc3fe1d7388ad238",
+      "title_tokens": "aeroporto beirut bloccato governo hezbollah libanese manifestazione",
+      "all_tokens": "aeroporto beirut bloccato governo hezbollah libanese manifestazione",
+      "update_count": 0
+    },
+    {
+      "key": "2bc54c8faf95684d",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_9f18afe6-c0cd-4bd4-bb2d-67426be0a074.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 23:00 CET",
+      "published_iso": "2026-12-26T23:00:00",
+      "title_orig": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
+      "title_it": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
+      "content_hash": "3b929ac8e3bde2f9",
+      "title_tokens": "agenti aviv feriti israele polizia salgono scontri tel",
+      "all_tokens": "agenti aviv feriti israele polizia ricoverati salgono scontri sette tel",
+      "update_count": 0
+    },
+    {
+      "key": "6504e3e35834a1cd",
+      "url_norm": "https://www.ilpost.it/2026/12/26/cuba-preparazione-operazione-militare-stati-uniti",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 23:00 CET",
+      "published_iso": "2026-12-26T23:00:00",
+      "title_orig": "Cuba si prepara a un possibile attacco statunitense",
+      "title_it": "Cuba si prepara a un possibile attacco statunitense",
+      "content_hash": "a97e292da392ebbc",
+      "title_tokens": "attacco cuba possibile prepara statunitense",
+      "all_tokens": "aggiornato attacco avana blocco cuba difesa esercito militari paese petrolio piani possibile prepara provato statunitense strada",
+      "update_count": 0
+    },
+    {
+      "key": "817cba257fe9dfce",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 23:00 CET",
+      "published_iso": "2026-12-26T23:00:00",
+      "title_orig": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title_it": "Il principale comandante militare di Hezbollah è stato preso di mira da un attacco aereo, dice Israele",
+      "content_hash": "825d6427e3e4a446",
+      "title_tokens": "aereo air attacco comandante commander hezbollah israel israele militare military mira preso principale strike targeted top",
+      "all_tokens": "aereo air attacco attack became comandante commander dell diventato earlier eisenkot gadi hezbollah inizio israel israele israeli israeliano marks mese militare military minister ministro mira preso prime primo principale quando significant significativo since strike targeted top tratta",
       "update_count": 0
     }
   ]
