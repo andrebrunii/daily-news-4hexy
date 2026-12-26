@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 26 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-26 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Mosca, operazione speciale militare continua dopo la scadenza della tregua](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/mosca-operazione-speciale-militare-continua-dopo-la-scadenza-della-tregua_94ede4e6-83eb-45a1-9871-c5c469d23bcc.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo afferma il ministero della Difesa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌐 Scacchiere Globale` [La moglie di Bruce Willis chiede il registro statunitense della demenza](https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Emma Heming Willis dice che aumenterebbe la ricerca sulla condizione che ha tolto la capacità di suo marito di dire la sua famosa battuta cinematografica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[3] `💶 Macro & Finanza UE` [Dal 1 gennaio obbligo telelettura per riscaldamento centralizzato condomini](https://www.ansa.it/sito/notizie/economia/2026/12/26/dal-1-gennaio-obbligo-telelettura-per-riscaldamento-centralizzato-condomini_ed943286-de6f-4818-a8c3-234b316e9bed.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Norma punta a maggiore trasparenza e risparmi, previste eccezioni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [La Russia attacca Kiev dopo il cessate il fuoco di Natale, uccisa una persona](https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-26 06:00 CET).
+  - 📌 **Sintesi:** La prima delle tre pause previste nei combattimenti per le vacanze si è conclusa alle 21:01 GMT di venerdì, poco più di un'ora prima che venisse segnalato l'attacco.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-26 12:00 CET`_

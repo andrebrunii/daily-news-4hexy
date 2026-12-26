@@ -718,7 +718,11 @@
     "4128ee629ad0da8d": "2026-12-26",
     "6f72b4c1dd565d4a": "2026-12-26",
     "a4bed1f66b52f098": "2026-12-26",
-    "e9c2726f85d3dca9": "2026-12-26"
+    "e9c2726f85d3dca9": "2026-12-26",
+    "83e42d007bf10d17": "2026-12-26",
+    "4c6977aaaf13f556": "2026-12-26",
+    "c9bf15745d272c3e": "2026-12-26",
+    "1cfaaa44df2218e8": "2026-12-26"
   },
   "stories": [
     {
@@ -5262,14 +5266,14 @@
       "key": "06daa98920972af2",
       "url_norm": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
       "date": "2026-12-26",
-      "published_at": "2026-12-26 06:00 CET",
-      "published_iso": "2026-12-26T06:00:00",
+      "published_at": "2026-12-26 13:00 CET",
+      "published_iso": "2026-12-26T13:00:00",
       "title_orig": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "title_it": "Per ora la tregua di Natale tra Ucraina e Russia sta reggendo",
-      "content_hash": "56ae1f27716624dd",
-      "title_tokens": "346 ahead attacchi attacks bridges ceasefire cessate christmas fuoco intensificano mosca natale ponti primo reggendo russia sta step tregua ucraina ukraine violazioni vista",
-      "all_tokens": "346 accuse ahead artiglieria attacchi attacks aver avvengono balistico ballistic bombardamenti bridges ceasefire cessate christmas continuano domestically droni esserci fuoco intensificano lanciato launched missile mosca natale nazionale però ponti primo produced produzione reciproche reggendo russia sta step strikes successfully successo tregua ucraina ukraine violazioni vista",
-      "update_count": 2
+      "title_it": "La Russia attacca Kiev dopo il cessate il fuoco di Natale, uccisa una persona",
+      "content_hash": "5b383eb1b5fd9dba",
+      "title_tokens": "346 ahead attacca attacchi attacks bridges ceasefire cessate christmas fuoco intensificano kiev killed kyiv mosca natale person persona ponti primo reggendo russia sta step tregua uccisa ucraina ukraine violazioni vista",
+      "all_tokens": "2101 346 accuse ahead artiglieria attacca attacchi attacco attack attacks aver avvengono balistico ballistic bombardamenti bridges ceasefire cessate christmas combattimenti conclusa continuano domestically droni ended esserci fighting friday fuoco gmt holidays hour intensificano kiev killed kyiv lanciato launched missile mosca natale nazionale pause pauses person persona però planned ponti previste primo produced produzione reciproche reggendo russia segnalato sta step strikes successfully successo three tre tregua uccisa ucraina ukraine vacanze venerdì venisse violazioni vista",
+      "update_count": 3
     },
     {
       "key": "30ac786a227f612d",
@@ -9858,6 +9862,45 @@
       "content_hash": "8ea268a227fc6268",
       "title_tokens": "canel cuba díaz falso inferno passo qualcuno troverà",
       "all_tokens": "allerta canel cuba durante díaz falso festività inferno invitata passo popolazione qualcuno restare troverà",
+      "update_count": 0
+    },
+    {
+      "key": "83e42d007bf10d17",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/mosca-operazione-speciale-militare-continua-dopo-la-scadenza-della-tregua_94ede4e6-83eb-45a1-9871-c5c469d23bcc.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 13:00 CET",
+      "published_iso": "2026-12-26T13:00:00",
+      "title_orig": "Mosca, operazione speciale militare continua dopo la scadenza della tregua",
+      "title_it": "Mosca, operazione speciale militare continua dopo la scadenza della tregua",
+      "content_hash": "4fe19f098de351b6",
+      "title_tokens": "continua militare mosca operazione scadenza speciale tregua",
+      "all_tokens": "continua difesa militare ministero mosca operazione scadenza speciale tregua",
+      "update_count": 0
+    },
+    {
+      "key": "4c6977aaaf13f556",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 13:00 CET",
+      "published_iso": "2026-12-26T13:00:00",
+      "title_orig": "Bruce Willis' wife calls for US dementia registry",
+      "title_it": "La moglie di Bruce Willis chiede il registro statunitense della demenza",
+      "content_hash": "6bfcdd732af9ef7e",
+      "title_tokens": "bruce calls chiede dementia demenza moglie registro registry statunitense wife willis",
+      "all_tokens": "ability aumenterebbe battuta bruce calls capacità chiede cinematografica condition condizione dementia demenza dire emma famosa famous heming husband increase line marito moglie movie registro registry research ricerca statunitense taken tolto wife willis",
+      "update_count": 0
+    },
+    {
+      "key": "c9bf15745d272c3e",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/26/dal-1-gennaio-obbligo-telelettura-per-riscaldamento-centralizzato-condomini_ed943286-de6f-4818-a8c3-234b316e9bed.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 13:00 CET",
+      "published_iso": "2026-12-26T13:00:00",
+      "title_orig": "Dal 1 gennaio obbligo telelettura per riscaldamento centralizzato condomini",
+      "title_it": "Dal 1 gennaio obbligo telelettura per riscaldamento centralizzato condomini",
+      "content_hash": "014a80953f122f18",
+      "title_tokens": "centralizzato condomini gennaio obbligo riscaldamento telelettura",
+      "all_tokens": "centralizzato condomini eccezioni gennaio maggiore norma obbligo previste punta riscaldamento risparmi telelettura trasparenza",
       "update_count": 0
     }
   ]
