@@ -694,7 +694,11 @@
     "a9683af10f7bb3c6": "2026-12-26",
     "c230542f6cdf3c07": "2026-12-26",
     "48a253807bb1e483": "2026-12-26",
-    "4f6d19b6b3758edb": "2026-12-26"
+    "4f6d19b6b3758edb": "2026-12-26",
+    "c483f7f59ce62976": "2026-12-26",
+    "ef0109ac948decd9": "2026-12-26",
+    "b7adc88cc0d14b5f": "2026-12-26",
+    "64d26016915e4d43": "2026-12-26"
   },
   "stories": [
     {
@@ -9535,6 +9539,71 @@
       "content_hash": "934b677f13aa0161",
       "title_tokens": "arrivato",
       "all_tokens": "arrivato auguri foto mondo natale post tradizionali",
+      "update_count": 0
+    },
+    {
+      "key": "4f6d19b6b3758edb",
+      "url_norm": "https://www.ilpost.it/2026/12/25/tregua-natale-russia-ucraina-regge",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 06:00 CET",
+      "published_iso": "2026-12-26T06:00:00",
+      "title_orig": "Per ora la tregua di Natale tra Ucraina e Russia sta reggendo",
+      "title_it": "Per ora la tregua di Natale tra Ucraina e Russia sta reggendo",
+      "content_hash": "56ae1f27716624dd",
+      "title_tokens": "natale reggendo russia sta tregua ucraina",
+      "all_tokens": "accuse continuano esserci natale però reciproche reggendo russia sta tregua ucraina violazioni",
+      "update_count": 0
+    },
+    {
+      "key": "c483f7f59ce62976",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 07:00 CET",
+      "published_iso": "2026-12-26T07:00:00",
+      "title_orig": "Harry Potter fans and critics give their verdicts on new TV show",
+      "title_it": "Harry Potter fans and critics give their verdicts on new TV show",
+      "content_hash": "16d9a434788e8ac5",
+      "title_tokens": "critics fans give harry potter show verdicts",
+      "all_tokens": "critics episodes fans finally give harry here potter show verdicts waiting",
+      "update_count": 0
+    },
+    {
+      "key": "ef0109ac948decd9",
+      "url_norm": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 07:00 CET",
+      "published_iso": "2026-12-26T07:00:00",
+      "title_orig": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "title_it": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "content_hash": "1c5436af09f69d86",
+      "title_tokens": "accelerating cyberattacks familiar looks playbook",
+      "all_tokens": "accelerating artificial break changing cyberattacks cybersecurity experts familiar game hackers intelligence looks playbook tactics using",
+      "update_count": 0
+    },
+    {
+      "key": "b7adc88cc0d14b5f",
+      "url_norm": "https://www.techmeme.com/261226/p1",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 07:00 CET",
+      "published_iso": "2026-12-26T07:00:00",
+      "title_orig": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (Rafe Rosner-Uddin/Financial Times)",
+      "title_it": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (Rafe Rosner-Uddin/Financial Times)",
+      "content_hash": "35b824827bfe668c",
+      "title_tokens": "11k 2026 431 active amazon completed financial half launches leo planned rafe rosner satellites space spacex starlink times uddin versus",
+      "all_tokens": "11k 2026 431 active amazon bezos blue cloud completed dependent financial fortunes founder giant ground half heavily jeff launches leo losing origin planned rafe remains rosner satellites space spacex starlink times uddin versus",
+      "update_count": 0
+    },
+    {
+      "key": "64d26016915e4d43",
+      "url_norm": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 07:00 CET",
+      "published_iso": "2026-12-26T07:00:00",
+      "title_orig": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "title_it": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "content_hash": "6e6e8fa56ee1284b",
+      "title_tokens": "caught ceo explain interview mistakes ready tech tip top",
+      "all_tokens": "ambiguity apart candidates caught ceo continuous explain handling hiring interview job leaders learning mistakes ready set spotting tech tip top",
       "update_count": 0
     }
   ]
