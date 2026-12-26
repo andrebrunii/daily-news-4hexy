@@ -698,7 +698,11 @@
     "c483f7f59ce62976": "2026-12-26",
     "ef0109ac948decd9": "2026-12-26",
     "b7adc88cc0d14b5f": "2026-12-26",
-    "64d26016915e4d43": "2026-12-26"
+    "64d26016915e4d43": "2026-12-26",
+    "f8a3ba659e2ace58": "2026-12-26",
+    "4034b30ce2169f29": "2026-12-26",
+    "c191a15847b08569": "2026-12-26",
+    "5454123d6e17def6": "2026-12-26"
   },
   "stories": [
     {
@@ -9604,6 +9608,58 @@
       "content_hash": "6e6e8fa56ee1284b",
       "title_tokens": "caught ceo explain interview mistakes ready tech tip top",
       "all_tokens": "ambiguity apart candidates caught ceo continuous explain handling hiring interview job leaders learning mistakes ready set spotting tech tip top",
+      "update_count": 0
+    },
+    {
+      "key": "f8a3ba659e2ace58",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 08:00 CET",
+      "published_iso": "2026-12-26T08:00:00",
+      "title_orig": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "title_it": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "content_hash": "ed5b321e928003f8",
+      "title_tokens": "brazil elderly fire home killed least retirement southern",
+      "all_tokens": "brazil catarina elderly facility fire home killed least number officials people rescued retirement santa southern",
+      "update_count": 0
+    },
+    {
+      "key": "4034b30ce2169f29",
+      "url_norm": "https://www.techmeme.com/261226/p4",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 08:00 CET",
+      "published_iso": "2026-12-26T08:00:00",
+      "title_orig": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (Josh Spero/Financial Times)",
+      "title_it": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (Josh Spero/Financial Times)",
+      "content_hash": "7da1dcffc3b2608a",
+      "title_tokens": "blackmail cctv cyberattacks financial hacking hijacking including insurers josh lawyers luxury number onboard outsiders rising spero systems tech times warn yachts",
+      "all_tokens": "advisers blackmail cctv control cyberattacks financial hacking hacks hijacking incidents including insurers josh lawyers luxury number onboard outsiders ranging rising spero systems taking tech technology times used warn yachts",
+      "update_count": 0
+    },
+    {
+      "key": "c191a15847b08569",
+      "url_norm": "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 08:00 CET",
+      "published_iso": "2026-12-26T08:00:00",
+      "title_orig": "Ecuador landslides triggered by heavy rains kill 17",
+      "title_it": "Ecuador landslides triggered by heavy rains kill 17",
+      "content_hash": "68f23faba49f8dcb",
+      "title_tokens": "ecuador heavy kill landslides rains triggered",
+      "all_tokens": "brings damage deadly ecuador flooding heavy kill killing landslides least niño northern rains triggered widespread",
+      "update_count": 0
+    },
+    {
+      "key": "5454123d6e17def6",
+      "url_norm": "https://www.techmeme.com/261226/p3",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 08:00 CET",
+      "published_iso": "2026-12-26T08:00:00",
+      "title_orig": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
+      "title_it": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
+      "content_hash": "415deb1c79c7ad6c",
+      "title_tokens": "100m 2024 annual business content deal filing including insider lara meta north october rate real reilly run somewhere spends worth",
+      "all_tokens": "100m 2024 annual behind business company content court curtain deal filing including insider journalism lara meta north october offered peek publisher rare rate real reilly run somewhere spends worth",
       "update_count": 0
     }
   ]
