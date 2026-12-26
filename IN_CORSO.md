@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 26 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-26 05:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Raid russi su Kiev, mezza città senz'acqua e almeno 11 feriti](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/raid-russi-su-kiev-mezza-citta-senzacqua-e-almeno-11-feriti_5847ee64-986e-4fd3-a912-844754583c89.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Sindaco, 'rubinetti a secco sulla riva sinistra e in parte della riva destra'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Cronaca Europea` [Le notizie del giorno | 25 dicembre 2026 - Serale](https://it.euronews.com/video/2026/12/25/le-notizie-del-giorno-25-dicembre-2026-serale)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Segui l'attualità dall'Europa e dal mondo del 25 dicembre 2026. Ricevi le ultime notizie su economia, spettacolo, politica, cultura, viaggi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🇪🇺 Cronaca Europea` [Giappone, via libera a cifra record di 77,3 miliardi per la difesa](https://it.euronews.com/2026/12/25/giappone-via-libera-a-cifra-record-di-773-miliardi-per-la-difesa)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** La crescente attività militare della Cina vicino al Giappone sud-occidentale e nel Pacifico ha allarmato le autorità della difesa giapponesi e spinto a chiedere un rafforzamento delle difese
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🇪🇺 Cronaca Europea` [Ciberattacco al sistema bagagli di Iberia espone dati passeggeri: cresce il rischio di frodi](https://it.euronews.com/2026/12/25/ciberattacco-al-sistema-bagagli-di-iberia-espone-dati-passeggeri-cresce-il-rischio-di-frod)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** L'attacco informatico contro Iberia ha esposto numeri di telefono, numeri di biglietto e indirizzi di consegna dei bagagli di alcuni passeggeri. La compagnia esclude che siano state compromesse password o carte di pagamento.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-26 04:00 CET`_

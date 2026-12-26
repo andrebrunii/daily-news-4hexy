@@ -686,7 +686,11 @@
     "f59685c633a5d069": "2026-12-26",
     "d0d51457c1c4c7d7": "2026-12-26",
     "dd071a2ca1b6dbd7": "2026-12-26",
-    "68d3d7665ec8b706": "2026-12-26"
+    "68d3d7665ec8b706": "2026-12-26",
+    "f25a858ec7505526": "2026-12-26",
+    "cc9022721c700765": "2026-12-26",
+    "5fc0a3b0b6eb8602": "2026-12-26",
+    "d8fbe1825f0e8abd": "2026-12-26"
   },
   "stories": [
     {
@@ -9436,6 +9440,71 @@
       "content_hash": "72315c98f7f10fc6",
       "title_tokens": "acquirenti alpi alps asian asiatici buyers case homes milioni millions ricchi spending spendono svizzere swiss wealthy",
       "all_tokens": "acquirenti alpi alps andermatt appeal asian asiatici attirano attrattiva bassi borrowing buyers case costi costs drawing finanziamento franc franco homes low milioni millions ricchi spending spendono stability stabilità svizzera svizzere svizzero swiss switzerland wealthy",
+      "update_count": 0
+    },
+    {
+      "key": "d0d51457c1c4c7d7",
+      "url_norm": "https://it.euronews.com/2026/12/25/germania-a-berlino-i-nuotatori-si-tuffano-nel-lago-ghiacciato-a-natale",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 04:00 CET",
+      "published_iso": "2026-12-26T04:00:00",
+      "title_orig": "Germania: a Berlino i nuotatori si tuffano nel lago ghiacciato a Natale",
+      "title_it": "Germania: a Berlino i nuotatori si tuffano nel lago ghiacciato a Natale",
+      "content_hash": "ec0dd3a87a12f2ca",
+      "title_tokens": "berlino germania ghiacciato lago natale nuotatori tuffano",
+      "all_tokens": "allerta australia berlino città dell freddo germania ghiacciato grande intanto intense lago natale nuotatori pericolosi piogge residenti sfidato sydney tuffandosi tuffano venerdì venti vissuto",
+      "update_count": 0
+    },
+    {
+      "key": "f25a858ec7505526",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/raid-russi-su-kiev-mezza-citta-senzacqua-e-almeno-11-feriti_5847ee64-986e-4fd3-a912-844754583c89.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 05:00 CET",
+      "published_iso": "2026-12-26T05:00:00",
+      "title_orig": "Raid russi su Kiev, mezza città senz'acqua e almeno 11 feriti",
+      "title_it": "Raid russi su Kiev, mezza città senz'acqua e almeno 11 feriti",
+      "content_hash": "91e96bd95c3688c1",
+      "title_tokens": "acqua almeno città feriti kiev mezza raid russi senz",
+      "all_tokens": "acqua almeno città destra feriti kiev mezza raid riva rubinetti russi secco senz sindaco sinistra",
+      "update_count": 0
+    },
+    {
+      "key": "cc9022721c700765",
+      "url_norm": "https://it.euronews.com/video/2026/12/25/le-notizie-del-giorno-25-dicembre-2026-serale",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 05:00 CET",
+      "published_iso": "2026-12-26T05:00:00",
+      "title_orig": "Le notizie del giorno | 25 dicembre 2026 - Serale",
+      "title_it": "Le notizie del giorno | 25 dicembre 2026 - Serale",
+      "content_hash": "bd1c73991ff06e8b",
+      "title_tokens": "2026 dicembre notizie serale",
+      "all_tokens": "2026 attualità cultura dall dicembre economia europa mondo notizie politica ricevi segui serale spettacolo ultime viaggi",
+      "update_count": 0
+    },
+    {
+      "key": "5fc0a3b0b6eb8602",
+      "url_norm": "https://it.euronews.com/2026/12/25/giappone-via-libera-a-cifra-record-di-773-miliardi-per-la-difesa",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 05:00 CET",
+      "published_iso": "2026-12-26T05:00:00",
+      "title_orig": "Giappone, via libera a cifra record di 77,3 miliardi per la difesa",
+      "title_it": "Giappone, via libera a cifra record di 77,3 miliardi per la difesa",
+      "content_hash": "d50f084102c0c977",
+      "title_tokens": "cifra difesa giappone libera miliardi record",
+      "all_tokens": "allarmato attività autorità chiedere cifra cina crescente difesa difese giappone giapponesi libera miliardi militare occidentale pacifico rafforzamento record spinto sud vicino",
+      "update_count": 0
+    },
+    {
+      "key": "d8fbe1825f0e8abd",
+      "url_norm": "https://it.euronews.com/2026/12/25/ciberattacco-al-sistema-bagagli-di-iberia-espone-dati-passeggeri-cresce-il-rischio-di-frod",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 05:00 CET",
+      "published_iso": "2026-12-26T05:00:00",
+      "title_orig": "Ciberattacco al sistema bagagli di Iberia espone dati passeggeri: cresce il rischio di frodi",
+      "title_it": "Ciberattacco al sistema bagagli di Iberia espone dati passeggeri: cresce il rischio di frodi",
+      "content_hash": "3d687b6300f0da96",
+      "title_tokens": "bagagli ciberattacco cresce dati espone frodi iberia passeggeri rischio sistema",
+      "all_tokens": "alcuni attacco bagagli biglietto carte ciberattacco compagnia compromesse consegna cresce dati esclude espone esposto frodi iberia indirizzi informatico numeri pagamento passeggeri password rischio siano sistema telefono",
       "update_count": 0
     }
   ]

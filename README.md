@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Sabato 26 Dicembre 2026
-### «La tregua natalizia tra Russia e Ucraina si conclude senza notizie; La Polonia è riuscita a controllare il confine con la Bielorussia · Si prevede che il chip crunch peggiorerà nel 2027 mentre Trump»
+### «La tregua natalizia tra Russia e Ucraina si conclude senza notizie; Giappone, via libera a cifra record di 77,3 miliardi per la difesa · Si prevede che il chip crunch peggiorerà nel 2027 mentre Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-26 05:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Raid russi su Kiev, mezza città senz'acqua e almeno 11 feriti](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/raid-russi-su-kiev-mezza-citta-senzacqua-e-almeno-11-feriti_5847ee64-986e-4fd3-a912-844754583c89.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Sindaco, 'rubinetti a secco sulla riva sinistra e in parte della riva destra'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Cronaca Europea` [Le notizie del giorno | 25 dicembre 2026 - Serale](https://it.euronews.com/video/2026/12/25/le-notizie-del-giorno-25-dicembre-2026-serale)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Segui l'attualità dall'Europa e dal mondo del 25 dicembre 2026. Ricevi le ultime notizie su economia, spettacolo, politica, cultura, viaggi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🇪🇺 Cronaca Europea` [Giappone, via libera a cifra record di 77,3 miliardi per la difesa](https://it.euronews.com/2026/12/25/giappone-via-libera-a-cifra-record-di-773-miliardi-per-la-difesa)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** La crescente attività militare della Cina vicino al Giappone sud-occidentale e nel Pacifico ha allarmato le autorità della difesa giapponesi e spinto a chiedere un rafforzamento delle difese
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🇪🇺 Cronaca Europea` [Ciberattacco al sistema bagagli di Iberia espone dati passeggeri: cresce il rischio di frodi](https://it.euronews.com/2026/12/25/ciberattacco-al-sistema-bagagli-di-iberia-espone-dati-passeggeri-cresce-il-rischio-di-frod)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** L'attacco informatico contro Iberia ha esposto numeri di telefono, numeri di biglietto e indirizzi di consegna dei bagagli di alcuni passeggeri. La compagnia esclude che siano state compromesse password o carte di pagamento.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-26 04:00 CET`_
