@@ -722,7 +722,11 @@
     "83e42d007bf10d17": "2026-12-26",
     "4c6977aaaf13f556": "2026-12-26",
     "c9bf15745d272c3e": "2026-12-26",
-    "1cfaaa44df2218e8": "2026-12-26"
+    "1cfaaa44df2218e8": "2026-12-26",
+    "6ea3c1e09a6c45b5": "2026-12-26",
+    "a1e07db57ec1275b": "2026-12-26",
+    "9647c0fa1fd86fbd": "2026-12-26",
+    "32279a56216ac0fe": "2026-12-26"
   },
   "stories": [
     {
@@ -9191,15 +9195,15 @@
     {
       "key": "07885c2f5e8c97eb",
       "url_norm": "https://www.ilpost.it/2026/12/25/pakistan-vieta-al-jazeera-assalto-miniera-reko-diq",
-      "date": "2026-12-25",
-      "published_at": "2026-12-25 23:00 CET",
-      "published_iso": "2026-12-25T23:00:00",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 14:00 CET",
+      "published_iso": "2026-12-26T14:00:00",
       "title_orig": "Il Pakistan ha vietato ad Al Jazeera di operare nel paese, per come ha coperto la notizia dell’assalto a una miniera a inizio dicembre",
-      "title_it": "Il Pakistan ha vietato ad Al Jazeera di operare nel paese, per come ha coperto la notizia dell’assalto a una miniera a inizio dicembre",
-      "content_hash": "7d555a35db08c006",
-      "title_tokens": "assalto coperto dell dicembre inizio jazeera miniera notizia operare paese pakistan vietato",
-      "all_tokens": "assalto coperto dell dicembre inizio jazeera miniera notizia operare paese pakistan vietato",
-      "update_count": 0
+      "title_it": "Alla rete Al Jazeera è stato vietato di operare in Pakistan",
+      "content_hash": "8e9b9d1ae76548a0",
+      "title_tokens": "assalto banned coperto dell dicembre inizio jazeera miniera network notizia operare operating paese pakistan rete vietato",
+      "all_tokens": "assalto attacco attack banned because broadcaster causa coperto copertura coverage dell dicembre emittente fatta freedom inizio jazeera libertà militant militante mina miniera mossa move network notizia operare operating paese pakistan part press rete sostiene stampa undermines vietato",
+      "update_count": 1
     },
     {
       "key": "17c949a94fdf2b14",
@@ -9901,6 +9905,58 @@
       "content_hash": "014a80953f122f18",
       "title_tokens": "centralizzato condomini gennaio obbligo riscaldamento telelettura",
       "all_tokens": "centralizzato condomini eccezioni gennaio maggiore norma obbligo previste punta riscaldamento risparmi telelettura trasparenza",
+      "update_count": 0
+    },
+    {
+      "key": "1cfaaa44df2218e8",
+      "url_norm": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 13:00 CET",
+      "published_iso": "2026-12-26T13:00:00",
+      "title_orig": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+      "title_it": "La Russia attacca Kiev dopo il cessate il fuoco di Natale, uccisa una persona",
+      "content_hash": "5b383eb1b5fd9dba",
+      "title_tokens": "attacca attacks ceasefire cessate christmas fuoco kiev killed kyiv natale person persona russia uccisa",
+      "all_tokens": "2101 attacca attacco attack attacks ceasefire cessate christmas combattimenti conclusa ended fighting friday fuoco gmt holidays hour kiev killed kyiv natale pause pauses person persona planned previste russia segnalato three tre uccisa vacanze venerdì venisse",
+      "update_count": 0
+    },
+    {
+      "key": "6ea3c1e09a6c45b5",
+      "url_norm": "https://www.ilsole24ore.com/art/industria-palo-un-2026-gelato-guerra-e-inflazione-ajwplepc",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 14:00 CET",
+      "published_iso": "2026-12-26T14:00:00",
+      "title_orig": "Industria al palo, in un 2026 gelato da guerra e inflazione",
+      "title_it": "Industria al palo, in un 2026 gelato da guerra e inflazione",
+      "content_hash": "e3bab1caa6f60915",
+      "title_tokens": "2026 gelato guerra industria inflazione palo",
+      "all_tokens": "2025 2026 armi ascesa autoveicoli caduta costante domanda esattamente gelato guerra industria inflazione minimi munizioni palo rassicurante rimbalzano segno tempi verticale",
+      "update_count": 0
+    },
+    {
+      "key": "9647c0fa1fd86fbd",
+      "url_norm": "https://www.techmeme.com/261226/p6",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 14:00 CET",
+      "published_iso": "2026-12-26T14:00:00",
+      "title_orig": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+      "title_it": "Un'intervista con il filosofo della LSE Jonathan Birch, la cui revisione ha portato il Regno Unito a riconoscere le aragoste come senzienti, sulla sensibilità dell'intelligenza artificiale, sulla segretezza delle società di intelligenza artificiale e altro ancora (Parmy Olson/Bloomberg)",
+      "content_hash": "f2631828047d5bc0",
+      "title_tokens": "aragoste artificiale birch bloomberg companies dell filosofo intelligenza interview intervista jonathan led lobsters lse olson parmy philosopher portato recognize regno review revisione riconoscere secrecy segretezza sensibilità sentience sentient senzienti società unito",
+      "all_tokens": "animali animals aragoste artificiale aziende basta birch bloomberg carenze companies dell destinati destined dinner dismal esseri filosofo further guardare humans intelligenza interview intervista jonathan led lobsters look lse modo moral morali nostre nostri olson parmy philosopher piatti plates portato promemoria recognize regno reminder review revisione riconoscere secrecy segretezza sensibilità sentience sentient senzienti shortcomings società trattano treat triste umani unito",
+      "update_count": 0
+    },
+    {
+      "key": "32279a56216ac0fe",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/26/in-italia-771-cittadini-vive-in-casa-di-proprieta-quasi-5-punti-in-piu-dal_63e9de15-d19e-4ab9-bca0-be2543591033.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 14:00 CET",
+      "published_iso": "2026-12-26T14:00:00",
+      "title_orig": "In Italia 77,1% cittadini vive in casa di proprietà, quasi 5 punti in più dal 2019",
+      "title_it": "In Italia 77,1% cittadini vive in casa di proprietà, quasi 5 punti in più dal 2019",
+      "content_hash": "97b22a7710741b2e",
+      "title_tokens": "2019 casa cittadini italia proprietà punti quasi vive",
+      "all_tokens": "2010 2019 casa case cittadini diminuiti eurostat italia paese prezzi proprietà punti quasi unico vive",
       "update_count": 0
     }
   ]
