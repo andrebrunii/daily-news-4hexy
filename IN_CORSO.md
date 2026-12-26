@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 26 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-26 11:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Russia resumes strikes across Ukraine after ceasefire ends](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-26 09:00 CET).
+  - 📌 **Sintesi:** One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `💶 Macro & Finanza UE` [Cia, sos agrumi, dal campo alla tavola i prezzi salgono di cinque volte](https://www.ansa.it/sito/notizie/economia/2026/12/26/cia-sos-agrumi-dal-campo-alla-tavola-i-prezzi-salgono-di-cinque_ed8a1dff-0906-4d58-aa0d-81e27e4441e0.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** E per agricoltori di arance e clementine quotazioni in calo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Cgia, meno imprese in sofferenza ma il problema usura non è superato](https://www.ansa.it/sito/notizie/economia/2026/12/26/cgia-meno-imprese-in-sofferenza-ma-il-problema-usura-non-e-superato_86cbe7d4-6ba9-44f8-a4be-e4b242869689.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** A giugno oltre 115mila, +5,3% rispetto al 2025. Crescono i prestiti bancari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `💶 Macro & Finanza UE` [A S. Stefano domina il risparmio, 8 su 10 riciclano gli avanzi](https://www.ansa.it/sito/notizie/economia/2026/12/26/a-s.-stefano-domina-il-risparmio-8-su-10-riciclano-gli-avanzi_bdaac3b7-bf01-491c-a14a-b1cb7923106f.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Indagine, cibo e pietanze non consumati per mezzo miliardo di euro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-26 10:00 CET`_

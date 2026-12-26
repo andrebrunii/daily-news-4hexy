@@ -710,7 +710,11 @@
     "6a0f0350ef9cb0b6": "2026-12-26",
     "9801e7c09eec2440": "2026-12-26",
     "4eb141048fdf414d": "2026-12-26",
-    "11f1aab4ce1de3c2": "2026-12-26"
+    "11f1aab4ce1de3c2": "2026-12-26",
+    "9579ad4bb5ef0202": "2026-12-26",
+    "d39e7a990e5bcf6c": "2026-12-26",
+    "75cd41f551a1fe6d": "2026-12-26",
+    "cd9634f0575f4258": "2026-12-26"
   },
   "stories": [
     {
@@ -9193,14 +9197,14 @@
       "key": "17c949a94fdf2b14",
       "url_norm": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
       "date": "2026-12-26",
-      "published_at": "2026-12-26 09:00 CET",
-      "published_iso": "2026-12-26T09:00:00",
+      "published_at": "2026-12-26 11:00 CET",
+      "published_iso": "2026-12-26T11:00:00",
       "title_orig": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "title_it": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-      "content_hash": "31b312bc96e48931",
-      "title_tokens": "acqua attacco attack ceasefire cessate christmas città city conclude ends expires fine fuoco gran grandi kiev kyiv lancia lasciano launches leave major mayor missile missilistico natale natalizia notizie russia scadenza scioperi sindaco strikes tregua truce ucraina ukraine water without",
-      "all_tokens": "acqua almeno attacco attack breve brokered building capital capitale capodanno ceasefire cessate christmas città city conclude covering cut damaged dell earlier eastern educational ends entire esplosioni expires explosions ferite fine fornitura fuoco gran grandi inizio injured institution interrotta invitando kiev killed klitschko kyiv lancia lasciano launches least leave major mayor mediati mese missile missilistico natale natalizia notizie officials orientale orthodox ortodosso others part people person persone primo residenti residential residents riferito riguardanti rimaste ripararsi russia scadenza scioperi shelter short sindaco strike strikes supply three tre tregua truce tutta ucraina ukraine uniti urging vitaly water without",
-      "update_count": 3
+      "title_it": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "content_hash": "00060437981f94a8",
+      "title_tokens": "acqua across attacco attack ceasefire cessate christmas città city conclude ends expires fine fuoco gran grandi kiev kyiv lancia lasciano launches leave major mayor missile missilistico natale natalizia notizie resumes russia scadenza scioperi sindaco strikes tregua truce ucraina ukraine water without",
+      "all_tokens": "acqua across almeno attacco attack attacks breve brokered building capital capitale capodanno ceasefire cessate christmas città city conclude covering cut damaged dell earlier eastern educational ends entire esplosioni expires explosions ferite fine fornitura fuoco gran grandi inizio injured institution interrotta invitando kiev killed klitschko kyiv lancia lasciano launches least leave major mayor mediati mese missile missilistico natale natalizia notizie odessa officials orientale orthodox ortodosso others part people person persone primo residenti residential residents resumes riferito riguardanti rimaste ripararsi russia scadenza scioperi shelter short sindaco strike strikes supply three tre tregua truce tutta ucraina ukraine uniti urging vitaly water without zaporizhzhia",
+      "update_count": 4
     },
     {
       "key": "9afc02a2dac91158",
@@ -9759,6 +9763,45 @@
       "content_hash": "196187197df8f7ed",
       "title_tokens": "administration bloomberg china chinese data fast inference legally media national obtained plans rules supporting track training",
       "all_tokens": "accelerate administration artificial bloomberg china chinese data fast inference intelligence introduction legally media national obtained plans rules support supporting track training",
+      "update_count": 0
+    },
+    {
+      "key": "d39e7a990e5bcf6c",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cia-sos-agrumi-dal-campo-alla-tavola-i-prezzi-salgono-di-cinque_ed8a1dff-0906-4d58-aa0d-81e27e4441e0.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 11:00 CET",
+      "published_iso": "2026-12-26T11:00:00",
+      "title_orig": "Cia, sos agrumi, dal campo alla tavola i prezzi salgono di cinque volte",
+      "title_it": "Cia, sos agrumi, dal campo alla tavola i prezzi salgono di cinque volte",
+      "content_hash": "defaa0a4280bb378",
+      "title_tokens": "agrumi campo cia cinque prezzi salgono sos tavola",
+      "all_tokens": "agricoltori agrumi arance calo campo cia cinque clementine prezzi quotazioni salgono sos tavola",
+      "update_count": 0
+    },
+    {
+      "key": "75cd41f551a1fe6d",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cgia-meno-imprese-in-sofferenza-ma-il-problema-usura-non-e-superato_86cbe7d4-6ba9-44f8-a4be-e4b242869689.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 11:00 CET",
+      "published_iso": "2026-12-26T11:00:00",
+      "title_orig": "Cgia, meno imprese in sofferenza ma il problema usura non è superato",
+      "title_it": "Cgia, meno imprese in sofferenza ma il problema usura non è superato",
+      "content_hash": "9d20d14e5723df41",
+      "title_tokens": "cgia imprese meno problema sofferenza superato usura",
+      "all_tokens": "115mila 2025 bancari cgia crescono giugno imprese meno prestiti problema rispetto sofferenza superato usura",
+      "update_count": 0
+    },
+    {
+      "key": "cd9634f0575f4258",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/26/a-s.-stefano-domina-il-risparmio-8-su-10-riciclano-gli-avanzi_bdaac3b7-bf01-491c-a14a-b1cb7923106f.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 11:00 CET",
+      "published_iso": "2026-12-26T11:00:00",
+      "title_orig": "A S. Stefano domina il risparmio, 8 su 10 riciclano gli avanzi",
+      "title_it": "A S. Stefano domina il risparmio, 8 su 10 riciclano gli avanzi",
+      "content_hash": "10322c7cde992faa",
+      "title_tokens": "avanzi domina riciclano risparmio stefano",
+      "all_tokens": "avanzi cibo consumati domina euro indagine mezzo miliardo pietanze riciclano risparmio stefano",
       "update_count": 0
     }
   ]
