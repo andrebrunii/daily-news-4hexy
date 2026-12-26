@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 26 Dicembre 2026
 ### «Giappone, via libera a cifra record di 77,3 miliardi per la difesa; La Polonia è riuscita a controllare il confine con la Bielorussia · Si prevede che il chip crunch peggiorerà nel 2027 mentre Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-26 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Cinema e audiovisivo, sul riparto dei fondi pesa la quota Sud](https://www.ilsole24ore.com/art/cinema-e-audiovisivo-riparto-fondi-pesa-quota-sud-AJMVuivC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Alla fine, dei 50 milioni ancora da assegnare come riparto del Fondo per lo sviluppo degli investimenti nel cinema e nell’audiovisivo per l’anno 2026 (e su cui i produttori cinematografici...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-26 06:00 CET).
+  - 📌 **Sintesi:** One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)](https://www.techmeme.com/261226/p5#a261226p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Wall Street Journal : A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US — Cyber fraud schemes have surpassed other illicit markets such as the trade in narcotics — It is the flirty message popping up on your phone.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🏦 Mercati Globali` [An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027](https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-26 08:00 CET`_

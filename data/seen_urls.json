@@ -702,7 +702,11 @@
     "f8a3ba659e2ace58": "2026-12-26",
     "4034b30ce2169f29": "2026-12-26",
     "c191a15847b08569": "2026-12-26",
-    "5454123d6e17def6": "2026-12-26"
+    "5454123d6e17def6": "2026-12-26",
+    "65ce526ad860da88": "2026-12-26",
+    "777819f41b3e87c2": "2026-12-26",
+    "04bb891a764ce4a5": "2026-12-26",
+    "eda0121cb4373ce1": "2026-12-26"
   },
   "stories": [
     {
@@ -9185,14 +9189,14 @@
       "key": "17c949a94fdf2b14",
       "url_norm": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
       "date": "2026-12-26",
-      "published_at": "2026-12-26 06:00 CET",
-      "published_iso": "2026-12-26T06:00:00",
+      "published_at": "2026-12-26 09:00 CET",
+      "published_iso": "2026-12-26T09:00:00",
       "title_orig": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "title_it": "Gli scioperi in Russia lasciano gran parte di Kiev senza acqua dopo la fine del cessate il fuoco di Natale, afferma il sindaco della città",
-      "content_hash": "2232ba8fa8041093",
+      "title_it": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "content_hash": "31b312bc96e48931",
       "title_tokens": "acqua attacco attack ceasefire cessate christmas città city conclude ends expires fine fuoco gran grandi kiev kyiv lancia lasciano launches leave major mayor missile missilistico natale natalizia notizie russia scadenza scioperi sindaco strikes tregua truce ucraina ukraine water without",
-      "all_tokens": "acqua almeno attacco attack breve brokered capital capitale capodanno ceasefire cessate christmas città city conclude covering cut dell earlier eastern ends entire esplosioni expires explosions ferite fine fornitura fuoco gran grandi inizio injured interrotta invitando kiev klitschko kyiv lancia lasciano launches least leave major mayor mediati mese missile missilistico natale natalizia notizie orientale orthodox ortodosso part people persone primo residenti residents riferito riguardanti rimaste ripararsi russia scadenza scioperi shelter short sindaco strikes supply three tre tregua truce tutta ucraina ukraine uniti urging vitaly water without",
-      "update_count": 2
+      "all_tokens": "acqua almeno attacco attack breve brokered building capital capitale capodanno ceasefire cessate christmas città city conclude covering cut damaged dell earlier eastern educational ends entire esplosioni expires explosions ferite fine fornitura fuoco gran grandi inizio injured institution interrotta invitando kiev killed klitschko kyiv lancia lasciano launches least leave major mayor mediati mese missile missilistico natale natalizia notizie officials orientale orthodox ortodosso others part people person persone primo residenti residential residents riferito riguardanti rimaste ripararsi russia scadenza scioperi shelter short sindaco strike strikes supply three tre tregua truce tutta ucraina ukraine uniti urging vitaly water without",
+      "update_count": 3
     },
     {
       "key": "9afc02a2dac91158",
@@ -9660,6 +9664,45 @@
       "content_hash": "415deb1c79c7ad6c",
       "title_tokens": "100m 2024 annual business content deal filing including insider lara meta north october rate real reilly run somewhere spends worth",
       "all_tokens": "100m 2024 annual behind business company content court curtain deal filing including insider journalism lara meta north october offered peek publisher rare rate real reilly run somewhere spends worth",
+      "update_count": 0
+    },
+    {
+      "key": "65ce526ad860da88",
+      "url_norm": "https://www.ilsole24ore.com/art/cinema-e-audiovisivo-riparto-fondi-pesa-quota-sud-ajmvuivc",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 09:00 CET",
+      "published_iso": "2026-12-26T09:00:00",
+      "title_orig": "Cinema e audiovisivo, sul riparto dei fondi pesa la quota Sud",
+      "title_it": "Cinema e audiovisivo, sul riparto dei fondi pesa la quota Sud",
+      "content_hash": "acf9b1f8cfca5ba5",
+      "title_tokens": "audiovisivo cinema fondi pesa quota riparto sud",
+      "all_tokens": "2026 assegnare audiovisivo cinema cinematografici fine fondi fondo investimenti milioni nell pesa produttori quota riparto sud sviluppo",
+      "update_count": 0
+    },
+    {
+      "key": "04bb891a764ce4a5",
+      "url_norm": "https://www.techmeme.com/261226/p5",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 09:00 CET",
+      "published_iso": "2026-12-26T09:00:00",
+      "title_orig": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
+      "title_it": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
+      "content_hash": "755b29238329448f",
+      "title_tokens": "500b africa america asian epicenter global industry journal look online prisons russia scam south southeast spread street wall",
+      "all_tokens": "500b africa america asian cyber epicenter flirty fraud global illicit industry journal look markets message narcotics online phone popping prisons russia scam schemes south southeast spread street surpassed trade wall your",
+      "update_count": 0
+    },
+    {
+      "key": "eda0121cb4373ce1",
+      "url_norm": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 09:00 CET",
+      "published_iso": "2026-12-26T09:00:00",
+      "title_orig": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "title_it": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "content_hash": "9182bab36e732e82",
+      "title_tokens": "2027 attack bank central miami predictions ubs wild",
+      "all_tokens": "2027 attack bank central cutting cyberattack demand food group include loss market miami move packaged pills predictions scenarios syz ubs weight wild",
       "update_count": 0
     }
   ]
