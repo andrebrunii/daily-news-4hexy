@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 27 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--27-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--27-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-27 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_9ac2be87-b0bb-4565-b8f5-be6acc86d43a.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-26 23:00 CET).
+  - 📌 **Sintesi:** 'Trentacinque sono state ricoverate in ospedale'. I dimostranti arrestati sono 14
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇮🇹 Italia & Esteri` [Almeno 56 soldati del Ciad sono stati uccisi in un attacco del gruppo jihadista Boko Haram](https://www.ilpost.it/2026/12/26/attacco-boko-haram-soldati-ciad/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🇮🇹 Italia & Esteri` [Cosa sappiamo del missile e dell’aereo russi in Finlandia](https://www.ilpost.it/2026/12/26/sconfinamenti-russi-finlandia-natale/)** — *(Il Post)*
+  - 📌 **Sintesi:** Per ora non ci sono prove per dimostrare che siano stati attacchi intenzionali, ma il governo finlandese ha convocato l'ambasciatore
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🇮🇹 Italia & Esteri` [Le persone migranti bloccate a Ceuta stanno cercando di raggiungere l’Europa](https://www.ilpost.it/2026/12/26/migranti-ceuta-spagna-trafficanti/)** — *(Il Post)*
+  - 📌 **Sintesi:** Pagano migliaia di euro ai trafficanti e viaggiano su gommoni sovraffollati: la Spagna ha aumentato i controlli per fermarle
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-26 23:00 CET`_
