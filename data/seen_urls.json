@@ -745,7 +745,11 @@
     "4d079acf0be351c3": "2026-12-26",
     "18d2ecad2f6eaa60": "2026-12-26",
     "d0763985e357e782": "2026-12-26",
-    "24321feecbb07efe": "2026-12-26"
+    "24321feecbb07efe": "2026-12-26",
+    "8654e45b2fe164c7": "2026-12-26",
+    "7df5615e6386e38c": "2026-12-26",
+    "647ee707c51201ad": "2026-12-26",
+    "be7ea3875f19cbc2": "2026-12-26"
   },
   "stories": [
     {
@@ -10171,6 +10175,71 @@
       "content_hash": "19fe448c650ffbc6",
       "title_tokens": "cuba fears grow navy spotted strike warship",
       "all_tokens": "christmas cruise cuba eve fears grow military navy officials options passengers possible ship spotted strike warship weighed",
+      "update_count": 0
+    },
+    {
+      "key": "4d079acf0be351c3",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/26/oltre-7mila-morti-per-lepidemia-di-ebola-nella-repubblica-democratica-del_6389d066-2954-4fb5-a782-6f470fea49f6.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 19:00 CET",
+      "published_iso": "2026-12-26T19:00:00",
+      "title_orig": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
+      "title_it": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
+      "content_hash": "71be2a58c1142ac5",
+      "title_tokens": "7mila congo democratica ebola epidemia morti repubblica",
+      "all_tokens": "7mila conflitto congo democratica ebola epidemia esploso est focolaio maggio morti nell ostacola paese repubblica soccorsi",
+      "update_count": 0
+    },
+    {
+      "key": "8654e45b2fe164c7",
+      "url_norm": "https://it.euronews.com/2026/12/26/uzbekistan-mirziyoyev-celebra-il-campione-di-scacchi-sindarov-e-punta-a-430-mld-di-pil",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 20:00 CET",
+      "published_iso": "2026-12-26T20:00:00",
+      "title_orig": "Uzbekistan, Mirziyoyev celebra il campione di scacchi Sindarov e punta a 430 mld di PIL",
+      "title_it": "Uzbekistan, Mirziyoyev celebra il campione di scacchi Sindarov e punta a 430 mld di PIL",
+      "content_hash": "d89ebdbde7296a14",
+      "title_tokens": "430 campione celebra mirziyoyev mld pil punta scacchi sindarov uzbekistan",
+      "all_tokens": "430 campione celebra dell generazione importanza istruzione javokhir luce mettere mirziyoyev mld mondiale pil presidente punta scacchi sfruttato shavkat sindarov successi titolo uzbeka uzbekistan",
+      "update_count": 0
+    },
+    {
+      "key": "7df5615e6386e38c",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/eisenkot-difendere-a-oltranza-il-diritto-di-manifestare-ma-respingere-le-menzogne_6ab73d88-7a4c-4e8a-8242-da18e4db6d5a.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 20:00 CET",
+      "published_iso": "2026-12-26T20:00:00",
+      "title_orig": "Eisenkot, 'difendere a oltranza il diritto di manifestare, ma respingere le menzogne'",
+      "title_it": "Eisenkot, 'difendere a oltranza il diritto di manifestare, ma respingere le menzogne'",
+      "content_hash": "b196a97507c6fcdf",
+      "title_tokens": "difendere diritto eisenkot manifestare menzogne oltranza respingere",
+      "all_tokens": "alimentare conflitti difendere diritto eisenkot incendiare incitazioni manifestare menzogne mirano oltranza pericolose respingere strade",
+      "update_count": 0
+    },
+    {
+      "key": "647ee707c51201ad",
+      "url_norm": "https://www.techmeme.com/261226/p8",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 20:00 CET",
+      "published_iso": "2026-12-26T20:00:00",
+      "title_orig": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+      "title_it": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+      "content_hash": "76dba1be796f223d",
+      "title_tokens": "brands businesses canva consumers creating criddle cristina felt financial found generated increasingly interest lost materials overly promotional small times using",
+      "all_tokens": "brands businesses canva consumers creating criddle cristina customers felt financial found generated generative increasingly interest like lost materials overly promotional show small surveys times tools using",
+      "update_count": 0
+    },
+    {
+      "key": "be7ea3875f19cbc2",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 20:00 CET",
+      "published_iso": "2026-12-26T20:00:00",
+      "title_orig": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "title_it": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "content_hash": "f91484cc4aa7a231",
+      "title_tokens": "greatest human math mysteries proof solved understands",
+      "all_tokens": "165 alpöge believe claimed code correct experts famous finally fully generalized greatest highly human hypothesis levent likely lines match math mathematician mathematics met million mysteries problems produce proof publishing riemann solved understands unsolved used",
       "update_count": 0
     }
   ]
