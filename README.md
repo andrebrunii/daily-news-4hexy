@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Sabato 26 Dicembre 2026
-### «Giappone, via libera a cifra record di 77,3 miliardi per la difesa; La Polonia è riuscita a controllare il confine con la Bielorussia · Si prevede che il chip crunch peggiorerà nel 2027 mentre Trump»
+### «Giappone, via libera a cifra record di 77,3 miliardi per la difesa; Gli Stati Uniti intensificano la pressione su Cuba con nave da guerra · Si prevede che il chip crunch peggiorerà nel 2027 mentre Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-26 10:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Gli Stati Uniti intensificano la pressione su Cuba con nave da guerra a ridosso della costa](https://it.euronews.com/2026/12/26/gli-stati-uniti-intensificano-la-pressione-su-cuba-con-nave-da-guerra-a-ridosso-della-cost)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** La USS Hershel "Woody" Williams avvistata dai passeggeri di una nave da crociera. Nei Caraibi proseguono le esercitazioni militari Usa mentre cresce lo scontro con L'Avana
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [Boko Haram kills 56 Chad soldiers near Niger border, army says](https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Confcooperative, cibo o vestiti, quasi un italiano su due ricicla i regali](https://www.ansa.it/sito/notizie/economia/2026/12/26/confcooperative-cibo-o-vestiti-quasi-un-italiano-su-due-ricicla-i-regali_342262c5-cc85-4c1e-ac10-9ea3a2b8a5fe.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Una 'contro spesa' da 3,6 miliardi di euro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)](https://www.techmeme.com/261226/p2#a261226p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg : Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference — China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference …
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-26 09:00 CET`_

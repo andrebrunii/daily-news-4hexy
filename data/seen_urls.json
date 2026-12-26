@@ -706,7 +706,11 @@
     "65ce526ad860da88": "2026-12-26",
     "777819f41b3e87c2": "2026-12-26",
     "04bb891a764ce4a5": "2026-12-26",
-    "eda0121cb4373ce1": "2026-12-26"
+    "eda0121cb4373ce1": "2026-12-26",
+    "6a0f0350ef9cb0b6": "2026-12-26",
+    "9801e7c09eec2440": "2026-12-26",
+    "4eb141048fdf414d": "2026-12-26",
+    "11f1aab4ce1de3c2": "2026-12-26"
   },
   "stories": [
     {
@@ -9703,6 +9707,58 @@
       "content_hash": "9182bab36e732e82",
       "title_tokens": "2027 attack bank central miami predictions ubs wild",
       "all_tokens": "2027 attack bank central cutting cyberattack demand food group include loss market miami move packaged pills predictions scenarios syz ubs weight wild",
+      "update_count": 0
+    },
+    {
+      "key": "6a0f0350ef9cb0b6",
+      "url_norm": "https://it.euronews.com/2026/12/26/gli-stati-uniti-intensificano-la-pressione-su-cuba-con-nave-da-guerra-a-ridosso-della-cost",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 10:00 CET",
+      "published_iso": "2026-12-26T10:00:00",
+      "title_orig": "Gli Stati Uniti intensificano la pressione su Cuba con nave da guerra a ridosso della costa",
+      "title_it": "Gli Stati Uniti intensificano la pressione su Cuba con nave da guerra a ridosso della costa",
+      "content_hash": "acc4436708424cd8",
+      "title_tokens": "costa cuba guerra intensificano nave pressione ridosso uniti",
+      "all_tokens": "avana avvistata caraibi costa cresce crociera cuba esercitazioni guerra hershel intensificano militari nave passeggeri pressione proseguono ridosso scontro uniti usa uss williams woody",
+      "update_count": 0
+    },
+    {
+      "key": "9801e7c09eec2440",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 10:00 CET",
+      "published_iso": "2026-12-26T10:00:00",
+      "title_orig": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "title_it": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "content_hash": "e010858b9ed925ed",
+      "title_tokens": "army boko border chad haram kills near niger soldiers",
+      "all_tokens": "affecting african army attack boko border chad comes haram jihadist kills lake nations near niger region resurgence several soldiers violence west",
+      "update_count": 0
+    },
+    {
+      "key": "4eb141048fdf414d",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/26/confcooperative-cibo-o-vestiti-quasi-un-italiano-su-due-ricicla-i-regali_342262c5-cc85-4c1e-ac10-9ea3a2b8a5fe.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 10:00 CET",
+      "published_iso": "2026-12-26T10:00:00",
+      "title_orig": "Confcooperative, cibo o vestiti, quasi un italiano su due ricicla i regali",
+      "title_it": "Confcooperative, cibo o vestiti, quasi un italiano su due ricicla i regali",
+      "content_hash": "934aa58408e0a209",
+      "title_tokens": "cibo confcooperative due italiano quasi regali ricicla vestiti",
+      "all_tokens": "cibo confcooperative due euro italiano miliardi quasi regali ricicla spesa vestiti",
+      "update_count": 0
+    },
+    {
+      "key": "11f1aab4ce1de3c2",
+      "url_norm": "https://www.techmeme.com/261226/p2",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 10:00 CET",
+      "published_iso": "2026-12-26T10:00:00",
+      "title_orig": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
+      "title_it": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
+      "content_hash": "196187197df8f7ed",
+      "title_tokens": "administration bloomberg china chinese data fast inference legally media national obtained plans rules supporting track training",
+      "all_tokens": "accelerate administration artificial bloomberg china chinese data fast inference intelligence introduction legally media national obtained plans rules support supporting track training",
       "update_count": 0
     }
   ]
