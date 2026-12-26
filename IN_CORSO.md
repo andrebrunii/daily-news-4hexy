@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 26 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-26 01:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [La Russia lancia un attacco missilistico su Kiev dopo la scadenza del cessate il fuoco di Natale](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-25 23:00 CET).
+  - 📌 **Sintesi:** Il sindaco di Kiev Vitaly Klitschko ha riferito di esplosioni in città, invitando i residenti a ripararsi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🇮🇹 Italia & Esteri` [Nel sud della Nigeria almeno 19 persone sono morte nella calca mentre aspettavano di ricevere pacchi di aiuti alimentari](https://www.ilpost.it/2026/12/25/nigeria-calabar-calca-morti/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏛️ Filosofia & Idee` [L'aldilà della certezza](https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Nel 1997, 39 membri di Heaven’s Gate si uccisero per salire a bordo di una navicella spaziale. Due ex membri credono ancora di avercela fatta. Perché?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `💻 Tecnologia & Cyber` [Si prevede che il chip crunch peggiorerà nel 2027 mentre Trump avverte di una “guerra commerciale su larga scala”](https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Il temuto giro di vite della Cina sulle terre rare potrebbe rallentare la produzione di chip a livello globale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-26 00:00 CET`_
