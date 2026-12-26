@@ -682,7 +682,11 @@
     "688e498968d42b45": "2026-12-26",
     "7d3def060325f2a5": "2026-12-26",
     "46eb669a807eede7": "2026-12-26",
-    "d5a814496d3cc988": "2026-12-26"
+    "d5a814496d3cc988": "2026-12-26",
+    "f59685c633a5d069": "2026-12-26",
+    "d0d51457c1c4c7d7": "2026-12-26",
+    "dd071a2ca1b6dbd7": "2026-12-26",
+    "68d3d7665ec8b706": "2026-12-26"
   },
   "stories": [
     {
@@ -9347,14 +9351,14 @@
       "key": "688e498968d42b45",
       "url_norm": "https://it.euronews.com/video/2026/12/25/berlino-tuffo-di-natale-a-35c-per-i-nuotatori-del-lago-orankesee",
       "date": "2026-12-26",
-      "published_at": "2026-12-26 03:00 CET",
-      "published_iso": "2026-12-26T03:00:00",
+      "published_at": "2026-12-26 04:00 CET",
+      "published_iso": "2026-12-26T04:00:00",
       "title_orig": "Berlino, tuffo di Natale a 3,5°C per i nuotatori del lago Orankesee",
-      "title_it": "Berlino, tuffo di Natale a 3,5°C per i nuotatori del lago Orankesee",
-      "content_hash": "d5a5e08c23fab272",
-      "title_tokens": "berlino lago natale nuotatori orankesee tuffo",
-      "all_tokens": "acque arrivati berlino club gelido lago mantiene medico natale novantenne nuotatori orankesee seals sfidano tradizione tuffo",
-      "update_count": 0
+      "title_it": "Germania: a Berlino i nuotatori si tuffano nel lago ghiacciato a Natale",
+      "content_hash": "ec0dd3a87a12f2ca",
+      "title_tokens": "berlino germania ghiacciato lago natale nuotatori orankesee tuffano tuffo",
+      "all_tokens": "acque allerta arrivati australia berlino città club dell freddo gelido germania ghiacciato grande intanto intense lago mantiene medico natale novantenne nuotatori orankesee pericolosi piogge residenti seals sfidano sfidato sydney tradizione tuffandosi tuffano tuffo venerdì venti vissuto",
+      "update_count": 1
     },
     {
       "key": "7d3def060325f2a5",
@@ -9393,6 +9397,45 @@
       "content_hash": "bfdbeaf3ec7f8161",
       "title_tokens": "feel foreste forests sentono",
       "all_tokens": "aeon age dell età familiari family feel foreste forests intelligence intelligenza limiti limits mettendo networks occidentale piante plant prova reti saggezza science scienza sentono sta studio study testing video watch western wisdom",
+      "update_count": 0
+    },
+    {
+      "key": "f59685c633a5d069",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/reuters-nave-da-guerra-usa-al-largo-delle-coste-di-cuba_d594d40d-c673-4b55-b151-24b87a562054.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 04:00 CET",
+      "published_iso": "2026-12-26T04:00:00",
+      "title_orig": "Reuters, 'nave da guerra Usa al largo delle coste di Cuba'",
+      "title_it": "Reuters, 'nave da guerra Usa al largo delle coste di Cuba'",
+      "content_hash": "39792e0c8900fd47",
+      "title_tokens": "coste cuba guerra largo nave reuters usa",
+      "all_tokens": "avana bordo coste cuba dall elicotteri guerra largo nave reuters spiagge usa",
+      "update_count": 0
+    },
+    {
+      "key": "dd071a2ca1b6dbd7",
+      "url_norm": "https://www.techmeme.com/261225/p16",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 04:00 CET",
+      "published_iso": "2026-12-26T04:00:00",
+      "title_orig": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+      "title_it": "Indagine: gli hacker dietro lo schema FaceStealer della Corea del Nord, legati dall'FBI a oltre 400 milioni di dollari di furti di criptovalute, hanno utilizzato strumenti di intelligenza artificiale statunitensi per scrivere malware e attirare obiettivi (Wall Street Journal)",
+      "content_hash": "a18cff4813501fd2",
+      "title_tokens": "400 400m artificiale attirare behind corea criptovalute crypto dall dietro dollari facestealer fbi furti hacker hackers indagine intelligenza investigation journal korea legati lure malware milioni nord north obiettivi schema scheme scrivere statunitensi street strumenti targets theft tied tools used utilizzato wall write",
+      "all_tokens": "400 400m artificiale attirare behind chatbot chatbots colpito corea criptovalute crypto dall data dati dietro dollari every facestealer fase fbi furti hacker hackers hit indagine intelligenza investigation journal korea legati lure malware milioni million mostra nearly nord north obiettivi operatives operatori own piano quasi raccolta rubato schema scheme scrivere show sistema statunitensi step stessi stole street strumenti targets theft tied tools trove used using utilizzano utilizzato victims vittime wall write",
+      "update_count": 0
+    },
+    {
+      "key": "68d3d7665ec8b706",
+      "url_norm": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 04:00 CET",
+      "published_iso": "2026-12-26T04:00:00",
+      "title_orig": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+      "title_it": "Perché i ricchi acquirenti asiatici spendono milioni in case nelle Alpi svizzere",
+      "content_hash": "72315c98f7f10fc6",
+      "title_tokens": "acquirenti alpi alps asian asiatici buyers case homes milioni millions ricchi spending spendono svizzere swiss wealthy",
+      "all_tokens": "acquirenti alpi alps andermatt appeal asian asiatici attirano attrattiva bassi borrowing buyers case costi costs drawing finanziamento franc franco homes low milioni millions ricchi spending spendono stability stabilità svizzera svizzere svizzero swiss switzerland wealthy",
       "update_count": 0
     }
   ]

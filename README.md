@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 26 Dicembre 2026
 ### «La tregua natalizia tra Russia e Ucraina si conclude senza notizie; La Polonia è riuscita a controllare il confine con la Bielorussia · Si prevede che il chip crunch peggiorerà nel 2027 mentre Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-26 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Reuters, 'nave da guerra Usa al largo delle coste di Cuba'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/reuters-nave-da-guerra-usa-al-largo-delle-coste-di-cuba_d594d40d-c673-4b55-b151-24b87a562054.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A 12 km dalle spiagge e a 10 ore dall'Avana. A bordo anche elicotteri
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Germania: a Berlino i nuotatori si tuffano nel lago ghiacciato a Natale](https://it.euronews.com/2026/12/25/germania-a-berlino-i-nuotatori-si-tuffano-nel-lago-ghiacciato-a-natale)** — *(Euronews Italia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-26 03:00 CET).
+  - 📌 **Sintesi:** A Berlino i nuotatori hanno sfidato il freddo tuffandosi in un lago ghiacciato. Intanto, i residenti di Sydney, la città più grande dell'Australia, hanno vissuto venerdì il Natale più freddo da anni, con allerta per venti pericolosi e piogge intense
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Indagine: gli hacker dietro lo schema FaceStealer della Corea del Nord, legati dall'FBI a oltre 400 milioni di dollari di furti di criptovalute, hanno utilizzato strumenti di intelligenza artificiale statunitensi per scrivere malware e attirare obiettivi (Wall Street Journal)](https://www.techmeme.com/261225/p16#a261225p16)** — *(Techmeme)*
+  - 📌 **Sintesi:** Wall Street Journal: Indagine: gli hacker dietro il sistema FaceStealer della Corea del Nord, legati dall'FBI a oltre 400 milioni di dollari di furti di criptovalute, hanno utilizzato strumenti di intelligenza artificiale statunitensi per scrivere malware e attirare obiettivi - Una raccolta di dati degli stessi operatori mostra che utilizzano chatbot in quasi ogni fase di un piano che ha colpito più di 1.400 vittime e, dice l'FBI, rubato 400 milioni di dollari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [Perché i ricchi acquirenti asiatici spendono milioni in case nelle Alpi svizzere](https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La stabilità della Svizzera, i bassi costi di finanziamento e l’attrattiva del franco svizzero attirano ricchi acquirenti asiatici ad Andermatt.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-26 03:00 CET`_
