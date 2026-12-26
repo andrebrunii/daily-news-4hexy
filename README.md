@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Sabato 26 Dicembre 2026
-### «La tregua natalizia tra Russia e Ucraina si conclude senza notizie; Israele ha fissato al 15 aprile la scadenza per smantellare Hamas · Si prevede che il chip crunch peggiorerà nel 2027 mentre Trump»
+### «La tregua natalizia tra Russia e Ucraina si conclude senza notizie; La Polonia è riuscita a controllare il confine con la Bielorussia · Si prevede che il chip crunch peggiorerà nel 2027 mentre Trump»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-26 02:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [La Polonia è riuscita a controllare il confine con la Bielorussia](https://www.ilpost.it/2026/12/25/polonia-militarizzazione-confine-bielorussia-migranti/)** — *(Il Post)*
+  - 📌 **Sintesi:** Con misure molto dure e la completa militarizzazione ha ridotto il numero di migranti che provavano ad attraversarlo su spinta del governo bielorusso
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `💻 Tecnologia & Cyber` [La schermata iniziale di Roku consiglia le app Fox dopo l'acquisizione](https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Gli utenti possono disattivare i consigli.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🔭 Ricerca & Spazio` [Mangiare più fibre aiuta ad abbassare la pressione sanguigna e potremmo finalmente sapere perché](https://www.sciencedaily.com/releases/2026/12/261220024136.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto che le fibre nutrono i batteri intestinali che aumentano l’acidità intestinale, inviando un potente segnale alle cellule immunitarie per sopprimere l’infiammazione che aumenta la pressione sanguigna. Questo meccanismo biologico inaspettato potrebbe sbloccare nuovi modi per prevenire e curare l’ipertensione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🇮🇹 Italia & Esteri` [In Australia c’è la neve a Natale, e lì è estate](https://www.ilpost.it/2026/12/25/australia-natale-nevicate-estate-mareggiate-alluvioni-incendi/)** — *(Il Post)*
+  - 📌 **Sintesi:** Nel giro di un paio di giorni le temperature sono scese di venti gradi, causando problemi molto insoliti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-26 01:00 CET`_

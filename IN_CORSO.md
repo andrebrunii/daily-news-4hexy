@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 26 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--26-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-26 02:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [La Polonia è riuscita a controllare il confine con la Bielorussia](https://www.ilpost.it/2026/12/25/polonia-militarizzazione-confine-bielorussia-migranti/)** — *(Il Post)*
+  - 📌 **Sintesi:** Con misure molto dure e la completa militarizzazione ha ridotto il numero di migranti che provavano ad attraversarlo su spinta del governo bielorusso
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `💻 Tecnologia & Cyber` [La schermata iniziale di Roku consiglia le app Fox dopo l'acquisizione](https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Gli utenti possono disattivare i consigli.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[3] `🔭 Ricerca & Spazio` [Mangiare più fibre aiuta ad abbassare la pressione sanguigna e potremmo finalmente sapere perché](https://www.sciencedaily.com/releases/2026/12/261220024136.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto che le fibre nutrono i batteri intestinali che aumentano l’acidità intestinale, inviando un potente segnale alle cellule immunitarie per sopprimere l’infiammazione che aumenta la pressione sanguigna. Questo meccanismo biologico inaspettato potrebbe sbloccare nuovi modi per prevenire e curare l’ipertensione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🇮🇹 Italia & Esteri` [In Australia c’è la neve a Natale, e lì è estate](https://www.ilpost.it/2026/12/25/australia-natale-nevicate-estate-mareggiate-alluvioni-incendi/)** — *(Il Post)*
+  - 📌 **Sintesi:** Nel giro di un paio di giorni le temperature sono scese di venti gradi, causando problemi molto insoliti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-26 01:00 CET`_
