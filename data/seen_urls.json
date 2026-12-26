@@ -741,7 +741,11 @@
     "806e844815a68e8e": "2026-12-26",
     "d5ea82c11cebb6a9": "2026-12-26",
     "6f97e3e6191cffdc": "2026-12-26",
-    "f3397407141d4048": "2026-12-26"
+    "f3397407141d4048": "2026-12-26",
+    "4d079acf0be351c3": "2026-12-26",
+    "18d2ecad2f6eaa60": "2026-12-26",
+    "d0763985e357e782": "2026-12-26",
+    "24321feecbb07efe": "2026-12-26"
   },
   "stories": [
     {
@@ -8625,15 +8629,15 @@
     {
       "key": "dc2cc6a9859962b1",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_39069bc8-57f3-453e-bfb5-fab12f1fd08b.html",
-      "date": "2026-12-25",
-      "published_at": "2026-12-25 21:00 CET",
-      "published_iso": "2026-12-25T21:00:00",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 19:00 CET",
+      "published_iso": "2026-12-26T19:00:00",
       "title_orig": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
-      "title_it": "Le inondazioni della Repubblica Democratica del Congo uccidono almeno 115 persone a Kinshasa",
-      "content_hash": "bb9d9397107c1bd0",
-      "title_tokens": "115 almeno congo democratica dispersi floods inondazioni kill kinshasa least morti persone repubblica uccidono",
-      "all_tokens": "115 abbattute abitazioni alcune almeno annegate buildings collapsed congo crollate crollo democratica dispersi diverse drowned edifici electrocuted floods fulminate funzionari inondazioni kill killed kinshasa least morti officials others persone piogge repubblica rimaste scorsi settimana torrenziali uccidono uccise victims vittime",
-      "update_count": 1
+      "title_it": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
+      "content_hash": "71be2a58c1142ac5",
+      "title_tokens": "115 7mila almeno congo democratica dispersi ebola epidemia floods inondazioni kill kinshasa least morti persone repubblica uccidono",
+      "all_tokens": "115 7mila abbattute abitazioni alcune almeno annegate buildings collapsed conflitto congo crollate crollo democratica dispersi diverse drowned ebola edifici electrocuted epidemia esploso est floods focolaio fulminate funzionari inondazioni kill killed kinshasa least maggio morti nell officials ostacola others paese persone piogge repubblica rimaste scorsi settimana soccorsi torrenziali uccidono uccise victims vittime",
+      "update_count": 2
     },
     {
       "key": "2924be804aa6ef6c",
@@ -9224,14 +9228,14 @@
       "key": "17c949a94fdf2b14",
       "url_norm": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
       "date": "2026-12-26",
-      "published_at": "2026-12-26 11:00 CET",
-      "published_iso": "2026-12-26T11:00:00",
+      "published_at": "2026-12-26 19:00 CET",
+      "published_iso": "2026-12-26T19:00:00",
       "title_orig": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "title_it": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "content_hash": "00060437981f94a8",
-      "title_tokens": "acqua across attacco attack ceasefire cessate christmas città city conclude ends expires fine fuoco gran grandi kiev kyiv lancia lasciano launches leave major mayor missile missilistico natale natalizia notizie resumes russia scadenza scioperi sindaco strikes tregua truce ucraina ukraine water without",
-      "all_tokens": "acqua across almeno attacco attack attacks breve brokered building capital capitale capodanno ceasefire cessate christmas città city conclude covering cut damaged dell earlier eastern educational ends entire esplosioni expires explosions ferite fine fornitura fuoco gran grandi inizio injured institution interrotta invitando kiev killed klitschko kyiv lancia lasciano launches least leave major mayor mediati mese missile missilistico natale natalizia notizie odessa officials orientale orthodox ortodosso others part people person persone primo residenti residential residents resumes riferito riguardanti rimaste ripararsi russia scadenza scioperi shelter short sindaco strike strikes supply three tre tregua truce tutta ucraina ukraine uniti urging vitaly water without zaporizhzhia",
-      "update_count": 4
+      "title_it": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "content_hash": "97400b7bb3fcea85",
+      "title_tokens": "acqua across ahead attacco attack ceasefire cessate christmas città city conclude ends expires fine fuoco gran grandi kiev kyiv lancia lasciano launches leave major massive mayor missile missilistico natale natalizia notizie potential resumes russia russian scadenza scioperi sindaco strikes tregua truce ucraina ukraine warns water without zelensky",
+      "all_tokens": "acqua across ahead almeno attacco attack attacks breve brokered building capital capitale capodanno ceasefire cessate christmas città city comes conclude covering cut damaged dell earlier eastern educational ends entire esplosioni expires explosions ferite fine fornitura fuoco gran grandi inizio injured institution interrotta invitando kiev killed klitschko kyiv lancia lasciano launches least leave major massive mayor mediati mese missile missilistico natale natalizia notizie odesa odessa officials orientale orthodox ortodosso others part people person persone potential primo residenti residential residents resumes riferito riguardanti rimaste ripararsi russia russian scadenza scioperi shelter short sindaco strike strikes supply three tre tregua truce tutta ucraina ukraine uniti urging vitaly warning warns water without zaporizhzhia zelensky",
+      "update_count": 5
     },
     {
       "key": "9afc02a2dac91158",
@@ -9926,14 +9930,14 @@
       "key": "1cfaaa44df2218e8",
       "url_norm": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
       "date": "2026-12-26",
-      "published_at": "2026-12-26 13:00 CET",
-      "published_iso": "2026-12-26T13:00:00",
+      "published_at": "2026-12-26 19:00 CET",
+      "published_iso": "2026-12-26T19:00:00",
       "title_orig": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
-      "title_it": "La Russia attacca Kiev dopo il cessate il fuoco di Natale, uccisa una persona",
-      "content_hash": "5b383eb1b5fd9dba",
-      "title_tokens": "attacca attacks ceasefire cessate christmas fuoco kiev killed kyiv natale person persona russia uccisa",
-      "all_tokens": "2101 attacca attacco attack attacks ceasefire cessate christmas combattimenti conclusa ended fighting friday fuoco gmt holidays hour kiev killed kyiv natale pause pauses person persona planned previste russia segnalato three tre uccisa vacanze venerdì venisse",
-      "update_count": 0
+      "title_it": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "content_hash": "3b1720c61c05d73d",
+      "title_tokens": "attacca attacks ceasefire cessate christmas ends fuoco kiev killed kyiv missiles natale person persona pounds russia shortly uccisa",
+      "all_tokens": "2101 attacca attacco attack attacks ceasefire cessate christmas combattimenti conclusa ended ends fighting friday fuoco gmt holidays hour kiev killed kyiv missiles natale pause pauses person persona planned pounds previste russia segnalato shortly three tre uccisa vacanze venerdì venisse",
+      "update_count": 1
     },
     {
       "key": "6ea3c1e09a6c45b5",
@@ -9965,14 +9969,14 @@
       "key": "32279a56216ac0fe",
       "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/26/in-italia-771-cittadini-vive-in-casa-di-proprieta-quasi-5-punti-in-piu-dal_63e9de15-d19e-4ab9-bca0-be2543591033.html",
       "date": "2026-12-26",
-      "published_at": "2026-12-26 14:00 CET",
-      "published_iso": "2026-12-26T14:00:00",
+      "published_at": "2026-12-26 19:00 CET",
+      "published_iso": "2026-12-26T19:00:00",
       "title_orig": "In Italia 77,1% cittadini vive in casa di proprietà, quasi 5 punti in più dal 2019",
-      "title_it": "In Italia 77,1% cittadini vive in casa di proprietà, quasi 5 punti in più dal 2019",
-      "content_hash": "97b22a7710741b2e",
-      "title_tokens": "2019 casa cittadini italia proprietà punti quasi vive",
-      "all_tokens": "2010 2019 casa case cittadini diminuiti eurostat italia paese prezzi proprietà punti quasi unico vive",
-      "update_count": 0
+      "title_it": "Italiani sempre più proprietari di casa, ai massimi dal 2004",
+      "content_hash": "6d8e96e1b7a4355f",
+      "title_tokens": "2004 2019 casa cittadini italia italiani massimi proprietari proprietà punti quasi vive",
+      "all_tokens": "2004 2010 2019 casa case cittadini diminuiti eurostat gennaio italia italiani massimi obbligo paese possiede prezzi proprietari proprietà punti quasi riscaldamento telelettura unico vive",
+      "update_count": 1
     },
     {
       "key": "a1e07db57ec1275b",
