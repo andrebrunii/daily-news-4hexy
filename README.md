@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Sabato 26 Dicembre 2026
-### «La Russia riprende gli attacchi in tutta l’Ucraina dopo la fine; Giappone, via libera a cifra record di 77,3 miliardi per la difesa · Media statali cinesi: l'Amministrazione nazionale cinese dei dati»
+### «La Russia riprende gli attacchi in tutta l’Ucraina dopo la fine; La Finlandia accusa la Russia di una nuova violazione dello spazio · Media statali cinesi: l'Amministrazione nazionale cinese dei dati»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-26 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Brasile, il legale del figlio di Lula sarà ministro della Giustizia](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/brasile-il-legale-del-figlio-di-lula-sara-ministro-della-giustizia_cc482972-1150-4235-bbbc-bcbfaa9a46f5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Marco Aurélio de Carvalho scelto dal presidente per il suo quarto mandato
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [La Finlandia accusa la Russia di una nuova violazione dello spazio aereo, pochi giorni dopo aver abbattuto un sospetto missile](https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il ministro della Difesa finlandese ha affermato di aver preso sul serio la "sospetta violazione territoriale" e che è stata avviata un'indagine.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🌍 Geopolitica & Mondo` [Autorità saudite, 2 morti e 24 feriti a Riad dopo intercettazione missile Houthi](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/autorita-saudite-2-morti-e-24-feriti-a-riad-dopo-intercettazione-missile-houthi_ef419d7a-72cb-4c9a-a18a-c61aae5562c9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🌍 Geopolitica & Mondo` [Esercito Yemen, 7 morti e 60 feriti in raid Houthi su scuola con sfollati a Taiz](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/esercito-yemen-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_f02aeab0-b933-4150-bccd-cca6abccb6fd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-26 15:00 CET`_

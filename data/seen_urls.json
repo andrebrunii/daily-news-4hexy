@@ -730,7 +730,11 @@
     "c7ff0aada1e316c2": "2026-12-26",
     "246fe7882ece8ad0": "2026-12-26",
     "1ea2f48a1bfad71b": "2026-12-26",
-    "4ff2e7db3e2a4148": "2026-12-26"
+    "4ff2e7db3e2a4148": "2026-12-26",
+    "e1eb9b8906940cd1": "2026-12-26",
+    "2c0f6bfa53bf926b": "2026-12-26",
+    "acc67557fb561de7": "2026-12-26",
+    "e47886a65ddfa6ac": "2026-12-26"
   },
   "stories": [
     {
@@ -10026,6 +10030,58 @@
       "content_hash": "de44e92b93f9c4ee",
       "title_tokens": "africa alimenta amore blind bride cieco debate dibattito fuels love pagamento paying prezzo prices south sposa sudafrica",
       "all_tokens": "africa alcuni alimenta amore argue blind bride cieco debate dibattito donne far feeling fuels leave lobola love others owned pagamento pagare part paying possedute prezzo prices sentire sostengono south sposa sudafrica tradition tradizione women",
+      "update_count": 0
+    },
+    {
+      "key": "e1eb9b8906940cd1",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/brasile-il-legale-del-figlio-di-lula-sara-ministro-della-giustizia_cc482972-1150-4235-bbbc-bcbfaa9a46f5.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 16:00 CET",
+      "published_iso": "2026-12-26T16:00:00",
+      "title_orig": "Brasile, il legale del figlio di Lula sarà ministro della Giustizia",
+      "title_it": "Brasile, il legale del figlio di Lula sarà ministro della Giustizia",
+      "content_hash": "871f8cd3aae7386d",
+      "title_tokens": "brasile figlio giustizia legale lula ministro",
+      "all_tokens": "aurélio brasile carvalho figlio giustizia legale lula mandato marco ministro presidente quarto scelto",
+      "update_count": 0
+    },
+    {
+      "key": "2c0f6bfa53bf926b",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 16:00 CET",
+      "published_iso": "2026-12-26T16:00:00",
+      "title_orig": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "title_it": "La Finlandia accusa la Russia di una nuova violazione dello spazio aereo, pochi giorni dopo aver abbattuto un sospetto missile",
+      "content_hash": "9f1582f32c448814",
+      "title_tokens": "abbattuto accusa accuses aereo airspace aver days down finland finlandia missile russia shooting sospetto spazio suspected violation violazione",
+      "all_tokens": "abbattuto accusa accuses aereo affermato airspace aver avviata days defence difesa down finland finlandese finlandia indagine investigation launched minister ministro missile preso russia serio seriously shooting sospetta sospetto spazio suspected territorial territoriale violation violazione",
+      "update_count": 0
+    },
+    {
+      "key": "acc67557fb561de7",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/autorita-saudite-2-morti-e-24-feriti-a-riad-dopo-intercettazione-missile-houthi_ef419d7a-72cb-4c9a-a18a-c61aae5562c9.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 16:00 CET",
+      "published_iso": "2026-12-26T16:00:00",
+      "title_orig": "Autorità saudite, 2 morti e 24 feriti a Riad dopo intercettazione missile Houthi",
+      "title_it": "Autorità saudite, 2 morti e 24 feriti a Riad dopo intercettazione missile Houthi",
+      "content_hash": "698e61f9fdef13e5",
+      "title_tokens": "autorità feriti houthi intercettazione missile morti riad saudite",
+      "all_tokens": "autorità feriti houthi intercettazione missile morti riad saudite",
+      "update_count": 0
+    },
+    {
+      "key": "e47886a65ddfa6ac",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/esercito-yemen-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_f02aeab0-b933-4150-bccd-cca6abccb6fd.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 16:00 CET",
+      "published_iso": "2026-12-26T16:00:00",
+      "title_orig": "Esercito Yemen, 7 morti e 60 feriti in raid Houthi su scuola con sfollati a Taiz",
+      "title_it": "Esercito Yemen, 7 morti e 60 feriti in raid Houthi su scuola con sfollati a Taiz",
+      "content_hash": "7ed51017fb8d3762",
+      "title_tokens": "esercito feriti houthi morti raid scuola sfollati taiz yemen",
+      "all_tokens": "esercito feriti houthi morti raid scuola sfollati taiz yemen",
       "update_count": 0
     }
   ]
