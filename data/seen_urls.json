@@ -734,7 +734,10 @@
     "e1eb9b8906940cd1": "2026-12-26",
     "2c0f6bfa53bf926b": "2026-12-26",
     "acc67557fb561de7": "2026-12-26",
-    "e47886a65ddfa6ac": "2026-12-26"
+    "e47886a65ddfa6ac": "2026-12-26",
+    "bdc5b61a015be488": "2026-12-26",
+    "ba91b17a13193214": "2026-12-26",
+    "ce2d7ec3f75ecf1f": "2026-12-26"
   },
   "stories": [
     {
@@ -8930,15 +8933,15 @@
     {
       "key": "28b04851077aac53",
       "url_norm": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-      "date": "2026-12-25",
-      "published_at": "2026-12-25 18:00 CET",
-      "published_iso": "2026-12-25T18:00:00",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 17:00 CET",
+      "published_iso": "2026-12-26T17:00:00",
       "title_orig": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "title_it": "Le tempeste negli Stati Uniti lasciano oltre 200.000 persone senza elettricità e interrompono i viaggi il giorno di Natale",
-      "content_hash": "9694117e1fbd872e",
-      "title_tokens": "000 200 christmas disrupted elettricità interrompono lasciano leave natale persone power storms tempeste travel uniti viaggi without",
-      "all_tokens": "000 200 239 350 500 cancellati cancelled centinaia christmas circa clienti coast colpito corrente costa customers delayed disrupted east elettrica elettricità est far finora flights hardest hit hundreds interrompono lasciano leave lost mainly natale nord northeast orientale others perso persone power ritardati soprattutto storms tempeste travel uniti viaggi voli without",
-      "update_count": 1
+      "title_it": "US storm continues to disrupt holiday travel",
+      "content_hash": "68f6c02c5a56642c",
+      "title_tokens": "000 200 christmas continues disrupt disrupted elettricità holiday interrompono lasciano leave natale persone power storm storms tempeste travel uniti viaggi without",
+      "all_tokens": "000 200 239 350 500 cancellati cancellations cancelled centinaia christmas circa clienti coast colpito continue continues corrente costa customers delayed delays disrupt disrupted east elettrica elettricità est far finora flight flights hardest hit holiday hundreds interrompono lasciano leave lost mainly morning natale nord northeast orientale others perso persone power ritardati saturday soprattutto storm storms tempeste travel uniti viaggi voli without",
+      "update_count": 2
     },
     {
       "key": "5dff70da8093488e",
@@ -9867,14 +9870,14 @@
       "key": "e9c2726f85d3dca9",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
       "date": "2026-12-26",
-      "published_at": "2026-12-26 12:00 CET",
-      "published_iso": "2026-12-26T12:00:00",
+      "published_at": "2026-12-26 17:00 CET",
+      "published_iso": "2026-12-26T17:00:00",
       "title_orig": "Díaz-Canel: \"Se qualcuno fa un passo falso con Cuba troverà l'inferno\"",
       "title_it": "Díaz-Canel: \"Se qualcuno fa un passo falso con Cuba troverà l'inferno\"",
-      "content_hash": "8ea268a227fc6268",
+      "content_hash": "85f908eee9b8ad83",
       "title_tokens": "canel cuba díaz falso inferno passo qualcuno troverà",
-      "all_tokens": "allerta canel cuba durante díaz falso festività inferno invitata passo popolazione qualcuno restare troverà",
-      "update_count": 0
+      "all_tokens": "abbastanza allerta canel cuba durante díaz falso festività guerre inferno intervento invitata maga passo popolazione qualcuno restare troverà viste",
+      "update_count": 1
     },
     {
       "key": "83e42d007bf10d17",
@@ -10082,6 +10085,32 @@
       "content_hash": "7ed51017fb8d3762",
       "title_tokens": "esercito feriti houthi morti raid scuola sfollati taiz yemen",
       "all_tokens": "esercito feriti houthi morti raid scuola sfollati taiz yemen",
+      "update_count": 0
+    },
+    {
+      "key": "ba91b17a13193214",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/26/ansaldo-energia-conferma-negoziato-per-acquisizione-franco-tosi_c2e9357b-73c8-460c-9653-b24ca2658a62.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 17:00 CET",
+      "published_iso": "2026-12-26T17:00:00",
+      "title_orig": "Ansaldo Energia conferma negoziato per acquisizione Franco Tosi",
+      "title_it": "Ansaldo Energia conferma negoziato per acquisizione Franco Tosi",
+      "content_hash": "bed5e1b22cc72431",
+      "title_tokens": "acquisizione ansaldo conferma energia franco negoziato tosi",
+      "all_tokens": "acquisizione ansaldo conferma energia franco industria italiana meccanica negoziato operazione strategia tosi",
+      "update_count": 0
+    },
+    {
+      "key": "ce2d7ec3f75ecf1f",
+      "url_norm": "https://www.techmeme.com/261226/p7",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 17:00 CET",
+      "published_iso": "2026-12-26T17:00:00",
+      "title_orig": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+      "title_it": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+      "content_hash": "f3fda1f0e57d652a",
+      "title_tokens": "360 advice chats claude dropped gave gemini gpt guardian ian initial medical patients pushed safe sample simulated study",
+      "all_tokens": "360 advice chats claude dropped found gave gemini gpt guardian ian initial medical models patients positions prompted provided pushed resisted reverted safe sample several simulated study tests unsafe users using",
       "update_count": 0
     }
   ]
