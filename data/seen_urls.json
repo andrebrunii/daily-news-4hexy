@@ -753,7 +753,11 @@
     "d0dd5f31b55bf414": "2026-12-26",
     "fbbb51ec3d575e8e": "2026-12-26",
     "f2733ef79160c2b3": "2026-12-26",
-    "e25870293ba68096": "2026-12-26"
+    "e25870293ba68096": "2026-12-26",
+    "b541814bf58b2074": "2026-12-26",
+    "55e8d84cde3ae89b": "2026-12-26",
+    "f65dcec4467af626": "2026-12-26",
+    "0b8999f22e95904f": "2026-12-26"
   },
   "stories": [
     {
@@ -10296,6 +10300,58 @@
       "content_hash": "85a39b4c6603d5a7",
       "title_tokens": "alto attacco centro colpito esponente hezbollah idf libano",
       "all_tokens": "alto appena attacco beirut capitale centro colpito eliminare esponente hezbollah idf imminente libano minaccia sud",
+      "update_count": 0
+    },
+    {
+      "key": "b541814bf58b2074",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 22:00 CET",
+      "published_iso": "2026-12-26T22:00:00",
+      "title_orig": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "title_it": "Le proteste di Hezbollah colpiscono nuovamente l'aeroporto dopo la pausa natalizia a Beirut",
+      "content_hash": "0848f669a13f11f6",
+      "title_tokens": "aeroporto again airport beirut christmas colpiscono hezbollah hit natalizia nuovamente pausa pause proteste protests",
+      "all_tokens": "aeroporto again airport beirut bloccate blocked cases christmas colpiscono drag government governo hezbollah hit natalizia nuovamente once pausa pause peggiore proteste protests roads scontro showdown strade trascinare travellers ultimi viaggiatori worst",
+      "update_count": 0
+    },
+    {
+      "key": "55e8d84cde3ae89b",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/netanyahu-il-governo-eisenkot-si-sta-muovendo-verso-una-dittatura-come-in-iran_b2845252-53a6-4ef8-a243-5df075073ae1.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 22:00 CET",
+      "published_iso": "2026-12-26T22:00:00",
+      "title_orig": "Netanyahu, 'il governo Eisenkot si sta muovendo verso una dittatura come in Iran'",
+      "title_it": "Netanyahu, 'il governo Eisenkot si sta muovendo verso una dittatura come in Iran'",
+      "content_hash": "f019a7618e67a525",
+      "title_tokens": "dittatura eisenkot governo iran muovendo netanyahu sta",
+      "all_tokens": "censurare democrazia dittatura eisenkot governo grandi iran media muovendo nemici netanyahu social sta vuole",
+      "update_count": 0
+    },
+    {
+      "key": "f65dcec4467af626",
+      "url_norm": "https://www.techmeme.com/261226/p9",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 22:00 CET",
+      "published_iso": "2026-12-26T22:00:00",
+      "title_orig": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+      "title_it": "L’intelligenza artificiale ha segnato la fine di un’era: i fossati software, i vecchi IDE, i middleware come SwiftUI sono finiti; l'open source sta morendo; l’industria del software toccherà il fondo (Steven Troughton-Smith/High Caffeine...)",
+      "content_hash": "4fbc3cbd19b81e12",
+      "title_tokens": "artificiale bottom brought caffeine dying end fall fine finiti fondo fossati high ide ides industria industry intelligenza like middleware moats morendo open segnato smith software source sta steven swiftui toccherà troughton vecchi",
+      "all_tokens": "artificiale bottom brought cadrà caffeine catch content durante dying end fall festività fine finiti fondo fossati games giochi high holiday ide ides industria industry intelligenza libero like middleware missed moats morendo natalizie open perso prendermi recuperare season segnato smith software source sta steven swiftui tempo tend tendo toccherà traditionally tradizionalmente troughton vecchi",
+      "update_count": 0
+    },
+    {
+      "key": "0b8999f22e95904f",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/sorpresa-a-rio-una-russa-tra-le-concorrenti-a-regina-del-carnevale_227671bb-6fe7-4e7c-9fbf-cebb1878c5dd.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 22:00 CET",
+      "published_iso": "2026-12-26T22:00:00",
+      "title_orig": "Sorpresa a Rio, una russa tra le concorrenti a regina del Carnevale",
+      "title_it": "Sorpresa a Rio, una russa tra le concorrenti a regina del Carnevale",
+      "content_hash": "819169e85e1936b9",
+      "title_tokens": "carnevale concorrenti regina rio russa sorpresa",
+      "all_tokens": "balla carnevale concorrenti diventati regina rio russa samba social sorpresa subito video virali",
       "update_count": 0
     }
   ]
