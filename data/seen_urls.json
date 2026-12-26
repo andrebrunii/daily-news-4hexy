@@ -714,7 +714,11 @@
     "9579ad4bb5ef0202": "2026-12-26",
     "d39e7a990e5bcf6c": "2026-12-26",
     "75cd41f551a1fe6d": "2026-12-26",
-    "cd9634f0575f4258": "2026-12-26"
+    "cd9634f0575f4258": "2026-12-26",
+    "4128ee629ad0da8d": "2026-12-26",
+    "6f72b4c1dd565d4a": "2026-12-26",
+    "a4bed1f66b52f098": "2026-12-26",
+    "e9c2726f85d3dca9": "2026-12-26"
   },
   "stories": [
     {
@@ -9802,6 +9806,58 @@
       "content_hash": "10322c7cde992faa",
       "title_tokens": "avanzi domina riciclano risparmio stefano",
       "all_tokens": "avanzi cibo consumati domina euro indagine mezzo miliardo pietanze riciclano risparmio stefano",
+      "update_count": 0
+    },
+    {
+      "key": "4128ee629ad0da8d",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/brasile-san-paolo-registra-il-suo-natale-piu-caldo-di-sempre_f1e59b6c-0758-4134-a728-f29314c886b5.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 12:00 CET",
+      "published_iso": "2026-12-26T12:00:00",
+      "title_orig": "Brasile, San Paolo registra il suo Natale più caldo di sempre",
+      "title_it": "Brasile, San Paolo registra il suo Natale più caldo di sempre",
+      "content_hash": "6de881235574329d",
+      "title_tokens": "brasile caldo natale paolo registra san",
+      "all_tokens": "afa allerta brasile caldo gradi natale paolo record registra rio san segnati ultimi",
+      "update_count": 0
+    },
+    {
+      "key": "6f72b4c1dd565d4a",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 12:00 CET",
+      "published_iso": "2026-12-26T12:00:00",
+      "title_orig": "Japan's defence minister admits failures over soldier's death",
+      "title_it": "Il ministro della Difesa giapponese ammette i fallimenti per la morte del soldato",
+      "content_hash": "5b5b1f925f9fb090",
+      "title_tokens": "admits ammette death defence difesa failures fallimenti giapponese japan minister ministro morte soldato soldier",
+      "all_tokens": "addestramento admits allegedly ammette beaten case death defence difesa durante failures fallimenti giappone giapponese giovane japan minister ministro morte picchiato sconvolto session sessione shocked soldato soldier training young",
+      "update_count": 0
+    },
+    {
+      "key": "a4bed1f66b52f098",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/26/da-gennaio-nuove-norme-per-banche-extra-ue-in-italia-dovranno-aprire-una_d51dbbf9-e349-412a-8afe-5645bf148609.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 12:00 CET",
+      "published_iso": "2026-12-26T12:00:00",
+      "title_orig": "Da gennaio nuove norme per banche extra Ue in Italia, dovranno aprire una succursale",
+      "title_it": "Da gennaio nuove norme per banche extra Ue in Italia, dovranno aprire una succursale",
+      "content_hash": "1c73bcc5657e8a33",
+      "title_tokens": "aprire banche dovranno extra gennaio italia norme succursale",
+      "all_tokens": "aprire banche bankitalia disposizioni dovranno effetto europee extra gennaio italia liquidità norme regole stretta succursale",
+      "update_count": 0
+    },
+    {
+      "key": "e9c2726f85d3dca9",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26 12:00 CET",
+      "published_iso": "2026-12-26T12:00:00",
+      "title_orig": "Díaz-Canel: \"Se qualcuno fa un passo falso con Cuba troverà l'inferno\"",
+      "title_it": "Díaz-Canel: \"Se qualcuno fa un passo falso con Cuba troverà l'inferno\"",
+      "content_hash": "8ea268a227fc6268",
+      "title_tokens": "canel cuba díaz falso inferno passo qualcuno troverà",
+      "all_tokens": "allerta canel cuba durante díaz falso festività inferno invitata passo popolazione qualcuno restare troverà",
       "update_count": 0
     }
   ]

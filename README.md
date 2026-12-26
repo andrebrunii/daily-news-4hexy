@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Sabato 26 Dicembre 2026
-### «Giappone, via libera a cifra record di 77,3 miliardi per la difesa; Gli Stati Uniti intensificano la pressione su Cuba con nave da guerra · Si prevede che il chip crunch peggiorerà nel 2027 mentre Trump»
+### «La Russia riprende gli attacchi in tutta l’Ucraina dopo la fine; Giappone, via libera a cifra record di 77,3 miliardi per la difesa · Media statali cinesi: l'Amministrazione nazionale cinese dei dati»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--26_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-26 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Brasile, San Paolo registra il suo Natale più caldo di sempre](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/brasile-san-paolo-registra-il-suo-natale-piu-caldo-di-sempre_f1e59b6c-0758-4134-a728-f29314c886b5.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Segnati 36,6 gradi, record degli ultimi 83 anni. Allerta afa anche a Rio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Il ministro della Difesa giapponese ammette i fallimenti per la morte del soldato](https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il caso di un giovane soldato picchiato a morte durante una sessione di addestramento ha sconvolto il Giappone.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `💶 Macro & Finanza UE` [Da gennaio nuove norme per banche extra Ue in Italia, dovranno aprire una succursale](https://www.ansa.it/sito/notizie/economia/2026/12/26/da-gennaio-nuove-norme-per-banche-extra-ue-in-italia-dovranno-aprire-una_d51dbbf9-e349-412a-8afe-5645bf148609.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Effetto regole europee e disposizioni Bankitalia, stretta su liquidità
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🌍 Geopolitica & Mondo` [Díaz-Canel: "Se qualcuno fa un passo falso con Cuba troverà l'inferno"](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La popolazione è invitata a "restare in allerta" anche durante le festività
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-26 11:00 CET`_
