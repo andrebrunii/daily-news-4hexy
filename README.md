@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 27 Dicembre 2026
 ### «Cuba si prepara a un possibile attacco statunitense; Le persone migranti bloccate a Ceuta stanno cercando di raggiungere · Esperti del settore: gruppi di risposta informatica come CrowdStrike»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--27_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-67-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--27_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-71-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-27 18:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [La neve e la pioggia record dell'Himalaya aumentano il rischio di valanghe e smottamenti](https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Almeno 12 persone sono morte nella regione nelle ultime 48 ore, e gli esperti collegano El Niño alle precipitazioni più intense.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Libano, 3 morti nel raid che ieri ha ucciso il comandante di Hezbollah Abu Issa](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/libano-3-morti-nel-raid-che-ieri-ha-ucciso-il-comandante-di-hezbollah-abu_b33a539a-d4d6-4b27-a463-fec06716203b.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-27 09:00 CET).
+  - 📌 **Sintesi:** 'Due i feriti, un bambino e sua madre'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Google sta implementando misure di salvaguardia per impedire a Gemini Carbon e Neon di contribuire a violare la crittografia ampiamente utilizzata e proibirà esplicitamente tale utilizzo nella sua politica (Google DeepMind)](https://www.techmeme.com/261227/p9#a261227p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Google DeepMind: Google sta adottando misure di salvaguardia per impedire a Gemini Carbon e Neon di contribuire a violare la crittografia ampiamente utilizzata e proibirà esplicitamente tale utilizzo nella sua politica - Prevenire l'uso di Gemini per violare schemi crittografici ampiamente utilizzati - La crittografia moderna è alla base della sicurezza di Internet...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `💶 Macro & Finanza UE` [Fondazione Fincantieri pubblica secondo volume della Storia della navalmeccanica](https://www.ansa.it/sito/notizie/economia/2026/12/27/fondazione-fincantieri-pubblica-secondo-volume-della-storia-della-navalmeccanica_f06ec93f-ede4-42b8-830a-0edf7a4c3416.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Dal primo conflitto mondiale alla crisi del '29 (1914-1932), edito da Laterza
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-27 17:00 CET`_

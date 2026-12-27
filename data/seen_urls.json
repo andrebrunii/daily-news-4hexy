@@ -718,7 +718,11 @@
     "cdd9da2c96e933e2": "2026-12-27",
     "17399cff2c924f1d": "2026-12-27",
     "65707eb116757a85": "2026-12-27",
-    "8c4b6f911a6cf8b8": "2026-12-27"
+    "8c4b6f911a6cf8b8": "2026-12-27",
+    "292e577706d4096e": "2026-12-27",
+    "d712caae2323b77b": "2026-12-27",
+    "54207c6159d90443": "2026-12-27",
+    "567d6c8385263c78": "2026-12-27"
   },
   "stories": [
     {
@@ -9383,14 +9387,14 @@
       "key": "e071b5ae556fa017",
       "url_norm": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 09:00 CET",
-      "published_iso": "2026-12-27T09:00:00",
+      "published_at": "2026-12-27 18:00 CET",
+      "published_iso": "2026-12-27T18:00:00",
       "title_orig": "Israeli military kills Hezbollah commander, group says",
-      "title_it": "L'esercito israeliano uccide il comandante di Hezbollah, dice il gruppo",
-      "content_hash": "457562fc20efeed4",
-      "title_tokens": "comandante commander esercito group gruppo hezbollah israeli israeliano kills military uccide",
-      "all_tokens": "abu ali attacco comandante commander completo detto esercito full group gruppo hezbollah israeli israeliano issa killed kills lebanon libano militare military mohammed monte mount name nome sharf strike uccide ucciso",
-      "update_count": 0
+      "title_it": "Libano, 3 morti nel raid che ieri ha ucciso il comandante di Hezbollah Abu Issa",
+      "content_hash": "c54349d0ebc04842",
+      "title_tokens": "abu comandante commander esercito group gruppo hezbollah israeli israeliano issa kills libano military morti raid uccide ucciso",
+      "all_tokens": "abu ali attacco bambino comandante commander completo detto due esercito feriti full group gruppo hezbollah israeli israeliano issa killed kills lebanon libano madre militare military mohammed monte morti mount name nome raid sharf strike uccide ucciso",
+      "update_count": 1
     },
     {
       "key": "963f45f2f70a1cce",
@@ -9754,6 +9758,45 @@
       "content_hash": "2566e52b199c5c08",
       "title_tokens": "bilancio blindata commissione esame lavori manovra",
       "all_tokens": "bilancio blindata commissione emendamenti esame lavori manovra presentazione termine",
+      "update_count": 0
+    },
+    {
+      "key": "292e577706d4096e",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 18:00 CET",
+      "published_iso": "2026-12-27T18:00:00",
+      "title_orig": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "title_it": "La neve e la pioggia record dell'Himalaya aumentano il rischio di valanghe e smottamenti",
+      "content_hash": "e26927d5481ee63e",
+      "title_tokens": "aumentano avalanches dell himalaya himalayan landslides neve pioggia rain raises record rischio smottamenti snow threat valanghe",
+      "all_tokens": "almeno aumentano avalanches collegano dell died esperti experts heavier himalaya himalayan hours intense landslides least linking morte neve niño past people persone pioggia precipitation precipitazioni rain raises record region regione rischio smottamenti snow threat ultime valanghe",
+      "update_count": 0
+    },
+    {
+      "key": "54207c6159d90443",
+      "url_norm": "https://www.techmeme.com/261227/p9",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 18:00 CET",
+      "published_iso": "2026-12-27T18:00:00",
+      "title_orig": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+      "title_it": "Google sta implementando misure di salvaguardia per impedire a Gemini Carbon e Neon di contribuire a violare la crittografia ampiamente utilizzata e proibirà esplicitamente tale utilizzo nella sua politica (Google DeepMind)",
+      "content_hash": "ab822304aeff57b3",
+      "title_tokens": "ampiamente break carbon contribuire crittografia cryptography deepmind esplicitamente explicitly gemini google helping impedire implementando misure neon policy politica prohibit proibirà rolling safeguards salvaguardia sta stop tale used utilizzata utilizzo violare widely",
+      "all_tokens": "adottando ampiamente base break breaking carbon contribuire crittografia crittografici cryptographic cryptography deepmind esplicitamente explicitly gemini google helping impedire implementando internet misure modern moderna neon policy politica prevenire preventing prohibit proibirà rolling safeguards salvaguardia schemes schemi security sicurezza sta stop tale underpins used uso utilizzata utilizzati utilizzo violare widely",
+      "update_count": 0
+    },
+    {
+      "key": "567d6c8385263c78",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/27/fondazione-fincantieri-pubblica-secondo-volume-della-storia-della-navalmeccanica_f06ec93f-ede4-42b8-830a-0edf7a4c3416.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 18:00 CET",
+      "published_iso": "2026-12-27T18:00:00",
+      "title_orig": "Fondazione Fincantieri pubblica secondo volume della Storia della navalmeccanica",
+      "title_it": "Fondazione Fincantieri pubblica secondo volume della Storia della navalmeccanica",
+      "content_hash": "5bc735ad37fd5bb9",
+      "title_tokens": "fincantieri fondazione navalmeccanica pubblica storia volume",
+      "all_tokens": "1914 1932 conflitto crisi edito fincantieri fondazione laterza mondiale navalmeccanica primo pubblica storia volume",
       "update_count": 0
     }
   ]
