@@ -691,7 +691,10 @@
     "963f45f2f70a1cce": "2026-12-27",
     "5ca0ec0e933c5274": "2026-12-27",
     "95d1a2e60fd501ed": "2026-12-27",
-    "8684ebbb303578a5": "2026-12-27"
+    "8684ebbb303578a5": "2026-12-27",
+    "a6da625d080e9ab9": "2026-12-27",
+    "d83d1c2665441e41": "2026-12-27",
+    "ee07f9f4aeee4d77": "2026-12-27"
   },
   "stories": [
     {
@@ -9005,14 +9008,14 @@
       "key": "b541814bf58b2074",
       "url_norm": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 01:00 CET",
-      "published_iso": "2026-12-27T01:00:00",
+      "published_at": "2026-12-27 11:00 CET",
+      "published_iso": "2026-12-27T11:00:00",
       "title_orig": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "title_it": "Beirut sospende tutti i voli mentre le proteste bloccano nuovamente le strade dopo la pausa natalizia",
-      "content_hash": "e6f6050e1aade0fa",
-      "title_tokens": "aeroporto again airport beirut bloccano block christmas colpiscono flights hezbollah hit natalizia nuovamente pausa pause proteste protests roads sospende strade suspends voli",
-      "all_tokens": "aeroporto again airport bagagli beirut bloccano bloccate block blocked cases christmas colpiscono costretti drag flights foot forced government governo hezbollah hit luggage natalizia nuovamente once pausa pause peggiore piedi proteste protests roads scontro showdown sospende strade suspends trascinare travellers ultimi viaggiatori voli worst",
-      "update_count": 1
+      "title_it": "I voli a Beirut riprendono dopo che le proteste di piazza hanno interrotto i viaggi aerei",
+      "content_hash": "720c6c8b7074b8c2",
+      "title_tokens": "aerei aeroporto again air airport beirut bloccano block christmas colpiscono flights hezbollah hit interrotto natalizia nuovamente pausa pause piazza proteste protests resume riprendono roads sospende stopped strade street suspends travel viaggi voli",
+      "all_tokens": "aerei aeroporto again air airport bagagli beirut bloccano bloccate block blocked cases christmas colpiscono costretti drag flights foot forced government governo hezbollah hit interrotto luggage natalizia nuovamente once pausa pause peggiore piazza piedi proteste protests resume riprendono roads scontro showdown sospende stopped strade street suspends trascinare travel travellers ultimi viaggi viaggiatori voli worst",
+      "update_count": 2
     },
     {
       "key": "55e8d84cde3ae89b",
@@ -9304,14 +9307,14 @@
       "key": "8c12ccedbe803d69",
       "url_norm": "https://www.techmeme.com/261227/p5",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 08:00 CET",
-      "published_iso": "2026-12-27T08:00:00",
+      "published_at": "2026-12-27 11:00 CET",
+      "published_iso": "2026-12-27T11:00:00",
       "title_orig": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
       "title_it": "Caixin: gli hacker hanno utilizzato strumenti di intelligenza artificiale per attaccare conti di regolamento collegati a oltre 50 istituti di pagamento cinesi di terze parti, con una società che ha perso diversi milioni di yuan (Bloomberg)",
-      "content_hash": "c5c09459eb67dde1",
+      "content_hash": "e4f001277d716475",
       "title_tokens": "accounts artificiale attaccare attack bloomberg caixin chinese cinesi collegati company conti diversi hacker hackers institutions intelligenza istituti linked losing milioni million pagamento party payment perso regolamento settlement several società strumenti terze third tools used utilizzato yuan",
-      "all_tokens": "accounts artificiale attaccare attaccato attack attacked bloomberg caixin china chinese cina cinesi collegati company conti diversi hacker hackers institutions intelligenza istituti linked losing milioni million pagamento party payment perso regolamento settlement several società strumenti terze third tools used using utilizzano utilizzato yuan",
-      "update_count": 0
+      "all_tokens": "accounts across artificiale asia attaccare attaccato attack attacked bloomberg caixin china chinese cina cinesi collegati company conti data dati diversi durante festivo fine giapponese government governo hacker hackers holiday institutions intelligenza istituti japanese linked losing milioni million obiettivi pagamento party payment perso regolamento settimana settlement several sistemi società strumenti systems targets terze third tools tutta used using utilizzano utilizzato weekend yuan",
+      "update_count": 1
     },
     {
       "key": "8d56e319c6fe13f3",
@@ -9402,6 +9405,32 @@
       "content_hash": "1cbe79e1ec75c8b6",
       "title_tokens": "attacco avverte capodanno colpita entrp fabbrica massiccio morti raid russa russo ucraina zelensky",
       "all_tokens": "attacchi attacco avverte briansk capodanno cessate colpita componenti denuncia dicembre droni entrp fabbrica forze fuoco gennaio massiccio militari morti oltreconfine piani presidente previsto raid russa russe russi russo sull tre ucraina ucraine ucraino zelensky",
+      "update_count": 0
+    },
+    {
+      "key": "a6da625d080e9ab9",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/urne-aperte-per-le-elezioni-presidenziali-in-serbia_da886ee1-8c8f-4054-82cb-1537f782d1b3.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 11:00 CET",
+      "published_iso": "2026-12-27T11:00:00",
+      "title_orig": "Urne aperte per le elezioni presidenziali in Serbia",
+      "title_it": "Urne aperte per le elezioni presidenziali in Serbia",
+      "content_hash": "ed4457f464ceab12",
+      "title_tokens": "aperte elezioni presidenziali serbia urne",
+      "all_tokens": "aperte elezioni movimento presidenziali protagonista serbia studenti urne vede voto",
+      "update_count": 0
+    },
+    {
+      "key": "ee07f9f4aeee4d77",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/kiev-blackout-nella-capitale-e-in-altre-6-regioni-a-causa-degli-attacchi-russi_a83b3c0a-0b01-4ceb-bfe0-b795cee13c9f.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 11:00 CET",
+      "published_iso": "2026-12-27T11:00:00",
+      "title_orig": "Kiev, 'blackout nella capitale e in altre 6 regioni a causa degli attacchi russi'",
+      "title_it": "Kiev, 'blackout nella capitale e in altre 6 regioni a causa degli attacchi russi'",
+      "content_hash": "87110573a4aeee4a",
+      "title_tokens": "attacchi blackout capitale causa kiev regioni russi",
+      "all_tokens": "attacchi blackout capitale causa dell energia kiev ministero regioni riferisce russi ucraino",
       "update_count": 0
     }
   ]

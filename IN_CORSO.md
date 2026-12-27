@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 27 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--27-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--27-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,24 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-27 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Urne aperte per le elezioni presidenziali in Serbia](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/urne-aperte-per-le-elezioni-presidenziali-in-serbia_da886ee1-8c8f-4054-82cb-1537f782d1b3.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il voto vede protagonista il movimento degli studenti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [I voli a Beirut riprendono dopo che le proteste di piazza hanno interrotto i viaggi aerei](https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-27 01:00 CET).
+  - 📌 **Sintesi:** I viaggiatori sono stati costretti a trascinare i bagagli a piedi nel peggiore scontro tra Hezbollah e il governo degli ultimi anni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` `🔄 AGGIORNAMENTO` [Caixin: gli hacker hanno utilizzato strumenti di intelligenza artificiale per attaccare conti di regolamento collegati a oltre 50 istituti di pagamento cinesi di terze parti, con una società che ha perso diversi milioni di yuan (Bloomberg)](https://www.techmeme.com/261227/p5#a261227p5)** — *(Techmeme)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-27 08:00 CET).
+  - 📌 **Sintesi:** Bloomberg : Caixin: gli hacker hanno utilizzato strumenti di intelligenza artificiale per attaccare conti di regolamento collegati a oltre 50 istituti di pagamento cinesi di terze parti, con una società che ha perso diversi milioni di yuan — Dai sistemi di pagamento cinesi ai dati del governo giapponese, gli hacker hanno attaccato nuovi obiettivi durante il fine settimana festivo in tutta l'Asia...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🌍 Geopolitica & Mondo` [Kiev, 'blackout nella capitale e in altre 6 regioni a causa degli attacchi russi'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/kiev-blackout-nella-capitale-e-in-altre-6-regioni-a-causa-degli-attacchi-russi_a83b3c0a-0b01-4ceb-bfe0-b795cee13c9f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo riferisce il ministero dell'Energia ucraino
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-27 10:00 CET`_
