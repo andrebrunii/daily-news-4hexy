@@ -2,7 +2,7 @@
   "current_date": "2026-12-27",
   "target_edition_date": "2026-12-27",
   "last_published_edition_date": "2026-12-26",
-  "last_slot_iso": "2026-12-27T04:00:00",
+  "last_slot_iso": "2026-12-27T05:00:00",
   "top10_published_date": "2026-12-26",
   "top10_published_at_str": "26/12/2026 alle ore 20:00 CET",
   "top_5_core": [],
@@ -541,6 +541,11 @@
     {
       "hour_label": "04:00 CET",
       "timestamp_str": "2026-12-27 04:00 CET",
+      "items": []
+    },
+    {
+      "hour_label": "05:00 CET",
+      "timestamp_str": "2026-12-27 05:00 CET",
       "items": []
     }
   ]
