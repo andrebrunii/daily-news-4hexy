@@ -683,7 +683,11 @@
     "57c0a44a71897a4c": "2026-12-27",
     "c25f206840f5e434": "2026-12-27",
     "8c12ccedbe803d69": "2026-12-27",
-    "8d56e319c6fe13f3": "2026-12-27"
+    "8d56e319c6fe13f3": "2026-12-27",
+    "bbe4d2692a817341": "2026-12-27",
+    "1938238c16041f58": "2026-12-27",
+    "545d337a3c2ca6e9": "2026-12-27",
+    "e071b5ae556fa017": "2026-12-27"
   },
   "stories": [
     {
@@ -9244,14 +9248,14 @@
       "key": "b233d216efcbe0ac",
       "url_norm": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 06:00 CET",
-      "published_iso": "2026-12-27T06:00:00",
+      "published_at": "2026-12-27 09:00 CET",
+      "published_iso": "2026-12-27T09:00:00",
       "title_orig": "People killed in crush at Cameroon stadium before Tiakola concert",
-      "title_it": "Persone uccise in uno scontro allo stadio del Camerun prima del concerto di Tiakola",
-      "content_hash": "57c0ee14beec73fc",
-      "title_tokens": "cameroon camerun concert concerto crush killed people persone scontro stadio stadium tiakola uccise",
-      "all_tokens": "cameroon camerun concert concerto crowd crush died diverse durante folla funzionari killed morte number officials ondata people persone scontro stadio stadium surge tiakola uccise yaoundé",
-      "update_count": 0
+      "title_it": "Nove persone uccise nello scontro allo stadio del Camerun prima del concerto di Tiakola",
+      "content_hash": "b256abe36cead705",
+      "title_tokens": "cameroon camerun concert concerto crush killed nine nove people persone scontro stadio stadium tiakola uccise",
+      "all_tokens": "alcuni caduta calpestio cameroon camerun concert concerto crowd crush died diverse durante entrance falling folla funzionari ingresso iniziato killed locale morte nine nove number officials ondata people persone provocando pushing resulting scontro spingere stadio stadium started surge tiakola trampled uccise venue yaoundé",
+      "update_count": 1
     },
     {
       "key": "a4ad9dcba5a068ad",
@@ -9316,6 +9320,45 @@
       "content_hash": "f63f33a78cefd866",
       "title_tokens": "attesa azienda boosting brevetti causa commerce commercio dismantling figli firm inter kids lutnick masnick mike partes patent patents pending rafforzando review revisione sec sez smantellare sues techdirt tenta tries troll trolls uspto",
       "all_tokens": "attesa azienda boosting brevetti causa cerca commerce commercio couple covering department dipartimento dismantling due figli firm inter kids lutnick masnick mike office part partes past patent patents pending rafforzando registrazione review revisione sec sez smantellare sues techdirt tenta trademark trattato tries troll trolls trump ultimi uspto",
+      "update_count": 0
+    },
+    {
+      "key": "bbe4d2692a817341",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/imminente-attacco-in-libano-lidf-ordina-levacuazione-di-un-villaggio_eee85136-eaa4-452f-8b9a-86ae8942b7b8.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 09:00 CET",
+      "published_iso": "2026-12-27T09:00:00",
+      "title_orig": "'Imminente attacco in Libano', l'Idf ordina l'evacuazione di un villaggio",
+      "title_it": "'Imminente attacco in Libano', l'Idf ordina l'evacuazione di un villaggio",
+      "content_hash": "48a778052cd664cb",
+      "title_tokens": "attacco evacuazione idf imminente libano ordina villaggio",
+      "all_tokens": "alto annuncio attacco comandante evacuazione genere hezbollah idf imminente libano ordina primo settembre uccisione villaggio",
+      "update_count": 0
+    },
+    {
+      "key": "545d337a3c2ca6e9",
+      "url_norm": "https://www.techmeme.com/261227/p6",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 09:00 CET",
+      "published_iso": "2026-12-27T09:00:00",
+      "title_orig": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
+      "title_it": "Uno sguardo ai progressi dei modelli IA sul benchmark ARC-AGI-3: i punteggi più alti sono passati dallo 0,5% di marzo, quando il test è stato presentato, al 100% con il rilascio di GPT-6 Astra (Dylan Freedman/New York Times)",
+      "content_hash": "3a5988c0cbbd87fc",
+      "title_tokens": "100 agi alti arc astra benchmark dylan freedman gpt high look march marzo modelli models passati presentato progress progressi punteggi quando release rilascio rose scores sguardo test times unveiled york",
+      "all_tokens": "100 agenti agents agi alti arc astra aumentati benchmark called capacità chiamati chollet collectively collettivamente created creati designed dylan françois freedman games giochi gpt high look march marzo modelli models passati presentato problem problemi progettato progress progressi punteggi puzzle quando release researcher ricercatore rilascio risoluzione rose scores sguardo skills solving test testare times unveiled york",
+      "update_count": 0
+    },
+    {
+      "key": "e071b5ae556fa017",
+      "url_norm": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 09:00 CET",
+      "published_iso": "2026-12-27T09:00:00",
+      "title_orig": "Israeli military kills Hezbollah commander, group says",
+      "title_it": "L'esercito israeliano uccide il comandante di Hezbollah, dice il gruppo",
+      "content_hash": "457562fc20efeed4",
+      "title_tokens": "comandante commander esercito group gruppo hezbollah israeli israeliano kills military uccide",
+      "all_tokens": "abu ali attacco comandante commander completo detto esercito full group gruppo hezbollah israeli israeliano issa killed kills lebanon libano militare military mohammed monte mount name nome sharf strike uccide ucciso",
       "update_count": 0
     }
   ]
