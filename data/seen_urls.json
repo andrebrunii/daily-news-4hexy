@@ -722,7 +722,11 @@
     "292e577706d4096e": "2026-12-27",
     "d712caae2323b77b": "2026-12-27",
     "54207c6159d90443": "2026-12-27",
-    "567d6c8385263c78": "2026-12-27"
+    "567d6c8385263c78": "2026-12-27",
+    "ea51c74002a8aeac": "2026-12-27",
+    "78e827e64def1a82": "2026-12-27",
+    "05d002a454f856e2": "2026-12-27",
+    "dc0074ba6ebc2278": "2026-12-27"
   },
   "stories": [
     {
@@ -9797,6 +9801,71 @@
       "content_hash": "5bc735ad37fd5bb9",
       "title_tokens": "fincantieri fondazione navalmeccanica pubblica storia volume",
       "all_tokens": "1914 1932 conflitto crisi edito fincantieri fondazione laterza mondiale navalmeccanica primo pubblica storia volume",
+      "update_count": 0
+    },
+    {
+      "key": "d712caae2323b77b",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/libano-3-morti-nel-raid-che-ieri-ha-ucciso-il-comandante-di-hezbollah-abu_b33a539a-d4d6-4b27-a463-fec06716203b.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 18:00 CET",
+      "published_iso": "2026-12-27T18:00:00",
+      "title_orig": "Libano, 3 morti nel raid che ieri ha ucciso il comandante di Hezbollah Abu Issa",
+      "title_it": "Libano, 3 morti nel raid che ieri ha ucciso il comandante di Hezbollah Abu Issa",
+      "content_hash": "c54349d0ebc04842",
+      "title_tokens": "abu comandante hezbollah issa libano morti raid ucciso",
+      "all_tokens": "abu bambino comandante due feriti hezbollah issa libano madre morti raid ucciso",
+      "update_count": 0
+    },
+    {
+      "key": "ea51c74002a8aeac",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/aereo-del-governo-slovacco-atterrato-a-mosca_5ab35b06-9848-4ad5-9067-071ef3cf2dc7.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 19:00 CET",
+      "published_iso": "2026-12-27T19:00:00",
+      "title_orig": "Aereo del governo slovacco atterrato a Mosca",
+      "title_it": "Aereo del governo slovacco atterrato a Mosca",
+      "content_hash": "299dbb0ca98c732b",
+      "title_tokens": "aereo atterrato governo mosca slovacco",
+      "all_tokens": "aereo atterrato conferma fico governo mosca nessuna opposizione putin slovacco ufficiale",
+      "update_count": 0
+    },
+    {
+      "key": "78e827e64def1a82",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 19:00 CET",
+      "published_iso": "2026-12-27T19:00:00",
+      "title_orig": "Historic Paris BHV department store closes after 170 years",
+      "title_it": "Lo storico grande magazzino BHV di Parigi chiude dopo 170 anni",
+      "content_hash": "9a491a01e02ecf7e",
+      "title_tokens": "170 bhv chiude closes department grande historic magazzino parigi paris store storico",
+      "all_tokens": "170 1856 aperto bhv bids chiude chiusura closes closure department difficoltà difficulties failed fallite famoso famous follows grande historic magazzino negozio opened parigi paris recent recenti scalate segue store storico takeover",
+      "update_count": 0
+    },
+    {
+      "key": "05d002a454f856e2",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 19:00 CET",
+      "published_iso": "2026-12-27T19:00:00",
+      "title_orig": "Famiglie, imprese, lavoro e sanità: ecco la manovra",
+      "title_it": "Famiglie, imprese, lavoro e sanità: ecco la manovra",
+      "content_hash": "5a576107a88f3b16",
+      "title_tokens": "ecco famiglie imprese lavoro manovra sanità",
+      "all_tokens": "alzheimer auto bollo bonus credito ecco famiglie fondi imposta imprese lavoro manovra maroni sanità",
+      "update_count": 0
+    },
+    {
+      "key": "dc0074ba6ebc2278",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 19:00 CET",
+      "published_iso": "2026-12-27T19:00:00",
+      "title_orig": "Blocking just one protein supercharges the immune system against cancer",
+      "title_it": "Il blocco di una sola proteina potenzia il sistema immunitario contro il cancro",
+      "content_hash": "e8def323e64bbe00",
+      "title_tokens": "against blocco blocking cancer cancro immune immunitario potenzia protein proteina sistema sola supercharges system",
+      "all_tokens": "ability against blocco blocking body cancer cancro capacità cells cellule corpo defenses destroy difese discovery distruggere dramatically enhancing found immune immunitarie immunitario lead migliorando natural naturali notevolmente portare potenti potenzia potenziano potrebbe powerful protein proteina recognize reprogram riconoscere riprogrammare scientists scienziati scoperta scoperto single singola sistema sola supercharge supercharges system trattamenti treatments tumori tumors",
       "update_count": 0
     }
   ]
