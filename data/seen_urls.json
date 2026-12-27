@@ -673,7 +673,9 @@
     "ca441b652f2336df": "2026-12-27",
     "e74164317bb668bd": "2026-12-27",
     "e9eb6ec2114fa99d": "2026-12-27",
-    "45f97754016b16e1": "2026-12-27"
+    "45f97754016b16e1": "2026-12-27",
+    "ae34caf109aa2844": "2026-12-27",
+    "8df8c9981eb1f009": "2026-12-27"
   },
   "stories": [
     {
@@ -9052,14 +9054,14 @@
       "key": "2bc54c8faf95684d",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_9f18afe6-c0cd-4bd4-bb2d-67426be0a074.html",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 01:00 CET",
-      "published_iso": "2026-12-27T01:00:00",
+      "published_at": "2026-12-27 02:00 CET",
+      "published_iso": "2026-12-27T02:00:00",
       "title_orig": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
-      "title_it": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
-      "content_hash": "a9ac9b96f7bcc032",
-      "title_tokens": "agenti aviv feriti hamas israele manifestazione manifestazioni media polizia salgono scontri tel ultimatum",
-      "all_tokens": "agenti almeno arrestati arresti attaccano aviv dimostranti feriti gaza hamas houthi israele manifestazione manifestazioni media morti ospedale polizia raid riad ricoverate ricoverati salgono scontri sette tel trentacinque ultimatum yemen",
-      "update_count": 2
+      "title_it": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+      "content_hash": "f7ac7e8428c17bc7",
+      "title_tokens": "agenti arrestati aviv feriti hamas israele manifestanti manifestazione manifestazioni media polizia salgono scontri tel ultimatum",
+      "all_tokens": "agenti almeno antigovernativa arrestati arresti attaccano aviv dimostranti durante feriti gaza hamas houthi israele manifestanti manifestazione manifestazioni media morti organizzata ospedale polizia raid riad ricoverate ricoverati salgono scontri sette tel trentacinque ultimatum yemen",
+      "update_count": 3
     },
     {
       "key": "6504e3e35834a1cd",
@@ -9163,6 +9165,32 @@
       "content_hash": "7ddc5888cfb76c40",
       "title_tokens": "almeno brasile casa incendio morte nell persone riposo",
       "all_tokens": "almeno brasile casa incendio morte nell persone riposo",
+      "update_count": 0
+    },
+    {
+      "key": "ca441b652f2336df",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 01:00 CET",
+      "published_iso": "2026-12-27T01:00:00",
+      "title_orig": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
+      "title_it": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
+      "content_hash": "a9ac9b96f7bcc032",
+      "title_tokens": "aviv hamas israele manifestazioni tel ultimatum",
+      "all_tokens": "agenti almeno arresti attaccano aviv feriti gaza hamas houthi israele manifestazioni morti raid riad tel ultimatum yemen",
+      "update_count": 0
+    },
+    {
+      "key": "8df8c9981eb1f009",
+      "url_norm": "https://www.ilpost.it/2026/12/26/peru-ricerche-frana-dispersi",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 02:00 CET",
+      "published_iso": "2026-12-27T02:00:00",
+      "title_orig": "Ci sono ancora molte persone sotto la grande frana in Perù",
+      "title_it": "Ci sono ancora molte persone sotto la grande frana in Perù",
+      "content_hash": "36368c57d54aebce",
+      "title_tokens": "frana grande molte persone perù",
+      "all_tokens": "abbastanza accusato aver emergenza frana gestire governo grande molte morti persone perù provocato",
       "update_count": 0
     }
   ]

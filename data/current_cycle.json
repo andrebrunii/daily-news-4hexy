@@ -2,7 +2,7 @@
   "current_date": "2026-12-27",
   "target_edition_date": "2026-12-27",
   "last_published_edition_date": "2026-12-26",
-  "last_slot_iso": "2026-12-27T01:00:00",
+  "last_slot_iso": "2026-12-27T02:00:00",
   "top10_published_date": "2026-12-26",
   "top10_published_at_str": "26/12/2026 alle ore 20:00 CET",
   "top_5_core": [],
@@ -440,6 +440,54 @@
           "long_term_philosophy": "**Orizzonte 5-15 anni:** Ridefinizione degli equilibri tra sovranità nazionale, coesione sociale interna e interdipendenza globale; i Paesi che sapranno mantenere istituzioni solide e visione strategica guideranno il prossimo ciclo storico.\n> 🧠 **Lente Filosofica:** La storia raramente procede in linea retta: alterna decenni in cui non accade nulla a settimane in cui accadono decenni. Osservare la cronaca con sguardo filosofico permette di distinguere l'increspatura superficiale dell'onda dalla marea profonda.",
           "score": 11.0,
           "hour_slot": "01:00 CET",
+          "is_update": false
+        }
+      ]
+    },
+    {
+      "hour_label": "02:00 CET",
+      "timestamp_str": "2026-12-27 02:00 CET",
+      "items": [
+        {
+          "title_orig": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+          "summary_orig": "Durante la manifestazione antigovernativa organizzata a Tel Aviv",
+          "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_de584ef8-290d-4afc-b58c-7fe1e4436a7b.html",
+          "published": "Sun, 27 Dec 2026 00:21:31 +0100",
+          "source_id": "ansa_mondo",
+          "source_name": "ANSA Mondo",
+          "category": "geopolitica_ue",
+          "badge": "🌍 Geopolitica & Mondo",
+          "lang": "it",
+          "is_core": true,
+          "source_weight": 1.35,
+          "title_it": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+          "summary_it": "Durante la manifestazione antigovernativa organizzata a Tel Aviv",
+          "impact_eu_it": "Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.",
+          "long_term_philosophy": "**Orizzonte 5-15 anni:** Ridefinizione degli equilibri tra sovranità nazionale, coesione sociale interna e interdipendenza globale; i Paesi che sapranno mantenere istituzioni solide e visione strategica guideranno il prossimo ciclo storico.\n> 🧠 **Lente Filosofica:** La storia raramente procede in linea retta: alterna decenni in cui non accade nulla a settimane in cui accadono decenni. Osservare la cronaca con sguardo filosofico permette di distinguere l'increspatura superficiale dell'onda dalla marea profonda.",
+          "score": 13.5,
+          "hour_slot": "02:00 CET",
+          "is_update": true,
+          "update_of_time": "2026-12-27 01:00 CET",
+          "update_of_title": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv"
+        },
+        {
+          "title_orig": "Ci sono ancora molte persone sotto la grande frana in Perù",
+          "summary_orig": "Ha provocato più di 70 morti, e il governo è stato accusato di non aver fatto abbastanza per gestire l'emergenza",
+          "link": "https://www.ilpost.it/2026/12/26/peru-ricerche-frana-dispersi/",
+          "published": "Sat, 26 Dec 2026 06:50:49 +0000",
+          "source_id": "ilpost",
+          "source_name": "Il Post",
+          "category": "geopolitica_ue",
+          "badge": "🇮🇹 Italia & Esteri",
+          "lang": "it",
+          "is_core": true,
+          "source_weight": 1.3,
+          "title_it": "Ci sono ancora molte persone sotto la grande frana in Perù",
+          "summary_it": "Ha provocato più di 70 morti, e il governo è stato accusato di non aver fatto abbastanza per gestire l'emergenza",
+          "impact_eu_it": "Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.",
+          "long_term_philosophy": "**Orizzonte 5-15 anni:** Progressiva transizione verso un mondo multipolare competitivo, in cui le regole del secondo dopoguerra vengono rinegoziate attraverso rapporti di forza energetici, tecnologici e demografici.\n> 🧠 **Lente Filosofica:** Niccolò Machiavelli ricordava che la *Fortuna* (il caso, gli choc storici) governa metà delle azioni umane, ma lascia l'altra metà alla *Virtù* — cioè alla capacità di preparare argini prima che il fiume esondi. Leggere i segnali geopolitici oggi significa costruire quegli argini.",
+          "score": 16.5,
+          "hour_slot": "02:00 CET",
           "is_update": false
         }
       ]
