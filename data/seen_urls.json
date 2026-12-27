@@ -710,7 +710,11 @@
     "1596c26acb708636": "2026-12-27",
     "727c207dd8e5deed": "2026-12-27",
     "0dc4c0bffb36aaa8": "2026-12-27",
-    "0bee04bb017c0002": "2026-12-27"
+    "0bee04bb017c0002": "2026-12-27",
+    "b7fe1dbe220a6ec5": "2026-12-27",
+    "be602d128bd619d7": "2026-12-27",
+    "48db4d7737b4126c": "2026-12-27",
+    "68a803764c3753d7": "2026-12-27"
   },
   "stories": [
     {
@@ -9089,14 +9093,14 @@
       "key": "2bc54c8faf95684d",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_9f18afe6-c0cd-4bd4-bb2d-67426be0a074.html",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 02:00 CET",
-      "published_iso": "2026-12-27T02:00:00",
+      "published_at": "2026-12-27 16:00 CET",
+      "published_iso": "2026-12-27T16:00:00",
       "title_orig": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
-      "title_it": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
-      "content_hash": "f7ac7e8428c17bc7",
-      "title_tokens": "agenti arrestati aviv feriti hamas israele manifestanti manifestazione manifestazioni media polizia salgono scontri tel ultimatum",
-      "all_tokens": "agenti almeno antigovernativa arrestati arresti attaccano aviv dimostranti durante feriti gaza hamas houthi israele manifestanti manifestazione manifestazioni media morti organizzata ospedale polizia raid riad ricoverate ricoverati salgono scontri sette tel trentacinque ultimatum yemen",
-      "update_count": 3
+      "title_it": "Polizia Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
+      "content_hash": "5d6e96ec10a85aca",
+      "title_tokens": "100 agenti antigovernative arrestati aviv feriti hamas israele manifestanti manifestazione manifestazioni media polizia poliziotti rivolte salgono scontri tel ultimatum",
+      "all_tokens": "100 agenti almeno antigovernativa antigovernative arrestati arresti attaccano aviv dimostranti disordini durante feriti gaza hamas houthi israele manifestanti manifestazione manifestazioni media morti organizzata ospedale persone polizia poliziotti raid riad ricoverate ricoverati rivolte salgono scontri sera sette tel trasportate trentacinque ultimatum yemen",
+      "update_count": 4
     },
     {
       "key": "6504e3e35834a1cd",
@@ -9642,6 +9646,45 @@
       "content_hash": "6fba40b1b5e89717",
       "title_tokens": "activities atomic atomica attività capo chief dell energia energy forti iran nuclear nucleari stronger",
       "all_tokens": "activities affermato allowing atomic atomica attività capo chief consentire country dell energia energy forti head ingresso inspectors intenzione international internazionali iran iraniana ispettori nuclear nucleari organization organizzazione paese plans stronger",
+      "update_count": 0
+    },
+    {
+      "key": "b7fe1dbe220a6ec5",
+      "url_norm": "https://it.euronews.com/2026/12/27/yaounde-calca-mortale-al-concerto-di-tiakola-almeno-9-giovani-donne-morte",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 16:00 CET",
+      "published_iso": "2026-12-27T16:00:00",
+      "title_orig": "Yaoundé, calca mortale al concerto di Tiakola: almeno 9 giovani donne morte",
+      "title_it": "Yaoundé, calca mortale al concerto di Tiakola: almeno 9 giovani donne morte",
+      "content_hash": "4708ce4af1b342cc",
+      "title_tokens": "almeno calca concerto donne giovani mortale morte tiakola yaoundé",
+      "all_tokens": "almeno avvenuto calca cercavano concerto donne dove ekelle entrare francese giovani incidente migliaia militare mortale morte ngoa persone previsto rapper stadio tiakola yaoundé",
+      "update_count": 0
+    },
+    {
+      "key": "48db4d7737b4126c",
+      "url_norm": "https://it.euronews.com/2026/12/27/francia-teddy-riner-in-guadalupa-per-la-corsa-alleliseo-con-un-discorso-di-appena-15-minut",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 16:00 CET",
+      "published_iso": "2026-12-27T16:00:00",
+      "title_orig": "Francia, Teddy Riner in Guadalupa per la corsa all'Eliseo con un discorso di appena 15 minuti",
+      "title_it": "Francia, Teddy Riner in Guadalupa per la corsa all'Eliseo con un discorso di appena 15 minuti",
+      "content_hash": "b6181f97eef12587",
+      "title_tokens": "appena corsa discorso eliseo francia guadalupa minuti riner teddy",
+      "all_tokens": "appena arcipelago campione candidarsi cinque comizio corsa crisi diritto discorso eliseo francese francia guadalupa idrica judo lotta minuti narcotraffico nell olimpico presidenza primo promettendo riner rivendicando scelto soluzioni teddy",
+      "update_count": 0
+    },
+    {
+      "key": "68a803764c3753d7",
+      "url_norm": "https://it.euronews.com/2026/12/27/logrono-ritirato-lotto-di-sigarette-elettroniche-dopo-5-possibili-intossicazioni",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 16:00 CET",
+      "published_iso": "2026-12-27T16:00:00",
+      "title_orig": "Logroño, ritirato lotto di sigarette elettroniche dopo 5 possibili intossicazioni",
+      "title_it": "Logroño, la lotteria delle sigarette elettriche conta 5 possibili intossicazioni",
+      "content_hash": "86789ec5781d1744",
+      "title_tokens": "conta elettriche elettroniche intossicazioni logroño lotteria lotto possibili ritirato sigarette",
+      "all_tokens": "avverte composizione conta contenere corrisponde elettriche elettroniche etichetta indicate interessato intossicazioni logroño lotteria lotto marchio ministero possibili potrebbe ritirato rollz salute sigarette sostanze stupefacenti",
       "update_count": 0
     }
   ]

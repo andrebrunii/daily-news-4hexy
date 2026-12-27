@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 27 Dicembre 2026
 ### «Cuba si prepara a un possibile attacco statunitense; Le persone migranti bloccate a Ceuta stanno cercando di raggiungere · Esperti del settore: gruppi di risposta informatica come CrowdStrike»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--27_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-59-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--27_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-63-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-27 16:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Yaoundé, calca mortale al concerto di Tiakola: almeno 9 giovani donne morte](https://it.euronews.com/2026/12/27/yaounde-calca-mortale-al-concerto-di-tiakola-almeno-9-giovani-donne-morte)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** L'incidente è avvenuto mentre migliaia di persone cercavano di entrare nello stadio militare Ngoa-Ekelle a Yaoundé, dove era previsto il concerto del rapper francese Tiakola
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Polizia Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-100-arrestati-e-31-poliziotti-feriti-nelle-rivolte-antigovernative_ec7bfc2f-6637-43de-b0db-0b80d76eddfe.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-27 02:00 CET).
+  - 📌 **Sintesi:** Trasportate in ospedale 74 persone dopo i disordini di ieri sera
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🇪🇺 Cronaca Europea` [Francia, Teddy Riner in Guadalupa per la corsa all'Eliseo con un discorso di appena 15 minuti](https://it.euronews.com/2026/12/27/francia-teddy-riner-in-guadalupa-per-la-corsa-alleliseo-con-un-discorso-di-appena-15-minut)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il cinque volte campione olimpico di judo Teddy Riner ha scelto la sua Guadalupa per il primo comizio verso la presidenza francese, rivendicando il diritto di candidarsi e promettendo lotta al narcotraffico e soluzioni sulla crisi idrica nell'arcipelago
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🇪🇺 Cronaca Europea` [Logroño, la lotteria delle sigarette elettriche conta 5 possibili intossicazioni](https://it.euronews.com/2026/12/27/logrono-ritirato-lotto-di-sigarette-elettroniche-dopo-5-possibili-intossicazioni)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il lotto interessato corrisponde al marchio Rollz 10-OH 97%. Il Ministero della Salute avverte che la composizione potrebbe contenere sostanze stupefacenti non indicate in etichetta.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-27 15:00 CET`_
