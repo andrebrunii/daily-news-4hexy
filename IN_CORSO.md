@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-27 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, 'Cuba sta costruendo droni e missili, non sono contento'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-cuba-sta-costruendo-droni-e-missili-non-sono-contento_04a5e3dc-fb69-47a1-a78a-d0be45cffb14.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Gli Usa hanno l'occasione di liberare l'isola'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇮🇹 Italia & Esteri` [In Serbia gli studenti hanno vinto anche le presidenziali](https://www.ilpost.it/2026/12/27/saicic-vince-elezioni-serbia/)** — *(Il Post)*
+  - 📌 **Sintesi:** Il loro candidato Radomir Saičić ha superato nettamente gli avversari alle elezioni di domenica, come da previsioni
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [La manovra approda al Senato, voto finale entro martedì In commissione](https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-27 17:00 CET).
+  - 📌 **Sintesi:** 1.200 emendamenti delle opposizioni. Pd: 'È la legge della resa'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Le assicurazioni contro il default sulle obbligazioni di Oracle, Meta, Nvidia e altri hanno raggiunto prezzi record a dicembre; Morgan Stanley: il commercio di questo tipo di assicurazioni è cresciuto di oltre 6 volte nel 2026 (Financial Times)](https://www.techmeme.com/261227/p11#a261227p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Le assicurazioni contro il default sulle obbligazioni di Oracle, Meta, Nvidia e altri hanno raggiunto prezzi record a dicembre; Morgan Stanley: il commercio di questo tipo di assicurazioni è cresciuto di oltre 6 volte nel 2026 — Il costo dei credit default swap è aumentato durante tutto l'anno, raggiungendo nuovi massimi nelle ultime settimane
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-27 21:00 CET`_

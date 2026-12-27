@@ -734,7 +734,11 @@
     "03f75a365dee9337": "2026-12-27",
     "934886cf574c10bf": "2026-12-27",
     "dcae52f920f6891b": "2026-12-27",
-    "179f4ada67ddb5d2": "2026-12-27"
+    "179f4ada67ddb5d2": "2026-12-27",
+    "f79f81a333e4d89b": "2026-12-27",
+    "23c4608a62b33a26": "2026-12-27",
+    "d49597f82a1e998f": "2026-12-27",
+    "adf55299ff62bb0e": "2026-12-27"
   },
   "stories": [
     {
@@ -9763,14 +9767,14 @@
       "key": "8c4b6f911a6cf8b8",
       "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 17:00 CET",
-      "published_iso": "2026-12-27T17:00:00",
+      "published_at": "2026-12-27 22:00 CET",
+      "published_iso": "2026-12-27T22:00:00",
       "title_orig": "La manovra blindata all'esame della commissione Bilancio, al via i lavori",
-      "title_it": "La manovra blindata all'esame della commissione Bilancio, al via i lavori",
-      "content_hash": "2566e52b199c5c08",
-      "title_tokens": "bilancio blindata commissione esame lavori manovra",
-      "all_tokens": "bilancio blindata commissione emendamenti esame lavori manovra presentazione termine",
-      "update_count": 0
+      "title_it": "La manovra approda al Senato, voto finale entro martedì In commissione",
+      "content_hash": "8bdc4d0eab43f420",
+      "title_tokens": "approda bilancio blindata commissione esame finale lavori manovra martedì senato voto",
+      "all_tokens": "200 approda bilancio blindata commissione emendamenti esame finale lavori legge manovra martedì opposizioni presentazione resa senato termine voto",
+      "update_count": 1
     },
     {
       "key": "292e577706d4096e",
@@ -9939,6 +9943,58 @@
       "content_hash": "330663a00e4c7ea2",
       "title_tokens": "acqua coating combatte fights fire fuoco human ingegnoso ingenious inspires ispira pelle repels respinge rivestimento skin umana water",
       "all_tokens": "acqua antincendio calore cardboard cartone coating combatte cosa crescita devices dispositivi dramatically drasticamente durable engineered everything fabrics fights fire fires flame flessibili flexible fuoco growth heat human ignifugo impermeabile incendi ingegnoso ingenious inspired inspires ispira ispirandosi material materiale pelle potrebbe progettato protection protezione qualsiasi rallenta reduces release repels researchers resistente respinge retardant ricercatori riduce rilascio rivestimento skin slows spray tessuti transform trasformare umana water waterproof",
+      "update_count": 0
+    },
+    {
+      "key": "934886cf574c10bf",
+      "url_norm": "https://it.euronews.com/2026/12/27/congo-oltre-7mila-morti-per-ebola-e-lepidemia-piu-letale-della-storia-del-paese",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 21:00 CET",
+      "published_iso": "2026-12-27T21:00:00",
+      "title_orig": "Congo, oltre 7mila morti per Ebola: è l'epidemia più letale della storia del Paese",
+      "title_it": "Congo, oltre 7mila morti per Ebola: è l'epidemia più letale della storia del Paese",
+      "content_hash": "998d1e55b4adab63",
+      "title_tokens": "7mila congo ebola epidemia letale morti paese storia",
+      "all_tokens": "14mila 7mila alta approvato assenza circa congo democratica diventando ebola epidemia letale miglioramenti morti oms paese province quattro repubblica resta segnala storia superato vaccino vigilanza",
+      "update_count": 0
+    },
+    {
+      "key": "f79f81a333e4d89b",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-cuba-sta-costruendo-droni-e-missili-non-sono-contento_04a5e3dc-fb69-47a1-a78a-d0be45cffb14.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 22:00 CET",
+      "published_iso": "2026-12-27T22:00:00",
+      "title_orig": "Trump, 'Cuba sta costruendo droni e missili, non sono contento'",
+      "title_it": "Trump, 'Cuba sta costruendo droni e missili, non sono contento'",
+      "content_hash": "47ccf3458e41a333",
+      "title_tokens": "contento costruendo cuba droni missili sta trump",
+      "all_tokens": "contento costruendo cuba droni isola liberare missili occasione sta trump usa",
+      "update_count": 0
+    },
+    {
+      "key": "23c4608a62b33a26",
+      "url_norm": "https://www.ilpost.it/2026/12/27/saicic-vince-elezioni-serbia",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 22:00 CET",
+      "published_iso": "2026-12-27T22:00:00",
+      "title_orig": "In Serbia gli studenti hanno vinto anche le presidenziali",
+      "title_it": "In Serbia gli studenti hanno vinto anche le presidenziali",
+      "content_hash": "20b282c84531317d",
+      "title_tokens": "presidenziali serbia studenti vinto",
+      "all_tokens": "avversari candidato domenica elezioni nettamente presidenziali previsioni radomir sai serbia studenti superato vinto",
+      "update_count": 0
+    },
+    {
+      "key": "adf55299ff62bb0e",
+      "url_norm": "https://www.techmeme.com/261227/p11",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 22:00 CET",
+      "published_iso": "2026-12-27T22:00:00",
+      "title_orig": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
+      "title_it": "Le assicurazioni contro il default sulle obbligazioni di Oracle, Meta, Nvidia e altri hanno raggiunto prezzi record a dicembre; Morgan Stanley: il commercio di questo tipo di assicurazioni è cresciuto di oltre 6 volte nel 2026 (Financial Times)",
+      "content_hash": "eb6218d33858b665",
+      "title_tokens": "2026 against assicurazioni bonds commercio cresciuto dec default dicembre financial grew hit insurance meta morgan nvidia obbligazioni oracle others prezzi prices raggiunto record stanley times tipo trading",
+      "all_tokens": "2026 against assicurazioni aumentato bonds commercio cost costo credit cresciuto dec default dicembre durante financial grew highs hit insurance massimi meta morgan nvidia obbligazioni oracle others prezzi prices raggiungendo raggiunto reaching recent record risen settimane stanley swap swaps throughout times tipo trading ultime weeks",
       "update_count": 0
     }
   ]
