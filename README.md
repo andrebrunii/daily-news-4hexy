@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 27 Dicembre 2026
 ### «Cuba si prepara a un possibile attacco statunitense; Le persone migranti bloccate a Ceuta stanno cercando di raggiungere · Esperti del settore: gruppi di risposta informatica come CrowdStrike»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--27_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-47-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--27_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-51-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-27 13:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Babbo Natale sul carro armato: regali e addestramento militare per i bambini in Bielorussia](https://it.euronews.com/2026/12/27/babbo-natale-sul-carro-armato-regali-e-addestramento-militare-per-i-bambini-in-bielorussia)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** È stata inaugurata vicino a Minsk una residenza “militare” per Ded Moroz, la versione bielorussa di Babbo Natale. È arrivato su un carro armato sovietico e i visitatori possono incontrarlo dopo avere superato delle prove. Per i critici l'iniziativa fa parte della propaganda militare post-Ucraina
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` [Lieberman, 'continueremo a colpire i nostri nemici senza pietà'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/lieberman-continueremo-a-colpire-i-nostri-nemici-senza-pieta_62cd5dcd-1171-4ff8-8377-51a6d5b54c05.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo l'uccisione del capo di stato maggiore di Hezbollah in Libano
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [La Cina completa le indagini sulle barriere commerciali degli Stati Uniti, ma ritarda i risultati](https://www.cnbc.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La scorsa settimana gli Stati Uniti e la Cina hanno concordato di estendere la tregua commerciale di sei mesi, fino al 10 luglio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🤖 IA & Frontiera Tech` [Il CEO di Kawasaki Heavy Industries definisce gli umanoidi "quasi privi di significato" nelle attività di produzione di massa, sostenendo che i robot generici non possono battere l'hardware specializzato (Harry Dempsey/Financial Times)](https://www.techmeme.com/261227/p2#a261227p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Harry Dempsey / Financial Times: Il CEO di Kawasaki Heavy Industries definisce gli umanoidi "quasi privi di significato" nelle attività di produzione di massa, sostenendo che i robot generici non possono battere l'hardware specializzato - La capacità dei robot di scuotere la produzione è tutt'altro che certa, afferma il capo di Kawasaki Heavy Industries
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-27 12:00 CET`_

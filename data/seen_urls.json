@@ -698,7 +698,11 @@
     "5f52a6e853dce1f3": "2026-12-27",
     "4792f958b447d6a8": "2026-12-27",
     "1bd878a073244a9c": "2026-12-27",
-    "962a98c8d7498a01": "2026-12-27"
+    "962a98c8d7498a01": "2026-12-27",
+    "6e6b2272f936e2ee": "2026-12-27",
+    "6bec1d733263b156": "2026-12-27",
+    "e9a513fd38f78be6": "2026-12-27",
+    "ccd388a7d557995f": "2026-12-27"
   },
   "stories": [
     {
@@ -9487,6 +9491,58 @@
       "content_hash": "d38f3cb0a0c23150",
       "title_tokens": "affrontare alcune artex artificiale attacchi attacks banche banks battle carichi collaborando combattono crowdstrike cyber dall driven esperti estremi experts extreme facing financial groups gruppi guidati industry informatica intelligenza kinder lavoro like red response risposta settore stanno tabby teaming times trovano using workloads",
       "all_tokens": "affrontare alcune artex artificiale attacchi attacks aziendali banche banks battle because breaches carichi causa collaborando combattono corporate crescenti crowdstrike cyber dall denaro detengono driven esperti estremi experts extreme facing financial finanziari fire fuoco groups gruppi guidati hold industry informatica informatiche institutions intelligenza intense intenso istituti kinder lavoro like money particolarmente particularly red response risposta settore soaring stanno tabby teaming times trovano using violazioni workloads",
+      "update_count": 0
+    },
+    {
+      "key": "6e6b2272f936e2ee",
+      "url_norm": "https://it.euronews.com/2026/12/27/babbo-natale-sul-carro-armato-regali-e-addestramento-militare-per-i-bambini-in-bielorussia",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 13:00 CET",
+      "published_iso": "2026-12-27T13:00:00",
+      "title_orig": "Babbo Natale sul carro armato: regali e addestramento militare per i bambini in Bielorussia",
+      "title_it": "Babbo Natale sul carro armato: regali e addestramento militare per i bambini in Bielorussia",
+      "content_hash": "294d9729e7109ad1",
+      "title_tokens": "addestramento armato babbo bambini bielorussia carro militare natale regali",
+      "all_tokens": "addestramento armato arrivato babbo bambini bielorussa bielorussia carro critici ded inaugurata incontrarlo iniziativa militare minsk moroz natale post propaganda prove regali residenza sovietico superato ucraina versione vicino visitatori",
+      "update_count": 0
+    },
+    {
+      "key": "6bec1d733263b156",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/lieberman-continueremo-a-colpire-i-nostri-nemici-senza-pieta_62cd5dcd-1171-4ff8-8377-51a6d5b54c05.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 13:00 CET",
+      "published_iso": "2026-12-27T13:00:00",
+      "title_orig": "Lieberman, 'continueremo a colpire i nostri nemici senza pietà'",
+      "title_it": "Lieberman, 'continueremo a colpire i nostri nemici senza pietà'",
+      "content_hash": "f590f4f8ab3f4f46",
+      "title_tokens": "colpire continueremo lieberman nemici nostri pietà",
+      "all_tokens": "capo colpire continueremo hezbollah libano lieberman maggiore nemici nostri pietà uccisione",
+      "update_count": 0
+    },
+    {
+      "key": "e9a513fd38f78be6",
+      "url_norm": "https://www.cnbc.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 13:00 CET",
+      "published_iso": "2026-12-27T13:00:00",
+      "title_orig": "China completes U.S. trade barrier probes, holds back findings",
+      "title_it": "La Cina completa le indagini sulle barriere commerciali degli Stati Uniti, ma ritarda i risultati",
+      "content_hash": "c06f3a8548be4e2e",
+      "title_tokens": "barrier barriere china cina commerciali completa completes findings holds indagini probes risultati ritarda trade uniti",
+      "all_tokens": "agreed barrier barriere china cina commerciale commerciali completa completes concordato estendere extend findings fino holds indagini july luglio mesi months probes risultati ritarda scorsa sei settimana six trade tregua truce uniti",
+      "update_count": 0
+    },
+    {
+      "key": "ccd388a7d557995f",
+      "url_norm": "https://www.techmeme.com/261227/p2",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 13:00 CET",
+      "published_iso": "2026-12-27T13:00:00",
+      "title_orig": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (Harry Dempsey/Financial Times)",
+      "title_it": "Il CEO di Kawasaki Heavy Industries definisce gli umanoidi \"quasi privi di significato\" nelle attività di produzione di massa, sostenendo che i robot generici non possono battere l'hardware specializzato (Harry Dempsey/Financial Times)",
+      "content_hash": "539856384c39eff5",
+      "title_tokens": "almost arguing attività battere beat calls cannot ceo definisce dempsey financial general generici hardware harry heavy humanoids industries kawasaki mass massa meaningless privi production produzione purpose quasi robot robots significato sostenendo specialized specializzato tasks times umanoidi",
+      "all_tokens": "ability almost arguing attività battere beat calls cannot capacità capo ceo certa certain chief definisce dempsey far financial general generici hardware harry heavy humanoids industries kawasaki manufacturing mass massa meaningless privi production produzione purpose quasi robot robots scuotere shake significato sostenendo specialized specializzato tasks times tutt umanoidi",
       "update_count": 0
     }
   ]
