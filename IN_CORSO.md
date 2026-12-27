@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 27 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--27-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--27-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-27 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Roger Waters all'insediamento di Lula, ong fa causa al governo](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/roger-waters-allinsediamento-di-lula-ong-fa-causa-al-governo_b2bb4b33-b10b-4fbf-8ff4-8d67396aa915.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'La tv pubblica brasiliana non può fare da megafono a potenziali discorsi antisemiti'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🧠 Paradigmi & Lunghi Orizzonti` [Un proposito epicureo per il 2027: 3 domande da porsi ogni mattina](https://bigthink.com/mini-philosophy/a-2027-epicurean-resolution-3-questions-to-ask-yourself-every-morning/)** — *(Big Think)*
+  - 📌 **Sintesi:** Sono una gazza della virtù. Se incontro qualcuno che incarna una certa virtù, ne prendo nota, cerco di complimentarmi con lui e poi mi impegno a copiare tutto ciò che lo riguarda. Se sei onesto, lo porterò nel mio nido. Se sei spiritoso, imiterò quello che dici. Se sei resiliente, penserò a te quando mi troverò in una situazione difficile. Ecco due esempi della mia vita. Mio...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💶 Macro & Finanza UE` [Fismo-Confesercenti, caos pre-saldi, online e sui social si aggirano i divieti](https://www.ansa.it/sito/notizie/economia/2026/12/27/fismo-confesercenti-caos-pre-saldi-online-e-sui-social-si-aggirano-i-divieti_23df6eb2-1a52-418a-874f-1f1b4353bf9a.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Sottratte vendite fino a 500 milioo di euro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Esperti del settore: gruppi di risposta informatica come CrowdStrike si trovano ad affrontare carichi di lavoro estremi mentre le banche combattono gli attacchi guidati dall’intelligenza artificiale; alcune banche stanno collaborando con ARTEX (Tabby Kinder/Financial Times)](https://www.techmeme.com/261227/p7#a261227p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Tabby Kinder / Financial Times: Esperti del settore: gruppi di risposta informatica come CrowdStrike si trovano ad affrontare carichi di lavoro estremi mentre le banche combattono gli attacchi guidati dall'intelligenza artificiale; alcune banche stanno collaborando con ARTEX — Gli istituti finanziari sono sotto un fuoco particolarmente intenso a causa delle crescenti violazioni informatiche aziendali a causa del denaro che detengono.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-27 11:00 CET`_

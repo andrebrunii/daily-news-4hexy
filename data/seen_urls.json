@@ -694,7 +694,11 @@
     "8684ebbb303578a5": "2026-12-27",
     "a6da625d080e9ab9": "2026-12-27",
     "d83d1c2665441e41": "2026-12-27",
-    "ee07f9f4aeee4d77": "2026-12-27"
+    "ee07f9f4aeee4d77": "2026-12-27",
+    "5f52a6e853dce1f3": "2026-12-27",
+    "4792f958b447d6a8": "2026-12-27",
+    "1bd878a073244a9c": "2026-12-27",
+    "962a98c8d7498a01": "2026-12-27"
   },
   "stories": [
     {
@@ -9431,6 +9435,58 @@
       "content_hash": "87110573a4aeee4a",
       "title_tokens": "attacchi blackout capitale causa kiev regioni russi",
       "all_tokens": "attacchi blackout capitale causa dell energia kiev ministero regioni riferisce russi ucraino",
+      "update_count": 0
+    },
+    {
+      "key": "5f52a6e853dce1f3",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/roger-waters-allinsediamento-di-lula-ong-fa-causa-al-governo_b2bb4b33-b10b-4fbf-8ff4-8d67396aa915.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 12:00 CET",
+      "published_iso": "2026-12-27T12:00:00",
+      "title_orig": "Roger Waters all'insediamento di Lula, ong fa causa al governo",
+      "title_it": "Roger Waters all'insediamento di Lula, ong fa causa al governo",
+      "content_hash": "d261615e9456bb6c",
+      "title_tokens": "causa governo insediamento lula ong roger waters",
+      "all_tokens": "antisemiti brasiliana causa discorsi fare governo insediamento lula megafono ong potenziali pubblica roger waters",
+      "update_count": 0
+    },
+    {
+      "key": "4792f958b447d6a8",
+      "url_norm": "https://bigthink.com/mini-philosophy/a-2027-epicurean-resolution-3-questions-to-ask-yourself-every-morning",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 12:00 CET",
+      "published_iso": "2026-12-27T12:00:00",
+      "title_orig": "A 2027 Epicurean resolution: 3 questions to ask yourself every morning",
+      "title_it": "Un proposito epicureo per il 2027: 3 domande da porsi ogni mattina",
+      "content_hash": "86c07abebba01496",
+      "title_tokens": "2027 ask domande epicurean epicureo every mattina morning porsi proposito questions resolution yourself",
+      "all_tokens": "2027 ask cerco certa certain ciò compliment complimentarmi copiare copying dici difficile domande due ecco embodies epicurean epicureo esempi every everything examples find fix gazza hard here honest imiterò impegno incarna incontro life lui magpie mattina meet mia mimic mio morning myself nest nido nota note onesto penserò porsi porterò prendo proposito qualcuno quando questions resilient resiliente resolution riguarda sei situazione someone spiritoso think troverò try virtue virtù vita witty work yourself",
+      "update_count": 0
+    },
+    {
+      "key": "1bd878a073244a9c",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/27/fismo-confesercenti-caos-pre-saldi-online-e-sui-social-si-aggirano-i-divieti_23df6eb2-1a52-418a-874f-1f1b4353bf9a.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 12:00 CET",
+      "published_iso": "2026-12-27T12:00:00",
+      "title_orig": "Fismo-Confesercenti, caos pre-saldi, online e sui social si aggirano i divieti",
+      "title_it": "Fismo-Confesercenti, caos pre-saldi, online e sui social si aggirano i divieti",
+      "content_hash": "922e1ebbd2079815",
+      "title_tokens": "aggirano caos confesercenti divieti fismo online pre saldi social",
+      "all_tokens": "500 aggirano caos confesercenti divieti euro fino fismo milioo online pre saldi social sottratte vendite",
+      "update_count": 0
+    },
+    {
+      "key": "962a98c8d7498a01",
+      "url_norm": "https://www.techmeme.com/261227/p7",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 12:00 CET",
+      "published_iso": "2026-12-27T12:00:00",
+      "title_orig": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
+      "title_it": "Esperti del settore: gruppi di risposta informatica come CrowdStrike si trovano ad affrontare carichi di lavoro estremi mentre le banche combattono gli attacchi guidati dall’intelligenza artificiale; alcune banche stanno collaborando con ARTEX (Tabby Kinder/Financial Times)",
+      "content_hash": "d38f3cb0a0c23150",
+      "title_tokens": "affrontare alcune artex artificiale attacchi attacks banche banks battle carichi collaborando combattono crowdstrike cyber dall driven esperti estremi experts extreme facing financial groups gruppi guidati industry informatica intelligenza kinder lavoro like red response risposta settore stanno tabby teaming times trovano using workloads",
+      "all_tokens": "affrontare alcune artex artificiale attacchi attacks aziendali banche banks battle because breaches carichi causa collaborando combattono corporate crescenti crowdstrike cyber dall denaro detengono driven esperti estremi experts extreme facing financial finanziari fire fuoco groups gruppi guidati hold industry informatica informatiche institutions intelligenza intense intenso istituti kinder lavoro like money particolarmente particularly red response risposta settore soaring stanno tabby teaming times trovano using violazioni workloads",
       "update_count": 0
     }
   ]
