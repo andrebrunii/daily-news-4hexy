@@ -677,7 +677,8 @@
     "ae34caf109aa2844": "2026-12-27",
     "8df8c9981eb1f009": "2026-12-27",
     "ce80da0b05cc9505": "2026-12-27",
-    "19e5dff2ff2a9648": "2026-12-27"
+    "19e5dff2ff2a9648": "2026-12-27",
+    "b233d216efcbe0ac": "2026-12-27"
   },
   "stories": [
     {
@@ -9232,6 +9233,19 @@
       "content_hash": "9707c69f53e9a0a4",
       "title_tokens": "attività chip christine cluster design esportazioni exports financial gruppo hardware look messicane messico mexican mexico murray occidentale operations past progettazione related relativo server sguardo superano surge test testing times vehicle veicoli western",
       "all_tokens": "alimentando attività aumento bigger chip christine cluster country design esportazioni exports financial fuelling gruppo hardware infrastructure infrastrutture look maggiore messicane messico mexican mexico murray occidentale operations paese past profitti progettazione quota related relativo rewards server sguardo share spending spesa sta statunitensi superano surge tech tecnologiche test testing times vehicle veicoli vuole wants western",
+      "update_count": 0
+    },
+    {
+      "key": "b233d216efcbe0ac",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 06:00 CET",
+      "published_iso": "2026-12-27T06:00:00",
+      "title_orig": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "title_it": "Persone uccise in uno scontro allo stadio del Camerun prima del concerto di Tiakola",
+      "content_hash": "57c0ee14beec73fc",
+      "title_tokens": "cameroon camerun concert concerto crush killed people persone scontro stadio stadium tiakola uccise",
+      "all_tokens": "cameroon camerun concert concerto crowd crush died diverse durante folla funzionari killed morte number officials ondata people persone scontro stadio stadium surge tiakola uccise yaoundé",
       "update_count": 0
     }
   ]

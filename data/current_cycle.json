@@ -2,7 +2,7 @@
   "current_date": "2026-12-27",
   "target_edition_date": "2026-12-27",
   "last_published_edition_date": "2026-12-26",
-  "last_slot_iso": "2026-12-27T05:00:00",
+  "last_slot_iso": "2026-12-27T06:00:00",
   "top10_published_date": "2026-12-26",
   "top10_published_at_str": "26/12/2026 alle ore 20:00 CET",
   "top_5_core": [],
@@ -547,6 +547,32 @@
       "hour_label": "05:00 CET",
       "timestamp_str": "2026-12-27 05:00 CET",
       "items": []
+    },
+    {
+      "hour_label": "06:00 CET",
+      "timestamp_str": "2026-12-27 06:00 CET",
+      "items": [
+        {
+          "title_orig": "People killed in crush at Cameroon stadium before Tiakola concert",
+          "summary_orig": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+          "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "published": "Sun, 27 Dec 2026 04:12:33 GMT",
+          "source_id": "bbc_world",
+          "source_name": "BBC World News",
+          "category": "geopolitica_ue",
+          "badge": "🌐 Scacchiere Globale",
+          "lang": "en",
+          "is_core": true,
+          "source_weight": 1.4,
+          "title_it": "Persone uccise in uno scontro allo stadio del Camerun prima del concerto di Tiakola",
+          "summary_it": "Diverse persone sono morte durante l'ondata di folla prima di un concerto nello stadio di Yaoundé, dicono i funzionari.",
+          "impact_eu_it": "Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.",
+          "long_term_philosophy": "**Orizzonte 5-15 anni:** Progressiva transizione verso un mondo multipolare competitivo, in cui le regole del secondo dopoguerra vengono rinegoziate attraverso rapporti di forza energetici, tecnologici e demografici.\n> 🧠 **Lente Filosofica:** Niccolò Machiavelli ricordava che la *Fortuna* (il caso, gli choc storici) governa metà delle azioni umane, ma lascia l'altra metà alla *Virtù* — cioè alla capacità di preparare argini prima che il fiume esondi. Leggere i segnali geopolitici oggi significa costruire quegli argini.",
+          "score": 14.0,
+          "hour_slot": "06:00 CET",
+          "is_update": false
+        }
+      ]
     }
   ]
 }
