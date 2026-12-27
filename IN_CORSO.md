@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-28 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ottiene l'83,7%. Ma il boicottaggio di Vucic fa crollare l'affluenza
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [La Croazia si prepara a estrarre molto gas nell’Adriatico](https://www.ilpost.it/2026/12/27/gas-giacimenti-adriatico-croazia/)** — *(Il Post)*
+  - 📌 **Sintesi:** Da decenni invece è vietato cercarlo ed estrarlo nel mare davanti al Veneto, perché si teme che la costa si abbassi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[3] `🏦 Mercati Globali` [I legislatori si ritraggono da una potenziale guerra con Cuba, mentre Trump intensifica le minacce](https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I democratici, che assumeranno il potere alla Camera e al Senato la prossima settimana, respingerebbero con forza qualsiasi nuovo conflitto militare.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🤖 IA & Frontiera Tech` [Trump dice che non firmerà la legge sull’esportazione di chip, approvata all’unanimità, perché arreca “seri danni” ai legami USA-Cina, ma lascerà che vada avanti (Kevin Liptak/CNN)](https://www.techmeme.com/261227/p13#a261227p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kevin Liptak / CNN: Trump dice che non firmerà il disegno di legge sull'esportazione di chip, approvato all'unanimità, perché provoca "gravi danni" ai legami USA-Cina, ma lascerà che vada avanti - Il presidente Donald Trump sta tornando sui suoi precedenti impegni di firmare un disegno di legge che limita l'esportazione di chip avanzati in Cina...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-27 23:00 CET`_
