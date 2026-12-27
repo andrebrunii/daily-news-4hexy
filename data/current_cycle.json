@@ -2,7 +2,7 @@
   "current_date": "2026-12-27",
   "target_edition_date": "2026-12-27",
   "last_published_edition_date": "2026-12-26",
-  "last_slot_iso": "2026-12-27T06:00:00",
+  "last_slot_iso": "2026-12-27T07:00:00",
   "top10_published_date": "2026-12-26",
   "top10_published_at_str": "26/12/2026 alle ore 20:00 CET",
   "top_5_core": [],
@@ -570,6 +570,54 @@
           "long_term_philosophy": "**Orizzonte 5-15 anni:** Progressiva transizione verso un mondo multipolare competitivo, in cui le regole del secondo dopoguerra vengono rinegoziate attraverso rapporti di forza energetici, tecnologici e demografici.\n> 🧠 **Lente Filosofica:** Niccolò Machiavelli ricordava che la *Fortuna* (il caso, gli choc storici) governa metà delle azioni umane, ma lascia l'altra metà alla *Virtù* — cioè alla capacità di preparare argini prima che il fiume esondi. Leggere i segnali geopolitici oggi significa costruire quegli argini.",
           "score": 14.0,
           "hour_slot": "06:00 CET",
+          "is_update": false
+        }
+      ]
+    },
+    {
+      "hour_label": "07:00 CET",
+      "timestamp_str": "2026-12-27 07:00 CET",
+      "items": [
+        {
+          "title_orig": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
+          "summary_orig": "'Oltre 120 feriti fra cui 37 agenti', 29 gli arresti'. Raid su Gaza, 11 morti. Gli Houthi attaccano Yemen e Riad. Ucciso un capo di Hezbollah",
+          "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+          "published": "Sun, 27 Dec 2026 06:17:28 +0100",
+          "source_id": "ansa_mondo",
+          "source_name": "ANSA Mondo",
+          "category": "geopolitica_ue",
+          "badge": "🌍 Geopolitica & Mondo",
+          "lang": "it",
+          "is_core": true,
+          "source_weight": 1.35,
+          "title_it": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
+          "summary_it": "'Oltre 120 feriti fra cui 37 agenti', 29 gli arresti'. Raid su Gaza, 11 morti. Gli Houthi attaccano Yemen e Riad. Ucciso un capo di Hezbollah",
+          "impact_eu_it": "Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.",
+          "long_term_philosophy": "**Orizzonte 5-15 anni:** Ridefinizione degli equilibri tra sovranità nazionale, coesione sociale interna e interdipendenza globale; i Paesi che sapranno mantenere istituzioni solide e visione strategica guideranno il prossimo ciclo storico.\n> 🧠 **Lente Filosofica:** La storia raramente procede in linea retta: alterna decenni in cui non accade nulla a settimane in cui accadono decenni. Osservare la cronaca con sguardo filosofico permette di distinguere l'increspatura superficiale dell'onda dalla marea profonda.",
+          "score": 15.5,
+          "hour_slot": "07:00 CET",
+          "is_update": true,
+          "update_of_time": "2026-12-27 01:00 CET",
+          "update_of_title": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv"
+        },
+        {
+          "title_orig": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)",
+          "summary_orig": "Bloomberg : SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies — SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition …",
+          "link": "https://www.techmeme.com/261227/p1#a261227p1",
+          "published": "Sun, 27 Dec 2026 00:50:01 -0500",
+          "source_id": "techmeme",
+          "source_name": "Techmeme",
+          "category": "tech_ia",
+          "badge": "🤖 IA & Frontiera Tech",
+          "lang": "en",
+          "is_core": false,
+          "source_weight": 1.3,
+          "title_it": "SK Hynix afferma di aver iniziato la produzione in serie di una versione a otto strati e 32 GB di HBM4E, il suo HBM di nuova generazione, prima del previsto, mentre la concorrenza con Samsung si intensifica (Bloomberg)",
+          "summary_it": "Bloomberg: SK Hynix afferma di aver iniziato la produzione in serie di una versione a otto strati da 32 GB dell'HBM4E, la sua HBM di nuova generazione, in anticipo rispetto al programma, mentre la concorrenza con Samsung si intensifica - SK Hynix Inc. ha iniziato la produzione in serie della sua prossima generazione di memoria a larghezza di banda elevata in anticipo rispetto al programma, poiché la concorrenza...",
+          "impact_eu_it": "Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.",
+          "long_term_philosophy": "**Orizzonte 5-15 anni:** Ibridazione strutturale tra intelligenza biologica e silicio; le istituzioni nate nell'era della carta stampata dovranno reinventare i concetti di autorialità, verità probatoria e responsabilità giuridica.\n> 🧠 **Lente Filosofica:** Byung-Chul Han osserva che la società dell'iper-comunicazione non soffre di carenza di dati, ma di un eccesso di *rumore* che anestetizza il senso. Recuperare la profondità del tempo lento significa rifiutare il riflesso condizionato dello scrolling per tornare a comprendere le cause.",
+          "score": 15.0,
+          "hour_slot": "07:00 CET",
           "is_update": false
         }
       ]

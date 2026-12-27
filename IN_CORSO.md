@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 27 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--27-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--27-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,17 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-27 07:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-27 01:00 CET).
+  - 📌 **Sintesi:** 'Oltre 120 feriti fra cui 37 agenti', 29 gli arresti'. Raid su Gaza, 11 morti. Gli Houthi attaccano Yemen e Riad. Ucciso un capo di Hezbollah
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🤖 IA & Frontiera Tech` [SK Hynix afferma di aver iniziato la produzione in serie di una versione a otto strati e 32 GB di HBM4E, il suo HBM di nuova generazione, prima del previsto, mentre la concorrenza con Samsung si intensifica (Bloomberg)](https://www.techmeme.com/261227/p1#a261227p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: SK Hynix afferma di aver iniziato la produzione in serie di una versione a otto strati da 32 GB dell'HBM4E, la sua HBM di nuova generazione, in anticipo rispetto al programma, mentre la concorrenza con Samsung si intensifica - SK Hynix Inc. ha iniziato la produzione in serie della sua prossima generazione di memoria a larghezza di banda elevata in anticipo rispetto al programma, poiché la concorrenza...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-27 06:00 CET`_

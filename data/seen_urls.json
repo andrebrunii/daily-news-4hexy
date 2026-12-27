@@ -678,7 +678,8 @@
     "8df8c9981eb1f009": "2026-12-27",
     "ce80da0b05cc9505": "2026-12-27",
     "19e5dff2ff2a9648": "2026-12-27",
-    "b233d216efcbe0ac": "2026-12-27"
+    "b233d216efcbe0ac": "2026-12-27",
+    "a4ad9dcba5a068ad": "2026-12-27"
   },
   "stories": [
     {
@@ -9174,14 +9175,14 @@
       "key": "ca441b652f2336df",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 01:00 CET",
-      "published_iso": "2026-12-27T01:00:00",
+      "published_at": "2026-12-27 07:00 CET",
+      "published_iso": "2026-12-27T07:00:00",
       "title_orig": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
       "title_it": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
-      "content_hash": "a9ac9b96f7bcc032",
+      "content_hash": "7a0d4df54501ff39",
       "title_tokens": "aviv hamas israele manifestazioni tel ultimatum",
-      "all_tokens": "agenti almeno arresti attaccano aviv feriti gaza hamas houthi israele manifestazioni morti raid riad tel ultimatum yemen",
-      "update_count": 0
+      "all_tokens": "120 agenti almeno arresti attaccano aviv capo feriti gaza hamas hezbollah houthi israele manifestazioni morti raid riad tel ucciso ultimatum yemen",
+      "update_count": 1
     },
     {
       "key": "8df8c9981eb1f009",
@@ -9246,6 +9247,19 @@
       "content_hash": "57c0ee14beec73fc",
       "title_tokens": "cameroon camerun concert concerto crush killed people persone scontro stadio stadium tiakola uccise",
       "all_tokens": "cameroon camerun concert concerto crowd crush died diverse durante folla funzionari killed morte number officials ondata people persone scontro stadio stadium surge tiakola uccise yaoundé",
+      "update_count": 0
+    },
+    {
+      "key": "a4ad9dcba5a068ad",
+      "url_norm": "https://www.techmeme.com/261227/p1",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 07:00 CET",
+      "published_iso": "2026-12-27T07:00:00",
+      "title_orig": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)",
+      "title_it": "SK Hynix afferma di aver iniziato la produzione in serie di una versione a otto strati e 32 GB di HBM4E, il suo HBM di nuova generazione, prima del previsto, mentre la concorrenza con Samsung si intensifica (Bloomberg)",
+      "content_hash": "0219f5217ed9dc0b",
+      "title_tokens": "32gb ahead aver bloomberg competition concorrenza eight gen generazione hbm hbm4e hynix iniziato intensifica intensifies layer mass otto previsto producing produzione samsung schedule serie started strati version versione",
+      "all_tokens": "32gb ahead anticipo aver banda bandwidth bloomberg competition concorrenza dell eight elevata gen generation generazione hbm hbm4e high hynix inc iniziato intensifica intensifies larghezza layer mass memoria memory otto poiché previsto producing produzione programma prossima rispetto samsung schedule serie started strati version versione",
       "update_count": 0
     }
   ]
