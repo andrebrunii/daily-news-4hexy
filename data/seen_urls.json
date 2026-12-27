@@ -669,7 +669,11 @@
     "eaf68fafae03d9a5": "2026-12-27",
     "9027e6a3e82d4b7a": "2026-12-27",
     "d4a7a48081500e95": "2026-12-27",
-    "2e7ac69a56a0ecce": "2026-12-27"
+    "2e7ac69a56a0ecce": "2026-12-27",
+    "ca441b652f2336df": "2026-12-27",
+    "e74164317bb668bd": "2026-12-27",
+    "e9eb6ec2114fa99d": "2026-12-27",
+    "45f97754016b16e1": "2026-12-27"
   },
   "stories": [
     {
@@ -8982,15 +8986,15 @@
     {
       "key": "b541814bf58b2074",
       "url_norm": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-      "date": "2026-12-26",
-      "published_at": "2026-12-26 22:00 CET",
-      "published_iso": "2026-12-26T22:00:00",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 01:00 CET",
+      "published_iso": "2026-12-27T01:00:00",
       "title_orig": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "title_it": "Le proteste di Hezbollah colpiscono nuovamente l'aeroporto dopo la pausa natalizia a Beirut",
-      "content_hash": "0848f669a13f11f6",
-      "title_tokens": "aeroporto again airport beirut christmas colpiscono hezbollah hit natalizia nuovamente pausa pause proteste protests",
-      "all_tokens": "aeroporto again airport beirut bloccate blocked cases christmas colpiscono drag government governo hezbollah hit natalizia nuovamente once pausa pause peggiore proteste protests roads scontro showdown strade trascinare travellers ultimi viaggiatori worst",
-      "update_count": 0
+      "title_it": "Beirut sospende tutti i voli mentre le proteste bloccano nuovamente le strade dopo la pausa natalizia",
+      "content_hash": "e6f6050e1aade0fa",
+      "title_tokens": "aeroporto again airport beirut bloccano block christmas colpiscono flights hezbollah hit natalizia nuovamente pausa pause proteste protests roads sospende strade suspends voli",
+      "all_tokens": "aeroporto again airport bagagli beirut bloccano bloccate block blocked cases christmas colpiscono costretti drag flights foot forced government governo hezbollah hit luggage natalizia nuovamente once pausa pause peggiore piedi proteste protests roads scontro showdown sospende strade suspends trascinare travellers ultimi viaggiatori voli worst",
+      "update_count": 1
     },
     {
       "key": "55e8d84cde3ae89b",
@@ -9048,14 +9052,14 @@
       "key": "2bc54c8faf95684d",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_9f18afe6-c0cd-4bd4-bb2d-67426be0a074.html",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 00:00 CET",
-      "published_iso": "2026-12-27T00:00:00",
+      "published_at": "2026-12-27 01:00 CET",
+      "published_iso": "2026-12-27T01:00:00",
       "title_orig": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
-      "title_it": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
-      "content_hash": "e9ff8f128c64c246",
-      "title_tokens": "agenti aviv feriti israele manifestazione media polizia salgono scontri tel",
-      "all_tokens": "agenti arrestati aviv dimostranti feriti israele manifestazione media ospedale polizia ricoverate ricoverati salgono scontri sette tel trentacinque",
-      "update_count": 1
+      "title_it": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
+      "content_hash": "a9ac9b96f7bcc032",
+      "title_tokens": "agenti aviv feriti hamas israele manifestazione manifestazioni media polizia salgono scontri tel ultimatum",
+      "all_tokens": "agenti almeno arrestati arresti attaccano aviv dimostranti feriti gaza hamas houthi israele manifestazione manifestazioni media morti ospedale polizia raid riad ricoverate ricoverati salgono scontri sette tel trentacinque ultimatum yemen",
+      "update_count": 2
     },
     {
       "key": "6504e3e35834a1cd",
@@ -9120,6 +9124,45 @@
       "content_hash": "7fec4a14ba360bd4",
       "title_tokens": "bloccate cercando ceuta europa migranti persone raggiungere stanno",
       "all_tokens": "aumentato bloccate cercando ceuta controlli euro europa fermarle gommoni migliaia migranti pagano persone raggiungere sovraffollati spagna stanno trafficanti viaggiano",
+      "update_count": 0
+    },
+    {
+      "key": "eaf68fafae03d9a5",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_9ac2be87-b0bb-4565-b8f5-be6acc86d43a.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 00:00 CET",
+      "published_iso": "2026-12-27T00:00:00",
+      "title_orig": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
+      "title_it": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
+      "content_hash": "e9ff8f128c64c246",
+      "title_tokens": "agenti aviv feriti manifestazione media tel",
+      "all_tokens": "agenti arrestati aviv dimostranti feriti manifestazione media ospedale ricoverate tel trentacinque",
+      "update_count": 0
+    },
+    {
+      "key": "e74164317bb668bd",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 01:00 CET",
+      "published_iso": "2026-12-27T01:00:00",
+      "title_orig": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+      "title_it": "I manifestanti pro-Netanyahu si scontrano con la polizia israeliana lasciando feriti 31 agenti",
+      "content_hash": "f1be97523ba90e7b",
+      "title_tokens": "agenti clash feriti injured israeli israeliana lasciando leaving manifestanti netanyahu officers police polizia pro protesters scontrano",
+      "all_tokens": "agenti antisommossa autostrada aviv barricades barricate break centinaia clash demonstrators feriti granate grenades highway hundreds injured israeli israeliana lasciando leaving main manifestanti netanyahu officers police polizia principale pro protesters riot scontrano sfondano stordenti stun sull tel usa",
+      "update_count": 0
+    },
+    {
+      "key": "45f97754016b16e1",
+      "url_norm": "https://www.ilpost.it/2026/12/26/incendio-casa-riposo-brasile-morti",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 01:00 CET",
+      "published_iso": "2026-12-27T01:00:00",
+      "title_orig": "In Brasile almeno 14 persone sono morte nell’incendio di una casa di riposo",
+      "title_it": "In Brasile almeno 14 persone sono morte nell’incendio di una casa di riposo",
+      "content_hash": "7ddc5888cfb76c40",
+      "title_tokens": "almeno brasile casa incendio morte nell persone riposo",
+      "all_tokens": "almeno brasile casa incendio morte nell persone riposo",
       "update_count": 0
     }
   ]
