@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 27 Dicembre 2026
 ### «Cuba si prepara a un possibile attacco statunitense; Le persone migranti bloccate a Ceuta stanno cercando di raggiungere · Esperti del settore: gruppi di risposta informatica come CrowdStrike»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--27_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-51-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--27_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-55-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-27 14:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Il mulino di Richard de Bas, dal Medioevo a oggi produce ancora carta a mano](https://it.euronews.com/2026/12/27/il-mulino-di-richard-de-bas-dal-medioevo-a-oggi-produce-ancora-carta-a-mano)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** È un antico mulino nel centro della Francia, nel dipartimento del Puy-de-Dôme, che attraversa i secoli senza che il tempo sembri scalfirlo. Gli editori dell'Encyclopédie di Diderot, gli stampatori della Costituzione francese, Picasso e Dalí hanno usato la sua carta.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Si svolge il corteo funebre per il comandante di Hezbollah ucciso durante un attacco israeliano](https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-26 23:00 CET).
+  - 📌 **Sintesi:** Si tratta dell’attacco israeliano più significativo contro Hezbollah da quando Gadi Eisenkot è diventato primo ministro all’inizio di questo mese.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Codacons: "I saldi invernali rischiano il flop, pesano inflazione e vendite online"](https://www.ansa.it/sito/notizie/economia/2026/12/27/codacons-i-saldi-invernali-rischiano-il-flop-pesano-inflazione-e-vendite-online_5efe6b5a-d666-493b-b60c-c1df5aa7119e.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Giro d'affari sotto i 4,6 miliardi del 2026
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `💶 Macro & Finanza UE` [Tot, da costituzione società a conto aziendale in un unico percorso](https://www.ansa.it/sito/notizie/economia/2026/12/27/tot-da-costituzione-societa-a-conto-aziendale-in-un-unico-percorso_28ab0d30-4708-4018-b5cd-7386f8385353.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Fintech lancia servizio online per semplificare apertura Srl o società
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-27 13:00 CET`_

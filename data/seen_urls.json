@@ -702,7 +702,11 @@
     "6e6b2272f936e2ee": "2026-12-27",
     "6bec1d733263b156": "2026-12-27",
     "e9a513fd38f78be6": "2026-12-27",
-    "ccd388a7d557995f": "2026-12-27"
+    "ccd388a7d557995f": "2026-12-27",
+    "90b788eeab734718": "2026-12-27",
+    "bc7f8497046e97da": "2026-12-27",
+    "2ba5d43a68875293": "2026-12-27",
+    "efe74a3f59850005": "2026-12-27"
   },
   "stories": [
     {
@@ -9106,15 +9110,15 @@
     {
       "key": "817cba257fe9dfce",
       "url_norm": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-      "date": "2026-12-26",
-      "published_at": "2026-12-26 23:00 CET",
-      "published_iso": "2026-12-26T23:00:00",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 14:00 CET",
+      "published_iso": "2026-12-27T14:00:00",
       "title_orig": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "title_it": "Il principale comandante militare di Hezbollah è stato preso di mira da un attacco aereo, dice Israele",
-      "content_hash": "825d6427e3e4a446",
-      "title_tokens": "aereo air attacco comandante commander hezbollah israel israele militare military mira preso principale strike targeted top",
-      "all_tokens": "aereo air attacco attack became comandante commander dell diventato earlier eisenkot gadi hezbollah inizio israel israele israeli israeliano marks mese militare military minister ministro mira preso prime primo principale quando significant significativo since strike targeted top tratta",
-      "update_count": 0
+      "title_it": "Si svolge il corteo funebre per il comandante di Hezbollah ucciso durante un attacco israeliano",
+      "content_hash": "9543c85ca24c0183",
+      "title_tokens": "aereo air attacco comandante commander corteo durante funebre funeral hezbollah israel israele israeli israeliano killed militare military mira place preso principale procession strike svolge taking targeted top ucciso",
+      "all_tokens": "aereo air attacco attack became comandante commander corteo dell diventato durante earlier eisenkot funebre funeral gadi hezbollah inizio israel israele israeli israeliano killed marks mese militare military minister ministro mira place preso prime primo principale procession quando significant significativo since strike svolge taking targeted top tratta ucciso",
+      "update_count": 1
     },
     {
       "key": "9027e6a3e82d4b7a",
@@ -9543,6 +9547,45 @@
       "content_hash": "539856384c39eff5",
       "title_tokens": "almost arguing attività battere beat calls cannot ceo definisce dempsey financial general generici hardware harry heavy humanoids industries kawasaki mass massa meaningless privi production produzione purpose quasi robot robots significato sostenendo specialized specializzato tasks times umanoidi",
       "all_tokens": "ability almost arguing attività battere beat calls cannot capacità capo ceo certa certain chief definisce dempsey far financial general generici hardware harry heavy humanoids industries kawasaki manufacturing mass massa meaningless privi production produzione purpose quasi robot robots scuotere shake significato sostenendo specialized specializzato tasks times tutt umanoidi",
+      "update_count": 0
+    },
+    {
+      "key": "90b788eeab734718",
+      "url_norm": "https://it.euronews.com/2026/12/27/il-mulino-di-richard-de-bas-dal-medioevo-a-oggi-produce-ancora-carta-a-mano",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 14:00 CET",
+      "published_iso": "2026-12-27T14:00:00",
+      "title_orig": "Il mulino di Richard de Bas, dal Medioevo a oggi produce ancora carta a mano",
+      "title_it": "Il mulino di Richard de Bas, dal Medioevo a oggi produce ancora carta a mano",
+      "content_hash": "d5069d79e5fc2a42",
+      "title_tokens": "bas carta mano medioevo mulino produce richard",
+      "all_tokens": "antico attraversa bas carta centro costituzione dalí dell diderot dipartimento dôme editori encyclopédie francese francia mano medioevo mulino picasso produce puy richard scalfirlo secoli sembri stampatori tempo usato",
+      "update_count": 0
+    },
+    {
+      "key": "2ba5d43a68875293",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/27/codacons-i-saldi-invernali-rischiano-il-flop-pesano-inflazione-e-vendite-online_5efe6b5a-d666-493b-b60c-c1df5aa7119e.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 14:00 CET",
+      "published_iso": "2026-12-27T14:00:00",
+      "title_orig": "Codacons: \"I saldi invernali rischiano il flop, pesano inflazione e vendite online\"",
+      "title_it": "Codacons: \"I saldi invernali rischiano il flop, pesano inflazione e vendite online\"",
+      "content_hash": "e0c35dcce9f50829",
+      "title_tokens": "codacons flop inflazione invernali online pesano rischiano saldi vendite",
+      "all_tokens": "2026 affari codacons flop giro inflazione invernali miliardi online pesano rischiano saldi vendite",
+      "update_count": 0
+    },
+    {
+      "key": "efe74a3f59850005",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/27/tot-da-costituzione-societa-a-conto-aziendale-in-un-unico-percorso_28ab0d30-4708-4018-b5cd-7386f8385353.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 14:00 CET",
+      "published_iso": "2026-12-27T14:00:00",
+      "title_orig": "Tot, da costituzione società a conto aziendale in un unico percorso",
+      "title_it": "Tot, da costituzione società a conto aziendale in un unico percorso",
+      "content_hash": "f4cb1e3e404d5383",
+      "title_tokens": "aziendale conto costituzione percorso società tot unico",
+      "all_tokens": "apertura aziendale conto costituzione fintech lancia online percorso semplificare servizio società srl tot unico",
       "update_count": 0
     }
   ]
