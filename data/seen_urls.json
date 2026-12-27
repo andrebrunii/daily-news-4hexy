@@ -679,7 +679,11 @@
     "ce80da0b05cc9505": "2026-12-27",
     "19e5dff2ff2a9648": "2026-12-27",
     "b233d216efcbe0ac": "2026-12-27",
-    "a4ad9dcba5a068ad": "2026-12-27"
+    "a4ad9dcba5a068ad": "2026-12-27",
+    "57c0a44a71897a4c": "2026-12-27",
+    "c25f206840f5e434": "2026-12-27",
+    "8c12ccedbe803d69": "2026-12-27",
+    "8d56e319c6fe13f3": "2026-12-27"
   },
   "stories": [
     {
@@ -9260,6 +9264,58 @@
       "content_hash": "0219f5217ed9dc0b",
       "title_tokens": "32gb ahead aver bloomberg competition concorrenza eight gen generazione hbm hbm4e hynix iniziato intensifica intensifies layer mass otto previsto producing produzione samsung schedule serie started strati version versione",
       "all_tokens": "32gb ahead anticipo aver banda bandwidth bloomberg competition concorrenza dell eight elevata gen generation generazione hbm hbm4e high hynix inc iniziato intensifica intensifies larghezza layer mass memoria memory otto poiché previsto producing produzione programma prossima rispetto samsung schedule serie started strati version versione",
+      "update_count": 0
+    },
+    {
+      "key": "57c0a44a71897a4c",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 08:00 CET",
+      "published_iso": "2026-12-27T08:00:00",
+      "title_orig": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "title_it": "L'ambasciatore statunitense afferma che il regime di Cuba è \"traballante\" poiché l'attività militare attira l'attenzione",
+      "content_hash": "14faac3c437f507d",
+      "title_tokens": "activity ambasciatore ambassador attention attenzione attira attività cuba draws militare military poiché regime shaky statunitense traballante",
+      "all_tokens": "action activity against ambasciatore ambassador arrivano attention attenzione attira attività azione caraibico caribbean considering crescono cuba dell draws grows intraprendere mike militare military nazioni neighbour osservazioni poiché possibilità regime remarks shaky speculation speculazioni stanno statunitense taking traballante unite uniti valutando vicino waltz",
+      "update_count": 0
+    },
+    {
+      "key": "c25f206840f5e434",
+      "url_norm": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 08:00 CET",
+      "published_iso": "2026-12-27T08:00:00",
+      "title_orig": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "title_it": "Le auto somiglianti della Cina stanno costringendo le case automobilistiche occidentali a una lotta su due fronti",
+      "content_hash": "c59ffe7600d5070c",
+      "title_tokens": "auto automakers automobilistiche cars case china cina costringendo due fight forcing fronti fronts lookalike lotta occidentali somiglianti stanno western",
+      "all_tokens": "assomiglia auto automakers automobilistiche bretagna britain byd car cars case challenging charts chery china cima cina classifiche contestando costringendo defender design diritti due evoque fight forcing fronti fronts gran jaecoo land lookalike lotta occidentali regno resembles rights rover somiglianti sta stanno topped unito western",
+      "update_count": 0
+    },
+    {
+      "key": "8c12ccedbe803d69",
+      "url_norm": "https://www.techmeme.com/261227/p5",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 08:00 CET",
+      "published_iso": "2026-12-27T08:00:00",
+      "title_orig": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
+      "title_it": "Caixin: gli hacker hanno utilizzato strumenti di intelligenza artificiale per attaccare conti di regolamento collegati a oltre 50 istituti di pagamento cinesi di terze parti, con una società che ha perso diversi milioni di yuan (Bloomberg)",
+      "content_hash": "c5c09459eb67dde1",
+      "title_tokens": "accounts artificiale attaccare attack bloomberg caixin chinese cinesi collegati company conti diversi hacker hackers institutions intelligenza istituti linked losing milioni million pagamento party payment perso regolamento settlement several società strumenti terze third tools used utilizzato yuan",
+      "all_tokens": "accounts artificiale attaccare attaccato attack attacked bloomberg caixin china chinese cina cinesi collegati company conti diversi hacker hackers institutions intelligenza istituti linked losing milioni million pagamento party payment perso regolamento settlement several società strumenti terze third tools used using utilizzano utilizzato yuan",
+      "update_count": 0
+    },
+    {
+      "key": "8d56e319c6fe13f3",
+      "url_norm": "https://www.techmeme.com/261227/p4",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 08:00 CET",
+      "published_iso": "2026-12-27T08:00:00",
+      "title_orig": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents (Mike Masnick/Techdirt)",
+      "title_it": "L’USPTO tenta di smantellare la revisione inter partes, rafforzando i troll dei brevetti; Sez. del Commercio Lutnick ha più di 50 brevetti in attesa e l'azienda dei suoi figli fa causa con i suoi brevetti (Mike Masnick/Techdirt)",
+      "content_hash": "f63f33a78cefd866",
+      "title_tokens": "attesa azienda boosting brevetti causa commerce commercio dismantling figli firm inter kids lutnick masnick mike partes patent patents pending rafforzando review revisione sec sez smantellare sues techdirt tenta tries troll trolls uspto",
+      "all_tokens": "attesa azienda boosting brevetti causa cerca commerce commercio couple covering department dipartimento dismantling due figli firm inter kids lutnick masnick mike office part partes past patent patents pending rafforzando registrazione review revisione sec sez smantellare sues techdirt tenta trademark trattato tries troll trolls trump ultimi uspto",
       "update_count": 0
     }
   ]

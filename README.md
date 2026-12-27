@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 27 Dicembre 2026
 ### «Cuba si prepara a un possibile attacco statunitense; Le persone migranti bloccate a Ceuta stanno cercando di raggiungere · L’intelligenza artificiale ha segnato la fine di un’era: i fossati»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--27_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-27-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--27_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-31-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-27 08:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [L'ambasciatore statunitense afferma che il regime di Cuba è "traballante" poiché l'attività militare attira l'attenzione](https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Le osservazioni dell'ambasciatore delle Nazioni Unite Mike Waltz arrivano mentre crescono le speculazioni secondo cui gli Stati Uniti stanno valutando la possibilità di intraprendere un'azione militare contro il loro vicino caraibico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🏦 Mercati Globali` [Le auto somiglianti della Cina stanno costringendo le case automobilistiche occidentali a una lotta su due fronti](https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** BYD sta contestando i diritti di design del Regno Unito per il Land Rover Defender, mentre la Jaecoo 7 di Chery, che assomiglia all'Evoque, è in cima alle classifiche delle auto nuove della Gran Bretagna.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🤖 IA & Frontiera Tech` [Caixin: gli hacker hanno utilizzato strumenti di intelligenza artificiale per attaccare conti di regolamento collegati a oltre 50 istituti di pagamento cinesi di terze parti, con una società che ha perso diversi milioni di yuan (Bloomberg)](https://www.techmeme.com/261227/p5#a261227p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg : Caixin: gli hacker hanno utilizzato strumenti di intelligenza artificiale per attaccare conti di regolamento collegati a oltre 50 istituti di pagamento cinesi di terze parti, con una società che ha perso diversi milioni di yuan — Gli hacker che utilizzano strumenti di intelligenza artificiale hanno attaccato conti di regolamento collegati a più di 50 istituti di pagamento di terze parti in Cina...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🤖 IA & Frontiera Tech` [L’USPTO tenta di smantellare la revisione inter partes, rafforzando i troll dei brevetti; Sez. del Commercio Lutnick ha più di 50 brevetti in attesa e l'azienda dei suoi figli fa causa con i suoi brevetti (Mike Masnick/Techdirt)](https://www.techmeme.com/261227/p4#a261227p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mike Masnick / Techdirt: L'USPTO cerca di smantellare la revisione inter partes, rafforzando i troll dei brevetti; Sez. of Commerce Lutnick ha più di 50 brevetti in attesa di registrazione e l'azienda dei suoi figli fa causa con i suoi brevetti — Negli ultimi due anni abbiamo trattato di come il Trump US Patent and Trademark Office (USPTO), una parte del Dipartimento del Commercio...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-27 07:00 CET`_
