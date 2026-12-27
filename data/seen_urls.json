@@ -714,7 +714,11 @@
     "b7fe1dbe220a6ec5": "2026-12-27",
     "be602d128bd619d7": "2026-12-27",
     "48db4d7737b4126c": "2026-12-27",
-    "68a803764c3753d7": "2026-12-27"
+    "68a803764c3753d7": "2026-12-27",
+    "cdd9da2c96e933e2": "2026-12-27",
+    "17399cff2c924f1d": "2026-12-27",
+    "65707eb116757a85": "2026-12-27",
+    "8c4b6f911a6cf8b8": "2026-12-27"
   },
   "stories": [
     {
@@ -9685,6 +9689,71 @@
       "content_hash": "86789ec5781d1744",
       "title_tokens": "conta elettriche elettroniche intossicazioni logroño lotteria lotto possibili ritirato sigarette",
       "all_tokens": "avverte composizione conta contenere corrisponde elettriche elettroniche etichetta indicate interessato intossicazioni logroño lotteria lotto marchio ministero possibili potrebbe ritirato rollz salute sigarette sostanze stupefacenti",
+      "update_count": 0
+    },
+    {
+      "key": "be602d128bd619d7",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-100-arrestati-e-31-poliziotti-feriti-nelle-rivolte-antigovernative_ec7bfc2f-6637-43de-b0db-0b80d76eddfe.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 16:00 CET",
+      "published_iso": "2026-12-27T16:00:00",
+      "title_orig": "Polizia Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
+      "title_it": "Polizia Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
+      "content_hash": "5d6e96ec10a85aca",
+      "title_tokens": "100 antigovernative arrestati feriti israele polizia poliziotti rivolte",
+      "all_tokens": "100 antigovernative arrestati disordini feriti israele ospedale persone polizia poliziotti rivolte sera trasportate",
+      "update_count": 0
+    },
+    {
+      "key": "cdd9da2c96e933e2",
+      "url_norm": "https://it.euronews.com/2026/12/27/italia-oltre-28-milioni-di-persone-riciclano-o-rivendono-i-regali-di-natale",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 17:00 CET",
+      "published_iso": "2026-12-27T17:00:00",
+      "title_orig": "Italia, oltre 28 milioni di persone riciclano o rivendono i regali di Natale",
+      "title_it": "Italia, oltre 28 milioni di persone riciclano o rivendono i regali di Natale",
+      "content_hash": "3120c8924d8693c9",
+      "title_tokens": "italia milioni natale persone regali riciclano rivendono",
+      "all_tokens": "accessori bilancio cibo codacons confcooperative dono familiare graditi italia italiani libri milioni natale online persone regali riciclano rivendono sbagliato seguiti stima testa tre tutelare vendono vino",
+      "update_count": 0
+    },
+    {
+      "key": "17399cff2c924f1d",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 17:00 CET",
+      "published_iso": "2026-12-27T17:00:00",
+      "title_orig": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "title_it": "L’ondata di caldo legata a El Niño in Bolivia uccide 13 persone, dice il presidente",
+      "content_hash": "9c07a8eb57edd76e",
+      "title_tokens": "bolivia caldo heatwave kills legata linked niño ondata persone president presidente uccide",
+      "all_tokens": "40c bolivia caldo deaths deeply heatwave kills legata linked morti niño ondata paz persone poiché president presidente profondamente raggiunto rattristato reached rodrigo saddened temperatura temperatures uccide",
+      "update_count": 0
+    },
+    {
+      "key": "65707eb116757a85",
+      "url_norm": "https://bigthink.com/high-culture/the-video-essay",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 17:00 CET",
+      "published_iso": "2026-12-27T17:00:00",
+      "title_orig": "How the video essay became the internet’s favorite intellectual pastime",
+      "title_it": "Come il video saggio è diventato il passatempo intellettuale preferito di Internet",
+      "content_hash": "5866fab2002da4e8",
+      "title_tokens": "became diventato essay favorite intellectual intellettuale internet passatempo pastime preferito saggio video",
+      "all_tokens": "1973 2015 according affascinante answer became broke canale caricato channel created creato creator creatore diventato documentario documentary editor editore essay every fake favorite frame guardare infranto inspired intellectual intellettuale internet intitolato ispirato mesmerizing narrator narratore orson painting passatempo pastime preferito process processo qualcosa regole risposta rules saggio something structure titled tony uploaded video watch welles youtube zhou",
+      "update_count": 0
+    },
+    {
+      "key": "8c4b6f911a6cf8b8",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 17:00 CET",
+      "published_iso": "2026-12-27T17:00:00",
+      "title_orig": "La manovra blindata all'esame della commissione Bilancio, al via i lavori",
+      "title_it": "La manovra blindata all'esame della commissione Bilancio, al via i lavori",
+      "content_hash": "2566e52b199c5c08",
+      "title_tokens": "bilancio blindata commissione esame lavori manovra",
+      "all_tokens": "bilancio blindata commissione emendamenti esame lavori manovra presentazione termine",
       "update_count": 0
     }
   ]
