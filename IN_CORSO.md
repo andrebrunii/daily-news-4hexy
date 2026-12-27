@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-27 23:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Serbia, il candidato degli studenti Radomir Saičić rivendica la vittoria alle presidenziali](https://it.euronews.com/2026/12/27/serbia-il-candidato-degli-studenti-radomir-saicic-rivendica-vittoria-alle-presidenziali)** — *(Euronews Italia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-27 22:00 CET).
+  - 📌 **Sintesi:** L'accademico Radomir Saičić era considerato il favorito contro l'ex ministro dell'Interno Ivica Dačić e l'uomo d'affari Bogoljub Karić, mentre il Partito Progressista Serbo di Vučić ha boicottato il voto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_785eeba0-67d3-42e4-a0b8-42585c3cd799.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Consento però a questa sconsiderata legge di procedere'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🇮🇹 Italia & Esteri` [Negli ultimi tre giorni in Bolivia 13 persone sono morte per le ondate di calore causate da El Niño](https://www.ilpost.it/2026/12/27/bolivia-el-nino-13-morti/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🇮🇹 Italia & Esteri` [L’ultimo giorno del più famoso centro commerciale di Parigi](https://www.ilpost.it/2026/12/27/bhv-chiusura-parigi/)** — *(Il Post)*
+  - 📌 **Sintesi:** Dopo 170 anni ha chiuso il BHV, uno dei simboli dello shopping parigino, che da un po' di tempo era in crisi economica e di reputazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-27 22:00 CET`_

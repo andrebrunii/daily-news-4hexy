@@ -738,7 +738,11 @@
     "f79f81a333e4d89b": "2026-12-27",
     "23c4608a62b33a26": "2026-12-27",
     "d49597f82a1e998f": "2026-12-27",
-    "adf55299ff62bb0e": "2026-12-27"
+    "adf55299ff62bb0e": "2026-12-27",
+    "e48845188e883607": "2026-12-27",
+    "2c42f9955ba4987f": "2026-12-27",
+    "bd84a2cf5350a594": "2026-12-27",
+    "9992bfef0593a41e": "2026-12-27"
   },
   "stories": [
     {
@@ -9975,14 +9979,14 @@
       "key": "23c4608a62b33a26",
       "url_norm": "https://www.ilpost.it/2026/12/27/saicic-vince-elezioni-serbia",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 22:00 CET",
-      "published_iso": "2026-12-27T22:00:00",
+      "published_at": "2026-12-27 23:00 CET",
+      "published_iso": "2026-12-27T23:00:00",
       "title_orig": "In Serbia gli studenti hanno vinto anche le presidenziali",
-      "title_it": "In Serbia gli studenti hanno vinto anche le presidenziali",
-      "content_hash": "20b282c84531317d",
-      "title_tokens": "presidenziali serbia studenti vinto",
-      "all_tokens": "avversari candidato domenica elezioni nettamente presidenziali previsioni radomir sai serbia studenti superato vinto",
-      "update_count": 0
+      "title_it": "Serbia, il candidato degli studenti Radomir Saičić rivendica la vittoria alle presidenziali",
+      "content_hash": "9a970381d4e862c3",
+      "title_tokens": "candidato presidenziali radomir rivendica sai serbia studenti vinto vittoria",
+      "all_tokens": "accademico affari avversari bogoljub boicottato candidato considerato dell domenica elezioni favorito interno ivica kari ministro nettamente partito presidenziali previsioni progressista radomir rivendica sai serbia serbo studenti superato uomo vinto vittoria voto",
+      "update_count": 1
     },
     {
       "key": "adf55299ff62bb0e",
@@ -9995,6 +9999,45 @@
       "content_hash": "eb6218d33858b665",
       "title_tokens": "2026 against assicurazioni bonds commercio cresciuto dec default dicembre financial grew hit insurance meta morgan nvidia obbligazioni oracle others prezzi prices raggiunto record stanley times tipo trading",
       "all_tokens": "2026 against assicurazioni aumentato bonds commercio cost costo credit cresciuto dec default dicembre durante financial grew highs hit insurance massimi meta morgan nvidia obbligazioni oracle others prezzi prices raggiungendo raggiunto reaching recent record risen settimane stanley swap swaps throughout times tipo trading ultime weeks",
+      "update_count": 0
+    },
+    {
+      "key": "2c42f9955ba4987f",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_785eeba0-67d3-42e4-a0b8-42585c3cd799.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 23:00 CET",
+      "published_iso": "2026-12-27T23:00:00",
+      "title_orig": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'",
+      "title_it": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'",
+      "content_hash": "c2fb3272d9f68ad6",
+      "title_tokens": "chip cina controlli danneggia firmo rapporti stretta trump",
+      "all_tokens": "chip cina consento controlli danneggia firmo legge però procedere rapporti sconsiderata stretta trump",
+      "update_count": 0
+    },
+    {
+      "key": "bd84a2cf5350a594",
+      "url_norm": "https://www.ilpost.it/2026/12/27/bolivia-el-nino-13-morti",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 23:00 CET",
+      "published_iso": "2026-12-27T23:00:00",
+      "title_orig": "Negli ultimi tre giorni in Bolivia 13 persone sono morte per le ondate di calore causate da El Niño",
+      "title_it": "Negli ultimi tre giorni in Bolivia 13 persone sono morte per le ondate di calore causate da El Niño",
+      "content_hash": "7b64267e53258b53",
+      "title_tokens": "bolivia calore causate morte niño ondate persone tre ultimi",
+      "all_tokens": "bolivia calore causate morte niño ondate persone tre ultimi",
+      "update_count": 0
+    },
+    {
+      "key": "9992bfef0593a41e",
+      "url_norm": "https://www.ilpost.it/2026/12/27/bhv-chiusura-parigi",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 23:00 CET",
+      "published_iso": "2026-12-27T23:00:00",
+      "title_orig": "L’ultimo giorno del più famoso centro commerciale di Parigi",
+      "title_it": "L’ultimo giorno del più famoso centro commerciale di Parigi",
+      "content_hash": "a641d5efe62646b3",
+      "title_tokens": "centro commerciale famoso parigi ultimo",
+      "all_tokens": "170 bhv centro chiuso commerciale crisi economica famoso parigi parigino reputazione shopping simboli tempo ultimo",
       "update_count": 0
     }
   ]
