@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 27 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--27-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--27-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-27 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Forti nevicate e valanghe, 10 i morti nel Kashmir indiano](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/27/forti-nevicate-e-valanghe-10-i-morti-nel-kashmir-indiano_173e83bf-7037-44d7-9510-098002841da4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Risultano anche diversi dispersi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Due donne uccise dai detriti missilistici Houthi intercettati a Riyadh, dicono i funzionari](https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Le morti sono le prime nella capitale saudita a seguito dei combattimenti con il gruppo ribelle sostenuto dall'Iran da ottobre.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🤖 IA & Frontiera Tech` [Le nazioni del Golfo, che stanno valutando i data center sotterranei e la tecnologia anti-droni dopo gli attacchi iraniani, ora devono affrontare controlli più severi sui chip da parte degli Stati Uniti, minacciando le loro ambizioni di intelligenza artificiale (Humza Jilani/New York Times)](https://www.techmeme.com/261227/p8#a261227p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Humza Jilani / New York Times: Le nazioni del Golfo, che stanno valutando i data center sotterranei e la tecnologia anti-droni dopo gli attacchi iraniani, ora devono affrontare controlli più severi sui chip da parte degli Stati Uniti, minacciando le loro ambizioni di intelligenza artificiale. La guerra sta costringendo gli Emirati Arabi Uniti e altri a difendere la loro intelligenza artificiale emergente. infrastrutture. Ora i paesi si trovano ad affrontare una svolta nella politica di accesso agli Stati Uniti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `🏦 Mercati Globali` [Le attività nucleari dell'Iran sono "più forti di prima", afferma il capo dell'energia atomica](https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il capo dell'Organizzazione per l'energia atomica iraniana ha affermato che il suo Paese non ha intenzione di consentire l'ingresso di ispettori internazionali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-27 14:00 CET`_

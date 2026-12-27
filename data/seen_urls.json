@@ -706,7 +706,11 @@
     "90b788eeab734718": "2026-12-27",
     "bc7f8497046e97da": "2026-12-27",
     "2ba5d43a68875293": "2026-12-27",
-    "efe74a3f59850005": "2026-12-27"
+    "efe74a3f59850005": "2026-12-27",
+    "1596c26acb708636": "2026-12-27",
+    "727c207dd8e5deed": "2026-12-27",
+    "0dc4c0bffb36aaa8": "2026-12-27",
+    "0bee04bb017c0002": "2026-12-27"
   },
   "stories": [
     {
@@ -9586,6 +9590,58 @@
       "content_hash": "f4cb1e3e404d5383",
       "title_tokens": "aziendale conto costituzione percorso società tot unico",
       "all_tokens": "apertura aziendale conto costituzione fintech lancia online percorso semplificare servizio società srl tot unico",
+      "update_count": 0
+    },
+    {
+      "key": "1596c26acb708636",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/27/forti-nevicate-e-valanghe-10-i-morti-nel-kashmir-indiano_173e83bf-7037-44d7-9510-098002841da4.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 15:00 CET",
+      "published_iso": "2026-12-27T15:00:00",
+      "title_orig": "Forti nevicate e valanghe, 10 i morti nel Kashmir indiano",
+      "title_it": "Forti nevicate e valanghe, 10 i morti nel Kashmir indiano",
+      "content_hash": "1a88bc82b98d7f6d",
+      "title_tokens": "forti indiano kashmir morti nevicate valanghe",
+      "all_tokens": "dispersi diversi forti indiano kashmir morti nevicate risultano valanghe",
+      "update_count": 0
+    },
+    {
+      "key": "727c207dd8e5deed",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 15:00 CET",
+      "published_iso": "2026-12-27T15:00:00",
+      "title_orig": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "title_it": "Due donne uccise dai detriti missilistici Houthi intercettati a Riyadh, dicono i funzionari",
+      "content_hash": "e60e4ecc22c3104b",
+      "title_tokens": "debris detriti donne due funzionari houthi intercepted intercettati killed missile missilistici officials riyadh uccise women",
+      "all_tokens": "backed capital capitale combattimenti consequence dall deaths debris detriti donne due fighting funzionari group gruppo houthi intercepted intercettati iran killed missile missilistici morti october officials ottobre prime rebel ribelle riyadh saudi saudita seguito since sostenuto uccise women",
+      "update_count": 0
+    },
+    {
+      "key": "0dc4c0bffb36aaa8",
+      "url_norm": "https://www.techmeme.com/261227/p8",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 15:00 CET",
+      "published_iso": "2026-12-27T15:00:00",
+      "title_orig": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
+      "title_it": "Le nazioni del Golfo, che stanno valutando i data center sotterranei e la tecnologia anti-droni dopo gli attacchi iraniani, ora devono affrontare controlli più severi sui chip da parte degli Stati Uniti, minacciando le loro ambizioni di intelligenza artificiale (Humza Jilani/New York Times)",
+      "content_hash": "0e47e416748d9f5d",
+      "title_tokens": "affrontare ambitions ambizioni anti artificiale attacchi center centers chip controlli controls data drone droni face golfo gulf humza intelligenza iranian iraniani jilani minacciando nations nazioni severi sotterranei stanno strikes tech tecnologia threatening tighter times underground uniti valutando weighing york",
+      "all_tokens": "access accesso affrontare ambitions ambizioni anti arab arabi artificiale attacchi center centers chip controlli controls costringendo countries data defend difendere drone droni emergente emerging emirates emirati face forcing golfo guerra gulf humza infrastructure infrastrutture intelligenza iranian iraniani jilani minacciando nations nazioni others paesi politica politics severi sotterranei sta stanno strikes svolta tech tecnologia threatening tighter times trovano turn underground united uniti valutando war weighing york",
+      "update_count": 0
+    },
+    {
+      "key": "0bee04bb017c0002",
+      "url_norm": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 15:00 CET",
+      "published_iso": "2026-12-27T15:00:00",
+      "title_orig": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "title_it": "Le attività nucleari dell'Iran sono \"più forti di prima\", afferma il capo dell'energia atomica",
+      "content_hash": "6fba40b1b5e89717",
+      "title_tokens": "activities atomic atomica attività capo chief dell energia energy forti iran nuclear nucleari stronger",
+      "all_tokens": "activities affermato allowing atomic atomica attività capo chief consentire country dell energia energy forti head ingresso inspectors intenzione international internazionali iran iraniana ispettori nuclear nucleari organization organizzazione paese plans stronger",
       "update_count": 0
     }
   ]
