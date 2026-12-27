@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Domenica 27 Dicembre 2026
 ### «Cuba si prepara a un possibile attacco statunitense; Le persone migranti bloccate a Ceuta stanno cercando di raggiungere · L’intelligenza artificiale ha segnato la fine di un’era: i fossati»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--27_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-35-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--27_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-39-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-27 10:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Drone russo cade nel sud-est della Polonia: la procura fornisce nuovi dettagli](https://it.euronews.com/2026/12/27/drone-russo-cade-nel-sud-est-della-polonia-la-procura-fornisce-nuovi-dettagli)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il 26 dicembre un drone russo ha violato lo spazio aereo polacco per oltre due ore ed è caduto nel voivodato di Lublino, nel sud-est del Paese. Domenica mattina la procura ha diffuso nuove informazioni sull'incidente
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[2] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-27 07:00 CET).
+  - 📌 **Sintesi:** Ancora raid su Gaza, 11 morti. Gli Houthi colpiscono Yemen e Riad, caos Hezbollah a Beirut
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [Circle collabora con il concorrente di Hyperliquid Variational Research in un accordo da 300 milioni di dollari, incluso un investimento iniziale di 100 milioni di dollari, portandolo sulla blockchain di Circle Arc (Ben Weiss/Bloomberg)](https://www.techmeme.com/261227/p3#a261227p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ben Weiss / Bloomberg: Circle collabora con il concorrente di Hyperliquid Variational Research in un accordo da 300 milioni di dollari, incluso un investimento iniziale di 100 milioni di dollari, portandolo sulla blockchain di Circle Arc — L'emittente di stablecoin Circle Internet Group Inc. sta impegnando 300 milioni di dollari in una partnership con Variational Research che porterà...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🇪🇺 Cronaca Europea` [Zelensky avverte di massiccio attacco russo entrp Capodanno: morti in raid in Ucraina, colpita fabbrica russa](https://it.euronews.com/2026/12/27/zelensky-avverte-di-massiccio-attacco-russo-entrp-capodanno-morti-in-raid-in-ucraina-colpi)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il secondo di tre cessate il fuoco di 48 ore tra le forze ucraine e russe è previsto dal 31 dicembre al 2 gennaio, ma il presidente ucraino denuncia piani russi di attacco prima di Capodanno. Morti in nuovi attacchi sull'Ucraina, colpita fabbrica di droni e componenti militari oltreconfine a Briansk
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-27 09:00 CET`_

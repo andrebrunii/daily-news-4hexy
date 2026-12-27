@@ -687,7 +687,11 @@
     "bbe4d2692a817341": "2026-12-27",
     "1938238c16041f58": "2026-12-27",
     "545d337a3c2ca6e9": "2026-12-27",
-    "e071b5ae556fa017": "2026-12-27"
+    "e071b5ae556fa017": "2026-12-27",
+    "963f45f2f70a1cce": "2026-12-27",
+    "5ca0ec0e933c5274": "2026-12-27",
+    "95d1a2e60fd501ed": "2026-12-27",
+    "8684ebbb303578a5": "2026-12-27"
   },
   "stories": [
     {
@@ -9183,14 +9187,14 @@
       "key": "ca441b652f2336df",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 07:00 CET",
-      "published_iso": "2026-12-27T07:00:00",
+      "published_at": "2026-12-27 10:00 CET",
+      "published_iso": "2026-12-27T10:00:00",
       "title_orig": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
-      "title_it": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
-      "content_hash": "7a0d4df54501ff39",
-      "title_tokens": "aviv hamas israele manifestazioni tel ultimatum",
-      "all_tokens": "120 agenti almeno arresti attaccano aviv capo feriti gaza hamas hezbollah houthi israele manifestazioni morti raid riad tel ucciso ultimatum yemen",
-      "update_count": 1
+      "title_it": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'",
+      "content_hash": "816898262ec10539",
+      "title_tokens": "aprile aviv disarmi guerra hamas israele manifestazioni tel ultimatum",
+      "all_tokens": "120 agenti almeno aprile arresti attaccano aviv beirut caos capo colpiscono disarmi feriti gaza guerra hamas hezbollah houthi israele manifestazioni morti raid riad tel ucciso ultimatum yemen",
+      "update_count": 2
     },
     {
       "key": "8df8c9981eb1f009",
@@ -9359,6 +9363,45 @@
       "content_hash": "457562fc20efeed4",
       "title_tokens": "comandante commander esercito group gruppo hezbollah israeli israeliano kills military uccide",
       "all_tokens": "abu ali attacco comandante commander completo detto esercito full group gruppo hezbollah israeli israeliano issa killed kills lebanon libano militare military mohammed monte mount name nome sharf strike uccide ucciso",
+      "update_count": 0
+    },
+    {
+      "key": "963f45f2f70a1cce",
+      "url_norm": "https://it.euronews.com/2026/12/27/drone-russo-cade-nel-sud-est-della-polonia-la-procura-fornisce-nuovi-dettagli",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 10:00 CET",
+      "published_iso": "2026-12-27T10:00:00",
+      "title_orig": "Drone russo cade nel sud-est della Polonia: la procura fornisce nuovi dettagli",
+      "title_it": "Drone russo cade nel sud-est della Polonia: la procura fornisce nuovi dettagli",
+      "content_hash": "147105ab40a884f8",
+      "title_tokens": "cade dettagli drone est fornisce polonia procura russo sud",
+      "all_tokens": "aereo cade caduto dettagli dicembre diffuso domenica drone due est fornisce incidente informazioni lublino mattina paese polacco polonia procura russo spazio sud sull violato voivodato",
+      "update_count": 0
+    },
+    {
+      "key": "95d1a2e60fd501ed",
+      "url_norm": "https://www.techmeme.com/261227/p3",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 10:00 CET",
+      "published_iso": "2026-12-27T10:00:00",
+      "title_orig": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (Ben Weiss/Bloomberg)",
+      "title_it": "Circle collabora con il concorrente di Hyperliquid Variational Research in un accordo da 300 milioni di dollari, incluso un investimento iniziale di 100 milioni di dollari, portandolo sulla blockchain di Circle Arc (Ben Weiss/Bloomberg)",
+      "content_hash": "9acccae93319d49f",
+      "title_tokens": "100 100m 300 300m accordo arc ben blockchain bloomberg bringing circle collabora competitor concorrente deal dollari hyperliquid including incluso initial iniziale investimento investment milioni partners portandolo research variational weiss",
+      "all_tokens": "100 100m 300 300m accordo arc ben blockchain bloomberg bring bringing circle collabora committing competitor concorrente deal dollari emittente group hyperliquid impegnando inc including incluso initial iniziale internet investimento investment issuer milioni million partners partnership portandolo porterà research sta stablecoin variational weiss",
+      "update_count": 0
+    },
+    {
+      "key": "8684ebbb303578a5",
+      "url_norm": "https://it.euronews.com/2026/12/27/zelensky-avverte-di-massiccio-attacco-russo-entrp-capodanno-morti-in-raid-in-ucraina-colpi",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 10:00 CET",
+      "published_iso": "2026-12-27T10:00:00",
+      "title_orig": "Zelensky avverte di massiccio attacco russo entrp Capodanno: morti in raid in Ucraina, colpita fabbrica russa",
+      "title_it": "Zelensky avverte di massiccio attacco russo entrp Capodanno: morti in raid in Ucraina, colpita fabbrica russa",
+      "content_hash": "1cbe79e1ec75c8b6",
+      "title_tokens": "attacco avverte capodanno colpita entrp fabbrica massiccio morti raid russa russo ucraina zelensky",
+      "all_tokens": "attacchi attacco avverte briansk capodanno cessate colpita componenti denuncia dicembre droni entrp fabbrica forze fuoco gennaio massiccio militari morti oltreconfine piani presidente previsto raid russa russe russi russo sull tre ucraina ucraine ucraino zelensky",
       "update_count": 0
     }
   ]
