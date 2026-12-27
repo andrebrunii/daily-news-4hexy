@@ -730,7 +730,11 @@
     "be396e1017383ea4": "2026-12-27",
     "f004a5f6e596639f": "2026-12-27",
     "4163286aeed78db0": "2026-12-27",
-    "a7359d00d8b81b18": "2026-12-27"
+    "a7359d00d8b81b18": "2026-12-27",
+    "03f75a365dee9337": "2026-12-27",
+    "934886cf574c10bf": "2026-12-27",
+    "dcae52f920f6891b": "2026-12-27",
+    "179f4ada67ddb5d2": "2026-12-27"
   },
   "stories": [
     {
@@ -7379,15 +7383,15 @@
     {
       "key": "dc2cc6a9859962b1",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_39069bc8-57f3-453e-bfb5-fab12f1fd08b.html",
-      "date": "2026-12-26",
-      "published_at": "2026-12-26 19:00 CET",
-      "published_iso": "2026-12-26T19:00:00",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 21:00 CET",
+      "published_iso": "2026-12-27T21:00:00",
       "title_orig": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
-      "title_it": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
-      "content_hash": "71be2a58c1142ac5",
-      "title_tokens": "115 7mila almeno congo democratica dispersi ebola epidemia floods inondazioni kill kinshasa least morti persone repubblica uccidono",
-      "all_tokens": "115 7mila abbattute abitazioni alcune almeno annegate buildings collapsed conflitto congo crollate crollo democratica dispersi diverse drowned ebola edifici electrocuted epidemia esploso est floods focolaio fulminate funzionari inondazioni kill killed kinshasa least maggio morti nell officials ostacola others paese persone piogge repubblica rimaste scorsi settimana soccorsi torrenziali uccidono uccise victims vittime",
-      "update_count": 2
+      "title_it": "Congo, oltre 7mila morti per Ebola: è l'epidemia più letale della storia del Paese",
+      "content_hash": "998d1e55b4adab63",
+      "title_tokens": "115 7mila almeno congo democratica dispersi ebola epidemia floods inondazioni kill kinshasa least letale morti paese persone repubblica storia uccidono",
+      "all_tokens": "115 14mila 7mila abbattute abitazioni alcune almeno alta annegate approvato assenza buildings circa collapsed conflitto congo crollate crollo democratica dispersi diventando diverse drowned ebola edifici electrocuted epidemia esploso est floods focolaio fulminate funzionari inondazioni kill killed kinshasa least letale maggio miglioramenti morti nell officials oms ostacola others paese persone piogge province quattro repubblica resta rimaste scorsi segnala settimana soccorsi storia superato torrenziali uccidono uccise vaccino victims vigilanza vittime",
+      "update_count": 3
     },
     {
       "key": "2924be804aa6ef6c",
@@ -9395,14 +9399,14 @@
       "key": "e071b5ae556fa017",
       "url_norm": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 18:00 CET",
-      "published_iso": "2026-12-27T18:00:00",
+      "published_at": "2026-12-27 21:00 CET",
+      "published_iso": "2026-12-27T21:00:00",
       "title_orig": "Israeli military kills Hezbollah commander, group says",
-      "title_it": "Libano, 3 morti nel raid che ieri ha ucciso il comandante di Hezbollah Abu Issa",
-      "content_hash": "c54349d0ebc04842",
-      "title_tokens": "abu comandante commander esercito group gruppo hezbollah israeli israeliano issa kills libano military morti raid uccide ucciso",
-      "all_tokens": "abu ali attacco bambino comandante commander completo detto due esercito feriti full group gruppo hezbollah israeli israeliano issa killed kills lebanon libano madre militare military mohammed monte morti mount name nome raid sharf strike uccide ucciso",
-      "update_count": 1
+      "title_it": "Israele lancia un'ondata di attacchi nel Libano orientale, dopo aver ucciso il comandante militare di Hezbollah",
+      "content_hash": "ace90947ec70c286",
+      "title_tokens": "abu attacchi aver comandante commander eastern esercito group gruppo hezbollah israel israele israeli israeliano issa killing kills lancia launches lebanon libano militare military morti ondata orientale raid strikes uccide ucciso wave",
+      "all_tokens": "abu ali attacchi attacco aver bambino comandante commander completo detto due eastern esercito feriti full group gruppo hezbollah israel israele israeli israeliano issa killed killing kills lancia launches lebanon libano madre militare military mohammed monte morti mount name nome ondata orientale raid sharf strike strikes uccide ucciso wave",
+      "update_count": 2
     },
     {
       "key": "963f45f2f70a1cce",
@@ -9909,6 +9913,32 @@
       "content_hash": "98e2890890f911d2",
       "title_tokens": "abbassare anyone blood hardly lower modo nessuno pressione pressure quasi sanguigna semplice simple sorprendentemente surprisingly usa uses",
       "all_tokens": "2020 abbassare adulti adults advantage aiutare among anyone approfittano benefici benefits better blood cardiovascolari cardiovascular control controllare cucina despite fell few found hardly help lower meglio milioni millions modo nessuno nonostante normale people persone potential potenziali potrebbe pressione pressure quasi regular researchers ricercatori sale salt sanguigna sceso scoperto semplice simple sorprendentemente sostituti sostituto statunitensi substitute surprisingly swap table taking usa uses uso",
+      "update_count": 0
+    },
+    {
+      "key": "03f75a365dee9337",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/chiusi-i-seggi-per-le-presidenziali-in-serbia-affluenza-solo-al-318-alle-19_e3b16e78-dfb2-42f1-a392-19d2767443e2.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 21:00 CET",
+      "published_iso": "2026-12-27T21:00:00",
+      "title_orig": "Chiusi i seggi per le presidenziali in Serbia, affluenza solo al 31,8% alle 19",
+      "title_it": "Chiusi i seggi per le presidenziali in Serbia, affluenza solo al 31,8% alle 19",
+      "content_hash": "d786a8ea7df1eca0",
+      "title_tokens": "affluenza chiusi presidenziali seggi serbia",
+      "all_tokens": "affluenza chiusi facorito lista presidenziali sai seggi serbia sondaggi studentesca",
+      "update_count": 0
+    },
+    {
+      "key": "179f4ada67ddb5d2",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 21:00 CET",
+      "published_iso": "2026-12-27T21:00:00",
+      "title_orig": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "title_it": "La pelle umana ispira un nuovo rivestimento ingegnoso che combatte il fuoco e respinge l'acqua",
+      "content_hash": "330663a00e4c7ea2",
+      "title_tokens": "acqua coating combatte fights fire fuoco human ingegnoso ingenious inspires ispira pelle repels respinge rivestimento skin umana water",
+      "all_tokens": "acqua antincendio calore cardboard cartone coating combatte cosa crescita devices dispositivi dramatically drasticamente durable engineered everything fabrics fights fire fires flame flessibili flexible fuoco growth heat human ignifugo impermeabile incendi ingegnoso ingenious inspired inspires ispira ispirandosi material materiale pelle potrebbe progettato protection protezione qualsiasi rallenta reduces release repels researchers resistente respinge retardant ricercatori riduce rilascio rivestimento skin slows spray tessuti transform trasformare umana water waterproof",
       "update_count": 0
     }
   ]
