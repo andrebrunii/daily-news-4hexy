@@ -675,7 +675,9 @@
     "e9eb6ec2114fa99d": "2026-12-27",
     "45f97754016b16e1": "2026-12-27",
     "ae34caf109aa2844": "2026-12-27",
-    "8df8c9981eb1f009": "2026-12-27"
+    "8df8c9981eb1f009": "2026-12-27",
+    "ce80da0b05cc9505": "2026-12-27",
+    "19e5dff2ff2a9648": "2026-12-27"
   },
   "stories": [
     {
@@ -9191,6 +9193,45 @@
       "content_hash": "36368c57d54aebce",
       "title_tokens": "frana grande molte persone perù",
       "all_tokens": "abbastanza accusato aver emergenza frana gestire governo grande molte morti persone perù provocato",
+      "update_count": 0
+    },
+    {
+      "key": "ae34caf109aa2844",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_de584ef8-290d-4afc-b58c-7fe1e4436a7b.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 02:00 CET",
+      "published_iso": "2026-12-27T02:00:00",
+      "title_orig": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+      "title_it": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+      "content_hash": "f7ac7e8428c17bc7",
+      "title_tokens": "agenti arrestati feriti israele manifestanti polizia",
+      "all_tokens": "agenti antigovernativa arrestati aviv durante feriti israele manifestanti manifestazione organizzata polizia tel",
+      "update_count": 0
+    },
+    {
+      "key": "ce80da0b05cc9505",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_8b683dc7-4d5e-41be-93e0-963471ac8491.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 03:00 CET",
+      "published_iso": "2026-12-27T03:00:00",
+      "title_orig": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
+      "title_it": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
+      "content_hash": "d414bb3b586c36fa",
+      "title_tokens": "aggressione arrenderemo canel diaz pronti siamo usa",
+      "all_tokens": "affrontare aggressione arrenderemo canel consapevoli diaz dobbiamo nessuna pronti sfide siamo sorpresa usa",
+      "update_count": 0
+    },
+    {
+      "key": "19e5dff2ff2a9648",
+      "url_norm": "https://www.techmeme.com/261226/p10",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 03:00 CET",
+      "published_iso": "2026-12-27T03:00:00",
+      "title_orig": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
+      "title_it": "Uno sguardo a un gruppo di attività di progettazione e test di chip nel Messico occidentale, mentre le esportazioni messicane di hardware relativo ai server superano quelle di veicoli (Christine Murray/Financial Times)",
+      "content_hash": "9707c69f53e9a0a4",
+      "title_tokens": "attività chip christine cluster design esportazioni exports financial gruppo hardware look messicane messico mexican mexico murray occidentale operations past progettazione related relativo server sguardo superano surge test testing times vehicle veicoli western",
+      "all_tokens": "alimentando attività aumento bigger chip christine cluster country design esportazioni exports financial fuelling gruppo hardware infrastructure infrastrutture look maggiore messicane messico mexican mexico murray occidentale operations paese past profitti progettazione quota related relativo rewards server sguardo share spending spesa sta statunitensi superano surge tech tecnologiche test testing times vehicle veicoli vuole wants western",
       "update_count": 0
     }
   ]

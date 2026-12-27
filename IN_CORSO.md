@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Domenica 27 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--27-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--27-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,16 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-27 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_8b683dc7-4d5e-41be-93e0-963471ac8491.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Consapevoli delle sfide che dobbiamo affrontare, nessuna sorpresa'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🤖 IA & Frontiera Tech` [Uno sguardo a un gruppo di attività di progettazione e test di chip nel Messico occidentale, mentre le esportazioni messicane di hardware relativo ai server superano quelle di veicoli (Christine Murray/Financial Times)](https://www.techmeme.com/261226/p10#a261226p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Christine Murray / Financial Times: Uno sguardo a un gruppo di attività di progettazione e test di chip nel Messico occidentale, mentre le esportazioni messicane di hardware relativo ai server superano quelle di veicoli: la spesa per le infrastrutture statunitensi sta alimentando un aumento delle esportazioni tecnologiche messicane, ma il paese vuole una quota maggiore dei profitti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-27 02:00 CET`_
