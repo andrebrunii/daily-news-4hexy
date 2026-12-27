@@ -726,7 +726,11 @@
     "ea51c74002a8aeac": "2026-12-27",
     "78e827e64def1a82": "2026-12-27",
     "05d002a454f856e2": "2026-12-27",
-    "dc0074ba6ebc2278": "2026-12-27"
+    "dc0074ba6ebc2278": "2026-12-27",
+    "be396e1017383ea4": "2026-12-27",
+    "f004a5f6e596639f": "2026-12-27",
+    "4163286aeed78db0": "2026-12-27",
+    "a7359d00d8b81b18": "2026-12-27"
   },
   "stories": [
     {
@@ -9131,14 +9135,14 @@
       "key": "817cba257fe9dfce",
       "url_norm": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
       "date": "2026-12-27",
-      "published_at": "2026-12-27 14:00 CET",
-      "published_iso": "2026-12-27T14:00:00",
+      "published_at": "2026-12-27 20:00 CET",
+      "published_iso": "2026-12-27T20:00:00",
       "title_orig": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "title_it": "Si svolge il corteo funebre per il comandante di Hezbollah ucciso durante un attacco israeliano",
-      "content_hash": "9543c85ca24c0183",
-      "title_tokens": "aereo air attacco comandante commander corteo durante funebre funeral hezbollah israel israele israeli israeliano killed militare military mira place preso principale procession strike svolge taking targeted top ucciso",
-      "all_tokens": "aereo air attacco attack became comandante commander corteo dell diventato durante earlier eisenkot funebre funeral gadi hezbollah inizio israel israele israeli israeliano killed marks mese militare military minister ministro mira place preso prime primo principale procession quando significant significativo since strike svolge taking targeted top tratta ucciso",
-      "update_count": 1
+      "title_it": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
+      "content_hash": "e920acd8e032ebb0",
+      "title_tokens": "aereo air attacco colpisce comandante commander corteo durante eisenkot funebre funeral hezbollah israel israele israeli israeliano killed libano militare military mira place preso principale procession strike svolge taking targeted top ucciso",
+      "all_tokens": "aereo air attacco attack became colpisce comandante commander corteo dell diventato due durante earlier eisenkot funebre funeral gadi hezbollah inizio israel israele israeli israeliano killed libano lieberman marks mese militare military miliziani minister ministro mira morti nessuna pietà place preso prime primo principale procession promettono quando raid significant significativo since strike svolge taking targeted top tratta ucciso vendetta",
+      "update_count": 2
     },
     {
       "key": "9027e6a3e82d4b7a",
@@ -9866,6 +9870,45 @@
       "content_hash": "e8def323e64bbe00",
       "title_tokens": "against blocco blocking cancer cancro immune immunitario potenzia protein proteina sistema sola supercharges system",
       "all_tokens": "ability against blocco blocking body cancer cancro capacità cells cellule corpo defenses destroy difese discovery distruggere dramatically enhancing found immune immunitarie immunitario lead migliorando natural naturali notevolmente portare potenti potenzia potenziano potrebbe powerful protein proteina recognize reprogram riconoscere riprogrammare scientists scienziati scoperta scoperto single singola sistema sola supercharge supercharges system trattamenti treatments tumori tumors",
+      "update_count": 0
+    },
+    {
+      "key": "be396e1017383ea4",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/27/casa-bianca-con-stretta-a-export-chip-inevitabile-un-attacco-della-cina_97f7b8ba-ca84-44cc-95dd-058fb2339cad.html",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 20:00 CET",
+      "published_iso": "2026-12-27T20:00:00",
+      "title_orig": "'Casa Bianca, con stretta a export chip inevitabile un attacco della Cina a Taiwan'",
+      "title_it": "'Casa Bianca, con stretta a export chip inevitabile un attacco della Cina a Taiwan'",
+      "content_hash": "6bca6b2dd3b6243f",
+      "title_tokens": "attacco bianca casa chip cina export inevitabile stretta taiwan",
+      "all_tokens": "attacco axios bianca camera casa chip cina emergenza export inevitabile membri riunione senato sollecita stretta taiwan trump",
+      "update_count": 0
+    },
+    {
+      "key": "f004a5f6e596639f",
+      "url_norm": "https://www.techmeme.com/261227/p10",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 20:00 CET",
+      "published_iso": "2026-12-27T20:00:00",
+      "title_orig": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)",
+      "title_it": "Orlando Health della Florida afferma che un attacco utilizzando lo strumento di hacking AI ARTEX l'ha portata a mettere offline alcuni sistemi IT il 20 dicembre, costringendo il personale a utilizzare carta e penna (Lawrence Abrams/BleepingComputer)",
+      "content_hash": "5dcb1721eb5917d5",
+      "title_tokens": "abrams alcuni artex attacco attack bleepingcomputer carta costringendo december dicembre florida forcing hacking health lawrence led mettere offline orlando paper pen penna personale portata sistemi staff strumento systems tool using utilizzando utilizzare",
+      "all_tokens": "abrams alcuni artex artificiale attacco attack basato bleepingcomputer carta causate caused confermato confirmed costringendo cyberattack december dicembre disruptions florida forcing hacking health healthcare informatico intelligenza interruzioni lawrence led mettere offline orlando paper pen penna personale portata portato powered recent recenti sanitario sistema sistemi staff strumento sull system systems tool using utilizzando utilizzare",
+      "update_count": 0
+    },
+    {
+      "key": "4163286aeed78db0",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "date": "2026-12-27",
+      "published_at": "2026-12-27 20:00 CET",
+      "published_iso": "2026-12-27T20:00:00",
+      "title_orig": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "title_it": "Quasi nessuno usa questo modo sorprendentemente semplice per abbassare la pressione sanguigna",
+      "content_hash": "98e2890890f911d2",
+      "title_tokens": "abbassare anyone blood hardly lower modo nessuno pressione pressure quasi sanguigna semplice simple sorprendentemente surprisingly usa uses",
+      "all_tokens": "2020 abbassare adulti adults advantage aiutare among anyone approfittano benefici benefits better blood cardiovascolari cardiovascular control controllare cucina despite fell few found hardly help lower meglio milioni millions modo nessuno nonostante normale people persone potential potenziali potrebbe pressione pressure quasi regular researchers ricercatori sale salt sanguigna sceso scoperto semplice simple sorprendentemente sostituti sostituto statunitensi substitute surprisingly swap table taking usa uses uso",
       "update_count": 0
     }
   ]
