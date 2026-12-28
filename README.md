@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026
 ### «Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti; Trump, 'Cuba sta costruendo droni e missili, non sono contento · Trump dice che non firmerà la legge sull’esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-28 11:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Cremlino, 'la Russia condanna con la massima fermezza l'attacco a Cuba'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/cremlino-la-russia-condanna-con-la-massima-fermezza-lattacco-a-cuba_16598106-a94f-43b5-bdbd-887c40c5d341.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `💶 Macro & Finanza UE` [Intesa Sanpaolo con Elite di Euronext per la crescita delle imprese](https://www.ansa.it/sito/notizie/economia/2026/12/28/intesa-sanpaolo-con-elite-di-euronext-per-la-crescita-delle-imprese_1bac4a4d-6692-410d-aa16-bd2f06e902f3.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Nel 2026 nella lounge della banca in 45 tra Pmi e startup
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[3] `🤖 IA & Frontiera Tech` [Attiva consulenza: il tempo quotidiano trascorso dagli adulti con la tecnologia e i media è salito a 13 ore e 32 minuti nel 2026, in aumento di 21 minuti rispetto al 2020, attribuito all'uso di GenAI (Julie Jargon/Wall Street Journal)](https://www.techmeme.com/261228/p5#a261228p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Julie Jargon / Wall Street Journal : Activate Consulting: il tempo quotidiano trascorso dagli adulti con la tecnologia e i media è aumentato a 13 ore e 32 minuti nel 2026, in aumento di 21 minuti rispetto al 2020, attribuito all'uso di GenAI — Si prevede che l'intelligenza artificiale assorbirà ancora più tempo nei prossimi anni, secondo un nuovo rapporto — Stai guardando Netflix...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` [Borsa: l'Europa resiste dopo l'attacco Usa a Cuba, Milano +0,25%](https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-leuropa-resiste-dopo-lattacco-usa-a-cuba-milano-025_57c0815c-25a3-415d-a3e8-619a8b1b8a42.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Londra chiusa per festività, Future Usa in rosso, balzo del dollaro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-28 10:00 CET`_

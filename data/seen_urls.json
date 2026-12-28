@@ -688,7 +688,11 @@
     "650360c7d95fb7e8": "2026-12-28",
     "fe169ef5e1f940a4": "2026-12-28",
     "3ee4c2ee10e93479": "2026-12-28",
-    "fa3135071df66d77": "2026-12-28"
+    "fa3135071df66d77": "2026-12-28",
+    "f0808015d2520578": "2026-12-28",
+    "c2b3c72d8baadea0": "2026-12-28",
+    "fe90759a4524fa79": "2026-12-28",
+    "3a199b8fe9a4ce21": "2026-12-28"
   },
   "stories": [
     {
@@ -9360,6 +9364,84 @@
       "content_hash": "13e9c6bc44ed6474",
       "title_tokens": "accoltellato care casa cura executes giappone giustizia home japan man people persone stabbed uomo",
       "all_tokens": "accoltellato care casa country cura deadliest due executed executes giappone giustizia giustiziato home incarcerato jailed japan killings man mass massa men omicidi paese people persone sanguinosi stabbed uomini uomo",
+      "update_count": 0
+    },
+    {
+      "key": "3ee4c2ee10e93479",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/petrolio-in-rialzo-e-scatto-del-gas-dopo-lattacco-usa-a-cuba_3b937d25-2a4a-4ad6-8db9-f31c227a40db.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 10:00 CET",
+      "published_iso": "2026-12-28T10:00:00",
+      "title_orig": "Petrolio in rialzo e scatto del gas dopo l'attacco Usa a Cuba",
+      "title_it": "Petrolio in rialzo e scatto del gas dopo l'attacco Usa a Cuba",
+      "content_hash": "5ece5bda004cb83e",
+      "title_tokens": "attacco cuba gas petrolio rialzo scatto usa",
+      "all_tokens": "81dollari amsterdam attacco cuba gas greggio guadagna petrolio rialzo scatto super usa wti",
+      "update_count": 0
+    },
+    {
+      "key": "fa3135071df66d77",
+      "url_norm": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 10:00 CET",
+      "published_iso": "2026-12-28T10:00:00",
+      "title_orig": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+      "title_it": "Trump afferma che gli Stati Uniti hanno lanciato un “attacco di precisione” contro Cuba",
+      "content_hash": "f7ad6cabdcd77841",
+      "title_tokens": "against attacco cuba lanciato launched precision precisione strike trump uniti",
+      "all_tokens": "affermato against attacco attack avesse avvertito build costruire cuba drones droni facility lanciato launched militare military minacciare mosse moves offensive potrebbero precision precisione response risposta severa severe strike struttura threaten trump uniti used utilizzata warned",
+      "update_count": 0
+    },
+    {
+      "key": "f0808015d2520578",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/cremlino-la-russia-condanna-con-la-massima-fermezza-lattacco-a-cuba_16598106-a94f-43b5-bdbd-887c40c5d341.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 11:00 CET",
+      "published_iso": "2026-12-28T11:00:00",
+      "title_orig": "Cremlino, 'la Russia condanna con la massima fermezza l'attacco a Cuba'",
+      "title_it": "Cremlino, 'la Russia condanna con la massima fermezza l'attacco a Cuba'",
+      "content_hash": "a43d06d0facc3899",
+      "title_tokens": "attacco condanna cremlino cuba fermezza massima russia",
+      "all_tokens": "attacco condanna cremlino cuba fermezza massima russia",
+      "update_count": 0
+    },
+    {
+      "key": "c2b3c72d8baadea0",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/intesa-sanpaolo-con-elite-di-euronext-per-la-crescita-delle-imprese_1bac4a4d-6692-410d-aa16-bd2f06e902f3.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 11:00 CET",
+      "published_iso": "2026-12-28T11:00:00",
+      "title_orig": "Intesa Sanpaolo con Elite di Euronext per la crescita delle imprese",
+      "title_it": "Intesa Sanpaolo con Elite di Euronext per la crescita delle imprese",
+      "content_hash": "a70d93e1c2fbb00e",
+      "title_tokens": "crescita elite euronext imprese intesa sanpaolo",
+      "all_tokens": "2026 banca crescita elite euronext imprese intesa lounge pmi sanpaolo startup",
+      "update_count": 0
+    },
+    {
+      "key": "fe90759a4524fa79",
+      "url_norm": "https://www.techmeme.com/261228/p5",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 11:00 CET",
+      "published_iso": "2026-12-28T11:00:00",
+      "title_orig": "Activate Consulting: adults' daily time spent with tech and media rose to 13 hours and 32 minutes in 2026, up 21 minutes from 2020, attributed to GenAI use (Julie Jargon/Wall Street Journal)",
+      "title_it": "Attiva consulenza: il tempo quotidiano trascorso dagli adulti con la tecnologia e i media è salito a 13 ore e 32 minuti nel 2026, in aumento di 21 minuti rispetto al 2020, attribuito all'uso di GenAI (Julie Jargon/Wall Street Journal)",
+      "content_hash": "cf384ad327ae7f56",
+      "title_tokens": "2020 2026 activate adulti adults attiva attribuito attributed aumento consulenza consulting daily genai hours jargon journal julie media minutes minuti quotidiano rispetto rose salito spent street tech tecnologia tempo trascorso uso wall",
+      "all_tokens": "2020 2026 according activate adulti adults artificiale assorbirà attiva attribuito attributed aumentato aumento coming consulenza consulting daily expected genai guardando hours intelligenza jargon journal julie media minutes minuti netflix prevede prossimi quotidiano rapporto rispetto rose salito spent stai street suck tech tecnologia tempo trascorso uso wall watching",
+      "update_count": 0
+    },
+    {
+      "key": "3a199b8fe9a4ce21",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-leuropa-resiste-dopo-lattacco-usa-a-cuba-milano-025_57c0815c-25a3-415d-a3e8-619a8b1b8a42.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 11:00 CET",
+      "published_iso": "2026-12-28T11:00:00",
+      "title_orig": "Borsa: l'Europa resiste dopo l'attacco Usa a Cuba, Milano +0,25%",
+      "title_it": "Borsa: l'Europa resiste dopo l'attacco Usa a Cuba, Milano +0,25%",
+      "content_hash": "b620b94e47faa764",
+      "title_tokens": "attacco borsa cuba europa milano resiste usa",
+      "all_tokens": "attacco balzo borsa chiusa cuba dollaro europa festività future londra milano resiste rosso usa",
       "update_count": 0
     }
   ]
