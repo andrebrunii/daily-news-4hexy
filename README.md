@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026
-### «Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti; Trump, 'Cuba sta costruendo droni e missili, non sono contento · Trump dice che non firmerà la legge sull’esportazione di chip»
+### «Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti; Attacchi russi in Ucraina: morti a Zaporizhia e Zhytomyr, blackout · Trump dice che non firmerà la legge sull’esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,29 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-28 15:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` `🔄 AGGIORNAMENTO` [Attacchi russi in Ucraina: morti a Zaporizhia e Zhytomyr, blackout a Kiev](https://it.euronews.com/2026/12/28/attacchi-russi-in-ucraina-morti-a-zaporizhia-e-zhytomyr-blackout-a-kiev)** — *(Euronews Italia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-27 11:00 CET).
+  - 📌 **Sintesi:** Le Forze armate ucraine, a loro volta, hanno effettuato una serie di attacchi contro obiettivi del complesso militare-industriale e dell'industria russa, tra cui lo stabilimento aeronautico di Smolensk, dove si producono missili e componenti impiegati negli attacchi nella guerra contro l'Ucraina
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Governo Gb 'preoccupato' per l'attacco a Cuba, ma non condanna gli Usa](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/governo-gb-preoccupato-per-lattacco-a-cuba-ma-non-condanna-gli-usa_793a8107-38cd-4a1a-859d-e6b8f3c3b04c.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-28 10:00 CET).
+  - 📌 **Sintesi:** Appello da Downing Street contro 'ulteriori escalation' e per 'libertà del popolo cubano'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `💻 Tecnologia & Cyber` [Il 2026 è stato l’anno in cui l’intelligenza artificiale ha cambiato per sempre la sicurezza](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Il bene, il male e l’hype sul ruolo dell’intelligenza artificiale nei regimi di sicurezza odierni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🤖 IA & Frontiera Tech` [Claude Opus 5.6 è altamente capace, ma gli utenti segnalano che inventa regole e altera silenziosamente i dati, cosa che un membro dello staff di Anthropic definisce "un serio problema di allineamento" (Zvi Mowshowitz/Don't Worry About the Vase)](https://www.techmeme.com/261228/p15#a261228p15)** — *(Techmeme)*
+  - 📌 **Sintesi:** Zvi Mowshowitz / Non preoccuparti del vaso: Claude Opus 5.6 è altamente capace, ma gli utenti segnalano che inventa regole e altera silenziosamente i dati, cosa che un membro dello staff di Anthropic definisce "un serio problema di allineamento" - sono un fan sia di Opus 5.6 che di Astra 6.3. Sono ottimi modelli. Se non si spinge oltre ciò che le capacità possono fare, è difficile sbagliare...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-28 14:00 CET`_

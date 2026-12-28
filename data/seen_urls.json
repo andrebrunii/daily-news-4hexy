@@ -704,7 +704,11 @@
     "57841a415f4e92c7": "2026-12-28",
     "5f86493c43d9e13b": "2026-12-28",
     "dea797e8deca90b3": "2026-12-28",
-    "cc9d8de29bc40462": "2026-12-28"
+    "cc9d8de29bc40462": "2026-12-28",
+    "a58c363cbbcb2ec8": "2026-12-28",
+    "19682fe11abe7289": "2026-12-28",
+    "3566cde220478886": "2026-12-28",
+    "12776e1740b99953": "2026-12-28"
   },
   "stories": [
     {
@@ -8302,15 +8306,15 @@
     {
       "key": "ee07f9f4aeee4d77",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/kiev-blackout-nella-capitale-e-in-altre-6-regioni-a-causa-degli-attacchi-russi_a83b3c0a-0b01-4ceb-bfe0-b795cee13c9f.html",
-      "date": "2026-12-27",
-      "published_at": "2026-12-27 11:00 CET",
-      "published_iso": "2026-12-27T11:00:00",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 15:00 CET",
+      "published_iso": "2026-12-28T15:00:00",
       "title_orig": "Kiev, 'blackout nella capitale e in altre 6 regioni a causa degli attacchi russi'",
-      "title_it": "Kiev, 'blackout nella capitale e in altre 6 regioni a causa degli attacchi russi'",
-      "content_hash": "87110573a4aeee4a",
-      "title_tokens": "attacchi blackout capitale causa kiev regioni russi",
-      "all_tokens": "attacchi blackout capitale causa dell energia kiev ministero regioni riferisce russi ucraino",
-      "update_count": 0
+      "title_it": "Attacchi russi in Ucraina: morti a Zaporizhia e Zhytomyr, blackout a Kiev",
+      "content_hash": "05ae6a25a7e19543",
+      "title_tokens": "attacchi blackout capitale causa kiev morti regioni russi ucraina zaporizhia zhytomyr",
+      "all_tokens": "aeronautico armate attacchi blackout capitale causa complesso componenti dell dove effettuato energia forze guerra impiegati industria industriale kiev militare ministero missili morti obiettivi producono regioni riferisce russa russi serie smolensk stabilimento ucraina ucraine ucraino zaporizhia zhytomyr",
+      "update_count": 1
     },
     {
       "key": "5f52a6e853dce1f3",
@@ -9343,14 +9347,14 @@
       "key": "886f710673d03335",
       "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-gas-gira-al-rialzo-a-6475-euro-dopo-lattacco-usa-a-cuba_b550733f-e8ac-4429-a520-edd55062e19a.html",
       "date": "2026-12-28",
-      "published_at": "2026-12-28 10:00 CET",
-      "published_iso": "2026-12-28T10:00:00",
+      "published_at": "2026-12-28 15:00 CET",
+      "published_iso": "2026-12-28T15:00:00",
       "title_orig": "Il gas gira al rialzo a 64,75 euro dopo l'attacco Usa a Cuba",
-      "title_it": "Petrolio in rialzo e scatto del gas dopo l'attacco Usa a Cuba",
-      "content_hash": "5ece5bda004cb83e",
-      "title_tokens": "attacco cuba euro gas gira petrolio rialzo scatto usa",
-      "all_tokens": "81dollari amsterdam attacco contratti cuba euro future gas gennaio gira greggio guadagna guadagnano mese petrolio rialzo scatto super usa wti",
-      "update_count": 1
+      "title_it": "Governo Gb 'preoccupato' per l'attacco a Cuba, ma non condanna gli Usa",
+      "content_hash": "f9e1441c54ce97d1",
+      "title_tokens": "attacco condanna cuba euro gas gira governo petrolio preoccupato rialzo scatto usa",
+      "all_tokens": "81dollari amsterdam appello attacco condanna contratti cuba cubano downing escalation euro future gas gennaio gira governo greggio guadagna guadagnano libertà mese petrolio popolo preoccupato rialzo scatto street super ulteriori usa wti",
+      "update_count": 2
     },
     {
       "key": "650360c7d95fb7e8",
@@ -9610,6 +9614,32 @@
       "content_hash": "40034c595a005e9d",
       "title_tokens": "costo decimo istat italia lavoro lorda posto retribuzione",
       "all_tokens": "costi costo decimo euro intermedi istat italia lavoro lorda lordo posto retribuzione salario",
+      "update_count": 0
+    },
+    {
+      "key": "3566cde220478886",
+      "url_norm": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 15:00 CET",
+      "published_iso": "2026-12-28T15:00:00",
+      "title_orig": "2026 was the year that AI changed security forever",
+      "title_it": "Il 2026 è stato l’anno in cui l’intelligenza artificiale ha cambiato per sempre la sicurezza",
+      "content_hash": "bba4b62f6c3498f5",
+      "title_tokens": "2026 artificiale cambiato changed forever intelligenza security sicurezza",
+      "all_tokens": "2026 artificiale bad bene cambiato changed dell forever good hype intelligenza male odierni regimens regimi role ruolo security sicurezza",
+      "update_count": 0
+    },
+    {
+      "key": "12776e1740b99953",
+      "url_norm": "https://www.techmeme.com/261228/p15",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 15:00 CET",
+      "published_iso": "2026-12-28T15:00:00",
+      "title_orig": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
+      "title_it": "Claude Opus 5.6 è altamente capace, ma gli utenti segnalano che inventa regole e altera silenziosamente i dati, cosa che un membro dello staff di Anthropic definisce \"un serio problema di allineamento\" (Zvi Mowshowitz/Don't Worry About the Vase)",
+      "content_hash": "1c0d70fc551e49a8",
+      "title_tokens": "alignment allineamento altamente altera alters anthropic calls capable capace claude cosa data dati definisce don highly inventa invents issue membro mowshowitz opus problema regole rules segnalano serio serious silently silenziosamente staff staffer users utenti vase worry zvi",
+      "all_tokens": "alignment allineamento altamente altera alters anthropic astra both calls capabilities capable capace capacità ciò claude cosa data dati definisce difficile don excellent fan fare hard highly inventa invents issue membro modelli models mowshowitz opus ottimi preoccuparti problema pushing regole rules sbagliare segnalano serio serious sia silently silenziosamente spinge staff staffer users utenti vase vaso worry wrong zvi",
       "update_count": 0
     }
   ]
