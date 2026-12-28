@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-0-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
 
 </div>
 
@@ -13,5 +13,20 @@
 
 ---
 
-### ⏳ La nuova giornata è appena iniziata!
-_La prima ricerca oraria di oggi apparirà a breve sia qui sia in [`README.md`](./README.md)._
+## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
+_Aggiornamento registrato il `2026-12-28 21:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Terzo valico: ripartono i lavori, primi treni nel 2029](https://www.ilsole24ore.com/art/terzo-valico-ripartono-lavori-primi-treni-2029-AJRXWEzC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Regione Liguria convoca un tavolo per superare le criticità e rispettare i tempi di realizzazione
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Díaz-Canel, 'non attaccheremo mai gli Usa ma non rinunciamo a diritto a difenderci'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-non-attaccheremo-mai-gli-usa-ma-non-rinunciamo-a-diritto_e7b05538-cb7c-4d87-8646-916fcd466ea6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Così il presidente di Cuba in un video pubblicato sui social
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [OpenAI aggiunge le anteprime delle app per iPhone e iPad a Codex Cloud, consentendo agli utenti di prototipare app in ChatGPT senza la configurazione di Xcode; per l'installazione è comunque necessario un Mac con Xcode (Zac Hall/9to5Mac)](https://www.techmeme.com/261228/p20#a261228p20)** — *(Techmeme)*
+  - 📌 **Sintesi:** Zac Hall / 9to5Mac: OpenAI aggiunge le anteprime delle app per iPhone e iPad a Codex Cloud, consentendo agli utenti di prototipare app in ChatGPT senza la configurazione di Xcode; l'installazione richiede ancora un Mac con Xcode: OpenAI ha aggiunto anteprime live delle app per iPhone e iPad a Codex Cloud. Ora puoi descrivere un'app in ChatGPT sul tuo iPhone...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [Gli scienziati hanno trasformato le cellule dei pesci in laser](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Non si sa se i pesci fossero di cattivo umore, prima o dopo i laser.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.

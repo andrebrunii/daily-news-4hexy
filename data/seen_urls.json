@@ -728,7 +728,11 @@
     "4a0276815640d25f": "2026-12-28",
     "b6c831c46c62cc68": "2026-12-28",
     "f7ff964a72e55226": "2026-12-28",
-    "4319adafab3c64a4": "2026-12-28"
+    "4319adafab3c64a4": "2026-12-28",
+    "223d444f4254694d": "2026-12-28",
+    "d49e88124eed0fcc": "2026-12-28",
+    "7ce577a77b715d6a": "2026-12-28",
+    "935e6ad82e9d6d85": "2026-12-28"
   },
   "stories": [
     {
@@ -9946,6 +9950,58 @@
       "content_hash": "16566a6584c58293",
       "title_tokens": "500 500b ahead budget chiusure closures congress congresso consolidamenti consolidation defense democratic democratici difesa dollari favoring favoriscono fear flows guidato incumbents led lentamente miliardi operatori pentagon pentagono politico regole rules scorre slowly startup startups storici tech tecnologiche temono vista",
       "all_tokens": "500 500b administration ahead amministrazione backed budget cash chiusure closures companies congress congresso consolidamenti consolidation defense democratic democratica democratici difesa dollari dovrebbero expected favoring favoriscono fear flows guida guidato incassare incumbents led lentamente miliardi operatori pentagon pentagono politico regole rules scorre silicon slowly società sostenute startup startups storici tech tecnologiche temono trump valley vista",
+      "update_count": 0
+    },
+    {
+      "key": "223d444f4254694d",
+      "url_norm": "https://www.ilsole24ore.com/art/terzo-valico-ripartono-lavori-primi-treni-2029-ajrxwezc",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 21:00 CET",
+      "published_iso": "2026-12-28T21:00:00",
+      "title_orig": "Terzo valico: ripartono i lavori, primi treni nel 2029",
+      "title_it": "Terzo valico: ripartono i lavori, primi treni nel 2029",
+      "content_hash": "907cbb346a7d435d",
+      "title_tokens": "2029 lavori primi ripartono terzo treni valico",
+      "all_tokens": "2029 convoca criticità lavori liguria primi realizzazione regione ripartono rispettare superare tavolo tempi terzo treni valico",
+      "update_count": 0
+    },
+    {
+      "key": "d49e88124eed0fcc",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-non-attaccheremo-mai-gli-usa-ma-non-rinunciamo-a-diritto_e7b05538-cb7c-4d87-8646-916fcd466ea6.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 21:00 CET",
+      "published_iso": "2026-12-28T21:00:00",
+      "title_orig": "Díaz-Canel, 'non attaccheremo mai gli Usa ma non rinunciamo a diritto a difenderci'",
+      "title_it": "Díaz-Canel, 'non attaccheremo mai gli Usa ma non rinunciamo a diritto a difenderci'",
+      "content_hash": "208f80a2dc548b83",
+      "title_tokens": "attaccheremo canel difenderci diritto díaz mai rinunciamo usa",
+      "all_tokens": "attaccheremo canel cuba difenderci diritto díaz mai presidente pubblicato rinunciamo social usa video",
+      "update_count": 0
+    },
+    {
+      "key": "7ce577a77b715d6a",
+      "url_norm": "https://www.techmeme.com/261228/p20",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 21:00 CET",
+      "published_iso": "2026-12-28T21:00:00",
+      "title_orig": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
+      "title_it": "OpenAI aggiunge le anteprime delle app per iPhone e iPad a Codex Cloud, consentendo agli utenti di prototipare app in ChatGPT senza la configurazione di Xcode; per l'installazione è comunque necessario un Mac con Xcode (Zac Hall/9to5Mac)",
+      "content_hash": "69c229fddbdc9cd6",
+      "title_tokens": "9to5mac adds aggiunge anteprime app apps chatgpt cloud codex comunque configurazione consentendo hall installazione installing ipad iphone letting mac necessario needs openai previews prototipare prototype setup users utenti without xcode zac",
+      "all_tokens": "9to5mac added adds aggiunge aggiunto anteprime app apps chatgpt cloud codex comunque configurazione consentendo describe descrivere hall installazione installing ipad iphone letting live mac necessario needs openai previews prototipare prototype puoi richiede setup tuo users utenti without xcode your zac",
+      "update_count": 0
+    },
+    {
+      "key": "935e6ad82e9d6d85",
+      "url_norm": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 21:00 CET",
+      "published_iso": "2026-12-28T21:00:00",
+      "title_orig": "Scientists turned fish cells into lasers",
+      "title_it": "Gli scienziati hanno trasformato le cellule dei pesci in laser",
+      "content_hash": "d6b871ab3555a088",
+      "title_tokens": "cells cellule fish laser lasers pesci scientists scienziati trasformato turned",
+      "all_tokens": "cattivo cells cellule fish fossero ill laser lasers pesci scientists scienziati tempered trasformato turned umore whether word",
       "update_count": 0
     }
   ]
