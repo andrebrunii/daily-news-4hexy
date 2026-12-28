@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026
 ### «Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti; Trump, 'Cuba sta costruendo droni e missili, non sono contento · Trump dice che non firmerà la legge sull’esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_11%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-15%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (15/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-28 12:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Cosa vuole Donald Trump da Cuba](https://www.ilpost.it/2026/12/28/obiettivi-trump-attacco-cuba/)** — *(Il Post)*
+  - 📌 **Sintesi:** Più concessioni dai leader cubani e un successo da sbandierare dopo il fallimento della guerra all'Iran: e forse anche un cambio di regime
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌍 Geopolitica & Mondo` [L'Avana, 'Cuba non è una minaccia né per gli Usa né per altri'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/lavana-cuba-non-e-una-minaccia-ne-per-gli-usa-ne-per-altri_e6f896f7-6f80-49f8-a739-627593b650ed.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ministero Esteri, 'nulla può giustificare attacco contro nazione pacifica e sovrana'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `⚡ Futuro & Deep Tech` [Questa luce invisibile potrebbe rendere l’aria interna più sicura](https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Facendosi trasportare da una particella respiratoria microscopica, un virus influenzale esce dai polmoni di una persona infetta. Prima che qualcun altro lo respiri, un filtro dell’aria potrebbe catturarlo, la ventilazione potrebbe trasportarlo all’esterno o, se nuove lampade anti-malattia si attivano, un raggio di luce ultravioletta invisibile potrebbe ucciderlo. Queste lampade, che utilizzano una luce chiamata...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` [Leapmotor raggiunge il milione di auto vendute e punta nel 2027 a quota 1,4 milioni](https://www.ansa.it/sito/notizie/economia/2026/12/28/leapmotor-raggiunge-il-milione-di-auto-vendute-e-punta-nel-2027-a-quota-14-milioni_b6fdceec-5c8a-4965-84f4-77517a2dabea.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il partner cinese di Stellantis
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-28 11:00 CET`_

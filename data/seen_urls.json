@@ -692,7 +692,11 @@
     "f0808015d2520578": "2026-12-28",
     "c2b3c72d8baadea0": "2026-12-28",
     "fe90759a4524fa79": "2026-12-28",
-    "3a199b8fe9a4ce21": "2026-12-28"
+    "3a199b8fe9a4ce21": "2026-12-28",
+    "768e360bb47ab1d7": "2026-12-28",
+    "f0977b3e85dcc0ec": "2026-12-28",
+    "571e7152823245a7": "2026-12-28",
+    "855bae7403688401": "2026-12-28"
   },
   "stories": [
     {
@@ -9442,6 +9446,58 @@
       "content_hash": "b620b94e47faa764",
       "title_tokens": "attacco borsa cuba europa milano resiste usa",
       "all_tokens": "attacco balzo borsa chiusa cuba dollaro europa festività future londra milano resiste rosso usa",
+      "update_count": 0
+    },
+    {
+      "key": "768e360bb47ab1d7",
+      "url_norm": "https://www.ilpost.it/2026/12/28/obiettivi-trump-attacco-cuba",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 12:00 CET",
+      "published_iso": "2026-12-28T12:00:00",
+      "title_orig": "Cosa vuole Donald Trump da Cuba",
+      "title_it": "Cosa vuole Donald Trump da Cuba",
+      "content_hash": "9720637400032a81",
+      "title_tokens": "cosa cuba donald trump vuole",
+      "all_tokens": "cambio concessioni cosa cuba cubani donald fallimento forse guerra iran leader regime sbandierare successo trump vuole",
+      "update_count": 0
+    },
+    {
+      "key": "f0977b3e85dcc0ec",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/lavana-cuba-non-e-una-minaccia-ne-per-gli-usa-ne-per-altri_e6f896f7-6f80-49f8-a739-627593b650ed.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 12:00 CET",
+      "published_iso": "2026-12-28T12:00:00",
+      "title_orig": "L'Avana, 'Cuba non è una minaccia né per gli Usa né per altri'",
+      "title_it": "L'Avana, 'Cuba non è una minaccia né per gli Usa né per altri'",
+      "content_hash": "428683b1036982d5",
+      "title_tokens": "avana cuba minaccia usa",
+      "all_tokens": "attacco avana cuba esteri giustificare minaccia ministero nazione nulla pacifica sovrana usa",
+      "update_count": 0
+    },
+    {
+      "key": "571e7152823245a7",
+      "url_norm": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 12:00 CET",
+      "published_iso": "2026-12-28T12:00:00",
+      "title_orig": "This invisible light could make indoor air safer",
+      "title_it": "Questa luce invisibile potrebbe rendere l’aria interna più sicura",
+      "content_hash": "1c058c37b584374d",
+      "title_tokens": "air aria indoor interna invisibile invisible light luce potrebbe rendere safer sicura",
+      "all_tokens": "air anti anyone aria attivano beam breathes called capture carry catch catturarlo chiamata dell disease else esce esterno facendosi filter filtro hitching indoor infected infetta influenza influenzale interna invisibile invisible kill lampade lamps light luce lungs malattia microscopic microscopica outside particella particle person persona polmoni potrebbe qualcun raggio rendere respiratoria respiratory respiri ride safer sicura trasportare trasportarlo ucciderlo ultraviolet ultravioletta utilizzano ventilation ventilazione ventures virus zapping",
+      "update_count": 0
+    },
+    {
+      "key": "855bae7403688401",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/leapmotor-raggiunge-il-milione-di-auto-vendute-e-punta-nel-2027-a-quota-14-milioni_b6fdceec-5c8a-4965-84f4-77517a2dabea.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 12:00 CET",
+      "published_iso": "2026-12-28T12:00:00",
+      "title_orig": "Leapmotor raggiunge il milione di auto vendute e punta nel 2027 a quota 1,4 milioni",
+      "title_it": "Leapmotor raggiunge il milione di auto vendute e punta nel 2027 a quota 1,4 milioni",
+      "content_hash": "e7de50507a010448",
+      "title_tokens": "2027 auto leapmotor milione milioni punta quota raggiunge vendute",
+      "all_tokens": "2027 auto cinese leapmotor milione milioni partner punta quota raggiunge stellantis vendute",
       "update_count": 0
     }
   ]

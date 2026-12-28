@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-28 12:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Cosa vuole Donald Trump da Cuba](https://www.ilpost.it/2026/12/28/obiettivi-trump-attacco-cuba/)** — *(Il Post)*
+  - 📌 **Sintesi:** Più concessioni dai leader cubani e un successo da sbandierare dopo il fallimento della guerra all'Iran: e forse anche un cambio di regime
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌍 Geopolitica & Mondo` [L'Avana, 'Cuba non è una minaccia né per gli Usa né per altri'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/lavana-cuba-non-e-una-minaccia-ne-per-gli-usa-ne-per-altri_e6f896f7-6f80-49f8-a739-627593b650ed.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ministero Esteri, 'nulla può giustificare attacco contro nazione pacifica e sovrana'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `⚡ Futuro & Deep Tech` [Questa luce invisibile potrebbe rendere l’aria interna più sicura](https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Facendosi trasportare da una particella respiratoria microscopica, un virus influenzale esce dai polmoni di una persona infetta. Prima che qualcun altro lo respiri, un filtro dell’aria potrebbe catturarlo, la ventilazione potrebbe trasportarlo all’esterno o, se nuove lampade anti-malattia si attivano, un raggio di luce ultravioletta invisibile potrebbe ucciderlo. Queste lampade, che utilizzano una luce chiamata...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` [Leapmotor raggiunge il milione di auto vendute e punta nel 2027 a quota 1,4 milioni](https://www.ansa.it/sito/notizie/economia/2026/12/28/leapmotor-raggiunge-il-milione-di-auto-vendute-e-punta-nel-2027-a-quota-14-milioni_b6fdceec-5c8a-4965-84f4-77517a2dabea.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il partner cinese di Stellantis
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-28 11:00 CET`_
