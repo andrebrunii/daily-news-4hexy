@@ -652,7 +652,11 @@
     "67f25e018daf5bca": "2026-12-28",
     "6abfe8d2bf25da07": "2026-12-28",
     "ce34be2e79296a75": "2026-12-28",
-    "1f4d3b516b7dd340": "2026-12-28"
+    "1f4d3b516b7dd340": "2026-12-28",
+    "c20a2e127cad5e14": "2026-12-28",
+    "8280be9f9f40d234": "2026-12-28",
+    "656a9918fdc46e07": "2026-12-28",
+    "6bbfeabbe6db9c34": "2026-12-28"
   },
   "stories": [
     {
@@ -8882,6 +8886,58 @@
       "content_hash": "2a948c635c7606e3",
       "title_tokens": "approvata arreca avanti because bill china chip cina cnn damage danni does esportazione export firmerà forward kevin lascerà legami legge liptak move passed seri serious sign sull ties trump unanimità unanimously usa vada won",
       "all_tokens": "advanced approvata approvato arreca avanti avanzati backtracking because bill china chip chips cina cnn damage danni disegno does donald esportazione export firmare firmerà forward gravi impegni kevin lascerà legami legge limita limiting liptak move passed pledge precedenti president presidente previous provoca seri serious sign sta sull ties tornando trump unanimità unanimously usa vada won",
+      "update_count": 0
+    },
+    {
+      "key": "c20a2e127cad5e14",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/nella-metro-di-new-york-11-persone-uccise-nel-2026-polemiche-su-mamdani_3212125e-075d-4b05-97e1-b55666d9688f.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 01:00 CET",
+      "published_iso": "2026-12-28T01:00:00",
+      "title_orig": "Nella metro di New York 11 persone uccise nel 2026, polemiche su Mamdani",
+      "title_it": "Nella metro di New York 11 persone uccise nel 2026, polemiche su Mamdani",
+      "content_hash": "85177bc607ae460f",
+      "title_tokens": "2026 mamdani metro persone polemiche uccise york",
+      "all_tokens": "2026 alleanza fbi iniziative mamdani metro persone polemiche polizia sindaco sull uccise varato york",
+      "update_count": 0
+    },
+    {
+      "key": "8280be9f9f40d234",
+      "url_norm": "https://www.ilpost.it/2026/12/27/contrabbando-nvidia-chip-stati-uniti-metodi",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 01:00 CET",
+      "published_iso": "2026-12-28T01:00:00",
+      "title_orig": "Come si contrabbanda un microchip",
+      "title_it": "Come si contrabbanda un microchip",
+      "content_hash": "5abc4d5105e09dd8",
+      "title_tokens": "contrabbanda microchip",
+      "all_tokens": "anonime centro contrabbanda etichette false intermediario megaspeed microchip nvidia ruolo scatole servono società soprattutto sospettata",
+      "update_count": 0
+    },
+    {
+      "key": "656a9918fdc46e07",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/27/e-morto-alessandro-falciai-lex-presidente-di-mps-si-e-tolto-la-vita-a-roma_e487069a-0392-48e0-af11-ed324b1d5847.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 01:00 CET",
+      "published_iso": "2026-12-28T01:00:00",
+      "title_orig": "E' morto Alessandro Falciai, l'ex presidente di Mps si è tolto la vita a Roma",
+      "title_it": "E' morto Alessandro Falciai, l'ex presidente di Mps si è tolto la vita a Roma",
+      "content_hash": "b86e2715927a5704",
+      "title_tokens": "alessandro falciai morto mps presidente roma tolto vita",
+      "all_tokens": "2016 2017 65enne alessandro banca falciai fine guidato manager morto mps novembre presidente roma tolto vita",
+      "update_count": 0
+    },
+    {
+      "key": "6bbfeabbe6db9c34",
+      "url_norm": "https://www.techmeme.com/261227/p14",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 01:00 CET",
+      "published_iso": "2026-12-28T01:00:00",
+      "title_orig": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+      "title_it": "Mistral dice agli utenti che una terza parte non identificata ha avuto accesso ad alcuni sandbox Vibe creati il ​​3-4 novembre, esponendo potenzialmente codice sorgente, file e cronologia delle sessioni (Albertina Torsoli/Bloomberg)",
+      "content_hash": "51faaaaab93710a2",
+      "title_tokens": "accessed accesso albertina alcuni avuto bloomberg code codice created creati cronologia esponendo exposing file files histories identificata mistral nov novembre party potentially potenzialmente sandbox sandboxes session sessioni sorgente source terza third torsoli unidentified users utenti vibe",
+      "all_tokens": "accessed accesso agence albertina alcuni artificial artificiale avuto bloomberg called code codice cosiddetti created creati cronologia esponendo exposing file files francese french histories identificata impacted impatto incident incidente intelligence intelligenza mistral nov november novembre party potentially potenzialmente sandbox sandboxes security session sessioni sicurezza sorgente source startup subito suffered terza third torsoli unidentified users utenti vibe",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-28 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Nella metro di New York 11 persone uccise nel 2026, polemiche su Mamdani](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/nella-metro-di-new-york-11-persone-uccise-nel-2026-polemiche-su-mamdani_3212125e-075d-4b05-97e1-b55666d9688f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il sindaco ha varato iniziative, polemiche sull'alleanza della polizia con l'Fbi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇮🇹 Italia & Esteri` [Come si contrabbanda un microchip](https://www.ilpost.it/2026/12/27/contrabbando-nvidia-chip-stati-uniti-metodi/)** — *(Il Post)*
+  - 📌 **Sintesi:** Servono scatole anonime, etichette false e soprattutto un intermediario, il ruolo di cui è sospettata Megaspeed, la società al centro del caso Nvidia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[3] `💶 Macro & Finanza UE` [E' morto Alessandro Falciai, l'ex presidente di Mps si è tolto la vita a Roma](https://www.ansa.it/sito/notizie/economia/2026/12/27/e-morto-alessandro-falciai-lex-presidente-di-mps-si-e-tolto-la-vita-a-roma_e487069a-0392-48e0-af11-ed324b1d5847.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Manager 65enne aveva guidato la banca dal novembre 2016 a fine 2017
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Mistral dice agli utenti che una terza parte non identificata ha avuto accesso ad alcuni sandbox Vibe creati il ​​3-4 novembre, esponendo potenzialmente codice sorgente, file e cronologia delle sessioni (Albertina Torsoli/Bloomberg)](https://www.techmeme.com/261227/p14#a261227p14)** — *(Techmeme)*
+  - 📌 **Sintesi:** Albertina Torsoli / Bloomberg: Mistral dice agli utenti che una terza parte non identificata ha avuto accesso ad alcuni sandbox Vibe creati il ​​3-4 novembre, esponendo potenzialmente codice sorgente, file e cronologia delle sessioni — Mistral AI ha subito un "incidente di sicurezza" a novembre che ha avuto un impatto su alcuni dei cosiddetti sandbox della startup francese di intelligenza artificiale, Agence...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-28 00:00 CET`_
