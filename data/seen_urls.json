@@ -660,7 +660,11 @@
     "6f7fc3aa97f62f6c": "2026-12-28",
     "24383398048a5a76": "2026-12-28",
     "3b0d438611c9db55": "2026-12-28",
-    "a5d2a43d9bc7eda6": "2026-12-28"
+    "a5d2a43d9bc7eda6": "2026-12-28",
+    "d140feecde798f60": "2026-12-28",
+    "6aeb403715408551": "2026-12-28",
+    "4a7a23fb68bf2e29": "2026-12-28",
+    "e7d3e5913710b11d": "2026-12-28"
   },
   "stories": [
     {
@@ -8994,6 +8998,58 @@
       "content_hash": "27d0c449c46560ec",
       "title_tokens": "26b against ags artificiale bipartisan carlton citato dell developers dollari giudizio group gruppo guidato intelligenza jim journal judgments led meta mexico miliardi nearly principali profile profilo quasi quest raúl sentenze street suing sviluppatori top torrez vinto wall won",
       "all_tokens": "26b against ags armi artificiale attorney billions bipartisan carlton citato compared corsa dell developers dollari general generale giudizio group gruppo guidato intelligenza jim journal judgments led meta mexico miliardi nearly nuclear nucleari paragonato principali procuratore profile profilo quasi quest race raúl sentenze street suing sviluppatori top torrez vinto wall weapons won",
+      "update_count": 0
+    },
+    {
+      "key": "d140feecde798f60",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_81680c27-2639-447e-829d-f580bab12472.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 03:00 CET",
+      "published_iso": "2026-12-28T03:00:00",
+      "title_orig": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'",
+      "title_it": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'",
+      "content_hash": "3609acf1da7f62f0",
+      "title_tokens": "bessent dirette escalation evitare iran trattative vance",
+      "all_tokens": "axios bessent chiedono dirette escalation evitare iran negoziando sapere sta trattative vance",
+      "update_count": 0
+    },
+    {
+      "key": "6aeb403715408551",
+      "url_norm": "https://www.ilpost.it/2026/12/27/israele-proteste-anti-eisenkot",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 03:00 CET",
+      "published_iso": "2026-12-28T03:00:00",
+      "title_orig": "In Israele continuano le proteste violente contro il nuovo governo",
+      "title_it": "In Israele continuano le proteste violente contro il nuovo governo",
+      "content_hash": "16956f7785564789",
+      "title_tokens": "continuano governo israele proteste violente",
+      "all_tokens": "100 arrestate aviv continuano dell destra estrema governo israele ministro netanyahu persone primo proteste soprattutto sostenitori tel violente",
+      "update_count": 0
+    },
+    {
+      "key": "4a7a23fb68bf2e29",
+      "url_norm": "https://www.techmeme.com/261227/p16",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 03:00 CET",
+      "published_iso": "2026-12-28T03:00:00",
+      "title_orig": "A look at Bitcoin pioneer Erik Voorhees' Venice AI, valued at $1B in July, which lets users access 200+ AI models, and claims $15M-$17M in November revenue (Francisco Rodrigues/CoinDesk)",
+      "title_it": "Uno sguardo all'intelligenza artificiale di Venezia del pioniere del Bitcoin Erik Voorhees, valutata 1 miliardo di dollari a luglio, che consente agli utenti di accedere a oltre 200 modelli di intelligenza artificiale e vanta entrate di 15-17 milioni di dollari a novembre (Francisco Rodrigues/CoinDesk)",
+      "content_hash": "6efe76864e8cafc5",
+      "title_tokens": "15m 17m 200 accedere access artificiale bitcoin claims coindesk consente dollari entrate erik francisco intelligenza july lets look luglio miliardo milioni modelli models november novembre pioneer pioniere revenue rodrigues sguardo users utenti valued valutata vanta venezia venice voorhees",
+      "all_tokens": "15m 17m 200 accedere access account apre artificiale attirato battaglia battle bitcoin cieli città city claims coindesk consente dollari drew entrate erik fantascienza fiction fictional francisco german immaginario intelligenza july lets look luglio mese miliardo milioni million modelli models november novembre opens pioneer pioniere resoconto revenue rodrigues science scorso sguardo skies tedesca trailer users utenti valued valutata vanta venezia venice views visualizzazioni voorhees",
+      "update_count": 0
+    },
+    {
+      "key": "e7d3e5913710b11d",
+      "url_norm": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 03:00 CET",
+      "published_iso": "2026-12-28T03:00:00",
+      "title_orig": "Trump says he will let export-control bill become law without his signature",
+      "title_it": "Trump afferma che lascerà che la legge sul controllo delle esportazioni diventi legge senza la sua firma",
+      "content_hash": "b1dd44f06a7f3e7b",
+      "title_tokens": "become bill control controllo diventi esportazioni export firma lascerà law legge signature trump without",
+      "all_tokens": "automatically automaticamente become becomes bill chip control controllo days diventa diventi esportazione esportazioni export firma lascerà law legge legislation legislazione neither nor pone receiving ricevimento signature signs sull trump veto vetoes within without",
       "update_count": 0
     }
   ]

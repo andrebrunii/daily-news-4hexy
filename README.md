@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026
 ### «Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti; Trump, 'Cuba sta costruendo droni e missili, non sono contento · Trump dice che non firmerà la legge sull’esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-28 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` ['Vance e Bessent all'Iran, trattative dirette per evitare una escalation'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_81680c27-2639-447e-829d-f580bab12472.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Axios, chiedono di sapere chi sta negoziando con loro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇮🇹 Italia & Esteri` [In Israele continuano le proteste violente contro il nuovo governo](https://www.ilpost.it/2026/12/27/israele-proteste-anti-eisenkot/)** — *(Il Post)*
+  - 📌 **Sintesi:** A Tel Aviv sono state arrestate 100 persone, soprattutto sostenitori di estrema destra dell'ex primo ministro Netanyahu
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [Uno sguardo all'intelligenza artificiale di Venezia del pioniere del Bitcoin Erik Voorhees, valutata 1 miliardo di dollari a luglio, che consente agli utenti di accedere a oltre 200 modelli di intelligenza artificiale e vanta entrate di 15-17 milioni di dollari a novembre (Francisco Rodrigues/CoinDesk)](https://www.techmeme.com/261227/p16#a261227p16)** — *(Techmeme)*
+  - 📌 **Sintesi:** Francisco Rodrigues / CoinDesk: Uno sguardo all'intelligenza artificiale di Venezia del pioniere del Bitcoin Erik Voorhees, valutata 1 miliardo di dollari a luglio, che consente agli utenti di accedere a oltre 200 modelli di intelligenza artificiale e vanta entrate da 15 a 17 milioni di dollari a novembre - Un trailer di fantascienza che ha attirato più di 35 milioni di visualizzazioni su X il mese scorso si apre con un resoconto immaginario di una battaglia nei cieli sopra la città tedesca di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Trump afferma che lascerà che la legge sul controllo delle esportazioni diventi legge senza la sua firma](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Se Trump non firma la legge sull’esportazione di chip né pone il veto entro 10 giorni dal ricevimento della legislazione, la legge diventa automaticamente legge.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-28 02:00 CET`_
