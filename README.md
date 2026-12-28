@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026
 ### «Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti; Trump, 'Cuba sta costruendo droni e missili, non sono contento · Trump dice che non firmerà la legge sull’esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-28 02:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [La Russia si sta accanendo su Zaporizhzhia](https://www.ilpost.it/2026/12/27/zaporizhzhia-russia-attacchi-ucraina/)** — *(Il Post)*
+  - 📌 **Sintesi:** I molti attacchi aerei hanno colpito i ponti e diviso in due la città, lasciando la popolazione sempre più isolata: il fronte dista 20 chilometri
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌍 Geopolitica & Mondo` [Il Congresso mette in guardia Trump, 'Cuba non è una minaccia imminente'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/il-congresso-mette-in-guardia-trump-cuba-non-e-una-minaccia-imminente_86946c23-2558-4265-93bf-5d09b39f887d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Niente operazioni se non autorizzate'. I repubblicani temono per la corsa del 2028
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Tokyo, apertura in calo (-0,41%)](https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-tokyo-apertura-in-calo-041_1f36b065-b062-4f28-9ee1-78bbc346c5d5.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Cautela su tecnologia e Ia. Yen poco variato su dollaro ed euro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Un profilo dell'AG del New Mexico Raúl Torrez, che quest'anno ha vinto quasi 26 miliardi di dollari in sentenze contro Meta e ha guidato un gruppo bipartisan di AG che hanno citato in giudizio i principali sviluppatori di intelligenza artificiale (Jim Carlton/Wall Street Journal)](https://www.techmeme.com/261227/p15#a261227p15)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jim Carlton / Wall Street Journal: un profilo dell'AG del New Mexico Raúl Torrez, che quest'anno ha vinto quasi 26 miliardi di dollari in sentenze contro Meta e ha guidato un gruppo bipartisan di AG che hanno citato in giudizio i principali sviluppatori di intelligenza artificiale: il procuratore generale Raúl Torrez ha vinto miliardi da Meta e ha paragonato la corsa all'intelligenza artificiale alle armi nucleari.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-28 01:00 CET`_

@@ -656,7 +656,11 @@
     "c20a2e127cad5e14": "2026-12-28",
     "8280be9f9f40d234": "2026-12-28",
     "656a9918fdc46e07": "2026-12-28",
-    "6bbfeabbe6db9c34": "2026-12-28"
+    "6bbfeabbe6db9c34": "2026-12-28",
+    "6f7fc3aa97f62f6c": "2026-12-28",
+    "24383398048a5a76": "2026-12-28",
+    "3b0d438611c9db55": "2026-12-28",
+    "a5d2a43d9bc7eda6": "2026-12-28"
   },
   "stories": [
     {
@@ -8938,6 +8942,58 @@
       "content_hash": "51faaaaab93710a2",
       "title_tokens": "accessed accesso albertina alcuni avuto bloomberg code codice created creati cronologia esponendo exposing file files histories identificata mistral nov novembre party potentially potenzialmente sandbox sandboxes session sessioni sorgente source terza third torsoli unidentified users utenti vibe",
       "all_tokens": "accessed accesso agence albertina alcuni artificial artificiale avuto bloomberg called code codice cosiddetti created creati cronologia esponendo exposing file files francese french histories identificata impacted impatto incident incidente intelligence intelligenza mistral nov november novembre party potentially potenzialmente sandbox sandboxes security session sessioni sicurezza sorgente source startup subito suffered terza third torsoli unidentified users utenti vibe",
+      "update_count": 0
+    },
+    {
+      "key": "6f7fc3aa97f62f6c",
+      "url_norm": "https://www.ilpost.it/2026/12/27/zaporizhzhia-russia-attacchi-ucraina",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 02:00 CET",
+      "published_iso": "2026-12-28T02:00:00",
+      "title_orig": "La Russia si sta accanendo su Zaporizhzhia",
+      "title_it": "La Russia si sta accanendo su Zaporizhzhia",
+      "content_hash": "2113debea22aa750",
+      "title_tokens": "accanendo russia sta zaporizhzhia",
+      "all_tokens": "accanendo aerei attacchi chilometri città colpito dista diviso due fronte isolata lasciando ponti popolazione russia sta zaporizhzhia",
+      "update_count": 0
+    },
+    {
+      "key": "24383398048a5a76",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/il-congresso-mette-in-guardia-trump-cuba-non-e-una-minaccia-imminente_86946c23-2558-4265-93bf-5d09b39f887d.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 02:00 CET",
+      "published_iso": "2026-12-28T02:00:00",
+      "title_orig": "Il Congresso mette in guardia Trump, 'Cuba non è una minaccia imminente'",
+      "title_it": "Il Congresso mette in guardia Trump, 'Cuba non è una minaccia imminente'",
+      "content_hash": "a7364792079a6509",
+      "title_tokens": "congresso cuba guardia imminente mette minaccia trump",
+      "all_tokens": "2028 autorizzate congresso corsa cuba guardia imminente mette minaccia niente operazioni repubblicani temono trump",
+      "update_count": 0
+    },
+    {
+      "key": "3b0d438611c9db55",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-tokyo-apertura-in-calo-041_1f36b065-b062-4f28-9ee1-78bbc346c5d5.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 02:00 CET",
+      "published_iso": "2026-12-28T02:00:00",
+      "title_orig": "Borsa: Tokyo, apertura in calo (-0,41%)",
+      "title_it": "Borsa: Tokyo, apertura in calo (-0,41%)",
+      "content_hash": "69200b1fcac69422",
+      "title_tokens": "apertura borsa calo tokyo",
+      "all_tokens": "apertura borsa calo cautela dollaro euro tecnologia tokyo variato yen",
+      "update_count": 0
+    },
+    {
+      "key": "a5d2a43d9bc7eda6",
+      "url_norm": "https://www.techmeme.com/261227/p15",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 02:00 CET",
+      "published_iso": "2026-12-28T02:00:00",
+      "title_orig": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers (Jim Carlton/Wall Street Journal)",
+      "title_it": "Un profilo dell'AG del New Mexico Raúl Torrez, che quest'anno ha vinto quasi 26 miliardi di dollari in sentenze contro Meta e ha guidato un gruppo bipartisan di AG che hanno citato in giudizio i principali sviluppatori di intelligenza artificiale (Jim Carlton/Wall Street Journal)",
+      "content_hash": "27d0c449c46560ec",
+      "title_tokens": "26b against ags artificiale bipartisan carlton citato dell developers dollari giudizio group gruppo guidato intelligenza jim journal judgments led meta mexico miliardi nearly principali profile profilo quasi quest raúl sentenze street suing sviluppatori top torrez vinto wall won",
+      "all_tokens": "26b against ags armi artificiale attorney billions bipartisan carlton citato compared corsa dell developers dollari general generale giudizio group gruppo guidato intelligenza jim journal judgments led meta mexico miliardi nearly nuclear nucleari paragonato principali procuratore profile profilo quasi quest race raúl sentenze street suing sviluppatori top torrez vinto wall weapons won",
       "update_count": 0
     }
   ]
