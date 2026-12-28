@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-23-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-28 19:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Vescovi Cuba, 'la priorità è il benessere del popolo'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/vescovi-cuba-la-priorita-e-il-benessere-del-popolo_0eef30a7-a7d2-4414-ad58-17eaaa68c85d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** "Chiediamo di evitare gesti e parole che aumentino la bellicosità tra due nazioni sorelle"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇮🇹 Italia & Esteri` [Che anno è stato, con le fotografie](https://www.ilpost.it/2026/12/28/foto-2026/)** — *(Il Post)*
+  - 📌 **Sintesi:** Quelle che raccontano un po' delle cose successe nel 2026 e quelle più semplicemente belle da guardare
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💻 Tecnologia & Cyber` [Perché i cadaveri delle formiche zombi restano più a lungo](https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** I cadaveri delle formiche infette sono durati mesi più a lungo rispetto ai resti di altri artropodi infetti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [Trump afferma che Cuba rappresenta una “minaccia diretta alla nostra patria” dopo che gli Stati Uniti hanno attaccato l’isola](https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Trump ha definito l’attacco a Cuba un “completo successo”, ma ha suggerito che un’ulteriore azione militare statunitense fosse ancora sul tavolo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-28 18:00 CET`_

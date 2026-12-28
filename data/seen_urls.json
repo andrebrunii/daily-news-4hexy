@@ -720,7 +720,11 @@
     "bd29be398789b146": "2026-12-28",
     "21ba267095791fec": "2026-12-28",
     "ebdfed9e44677af8": "2026-12-28",
-    "cfdb4615a0277a30": "2026-12-28"
+    "cfdb4615a0277a30": "2026-12-28",
+    "1314c0dc5c250fe3": "2026-12-28",
+    "c183c8f406fd113a": "2026-12-28",
+    "21d57e5111c21875": "2026-12-28",
+    "6be0a583a281ee6d": "2026-12-28"
   },
   "stories": [
     {
@@ -9834,6 +9838,58 @@
       "content_hash": "5f396ef5e72f1e7d",
       "title_tokens": "500 ads amazon annunci attivi big contatori costoso counters customizable dashboard default echo grande impostazione interfaccia interface intuitiva intuitive jennifer maggior pattison personalizzabile predefinita pricey recensione review show troppo tuohy verge",
       "all_tokens": "500 ads amazon annunci attivi big breaker computer contatori cosa cost costi costituiranno costoso counters cucina customizable dashboard deal default dell dimensioni echo elevati famiglia family fare grande high impostazione interfaccia interface intuitiva intuitive jennifer kitchen maggior mostra ostacolo pattison personalizzabile predefinita pricey puoi recensione review sheer show shows size troppo tua tuohy verge your",
+      "update_count": 0
+    },
+    {
+      "key": "1314c0dc5c250fe3",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/vescovi-cuba-la-priorita-e-il-benessere-del-popolo_0eef30a7-a7d2-4414-ad58-17eaaa68c85d.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 19:00 CET",
+      "published_iso": "2026-12-28T19:00:00",
+      "title_orig": "Vescovi Cuba, 'la priorità è il benessere del popolo'",
+      "title_it": "Vescovi Cuba, 'la priorità è il benessere del popolo'",
+      "content_hash": "6d442cdcba0d95cb",
+      "title_tokens": "benessere cuba popolo priorità vescovi",
+      "all_tokens": "aumentino bellicosità benessere chiediamo cuba due evitare gesti nazioni parole popolo priorità sorelle vescovi",
+      "update_count": 0
+    },
+    {
+      "key": "c183c8f406fd113a",
+      "url_norm": "https://www.ilpost.it/2026/12/28/foto-2026",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 19:00 CET",
+      "published_iso": "2026-12-28T19:00:00",
+      "title_orig": "Che anno è stato, con le fotografie",
+      "title_it": "Che anno è stato, con le fotografie",
+      "content_hash": "ca9874f7c53ec210",
+      "title_tokens": "fotografie",
+      "all_tokens": "2026 belle cose fotografie guardare raccontano semplicemente successe",
+      "update_count": 0
+    },
+    {
+      "key": "21d57e5111c21875",
+      "url_norm": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 19:00 CET",
+      "published_iso": "2026-12-28T19:00:00",
+      "title_orig": "Why zombie-ant corpses linger longer",
+      "title_it": "Perché i cadaveri delle formiche zombi restano più a lungo",
+      "content_hash": "68b268f61bd0160c",
+      "title_tokens": "ant cadaveri corpses formiche linger longer lungo restano zombi zombie",
+      "all_tokens": "ant arthropod artropodi cadaveri cadavers corpses durati formiche infected infette infetti lasted linger longer lungo mesi months remains restano resti rispetto zombi zombie",
+      "update_count": 0
+    },
+    {
+      "key": "6be0a583a281ee6d",
+      "url_norm": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 19:00 CET",
+      "published_iso": "2026-12-28T19:00:00",
+      "title_orig": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "title_it": "Trump afferma che Cuba rappresenta una “minaccia diretta alla nostra patria” dopo che gli Stati Uniti hanno attaccato l’isola",
+      "content_hash": "c43c94659ffa1b20",
+      "title_tokens": "attaccato attacks cuba direct diretta homeland island isola minaccia nostra patria posed rappresenta threat trump uniti",
+      "all_tokens": "action attaccato attacco attacks azione called complete completo cuba definito direct diretta fosse further homeland island isola militare military minaccia nostra patria posed rappresenta statunitense strike success successo suggerito suggested table tavolo threat trump ulteriore uniti",
       "update_count": 0
     }
   ]
