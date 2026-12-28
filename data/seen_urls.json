@@ -680,7 +680,11 @@
     "a38027dfc4fec545": "2026-12-28",
     "525182528a982235": "2026-12-28",
     "ed5f356c62495ecf": "2026-12-28",
-    "5d4137a2607ce867": "2026-12-28"
+    "5d4137a2607ce867": "2026-12-28",
+    "69d105dda02874a9": "2026-12-28",
+    "f500ca074f0a56d9": "2026-12-28",
+    "dad0790d6de34b04": "2026-12-28",
+    "886f710673d03335": "2026-12-28"
   },
   "stories": [
     {
@@ -9274,6 +9278,58 @@
       "content_hash": "f255ddeb2792cd8c",
       "title_tokens": "abbiano alcune appmagic bloomberg characters chatbot chatbots chinese cinese custom deepspace dollari donne estimates game games giocatori giochi gioco love miliardo oanh otome personaggi personalizzati players poiché romance romantico spent speso stima tali trasformano turn women",
       "all_tokens": "abbiano alcune amanti appmagic attrito bloomberg characters chatbot chatbots chinese cinese connection connessione custom customized deepspace dollari donne emotional emotiva estimates friction game games giocatori giochi gioco human love lovers miliardo oanh offering offrono otome personaggi personalizzati players poiché relationships relazioni romance romantici romantico script scripted spent speso stima tali trasformano turn umane virtual virtuali without women",
+      "update_count": 0
+    },
+    {
+      "key": "69d105dda02874a9",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/28/trump-lanciato-un-attacco-di-precisione-contro-cuba_aced7224-c12b-4de8-b53a-20e8320b941a.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 09:00 CET",
+      "published_iso": "2026-12-28T09:00:00",
+      "title_orig": "Trump: 'Lanciato un attacco di precisione contro Cuba'",
+      "title_it": "Trump: 'Lanciato un attacco di precisione contro Cuba'",
+      "content_hash": "232f612d589b3ce2",
+      "title_tokens": "attacco cuba lanciato precisione trump",
+      "all_tokens": "aiuto attacco cuba dittatura intollerabile lanciato libertà precisione pronti trump",
+      "update_count": 0
+    },
+    {
+      "key": "f500ca074f0a56d9",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/prezzo-petrolio-poco-mosso-wti-scambiato-a-8113-dollari_2c686d67-7eed-47c2-ab9b-f62ffbc79bbf.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 09:00 CET",
+      "published_iso": "2026-12-28T09:00:00",
+      "title_orig": "Prezzo petrolio poco mosso, Wti scambiato a 81,13 dollari",
+      "title_it": "Prezzo petrolio poco mosso, Wti scambiato a 81,13 dollari",
+      "content_hash": "2df698a0eff235d0",
+      "title_tokens": "dollari mosso petrolio prezzo scambiato wti",
+      "all_tokens": "brent dollari mano mosso passa petrolio prezzo scambiato wti",
+      "update_count": 0
+    },
+    {
+      "key": "dad0790d6de34b04",
+      "url_norm": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 09:00 CET",
+      "published_iso": "2026-12-28T09:00:00",
+      "title_orig": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+      "title_it": "Come i super ricchi del mondo investiranno nel 2027 e cosa stanno evitando",
+      "content_hash": "6b15db677a32636e",
+      "title_tokens": "2027 avoiding cosa evitando investing investiranno mondo ricchi rich stanno super world",
+      "all_tokens": "2027 artificiale avoiding bets cosa credit credito diventando divide dividing evitando intelligenza investing investiranno investitori investors mondo opinion opinioni private privato ricchi rich scommesse selective selettivi stanno sull super turning wealthiest world",
+      "update_count": 0
+    },
+    {
+      "key": "886f710673d03335",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-gas-gira-al-rialzo-a-6475-euro-dopo-lattacco-usa-a-cuba_b550733f-e8ac-4429-a520-edd55062e19a.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 09:00 CET",
+      "published_iso": "2026-12-28T09:00:00",
+      "title_orig": "Il gas gira al rialzo a 64,75 euro dopo l'attacco Usa a Cuba",
+      "title_it": "Il gas gira al rialzo a 64,75 euro dopo l'attacco Usa a Cuba",
+      "content_hash": "1c366721a3449f61",
+      "title_tokens": "attacco cuba euro gas gira rialzo usa",
+      "all_tokens": "attacco contratti cuba euro future gas gennaio gira guadagnano mese rialzo usa",
       "update_count": 0
     }
   ]
