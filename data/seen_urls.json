@@ -712,7 +712,11 @@
     "12566d63b3fc5bb8": "2026-12-28",
     "34f80b6b83ca5aef": "2026-12-28",
     "587f112dd8099eb5": "2026-12-28",
-    "b18620b791812706": "2026-12-28"
+    "b18620b791812706": "2026-12-28",
+    "c25c7371dec83736": "2026-12-28",
+    "b5ef5c51383abd9f": "2026-12-28",
+    "a2bb7e35017f96c3": "2026-12-28",
+    "284d3d26bef93130": "2026-12-28"
   },
   "stories": [
     {
@@ -9722,6 +9726,58 @@
       "content_hash": "68661ded48f8b0d8",
       "title_tokens": "borsa cala cauta europa petrolio prosegue",
       "all_tokens": "borsa cala cauta debole dollaro euro europa gas petrolio prezzo prosegue sale",
+      "update_count": 0
+    },
+    {
+      "key": "c25c7371dec83736",
+      "url_norm": "https://it.euronews.com/2026/12/28/europa-e-ia-tre-titoli-di-cybersicurezza-volano-fino-a-288-in-borsa",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 17:00 CET",
+      "published_iso": "2026-12-28T17:00:00",
+      "title_orig": "Europa e IA: tre titoli di cybersicurezza volano fino a +288% in Borsa",
+      "title_it": "Europa e IA: tre titoli di cybersicurezza volano fino a +288% in Borsa",
+      "content_hash": "1641e4d20e169ad5",
+      "title_tokens": "288 borsa cybersicurezza europa fino titoli tre volano",
+      "all_tokens": "288 aziende borsa cavalcano cybersicurezza dell destinato età europa europee fino grande invece onda oro sembrava software titoli tre vittima vive volano",
+      "update_count": 0
+    },
+    {
+      "key": "b5ef5c51383abd9f",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/crisi-climatica-in-peru-dichiarata-lemergenza-del-sistema-elettrico-nazionale_a94f87c4-0916-495f-ac26-e27d403e5648.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 17:00 CET",
+      "published_iso": "2026-12-28T17:00:00",
+      "title_orig": "Crisi climatica in Perù, dichiarata l'emergenza del sistema elettrico nazionale",
+      "title_it": "Crisi climatica in Perù, dichiarata l'emergenza del sistema elettrico nazionale",
+      "content_hash": "3f1dec9d3073971f",
+      "title_tokens": "climatica crisi dichiarata elettrico emergenza nazionale perù sistema",
+      "all_tokens": "2027 attuali climatica crisi dichiarata eccezionali elettrico emergenza fino maggio misura misurate nazionale niño perù previste sistema super temperature vigore",
+      "update_count": 0
+    },
+    {
+      "key": "a2bb7e35017f96c3",
+      "url_norm": "https://bigthink.com/mind-behavior/the-surprising-benefits-of-being-inconsistent",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 17:00 CET",
+      "published_iso": "2026-12-28T17:00:00",
+      "title_orig": "The surprising benefits of being inconsistent",
+      "title_it": "I sorprendenti vantaggi di essere incoerenti",
+      "content_hash": "0fcf9a51b5f351ac",
+      "title_tokens": "benefits incoerenti inconsistent sorprendenti surprising vantaggi",
+      "all_tokens": "advance alcune anticipo benefits cinque coerenza colpite consistency don five impressed incoerente incoerenti inconsistent inizio inviarlo largo lavorare mia mio newsletter ormai people persone process processo rearrange regolarmente regularly riorganizzo scrivendo scrivo sending settimanale settimane shortly sia sometimes sorprendenti start sto surprising tell vantaggi vedono weekly weeks well working writing",
+      "update_count": 0
+    },
+    {
+      "key": "284d3d26bef93130",
+      "url_norm": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 17:00 CET",
+      "published_iso": "2026-12-28T17:00:00",
+      "title_orig": "Big scientific publisher down for five days due to cybersecurity incident",
+      "title_it": "Grande editore scientifico inattivo per cinque giorni a causa di un incidente di sicurezza informatica",
+      "content_hash": "2914294664358f24",
+      "title_tokens": "big causa cinque cybersecurity days down due editore five grande inattivo incident incidente informatica publisher scientific scientifico sicurezza",
+      "all_tokens": "access accesso andato big causa cinque cosa cybersecurity days details dettaglio down due editore far finora five gone grande inattivo incident incidente informatica nessun programma publisher restoring ripristinare schedule scientific scientifico sicurezza storto wrong",
       "update_count": 0
     }
   ]

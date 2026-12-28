@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-28 17:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Europa e IA: tre titoli di cybersicurezza volano fino a +288% in Borsa](https://it.euronews.com/2026/12/28/europa-e-ia-tre-titoli-di-cybersicurezza-volano-fino-a-288-in-borsa)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il software sembrava destinato a essere la grande vittima dell'IA. Invece la cybersicurezza vive un’età d’oro e tre aziende europee ne cavalcano l’onda.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🌍 Geopolitica & Mondo` [Crisi climatica in Perù, dichiarata l'emergenza del sistema elettrico nazionale](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/crisi-climatica-in-peru-dichiarata-lemergenza-del-sistema-elettrico-nazionale_a94f87c4-0916-495f-ac26-e27d403e5648.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Temperature attuali previste per il "Super Niño", misurate in vigore fino a maggio 2027
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [I sorprendenti vantaggi di essere incoerenti](https://bigthink.com/mind-behavior/the-surprising-benefits-of-being-inconsistent/)** — *(Big Think)*
+  - 📌 **Sintesi:** Scrivo una newsletter settimanale ormai da più di cinque anni e le persone a volte mi dicono che sono colpite dalla mia coerenza. Ma quello che non vedono è quanto sia incoerente il mio processo. Alcune settimane inizio a lavorare sulla newsletter con largo anticipo; altre settimane, sto ancora scrivendo poco prima di inviarlo. Riorganizzo regolarmente la mia newsletter...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💻 Tecnologia & Cyber` [Grande editore scientifico inattivo per cinque giorni a causa di un incidente di sicurezza informatica](https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Finora, nessun dettaglio su cosa è andato storto o un programma per ripristinare l'accesso.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-28 16:00 CET`_
