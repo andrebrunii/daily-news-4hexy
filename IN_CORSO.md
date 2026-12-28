@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-28 14:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Il Messico manifesta 'ferma opposizione' all'attacco Usa contro Cuba](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/il-messico-manifesta-ferma-opposizione-allattacco-usa-contro-cuba_af2a83e0-9b3b-4b8f-85ec-eec7c08c25cb.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Sheinbaum chiede all'Onu di intervenire: evitare nuove azioni militari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇮🇹 Italia & Esteri` [Più di 30 persone cristiane sono state decapitate in un attacco compiuto da un gruppo jihadista nel nord del Mozambico](https://www.ilpost.it/2026/12/28/mozambico-attacco-persone-cristiane-uccise/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💻 Tecnologia & Cyber` [TV Technica: le nostre scelte per i migliori programmi del 2026](https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Lo streaming televisivo regna ancora sovrano, con Netflix e Prime Video che dominano la selezione di quest'anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💶 Macro & Finanza UE` [Istat, Italia al decimo posto in Ue per costo del lavoro e retribuzione lorda](https://www.ansa.it/sito/notizie/economia/2026/12/28/istat-italia-al-decimo-posto-in-ue-per-costo-del-lavoro-e-retribuzione-lorda_84f222fb-3580-45bf-96be-d361379ba739.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 30,1 euro salario lordo senza costi intermedi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-28 13:00 CET`_
