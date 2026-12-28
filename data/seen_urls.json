@@ -708,7 +708,11 @@
     "a58c363cbbcb2ec8": "2026-12-28",
     "19682fe11abe7289": "2026-12-28",
     "3566cde220478886": "2026-12-28",
-    "12776e1740b99953": "2026-12-28"
+    "12776e1740b99953": "2026-12-28",
+    "12566d63b3fc5bb8": "2026-12-28",
+    "34f80b6b83ca5aef": "2026-12-28",
+    "587f112dd8099eb5": "2026-12-28",
+    "b18620b791812706": "2026-12-28"
   },
   "stories": [
     {
@@ -9640,6 +9644,84 @@
       "content_hash": "1c0d70fc551e49a8",
       "title_tokens": "alignment allineamento altamente altera alters anthropic calls capable capace claude cosa data dati definisce don highly inventa invents issue membro mowshowitz opus problema regole rules segnalano serio serious silently silenziosamente staff staffer users utenti vase worry zvi",
       "all_tokens": "alignment allineamento altamente altera alters anthropic astra both calls capabilities capable capace capacità ciò claude cosa data dati definisce difficile don excellent fan fare hard highly inventa invents issue membro modelli models mowshowitz opus ottimi preoccuparti problema pushing regole rules sbagliare segnalano serio serious sia silently silenziosamente spinge staff staffer users utenti vase vaso worry wrong zvi",
+      "update_count": 0
+    },
+    {
+      "key": "a58c363cbbcb2ec8",
+      "url_norm": "https://it.euronews.com/2026/12/28/attacchi-russi-in-ucraina-morti-a-zaporizhia-e-zhytomyr-blackout-a-kiev",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 15:00 CET",
+      "published_iso": "2026-12-28T15:00:00",
+      "title_orig": "Attacchi russi in Ucraina: morti a Zaporizhia e Zhytomyr, blackout a Kiev",
+      "title_it": "Attacchi russi in Ucraina: morti a Zaporizhia e Zhytomyr, blackout a Kiev",
+      "content_hash": "05ae6a25a7e19543",
+      "title_tokens": "attacchi blackout kiev morti russi ucraina zaporizhia zhytomyr",
+      "all_tokens": "aeronautico armate attacchi blackout complesso componenti dell dove effettuato forze guerra impiegati industria industriale kiev militare missili morti obiettivi producono russa russi serie smolensk stabilimento ucraina ucraine zaporizhia zhytomyr",
+      "update_count": 0
+    },
+    {
+      "key": "19682fe11abe7289",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/governo-gb-preoccupato-per-lattacco-a-cuba-ma-non-condanna-gli-usa_793a8107-38cd-4a1a-859d-e6b8f3c3b04c.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 15:00 CET",
+      "published_iso": "2026-12-28T15:00:00",
+      "title_orig": "Governo Gb 'preoccupato' per l'attacco a Cuba, ma non condanna gli Usa",
+      "title_it": "Governo Gb 'preoccupato' per l'attacco a Cuba, ma non condanna gli Usa",
+      "content_hash": "f9e1441c54ce97d1",
+      "title_tokens": "attacco condanna cuba governo preoccupato usa",
+      "all_tokens": "appello attacco condanna cuba cubano downing escalation governo libertà popolo preoccupato street ulteriori usa",
+      "update_count": 0
+    },
+    {
+      "key": "12566d63b3fc5bb8",
+      "url_norm": "https://it.euronews.com/video/2026/12/28/miami-little-havana-in-festa-per-i-raid-militari-usa-contro-cuba",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 16:00 CET",
+      "published_iso": "2026-12-28T16:00:00",
+      "title_orig": "Miami, Little Havana in festa per i raid militari USA contro Cuba",
+      "title_it": "Miami, Little Havana in festa per i raid militari USA contro Cuba",
+      "content_hash": "93807e4764a38bf4",
+      "title_tokens": "cuba festa havana little miami militari raid usa",
+      "all_tokens": "attacchi attacco avana centinaia chiedendo condannato cuba donald festa festeggiato havana libertà little miami militari persone raid sostenendo trump usa",
+      "update_count": 0
+    },
+    {
+      "key": "34f80b6b83ca5aef",
+      "url_norm": "https://www.ilpost.it/2026/12/28/cessazione-relazioni-diplomatiche-cuba-stati-uniti-attacco-avana",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 16:00 CET",
+      "published_iso": "2026-12-28T16:00:00",
+      "title_orig": "Il ministro degli Esteri cubano ha detto che Cuba interromperà le relazioni diplomatiche con gli Stati Uniti",
+      "title_it": "Il ministro degli Esteri cubano ha detto che Cuba interromperà le relazioni diplomatiche con gli Stati Uniti",
+      "content_hash": "b1e50579980489a1",
+      "title_tokens": "cuba cubano detto diplomatiche esteri interromperà ministro relazioni uniti",
+      "all_tokens": "cuba cubano detto diplomatiche esteri interromperà ministro relazioni uniti",
+      "update_count": 0
+    },
+    {
+      "key": "587f112dd8099eb5",
+      "url_norm": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 16:00 CET",
+      "published_iso": "2026-12-28T16:00:00",
+      "title_orig": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "title_it": "I piccioni in attrezzatura mo-cap mostrano come l'attenzione diffonde gli allarmi dei predatori",
+      "content_hash": "e6bc7ab7a031e767",
+      "title_tokens": "alerts allarmi attention attenzione attrezzatura cap diffonde gear mostrano piccioni pigeons predator predatori show spreads",
+      "all_tokens": "alerts allarmi attention attenzione attraverso attrezzatura awareness cap consapevolezza contagio contagion diffonde diffondersi gaze gear like mostrano networks piccioni pigeons predator predatori predators reti seems sembra sguardo show spread spreads",
+      "update_count": 0
+    },
+    {
+      "key": "b18620b791812706",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-leuropa-prosegue-cauta-cala-il-petrolio_5d4d5b55-fccf-4f26-9dd8-dc7501983539.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 16:00 CET",
+      "published_iso": "2026-12-28T16:00:00",
+      "title_orig": "Borsa: l'Europa prosegue cauta, cala il petrolio",
+      "title_it": "Borsa: l'Europa prosegue cauta, cala il petrolio",
+      "content_hash": "68661ded48f8b0d8",
+      "title_tokens": "borsa cala cauta europa petrolio prosegue",
+      "all_tokens": "borsa cala cauta debole dollaro euro europa gas petrolio prezzo prosegue sale",
       "update_count": 0
     }
   ]
