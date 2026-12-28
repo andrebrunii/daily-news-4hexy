@@ -674,7 +674,9 @@
     "a716c6528269cae1": "2026-12-28",
     "d6b0fee258879a50": "2026-12-28",
     "85a185accd590723": "2026-12-28",
-    "c72f4f5b186a8634": "2026-12-28"
+    "c72f4f5b186a8634": "2026-12-28",
+    "ff38dbe232c82eed": "2026-12-28",
+    "9d3dbb4e3568edf5": "2026-12-28"
   },
   "stories": [
     {
@@ -9183,13 +9185,26 @@
       "key": "c72f4f5b186a8634",
       "url_norm": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
       "date": "2026-12-28",
-      "published_at": "2026-12-28 06:00 CET",
-      "published_iso": "2026-12-28T06:00:00",
+      "published_at": "2026-12-28 07:00 CET",
+      "published_iso": "2026-12-28T07:00:00",
       "title_orig": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "title_it": "Singapore accusa l'ex cliente di Nvidia Megaspeed di oltre 162 milioni di dollari in presunti proventi criminali",
-      "content_hash": "b43386d05fd96e92",
-      "title_tokens": "162 accusa alleged charges cliente criminal criminali customer dollari former megaspeed milioni million nvidia presunti proceeds proventi singapore",
-      "all_tokens": "161 162 576 accusa accusata allege alleged aver basati charged charges cliente conspiring cospirato crime criminal criminali customer dollari former megaspeed milioni million ministeri nvidia powered presunti proceeds prosecutors proventi pubblici reato ritengono server servers singapore transfer trasferire valore worth",
+      "title_it": "Singapore accusa Megaspeed di aver cospirato con Aperia nel 2024 per trasferire 576 server dotati di Nvidia H800 per un valore di 161,84 milioni di dollari che Aperia ha successivamente venduto a Superphi (Shikhar Gupta/CNBC)",
+      "content_hash": "f317bfeeadcee43a",
+      "title_tokens": "161 162 2024 576 84m accusa accuses alleged aperia aver charges cliente cnbc conspiring cospirato criminal criminali customer dollari dotati equipped former gupta h800 later megaspeed milioni million nvidia presunti proceeds proventi server servers shikhar singapore sold successivamente superphi transfer trasferire valore venduto worth",
+      "all_tokens": "161 162 2024 576 84m accusa accusata accusato accuses allege alleged aperia authorities autorità aver basati charged charges cliente cnbc conspiring cospirato crime criminal criminali customer dollari dotati equipped former fraud frode gupta h800 later lunedì megaspeed milioni million ministeri monday nvidia powered presunti proceeds prosecutors proventi pubblici reato ritengono server servers shikhar singapore sold successivamente superphi transfer trasferire valore venduto worth",
+      "update_count": 1
+    },
+    {
+      "key": "9d3dbb4e3568edf5",
+      "url_norm": "https://www.techmeme.com/261228/p1",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 07:00 CET",
+      "published_iso": "2026-12-28T07:00:00",
+      "title_orig": "Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater (Sangmi Cha/Bloomberg)",
+      "title_it": "Il boom delle IPO da 52,8 miliardi di dollari di Hong Kong sta perdendo slancio mentre l’esuberanza dell’intelligenza artificiale svanisce e il controllo normativo cresce; nove delle 10 maggiori quotazioni di quest'anno vengono scambiate sott'acqua (Sangmi Cha/Bloomberg)",
+      "content_hash": "0f251bd4ef424ea3",
+      "title_tokens": "acqua artificiale bloomberg boom cha controllo cresce dell dollari esuberanza exuberance fades grows hong intelligenza ipo kong largest listings losing maggiori miliardi nine normativo nove perdendo quest quotazioni regulatory sangmi scambiate scrutiny slancio sott sta steam svanisce trading underwater vengono",
+      "all_tokens": "acqua alkaidsemi artificiale aumenta bloomberg boom cha chip controllo corp cresce dell dollari esuberanza exuberance fades fornitori grows guidando hong inc initial iniziali intelligenza ipo kong largest leading listings losing maggiori miliardi nine normativo nove offerings offerte pacchetto pack perdendo pubbliche public quest quotazioni regulatory sangmi scambiate scrutiny slancio sott sta stanno steam suppliers svanisce technologies technology trading underwater vengono xtx",
       "update_count": 0
     }
   ]

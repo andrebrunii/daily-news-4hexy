@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026
 ### «Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti; Trump, 'Cuba sta costruendo droni e missili, non sono contento · Trump dice che non firmerà la legge sull’esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-38-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,22 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-28 07:00 CET`_
+
+- **[1] `🤖 IA & Frontiera Tech` `🔄 AGGIORNAMENTO` [Singapore accusa Megaspeed di aver cospirato con Aperia nel 2024 per trasferire 576 server dotati di Nvidia H800 per un valore di 161,84 milioni di dollari che Aperia ha successivamente venduto a Superphi (Shikhar Gupta/CNBC)](https://www.techmeme.com/261228/p2#a261228p2)** — *(Techmeme)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-28 06:00 CET).
+  - 📌 **Sintesi:** Shikhar Gupta / CNBC: Singapore accusa Megaspeed di aver cospirato con Aperia nel 2024 per trasferire 576 server dotati di Nvidia H800 per un valore di 161,84 milioni di dollari che Aperia ha successivamente venduto a Superphi — Singapore ha accusato l'ex cliente di Nvidia Megaspeed lunedì di aver cospirato per trasferire 576 server per un valore di 161,84 milioni di dollari che le autorità ritengono proventi di frode.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `🤖 IA & Frontiera Tech` [Il boom delle IPO da 52,8 miliardi di dollari di Hong Kong sta perdendo slancio mentre l’esuberanza dell’intelligenza artificiale svanisce e il controllo normativo cresce; nove delle 10 maggiori quotazioni di quest'anno vengono scambiate sott'acqua (Sangmi Cha/Bloomberg)](https://www.techmeme.com/261228/p1#a261228p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sangmi Cha/Bloomberg: Il boom delle IPO da 52,8 miliardi di dollari di Hong Kong sta perdendo slancio mentre l’esuberanza dell’intelligenza artificiale svanisce e il controllo normativo aumenta; nove delle 10 maggiori quotazioni di quest'anno vengono scambiate sott'acqua: i fornitori di chip Alkaidsemi Technologies Corp. e XTX Technology Inc. stanno guidando un pacchetto di offerte pubbliche iniziali a Hong Kong...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-28 06:00 CET`_

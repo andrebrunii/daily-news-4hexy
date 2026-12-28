@@ -2,7 +2,7 @@
   "current_date": "2026-12-28",
   "target_edition_date": "2026-12-28",
   "last_published_edition_date": "2026-12-27",
-  "last_slot_iso": "2026-12-28T06:00:00",
+  "last_slot_iso": "2026-12-28T07:00:00",
   "top10_published_date": "2026-12-27",
   "top10_published_at_str": "27/12/2026 alle ore 20:00 CET",
   "top_5_core": [],
@@ -832,6 +832,54 @@
           "long_term_philosophy": "**Orizzonte 5-15 anni:** Progressiva esternalizzazione dei processi decisionali e cognitivi verso infrastrutture sintetiche; il vantaggio competitivo si sposterà dal *saper fare* al *saper porre le domande giuste* e verificare la realtà.\n> 🧠 **Lente Filosofica:** Come analizza Luciano Floridi nell'*Infosfera*, non abitiamo più il mondo usando la tecnologia, ma abitiamo dentro l'informazione stessa. Quando la macchina genera risposte infinite a costo zero, il vero bene scarso diventa l'attenzione umana non frammentata e il discernimento critico.",
           "score": 16.5,
           "hour_slot": "06:00 CET",
+          "is_update": false
+        }
+      ]
+    },
+    {
+      "hour_label": "07:00 CET",
+      "timestamp_str": "2026-12-28 07:00 CET",
+      "items": [
+        {
+          "title_orig": "Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC)",
+          "summary_orig": "Shikhar Gupta / CNBC : Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi — Singapore charged former Nvidia customer Megaspeed on Monday with conspiring to transfer 576 servers worth $161.84 million that authorities allege were proceeds of fraud.",
+          "link": "https://www.techmeme.com/261228/p2#a261228p2",
+          "published": "Mon, 28 Dec 2026 00:35:01 -0500",
+          "source_id": "techmeme",
+          "source_name": "Techmeme",
+          "category": "tech_ia",
+          "badge": "🤖 IA & Frontiera Tech",
+          "lang": "en",
+          "is_core": false,
+          "source_weight": 1.3,
+          "title_it": "Singapore accusa Megaspeed di aver cospirato con Aperia nel 2024 per trasferire 576 server dotati di Nvidia H800 per un valore di 161,84 milioni di dollari che Aperia ha successivamente venduto a Superphi (Shikhar Gupta/CNBC)",
+          "summary_it": "Shikhar Gupta / CNBC: Singapore accusa Megaspeed di aver cospirato con Aperia nel 2024 per trasferire 576 server dotati di Nvidia H800 per un valore di 161,84 milioni di dollari che Aperia ha successivamente venduto a Superphi — Singapore ha accusato l'ex cliente di Nvidia Megaspeed lunedì di aver cospirato per trasferire 576 server per un valore di 161,84 milioni di dollari che le autorità ritengono proventi di frode.",
+          "impact_eu_it": "Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.",
+          "long_term_philosophy": "**Orizzonte 5-15 anni:** Ibridazione strutturale tra intelligenza biologica e silicio; le istituzioni nate nell'era della carta stampata dovranno reinventare i concetti di autorialità, verità probatoria e responsabilità giuridica.\n> 🧠 **Lente Filosofica:** Byung-Chul Han osserva che la società dell'iper-comunicazione non soffre di carenza di dati, ma di un eccesso di *rumore* che anestetizza il senso. Recuperare la profondità del tempo lento significa rifiutare il riflesso condizionato dello scrolling per tornare a comprendere le cause.",
+          "score": 17.5,
+          "hour_slot": "07:00 CET",
+          "is_update": true,
+          "update_of_time": "2026-12-28 06:00 CET",
+          "update_of_title": "Singapore accusa l'ex cliente di Nvidia Megaspeed di oltre 162 milioni di dollari in presunti proventi criminali"
+        },
+        {
+          "title_orig": "Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater (Sangmi Cha/Bloomberg)",
+          "summary_orig": "Sangmi Cha / Bloomberg : Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater — Chip suppliers Alkaidsemi Technologies Corp. and XTX Technology Inc. are leading a pack of Hong Kong initial public offerings …",
+          "link": "https://www.techmeme.com/261228/p1#a261228p1",
+          "published": "Mon, 28 Dec 2026 00:10:00 -0500",
+          "source_id": "techmeme",
+          "source_name": "Techmeme",
+          "category": "tech_ia",
+          "badge": "🤖 IA & Frontiera Tech",
+          "lang": "en",
+          "is_core": false,
+          "source_weight": 1.3,
+          "title_it": "Il boom delle IPO da 52,8 miliardi di dollari di Hong Kong sta perdendo slancio mentre l’esuberanza dell’intelligenza artificiale svanisce e il controllo normativo cresce; nove delle 10 maggiori quotazioni di quest'anno vengono scambiate sott'acqua (Sangmi Cha/Bloomberg)",
+          "summary_it": "Sangmi Cha/Bloomberg: Il boom delle IPO da 52,8 miliardi di dollari di Hong Kong sta perdendo slancio mentre l’esuberanza dell’intelligenza artificiale svanisce e il controllo normativo aumenta; nove delle 10 maggiori quotazioni di quest'anno vengono scambiate sott'acqua: i fornitori di chip Alkaidsemi Technologies Corp. e XTX Technology Inc. stanno guidando un pacchetto di offerte pubbliche iniziali a Hong Kong...",
+          "impact_eu_it": "Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.",
+          "long_term_philosophy": "**Orizzonte 5-15 anni:** Progressiva esternalizzazione dei processi decisionali e cognitivi verso infrastrutture sintetiche; il vantaggio competitivo si sposterà dal *saper fare* al *saper porre le domande giuste* e verificare la realtà.\n> 🧠 **Lente Filosofica:** Come analizza Luciano Floridi nell'*Infosfera*, non abitiamo più il mondo usando la tecnologia, ma abitiamo dentro l'informazione stessa. Quando la macchina genera risposte infinite a costo zero, il vero bene scarso diventa l'attenzione umana non frammentata e il discernimento critico.",
+          "score": 22.0,
+          "hour_slot": "07:00 CET",
           "is_update": false
         }
       ]
