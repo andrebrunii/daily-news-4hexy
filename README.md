@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026
 ### «Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti; Trump, 'Cuba sta costruendo droni e missili, non sono contento · Trump dice che non firmerà la legge sull’esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-38-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,21 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-28 06:00 CET`_
+
+- **[1] `🤖 IA & Frontiera Tech` [Come la Cina sta ristrutturando le università per la tecnologia, eliminando oltre 12.000 lauree in cinque anni, principalmente in arti e discipline umanistiche, e approvando 15 nuove specializzazioni in intelligenza artificiale e tecnologia nel 2026 (Sylvie Zhuang/CNN)](https://www.techmeme.com/261227/p20#a261227p20)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sylvie Zhuang / CNN: Come la Cina sta ristrutturando le università per la tecnologia, eliminando oltre 12.000 lauree in cinque anni, principalmente in arti e discipline umanistiche, e approvando 15 nuove specializzazioni in intelligenza artificiale e tecnologia nel 2026 — Mentre l'intelligenza artificiale si fa strada in ogni area della vita umana, molti insegnanti e studenti di discipline umanistiche...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🏦 Mercati Globali` [Singapore accusa l'ex cliente di Nvidia Megaspeed di oltre 162 milioni di dollari in presunti proventi criminali](https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Megaspeed è stata accusata di aver cospirato per trasferire 576 server basati su Nvidia per un valore di 161,84 milioni di dollari che i pubblici ministeri ritengono proventi di reato.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-28 05:00 CET`_

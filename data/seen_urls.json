@@ -672,7 +672,9 @@
     "7a1559f10243f3a6": "2026-12-28",
     "5dfeb27627169d88": "2026-12-28",
     "a716c6528269cae1": "2026-12-28",
-    "d6b0fee258879a50": "2026-12-28"
+    "d6b0fee258879a50": "2026-12-28",
+    "85a185accd590723": "2026-12-28",
+    "c72f4f5b186a8634": "2026-12-28"
   },
   "stories": [
     {
@@ -9162,6 +9164,32 @@
       "content_hash": "3a5f9f5628297b74",
       "title_tokens": "accuse against aimed bbc charges court cracking criminal denaro down due febbraio february files fissa formally formalmente hearing katie laundering law legge megaspeed money penali presenta reprimere riciclaggio sensi sets silver singapore tribunale udienza",
       "all_tokens": "accuse against aimed asia azienda bbc brought business centre centro charges correspondent corso court cracking criminal denaro down due febbraio february files firm fissa formally formalmente hearing intentato katie laundering law legge megaspeed money nvidia penali presenta reprimere riciclaggio scandal scandalo sensi sets silver singapore technology tecnologica tribunale udienza unfolding",
+      "update_count": 0
+    },
+    {
+      "key": "85a185accd590723",
+      "url_norm": "https://www.techmeme.com/261227/p20",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 06:00 CET",
+      "published_iso": "2026-12-28T06:00:00",
+      "title_orig": "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)",
+      "title_it": "Come la Cina sta ristrutturando le università per la tecnologia, eliminando oltre 12.000 lauree in cinque anni, principalmente in arti e discipline umanistiche, e approvando 15 nuove specializzazioni in intelligenza artificiale e tecnologia nel 2026 (Sylvie Zhuang/CNN)",
+      "content_hash": "5a16f7ce7c9a6bca",
+      "title_tokens": "000 2026 approvando approving arti artificiale arts axing china cina cinque cnn degrees discipline eliminando five humanities intelligenza lauree majors mostly principalmente remaking ristrutturando specializzazioni sta sylvie tech tecnologia umanistiche universities università zhuang",
+      "all_tokens": "000 2026 approvando approving area arti artificial artificiale arts axing china cina cinque cnn degrees discipline eliminando every five forces human humanities insegnanti intelligence intelligenza lauree life majors mostly principalmente remaking ristrutturando specializzazioni sta strada studenti students sylvie teachers tech tecnologia umana umanistiche universities università vita zhuang",
+      "update_count": 0
+    },
+    {
+      "key": "c72f4f5b186a8634",
+      "url_norm": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 06:00 CET",
+      "published_iso": "2026-12-28T06:00:00",
+      "title_orig": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "title_it": "Singapore accusa l'ex cliente di Nvidia Megaspeed di oltre 162 milioni di dollari in presunti proventi criminali",
+      "content_hash": "b43386d05fd96e92",
+      "title_tokens": "162 accusa alleged charges cliente criminal criminali customer dollari former megaspeed milioni million nvidia presunti proceeds proventi singapore",
+      "all_tokens": "161 162 576 accusa accusata allege alleged aver basati charged charges cliente conspiring cospirato crime criminal criminali customer dollari former megaspeed milioni million ministeri nvidia powered presunti proceeds prosecutors proventi pubblici reato ritengono server servers singapore transfer trasferire valore worth",
       "update_count": 0
     }
   ]
