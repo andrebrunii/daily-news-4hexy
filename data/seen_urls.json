@@ -664,7 +664,11 @@
     "d140feecde798f60": "2026-12-28",
     "6aeb403715408551": "2026-12-28",
     "4a7a23fb68bf2e29": "2026-12-28",
-    "e7d3e5913710b11d": "2026-12-28"
+    "e7d3e5913710b11d": "2026-12-28",
+    "4fc68e46fab9f628": "2026-12-28",
+    "ab20648337819175": "2026-12-28",
+    "6b754288f0eedcd6": "2026-12-28",
+    "04664de4b792699a": "2026-12-28"
   },
   "stories": [
     {
@@ -9050,6 +9054,58 @@
       "content_hash": "b1dd44f06a7f3e7b",
       "title_tokens": "become bill control controllo diventi esportazioni export firma lascerà law legge signature trump without",
       "all_tokens": "automatically automaticamente become becomes bill chip control controllo days diventa diventi esportazione esportazioni export firma lascerà law legge legislation legislazione neither nor pone receiving ricevimento signature signs sull trump veto vetoes within without",
+      "update_count": 0
+    },
+    {
+      "key": "4fc68e46fab9f628",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 04:00 CET",
+      "published_iso": "2026-12-28T04:00:00",
+      "title_orig": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "title_it": "Singapore diventa il primo paese ad accusare Megaspeed per lo scandalo dei chip Nvidia",
+      "content_hash": "c8c3b1fd178ab445",
+      "title_tokens": "accusare becomes charge chip country diventa megaspeed nvidia paese primo scandal scandalo singapore",
+      "all_tokens": "accusare affair alleged azienda becomes charge chip contrabbando country dirigente diventa esame executive firm huang jensen megaspeed nvidia paese presunto primo relazione scandal scandalo scrutiny singapore smuggling",
+      "update_count": 0
+    },
+    {
+      "key": "ab20648337819175",
+      "url_norm": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 04:00 CET",
+      "published_iso": "2026-12-28T04:00:00",
+      "title_orig": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "title_it": "La Federal Reserve è il “nemico più pericoloso” degli Stati Uniti, afferma Trump, chiedendo tassi più bassi",
+      "content_hash": "c67cffc6868e8016",
+      "title_tokens": "bassi calling chiedendo dangerous enemy federal lower nemico pericoloso rates reserve tassi trump uniti",
+      "all_tokens": "anyone bassi biggest calling chiedendo china chiunque cina country dangerous else enemy federal grande lower nemico nostro paese pericoloso rates reserve russia tassi trump uniti",
+      "update_count": 0
+    },
+    {
+      "key": "6b754288f0eedcd6",
+      "url_norm": "https://www.techmeme.com/261227/p17",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 04:00 CET",
+      "published_iso": "2026-12-28T04:00:00",
+      "title_orig": "YouGov poll: Western Europeans and Americans are overwhelmingly skeptical of AI; 49% in France and 71% in the UK say AI companies face too little regulation (Jon Henley/The Guardian)",
+      "title_it": "Sondaggio YouGov: gli europei occidentali e gli americani sono estremamente scettici nei confronti dell’intelligenza artificiale; Il 49% in Francia e il 71% nel Regno Unito afferma che le società di intelligenza artificiale devono far fronte a una regolamentazione troppo scarsa (Jon Henley/The Guardian)",
+      "content_hash": "bb06efaa17955b33",
+      "title_tokens": "americani americans artificiale companies confronti dell estremamente europeans europei face far france francia fronte guardian henley intelligenza jon little occidentali overwhelmingly poll regno regolamentazione regulation scarsa scettici skeptical società sondaggio troppo unito western yougov",
+      "all_tokens": "affermano americani americans artificiale atteggiamento attitude companies confronti contesto dell demand domanda elevata estremamente europeans europei face far france francia fronte guardian henley high insufficiente intelligenza jon little occidentali overwhelmingly pessimistic pessimistico poll regno regolamentazione regulation reveals rivela scarsa scettici skeptical società sondaggio technology tecnologia towards transatlantic transatlantico troppo unito western yougov",
+      "update_count": 0
+    },
+    {
+      "key": "04664de4b792699a",
+      "url_norm": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 04:00 CET",
+      "published_iso": "2026-12-28T04:00:00",
+      "title_orig": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
+      "title_it": "I futures su azioni sono leggermente in ribasso in vista dell’ultima settimana di negoziazione del 2026: aggiornamenti in tempo reale",
+      "content_hash": "e81e52bb3896e752",
+      "title_tokens": "2026 aggiornamenti ahead azioni dell final futures leggermente live lower negoziazione reale ribasso settimana slightly stock tempo trading ultima updates vista",
+      "all_tokens": "2026 aggiornamenti ahead alimentare azioni china cina continuano continue curbs dell due economie economies final futures inasprire inflation inflazione leggermente legislation legislazione limiti live lower market mercato mondo negoziazione pesare potrebbe preoccupazioni principali reale ribasso settimana slightly statunitense stock stoke sull tech tecnologici tempo tensioni tensions tighten top trading ultima updates vista weigh world worries",
       "update_count": 0
     }
   ]

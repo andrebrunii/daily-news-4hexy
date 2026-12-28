@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-28 04:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Singapore diventa il primo paese ad accusare Megaspeed per lo scandalo dei chip Nvidia](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L'azienda è sotto esame per presunto contrabbando di chip e per la relazione di un ex dirigente con Jensen Huang.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `🏦 Mercati Globali` [La Federal Reserve è il “nemico più pericoloso” degli Stati Uniti, afferma Trump, chiedendo tassi più bassi](https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** "La Federal Reserve, non la Cina, la Russia o chiunque altro, è il nemico più grande e pericoloso del nostro Paese": Trump
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[3] `🤖 IA & Frontiera Tech` [Sondaggio YouGov: gli europei occidentali e gli americani sono estremamente scettici nei confronti dell’intelligenza artificiale; Il 49% in Francia e il 71% nel Regno Unito afferma che le società di intelligenza artificiale devono far fronte a una regolamentazione troppo scarsa (Jon Henley/The Guardian)](https://www.techmeme.com/261227/p17#a261227p17)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jon Henley / The Guardian: sondaggio YouGov: gli europei occidentali e gli americani sono estremamente scettici nei confronti dell’intelligenza artificiale; Il 49% in Francia e il 71% nel Regno Unito affermano che le società di intelligenza artificiale devono far fronte a una regolamentazione insufficiente: un sondaggio transatlantico rivela un’elevata domanda di regolamentazione in un contesto di atteggiamento pessimistico nei confronti della tecnologia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [I futures su azioni sono leggermente in ribasso in vista dell’ultima settimana di negoziazione del 2026: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le preoccupazioni sull’inflazione continuano a pesare sul mercato statunitense, mentre la legislazione volta a inasprire i limiti tecnologici alla Cina potrebbe alimentare le tensioni tra le due principali economie del mondo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-28 03:00 CET`_
