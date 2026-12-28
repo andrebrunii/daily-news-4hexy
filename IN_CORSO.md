@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-28 23:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, 'Macron si occupi della rivoluzione in corso in Francia non di Cuba'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-macron-si-occupi-della-rivoluzione-in-corso-in-francia-non-di-cuba_44e4e92d-6ef1-4c6f-b61c-8accec1826d6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il tycoon: "A differenza di Emmanuel, io mi occupo di questioni concrete"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇮🇹 Italia & Esteri` [Gli Stati Uniti hanno bombardato Cuba](https://www.ilpost.it/2026/12/28/trump-stati-uniti-attacco-cuba/)** — *(Il Post)*
+  - 📌 **Sintesi:** Trump lo ha definito un «attacco di precisione»: Cuba ha annunciato la rottura delle relazioni diplomatiche
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `💻 Tecnologia & Cyber` [I tentativi di Trump di sostenere il carbone non stanno funzionando](https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Il carbone è in calo di oltre il 6% rispetto a un anno fa, mentre l’eolico e il solare sono ancora in espansione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Le azioni crollano all'inizio della settimana abbreviata per le vacanze mentre i nomi della tecnologia si trovano ad affrontare pressioni](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-28 04:00 CET).
+  - 📌 **Sintesi:** Lunedì il Nasdaq Composite è caduto poiché gli investitori hanno abbandonato i principali titoli tecnologici.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-28 22:00 CET`_

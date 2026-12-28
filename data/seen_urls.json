@@ -736,7 +736,11 @@
     "d05b56826b390b59": "2026-12-28",
     "69f628a2cda02ee2": "2026-12-28",
     "f3aafcd299039891": "2026-12-28",
-    "84a2302504ea22b4": "2026-12-28"
+    "84a2302504ea22b4": "2026-12-28",
+    "e928c8e387ea7f50": "2026-12-28",
+    "924c21fc3d711a5b": "2026-12-28",
+    "2990dcebe2ba0917": "2026-12-28",
+    "40d41fc09a2859e3": "2026-12-28"
   },
   "stories": [
     {
@@ -9167,14 +9171,14 @@
       "key": "04664de4b792699a",
       "url_norm": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
       "date": "2026-12-28",
-      "published_at": "2026-12-28 04:00 CET",
-      "published_iso": "2026-12-28T04:00:00",
+      "published_at": "2026-12-28 23:00 CET",
+      "published_iso": "2026-12-28T23:00:00",
       "title_orig": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
-      "title_it": "I futures su azioni sono leggermente in ribasso in vista dell’ultima settimana di negoziazione del 2026: aggiornamenti in tempo reale",
-      "content_hash": "e81e52bb3896e752",
-      "title_tokens": "2026 aggiornamenti ahead azioni dell final futures leggermente live lower negoziazione reale ribasso settimana slightly stock tempo trading ultima updates vista",
-      "all_tokens": "2026 aggiornamenti ahead alimentare azioni china cina continuano continue curbs dell due economie economies final futures inasprire inflation inflazione leggermente legislation legislazione limiti live lower market mercato mondo negoziazione pesare potrebbe preoccupazioni principali reale ribasso settimana slightly statunitense stock stoke sull tech tecnologici tempo tensioni tensions tighten top trading ultima updates vista weigh world worries",
-      "update_count": 0
+      "title_it": "Le azioni crollano all'inizio della settimana abbreviata per le vacanze mentre i nomi della tecnologia si trovano ad affrontare pressioni",
+      "content_hash": "d2fdc2ac58a800ae",
+      "title_tokens": "2026 abbreviata affrontare aggiornamenti ahead azioni crollano dell face fall final futures holiday inizio leggermente live lower names negoziazione nomi pressioni pressure reale ribasso settimana shortened slightly start stock stocks tech tecnologia tempo trading trovano ultima updates vacanze vista",
+      "all_tokens": "2026 abbandonato abbreviata affrontare aggiornamenti ahead alimentare azioni caduto china cina composite continuano continue crollano curbs dell due economie economies face fall fell final futures holiday inasprire inflation inflazione inizio investitori investors key leggermente legislation legislazione limiti live lower lunedì market mercato monday mondo moved names nasdaq negoziazione nomi pesare poiché potrebbe preoccupazioni pressioni pressure principali reale ribasso settimana shortened slightly start statunitense stock stocks stoke sull tech technology tecnologia tecnologici tempo tensioni tensions tighten titoli top trading trovano ultima updates vacanze vista weigh world worries",
+      "update_count": 1
     },
     {
       "key": "7a1559f10243f3a6",
@@ -10058,6 +10062,45 @@
       "content_hash": "948e52c460b705b5",
       "title_tokens": "conferma corsa euro gas megawattora prezzo",
       "all_tokens": "amsterdam conferma contratti corsa euro gas megawattora prezzo segnano ttf",
+      "update_count": 0
+    },
+    {
+      "key": "e928c8e387ea7f50",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-macron-si-occupi-della-rivoluzione-in-corso-in-francia-non-di-cuba_44e4e92d-6ef1-4c6f-b61c-8accec1826d6.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 23:00 CET",
+      "published_iso": "2026-12-28T23:00:00",
+      "title_orig": "Trump, 'Macron si occupi della rivoluzione in corso in Francia non di Cuba'",
+      "title_it": "Trump, 'Macron si occupi della rivoluzione in corso in Francia non di Cuba'",
+      "content_hash": "173b2eb3e6b2c56c",
+      "title_tokens": "corso cuba francia macron occupi rivoluzione trump",
+      "all_tokens": "concrete corso cuba differenza emmanuel francia macron occupi occupo questioni rivoluzione trump tycoon",
+      "update_count": 0
+    },
+    {
+      "key": "924c21fc3d711a5b",
+      "url_norm": "https://www.ilpost.it/2026/12/28/trump-stati-uniti-attacco-cuba",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 23:00 CET",
+      "published_iso": "2026-12-28T23:00:00",
+      "title_orig": "Gli Stati Uniti hanno bombardato Cuba",
+      "title_it": "Gli Stati Uniti hanno bombardato Cuba",
+      "content_hash": "65ea4a4eb99edf99",
+      "title_tokens": "bombardato cuba uniti",
+      "all_tokens": "annunciato attacco bombardato cuba definito diplomatiche precisione relazioni rottura trump uniti",
+      "update_count": 0
+    },
+    {
+      "key": "2990dcebe2ba0917",
+      "url_norm": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 23:00 CET",
+      "published_iso": "2026-12-28T23:00:00",
+      "title_orig": "Trump's attempts to prop up coal aren't working",
+      "title_it": "I tentativi di Trump di sostenere il carbone non stanno funzionando",
+      "content_hash": "ccf9559fd883a8b2",
+      "title_tokens": "aren attempts carbone coal funzionando prop sostenere stanno tentativi trump working",
+      "all_tokens": "ago aren attempts calo carbone coal down eolico espansione expanding funzionando prop rispetto solar solare sostenere stanno tentativi trump wind working",
       "update_count": 0
     }
   ]
