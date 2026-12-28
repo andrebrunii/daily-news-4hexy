@@ -668,7 +668,11 @@
     "4fc68e46fab9f628": "2026-12-28",
     "ab20648337819175": "2026-12-28",
     "6b754288f0eedcd6": "2026-12-28",
-    "04664de4b792699a": "2026-12-28"
+    "04664de4b792699a": "2026-12-28",
+    "7a1559f10243f3a6": "2026-12-28",
+    "5dfeb27627169d88": "2026-12-28",
+    "a716c6528269cae1": "2026-12-28",
+    "d6b0fee258879a50": "2026-12-28"
   },
   "stories": [
     {
@@ -9106,6 +9110,58 @@
       "content_hash": "e81e52bb3896e752",
       "title_tokens": "2026 aggiornamenti ahead azioni dell final futures leggermente live lower negoziazione reale ribasso settimana slightly stock tempo trading ultima updates vista",
       "all_tokens": "2026 aggiornamenti ahead alimentare azioni china cina continuano continue curbs dell due economie economies final futures inasprire inflation inflazione leggermente legislation legislazione limiti live lower market mercato mondo negoziazione pesare potrebbe preoccupazioni principali reale ribasso settimana slightly statunitense stock stoke sull tech tecnologici tempo tensioni tensions tighten top trading ultima updates vista weigh world worries",
+      "update_count": 0
+    },
+    {
+      "key": "7a1559f10243f3a6",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 05:00 CET",
+      "published_iso": "2026-12-28T05:00:00",
+      "title_orig": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "title_it": "Zelenskyj auspica un attacco alla Russia utilizzando solo missili balistici e da crociera ucraini",
+      "content_hash": "cc1e8f441449c838",
+      "title_tokens": "attacco auspica balistici ballistic crociera cruise hails missiles missili russia strike ucraini ukrainian using utilizzando zelensky zelenskyj",
+      "all_tokens": "achieved attacco auspica balistici ballistic casa country crociera cruise dell end fatti fine goal hails home leader mettere missiles missili obiettivo operational operativo paese putting raggiunto russia strike ucraini ucraino ukraine ukrainian using uso utilizzando zelensky zelenskyj",
+      "update_count": 0
+    },
+    {
+      "key": "5dfeb27627169d88",
+      "url_norm": "https://www.techmeme.com/261227/p19",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 05:00 CET",
+      "published_iso": "2026-12-28T05:00:00",
+      "title_orig": "ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch (Juro Osawa/The Information)",
+      "title_it": "ByteDance scommette sui microdrammi come il suo prossimo successo globale; Sensor Tower: la sua app PineDrama ha raggiunto 144 milioni di download e 50 milioni di MAU dal suo lancio a gennaio (Juro Osawa/The Information)",
+      "content_hash": "c92f451aa1f475d3",
+      "title_tokens": "144 144m 50m app betting bytedance download downloads gennaio global globale hit information january juro lancio launch mau maus microdramas microdrammi milioni osawa pinedrama prossimo raggiunto scommette sensor since successo tower",
+      "all_tokens": "144 144m 50m app betting bytedance cercando china cina creator creatore download downloads entertainment format formato gennaio global globale hit information iniziando intrattenimento invaso january juro lancio launch looking mau maus microdramas microdrammi milioni osawa pinedrama prossimo raggiunto scommette sensor since sta starting successo swept tiktok tower",
+      "update_count": 0
+    },
+    {
+      "key": "a716c6528269cae1",
+      "url_norm": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 05:00 CET",
+      "published_iso": "2026-12-28T05:00:00",
+      "title_orig": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+      "title_it": "L’anno dell’Asia in rassegna: chi ha avuto la vita migliore – e chi la peggiore – nel 2026",
+      "content_hash": "4d0e07fd536f0678",
+      "title_tokens": "2026 asia avuto best dell migliore peggiore rassegna review vita worst",
+      "all_tokens": "2026 agricoltori asia avuto banner best bruising dell difficile eccezionale farmers guardiamo indietro lisa look meglio migliore peggio peggiore pop rassegna review superstar vita worst",
+      "update_count": 0
+    },
+    {
+      "key": "d6b0fee258879a50",
+      "url_norm": "https://www.techmeme.com/261227/p18",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 05:00 CET",
+      "published_iso": "2026-12-28T05:00:00",
+      "title_orig": "Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing (Katie Silver/BBC)",
+      "title_it": "Singapore presenta formalmente due accuse penali contro Megaspeed ai sensi di una legge volta a reprimere il riciclaggio di denaro e fissa un'udienza in tribunale il 22 febbraio (Katie Silver/BBC)",
+      "content_hash": "3a5f9f5628297b74",
+      "title_tokens": "accuse against aimed bbc charges court cracking criminal denaro down due febbraio february files fissa formally formalmente hearing katie laundering law legge megaspeed money penali presenta reprimere riciclaggio sensi sets silver singapore tribunale udienza",
+      "all_tokens": "accuse against aimed asia azienda bbc brought business centre centro charges correspondent corso court cracking criminal denaro down due febbraio february files firm fissa formally formalmente hearing intentato katie laundering law legge megaspeed money nvidia penali presenta reprimere riciclaggio scandal scandalo sensi sets silver singapore technology tecnologica tribunale udienza unfolding",
       "update_count": 0
     }
   ]

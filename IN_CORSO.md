@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--28-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-28 05:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Zelenskyj auspica un attacco alla Russia utilizzando solo missili balistici e da crociera ucraini](https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il leader ucraino afferma che il paese ha raggiunto l'obiettivo di mettere in uso operativo i suoi missili balistici fatti in casa entro la fine dell'anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🤖 IA & Frontiera Tech` [ByteDance scommette sui microdrammi come il suo prossimo successo globale; Sensor Tower: la sua app PineDrama ha raggiunto 144 milioni di download e 50 milioni di MAU dal suo lancio a gennaio (Juro Osawa/The Information)](https://www.techmeme.com/261227/p19#a261227p19)** — *(Techmeme)*
+  - 📌 **Sintesi:** Juro Osawa / The Information: ByteDance scommette sui microdrammi come prossimo successo globale; Sensor Tower: la sua app PineDrama ha raggiunto 144 milioni di download e 50 milioni di MAU dal suo lancio a gennaio — Per il suo prossimo successo globale, ByteDance, creatore di TikTok, sta cercando un nuovo formato di intrattenimento che ha invaso la Cina e sta iniziando...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🏦 Mercati Globali` [L’anno dell’Asia in rassegna: chi ha avuto la vita migliore – e chi la peggiore – nel 2026](https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Da un anno difficile per gli agricoltori a un anno eccezionale per la superstar del K-pop Lisa, guardiamo indietro a chi ha avuto la meglio e chi ha avuto la peggio in Asia nel 2026.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [Singapore presenta formalmente due accuse penali contro Megaspeed ai sensi di una legge volta a reprimere il riciclaggio di denaro e fissa un'udienza in tribunale il 22 febbraio (Katie Silver/BBC)](https://www.techmeme.com/261227/p18#a261227p18)** — *(Techmeme)*
+  - 📌 **Sintesi:** Katie Silver / BBC: Singapore presenta formalmente due accuse penali contro Megaspeed ai sensi di una legge volta a reprimere il riciclaggio di denaro e fissa un'udienza in tribunale per il 22 febbraio — Asia Business Correspondent, Singapore e — Singapore ha intentato accuse penali contro Megaspeed, l'azienda tecnologica al centro dello scandalo in corso di Nvidia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-28 04:00 CET`_
