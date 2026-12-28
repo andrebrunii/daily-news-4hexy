@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-29 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Díaz-Canel, 'ogni aggressione ci unisce, difenderemo la patria'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-ogni-aggressione-ci-unisce-difenderemo-la-patria_c153e7e7-2350-425b-8466-64865ae0ba82.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente di Cuba denuncia il raid Usa, 'qui non si arrende nessuno, dannazione!'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `⚡ Futuro & Deep Tech` [Cosa ci aspetta nello spazio per il 2027](https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Nel 2027 il mondo ricorderà 70 anni dall’alba dell’era spaziale. Fu nell'ottobre del 1957 che l'Unione Sovietica lanciò lo Sputnik 1, il primo satellite costruito dall'uomo. L’URSS aveva deluso i piani per un satellite più sofisticato al posto del semplice Sputnik, grande quanto un pallone da spiaggia, che sopravvisse nell’orbita terrestre solo per…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🔭 Ricerca & Spazio` [Gli scienziati scoprono una strana forma di magnetismo che esiste in una sola dimensione](https://www.sciencedaily.com/releases/2026/12/261223070414.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto una strana forma di magnetismo quantistico nel superossido di sodio che opera effettivamente in una sola dimensione. Quando viene raffreddato a temperature estremamente basse, il materiale sembra entrare in un insolito stato non magnetico mentre gli elettroni vicini si accoppiano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `💶 Macro & Finanza UE` [Bucci, 'primo treno sul Terzo Valico tra fine 2028 e inizio 2029'](https://www.ansa.it/sito/notizie/economia/2026/12/28/bucci-primo-treno-sul-terzo-valico-tra-fine-2028-e-inizio_1243f213-a32d-44c6-ad52-871d7c0a8cb4.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'I cantieri ripartiranno il 4 gennaio 2027'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-28 23:00 CET`_
