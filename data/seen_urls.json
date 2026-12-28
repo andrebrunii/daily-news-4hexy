@@ -696,7 +696,11 @@
     "768e360bb47ab1d7": "2026-12-28",
     "f0977b3e85dcc0ec": "2026-12-28",
     "571e7152823245a7": "2026-12-28",
-    "855bae7403688401": "2026-12-28"
+    "855bae7403688401": "2026-12-28",
+    "a91fad3e6d3004e0": "2026-12-28",
+    "46b92b0c70a6c516": "2026-12-28",
+    "6b9e8a802a972289": "2026-12-28",
+    "4d23b6a89a1a4922": "2026-12-28"
   },
   "stories": [
     {
@@ -9498,6 +9502,58 @@
       "content_hash": "e7de50507a010448",
       "title_tokens": "2027 auto leapmotor milione milioni punta quota raggiunge vendute",
       "all_tokens": "2027 auto cinese leapmotor milione milioni partner punta quota raggiunge stellantis vendute",
+      "update_count": 0
+    },
+    {
+      "key": "a91fad3e6d3004e0",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 13:00 CET",
+      "published_iso": "2026-12-28T13:00:00",
+      "title_orig": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "title_it": "Il primo ministro deposto Sheikh Hasina promette di riprovarci dopo il tentativo fallito di tornare in Bangladesh",
+      "content_hash": "8057aa8e79078d44",
+      "title_tokens": "again attempt bangladesh deposto failed fallito hasina ministro ousted primo promette return riprovarci sheikh tentativo tornare try vows",
+      "all_tokens": "79enne again attempt bangladesh condanna dall death deposto despite dichiarato esilio exile facing failed fallito hasina leader ministro morte nonostante ousted primo promette return riprovarci sentence sheikh tentativo tornare try voler vows wants",
+      "update_count": 0
+    },
+    {
+      "key": "46b92b0c70a6c516",
+      "url_norm": "https://www.ilpost.it/2026/12/28/cuba-sorpresa-attacco-usa",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 13:00 CET",
+      "published_iso": "2026-12-28T13:00:00",
+      "title_orig": "I leader cubani sono stati colti di sorpresa dall’attacco statunitense",
+      "title_it": "I leader cubani sono stati colti di sorpresa dall’attacco statunitense",
+      "content_hash": "0da1a26f03b41124",
+      "title_tokens": "attacco colti cubani dall leader sorpresa statunitense",
+      "all_tokens": "attacco canel colti commentato controllati cubani dall díaz leader lentezza media miguel presidente qualche reagito regime sorpresa statunitense",
+      "update_count": 0
+    },
+    {
+      "key": "6b9e8a802a972289",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-europa-a-ranghi-ridotti-senza-londra-future-in-rosso-milano-03_d67539bc-152d-4f00-85e2-d6c27fcb3a2e.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 13:00 CET",
+      "published_iso": "2026-12-28T13:00:00",
+      "title_orig": "Borsa: Europa a ranghi ridotti senza Londra, future in rosso, Milano +0,3%",
+      "title_it": "Borsa: Europa a ranghi ridotti senza Londra, future in rosso, Milano +0,3%",
+      "content_hash": "04ae751362cfafa0",
+      "title_tokens": "borsa europa future londra milano ranghi ridotti rosso",
+      "all_tokens": "attacco borsa cuba dollaro europa future gas londra microchip milano oro ranghi ridotti rosso scivola spinge timori",
+      "update_count": 0
+    },
+    {
+      "key": "4d23b6a89a1a4922",
+      "url_norm": "https://www.techmeme.com/261228/p11",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 13:00 CET",
+      "published_iso": "2026-12-28T13:00:00",
+      "title_orig": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)",
+      "title_it": "Fonte: all'inizio di questo mese, Nvidia ha ristrutturato il suo gruppo System Level Test, che testa i chip per identificare i problemi, man mano che la progettazione dei chip AI diventa più complessa (Geoff Weiss/Business Insider)",
+      "content_hash": "c2a6a10ed38d3659",
+      "title_tokens": "business chip chips complessa complex designs diventa earlier geoff group grow gruppo identificare identify inizio insider issues level man mano mese nvidia problemi progettazione restructured ristrutturato source system test testa tests weiss",
+      "all_tokens": "according business cambiamenti changes chip chips complessa complex designs diventa earlier engineering familiar familiarità geoff group grow gruppo identificare identify ingegneri inizio insider issues level livello man mano mese nvidia person persona problemi progettazione responsabile responsible restructured restructuring ristrutturando ristrutturato sistema source sta system test testa testing tests weiss",
       "update_count": 0
     }
   ]

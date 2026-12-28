@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026
 ### «Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti; Trump, 'Cuba sta costruendo droni e missili, non sono contento · Trump dice che non firmerà la legge sull’esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-60-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-28 13:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Il primo ministro deposto Sheikh Hasina promette di riprovarci dopo il tentativo fallito di tornare in Bangladesh](https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Nonostante la condanna a morte, la leader 79enne ha dichiarato di voler tornare dall'esilio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇮🇹 Italia & Esteri` [I leader cubani sono stati colti di sorpresa dall’attacco statunitense](https://www.ilpost.it/2026/12/28/cuba-sorpresa-attacco-usa/)** — *(Il Post)*
+  - 📌 **Sintesi:** I media controllati dal regime hanno reagito con lentezza e il presidente Miguel Díaz-Canel ha commentato solo dopo qualche ora
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Europa a ranghi ridotti senza Londra, future in rosso, Milano +0,3%](https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-europa-a-ranghi-ridotti-senza-londra-future-in-rosso-milano-03_d67539bc-152d-4f00-85e2-d6c27fcb3a2e.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** L'attacco a Cuba spinge dollaro e gas, scivola l'oro, timori su microchip
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🤖 IA & Frontiera Tech` [Fonte: all'inizio di questo mese, Nvidia ha ristrutturato il suo gruppo System Level Test, che testa i chip per identificare i problemi, man mano che la progettazione dei chip AI diventa più complessa (Geoff Weiss/Business Insider)](https://www.techmeme.com/261228/p11#a261228p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Geoff Weiss / Business Insider: Fonte: all'inizio di questo mese, Nvidia ha ristrutturato il suo gruppo di test a livello di sistema, che testa i chip per identificare i problemi, man mano che la progettazione dei chip AI diventa più complessa: Nvidia sta ristrutturando un gruppo di ingegneri responsabile del test dei chip, secondo una persona che ha familiarità con i cambiamenti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-28 12:00 CET`_
