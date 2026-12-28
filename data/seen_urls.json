@@ -684,7 +684,11 @@
     "69d105dda02874a9": "2026-12-28",
     "f500ca074f0a56d9": "2026-12-28",
     "dad0790d6de34b04": "2026-12-28",
-    "886f710673d03335": "2026-12-28"
+    "886f710673d03335": "2026-12-28",
+    "650360c7d95fb7e8": "2026-12-28",
+    "fe169ef5e1f940a4": "2026-12-28",
+    "3ee4c2ee10e93479": "2026-12-28",
+    "fa3135071df66d77": "2026-12-28"
   },
   "stories": [
     {
@@ -9284,14 +9288,14 @@
       "key": "69d105dda02874a9",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/28/trump-lanciato-un-attacco-di-precisione-contro-cuba_aced7224-c12b-4de8-b53a-20e8320b941a.html",
       "date": "2026-12-28",
-      "published_at": "2026-12-28 09:00 CET",
-      "published_iso": "2026-12-28T09:00:00",
+      "published_at": "2026-12-28 10:00 CET",
+      "published_iso": "2026-12-28T10:00:00",
       "title_orig": "Trump: 'Lanciato un attacco di precisione contro Cuba'",
-      "title_it": "Trump: 'Lanciato un attacco di precisione contro Cuba'",
-      "content_hash": "232f612d589b3ce2",
-      "title_tokens": "attacco cuba lanciato precisione trump",
-      "all_tokens": "aiuto attacco cuba dittatura intollerabile lanciato libertà precisione pronti trump",
-      "update_count": 0
+      "title_it": "Trump afferma che gli Stati Uniti hanno lanciato un “attacco di precisione” contro Cuba",
+      "content_hash": "f7ad6cabdcd77841",
+      "title_tokens": "against attacco cuba lanciato launched precision precisione strike trump uniti",
+      "all_tokens": "affermato against aiuto attacco attack avesse avvertito build costruire cuba dittatura drones droni facility intollerabile lanciato launched libertà militare military minacciare mosse moves offensive potrebbero precision precisione pronti response risposta severa severe strike struttura threaten trump uniti used utilizzata warned",
+      "update_count": 1
     },
     {
       "key": "f500ca074f0a56d9",
@@ -9323,13 +9327,39 @@
       "key": "886f710673d03335",
       "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-gas-gira-al-rialzo-a-6475-euro-dopo-lattacco-usa-a-cuba_b550733f-e8ac-4429-a520-edd55062e19a.html",
       "date": "2026-12-28",
-      "published_at": "2026-12-28 09:00 CET",
-      "published_iso": "2026-12-28T09:00:00",
+      "published_at": "2026-12-28 10:00 CET",
+      "published_iso": "2026-12-28T10:00:00",
       "title_orig": "Il gas gira al rialzo a 64,75 euro dopo l'attacco Usa a Cuba",
-      "title_it": "Il gas gira al rialzo a 64,75 euro dopo l'attacco Usa a Cuba",
-      "content_hash": "1c366721a3449f61",
-      "title_tokens": "attacco cuba euro gas gira rialzo usa",
-      "all_tokens": "attacco contratti cuba euro future gas gennaio gira guadagnano mese rialzo usa",
+      "title_it": "Petrolio in rialzo e scatto del gas dopo l'attacco Usa a Cuba",
+      "content_hash": "5ece5bda004cb83e",
+      "title_tokens": "attacco cuba euro gas gira petrolio rialzo scatto usa",
+      "all_tokens": "81dollari amsterdam attacco contratti cuba euro future gas gennaio gira greggio guadagna guadagnano mese petrolio rialzo scatto super usa wti",
+      "update_count": 1
+    },
+    {
+      "key": "650360c7d95fb7e8",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/tajani-convocata-per-le-10.30-riunione-su-cuba_32f41ecd-72bb-4d41-8401-3b2b0a8955b0.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 10:00 CET",
+      "published_iso": "2026-12-28T10:00:00",
+      "title_orig": "Tajani, convocata per le 10.30 riunione su Cuba",
+      "title_it": "Tajani, convocata per le 10.30 riunione su Cuba",
+      "content_hash": "df0ea2320c5c3648",
+      "title_tokens": "convocata cuba riunione tajani",
+      "all_tokens": "600 alcuno circa convocata cuba italiani notizie preoccupanti riunione tajani vivono",
+      "update_count": 0
+    },
+    {
+      "key": "fe169ef5e1f940a4",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 10:00 CET",
+      "published_iso": "2026-12-28T10:00:00",
+      "title_orig": "Japan executes man who stabbed 19 people in a care home",
+      "title_it": "Il Giappone giustizia l'uomo che ha accoltellato 19 persone in una casa di cura",
+      "content_hash": "13e9c6bc44ed6474",
+      "title_tokens": "accoltellato care casa cura executes giappone giustizia home japan man people persone stabbed uomo",
+      "all_tokens": "accoltellato care casa country cura deadliest due executed executes giappone giustizia giustiziato home incarcerato jailed japan killings man mass massa men omicidi paese people persone sanguinosi stabbed uomini uomo",
       "update_count": 0
     }
   ]
