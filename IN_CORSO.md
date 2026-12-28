@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-28 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Riunione di emergenza del consiglio Sicurezza Onu su Cuba domani](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6a923425-eab2-403f-8514-6ae846f59bd4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Alle 16 ora italiana. Lo ha annunciato la missione russa presso le Nazionui Unite
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🇮🇹 Italia & Esteri` [El Niño sta lavorando da tanti giorni in Sud America](https://www.ilpost.it/2026/12/28/el-nino-sudamerica-danni-natale/)** — *(Il Post)*
+  - 📌 **Sintesi:** Ci sono state frane e allagamenti in Perù, Ecuador, Bolivia, Paraguay e Argentina, e il picco deve ancora arrivare
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Un utente malintenzionato ha violato il registro dei codici di automazione Galaxy di Ansible tramite uno zero-day il 7 dicembre; Galaxy è offline dal 26 dicembre mentre Red Hat indaga (Lava)](https://www.techmeme.com/261228/p21#a261228p21)** — *(Techmeme)*
+  - 📌 **Sintesi:** Lava: un utente malintenzionato ha violato il registro dei codici di automazione di Ansible Galaxy tramite uno zero-day il 7 dicembre; Galaxy è offline dal 26 dicembre mentre Red Hat indaga: Lava ha scoperto lo sfruttamento di una vulnerabilità zero-day critica nel registro ufficiale di Ansible, mettendo le organizzazioni di tutto il mondo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💶 Macro & Finanza UE` [Il prezzo del gas conferma corsa sopra i 66 euro al megawattora](https://www.ansa.it/sito/notizie/economia/2026/12/28/il-prezzo-del-gas-conferma-corsa-sopra-i-66-euro-al-megawattora_1dd66680-751e-434b-967d-c94a5c7d36fd.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Ad Amsterdam i contratti Ttf segnano un +4,3%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-28 21:00 CET`_

@@ -732,7 +732,11 @@
     "223d444f4254694d": "2026-12-28",
     "d49e88124eed0fcc": "2026-12-28",
     "7ce577a77b715d6a": "2026-12-28",
-    "935e6ad82e9d6d85": "2026-12-28"
+    "935e6ad82e9d6d85": "2026-12-28",
+    "d05b56826b390b59": "2026-12-28",
+    "69f628a2cda02ee2": "2026-12-28",
+    "f3aafcd299039891": "2026-12-28",
+    "84a2302504ea22b4": "2026-12-28"
   },
   "stories": [
     {
@@ -10002,6 +10006,58 @@
       "content_hash": "d6b871ab3555a088",
       "title_tokens": "cells cellule fish laser lasers pesci scientists scienziati trasformato turned",
       "all_tokens": "cattivo cells cellule fish fossero ill laser lasers pesci scientists scienziati tempered trasformato turned umore whether word",
+      "update_count": 0
+    },
+    {
+      "key": "d05b56826b390b59",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6a923425-eab2-403f-8514-6ae846f59bd4.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 22:00 CET",
+      "published_iso": "2026-12-28T22:00:00",
+      "title_orig": "Riunione di emergenza del consiglio Sicurezza Onu su Cuba domani",
+      "title_it": "Riunione di emergenza del consiglio Sicurezza Onu su Cuba domani",
+      "content_hash": "67d54c4ceda78964",
+      "title_tokens": "consiglio cuba emergenza onu riunione sicurezza",
+      "all_tokens": "annunciato consiglio cuba emergenza italiana missione nazionui onu presso riunione russa sicurezza unite",
+      "update_count": 0
+    },
+    {
+      "key": "69f628a2cda02ee2",
+      "url_norm": "https://www.ilpost.it/2026/12/28/el-nino-sudamerica-danni-natale",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 22:00 CET",
+      "published_iso": "2026-12-28T22:00:00",
+      "title_orig": "El Niño sta facendo tanti danni in Sudamerica",
+      "title_it": "El Niño sta lavorando da tanti giorni in Sud America",
+      "content_hash": "ef7b5894c1adaa34",
+      "title_tokens": "america danni facendo lavorando niño sta sud sudamerica tanti",
+      "all_tokens": "allagamenti america argentina arrivare bolivia danni ecuador facendo frane lavorando niño paraguay perù picco sta sud sudamerica tanti",
+      "update_count": 0
+    },
+    {
+      "key": "f3aafcd299039891",
+      "url_norm": "https://www.techmeme.com/261228/p21",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 22:00 CET",
+      "published_iso": "2026-12-28T22:00:00",
+      "title_orig": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
+      "title_it": "Un utente malintenzionato ha violato il registro dei codici di automazione Galaxy di Ansible tramite uno zero-day il 7 dicembre; Galaxy è offline dal 26 dicembre mentre Red Hat indaga (Lava)",
+      "content_hash": "6755e8d0feb8f139",
+      "title_tokens": "ansible attacker automation automazione breached code codici december dicembre galaxy hat indaga investigates lava malintenzionato offline red registro registry since tramite utente violato zero",
+      "all_tokens": "ansible attacker automation automazione breached code codici critica critical december dicembre exploitation galaxy hat indaga investigates lava malintenzionato mettendo mondo official offline organizations organizzazioni putting red registro registry scoperto sfruttamento since tramite ufficiale uncovered utente violato vulnerability vulnerabilità worldwide zero",
+      "update_count": 0
+    },
+    {
+      "key": "84a2302504ea22b4",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-prezzo-del-gas-conferma-corsa-sopra-i-66-euro-al-megawattora_1dd66680-751e-434b-967d-c94a5c7d36fd.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 22:00 CET",
+      "published_iso": "2026-12-28T22:00:00",
+      "title_orig": "Il prezzo del gas conferma corsa sopra i 66 euro al megawattora",
+      "title_it": "Il prezzo del gas conferma corsa sopra i 66 euro al megawattora",
+      "content_hash": "948e52c460b705b5",
+      "title_tokens": "conferma corsa euro gas megawattora prezzo",
+      "all_tokens": "amsterdam conferma contratti corsa euro gas megawattora prezzo segnano ttf",
       "update_count": 0
     }
   ]
