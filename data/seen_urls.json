@@ -724,7 +724,11 @@
     "1314c0dc5c250fe3": "2026-12-28",
     "c183c8f406fd113a": "2026-12-28",
     "21d57e5111c21875": "2026-12-28",
-    "6be0a583a281ee6d": "2026-12-28"
+    "6be0a583a281ee6d": "2026-12-28",
+    "4a0276815640d25f": "2026-12-28",
+    "b6c831c46c62cc68": "2026-12-28",
+    "f7ff964a72e55226": "2026-12-28",
+    "4319adafab3c64a4": "2026-12-28"
   },
   "stories": [
     {
@@ -9890,6 +9894,58 @@
       "content_hash": "c43c94659ffa1b20",
       "title_tokens": "attaccato attacks cuba direct diretta homeland island isola minaccia nostra patria posed rappresenta threat trump uniti",
       "all_tokens": "action attaccato attacco attacks azione called complete completo cuba definito direct diretta fosse further homeland island isola militare military minaccia nostra patria posed rappresenta statunitense strike success successo suggerito suggested table tavolo threat trump ulteriore uniti",
+      "update_count": 0
+    },
+    {
+      "key": "4a0276815640d25f",
+      "url_norm": "https://www.ilsole24ore.com/art/la-classe-media-sotto-pressione-riscrive-gamma-consumi-ajqc4foc",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 20:00 CET",
+      "published_iso": "2026-12-28T20:00:00",
+      "title_orig": "La classe media sotto pressione riscrive la gamma dei consumi",
+      "title_it": "La classe media sotto pressione riscrive la gamma dei consumi",
+      "content_hash": "a47187cf13283f00",
+      "title_tokens": "classe consumi gamma media pressione riscrive",
+      "all_tokens": "acquisto azzoppato classe consumi far gamma incubi media natale perdita potere pressione ricorrenti rischia riscrive schiaccianoci schiacciata sognare vuole",
+      "update_count": 0
+    },
+    {
+      "key": "b6c831c46c62cc68",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/livello-del-fiume-paraguay-supera-record-del-1983-sono-50-mila_de39612f-d200-4dfe-8e21-af966e69c9c3.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 20:00 CET",
+      "published_iso": "2026-12-28T20:00:00",
+      "title_orig": "Livello del fiume Paraguay supera record del 1983, sono 50 mila le famiglie evacuate",
+      "title_it": "Livello del fiume Paraguay supera record del 1983, sono 50 mila le famiglie evacuate",
+      "content_hash": "5dbf2c3f35d4b30c",
+      "title_tokens": "1983 evacuate famiglie fiume livello mila paraguay record supera",
+      "all_tokens": "1983 asunción corso evacuate famiglie fiume livello metri mila nome paese paraguay quota record sudamericano supera",
+      "update_count": 0
+    },
+    {
+      "key": "f7ff964a72e55226",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lattacco-a-cuba-non-spaventa-i-mercati-sale-il-gas-con-il-rischio-droni_73b0bfa8-aeaf-47b4-b0ba-db847fb41c92.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 20:00 CET",
+      "published_iso": "2026-12-28T20:00:00",
+      "title_orig": "L'attacco a Cuba non spaventa i mercati, sale il gas con il rischio droni",
+      "title_it": "L'attacco a Cuba non spaventa i mercati, sale il gas con il rischio droni",
+      "content_hash": "a519030eec980557",
+      "title_tokens": "attacco cuba droni gas mercati rischio sale spaventa",
+      "all_tokens": "attacco bene borse cuba debole droni europee florida gas mercati possibile reazione rischio sale spaventa street stretto wall",
+      "update_count": 0
+    },
+    {
+      "key": "4319adafab3c64a4",
+      "url_norm": "https://www.techmeme.com/261228/p19",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 20:00 CET",
+      "published_iso": "2026-12-28T20:00:00",
+      "title_orig": "Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress (Politico)",
+      "title_it": "Le startup tecnologiche per la difesa temono chiusure o consolidamenti mentre il budget di 500 miliardi di dollari del Pentagono scorre lentamente, con regole che favoriscono gli operatori storici, in vista di un Congresso guidato dai democratici (Politico)",
+      "content_hash": "16566a6584c58293",
+      "title_tokens": "500 500b ahead budget chiusure closures congress congresso consolidamenti consolidation defense democratic democratici difesa dollari favoring favoriscono fear flows guidato incumbents led lentamente miliardi operatori pentagon pentagono politico regole rules scorre slowly startup startups storici tech tecnologiche temono vista",
+      "all_tokens": "500 500b administration ahead amministrazione backed budget cash chiusure closures companies congress congresso consolidamenti consolidation defense democratic democratica democratici difesa dollari dovrebbero expected favoring favoriscono fear flows guida guidato incassare incumbents led lentamente miliardi operatori pentagon pentagono politico regole rules scorre silicon slowly società sostenute startup startups storici tech tecnologiche temono trump valley vista",
       "update_count": 0
     }
   ]
