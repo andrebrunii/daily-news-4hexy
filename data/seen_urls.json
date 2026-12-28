@@ -716,7 +716,11 @@
     "c25c7371dec83736": "2026-12-28",
     "b5ef5c51383abd9f": "2026-12-28",
     "a2bb7e35017f96c3": "2026-12-28",
-    "284d3d26bef93130": "2026-12-28"
+    "284d3d26bef93130": "2026-12-28",
+    "bd29be398789b146": "2026-12-28",
+    "21ba267095791fec": "2026-12-28",
+    "ebdfed9e44677af8": "2026-12-28",
+    "cfdb4615a0277a30": "2026-12-28"
   },
   "stories": [
     {
@@ -9778,6 +9782,58 @@
       "content_hash": "2914294664358f24",
       "title_tokens": "big causa cinque cybersecurity days down due editore five grande inattivo incident incidente informatica publisher scientific scientifico sicurezza",
       "all_tokens": "access accesso andato big causa cinque cosa cybersecurity days details dettaglio down due editore far finora five gone grande inattivo incident incidente informatica nessun programma publisher restoring ripristinare schedule scientific scientifico sicurezza storto wrong",
+      "update_count": 0
+    },
+    {
+      "key": "bd29be398789b146",
+      "url_norm": "https://www.ilsole24ore.com/art/jesolo-discoteche-aperte-contro-feste-abusive-capodanno-ajhh5lyc",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 18:00 CET",
+      "published_iso": "2026-12-28T18:00:00",
+      "title_orig": "Jesolo, discoteche aperte contro le feste abusive di Capodanno",
+      "title_it": "Jesolo, discoteche aperte contro le feste abusive di Capodanno",
+      "content_hash": "9e2347b6165affba",
+      "title_tokens": "abusive aperte capodanno discoteche feste jesolo",
+      "all_tokens": "abusive aperte capodanno concorrenza dell denunciare discoteche feste forze franco jesolo lavorano notizie onestamente ordine organizzazione pericolo pronti ragazzi siamo sleale tanti",
+      "update_count": 0
+    },
+    {
+      "key": "21ba267095791fec",
+      "url_norm": "https://it.euronews.com/2026/12/28/francia-un-anno-dopo-crans-montana-rafforzati-i-controlli-antincendio-nei-locali-notturni",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 18:00 CET",
+      "published_iso": "2026-12-28T18:00:00",
+      "title_orig": "Francia, un anno dopo Crans-Montana rafforzati i controlli antincendio nei locali notturni",
+      "title_it": "Francia, un anno dopo Crans-Montana rafforzati i controlli antincendio nei locali notturni",
+      "content_hash": "5b1647293ffec368",
+      "title_tokens": "antincendio controlli crans francia locali montana notturni rafforzati",
+      "all_tokens": "alta annuncia antincendio attenzione controlli crans dell facciate festivi francese francia interno locali mantiene ministero montana notturni rafforzati segnaletica sicurezza sperimentazione",
+      "update_count": 0
+    },
+    {
+      "key": "ebdfed9e44677af8",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/mef-inflazione-principale-fattore-di-rischio-caro-energia-puo-frenare-consumi_d2622d33-5b1d-404b-b59b-2759485da002.html",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 18:00 CET",
+      "published_iso": "2026-12-28T18:00:00",
+      "title_orig": "Mef, inflazione principale fattore di rischio, caro energia può frenare consumi",
+      "title_it": "Mef, inflazione principale fattore di rischio, caro energia può frenare consumi",
+      "content_hash": "7b6ea04bd712f189",
+      "title_tokens": "caro consumi energia fattore frenare inflazione mef principale rischio",
+      "all_tokens": "2026 2027 caro consumi energia fattore frenare incertezza inflazione mef migliora principale prospettive resta rischio trascinamento",
+      "update_count": 0
+    },
+    {
+      "key": "cfdb4615a0277a30",
+      "url_norm": "https://www.techmeme.com/261228/p18",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28 18:00 CET",
+      "published_iso": "2026-12-28T18:00:00",
+      "title_orig": "Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)",
+      "title_it": "Recensione di Amazon Echo Show 16 da $ 500: un'interfaccia intuitiva e un dashboard personalizzabile, ma gli annunci sono attivi per impostazione predefinita ed è troppo grande per la maggior parte dei contatori e costoso (Jennifer Pattison Tuohy/The Verge)",
+      "content_hash": "5f396ef5e72f1e7d",
+      "title_tokens": "500 ads amazon annunci attivi big contatori costoso counters customizable dashboard default echo grande impostazione interfaccia interface intuitiva intuitive jennifer maggior pattison personalizzabile predefinita pricey recensione review show troppo tuohy verge",
+      "all_tokens": "500 ads amazon annunci attivi big breaker computer contatori cosa cost costi costituiranno costoso counters cucina customizable dashboard deal default dell dimensioni echo elevati famiglia family fare grande high impostazione interfaccia interface intuitiva intuitive jennifer kitchen maggior mostra ostacolo pattison personalizzabile predefinita pricey puoi recensione review sheer show shows size troppo tua tuohy verge your",
       "update_count": 0
     }
   ]

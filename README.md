@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026
 ### «Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti; Attacchi russi in Ucraina: morti a Zaporizhia e Zhytomyr, blackout · Trump dice che non firmerà la legge sull’esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-28 18:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Jesolo, discoteche aperte contro le feste abusive di Capodanno](https://www.ilsole24ore.com/art/jesolo-discoteche-aperte-contro-feste-abusive-capodanno-AJhh5lyC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** «Abbiamo già notizie dell’organizzazione di feste di Capodanno abusive: pericolo per i ragazzi e concorrenza sleale per i tanti che lavorano onestamente. Siamo pronti a denunciare alle forze dell’ordine». Franco...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Cronaca Europea` [Francia, un anno dopo Crans-Montana rafforzati i controlli antincendio nei locali notturni](https://it.euronews.com/2026/12/28/francia-un-anno-dopo-crans-montana-rafforzati-i-controlli-antincendio-nei-locali-notturni)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il ministero dell’Interno francese mantiene alta l’attenzione sui locali festivi e annuncia, tra l’altro, la sperimentazione di una segnaletica di sicurezza sulle facciate
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `💶 Macro & Finanza UE` [Mef, inflazione principale fattore di rischio, caro energia può frenare consumi](https://www.ansa.it/sito/notizie/economia/2026/12/28/mef-inflazione-principale-fattore-di-rischio-caro-energia-puo-frenare-consumi_d2622d33-5b1d-404b-b59b-2759485da002.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Trascinamento del 2026 migliora le prospettive 2027 ma resta incertezza
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Recensione di Amazon Echo Show 16 da $ 500: un'interfaccia intuitiva e un dashboard personalizzabile, ma gli annunci sono attivi per impostazione predefinita ed è troppo grande per la maggior parte dei contatori e costoso (Jennifer Pattison Tuohy/The Verge)](https://www.techmeme.com/261228/p18#a261228p18)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jennifer Pattison Tuohy / The Verge: recensione dell'Echo Show 16 da $ 500 di Amazon: un'interfaccia intuitiva e un dashboard personalizzabile, ma gli annunci sono attivi per impostazione predefinita ed è troppo grande per la maggior parte dei contatori e costoso: il nuovo Echo Show 16 di Amazon mostra proprio cosa puoi fare con un computer di famiglia nella tua cucina. … Ma le sue dimensioni e i costi elevati costituiranno un ostacolo per molti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-28 17:00 CET`_
