@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Lunedì 28 Dicembre 2026
 ### «Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti; Trump, 'Cuba sta costruendo droni e missili, non sono contento · Trump dice che non firmerà la legge sull’esportazione di chip»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--28_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-28 08:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Il Bangladesh si prepara al ritorno dell’ex prima ministra Sheikh Hasina](https://www.ilpost.it/2026/12/28/bangladesh-sheikh-hasina-ritorno/)** — *(Il Post)*
+  - 📌 **Sintesi:** Dovrebbe rientrare oggi dopo oltre due anni di esilio in India, nonostante la condanna a morte in contumacia e le minacce di arresto del governo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🧠 Paradigmi & Lunghi Orizzonti` [Nel nostro Universo esistono oltre 40 quintilioni di buchi neri](https://bigthink.com/starts-with-a-bang/40-quintillion-black-holes-in-universe/)** — *(Big Think)*
+  - 📌 **Sintesi:** I buchi neri sono oggetti meravigliosi, ma quanti ce ne sono là fuori? Un buco nero, anche solo nelle lunghezze d'onda radio, mostrerà un gran numero di caratteristiche diverse a causa della deflessione della luce da parte dello spazio curvo che circonda il buco nero. Parte del materiale dietro il buco nero, parte del materiale davanti al buco nero e alcuni fotoni...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[3] `🤖 IA & Frontiera Tech` [Le aziende che si occupano di sicurezza dell’intelligenza artificiale e le organizzazioni no-profit si trovano ad affrontare limiti di talento nonostante l’aumento delle domande di lavoro, mentre gruppi come METR combattono i laboratori di frontiera per le scarse competenze (Stephen Council/Business Insider)](https://www.techmeme.com/261228/p4#a261228p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Stephen Council / Business Insider: Le aziende che si occupano di sicurezza dell’IA e le organizzazioni no-profit si trovano ad affrontare limiti di talento nonostante l’aumento delle domande di lavoro, mentre gruppi come METR combattono i laboratori di frontiera per le scarse competenze – La guerra dei talenti dell’IA ha un nuovo fronte: i ricercatori sulla sicurezza delle stelle. — Aziende e organizzazioni no-profit che si concentrano sul rendere i sistemi di intelligenza artificiale più sicuri...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `🤖 IA & Frontiera Tech` [AppMagic stima che i giocatori abbiano speso più di 1 miliardo di dollari nel gioco romantico cinese "otome" Love and Deepspace, poiché alcune donne trasformano i personaggi di tali giochi in chatbot IA personalizzati (K. Oanh Ha/Bloomberg)](https://www.techmeme.com/261228/p3#a261228p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** K. Oanh Ha / Bloomberg: AppMagic stima che i giocatori abbiano speso più di 1 miliardo di dollari nel gioco romantico cinese "otome" Love and Deepspace, poiché alcune donne trasformano i personaggi di tali giochi in chatbot IA personalizzati — Dai giochi romantici con script ai chatbot personalizzati, gli amanti virtuali offrono alle donne una connessione emotiva senza l'attrito delle relazioni umane.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-28 07:00 CET`_
