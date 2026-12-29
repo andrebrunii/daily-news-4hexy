@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-29 03:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Moody's promuove l'Azerbaigian a Baa2, miglior rating dall'indipendenza](https://it.euronews.com/2026/12/28/moodys-promuove-lazerbaigian-a-baa2-miglior-rating-dallindipendenza)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Moody's ha alzato il rating dell'Azerbaigian da Baa3 a Baa2 il 18 dicembre, secondo rialzo consecutivo, e ha portato l'outlook a stabile.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Cuba, il presidente brasiliano Lula condanna il raid 'inaccettabile' degli Stati Uniti](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'La vera minaccia alla pace è l'unilateralismo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Anthropic rimuove un test di "prevenzione delle frodi" di Claude Desktop che profilava i dispositivi su <10% degli account personali, afferma che le sue app iOS e Android avevano un test simile (Supporto Claude)](https://www.techmeme.com/261228/p23#a261228p23)** — *(Techmeme)*
+  - 📌 **Sintesi:** Supporto Claude: Anthropic rimuove un test di "prevenzione dalle frodi" di Claude Desktop che profilava i dispositivi su — Abbiamo aggiornato Claude Desktop per rimuovere un recente test di prevenzione delle frodi eseguito su meno del 10% degli account Free, Pro, Max e Ultra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [American Airlines sospende i voli su Cuba almeno fino al 2 gennaio, a seguito del divieto post-attacco della FAA](https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** American Airlines opera più voli tra gli Stati Uniti e Cuba di qualsiasi compagnia aerea statunitense.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-29 02:00 CET`_

@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 29 Dicembre 2026
 ### «Sheinbaum esclude segnali di un intervento Usa in Messico; Gli Stati Uniti hanno bombardato Cuba · Cosa ci aspetta nello spazio per il 2027»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-29 03:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Moody's promuove l'Azerbaigian a Baa2, miglior rating dall'indipendenza](https://it.euronews.com/2026/12/28/moodys-promuove-lazerbaigian-a-baa2-miglior-rating-dallindipendenza)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Moody's ha alzato il rating dell'Azerbaigian da Baa3 a Baa2 il 18 dicembre, secondo rialzo consecutivo, e ha portato l'outlook a stabile.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Cuba, il presidente brasiliano Lula condanna il raid 'inaccettabile' degli Stati Uniti](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'La vera minaccia alla pace è l'unilateralismo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Anthropic rimuove un test di "prevenzione delle frodi" di Claude Desktop che profilava i dispositivi su <10% degli account personali, afferma che le sue app iOS e Android avevano un test simile (Supporto Claude)](https://www.techmeme.com/261228/p23#a261228p23)** — *(Techmeme)*
+  - 📌 **Sintesi:** Supporto Claude: Anthropic rimuove un test di "prevenzione dalle frodi" di Claude Desktop che profilava i dispositivi su — Abbiamo aggiornato Claude Desktop per rimuovere un recente test di prevenzione delle frodi eseguito su meno del 10% degli account Free, Pro, Max e Ultra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [American Airlines sospende i voli su Cuba almeno fino al 2 gennaio, a seguito del divieto post-attacco della FAA](https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** American Airlines opera più voli tra gli Stati Uniti e Cuba di qualsiasi compagnia aerea statunitense.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-29 02:00 CET`_

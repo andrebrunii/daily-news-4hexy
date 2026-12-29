@@ -656,7 +656,11 @@
     "97cfa8015e591152": "2026-12-29",
     "d65c3cdb9cca2ee0": "2026-12-29",
     "e15e9fcfaa11695e": "2026-12-29",
-    "3cd0cefa1d33bbe2": "2026-12-29"
+    "3cd0cefa1d33bbe2": "2026-12-29",
+    "e0c7a12fd3bcdd57": "2026-12-29",
+    "a0612df5abc7e86c": "2026-12-29",
+    "724aeba6e5e30eee": "2026-12-29",
+    "03a7b5438602390c": "2026-12-29"
   },
   "stories": [
     {
@@ -8912,6 +8916,58 @@
       "content_hash": "d23db78bb9ee5b76",
       "title_tokens": "able amazon assistant assistente base basic code codice correzioni financial fixes grado health identificare identify implementato implemented istruzioni manipolare manipulate prompts rein security times using utilizzando vulnerabilities vulnerabilità",
       "all_tokens": "able amazon assistant assistente base basic code codice correzioni financial fixes grado hacker hackers health identificare identify implementato implemented istruzioni manipolare manipulate potrebbero prompts rein researchers ricercatori security sfruttate strumento tapped times tool using utilizzando vulnerabilities vulnerabilità",
+      "update_count": 0
+    },
+    {
+      "key": "e0c7a12fd3bcdd57",
+      "url_norm": "https://it.euronews.com/2026/12/28/moodys-promuove-lazerbaigian-a-baa2-miglior-rating-dallindipendenza",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 03:00 CET",
+      "published_iso": "2026-12-29T03:00:00",
+      "title_orig": "Moody's promuove l'Azerbaigian a Baa2, miglior rating dall'indipendenza",
+      "title_it": "Moody's promuove l'Azerbaigian a Baa2, miglior rating dall'indipendenza",
+      "content_hash": "ccbc50b6f3cc18cb",
+      "title_tokens": "azerbaigian baa2 dall indipendenza miglior moody promuove rating",
+      "all_tokens": "alzato azerbaigian baa2 baa3 consecutivo dall dell dicembre indipendenza miglior moody outlook portato promuove rating rialzo stabile",
+      "update_count": 0
+    },
+    {
+      "key": "a0612df5abc7e86c",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 03:00 CET",
+      "published_iso": "2026-12-29T03:00:00",
+      "title_orig": "Cuba, il presidente brasiliano Lula condanna il raid 'inaccettabile' degli Stati Uniti",
+      "title_it": "Cuba, il presidente brasiliano Lula condanna il raid 'inaccettabile' degli Stati Uniti",
+      "content_hash": "57c8451f67011341",
+      "title_tokens": "brasiliano condanna cuba inaccettabile lula presidente raid uniti",
+      "all_tokens": "brasiliano condanna cuba inaccettabile lula minaccia pace presidente raid unilateralismo uniti vera",
+      "update_count": 0
+    },
+    {
+      "key": "724aeba6e5e30eee",
+      "url_norm": "https://www.techmeme.com/261228/p23",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 03:00 CET",
+      "published_iso": "2026-12-29T03:00:00",
+      "title_orig": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
+      "title_it": "Anthropic rimuove un test di \"prevenzione delle frodi\" di Claude Desktop che profilava i dispositivi su <10% degli account personali, afferma che le sue app iOS e Android avevano un test simile (Supporto Claude)",
+      "content_hash": "30243088024eb2fc",
+      "title_tokens": "account accounts android anthropic app apps claude desktop devices dispositivi fraud frodi ios personal personali prevention prevenzione profilava profiled removes rimuove similar simile support supporto test",
+      "all_tokens": "account accounts across aggiornato android anthropic app apps claude desktop devices dispositivi eseguito fewer fraud free frodi ios max meno personal personali prevention prevenzione pro profilava profiled ran recent recente remove removes rimuove rimuovere similar simile support supporto test ultra updated",
+      "update_count": 0
+    },
+    {
+      "key": "03a7b5438602390c",
+      "url_norm": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 03:00 CET",
+      "published_iso": "2026-12-29T03:00:00",
+      "title_orig": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+      "title_it": "American Airlines sospende i voli su Cuba almeno fino al 2 gennaio, a seguito del divieto post-attacco della FAA",
+      "content_hash": "dec34cee8546a684",
+      "title_tokens": "airlines almeno american attacco attack ban cuba divieto faa fino flights following gennaio jan least pauses post seguito sospende until voli",
+      "all_tokens": "aerea airline airlines almeno american any attacco attack ban compagnia cuba divieto faa fino flights following gennaio jan least opera operates pauses post qualsiasi seguito sospende statunitense uniti until voli",
       "update_count": 0
     }
   ]
