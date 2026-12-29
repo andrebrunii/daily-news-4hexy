@@ -696,7 +696,11 @@
     "0d68a147fd10ccae": "2026-12-29",
     "bf469134889865be": "2026-12-29",
     "336f43c82e94cd41": "2026-12-29",
-    "84d25fd77ea2be72": "2026-12-29"
+    "84d25fd77ea2be72": "2026-12-29",
+    "4dde1eb8f7812fa6": "2026-12-29",
+    "5d38e55793ab657e": "2026-12-29",
+    "e90f76ffaeba14f2": "2026-12-29",
+    "0aa2adea141a154a": "2026-12-29"
   },
   "stories": [
     {
@@ -9472,6 +9476,58 @@
       "content_hash": "53e659b780335738",
       "title_tokens": "assegno domande gennaio inps invalidità ordinario precompilate",
       "all_tokens": "assegno capacità domande gennaio inps invalidità lavorativa ordinario precompilate prestazione previdenziale riduzione",
+      "update_count": 0
+    },
+    {
+      "key": "4dde1eb8f7812fa6",
+      "url_norm": "https://it.euronews.com/2026/12/29/francia-in-testa-i-paesi-europei-con-piu-annunci-su-airbnb",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 13:00 CET",
+      "published_iso": "2026-12-29T13:00:00",
+      "title_orig": "Francia in testa: i Paesi europei con più annunci su Airbnb",
+      "title_it": "Francia in testa: i Paesi europei con più annunci su Airbnb",
+      "content_hash": "7292a85283e84ab4",
+      "title_tokens": "airbnb annunci europei francia paesi testa",
+      "all_tokens": "airbnb annunci dominare europei francia grandi maggior mondo nazioni numero otto paesi testa",
+      "update_count": 0
+    },
+    {
+      "key": "5d38e55793ab657e",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/lopposizione-a-cuba-almeno-4-attivisti-arrestati-nelle-ultime-ore_8a7a222f-ce71-43c3-ae3d-d5639cf2b265.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 13:00 CET",
+      "published_iso": "2026-12-29T13:00:00",
+      "title_orig": "L'opposizione a Cuba, 'almeno 4 attivisti arrestati nelle ultime ore'",
+      "title_it": "L'opposizione a Cuba, 'almeno 4 attivisti arrestati nelle ultime ore'",
+      "content_hash": "ebbc98a030d85aed",
+      "title_tokens": "almeno arrestati attivisti cuba opposizione ultime",
+      "all_tokens": "almeno arrestati attivisti case cuba davanti dissidenti opposizione pattugliamento polizia segnalato ultime",
+      "update_count": 0
+    },
+    {
+      "key": "e90f76ffaeba14f2",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/29/ubs-vendite-di-auto-in-crescita-del-2-in-dicembre-negli-usa_2bf917a8-3039-43cb-a54c-a965e6d4e10d.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 13:00 CET",
+      "published_iso": "2026-12-29T13:00:00",
+      "title_orig": "Ubs, 'vendite di auto in crescita del 2% in dicembre negli Usa'",
+      "title_it": "Ubs, 'vendite di auto in crescita del 2% in dicembre negli Usa'",
+      "content_hash": "ec84d63033f2ca69",
+      "title_tokens": "auto crescita dicembre ubs usa vendite",
+      "all_tokens": "auto avanzano calo colossi crescita dicembre ford honda hyundai nissan stellantis ubs usa vendite",
+      "update_count": 0
+    },
+    {
+      "key": "0aa2adea141a154a",
+      "url_norm": "https://www.techmeme.com/261229/p3",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 13:00 CET",
+      "published_iso": "2026-12-29T13:00:00",
+      "title_orig": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
+      "title_it": "Fonti: l’app cinese di intelligenza artificiale Tipsy Chat ha raccolto 30 milioni di dollari guidata da 5Y Capital, raddoppiando la sua valutazione a oltre 1 miliardo di dollari; Apple ha rimosso l'app a ottobre per contenuti di natura sessuale (Bloomberg)",
+      "content_hash": "8a69c8ec0b5c49f0",
+      "title_tokens": "30m app apple artificiale bloomberg capital chat chinese cinese companion content contenuti dollari doubling fonti guidata intelligenza led miliardo milioni natura october ottobre raccolto raddoppiando raised removed rimosso sessuale sexual sources tipsy valuation valutazione",
+      "all_tokens": "30m app apple artificiale basata billion bloomberg capital causa chat chinese cinese companion content contenuti dollari doubled doubling due finanziamento fonti funding guidata intelligenza led miliardo milioni nata natura october ottobre portandola raccolto raddoppiando raddoppiato raised removed rimosso round sessuale sexual sources sull tipsy valuation valutazione",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-29 13:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Francia in testa: i Paesi europei con più annunci su Airbnb](https://it.euronews.com/2026/12/29/francia-in-testa-i-paesi-europei-con-piu-annunci-su-airbnb)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Otto dei 15 Paesi con il maggior numero di annunci su Airbnb nel mondo sono europei. E a dominare non sono solo le nazioni più grandi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [L'opposizione a Cuba, 'almeno 4 attivisti arrestati nelle ultime ore'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/lopposizione-a-cuba-almeno-4-attivisti-arrestati-nelle-ultime-ore_8a7a222f-ce71-43c3-ae3d-d5639cf2b265.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Segnalato il pattugliamento della polizia davanti alle case dei dissidenti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Ubs, 'vendite di auto in crescita del 2% in dicembre negli Usa'](https://www.ansa.it/sito/notizie/economia/2026/12/29/ubs-vendite-di-auto-in-crescita-del-2-in-dicembre-negli-usa_2bf917a8-3039-43cb-a54c-a965e6d4e10d.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** In calo i colossi GM, Ford e Stellantis, avanzano Honda, Nissan e Hyundai
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: l’app cinese di intelligenza artificiale Tipsy Chat ha raccolto 30 milioni di dollari guidata da 5Y Capital, raddoppiando la sua valutazione a oltre 1 miliardo di dollari; Apple ha rimosso l'app a ottobre per contenuti di natura sessuale (Bloomberg)](https://www.techmeme.com/261229/p3#a261229p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Fonti: l'app cinese di intelligenza artificiale Tipsy Chat ha raccolto 30 milioni di dollari guidata da 5Y Capital, raddoppiando la sua valutazione a oltre 1 miliardo di dollari; Apple ha rimosso l'app in ottobre a causa di contenuti di natura sessuale: Tipsy Chat, l'app cinese basata sull'intelligenza artificiale nata due anni fa, ha raddoppiato la sua valutazione portandola a oltre 1 miliardo di dollari in un round di finanziamento...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-29 12:00 CET`_
