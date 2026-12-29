@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-29 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Honduras, il presidente Asfura non andrà all'incontro con Trump a Mar-a-Lago](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/honduras-il-presidente-asfura-non-andra-allincontro-con-trump-a-mar-a-lago_2c21337c-ed1a-4fb6-bdd8-bab6f95f605f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Alla cena dello Scudo delle Americhe ci sarà l'ambasciatore a Washington
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇪🇺 Cronaca Europea` [Istanbul, demolizione controllata fallisce: palazzo crolla sull'autostrada E-5](https://it.euronews.com/video/2026/12/28/istanbul-demolizione-controllata-fallisce-palazzo-crolla-sullautostrada-e-5)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Un edificio di 11 piani è crollato verso la trafficata autostrada E-5 di Istanbul durante lavori di demolizione lunedì 28 dicembre 2026. Diversi veicoli sono stati danneggiati, ma non si registrano feriti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏦 Mercati Globali` [La guerra in Iran ha messo alla prova le criptovalute. Ecco come sono andati Dubai e Bitcoin](https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La guerra con l'Iran ha sconvolto l'industria delle criptovalute di Dubai, ma i flussi di scambio si sono ripresi in poche settimane. I prezzi del petrolio e le sanzioni statunitensi potrebbero influenzare ciò che accadrà nel 2027.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[4] `🏛️ Filosofia & Idee` [Perso e ritrovato](https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Segui il rifugiato Rohingya che riconnette bambini e genitori divisi nel caos della fuga dalla violenza in Myanmar - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-29 03:00 CET`_

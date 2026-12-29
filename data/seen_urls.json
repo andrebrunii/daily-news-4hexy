@@ -660,7 +660,11 @@
     "e0c7a12fd3bcdd57": "2026-12-29",
     "a0612df5abc7e86c": "2026-12-29",
     "724aeba6e5e30eee": "2026-12-29",
-    "03a7b5438602390c": "2026-12-29"
+    "03a7b5438602390c": "2026-12-29",
+    "2c993f4cbc466469": "2026-12-29",
+    "6c4712193b345d0e": "2026-12-29",
+    "d4fd107fec8afb70": "2026-12-29",
+    "faad320926a4cb04": "2026-12-29"
   },
   "stories": [
     {
@@ -8968,6 +8972,58 @@
       "content_hash": "dec34cee8546a684",
       "title_tokens": "airlines almeno american attacco attack ban cuba divieto faa fino flights following gennaio jan least pauses post seguito sospende until voli",
       "all_tokens": "aerea airline airlines almeno american any attacco attack ban compagnia cuba divieto faa fino flights following gennaio jan least opera operates pauses post qualsiasi seguito sospende statunitense uniti until voli",
+      "update_count": 0
+    },
+    {
+      "key": "2c993f4cbc466469",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/honduras-il-presidente-asfura-non-andra-allincontro-con-trump-a-mar-a-lago_2c21337c-ed1a-4fb6-bdd8-bab6f95f605f.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 04:00 CET",
+      "published_iso": "2026-12-29T04:00:00",
+      "title_orig": "Honduras, il presidente Asfura non andrà all'incontro con Trump a Mar-a-Lago",
+      "title_it": "Honduras, il presidente Asfura non andrà all'incontro con Trump a Mar-a-Lago",
+      "content_hash": "ad0add3460dbf331",
+      "title_tokens": "andrà asfura honduras incontro lago mar presidente trump",
+      "all_tokens": "ambasciatore americhe andrà asfura cena honduras incontro lago mar presidente scudo trump washington",
+      "update_count": 0
+    },
+    {
+      "key": "6c4712193b345d0e",
+      "url_norm": "https://it.euronews.com/video/2026/12/28/istanbul-demolizione-controllata-fallisce-palazzo-crolla-sullautostrada-e-5",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 04:00 CET",
+      "published_iso": "2026-12-29T04:00:00",
+      "title_orig": "Istanbul, demolizione controllata fallisce: palazzo crolla sull'autostrada E-5",
+      "title_it": "Istanbul, demolizione controllata fallisce: palazzo crolla sull'autostrada E-5",
+      "content_hash": "99dff9ad6dd6da5f",
+      "title_tokens": "autostrada controllata crolla demolizione fallisce istanbul palazzo sull",
+      "all_tokens": "2026 autostrada controllata crolla crollato danneggiati demolizione dicembre diversi durante edificio fallisce feriti istanbul lavori lunedì palazzo piani registrano sull trafficata veicoli",
+      "update_count": 0
+    },
+    {
+      "key": "d4fd107fec8afb70",
+      "url_norm": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 04:00 CET",
+      "published_iso": "2026-12-29T04:00:00",
+      "title_orig": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "title_it": "La guerra in Iran ha messo alla prova le criptovalute. Ecco come sono andati Dubai e Bitcoin",
+      "content_hash": "fdbf809883c5f28b",
+      "title_tokens": "andati bitcoin criptovalute crypto dubai ecco fared guerra here iran messo prova tested war",
+      "all_tokens": "2027 accadrà andati bitcoin ciò criptovalute crypto disrupted dubai ecco exchange fared flows flussi guerra happens here industria industry influenzare iran messo oil petrolio poche potrebbero prezzi prices prova recovered ripresi sanctions sanzioni scambio sconvolto settimane shape statunitensi tested war weeks within",
+      "update_count": 0
+    },
+    {
+      "key": "faad320926a4cb04",
+      "url_norm": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 04:00 CET",
+      "published_iso": "2026-12-29T04:00:00",
+      "title_orig": "Lost and found",
+      "title_it": "Perso e ritrovato",
+      "content_hash": "306a9b5ba3e72a47",
+      "title_tokens": "found lost perso ritrovato",
+      "all_tokens": "aeon apart bambini caos chaos children divisi fleeing follow found fuga genitori guarda lost myanmar parents perso reconnects refugee riconnette rifugiato ritrovato rohingya segui torn video violence violenza watch",
       "update_count": 0
     }
   ]
