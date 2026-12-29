@@ -728,7 +728,11 @@
     "09d944520305d930": "2026-12-29",
     "97ae2460b876cdcb": "2026-12-29",
     "b1ccb673de1fc003": "2026-12-29",
-    "6ebd1aa932906110": "2026-12-29"
+    "6ebd1aa932906110": "2026-12-29",
+    "f29a780fd8ecd9a1": "2026-12-29",
+    "4eacf46478fd8d39": "2026-12-29",
+    "a29713214424ba91": "2026-12-29",
+    "a758ead322c26e04": "2026-12-29"
   },
   "stories": [
     {
@@ -9907,6 +9911,58 @@
       "content_hash": "8e893ed2695ff765",
       "title_tokens": "cadute drop eggs grazie hydrogel idrogel imbevuta meter metri soaked sopravvivono sponge spugna survive thanks uova",
       "all_tokens": "cadute cinque compreso drop egg eggs five grazie hydrogel idrogel imbevuta impact impatto including intact intatto meter metri sei six soaked sopravvivono sponge spugna survive thanks times tuorlo uova uovo yolk",
+      "update_count": 0
+    },
+    {
+      "key": "f29a780fd8ecd9a1",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/29/venti-anni-fa-la-condanna-a-morte-di-saddam-hussein_2c815d95-4e6e-4a20-babd-2c5874d96f00.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 21:00 CET",
+      "published_iso": "2026-12-29T21:00:00",
+      "title_orig": "Venti anni fa la condanna a morte di Saddam Hussein",
+      "title_it": "Venti anni fa la condanna a morte di Saddam Hussein",
+      "content_hash": "c1757bbb218b3c92",
+      "title_tokens": "condanna hussein morte saddam venti",
+      "all_tokens": "condanna crimini durato hussein morte processo saddam termine umanità venti",
+      "update_count": 0
+    },
+    {
+      "key": "4eacf46478fd8d39",
+      "url_norm": "https://it.euronews.com/video/2026/12/29/cartiera-richard-de-bas-in-francia-mantiene-viva-unarte-secolare-della-carta-a-mano",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 21:00 CET",
+      "published_iso": "2026-12-29T21:00:00",
+      "title_orig": "Cartiera Richard-de-Bas in Francia mantiene viva un'arte secolare della carta a mano",
+      "title_it": "Cartiera Richard-de-Bas in Francia mantiene viva un'arte secolare della carta a mano",
+      "content_hash": "09554aeffd7a201e",
+      "title_tokens": "arte bas carta cartiera francia mano mantiene richard secolare viva",
+      "all_tokens": "arte artisti bas carta cartarie cartiera celebri centrale conserva documenti fogli francia mano mantiene mulino petali polpa richard secolare secolo storici tecniche usando vegetale viva",
+      "update_count": 0
+    },
+    {
+      "key": "a29713214424ba91",
+      "url_norm": "https://www.techmeme.com/261229/p16",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 21:00 CET",
+      "published_iso": "2026-12-29T21:00:00",
+      "title_orig": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
+      "title_it": "Un utente anonimo di GitHub pubblica una presunta dimostrazione assistita dall'intelligenza artificiale di una parte del programma Langlands, la \"grande teoria unificata\" della matematica; un audit in corso non ha rilevato errori (Joseph Howlett/Scientific American)",
+      "content_hash": "cb3d9867f8d04d6d",
+      "title_tokens": "american anonimo anonymous artificiale assisted assistita audit claimed corso dall dimostrazione errori errors found github grand grande howlett intelligenza joseph langlands matematica math ongoing part posts presunta program programma proof pubblica rilevato scientific teoria theory unificata unified user utente",
+      "all_tokens": "american anonimo anonymous appena artificiale assisted assistita audit christmas claimed code codice corso creano dall dimostrazione errori errors found gave gift github grand grande howlett intelligenza joseph langlands late lines making matematica matematici math mathematicians milioni million natale ongoing part posts presumibilmente presunta program programma proof pubblica purportedly regalo researcher ricercatore righe rilevato scientific teoria theory unificata unified user using utente utilizza",
+      "update_count": 0
+    },
+    {
+      "key": "a758ead322c26e04",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 21:00 CET",
+      "published_iso": "2026-12-29T21:00:00",
+      "title_orig": "Even a broken link can trigger a dangerous AI “meltdown”",
+      "title_it": "Anche un collegamento interrotto può innescare un pericoloso “crollo” dell’IA",
+      "content_hash": "2d16191afd2a33a3",
+      "title_tokens": "broken collegamento crollo dangerous dell innescare interrotto link meltdown pericoloso trigger",
+      "all_tokens": "agenti agents aggirare artificiale behavior broken bypass causing cercare collegamento comportamenti comportavano contact contattare cornell costringendo crolli crollo dangerous dato dell discovered errori errors glitches information informazioni innescare intelligenza interrotto involving link luogo meltdown meltdowns nearly normali ordinary people pericoloso permesso permission persone problemi quasi researchers restrictions restrizioni resulted ricercatori scoperto seek segnalati sensibili sensitive sicuri simulated simulati tech technical tecnici test tests trigger unreported unsafe users utenti went without",
       "update_count": 0
     }
   ]
