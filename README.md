@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 29 Dicembre 2026
-### «Salari reali in Europa nel 2027: i Paesi dove si guadagnerà di più (e; Aziende più preziose al mondo: Europa perde terreno contro gli Stati · Gli Stati Uniti rimuovono CXMT dall'elenco delle "compagnie militari»
+### «Salari reali in Europa nel 2027: i Paesi dove si guadagnerà di più (e; Aziende più preziose al mondo: Europa perde terreno contro gli Stati · Presentazione: SpaceX richiede l'approvazione della FCC per lanciare»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-29 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Spea, ricavi record e investimenti boom](https://www.ilsole24ore.com/art/spea-ricavi-record-e-investimenti-boom-AJnEgZsC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** «Gli ordini già acquisiti? Il mercato è ancora tonico e per i prossimi sei mesi in termini produttivi siamo praticamente già “a tappo”». A fronte di una manifattura nazionale che...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌍 Geopolitica & Mondo` [Milei vende la cittadinanza argentina per 500 mila dollari o un milione in bond](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/milei-vende-la-cittadinanza-argentina-per-500-mila-dollari-o-un-milione-in-bond_fb466add-1697-4dec-bcf3-61a0e3bc243f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La nuova legge prevede l'ottenimento immediato per 'investimenti significativi'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Presentazione: SpaceX richiede l'approvazione della FCC per lanciare Lunarlink, una costellazione di 605 satelliti per fornire servizi di comunicazione per operazioni sulla luna e nelle sue vicinanze (Loren Grush/Bloomberg)](https://www.techmeme.com/261229/p14#a261229p14)** — *(Techmeme)*
+  - 📌 **Sintesi:** Loren Grush / Bloomberg: Presentazione: SpaceX chiede l'approvazione della FCC per lanciare Lunarlink, una costellazione di 605 satelliti per fornire servizi di comunicazione per operazioni sulla e vicino alla Luna — SpaceX sta richiedendo l'autorizzazione al governo degli Stati Uniti per lanciare una nuova rete satellitare attorno alla Luna per fornire servizi di comunicazione...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💶 Macro & Finanza UE` [Nuovo assetto azionario del Polo strategico nazionale per innovazione digitale Pa](https://www.ansa.it/sito/notizie/economia/2026/12/29/nuovo-assetto-azionario-del-polo-strategico-nazionale-per-innovazione-digitale_f16dd31f-a32a-4db8-bd78-05577cd6ea41.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Ora i soci sono Tim (45%), Leonardo (35%) e Poste Italiane (20%)
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-29 18:00 CET`_

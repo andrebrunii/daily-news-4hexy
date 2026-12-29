@@ -720,7 +720,11 @@
     "1fb2810b23f659df": "2026-12-29",
     "7dd88d17d4ca6f6a": "2026-12-29",
     "f6457379be5a94fc": "2026-12-29",
-    "2f81adbe421a9a88": "2026-12-29"
+    "2f81adbe421a9a88": "2026-12-29",
+    "806699490ce9a900": "2026-12-29",
+    "b1d900146838e9bb": "2026-12-29",
+    "53f7974f0031d978": "2026-12-29",
+    "3d9dff8fd99a1508": "2026-12-29"
   },
   "stories": [
     {
@@ -9808,6 +9812,58 @@
       "content_hash": "ff43c7c859ab795d",
       "title_tokens": "borsa chiude ftse lieve mib milano rialzo",
       "all_tokens": "582 affari borsa chiude ftse indice lieve mib milano piazza principali punti rialzo titoli",
+      "update_count": 0
+    },
+    {
+      "key": "806699490ce9a900",
+      "url_norm": "https://www.ilsole24ore.com/art/spea-ricavi-record-e-investimenti-boom-ajnegzsc",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 19:00 CET",
+      "published_iso": "2026-12-29T19:00:00",
+      "title_orig": "Spea, ricavi record e investimenti boom",
+      "title_it": "Spea, ricavi record e investimenti boom",
+      "content_hash": "8d3e41c1115c5786",
+      "title_tokens": "boom investimenti record ricavi spea",
+      "all_tokens": "acquisiti boom fronte investimenti manifattura mercato mesi nazionale ordini praticamente produttivi prossimi record ricavi sei siamo spea tappo termini tonico",
+      "update_count": 0
+    },
+    {
+      "key": "b1d900146838e9bb",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/milei-vende-la-cittadinanza-argentina-per-500-mila-dollari-o-un-milione-in-bond_fb466add-1697-4dec-bcf3-61a0e3bc243f.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 19:00 CET",
+      "published_iso": "2026-12-29T19:00:00",
+      "title_orig": "Milei vende la cittadinanza argentina per 500 mila dollari o un milione in bond",
+      "title_it": "Milei vende la cittadinanza argentina per 500 mila dollari o un milione in bond",
+      "content_hash": "3e54c2a586dc2b87",
+      "title_tokens": "500 argentina bond cittadinanza dollari mila milei milione vende",
+      "all_tokens": "500 argentina bond cittadinanza dollari immediato investimenti legge mila milei milione ottenimento prevede significativi vende",
+      "update_count": 0
+    },
+    {
+      "key": "53f7974f0031d978",
+      "url_norm": "https://www.techmeme.com/261229/p14",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 19:00 CET",
+      "published_iso": "2026-12-29T19:00:00",
+      "title_orig": "Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg)",
+      "title_it": "Presentazione: SpaceX richiede l'approvazione della FCC per lanciare Lunarlink, una costellazione di 605 satelliti per fornire servizi di comunicazione per operazioni sulla luna e nelle sue vicinanze (Loren Grush/Bloomberg)",
+      "content_hash": "39a3d5cbb8078ec6",
+      "title_tokens": "605 approval approvazione bloomberg communication comunicazione constellation costellazione fcc filing fornire grush lanciare launch loren luna lunarlink moon near operations operazioni presentazione provide richiede satellite satelliti seeks services servizi spacex vicinanze",
+      "all_tokens": "605 approval approvazione around attorno autorizzazione bloomberg chiede communication comunicazione constellation costellazione fcc filing fornire government governo grush lanciare launch loren luna lunarlink moon near network operations operazioni permission presentazione provide requesting rete richiede richiedendo satellitare satellite satelliti seeks services servizi spacex sta uniti vicinanze vicino",
+      "update_count": 0
+    },
+    {
+      "key": "3d9dff8fd99a1508",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/29/nuovo-assetto-azionario-del-polo-strategico-nazionale-per-innovazione-digitale_f16dd31f-a32a-4db8-bd78-05577cd6ea41.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 19:00 CET",
+      "published_iso": "2026-12-29T19:00:00",
+      "title_orig": "Nuovo assetto azionario del Polo strategico nazionale per innovazione digitale Pa",
+      "title_it": "Nuovo assetto azionario del Polo strategico nazionale per innovazione digitale Pa",
+      "content_hash": "590c1e996487e42a",
+      "title_tokens": "assetto azionario digitale innovazione nazionale polo strategico",
+      "all_tokens": "assetto azionario digitale innovazione italiane leonardo nazionale polo poste soci strategico tim",
       "update_count": 0
     }
   ]
