@@ -708,7 +708,11 @@
     "469e888cb7f789e4": "2026-12-29",
     "d56a6dc4bc340e07": "2026-12-29",
     "66f7ede20233104b": "2026-12-29",
-    "c28fa3101de07df6": "2026-12-29"
+    "c28fa3101de07df6": "2026-12-29",
+    "01a9f72df438953e": "2026-12-29",
+    "c21a0cce53d5ac68": "2026-12-29",
+    "941a9c8dfc09d6e1": "2026-12-29",
+    "5ce88054ac5f988b": "2026-12-29"
   },
   "stories": [
     {
@@ -9640,6 +9644,58 @@
       "content_hash": "781aaaccdb1f6caa",
       "title_tokens": "2026 abusivismo consob finanziario oscuramenti record siti",
       "all_tokens": "2026 abusivismo attività consob cripto due finanziario interventi oscuramenti raddoppiati record siti ultimi",
+      "update_count": 0
+    },
+    {
+      "key": "01a9f72df438953e",
+      "url_norm": "https://www.ilpost.it/2026/12/29/spagna-feijoo-governo-incarico",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 16:00 CET",
+      "published_iso": "2026-12-29T16:00:00",
+      "title_orig": "Il re di Spagna ha incaricato il leader del Partito Popolare Alberto Núñez Feijóo di formare un governo",
+      "title_it": "Il re spagnolo ha incarnato il leader del Partito Popolare Alberto Núñez Feijóo per formare un governo",
+      "content_hash": "161299ce0e121831",
+      "title_tokens": "alberto feijóo formare governo incaricato incarnato leader núñez partito popolare spagna spagnolo",
+      "all_tokens": "alberto feijóo formare governo incaricato incarnato leader núñez partito popolare spagna spagnolo",
+      "update_count": 0
+    },
+    {
+      "key": "c21a0cce53d5ac68",
+      "url_norm": "https://it.euronews.com/2026/12/29/aziende-piu-preziose-al-mondo-europa-perde-terreno-contro-gli-stati-uniti",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 16:00 CET",
+      "published_iso": "2026-12-29T16:00:00",
+      "title_orig": "Aziende più preziose al mondo: Europa perde terreno contro gli Stati Uniti",
+      "title_it": "Aziende più preziose al mondo: Europa perde terreno contro gli Stati Uniti",
+      "content_hash": "be6d20ac79cebb1c",
+      "title_tokens": "aziende europa mondo perde preziose terreno uniti",
+      "all_tokens": "100 apple aziende boom dell dominio dove europa europee insieme messe mondo perde presenti preziose prime rafforza recuperare sola terreno uniti usa vale",
+      "update_count": 0
+    },
+    {
+      "key": "941a9c8dfc09d6e1",
+      "url_norm": "https://www.techmeme.com/261229/p7",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 16:00 CET",
+      "published_iso": "2026-12-29T16:00:00",
+      "title_orig": "Google says an attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code (Google)",
+      "title_it": "Google afferma che un utente malintenzionato ha sfruttato una falla che coinvolge le credenziali di un dipendente per violare un ambiente di test e rubare copie del codice Gemini 4 Hydrogen e Carbon (Google)",
+      "content_hash": "92e6aca1aa71ff12",
+      "title_tokens": "ambiente attacker breach carbon code codice coinvolge copie copies credential credenziali dipendente employee environment exploited falla flaw gemini google hydrogen involving malintenzionato rubare sfruttato steal test testing utente violare",
+      "all_tokens": "access accesso ambiente attacker autonomo autorizzato breach carbon code codice coinvolge copie copies cosa credential credenziali dipendente ecco employee environment esterno exploited external falla flaw gemini google here hydrogen identificato identified involving know malintenzionato recentemente recently rubare sappiamo security sfruttato sicurezza standalone steal team teams test testing unauthorized utente violare",
+      "update_count": 0
+    },
+    {
+      "key": "5ce88054ac5f988b",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/29/salvini-ce-limpegno-di-meloni-a-non-inviare-armi-a-kiev-entro-fine-legislatura_ca250218-84e1-4b1c-89fc-eb93178a4365.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 16:00 CET",
+      "published_iso": "2026-12-29T16:00:00",
+      "title_orig": "Salvini, c'è l'impegno di Meloni a non inviare armi a Kiev entro fine legislatura",
+      "title_it": "Salvini, c'è l'impegno di Meloni a non inviare armi a Kiev entro fine legislatura",
+      "content_hash": "d84c2f87d25189a4",
+      "title_tokens": "armi fine impegno inviare kiev legislatura meloni salvini",
+      "all_tokens": "aiuti armi atto discutono fine impegno inviare kiev legislatura meloni notarile parola premier salvini umanitari vale",
       "update_count": 0
     }
   ]

@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 29 Dicembre 2026
-### «Salari reali in Europa nel 2027: i Paesi dove si guadagnerà di più (e; Officina Stellare acquisisce CS Technologies e cresce nella difesa · Gli Stati Uniti rimuovono CXMT dall'elenco delle "compagnie militari»
+### «Salari reali in Europa nel 2027: i Paesi dove si guadagnerà di più (e; Aziende più preziose al mondo: Europa perde terreno contro gli Stati · Gli Stati Uniti rimuovono CXMT dall'elenco delle "compagnie militari»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-29 16:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Il re spagnolo ha incarnato il leader del Partito Popolare Alberto Núñez Feijóo per formare un governo](https://www.ilpost.it/2026/12/29/spagna-feijoo-governo-incarico/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Cronaca Europea` [Aziende più preziose al mondo: Europa perde terreno contro gli Stati Uniti](https://it.euronews.com/2026/12/29/aziende-piu-preziose-al-mondo-europa-perde-terreno-contro-gli-stati-uniti)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Apple da sola vale più delle 16 aziende europee presenti tra le prime 100 al mondo messe insieme. Il boom dell'AI rafforza il dominio USA: dove può recuperare l'Europa?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Google afferma che un utente malintenzionato ha sfruttato una falla che coinvolge le credenziali di un dipendente per violare un ambiente di test e rubare copie del codice Gemini 4 Hydrogen e Carbon (Google)](https://www.techmeme.com/261229/p7#a261229p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Google: Google afferma che un utente malintenzionato ha sfruttato una falla che coinvolge le credenziali di un dipendente per violare un ambiente di test e rubare copie del codice Gemini 4 Hydrogen e Carbon: i team di sicurezza hanno recentemente identificato un accesso esterno non autorizzato a un ambiente di test autonomo. Ecco cosa sappiamo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `💶 Macro & Finanza UE` [Salvini, c'è l'impegno di Meloni a non inviare armi a Kiev entro fine legislatura](https://www.ansa.it/sito/notizie/economia/2026/12/29/salvini-ce-limpegno-di-meloni-a-non-inviare-armi-a-kiev-entro-fine-legislatura_ca250218-84e1-4b1c-89fc-eb93178a4365.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** La parola della 'premier vale più di un atto notarile. Aiuti umanitari non si discutono'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-29 15:00 CET`_
