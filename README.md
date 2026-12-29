@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 29 Dicembre 2026
-### «Salari reali in Europa nel 2027: i Paesi dove si guadagnerà di più (e; Officina Stellare acquisisce CS Technologies e cresce nella difesa · Cosa ci aspetta nello spazio per il 2027»
+### «Salari reali in Europa nel 2027: i Paesi dove si guadagnerà di più (e; Officina Stellare acquisisce CS Technologies e cresce nella difesa · Gli Stati Uniti rimuovono CXMT dall'elenco delle "compagnie militari»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-29 10:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Mutui in Europa dopo tre rialzi Bce: Baltici i più cari, Malta la più economica](https://it.euronews.com/2026/12/29/mutui-in-europa-dopo-tre-rialzi-bce-baltici-i-piu-cari-malta-la-piu-economica)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Una nuova crisi energetica ha spinto la BCE ad alzare i tassi per tre volte nel 2026. Euronews ha analizzato quanto costa oggi un mutuo nell'area euro.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[2] `🌍 Geopolitica & Mondo` [Tajani, 'popolo cubano vive repressione, colpito da chi sorvola su colpe del regime'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-popolo-cubano-vive-repressione-colpito-da-chi-sorvola-su-colpe-del_3a22439b-9db6-4646-bf90-ec8ceae5ea3f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Mimit, da inizio legislatura 50 accordi e oltre 18.900 posti di lavoro tutelati](https://www.ansa.it/sito/notizie/economia/2026/12/29/mimit-da-inizio-legislatura-50-accordi-e-oltre-18.900-posti-di-lavoro-tutelati_2f902623-be87-4b8a-94fb-080192b1c040.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Urso, "dalle crisi al rilancio, garantite nuove prospettive industriali"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Gli Stati Uniti rimuovono CXMT dall'elenco delle "compagnie militari cinesi" del Pentagono, citando una sentenza della corte d'appello di agosto, dopo che CXMT ha fatto causa all'inizio di quest'anno (Reuters)](https://www.techmeme.com/261228/p17#a261228p17)** — *(Techmeme)*
+  - 📌 **Sintesi:** Reuters: Gli Stati Uniti rimuovono CXMT dall'elenco delle "società militari cinesi" del Pentagono, citando una sentenza della corte d'appello di agosto, dopo che CXMT ha fatto causa all'inizio di quest'anno — Gli Stati Uniti stanno rimuovendo il produttore cinese di chip di memoria CXMT da un elenco del Pentagono di società accusate di aiutare l'esercito cinese...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-29 09:00 CET`_

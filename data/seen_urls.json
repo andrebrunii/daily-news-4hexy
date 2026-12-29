@@ -684,7 +684,11 @@
     "bc7d728841ba5708": "2026-12-29",
     "17e324ed5692f65c": "2026-12-29",
     "2098bddf96ae3a13": "2026-12-29",
-    "f0c1ea6d94811910": "2026-12-29"
+    "f0c1ea6d94811910": "2026-12-29",
+    "eb4da0d3ce02c2bd": "2026-12-29",
+    "2353d3d1edf16e50": "2026-12-29",
+    "256ce4b8a496cdd8": "2026-12-29",
+    "aca9334381023bee": "2026-12-29"
   },
   "stories": [
     {
@@ -9304,6 +9308,58 @@
       "content_hash": "02b559a6c986e7dc",
       "title_tokens": "added aggiunto artificiale base belkin bet classes core curriculum dell docenti douglas faculty formazione freshmen intelligenza journal lancio launch lezioni look major matricole ohio programma scommessa seminar seminario sguardo specializzazione street studio sull training wall",
       "all_tokens": "abbracciare added affermano aggiunto artificial artificiale base belkin bet classes core curriculum dell docenti douglas embrace faculty fondamentali formazione freshmen intelligence intelligenza journal lancio launch lezioni look major matricole need ohio programma relevant rilevanti rimanere scommessa seminar seminario sguardo specializzazione stay street studenti students studio sull training universities università wall",
+      "update_count": 0
+    },
+    {
+      "key": "eb4da0d3ce02c2bd",
+      "url_norm": "https://it.euronews.com/2026/12/29/mutui-in-europa-dopo-tre-rialzi-bce-baltici-i-piu-cari-malta-la-piu-economica",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 10:00 CET",
+      "published_iso": "2026-12-29T10:00:00",
+      "title_orig": "Mutui in Europa dopo tre rialzi Bce: Baltici i più cari, Malta la più economica",
+      "title_it": "Mutui in Europa dopo tre rialzi Bce: Baltici i più cari, Malta la più economica",
+      "content_hash": "c058811341275e1f",
+      "title_tokens": "baltici bce cari economica europa malta mutui rialzi tre",
+      "all_tokens": "2026 alzare analizzato area baltici bce cari costa crisi economica energetica euro euronews europa malta mutui mutuo nell rialzi spinto tassi tre",
+      "update_count": 0
+    },
+    {
+      "key": "2353d3d1edf16e50",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-popolo-cubano-vive-repressione-colpito-da-chi-sorvola-su-colpe-del_3a22439b-9db6-4646-bf90-ec8ceae5ea3f.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 10:00 CET",
+      "published_iso": "2026-12-29T10:00:00",
+      "title_orig": "Tajani, 'popolo cubano vive repressione, colpito da chi sorvola su colpe del regime'",
+      "title_it": "Tajani, 'popolo cubano vive repressione, colpito da chi sorvola su colpe del regime'",
+      "content_hash": "aa330fee2434a1c5",
+      "title_tokens": "colpe colpito cubano popolo regime repressione sorvola tajani vive",
+      "all_tokens": "colpe colpito cubano popolo regime repressione sorvola tajani vive",
+      "update_count": 0
+    },
+    {
+      "key": "256ce4b8a496cdd8",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/29/mimit-da-inizio-legislatura-50-accordi-e-oltre-18.900-posti-di-lavoro-tutelati_2f902623-be87-4b8a-94fb-080192b1c040.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 10:00 CET",
+      "published_iso": "2026-12-29T10:00:00",
+      "title_orig": "Mimit, da inizio legislatura 50 accordi e oltre 18.900 posti di lavoro tutelati",
+      "title_it": "Mimit, da inizio legislatura 50 accordi e oltre 18.900 posti di lavoro tutelati",
+      "content_hash": "a62f203654146e15",
+      "title_tokens": "900 accordi inizio lavoro legislatura mimit posti tutelati",
+      "all_tokens": "900 accordi crisi garantite industriali inizio lavoro legislatura mimit posti prospettive rilancio tutelati urso",
+      "update_count": 0
+    },
+    {
+      "key": "aca9334381023bee",
+      "url_norm": "https://www.techmeme.com/261228/p17",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 10:00 CET",
+      "published_iso": "2026-12-29T10:00:00",
+      "title_orig": "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)",
+      "title_it": "Gli Stati Uniti rimuovono CXMT dall'elenco delle \"compagnie militari cinesi\" del Pentagono, citando una sentenza della corte d'appello di agosto, dopo che CXMT ha fatto causa all'inizio di quest'anno (Reuters)",
+      "content_hash": "030b96e560bb9358",
+      "title_tokens": "agosto appeals appello august causa chinese cinesi citando citing compagnie companies corte court cxmt dall earlier elenco inizio list militari military pentagon pentagono quest removes reuters rimuovono ruling sentenza sued uniti",
+      "all_tokens": "accusate accused agosto aiding aiutare appeals appello august causa china chinese chip chipmaker cinese cinesi citando citing compagnie companies corte court cxmt dall earlier elenco esercito inizio list memoria memory militari military pentagon pentagono produttore quest removes removing reuters rimuovendo rimuovono ruling sentenza società stanno sued uniti",
       "update_count": 0
     }
   ]
