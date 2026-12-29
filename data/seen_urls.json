@@ -676,7 +676,11 @@
     "6fc7459b27862923": "2026-12-29",
     "58a47f16ee85f3b9": "2026-12-29",
     "ba486d7ff24d6def": "2026-12-29",
-    "7238c2990ec39fb4": "2026-12-29"
+    "7238c2990ec39fb4": "2026-12-29",
+    "b9b1ca4e14da21c1": "2026-12-29",
+    "8e06b0c58bdf314e": "2026-12-29",
+    "422572ad82c0e075": "2026-12-29",
+    "d05b8d7e0600ba63": "2026-12-29"
   },
   "stories": [
     {
@@ -9192,6 +9196,58 @@
       "content_hash": "9ae1487d0c7f4fff",
       "title_tokens": "arrestare chiave common comune contenere down gut hold infiammazione inflammation intestinale key mineral minerale shutting",
       "all_tokens": "activate aiuta arrestare attivare biological biologico bowel breakthrough chiave chronic common comune conditions condizioni consente contenere croniche discovered disease down enables gut health helps hold immune immunitario infiammatorie infiammazione inflammation inflammatory interruttore intestinale intestinali key lead malattie mineral minerale mirati portare potrebbe researchers resolve restore ricercatori ripristinare risolvere salute scoperto selenio selenium shutting sistema svolta switch system targeted tessuti tissue trattamenti treatments",
+      "update_count": 0
+    },
+    {
+      "key": "b9b1ca4e14da21c1",
+      "url_norm": "https://it.euronews.com/2026/12/29/carburanti-fare-il-pieno-in-spagna-puo-far-risparmiare-oltre-30-euro-ai-portoghesi",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 08:00 CET",
+      "published_iso": "2026-12-29T08:00:00",
+      "title_orig": "Carburanti, fare il pieno in Spagna può far risparmiare oltre 30 euro ai portoghesi",
+      "title_it": "Carburanti, fare il pieno in Spagna può far risparmiare oltre 30 euro ai portoghesi",
+      "content_hash": "f6d0338bb9e7418a",
+      "title_tokens": "carburanti euro far fare pieno portoghesi risparmiare spagna",
+      "all_tokens": "alcuni aumentare carburanti confine euro far fare paese pieno portoghesi prezzi rifornimento risparmiano risparmiare settimana spagna tornano vantaggioso vicino vive",
+      "update_count": 0
+    },
+    {
+      "key": "8e06b0c58bdf314e",
+      "url_norm": "https://www.ilsole24ore.com/art/bat-ricavi-crescita-attesa-nuovo-gommone-20-metri-ajetwhqc",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 08:00 CET",
+      "published_iso": "2026-12-29T08:00:00",
+      "title_orig": "Bat, ricavi in crescita in attesa del nuovo gommone da 20 metri",
+      "title_it": "Bat, ricavi in crescita in attesa del nuovo gommone da 20 metri",
+      "content_hash": "063e8f101cbcede6",
+      "title_tokens": "attesa bat crescita gommone metri ricavi",
+      "all_tokens": "accelera attesa azienda barche bat chiudere corso crescita gommone grandi grazie industriale italiano marchio maxi metri piano pneumatiche previsioni punta realizza rib ricavi risultati",
+      "update_count": 0
+    },
+    {
+      "key": "422572ad82c0e075",
+      "url_norm": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 08:00 CET",
+      "published_iso": "2026-12-29T08:00:00",
+      "title_orig": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+      "title_it": "Dalla crisi del carburante per aerei alla frenesia dell'intelligenza artificiale: 8 grafici che hanno definito l'anno nei mercati globali",
+      "content_hash": "a8ac78851a3c87cf",
+      "title_tokens": "aerei artificiale carburante charts crisi crunch defined definito dell frenesia frenzy fuel global globali grafici intelligenza jet markets mercati",
+      "all_tokens": "2026 aerei artificiale bonds boom carburante charts crisi crunch defined definito dell eight frenesia frenzy fuel global globali gold government grafici guerra intelligenza iran jet markets mercati mostrano nvidia oil oro otto petrolio reshaped rimodellato show titoli war",
+      "update_count": 0
+    },
+    {
+      "key": "d05b8d7e0600ba63",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-cuba-non-pesa-sulleuropa-i-listini-chiudono-in-positivo_595825f8-6098-4f02-8ac5-9acb5f5e98a0.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 08:00 CET",
+      "published_iso": "2026-12-29T08:00:00",
+      "title_orig": "Borsa: Cuba non pesa sull'Europa, i listini chiudono in positivo",
+      "title_it": "Borsa: Cuba non pesa sull'Europa, i listini chiudono in positivo",
+      "content_hash": "4be36637a4167bcc",
+      "title_tokens": "borsa chiudono cuba europa listini pesa positivo sull",
+      "all_tokens": "borsa chiudono cuba europa francoforte listini parigi pesa positivo sull",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-29 08:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Carburanti, fare il pieno in Spagna può far risparmiare oltre 30 euro ai portoghesi](https://it.euronews.com/2026/12/29/carburanti-fare-il-pieno-in-spagna-puo-far-risparmiare-oltre-30-euro-ai-portoghesi)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** I prezzi dei carburanti tornano ad aumentare questa settimana nel Paese. Fare rifornimento in Spagna è vantaggioso per chi vive vicino al confine: in alcuni casi si risparmiano oltre 30 euro.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `📈 Economia & Mercati` [Bat, ricavi in crescita in attesa del nuovo gommone da 20 metri](https://www.ilsole24ore.com/art/bat-ricavi-crescita-attesa-nuovo-gommone-20-metri-AJETWhqC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Bat maxi-rib, marchio italiano che realizza grandi barche pneumatiche, accelera il piano industriale grazie a risultati oltre le previsioni. L’azienda punta a chiudere l’anno in corso con ricavi a 2,3...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏦 Mercati Globali` [Dalla crisi del carburante per aerei alla frenesia dell'intelligenza artificiale: 8 grafici che hanno definito l'anno nei mercati globali](https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Dal petrolio e dal carburante per aerei a Nvidia, oro e titoli di stato, otto grafici mostrano come la guerra con l’Iran e il boom dell’intelligenza artificiale hanno rimodellato i mercati globali nel 2026.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `💶 Macro & Finanza UE` [Borsa: Cuba non pesa sull'Europa, i listini chiudono in positivo](https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-cuba-non-pesa-sulleuropa-i-listini-chiudono-in-positivo_595825f8-6098-4f02-8ac5-9acb5f5e98a0.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Parigi +0,23%, Francoforte +0,57%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-29 07:00 CET`_
