@@ -692,7 +692,11 @@
     "e77e745a4c67bfd4": "2026-12-29",
     "235f048ad47cbca4": "2026-12-29",
     "9b423c0f79e8ff5a": "2026-12-29",
-    "72e26bcedcbf21b8": "2026-12-29"
+    "72e26bcedcbf21b8": "2026-12-29",
+    "0d68a147fd10ccae": "2026-12-29",
+    "bf469134889865be": "2026-12-29",
+    "336f43c82e94cd41": "2026-12-29",
+    "84d25fd77ea2be72": "2026-12-29"
   },
   "stories": [
     {
@@ -9416,6 +9420,58 @@
       "content_hash": "36f427e30fe85083",
       "title_tokens": "1992 archive build code codice compilato compiled developers dos goel internet leaked march marzo microsoft notebookcheck release seems sembra sorgente source sviluppatori trapelato versione windows yuval",
       "all_tokens": "1992 affermano archive build code codice compilato compiled developers dos dump emerso goel ibm inside internet interno lancio launch leaked march marzo microsoft nell notebookcheck original release seems sembra sorgente source surfaced sviluppatori trapelato tratta vecchio versione windows yuval",
+      "update_count": 0
+    },
+    {
+      "key": "0d68a147fd10ccae",
+      "url_norm": "https://www.ilpost.it/2026/12/29/marco-rubio-obiettivo-cuba",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 12:00 CET",
+      "published_iso": "2026-12-29T12:00:00",
+      "title_orig": "Per Marco Rubio è sempre stata Cuba",
+      "title_it": "Per Marco Rubio è sempre stata Cuba",
+      "content_hash": "9366829b428dad58",
+      "title_tokens": "cuba marco rubio",
+      "all_tokens": "comunista cuba dell familiare isola marco ossessionato regime rovesciare rubio segretario statunitense storia",
+      "update_count": 0
+    },
+    {
+      "key": "bf469134889865be",
+      "url_norm": "https://it.euronews.com/2026/12/29/in-mongolia-un-ragazzo-di-11-anni-e-il-nuovo-leader-spirituale-buddista-pechino-contraria",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 12:00 CET",
+      "published_iso": "2026-12-29T12:00:00",
+      "title_orig": "In Mongolia un ragazzo di 11 anni è il nuovo leader spirituale buddista, Pechino contraria",
+      "title_it": "In Mongolia un ragazzo di 11 anni è il nuovo leader spirituale buddista, Pechino contraria",
+      "content_hash": "155f7f75e6c2331c",
+      "title_tokens": "buddista contraria leader mongolia pechino ragazzo spirituale",
+      "all_tokens": "bogd buddhismo buddista cina consultata contraria dalai elevata famiglia geopolitiche lama leader mongolia mongolo paese pechino principale protesta ragazzo religione scelta scelto segnata spesso spirituale tensioni tibetano",
+      "update_count": 0
+    },
+    {
+      "key": "336f43c82e94cd41",
+      "url_norm": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 12:00 CET",
+      "published_iso": "2026-12-29T12:00:00",
+      "title_orig": "How will we know when we’ve found life beyond Earth?",
+      "title_it": "Come sapremo quando avremo trovato la vita oltre la Terra?",
+      "content_hash": "ec8d448b47de8e6e",
+      "title_tokens": "avremo beyond earth found know life quando sapremo terra trovato vita",
+      "all_tokens": "ago aiutarti allungò alone aride arm avremo beyond braccio campionatore capire chryse cinquant cold coming complesso complex cosa disordinato districhino dry earth explains extended fifty found fredde help here know lascia leggere life mars marte messy mit mondo nostri pianure plains planitia puoi quando qui raccolse read review robot sampler sapremo science scienza scooped scrittori serie series sgraziato spiega stood technology tecnologia terra trovato trovava understand ungainly untangle verrà vita world writers",
+      "update_count": 0
+    },
+    {
+      "key": "84d25fd77ea2be72",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/29/inps-da-4-gennaio-domande-assegno-ordinario-invalidita-precompilate_72555701-dc88-47c6-88e1-c28746427417.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 12:00 CET",
+      "published_iso": "2026-12-29T12:00:00",
+      "title_orig": "Inps, da 4 gennaio domande assegno ordinario invalidità precompilate",
+      "title_it": "Inps, da 4 gennaio domande assegno ordinario invalidità precompilate",
+      "content_hash": "53e659b780335738",
+      "title_tokens": "assegno domande gennaio inps invalidità ordinario precompilate",
+      "all_tokens": "assegno capacità domande gennaio inps invalidità lavorativa ordinario precompilate prestazione previdenziale riduzione",
       "update_count": 0
     }
   ]
