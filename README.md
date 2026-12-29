@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 29 Dicembre 2026
-### «Sheinbaum esclude segnali di un intervento Usa in Messico; Gli Stati Uniti hanno bombardato Cuba · Cosa ci aspetta nello spazio per il 2027»
+### «Pechino contro uso 'arbitrario' forza da parte Usa, 'sosteniamo difesa; Sheinbaum esclude segnali di un intervento Usa in Messico · Cosa ci aspetta nello spazio per il 2027»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-29 05:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Piano Montagna, in Piemonte 305 progetti per 1,15 miliardi](https://www.ilsole24ore.com/art/piano-montagna-piemonte-305-progetti-115-miliardi-AJVPVBzC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** In primo piano il sostegno al sistema neve in Piemonte, dal 2020 al 2025 160 milioni di risorse, il doppio rispetto alla precedente fase
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Pechino contro uso 'arbitrario' forza da parte Usa, 'sosteniamo difesa sovranità Cuba'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/pechino-contro-uso-arbitrario-forza-da-parte-usa-sosteniamo-difesa-sovranita_95f6f8b7-489f-4d8f-b1ce-3d0e1672bc0e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il ministro Wang ribadisce posizione Cina e condanna 'violazione diritto internazionale'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Robbyant, una società cinese di intelligenza artificiale specializzata in robotica umanoide fondata da Ant Group nel 2024, afferma di aver raccolto circa 840 milioni di dollari di serie A (Kane Wu/Reuters)](https://www.techmeme.com/261228/p24#a261228p24)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kane Wu / Reuters: Robbyant, una società cinese di intelligenza artificiale specializzata in robotica umanoide fondata da Ant Group nel 2024, afferma di aver raccolto circa 840 milioni di dollari di serie A. La società cinese di intelligenza artificiale RobbyAnt, fondata dal fintech Ant Group, ha dichiarato martedì di aver raccolto 6 miliardi di yuan (840 milioni di dollari) in un finanziamento di serie A.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [Le restrizioni più severe degli Stati Uniti mettono alla prova la tregua commerciale di Washington e Pechino](https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** La legislazione sui controlli delle esportazioni arriva dopo una proroga di sei mesi della tregua commerciale tra Washington e Pechino.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-29 04:00 CET`_

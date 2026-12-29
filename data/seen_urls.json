@@ -664,7 +664,11 @@
     "2c993f4cbc466469": "2026-12-29",
     "6c4712193b345d0e": "2026-12-29",
     "d4fd107fec8afb70": "2026-12-29",
-    "faad320926a4cb04": "2026-12-29"
+    "faad320926a4cb04": "2026-12-29",
+    "121d93fdef7bd47f": "2026-12-29",
+    "c8880537123be087": "2026-12-29",
+    "05b66263cd0f3451": "2026-12-29",
+    "a640c02c4db6f522": "2026-12-29"
   },
   "stories": [
     {
@@ -9024,6 +9028,58 @@
       "content_hash": "306a9b5ba3e72a47",
       "title_tokens": "found lost perso ritrovato",
       "all_tokens": "aeon apart bambini caos chaos children divisi fleeing follow found fuga genitori guarda lost myanmar parents perso reconnects refugee riconnette rifugiato ritrovato rohingya segui torn video violence violenza watch",
+      "update_count": 0
+    },
+    {
+      "key": "121d93fdef7bd47f",
+      "url_norm": "https://www.ilsole24ore.com/art/piano-montagna-piemonte-305-progetti-115-miliardi-ajvpvbzc",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 05:00 CET",
+      "published_iso": "2026-12-29T05:00:00",
+      "title_orig": "Piano Montagna, in Piemonte 305 progetti per 1,15 miliardi",
+      "title_it": "Piano Montagna, in Piemonte 305 progetti per 1,15 miliardi",
+      "content_hash": "71f1172128efbb94",
+      "title_tokens": "305 miliardi montagna piano piemonte progetti",
+      "all_tokens": "160 2020 2025 305 doppio fase miliardi milioni montagna neve piano piemonte precedente primo progetti risorse rispetto sistema sostegno",
+      "update_count": 0
+    },
+    {
+      "key": "c8880537123be087",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/pechino-contro-uso-arbitrario-forza-da-parte-usa-sosteniamo-difesa-sovranita_95f6f8b7-489f-4d8f-b1ce-3d0e1672bc0e.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 05:00 CET",
+      "published_iso": "2026-12-29T05:00:00",
+      "title_orig": "Pechino contro uso 'arbitrario' forza da parte Usa, 'sosteniamo difesa sovranità Cuba'",
+      "title_it": "Pechino contro uso 'arbitrario' forza da parte Usa, 'sosteniamo difesa sovranità Cuba'",
+      "content_hash": "9fc006516a19e5f9",
+      "title_tokens": "arbitrario cuba difesa forza pechino sosteniamo sovranità usa uso",
+      "all_tokens": "arbitrario cina condanna cuba difesa diritto forza internazionale ministro pechino posizione ribadisce sosteniamo sovranità usa uso violazione wang",
+      "update_count": 0
+    },
+    {
+      "key": "05b66263cd0f3451",
+      "url_norm": "https://www.techmeme.com/261228/p24",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 05:00 CET",
+      "published_iso": "2026-12-29T05:00:00",
+      "title_orig": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
+      "title_it": "Robbyant, una società cinese di intelligenza artificiale specializzata in robotica umanoide fondata da Ant Group nel 2024, afferma di aver raccolto circa 840 milioni di dollari di serie A (Kane Wu/Reuters)",
+      "content_hash": "6ac63137b57cba7f",
+      "title_tokens": "2024 840 840m ant artificiale aver chinese cinese circa company dollari fondata founded group humanoid intelligenza kane milioni raccolto raised reuters robbyant robotica robotics serie series società specializing specializzata umanoide",
+      "all_tokens": "2024 840 840m ant artificiale aver billion chinese cinese circa company dichiarato dollari financing finanziamento fintech fondata founded group humanoid intelligenza kane martedì miliardi milioni million raccolto raised reuters robbyant robotica robotics serie series società specializing specializzata tuesday umanoide yuan",
+      "update_count": 0
+    },
+    {
+      "key": "a640c02c4db6f522",
+      "url_norm": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 05:00 CET",
+      "published_iso": "2026-12-29T05:00:00",
+      "title_orig": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+      "title_it": "Le restrizioni più severe degli Stati Uniti mettono alla prova la tregua commerciale di Washington e Pechino",
+      "content_hash": "7b6add9c3ec9cf65",
+      "title_tokens": "beijing chip commerciale curbs mettono pechino prova restrizioni severe test tougher trade tregua truce uniti washington",
+      "all_tokens": "arriva beijing chip comes commerciale controlli controls curbs esportazioni export extension legislation legislazione mesi mettono pechino proroga prova restrizioni sei severe six test tougher trade tregua truce uniti washington",
       "update_count": 0
     }
   ]
