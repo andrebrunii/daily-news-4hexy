@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-29 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Putin parla con Diaz-Canel, 'dagli Usa violazione del diritto internazionale'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/putin-parla-con-diaz-canel-dagli-usa-violazione-del-diritto_0304a75f-ce8a-48ff-a2f7-363a622cba6c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Solidarietà al governo e al popolo amico di Cuba'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇮🇹 Italia & Esteri` [In Nigeria almeno 41 persone sono morte in un grave incidente stradale](https://www.ilpost.it/2026/12/29/incidente-stradale-nigeria-camion/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [5 dei migliori programmi TV e film filosofici di quest'anno](https://bigthink.com/mini-philosophy/5-of-the-best-philosophical-tv-shows-and-movies-this-year/)** — *(Big Think)*
+  - 📌 **Sintesi:** Guardo due tipi di cose in TV. I primi sono quelli che ho scelto di guardare io stesso. Quest'anno ciò significa Traitors della BBC, Slow Horses di Apple TV e John Wick 1, 2, 3 e 4. Non chiedermi perché, ma per qualche strana ragione, ogni volta che sono malato - malato sul divano - mi piace guardare le sparatorie. Keanu Reeves che tocca due volte alcuni cattivi mi fa sentire un po' dolorante il corpo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [Addy Osmani di Anthropic si scusa per il "system fingering" di Claude, dice che il suo codice era "più ampio del necessario" e promette revisioni pre-release più forti (Addy Osmani/@addyosmani)](https://www.techmeme.com/261229/p9#a261229p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Addy Osmani / @addyosmani: Addy Osmani di Anthropic si scusa per il "system fingering" di Claude, dice che il suo codice era "più ampio del necessario" e promette revisioni pre-release più forti: voglio dire che ci dispiace. Questo controllo dell'impronta digitale del sistema nelle app Claude è qualcosa su cui avremmo dovuto essere molto più trasparenti e il codice era...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-29 16:00 CET`_

@@ -712,7 +712,11 @@
     "01a9f72df438953e": "2026-12-29",
     "c21a0cce53d5ac68": "2026-12-29",
     "941a9c8dfc09d6e1": "2026-12-29",
-    "5ce88054ac5f988b": "2026-12-29"
+    "5ce88054ac5f988b": "2026-12-29",
+    "8a656063de306400": "2026-12-29",
+    "5783eddd7284313a": "2026-12-29",
+    "a7a68340f031fa81": "2026-12-29",
+    "b533ef363ac3b3b8": "2026-12-29"
   },
   "stories": [
     {
@@ -9696,6 +9700,58 @@
       "content_hash": "d84c2f87d25189a4",
       "title_tokens": "armi fine impegno inviare kiev legislatura meloni salvini",
       "all_tokens": "aiuti armi atto discutono fine impegno inviare kiev legislatura meloni notarile parola premier salvini umanitari vale",
+      "update_count": 0
+    },
+    {
+      "key": "8a656063de306400",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/putin-parla-con-diaz-canel-dagli-usa-violazione-del-diritto_0304a75f-ce8a-48ff-a2f7-363a622cba6c.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 17:00 CET",
+      "published_iso": "2026-12-29T17:00:00",
+      "title_orig": "Putin parla con Diaz-Canel, 'dagli Usa violazione del diritto internazionale'",
+      "title_it": "Putin parla con Diaz-Canel, 'dagli Usa violazione del diritto internazionale'",
+      "content_hash": "a55fbd107aa298cb",
+      "title_tokens": "canel diaz diritto internazionale parla putin usa violazione",
+      "all_tokens": "amico canel cuba diaz diritto governo internazionale parla popolo putin solidarietà usa violazione",
+      "update_count": 0
+    },
+    {
+      "key": "5783eddd7284313a",
+      "url_norm": "https://www.ilpost.it/2026/12/29/incidente-stradale-nigeria-camion",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 17:00 CET",
+      "published_iso": "2026-12-29T17:00:00",
+      "title_orig": "In Nigeria almeno 41 persone sono morte in un grave incidente stradale",
+      "title_it": "In Nigeria almeno 41 persone sono morte in un grave incidente stradale",
+      "content_hash": "1ae867d11f6a8590",
+      "title_tokens": "almeno grave incidente morte nigeria persone stradale",
+      "all_tokens": "almeno grave incidente morte nigeria persone stradale",
+      "update_count": 0
+    },
+    {
+      "key": "a7a68340f031fa81",
+      "url_norm": "https://bigthink.com/mini-philosophy/5-of-the-best-philosophical-tv-shows-and-movies-this-year",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 17:00 CET",
+      "published_iso": "2026-12-29T17:00:00",
+      "title_orig": "5 of the best philosophical TV shows and movies this year",
+      "title_it": "5 dei migliori programmi TV e film filosofici di quest'anno",
+      "content_hash": "a6d19d0a436f4a20",
+      "title_tokens": "best film filosofici migliori movies philosophical programmi quest shows",
+      "all_tokens": "achy alcuni apple ask baddies bbc best bit body bound cattivi chiedermi chosen ciò corpo cose divano dolorante don double due feel film filosofici guardare guardo gun horses ill john keanu kinds like malato means migliori movies myself odd philosophical piace primi programmi qualche quest ragione reason reeves scelto sentire shows significa slow sofa sparatorie strana tapping things tipi tocca traitors watch whenever wick",
+      "update_count": 0
+    },
+    {
+      "key": "b533ef363ac3b3b8",
+      "url_norm": "https://www.techmeme.com/261229/p9",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 17:00 CET",
+      "published_iso": "2026-12-29T17:00:00",
+      "title_orig": "Anthropic's Addy Osmani apologizes for Claude's \"system fingerprinting\", says its code was \"broader than it needed to be\", and vows stronger pre-release reviews (Addy Osmani/@addyosmani)",
+      "title_it": "Addy Osmani di Anthropic si scusa per il \"system fingering\" di Claude, dice che il suo codice era \"più ampio del necessario\" e promette revisioni pre-release più forti (Addy Osmani/@addyosmani)",
+      "content_hash": "fe8f6b6e83c4f639",
+      "title_tokens": "addy addyosmani ampio anthropic apologizes broader claude code codice fingering fingerprinting forti necessario needed osmani pre promette release reviews revisioni scusa stronger system vows",
+      "all_tokens": "addy addyosmani ampio anthropic apologizes app apps avremmo broader check claude code codice controllo dell digitale dire dispiace dovuto fingering fingerprinting forti impronta necessario needed osmani pre promette qualcosa release reviews revisioni scusa sistema something sorry stronger system transparent trasparenti voglio vows want",
       "update_count": 0
     }
   ]
