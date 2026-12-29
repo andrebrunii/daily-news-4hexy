@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-29 09:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Oulu punta oltre l’anno da Capitale europea: Lumo e nuovi spazi culturali](https://it.euronews.com/2026/12/29/oulu-punta-oltre-lanno-da-capitale-europea-lumo-e-nuovi-spazi-culturali)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Ispirata al South by Southwest (SXSW) di Austin, Oulu vuole che il suo periodo da Capitale europea della cultura si trasformi in un appuntamento annuale, pilastro culturale capace di attirare molti artisti e visitatori esperti di tecnologia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Australia, 'non sosteniamo l'escalation a Cuba e non vogliamo un'altra guerra'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/australia-non-sosteniamo-lescalation-a-cuba-e-non-vogliamo-unaltra-guerra_8d0ccce2-a684-4e67-b164-8494a0825349.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Premier Albanese: 'Usa principale partner e alleato, ma non siamo d'accordo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Gli anelli planetari nascono solo da un passato violento](https://bigthink.com/starts-with-a-bang/planetary-rings/)** — *(Big Think)*
+  - 📌 **Sintesi:** È stato più di 400 anni fa – nel lontano 1610 – che l’umanità ha intravisto per la prima volta gli anelli planetari. Osservando Saturno attraverso il suo primitivo telescopio, Galileo Galilei notò che c'erano delle sporgenze che uscivano da entrambi i lati del suo disco planetario: una caratteristica che paragonò alle “orecchie” che lo circondano. Entro la metà del secolo, altri astronomi come...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Uno sguardo alla scommessa dell'Ohio State su un programma di studio "AI first" che ha aggiunto più di 5 lezioni di base sull'intelligenza artificiale per ogni specializzazione, formazione sull'intelligenza artificiale per i docenti, un seminario di lancio dell'intelligenza artificiale per le matricole e altro ancora (Douglas Belkin/Wall Street Journal)](https://www.techmeme.com/261229/p1#a261229p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Douglas Belkin / Wall Street Journal: Uno sguardo alla scommessa dell'Ohio State su un programma di studio "AI first" che ha aggiunto più di 5 lezioni fondamentali sull'intelligenza artificiale per specializzazione, formazione sull'intelligenza artificiale per i docenti, un seminario di lancio dell'intelligenza artificiale per le matricole e altro ancora. Le università affermano che devono abbracciare l'intelligenza artificiale per rimanere rilevanti. Ma studenti e docenti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-29 08:00 CET`_

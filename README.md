@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 29 Dicembre 2026
 ### «Salari reali in Europa nel 2027: i Paesi dove si guadagnerà di più (e; Officina Stellare acquisisce CS Technologies e cresce nella difesa · Cosa ci aspetta nello spazio per il 2027»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-29 09:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Oulu punta oltre l’anno da Capitale europea: Lumo e nuovi spazi culturali](https://it.euronews.com/2026/12/29/oulu-punta-oltre-lanno-da-capitale-europea-lumo-e-nuovi-spazi-culturali)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Ispirata al South by Southwest (SXSW) di Austin, Oulu vuole che il suo periodo da Capitale europea della cultura si trasformi in un appuntamento annuale, pilastro culturale capace di attirare molti artisti e visitatori esperti di tecnologia.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Australia, 'non sosteniamo l'escalation a Cuba e non vogliamo un'altra guerra'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/australia-non-sosteniamo-lescalation-a-cuba-e-non-vogliamo-unaltra-guerra_8d0ccce2-a684-4e67-b164-8494a0825349.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Premier Albanese: 'Usa principale partner e alleato, ma non siamo d'accordo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Gli anelli planetari nascono solo da un passato violento](https://bigthink.com/starts-with-a-bang/planetary-rings/)** — *(Big Think)*
+  - 📌 **Sintesi:** È stato più di 400 anni fa – nel lontano 1610 – che l’umanità ha intravisto per la prima volta gli anelli planetari. Osservando Saturno attraverso il suo primitivo telescopio, Galileo Galilei notò che c'erano delle sporgenze che uscivano da entrambi i lati del suo disco planetario: una caratteristica che paragonò alle “orecchie” che lo circondano. Entro la metà del secolo, altri astronomi come...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Uno sguardo alla scommessa dell'Ohio State su un programma di studio "AI first" che ha aggiunto più di 5 lezioni di base sull'intelligenza artificiale per ogni specializzazione, formazione sull'intelligenza artificiale per i docenti, un seminario di lancio dell'intelligenza artificiale per le matricole e altro ancora (Douglas Belkin/Wall Street Journal)](https://www.techmeme.com/261229/p1#a261229p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Douglas Belkin / Wall Street Journal: Uno sguardo alla scommessa dell'Ohio State su un programma di studio "AI first" che ha aggiunto più di 5 lezioni fondamentali sull'intelligenza artificiale per specializzazione, formazione sull'intelligenza artificiale per i docenti, un seminario di lancio dell'intelligenza artificiale per le matricole e altro ancora. Le università affermano che devono abbracciare l'intelligenza artificiale per rimanere rilevanti. Ma studenti e docenti...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-29 08:00 CET`_

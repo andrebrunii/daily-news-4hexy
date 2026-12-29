@@ -680,7 +680,11 @@
     "b9b1ca4e14da21c1": "2026-12-29",
     "8e06b0c58bdf314e": "2026-12-29",
     "422572ad82c0e075": "2026-12-29",
-    "d05b8d7e0600ba63": "2026-12-29"
+    "d05b8d7e0600ba63": "2026-12-29",
+    "bc7d728841ba5708": "2026-12-29",
+    "17e324ed5692f65c": "2026-12-29",
+    "2098bddf96ae3a13": "2026-12-29",
+    "f0c1ea6d94811910": "2026-12-29"
   },
   "stories": [
     {
@@ -9248,6 +9252,58 @@
       "content_hash": "4be36637a4167bcc",
       "title_tokens": "borsa chiudono cuba europa listini pesa positivo sull",
       "all_tokens": "borsa chiudono cuba europa francoforte listini parigi pesa positivo sull",
+      "update_count": 0
+    },
+    {
+      "key": "bc7d728841ba5708",
+      "url_norm": "https://it.euronews.com/2026/12/29/oulu-punta-oltre-lanno-da-capitale-europea-lumo-e-nuovi-spazi-culturali",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 09:00 CET",
+      "published_iso": "2026-12-29T09:00:00",
+      "title_orig": "Oulu punta oltre l’anno da Capitale europea: Lumo e nuovi spazi culturali",
+      "title_it": "Oulu punta oltre l’anno da Capitale europea: Lumo e nuovi spazi culturali",
+      "content_hash": "00489d18fe1b619e",
+      "title_tokens": "capitale culturali europea lumo oulu punta spazi",
+      "all_tokens": "annuale appuntamento artisti attirare austin capace capitale cultura culturale culturali esperti europea ispirata lumo oulu periodo pilastro punta south southwest spazi sxsw tecnologia trasformi visitatori vuole",
+      "update_count": 0
+    },
+    {
+      "key": "17e324ed5692f65c",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/australia-non-sosteniamo-lescalation-a-cuba-e-non-vogliamo-unaltra-guerra_8d0ccce2-a684-4e67-b164-8494a0825349.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 09:00 CET",
+      "published_iso": "2026-12-29T09:00:00",
+      "title_orig": "Australia, 'non sosteniamo l'escalation a Cuba e non vogliamo un'altra guerra'",
+      "title_it": "Australia, 'non sosteniamo l'escalation a Cuba e non vogliamo un'altra guerra'",
+      "content_hash": "b7d47d2635a6a861",
+      "title_tokens": "australia cuba escalation guerra sosteniamo vogliamo",
+      "all_tokens": "accordo albanese alleato australia cuba escalation guerra partner premier principale siamo sosteniamo usa vogliamo",
+      "update_count": 0
+    },
+    {
+      "key": "2098bddf96ae3a13",
+      "url_norm": "https://bigthink.com/starts-with-a-bang/planetary-rings",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 09:00 CET",
+      "published_iso": "2026-12-29T09:00:00",
+      "title_orig": "Planetary rings only arise from a violent past",
+      "title_it": "Gli anelli planetari nascono solo da un passato violento",
+      "content_hash": "37f9021e7044ba43",
+      "title_tokens": "anelli arise nascono passato past planetari planetary rings violent violento",
+      "all_tokens": "1610 400 ago anelli arise astronomers astronomi attraverso both caratteristica century circondano coming disco disk ears entrambi erano feature galilei galileo glimpse got humanity intravisto lati like likened lontano looking metà mid nascono noted notò orecchie osservando paragonò passato past planetari planetario planetary primitive primitivo protrusions rings saturn saturno secolo sides sporgenze surrounding telescope telescopio umanità uscivano violent violento",
+      "update_count": 0
+    },
+    {
+      "key": "f0c1ea6d94811910",
+      "url_norm": "https://www.techmeme.com/261229/p1",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 09:00 CET",
+      "published_iso": "2026-12-29T09:00:00",
+      "title_orig": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)",
+      "title_it": "Uno sguardo alla scommessa dell'Ohio State su un programma di studio \"AI first\" che ha aggiunto più di 5 lezioni di base sull'intelligenza artificiale per ogni specializzazione, formazione sull'intelligenza artificiale per i docenti, un seminario di lancio dell'intelligenza artificiale per le matricole e altro ancora (Douglas Belkin/Wall Street Journal)",
+      "content_hash": "02b559a6c986e7dc",
+      "title_tokens": "added aggiunto artificiale base belkin bet classes core curriculum dell docenti douglas faculty formazione freshmen intelligenza journal lancio launch lezioni look major matricole ohio programma scommessa seminar seminario sguardo specializzazione street studio sull training wall",
+      "all_tokens": "abbracciare added affermano aggiunto artificial artificiale base belkin bet classes core curriculum dell docenti douglas embrace faculty fondamentali formazione freshmen intelligence intelligenza journal lancio launch lezioni look major matricole need ohio programma relevant rilevanti rimanere scommessa seminar seminario sguardo specializzazione stay street studenti students studio sull training universities università wall",
       "update_count": 0
     }
   ]
