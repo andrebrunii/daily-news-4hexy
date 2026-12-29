@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-30 00:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Romania, centinaia in vere pelli d'orso al festival degli orsi danzanti](https://it.euronews.com/video/2026/12/29/romania-centinaia-in-vere-pelli-dorso-al-festival-degli-orsi-danzanti)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Danzatori avvolti in vere pelli d'orso sfilano nel nord-est della Romania in un antico rituale che, si crede, scacci il male e porti fortuna per il nuovo anno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Nicaragua, espulso giocatore di baseball per scritta 'Viva Cuba libre' su Instagram](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/nicaragua-espulso-giocatore-di-baseball-per-scritta-viva-cuba-libre-su-instagram_1168bfb9-4ba4-4c62-9302-fe22e057f0e7.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il prima base cubano Lázaro Alonso era una delle stelle dei Gigantes de Rivas
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Google sta collaborando con l'FBI sul furto del codice Gemini 4 Carbon e Hydrogen; una fonte dice che sarebbe "difficile" ricreare i modelli dalle copie rubate (Financial Times)](https://www.techmeme.com/261229/p22#a261229p22)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Google sta collaborando con l'FBI sul furto del codice Gemini 4 Carbon and Hydrogen; una fonte afferma che i modelli sarebbero “difficili” da ricreare dalle copie rubate — Un hacker ha rubato il codice dal modello Gemini 4 Carbon, con capacità avanzate di sicurezza informatica, codifica e ragionamento scientifico
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `💶 Macro & Finanza UE` [Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed](https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-tiene-con-leuropa-in-attesa-dei-verbali-della-fed_fd8d2b86-9b14-4d05-bc95-e4d81bb17914.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** In forte calo (-4%) il gas, debole il petrolio. Ok Saipem, Eni e Unicredit, giù Cucinelli
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-29 23:00 CET`_
