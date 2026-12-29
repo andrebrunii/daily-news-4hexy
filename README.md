@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 29 Dicembre 2026
 ### «Salari reali in Europa nel 2027: i Paesi dove si guadagnerà di più (e; Officina Stellare acquisisce CS Technologies e cresce nella difesa · Gli Stati Uniti rimuovono CXMT dall'elenco delle "compagnie militari»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-29 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Slovacchia, 'nel testo Ue su Cuba neppure indicati gli Usa come responsabili'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/slovacchia-nel-testo-ue-su-cuba-neppure-indicati-gli-usa-come-responsabili_7db70247-b5d2-4ea4-8831-b539304ce22a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ministero Esteri: 'Noi respinto violazione internazionale, senza attendere Bruxelles'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇮🇹 Italia & Esteri` [Trump dice che oggi Rubio parlerà con alcuni dirigenti cubani](https://www.ilpost.it/2026/12/29/cuba-rubio-trump-colloqui/)** — *(Il Post)*
+  - 📌 **Sintesi:** Il governo cubano però nega che siano previsti colloqui; alle 16 si riunisce il Consiglio di Sicurezza dell’ONU
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `💻 Tecnologia & Cyber` [Uno sguardo al futuro sulle notizie sanitarie da tenere d'occhio nel 2027 dopo un anno brutale con RFK Jr.](https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** C'è molto da aspettarsi, nonostante l'agenda anti-vaccini di RFK Jr..
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💶 Macro & Finanza UE` [Consob contro l'abusivismo finanziario, nel 2026 record oscuramenti siti](https://www.ansa.it/sito/notizie/economia/2026/12/29/consob-contro-labusivismo-finanziario-nel-2026-record-oscuramenti-siti_6684605b-c451-45e4-970e-242bab4eb0f7.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Raddoppiati negli ultimi due anni. Interventi anche sulle cripto-attività
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-29 14:00 CET`_

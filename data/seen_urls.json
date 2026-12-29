@@ -704,7 +704,11 @@
     "617156c44c786abf": "2026-12-29",
     "a672b960a41eb5f2": "2026-12-29",
     "0e159d346c84c685": "2026-12-29",
-    "f6371babbac3c321": "2026-12-29"
+    "f6371babbac3c321": "2026-12-29",
+    "469e888cb7f789e4": "2026-12-29",
+    "d56a6dc4bc340e07": "2026-12-29",
+    "66f7ede20233104b": "2026-12-29",
+    "c28fa3101de07df6": "2026-12-29"
   },
   "stories": [
     {
@@ -9571,6 +9575,71 @@
       "content_hash": "43416cf143b42e25",
       "title_tokens": "2028 autonomi autonomous battaglia battlefield bloomberg branca branch campo dan dell drench drones droni end fine force forza fourth ground idf inzupperà israel israele milione naval navali plus presenta quarta robotica robotics terrestri unveils vehicles veicoli williams",
       "all_tokens": "2028 announced annunciato autonomi autonomous battaglia battlefield bloomberg branca branch campo dan dell dovrebbe drench drones droni ease end expected facilitare field fine fino force forza fourth ground idf inzuppare inzupperà israel israele lancio launch milione million naval navali plus presenta quarta quarto ramo robotica robotics schierare svela terrestri unveils vehicles veicoli williams",
+      "update_count": 0
+    },
+    {
+      "key": "f6371babbac3c321",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-leuropa-resiste-future-usa-in-rosso-milano-005_5639efb2-b5d1-46a0-916c-52ae68347364.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 14:00 CET",
+      "published_iso": "2026-12-29T14:00:00",
+      "title_orig": "Borsa: l'Europa resiste, future Usa in rosso, Milano +0,05%",
+      "title_it": "Borsa: l'Europa resiste, future Usa in rosso, Milano +0,05%",
+      "content_hash": "bdcb05943297028f",
+      "title_tokens": "borsa europa future milano resiste rosso usa",
+      "all_tokens": "106 borsa europa future gas greggio inverte milano punti rallenta resiste rosso rotta sale spread usa",
+      "update_count": 0
+    },
+    {
+      "key": "469e888cb7f789e4",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/slovacchia-nel-testo-ue-su-cuba-neppure-indicati-gli-usa-come-responsabili_7db70247-b5d2-4ea4-8831-b539304ce22a.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 15:00 CET",
+      "published_iso": "2026-12-29T15:00:00",
+      "title_orig": "Slovacchia, 'nel testo Ue su Cuba neppure indicati gli Usa come responsabili'",
+      "title_it": "Slovacchia, 'nel testo Ue su Cuba neppure indicati gli Usa come responsabili'",
+      "content_hash": "a22a1d5ca0ef20bc",
+      "title_tokens": "cuba indicati neppure responsabili slovacchia testo usa",
+      "all_tokens": "attendere bruxelles cuba esteri indicati internazionale ministero neppure noi respinto responsabili slovacchia testo usa violazione",
+      "update_count": 0
+    },
+    {
+      "key": "d56a6dc4bc340e07",
+      "url_norm": "https://www.ilpost.it/2026/12/29/cuba-rubio-trump-colloqui",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 15:00 CET",
+      "published_iso": "2026-12-29T15:00:00",
+      "title_orig": "Trump dice che oggi Rubio parlerà con alcuni dirigenti cubani",
+      "title_it": "Trump dice che oggi Rubio parlerà con alcuni dirigenti cubani",
+      "content_hash": "14a5698212ac15e1",
+      "title_tokens": "alcuni cubani dirigenti parlerà rubio trump",
+      "all_tokens": "alcuni colloqui consiglio cubani cubano dell dirigenti governo nega onu parlerà però previsti riunisce rubio siano sicurezza trump",
+      "update_count": 0
+    },
+    {
+      "key": "66f7ede20233104b",
+      "url_norm": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 15:00 CET",
+      "published_iso": "2026-12-29T15:00:00",
+      "title_orig": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "title_it": "Uno sguardo al futuro sulle notizie sanitarie da tenere d'occhio nel 2027 dopo un anno brutale con RFK Jr.",
+      "content_hash": "ba8a92548e65cf90",
+      "title_tokens": "2027 ahead brutal brutale futuro health look notizie occhio rfk sanitarie sguardo tenere watch",
+      "all_tokens": "2027 agenda ahead anti aspettarsi brutal brutale despite forward futuro health look nonostante notizie occhio plenty rfk sanitarie sguardo tenere vaccine vaccini watch",
+      "update_count": 0
+    },
+    {
+      "key": "c28fa3101de07df6",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/29/consob-contro-labusivismo-finanziario-nel-2026-record-oscuramenti-siti_6684605b-c451-45e4-970e-242bab4eb0f7.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 15:00 CET",
+      "published_iso": "2026-12-29T15:00:00",
+      "title_orig": "Consob contro l'abusivismo finanziario, nel 2026 record oscuramenti siti",
+      "title_it": "Consob contro l'abusivismo finanziario, nel 2026 record oscuramenti siti",
+      "content_hash": "781aaaccdb1f6caa",
+      "title_tokens": "2026 abusivismo consob finanziario oscuramenti record siti",
+      "all_tokens": "2026 abusivismo attività consob cripto due finanziario interventi oscuramenti raddoppiati record siti ultimi",
       "update_count": 0
     }
   ]
