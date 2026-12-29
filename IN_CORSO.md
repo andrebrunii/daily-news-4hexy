@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-29 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Putin smentisce drone russo in Polonia, 'Stubb lo comunichi a Varsavia'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/putin-smentisce-drone-russo-in-polonia-stubb-lo-comunichi-a-varsavia_f102a34f-88f8-4edd-ae0a-4228d943ef91.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Per il presidente russo, il drone mirava a un obiettivo nella regione ucraina di Rivne
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🏦 Mercati Globali` [I futures S&P 500 scivolano dopo che le principali medie hanno dato il via all'ultima settimana di negoziazione del 2026 con una nota perdente: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I tre indici principali hanno chiuso le contrattazioni di lunedì in ribasso, iniziando una settimana ridotta alle festività in territorio negativo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Ferrovie, inaugurazione nodo di Genova sestuplicato a fine gennaio](https://www.ansa.it/sito/notizie/economia/2026/12/28/ferrovie-inaugurazione-nodo-di-genova-sestuplicato-a-fine-gennaio_03dabcaf-5339-4070-8360-6d964b89f0ff.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Lo ha annunciato il presidente della Regione Liguria, Marco Bucci
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🏦 Mercati Globali` [Gli investitori statunitensi raddoppiano sui mercati di previsione nazionali dopo le perdite normative in India](https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Gli investitori statunitensi, che hanno subito un duro colpo normativo dopo aver finanziato le società indiane di gioco online, stanno ora sostenendo i mercati di previsione nazionali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-29 00:00 CET`_

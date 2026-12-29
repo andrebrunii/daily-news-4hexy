@@ -648,7 +648,11 @@
     "4693cce0019420db": "2026-12-29",
     "d1d730ac26aeb0bc": "2026-12-29",
     "24cd6a3592f7c2c5": "2026-12-29",
-    "b6e774b24ba9c9ed": "2026-12-29"
+    "b6e774b24ba9c9ed": "2026-12-29",
+    "0cde6a7bf5e1f4ca": "2026-12-29",
+    "855644e5d2dd7251": "2026-12-29",
+    "ebb854737cbbf734": "2026-12-29",
+    "f38e1e0c23596cf9": "2026-12-29"
   },
   "stories": [
     {
@@ -8800,6 +8804,58 @@
       "content_hash": "25a6b92bc45983b1",
       "title_tokens": "2028 2029 bucci fine inizio primo terzo treno valico",
       "all_tokens": "2027 2028 2029 bucci cantieri fine gennaio inizio primo ripartiranno terzo treno valico",
+      "update_count": 0
+    },
+    {
+      "key": "0cde6a7bf5e1f4ca",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/putin-smentisce-drone-russo-in-polonia-stubb-lo-comunichi-a-varsavia_f102a34f-88f8-4edd-ae0a-4228d943ef91.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 01:00 CET",
+      "published_iso": "2026-12-29T01:00:00",
+      "title_orig": "Putin smentisce drone russo in Polonia, 'Stubb lo comunichi a Varsavia'",
+      "title_it": "Putin smentisce drone russo in Polonia, 'Stubb lo comunichi a Varsavia'",
+      "content_hash": "3fda41e95a57ed8f",
+      "title_tokens": "comunichi drone polonia putin russo smentisce stubb varsavia",
+      "all_tokens": "comunichi drone mirava obiettivo polonia presidente putin regione rivne russo smentisce stubb ucraina varsavia",
+      "update_count": 0
+    },
+    {
+      "key": "855644e5d2dd7251",
+      "url_norm": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 01:00 CET",
+      "published_iso": "2026-12-29T01:00:00",
+      "title_orig": "S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates",
+      "title_it": "I futures S&P 500 scivolano dopo che le principali medie hanno dato il via all'ultima settimana di negoziazione del 2026 con una nota perdente: aggiornamenti in tempo reale",
+      "content_hash": "022cf4dcd7d9f57a",
+      "title_tokens": "2026 500 aggiornamenti averages dato final futures kick live losing major medie negoziazione nota note perdente principali reale scivolano settimana slip tempo trading ultima updates",
+      "all_tokens": "2026 500 aggiornamenti averages beginning chiuso contrattazioni dato ended festività final futures holiday indexes indici iniziando kick live losing lower lunedì major medie monday negative negativo negoziazione nota note perdente principali reale ribasso ridotta scivolano settimana shortened slip tempo territorio territory three trading tre ultima updates",
+      "update_count": 0
+    },
+    {
+      "key": "ebb854737cbbf734",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/ferrovie-inaugurazione-nodo-di-genova-sestuplicato-a-fine-gennaio_03dabcaf-5339-4070-8360-6d964b89f0ff.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 01:00 CET",
+      "published_iso": "2026-12-29T01:00:00",
+      "title_orig": "Ferrovie, inaugurazione nodo di Genova sestuplicato a fine gennaio",
+      "title_it": "Ferrovie, inaugurazione nodo di Genova sestuplicato a fine gennaio",
+      "content_hash": "4afddbd696412ff7",
+      "title_tokens": "ferrovie fine gennaio genova inaugurazione nodo sestuplicato",
+      "all_tokens": "annunciato bucci ferrovie fine gennaio genova inaugurazione liguria marco nodo presidente regione sestuplicato",
+      "update_count": 0
+    },
+    {
+      "key": "f38e1e0c23596cf9",
+      "url_norm": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 01:00 CET",
+      "published_iso": "2026-12-29T01:00:00",
+      "title_orig": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "title_it": "Gli investitori statunitensi raddoppiano sui mercati di previsione nazionali dopo le perdite normative in India",
+      "content_hash": "10541f1dcb3839cb",
+      "title_tokens": "domestic double down india investitori investors losses markets mercati nazionali normative perdite prediction previsione raddoppiano regulatory statunitensi",
+      "all_tokens": "aver backing blow colpo companies dealt domestic double down duro finanziato funding gaming gioco india indian indiane instead investitori investors losses markets mercati nazionali normative normativo online perdite prediction previsione raddoppiano regulatory società sostenendo stanno statunitensi subito",
       "update_count": 0
     }
   ]
