@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Martedì 29 Dicembre 2026
 ### «Salari reali in Europa nel 2027: i Paesi dove si guadagnerà di più (e; Officina Stellare acquisisce CS Technologies e cresce nella difesa · Gli Stati Uniti rimuovono CXMT dall'elenco delle "compagnie militari»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-29 14:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Irem, minibond da 10 milioni per crescere sui mercati internazionali](https://www.ilsole24ore.com/art/ART_Irem-AJvj3ozC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Nuovi impianti, macchinari avanzati, infrastrutture industriali in Sicilia e all’estero. Irem, storico gruppo industriale siracusano specializzato nella realizzazione di impianti industriali, accelera sul piano di sviluppo 2026-2029 attraverso l’emissione di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🇪🇺 Cronaca Europea` [Legge di Bilancio 2027 approvata in Senato: ci sono il taglio Irpef, le pensioni a 64 anni e il bonus famiglia](https://it.euronews.com/2026/12/29/legge-di-bilancio-2027-approvata-in-senato-ci-sono-il-taglio-irpef-le-pensioni-a-64-anni-e)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il Senato approva definitivamente la manovra 2027 da 26 miliardi di euro con 107 voti favorevoli e 60 contrari. Tra le principali misure, taglio dell'Irpef, pensione anticipata con Quota 64, agevolazioni per giovani e famiglie, esenzione dal bollo auto e nuove procedure per i condoni edilizi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[3] `🤖 IA & Frontiera Tech` [Israele presenta una forza robotica come quarta branca dell'IDF che "inzupperà il campo di battaglia" con veicoli terrestri e navali autonomi, oltre a 1 milione di droni, entro la fine del 2028 (Dan Williams/Bloomberg)](https://www.techmeme.com/261229/p4#a261229p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dan Williams / Bloomberg: Israele svela una forza robotica come quarto ramo dell'IDF per "inzuppare il campo di battaglia" con veicoli terrestri e navali autonomi, oltre a 1 milione di droni, entro la fine del 2028 - Israele ha annunciato il lancio di una forza robotica che dovrebbe schierare fino a un milione di droni entro il 2028 per facilitare...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Borsa: l'Europa resiste, future Usa in rosso, Milano +0,05%](https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-leuropa-resiste-future-usa-in-rosso-milano-005_5639efb2-b5d1-46a0-916c-52ae68347364.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-28 11:00 CET).
+  - 📌 **Sintesi:** Rallenta il greggio e inverte la rotta il gas. Lo spread sale a 106,8 punti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-29 13:00 CET`_

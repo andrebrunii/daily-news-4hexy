@@ -700,7 +700,11 @@
     "4dde1eb8f7812fa6": "2026-12-29",
     "5d38e55793ab657e": "2026-12-29",
     "e90f76ffaeba14f2": "2026-12-29",
-    "0aa2adea141a154a": "2026-12-29"
+    "0aa2adea141a154a": "2026-12-29",
+    "617156c44c786abf": "2026-12-29",
+    "a672b960a41eb5f2": "2026-12-29",
+    "0e159d346c84c685": "2026-12-29",
+    "f6371babbac3c321": "2026-12-29"
   },
   "stories": [
     {
@@ -8181,15 +8185,15 @@
     {
       "key": "3a199b8fe9a4ce21",
       "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-leuropa-resiste-dopo-lattacco-usa-a-cuba-milano-025_57c0815c-25a3-415d-a3e8-619a8b1b8a42.html",
-      "date": "2026-12-28",
-      "published_at": "2026-12-28 11:00 CET",
-      "published_iso": "2026-12-28T11:00:00",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 14:00 CET",
+      "published_iso": "2026-12-29T14:00:00",
       "title_orig": "Borsa: l'Europa resiste dopo l'attacco Usa a Cuba, Milano +0,25%",
-      "title_it": "Borsa: l'Europa resiste dopo l'attacco Usa a Cuba, Milano +0,25%",
-      "content_hash": "b620b94e47faa764",
-      "title_tokens": "attacco borsa cuba europa milano resiste usa",
-      "all_tokens": "attacco balzo borsa chiusa cuba dollaro europa festività future londra milano resiste rosso usa",
-      "update_count": 0
+      "title_it": "Borsa: l'Europa resiste, future Usa in rosso, Milano +0,05%",
+      "content_hash": "bdcb05943297028f",
+      "title_tokens": "attacco borsa cuba europa future milano resiste rosso usa",
+      "all_tokens": "106 attacco balzo borsa chiusa cuba dollaro europa festività future gas greggio inverte londra milano punti rallenta resiste rosso rotta sale spread usa",
+      "update_count": 1
     },
     {
       "key": "768e360bb47ab1d7",
@@ -9528,6 +9532,45 @@
       "content_hash": "8a69c8ec0b5c49f0",
       "title_tokens": "30m app apple artificiale bloomberg capital chat chinese cinese companion content contenuti dollari doubling fonti guidata intelligenza led miliardo milioni natura october ottobre raccolto raddoppiando raised removed rimosso sessuale sexual sources tipsy valuation valutazione",
       "all_tokens": "30m app apple artificiale basata billion bloomberg capital causa chat chinese cinese companion content contenuti dollari doubled doubling due finanziamento fonti funding guidata intelligenza led miliardo milioni nata natura october ottobre portandola raccolto raddoppiando raddoppiato raised removed rimosso round sessuale sexual sources sull tipsy valuation valutazione",
+      "update_count": 0
+    },
+    {
+      "key": "617156c44c786abf",
+      "url_norm": "https://www.ilsole24ore.com/art/art_irem-ajvj3ozc",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 14:00 CET",
+      "published_iso": "2026-12-29T14:00:00",
+      "title_orig": "Irem, minibond da 10 milioni per crescere sui mercati internazionali",
+      "title_it": "Irem, minibond da 10 milioni per crescere sui mercati internazionali",
+      "content_hash": "4fb76bedd59ac034",
+      "title_tokens": "crescere internazionali irem mercati milioni minibond",
+      "all_tokens": "2026 2029 accelera attraverso avanzati crescere emissione estero gruppo impianti industriale industriali infrastrutture internazionali irem macchinari mercati milioni minibond piano realizzazione sicilia siracusano specializzato storico sviluppo",
+      "update_count": 0
+    },
+    {
+      "key": "a672b960a41eb5f2",
+      "url_norm": "https://it.euronews.com/2026/12/29/legge-di-bilancio-2027-approvata-in-senato-ci-sono-il-taglio-irpef-le-pensioni-a-64-anni-e",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 14:00 CET",
+      "published_iso": "2026-12-29T14:00:00",
+      "title_orig": "Legge di Bilancio 2027 approvata in Senato: ci sono il taglio Irpef, le pensioni a 64 anni e il bonus famiglia",
+      "title_it": "Legge di Bilancio 2027 approvata in Senato: ci sono il taglio Irpef, le pensioni a 64 anni e il bonus famiglia",
+      "content_hash": "3c885ded7fbc94a5",
+      "title_tokens": "2027 approvata bilancio bonus famiglia irpef legge pensioni senato taglio",
+      "all_tokens": "107 2027 agevolazioni anticipata approva approvata auto bilancio bollo bonus condoni contrari definitivamente dell edilizi esenzione euro famiglia famiglie favorevoli giovani irpef legge manovra miliardi misure pensione pensioni principali procedure quota senato taglio voti",
+      "update_count": 0
+    },
+    {
+      "key": "0e159d346c84c685",
+      "url_norm": "https://www.techmeme.com/261229/p4",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 14:00 CET",
+      "published_iso": "2026-12-29T14:00:00",
+      "title_orig": "Israel unveils a robotics force as the IDF's fourth branch to \"drench the battlefield\" with autonomous ground and naval vehicles, plus 1M drones, by end-2028 (Dan Williams/Bloomberg)",
+      "title_it": "Israele presenta una forza robotica come quarta branca dell'IDF che \"inzupperà il campo di battaglia\" con veicoli terrestri e navali autonomi, oltre a 1 milione di droni, entro la fine del 2028 (Dan Williams/Bloomberg)",
+      "content_hash": "43416cf143b42e25",
+      "title_tokens": "2028 autonomi autonomous battaglia battlefield bloomberg branca branch campo dan dell drench drones droni end fine force forza fourth ground idf inzupperà israel israele milione naval navali plus presenta quarta robotica robotics terrestri unveils vehicles veicoli williams",
+      "all_tokens": "2028 announced annunciato autonomi autonomous battaglia battlefield bloomberg branca branch campo dan dell dovrebbe drench drones droni ease end expected facilitare field fine fino force forza fourth ground idf inzuppare inzupperà israel israele lancio launch milione million naval navali plus presenta quarta quarto ramo robotica robotics schierare svela terrestri unveils vehicles veicoli williams",
       "update_count": 0
     }
   ]
