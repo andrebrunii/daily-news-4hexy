@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 29 Dicembre 2026
-### «Gli Stati Uniti hanno bombardato Cuba; Díaz-Canel, 'non attaccheremo mai gli Usa ma non rinunciamo a diritto · Cosa ci aspetta nello spazio per il 2027»
+### «Sheinbaum esclude segnali di un intervento Usa in Messico; Gli Stati Uniti hanno bombardato Cuba · Cosa ci aspetta nello spazio per il 2027»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-29 02:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Kashmir, la nevicata più intensa del decennio blocca viaggi e servizi](https://it.euronews.com/video/2026/12/28/kashmir-la-nevicata-piu-intensa-del-decennio-blocca-viaggi-e-servizi)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Le abbondanti nevicate a Srinagar, nel Kashmir amministrato dall'India, hanno danneggiato veicoli e una houseboat, interrotto l'elettricità e bloccato turisti e residenti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[2] `🌍 Geopolitica & Mondo` [Sheinbaum esclude segnali di un intervento Usa in Messico](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/sheinbaum-esclude-segnali-di-un-intervento-usa-in-messico_7a91c5d3-bf64-4893-b82b-7a549c1e5ec0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Nessuna allerta dopo il raid a Cuba, prosegue il dialogo sulla sicurezza
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Tokyo, apertura in rialzo (+0,77%)](https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-tokyo-apertura-in-rialzo-077_74ebd2d0-bf63-457b-b638-f0c49bf8b424.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Tecnologia in recupero e yen debole sostengono il listino
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Rein Security afferma di essere stata in grado di manipolare l'assistente Health AI di Amazon per identificare le vulnerabilità nel suo codice utilizzando istruzioni di base; Amazon ha implementato correzioni (Financial Times)](https://www.techmeme.com/261228/p22#a261228p22)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Rein Security afferma di essere stata in grado di manipolare l'assistente Health AI di Amazon per identificare le vulnerabilità nel suo codice utilizzando istruzioni di base; Amazon ha implementato correzioni: i ricercatori sono stati in grado di manipolare lo strumento per identificare le vulnerabilità nel suo codice che potrebbero essere sfruttate dagli hacker
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-29 01:00 CET`_
