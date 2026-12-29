@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-29 07:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [I democratici spingono le misure delle potenze di guerra dopo gli attacchi di Trump a Cuba](https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** I più importanti democratici affermano di essere insoddisfatti della giustificazione degli attacchi da parte dell’amministrazione Trump e hanno minacciato di frenare i finanziamenti militari.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇪🇺 Cronaca Europea` [Salari reali in Europa nel 2027: i Paesi dove si guadagnerà di più (e di meno), Italia ultima](https://it.euronews.com/2026/12/29/salari-reali-in-europa-nel-2027-i-paesi-dove-si-guadagnera-di-piu-e-di-meno)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Nel 2027 i lavoratori in Europa possono aspettarsi salari più alti. Ma, secondo le ultime previsioni della Commissione europea, l’aumento dei prezzi assorbirà gran parte di questi benefici, con forti differenze tra i 27 Paesi membri
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💶 Macro & Finanza UE` [Lo spread tra Btp e Bund chiude stabile a 105,8 punti base](https://www.ansa.it/sito/notizie/economia/2026/12/28/lo-spread-tra-btp-e-bund-chiude-stabile-a-1058-punti-base_efac50a6-0fe8-478a-801a-885819d58750.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il rendimento del decennale italiano in calo al 4,31 per cento
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🔭 Ricerca & Spazio` [Un minerale comune può contenere la chiave per arrestare l’infiammazione intestinale](https://www.sciencedaily.com/releases/2026/12/261222065119.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I ricercatori hanno scoperto che il selenio aiuta ad attivare un interruttore biologico che consente al sistema immunitario di risolvere l’infiammazione e ripristinare la salute dei tessuti. La svolta potrebbe portare a trattamenti più mirati per le malattie infiammatorie intestinali e altre condizioni infiammatorie croniche.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-29 06:00 CET`_

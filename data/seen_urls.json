@@ -672,7 +672,11 @@
     "b5d787f1dd46db70": "2026-12-29",
     "a5567ec3b11724eb": "2026-12-29",
     "5fe8dbbe39248262": "2026-12-29",
-    "d432c87d24c77768": "2026-12-29"
+    "d432c87d24c77768": "2026-12-29",
+    "6fc7459b27862923": "2026-12-29",
+    "58a47f16ee85f3b9": "2026-12-29",
+    "ba486d7ff24d6def": "2026-12-29",
+    "7238c2990ec39fb4": "2026-12-29"
   },
   "stories": [
     {
@@ -9136,6 +9140,58 @@
       "content_hash": "100255d0e2c73520",
       "title_tokens": "cosmic cosmica dark distorsioni distortions light luce materia matter oscura potrebbero smascherare strane strange unmask",
       "all_tokens": "aiutare astrofisici astrophysicists cosmic cosmica cosmici dark dell developed distant distanti distorsioni distortions findings fingerprints gravitational gravitazionale groundbreaking help hidden impronte invisibile invisible lasciare leave lensing lente light like luce materia matter misteriosa mostrano mysterious nascoste natura nature objects oggetti ondulata oscura potrebbe potrebbero proveniente reveal rivelare rivoluzionarie scoperte showing simulations simulazioni smascherare strane strange suggeriscono suggest sviluppato true universe universo unmask vera wave",
+      "update_count": 0
+    },
+    {
+      "key": "6fc7459b27862923",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 07:00 CET",
+      "published_iso": "2026-12-29T07:00:00",
+      "title_orig": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "title_it": "I democratici spingono le misure delle potenze di guerra dopo gli attacchi di Trump a Cuba",
+      "content_hash": "63bf558c37b440ff",
+      "title_tokens": "attacchi cuba democratici democrats guerra measure misure potenze powers push spingono strikes trump war",
+      "all_tokens": "administration affermano amministrazione attacchi cuba curb dell democratici democrats finanziamenti frenare funding giustificazione guerra importanti insoddisfatti justification measure militari military minacciato misure potenze powers push spingono strikes threatened top trump unsatisfied war",
+      "update_count": 0
+    },
+    {
+      "key": "58a47f16ee85f3b9",
+      "url_norm": "https://it.euronews.com/2026/12/29/salari-reali-in-europa-nel-2027-i-paesi-dove-si-guadagnera-di-piu-e-di-meno",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 07:00 CET",
+      "published_iso": "2026-12-29T07:00:00",
+      "title_orig": "Salari reali in Europa nel 2027: i Paesi dove si guadagnerà di più (e di meno), Italia ultima",
+      "title_it": "Salari reali in Europa nel 2027: i Paesi dove si guadagnerà di più (e di meno), Italia ultima",
+      "content_hash": "58a13c08c9f14df9",
+      "title_tokens": "2027 dove europa guadagnerà italia meno paesi reali salari ultima",
+      "all_tokens": "2027 alti aspettarsi assorbirà aumento benefici commissione differenze dove europa europea forti gran guadagnerà italia lavoratori membri meno paesi previsioni prezzi reali salari ultima ultime",
+      "update_count": 0
+    },
+    {
+      "key": "ba486d7ff24d6def",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lo-spread-tra-btp-e-bund-chiude-stabile-a-1058-punti-base_efac50a6-0fe8-478a-801a-885819d58750.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 07:00 CET",
+      "published_iso": "2026-12-29T07:00:00",
+      "title_orig": "Lo spread tra Btp e Bund chiude stabile a 105,8 punti base",
+      "title_it": "Lo spread tra Btp e Bund chiude stabile a 105,8 punti base",
+      "content_hash": "65ee7d6356842899",
+      "title_tokens": "105 base btp bund chiude punti spread stabile",
+      "all_tokens": "105 base btp bund calo cento chiude decennale italiano punti rendimento spread stabile",
+      "update_count": 0
+    },
+    {
+      "key": "7238c2990ec39fb4",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 07:00 CET",
+      "published_iso": "2026-12-29T07:00:00",
+      "title_orig": "A common mineral may hold the key to shutting down gut inflammation",
+      "title_it": "Un minerale comune può contenere la chiave per arrestare l’infiammazione intestinale",
+      "content_hash": "9ae1487d0c7f4fff",
+      "title_tokens": "arrestare chiave common comune contenere down gut hold infiammazione inflammation intestinale key mineral minerale shutting",
+      "all_tokens": "activate aiuta arrestare attivare biological biologico bowel breakthrough chiave chronic common comune conditions condizioni consente contenere croniche discovered disease down enables gut health helps hold immune immunitario infiammatorie infiammazione inflammation inflammatory interruttore intestinale intestinali key lead malattie mineral minerale mirati portare potrebbe researchers resolve restore ricercatori ripristinare risolvere salute scoperto selenio selenium shutting sistema svolta switch system targeted tessuti tissue trattamenti treatments",
       "update_count": 0
     }
   ]
