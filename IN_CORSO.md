@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Martedì 29 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--29-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-29 11:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Cuba, UE chiede moderazione: Slovacchia non approva, dichiarazione a 26](https://it.euronews.com/2026/12/29/cuba-ue-chiede-moderazione-slovacchia-non-approva-dichiarazione-a-26)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** I 26 Paesi UE chiedono moderazione sugli attacchi contro Cuba dopo il veto della Slovacchia a una dichiarazione congiunta. Disaccordo tra gli Stati membri anche a parlare di violazione del diritto internazionale da parte degli Stati Uniti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Residenti cubani, 'costretti a partecipare alla protesta anti-Usa'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/residenti-cubani-costretti-a-partecipare-alla-protesta-anti-usa_f3043a6e-846e-44cc-8b18-9f95c52e7ba4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La denuncia sui social: 'Pressing del governo per garantire un'ampia presenza'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `💶 Macro & Finanza UE` [Confcooperative, spesa cenoni vale 2,75 miliardi](https://www.ansa.it/sito/notizie/economia/2026/12/29/confcooperative-spesa-cenoni-vale-275-miliardi_8719de64-faa6-449c-97ac-78f64988e654.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Spesa sale del 10%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [Il codice sorgente di Windows 3.1 sembra essere trapelato su Internet Archive; gli sviluppatori dicono che è la versione di Microsoft del marzo 1992 e hanno compilato una build per MS-DOS (Yuval Goel/Notebookcheck)](https://www.techmeme.com/261229/p2#a261229p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Yuval Goel / Notebookcheck: Il codice sorgente di Windows 3.1 sembra essere trapelato nell'Internet Archive; gli sviluppatori affermano che si tratta della versione di Microsoft del marzo 1992 e hanno compilato una build per MS-DOS: più di 34 anni dopo il suo lancio, il codice sorgente originale di Windows 3.1 di Microsoft è emerso su Internet Archive all'interno di un vecchio dump di CD IBM OS/2.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-29 10:00 CET`_

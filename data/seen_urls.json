@@ -688,7 +688,11 @@
     "eb4da0d3ce02c2bd": "2026-12-29",
     "2353d3d1edf16e50": "2026-12-29",
     "256ce4b8a496cdd8": "2026-12-29",
-    "aca9334381023bee": "2026-12-29"
+    "aca9334381023bee": "2026-12-29",
+    "e77e745a4c67bfd4": "2026-12-29",
+    "235f048ad47cbca4": "2026-12-29",
+    "9b423c0f79e8ff5a": "2026-12-29",
+    "72e26bcedcbf21b8": "2026-12-29"
   },
   "stories": [
     {
@@ -9360,6 +9364,58 @@
       "content_hash": "030b96e560bb9358",
       "title_tokens": "agosto appeals appello august causa chinese cinesi citando citing compagnie companies corte court cxmt dall earlier elenco inizio list militari military pentagon pentagono quest removes reuters rimuovono ruling sentenza sued uniti",
       "all_tokens": "accusate accused agosto aiding aiutare appeals appello august causa china chinese chip chipmaker cinese cinesi citando citing compagnie companies corte court cxmt dall earlier elenco esercito inizio list memoria memory militari military pentagon pentagono produttore quest removes removing reuters rimuovendo rimuovono ruling sentenza società stanno sued uniti",
+      "update_count": 0
+    },
+    {
+      "key": "e77e745a4c67bfd4",
+      "url_norm": "https://it.euronews.com/2026/12/29/cuba-ue-chiede-moderazione-slovacchia-non-approva-dichiarazione-a-26",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 11:00 CET",
+      "published_iso": "2026-12-29T11:00:00",
+      "title_orig": "Cuba, UE chiede moderazione: Slovacchia non approva, dichiarazione a 26",
+      "title_it": "Cuba, UE chiede moderazione: Slovacchia non approva, dichiarazione a 26",
+      "content_hash": "78ecd617291a137f",
+      "title_tokens": "approva chiede cuba dichiarazione moderazione slovacchia",
+      "all_tokens": "approva attacchi chiede chiedono congiunta cuba dichiarazione diritto disaccordo internazionale membri moderazione paesi parlare slovacchia uniti veto violazione",
+      "update_count": 0
+    },
+    {
+      "key": "235f048ad47cbca4",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/residenti-cubani-costretti-a-partecipare-alla-protesta-anti-usa_f3043a6e-846e-44cc-8b18-9f95c52e7ba4.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 11:00 CET",
+      "published_iso": "2026-12-29T11:00:00",
+      "title_orig": "Residenti cubani, 'costretti a partecipare alla protesta anti-Usa'",
+      "title_it": "Residenti cubani, 'costretti a partecipare alla protesta anti-Usa'",
+      "content_hash": "974dc7fcd1444e87",
+      "title_tokens": "anti costretti cubani partecipare protesta residenti usa",
+      "all_tokens": "ampia anti costretti cubani denuncia garantire governo partecipare presenza pressing protesta residenti social usa",
+      "update_count": 0
+    },
+    {
+      "key": "9b423c0f79e8ff5a",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/29/confcooperative-spesa-cenoni-vale-275-miliardi_8719de64-faa6-449c-97ac-78f64988e654.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 11:00 CET",
+      "published_iso": "2026-12-29T11:00:00",
+      "title_orig": "Confcooperative, spesa cenoni vale 2,75 miliardi",
+      "title_it": "Confcooperative, spesa cenoni vale 2,75 miliardi",
+      "content_hash": "7406a6c7939ec201",
+      "title_tokens": "cenoni confcooperative miliardi spesa vale",
+      "all_tokens": "cenoni confcooperative miliardi sale spesa vale",
+      "update_count": 0
+    },
+    {
+      "key": "72e26bcedcbf21b8",
+      "url_norm": "https://www.techmeme.com/261229/p2",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 11:00 CET",
+      "published_iso": "2026-12-29T11:00:00",
+      "title_orig": "Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)",
+      "title_it": "Il codice sorgente di Windows 3.1 sembra essere trapelato su Internet Archive; gli sviluppatori dicono che è la versione di Microsoft del marzo 1992 e hanno compilato una build per MS-DOS (Yuval Goel/Notebookcheck)",
+      "content_hash": "36f427e30fe85083",
+      "title_tokens": "1992 archive build code codice compilato compiled developers dos goel internet leaked march marzo microsoft notebookcheck release seems sembra sorgente source sviluppatori trapelato versione windows yuval",
+      "all_tokens": "1992 affermano archive build code codice compilato compiled developers dos dump emerso goel ibm inside internet interno lancio launch leaked march marzo microsoft nell notebookcheck original release seems sembra sorgente source surfaced sviluppatori trapelato tratta vecchio versione windows yuval",
       "update_count": 0
     }
   ]
