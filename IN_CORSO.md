@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,24 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-29 23:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Gli Stati Uniti difendono l’attacco a Cuba dopo le feroci critiche di Cina e Russia alla riunione d’emergenza delle Nazioni Unite](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-28 22:00 CET).
+  - 📌 **Sintesi:** Il segretario generale delle Nazioni Unite António Guterres ha accusato gli Stati Uniti di aver violato il diritto internazionale con l’attacco.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌍 Geopolitica & Mondo` [In Brasile governo avvia procedura per contromisure commerciali contro l'Ue](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/in-brasile-governo-avvia-procedura-per-contromisure-commerciali-contro-lue_5c19f2b1-5c47-431d-b020-e26cbbe16e63.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Nel mirino le restrizioni su esportazioni di pollame e miele e le norme su antimicrobici
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [L’S&P 500 registra perdite consecutive mentre i rendimenti dei titoli del Tesoro a lungo termine salgono](https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-29 01:00 CET).
+  - 📌 **Sintesi:** Martedì le azioni statunitensi sono scese, mentre i rendimenti dei titoli del Tesoro sono saliti mentre gli investitori si preparavano a concludere l’ultima settimana di negoziazione del 2026.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [I ricercatori descrivono in dettaglio un bug glibc vecchio di 26 anni, ora corretto, che consente agli utenti locali di sfruttare la codifica del testo UTF-7 per ottenere il root sulle principali distribuzioni Linux senza password (glib*hit)](https://www.techmeme.com/261229/p19#a261229p19)** — *(Techmeme)*
+  - 📌 **Sintesi:** glib*hit: I ricercatori descrivono in dettaglio un bug di glibc vecchio di 26 anni, ora corretto, che consente agli utenti locali di sfruttare la codifica del testo UTF-7 per ottenere il root sulle principali distribuzioni Linux senza password. Per 26 anni, qualsiasi utente sulla maggior parte dei sistemi Linux ha potuto scegliere il set di caratteri utilizzato da su per i suoi messaggi di errore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-29 22:00 CET`_

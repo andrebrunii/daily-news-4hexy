@@ -736,7 +736,11 @@
     "8ebe9b6c8153929b": "2026-12-29",
     "9b6d5250422ce08f": "2026-12-29",
     "0b1796796ba05a7a": "2026-12-29",
-    "5419622c87d7d6fe": "2026-12-29"
+    "5419622c87d7d6fe": "2026-12-29",
+    "dc44c72ba121f33e": "2026-12-29",
+    "35eb4a4db7aa2687": "2026-12-29",
+    "d2b832efdfcb1f83": "2026-12-29",
+    "7aaf05b42eb05bb2": "2026-12-29"
   },
   "stories": [
     {
@@ -8750,15 +8754,15 @@
     {
       "key": "d05b56826b390b59",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6a923425-eab2-403f-8514-6ae846f59bd4.html",
-      "date": "2026-12-28",
-      "published_at": "2026-12-28 22:00 CET",
-      "published_iso": "2026-12-28T22:00:00",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 23:00 CET",
+      "published_iso": "2026-12-29T23:00:00",
       "title_orig": "Riunione di emergenza del consiglio Sicurezza Onu su Cuba domani",
-      "title_it": "Riunione di emergenza del consiglio Sicurezza Onu su Cuba domani",
-      "content_hash": "67d54c4ceda78964",
-      "title_tokens": "consiglio cuba emergenza onu riunione sicurezza",
-      "all_tokens": "annunciato consiglio cuba emergenza italiana missione nazionui onu presso riunione russa sicurezza unite",
-      "update_count": 0
+      "title_it": "Gli Stati Uniti difendono l’attacco a Cuba dopo le feroci critiche di Cina e Russia alla riunione d’emergenza delle Nazioni Unite",
+      "content_hash": "89e61a6b988ba79d",
+      "title_tokens": "attacco attack china cina consiglio critiche criticism cuba defends difendono emergency emergenza feroci fierce meeting nazioni onu riunione russia sicurezza unite uniti",
+      "all_tokens": "accusato accused annunciato antónio attacco attack aver breaching china cina consiglio critiche criticism cuba defends difendono diritto emergency emergenza feroci fierce general generale guterres international internazionale italiana law meeting missione nazioni nazionui onu presso riunione russa russia secretary segretario sicurezza strike unite uniti violato",
+      "update_count": 1
     },
     {
       "key": "69f628a2cda02ee2",
@@ -8907,14 +8911,14 @@
       "key": "855644e5d2dd7251",
       "url_norm": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
       "date": "2026-12-29",
-      "published_at": "2026-12-29 01:00 CET",
-      "published_iso": "2026-12-29T01:00:00",
+      "published_at": "2026-12-29 23:00 CET",
+      "published_iso": "2026-12-29T23:00:00",
       "title_orig": "S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates",
-      "title_it": "I futures S&P 500 scivolano dopo che le principali medie hanno dato il via all'ultima settimana di negoziazione del 2026 con una nota perdente: aggiornamenti in tempo reale",
-      "content_hash": "022cf4dcd7d9f57a",
-      "title_tokens": "2026 500 aggiornamenti averages dato final futures kick live losing major medie negoziazione nota note perdente principali reale scivolano settimana slip tempo trading ultima updates",
-      "all_tokens": "2026 500 aggiornamenti averages beginning chiuso contrattazioni dato ended festività final futures holiday indexes indici iniziando kick live losing lower lunedì major medie monday negative negativo negoziazione nota note perdente principali reale ribasso ridotta scivolano settimana shortened slip tempo territorio territory three trading tre ultima updates",
-      "update_count": 0
+      "title_it": "L’S&P 500 registra perdite consecutive mentre i rendimenti dei titoli del Tesoro a lungo termine salgono",
+      "content_hash": "ff9f4198fbc6353e",
+      "title_tokens": "2026 500 aggiornamenti averages books climb consecutive dated dato final futures kick live long losing losses lungo major medie negoziazione nota note perdente perdite principali reale registra rendimenti salgono scivolano settimana slip tempo termine tesoro titoli trading treasury ultima updates yields",
+      "all_tokens": "2026 500 aggiornamenti averages azioni beginning books chiuso climb concludere consecutive contrattazioni dated dato ended fell festività final futures higher holiday indexes indici iniziando investitori investors kick live long losing losses lower lunedì lungo major martedì medie monday moved negative negativo negoziazione nota note perdente perdite preparavano principali readied reale registra rendimenti ribasso ridotta salgono saliti scese scivolano settimana shortened slip statunitensi stocks tempo termine territorio territory tesoro three titoli trading tre treasury tuesday ultima updates wrap yields",
+      "update_count": 1
     },
     {
       "key": "ebb854737cbbf734",
@@ -10019,6 +10023,32 @@
       "content_hash": "31fc7b0468c1f790",
       "title_tokens": "antidepressants antidepressivi esperienza experience faziosità overrules partisanship personal personale politica politics prevale sull",
       "all_tokens": "antidepressants antidepressivi dichiarazioni esistente esperienza existing experience faziosità info informazioni leggere overrules partisanship peggiora people personal personale polarization polarizzazione politica politics prevale reading rfk statements sull worse",
+      "update_count": 0
+    },
+    {
+      "key": "35eb4a4db7aa2687",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/in-brasile-governo-avvia-procedura-per-contromisure-commerciali-contro-lue_5c19f2b1-5c47-431d-b020-e26cbbe16e63.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 23:00 CET",
+      "published_iso": "2026-12-29T23:00:00",
+      "title_orig": "In Brasile governo avvia procedura per contromisure commerciali contro l'Ue",
+      "title_it": "In Brasile governo avvia procedura per contromisure commerciali contro l'Ue",
+      "content_hash": "fba2685658078ed3",
+      "title_tokens": "avvia brasile commerciali contromisure governo procedura",
+      "all_tokens": "antimicrobici avvia brasile commerciali contromisure esportazioni governo miele mirino norme pollame procedura restrizioni",
+      "update_count": 0
+    },
+    {
+      "key": "7aaf05b42eb05bb2",
+      "url_norm": "https://www.techmeme.com/261229/p19",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 23:00 CET",
+      "published_iso": "2026-12-29T23:00:00",
+      "title_orig": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
+      "title_it": "I ricercatori descrivono in dettaglio un bug glibc vecchio di 26 anni, ora corretto, che consente agli utenti locali di sfruttare la codifica del testo UTF-7 per ottenere il root sulle principali distribuzioni Linux senza password (glib*hit)",
+      "content_hash": "b91c5babb2b2872d",
+      "title_tokens": "bug codifica consente corretto descrivono detail dettaglio distribuzioni distros encoding exploit glib glibc hit lets linux local locali major ottenere password patched principali researchers ricercatori root sfruttare testo text users utenti utf vecchio without",
+      "all_tokens": "any bug caratteri character codifica consente corretto descrivono detail dettaglio distribuzioni distros encoding error errore exploit glib glibc hit lets linux local locali maggior major messages messaggi ottenere password patched pick potuto principali qualsiasi researchers ricercatori root scegliere set sfruttare sistemi systems testo text user users uses utente utenti utf utilizzato vecchio without",
       "update_count": 0
     }
   ]
