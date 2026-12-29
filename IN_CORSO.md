@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-29 22:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Accordo Bluegem-Simest per rilevare una quota di maggioranza di Rispo Frozen Food](https://www.ilsole24ore.com/art/accordo-bluegem-simest-rilevare-quota-maggioranza-rispo-frozen-food-AJbrlK0C)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Il fondo Bluegem Capital Partners acquisirà una partecipazione di maggioranza in Rispo Frozen Food, con Simest nel ruolo di co-investitore strategico. È quanto prevede l’accordo annunciato oggi dall’operatore paneuropeo di...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [L'allerta inondazioni passa dal Paraguay all'Argentina, 24 porti a rischio evacuazione](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/lallerta-inondazioni-passa-dal-paraguay-allargentina-24-porti-a-rischio-evacuazione_19fa3e83-217e-46c6-8783-86ee71343471.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A rischio vaste aree del cosiddetto 'litorale' argentino tra i fiumi Paraná ed Uruguay
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Fonti e documenti descrivono in dettaglio come Alice Huang abbia trasformato Megaspeed in un canale per i chip AI verso la Cina e il più grande cliente di Nvidia in SEA, aiutata da Jensen Huang (New York Times)](https://www.techmeme.com/261229/p17#a261229p17)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: Fonti e documenti descrivono in dettaglio come Alice Huang ha trasformato Megaspeed in un canale per i chip AI verso la Cina e il più grande cliente di Nvidia in SEA, aiutata da Jensen Huang — Jensen Huang stava mescolando il risotto all'interno di una gigantesca forma di formaggio. — Erano le festività natalizie del 2023 e il signor Huang…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `💻 Tecnologia & Cyber` [La politica prevale sull’esperienza personale: faziosità e antidepressivi](https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Leggere le informazioni sulle dichiarazioni di RFK Jr. peggiora la polarizzazione esistente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-29 21:00 CET`_

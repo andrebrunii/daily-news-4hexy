@@ -732,7 +732,11 @@
     "f29a780fd8ecd9a1": "2026-12-29",
     "4eacf46478fd8d39": "2026-12-29",
     "a29713214424ba91": "2026-12-29",
-    "a758ead322c26e04": "2026-12-29"
+    "a758ead322c26e04": "2026-12-29",
+    "8ebe9b6c8153929b": "2026-12-29",
+    "9b6d5250422ce08f": "2026-12-29",
+    "0b1796796ba05a7a": "2026-12-29",
+    "5419622c87d7d6fe": "2026-12-29"
   },
   "stories": [
     {
@@ -9963,6 +9967,58 @@
       "content_hash": "2d16191afd2a33a3",
       "title_tokens": "broken collegamento crollo dangerous dell innescare interrotto link meltdown pericoloso trigger",
       "all_tokens": "agenti agents aggirare artificiale behavior broken bypass causing cercare collegamento comportamenti comportavano contact contattare cornell costringendo crolli crollo dangerous dato dell discovered errori errors glitches information informazioni innescare intelligenza interrotto involving link luogo meltdown meltdowns nearly normali ordinary people pericoloso permesso permission persone problemi quasi researchers restrictions restrizioni resulted ricercatori scoperto seek segnalati sensibili sensitive sicuri simulated simulati tech technical tecnici test tests trigger unreported unsafe users utenti went without",
+      "update_count": 0
+    },
+    {
+      "key": "8ebe9b6c8153929b",
+      "url_norm": "https://www.ilsole24ore.com/art/accordo-bluegem-simest-rilevare-quota-maggioranza-rispo-frozen-food-ajbrlk0c",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 22:00 CET",
+      "published_iso": "2026-12-29T22:00:00",
+      "title_orig": "Accordo Bluegem-Simest per rilevare una quota di maggioranza di Rispo Frozen Food",
+      "title_it": "Accordo Bluegem-Simest per rilevare una quota di maggioranza di Rispo Frozen Food",
+      "content_hash": "4314099c1bd14ce3",
+      "title_tokens": "accordo bluegem food frozen maggioranza quota rilevare rispo simest",
+      "all_tokens": "accordo acquisirà annunciato bluegem capital dall fondo food frozen investitore maggioranza operatore paneuropeo partecipazione partners prevede quota rilevare rispo ruolo simest strategico",
+      "update_count": 0
+    },
+    {
+      "key": "9b6d5250422ce08f",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/lallerta-inondazioni-passa-dal-paraguay-allargentina-24-porti-a-rischio-evacuazione_19fa3e83-217e-46c6-8783-86ee71343471.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 22:00 CET",
+      "published_iso": "2026-12-29T22:00:00",
+      "title_orig": "L'allerta inondazioni passa dal Paraguay all'Argentina, 24 porti a rischio evacuazione",
+      "title_it": "L'allerta inondazioni passa dal Paraguay all'Argentina, 24 porti a rischio evacuazione",
+      "content_hash": "7f6fd653a4c2337a",
+      "title_tokens": "allerta argentina evacuazione inondazioni paraguay passa porti rischio",
+      "all_tokens": "allerta aree argentina argentino cosiddetto evacuazione fiumi inondazioni litorale paraguay paraná passa porti rischio uruguay vaste",
+      "update_count": 0
+    },
+    {
+      "key": "0b1796796ba05a7a",
+      "url_norm": "https://www.techmeme.com/261229/p17",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 22:00 CET",
+      "published_iso": "2026-12-29T22:00:00",
+      "title_orig": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)",
+      "title_it": "Fonti e documenti descrivono in dettaglio come Alice Huang abbia trasformato Megaspeed in un canale per i chip AI verso la Cina e il più grande cliente di Nvidia in SEA, aiutata da Jensen Huang (New York Times)",
+      "content_hash": "fe302cdaef2ec9d9",
+      "title_tokens": "abbia aided aiutata alice biggest canale china chip chips cina cliente conduit customer descrivono detail dettaglio documenti documents fonti grande huang jensen megaspeed nvidia sea sources times trasformato turned york",
+      "all_tokens": "2023 abbia aided aiutata alice biggest canale cheese china chip chips cina cliente conduit customer descrivono detail dettaglio documenti documents erano festività fonti forma formaggio giant gigantesca grande holiday huang inside interno jensen megaspeed mescolando natalizie nvidia risotto sea season signor sources stava stirring times trasformato turned wheel york",
+      "update_count": 0
+    },
+    {
+      "key": "5419622c87d7d6fe",
+      "url_norm": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 22:00 CET",
+      "published_iso": "2026-12-29T22:00:00",
+      "title_orig": "Politics overrules personal experience: partisanship and antidepressants",
+      "title_it": "La politica prevale sull’esperienza personale: faziosità e antidepressivi",
+      "content_hash": "31fc7b0468c1f790",
+      "title_tokens": "antidepressants antidepressivi esperienza experience faziosità overrules partisanship personal personale politica politics prevale sull",
+      "all_tokens": "antidepressants antidepressivi dichiarazioni esistente esperienza existing experience faziosità info informazioni leggere overrules partisanship peggiora people personal personale polarization polarizzazione politica politics prevale reading rfk statements sull worse",
       "update_count": 0
     }
   ]
