@@ -724,7 +724,11 @@
     "806699490ce9a900": "2026-12-29",
     "b1d900146838e9bb": "2026-12-29",
     "53f7974f0031d978": "2026-12-29",
-    "3d9dff8fd99a1508": "2026-12-29"
+    "3d9dff8fd99a1508": "2026-12-29",
+    "09d944520305d930": "2026-12-29",
+    "97ae2460b876cdcb": "2026-12-29",
+    "b1ccb673de1fc003": "2026-12-29",
+    "6ebd1aa932906110": "2026-12-29"
   },
   "stories": [
     {
@@ -8374,15 +8378,15 @@
     {
       "key": "3566cde220478886",
       "url_norm": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
-      "date": "2026-12-28",
-      "published_at": "2026-12-28 15:00 CET",
-      "published_iso": "2026-12-28T15:00:00",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 20:00 CET",
+      "published_iso": "2026-12-29T20:00:00",
       "title_orig": "2026 was the year that AI changed security forever",
-      "title_it": "Il 2026 è stato l’anno in cui l’intelligenza artificiale ha cambiato per sempre la sicurezza",
-      "content_hash": "bba4b62f6c3498f5",
-      "title_tokens": "2026 artificiale cambiato changed forever intelligenza security sicurezza",
-      "all_tokens": "2026 artificiale bad bene cambiato changed dell forever good hype intelligenza male odierni regimens regimi role ruolo security sicurezza",
-      "update_count": 0
+      "title_it": "Gli esperti definiscono l'hacking di Google il primo furto di codice pubblicamente noto da parte di un'azienda leader nel settore dell'intelligenza artificiale; è stato reso noto pochi giorni dopo che Mistral aveva annunciato un \"incidente di sicurezza\" (Reuters)",
+      "content_hash": "fdb25bc117a3e115",
+      "title_tokens": "2026 announced annunciato artificiale azienda call cambiato changed code codice company days definiscono dell disclosed esperti experts forever furto google hack hacking incident incidente intelligenza known leader leading mistral noto primo pubblicamente publicly reso reuters security settore sicurezza theft",
+      "all_tokens": "2026 ampiamente announced annunciato artificiale available azienda bad bene call cambiato carbon changed code codice company days definiscono dell disclosed disponibili divulgato due esperti experts forever furto gemini good google hack hacker hacking hydrogen hype incident incidente intelligenza known leader leading male mistral modelli models noto odierni primo pubblicamente publicly regimens regimi reso reuters role rubato ruolo security settore sicurezza software stole theft widely",
+      "update_count": 1
     },
     {
       "key": "12776e1740b99953",
@@ -9864,6 +9868,45 @@
       "content_hash": "590c1e996487e42a",
       "title_tokens": "assetto azionario digitale innovazione nazionale polo strategico",
       "all_tokens": "assetto azionario digitale innovazione italiane leonardo nazionale polo poste soci strategico tim",
+      "update_count": 0
+    },
+    {
+      "key": "09d944520305d930",
+      "url_norm": "https://www.ilpost.it/2026/12/29/chi-comanda-cuba",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 20:00 CET",
+      "published_iso": "2026-12-29T20:00:00",
+      "title_orig": "Chi comanda a Cuba",
+      "title_it": "Chi comanda a Cuba",
+      "content_hash": "d4a1af9bcb99487e",
+      "title_tokens": "comanda cuba",
+      "all_tokens": "castro comanda cuba diluito diversi incarichi influente istituzioni potere presidente quando raúl",
+      "update_count": 0
+    },
+    {
+      "key": "97ae2460b876cdcb",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 20:00 CET",
+      "published_iso": "2026-12-29T20:00:00",
+      "title_orig": "One dead and five injured after California Sikh temple shooting",
+      "title_it": "Un morto e cinque feriti dopo la sparatoria al tempio sikh della California",
+      "content_hash": "0bf0a8fefa98cff5",
+      "title_tokens": "california cinque dead feriti five injured morto shooting sikh sparatoria tempio temple",
+      "all_tokens": "appears california cinque community comunità currently dead domenica feriti five incident incidente indicate indichi injured intentionally intenzionalmente isolated isolato mira momento morto nothing nulla police polizia presa sembra shooting sia sikh sparatoria sunday targeted tempio temple",
+      "update_count": 0
+    },
+    {
+      "key": "b1ccb673de1fc003",
+      "url_norm": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 20:00 CET",
+      "published_iso": "2026-12-29T20:00:00",
+      "title_orig": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "title_it": "Le uova sopravvivono a cadute da 13 metri grazie alla spugna imbevuta di idrogel",
+      "content_hash": "8e893ed2695ff765",
+      "title_tokens": "cadute drop eggs grazie hydrogel idrogel imbevuta meter metri soaked sopravvivono sponge spugna survive thanks uova",
+      "all_tokens": "cadute cinque compreso drop egg eggs five grazie hydrogel idrogel imbevuta impact impatto including intact intatto meter metri sei six soaked sopravvivono sponge spugna survive thanks times tuorlo uova uovo yolk",
       "update_count": 0
     }
   ]
