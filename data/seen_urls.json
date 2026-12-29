@@ -668,7 +668,11 @@
     "121d93fdef7bd47f": "2026-12-29",
     "c8880537123be087": "2026-12-29",
     "05b66263cd0f3451": "2026-12-29",
-    "a640c02c4db6f522": "2026-12-29"
+    "a640c02c4db6f522": "2026-12-29",
+    "b5d787f1dd46db70": "2026-12-29",
+    "a5567ec3b11724eb": "2026-12-29",
+    "5fe8dbbe39248262": "2026-12-29",
+    "d432c87d24c77768": "2026-12-29"
   },
   "stories": [
     {
@@ -9080,6 +9084,58 @@
       "content_hash": "7b6add9c3ec9cf65",
       "title_tokens": "beijing chip commerciale curbs mettono pechino prova restrizioni severe test tougher trade tregua truce uniti washington",
       "all_tokens": "arriva beijing chip comes commerciale controlli controls curbs esportazioni export extension legislation legislazione mesi mettono pechino proroga prova restrizioni sei severe six test tougher trade tregua truce uniti washington",
+      "update_count": 0
+    },
+    {
+      "key": "b5d787f1dd46db70",
+      "url_norm": "https://www.ilsole24ore.com/art/officina-stellare-acquisisce-cs-technologies-e-cresce-difesa-e-sicurezza-ajiro4yc",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 06:00 CET",
+      "published_iso": "2026-12-29T06:00:00",
+      "title_orig": "Officina Stellare acquisisce CS Technologies e cresce nella difesa e sicurezza",
+      "title_it": "Officina Stellare acquisisce CS Technologies e cresce nella difesa e sicurezza",
+      "content_hash": "928ac391d895433c",
+      "title_tokens": "acquisisce cresce difesa officina sicurezza stellare technologies",
+      "all_tokens": "100 acquisisce acquisito aeronautica capitale cresce critical cybersecurity difesa ics leader mission navale officina produzione progettazione settori sicurezza sociale spa spazio stellare technologies tecnologie vicentina",
+      "update_count": 0
+    },
+    {
+      "key": "a5567ec3b11724eb",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_b92d5776-a2ee-4b31-aa8f-fb66aab65d6c.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 06:00 CET",
+      "published_iso": "2026-12-29T06:00:00",
+      "title_orig": "Ucraina e Russia annunciano uno scambio di 700 prigionieri questa settimana",
+      "title_it": "Ucraina e Russia annunciano uno scambio di 700 prigionieri questa settimana",
+      "content_hash": "3ff45a1001e7e231",
+      "title_tokens": "700 annunciano prigionieri russia scambio settimana ucraina",
+      "all_tokens": "700 accordo annunciano giovedì lista mercoledì previsto prigionieri russia scambio settimana ucraina",
+      "update_count": 0
+    },
+    {
+      "key": "5fe8dbbe39248262",
+      "url_norm": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 06:00 CET",
+      "published_iso": "2026-12-29T06:00:00",
+      "title_orig": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "title_it": "Trump afferma che gli Stati Uniti hanno il “controllo totale” di Hormuz mentre l’Iran mette in dubbio l’impegno di Washington nei colloqui",
+      "content_hash": "15fd724189bb3b3c",
+      "title_tokens": "colloqui commitment control controllo dubbio hormuz impegno iran mette questions talks total totale trump uniti washington",
+      "all_tokens": "around attaccate attacked colloqui commitment control controllo dec decine demands dicembre dintorni dipendono direct diretti dozens dubbio hinge hormuz impegno iran meeting mette navi partire questions richieste soddisfi talks total totale trump uniti vessels washington",
+      "update_count": 0
+    },
+    {
+      "key": "d432c87d24c77768",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 06:00 CET",
+      "published_iso": "2026-12-29T06:00:00",
+      "title_orig": "Strange distortions in cosmic light could unmask dark matter",
+      "title_it": "Strane distorsioni nella luce cosmica potrebbero smascherare la materia oscura",
+      "content_hash": "100255d0e2c73520",
+      "title_tokens": "cosmic cosmica dark distorsioni distortions light luce materia matter oscura potrebbero smascherare strane strange unmask",
+      "all_tokens": "aiutare astrofisici astrophysicists cosmic cosmica cosmici dark dell developed distant distanti distorsioni distortions findings fingerprints gravitational gravitazionale groundbreaking help hidden impronte invisibile invisible lasciare leave lensing lente light like luce materia matter misteriosa mostrano mysterious nascoste natura nature objects oggetti ondulata oscura potrebbe potrebbero proveniente reveal rivelare rivoluzionarie scoperte showing simulations simulazioni smascherare strane strange suggeriscono suggest sviluppato true universe universo unmask vera wave",
       "update_count": 0
     }
   ]

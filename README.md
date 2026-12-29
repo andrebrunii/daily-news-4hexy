@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Martedì 29 Dicembre 2026
-### «Pechino contro uso 'arbitrario' forza da parte Usa, 'sosteniamo difesa; Sheinbaum esclude segnali di un intervento Usa in Messico · Cosa ci aspetta nello spazio per il 2027»
+### «Officina Stellare acquisisce CS Technologies e cresce nella difesa; Pechino contro uso 'arbitrario' forza da parte Usa, 'sosteniamo · Cosa ci aspetta nello spazio per il 2027»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--29_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-29 06:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Officina Stellare acquisisce CS Technologies e cresce nella difesa e sicurezza](https://www.ilsole24ore.com/art/officina-stellare-acquisisce-cs-technologies-e-cresce-difesa-e-sicurezza-AJiRo4yC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Officina Stellare, Spa vicentina leader nella progettazione e produzione di tecnologie mission-critical per i settori Spazio, Aeronautica, Difesa, Navale e Cybersecurity, ha acquisito il 100% del capitale sociale di ICS...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[2] `🌍 Geopolitica & Mondo` [Ucraina e Russia annunciano uno scambio di 700 prigionieri questa settimana](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_b92d5776-a2ee-4b31-aa8f-fb66aab65d6c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Previsto tra mercoledì e giovedì, accordo sulla lista
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🏦 Mercati Globali` [Trump afferma che gli Stati Uniti hanno il “controllo totale” di Hormuz mentre l’Iran mette in dubbio l’impegno di Washington nei colloqui](https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Decine di navi sono state attaccate a Hormuz e dintorni a partire dal 14 dicembre. L'Iran afferma che i colloqui diretti dipendono dal fatto che Washington soddisfi le sue richieste.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🔭 Ricerca & Spazio` [Strane distorsioni nella luce cosmica potrebbero smascherare la materia oscura](https://www.sciencedaily.com/releases/2026/12/261222065127.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli astrofisici hanno sviluppato simulazioni rivoluzionarie che mostrano come la materia oscura ondulata potrebbe lasciare impronte nascoste nella luce proveniente da oggetti cosmici distanti. Le loro scoperte suggeriscono che la lente gravitazionale potrebbe aiutare a rivelare la vera natura della misteriosa materia invisibile dell’universo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-29 05:00 CET`_
