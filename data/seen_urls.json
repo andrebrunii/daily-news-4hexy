@@ -716,7 +716,11 @@
     "8a656063de306400": "2026-12-29",
     "5783eddd7284313a": "2026-12-29",
     "a7a68340f031fa81": "2026-12-29",
-    "b533ef363ac3b3b8": "2026-12-29"
+    "b533ef363ac3b3b8": "2026-12-29",
+    "1fb2810b23f659df": "2026-12-29",
+    "7dd88d17d4ca6f6a": "2026-12-29",
+    "f6457379be5a94fc": "2026-12-29",
+    "2f81adbe421a9a88": "2026-12-29"
   },
   "stories": [
     {
@@ -9752,6 +9756,58 @@
       "content_hash": "fe8f6b6e83c4f639",
       "title_tokens": "addy addyosmani ampio anthropic apologizes broader claude code codice fingering fingerprinting forti necessario needed osmani pre promette release reviews revisioni scusa stronger system vows",
       "all_tokens": "addy addyosmani ampio anthropic apologizes app apps avremmo broader check claude code codice controllo dell digitale dire dispiace dovuto fingering fingerprinting forti impronta necessario needed osmani pre promette qualcosa release reviews revisioni scusa sistema something sorry stronger system transparent trasparenti voglio vows want",
+      "update_count": 0
+    },
+    {
+      "key": "1fb2810b23f659df",
+      "url_norm": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 18:00 CET",
+      "published_iso": "2026-12-29T18:00:00",
+      "title_orig": "US strike on Havana in maps and images",
+      "title_it": "Attacco americano all'Avana in mappe e immagini",
+      "content_hash": "94e264f519b05ff3",
+      "title_tokens": "americano attacco avana havana images immagini mappe maps strike",
+      "all_tokens": "almeno almost americano attacco avana building completamente destroyed distrutto edificio entirely havana images immagini least mappe maps mostrato quasi satellitari satellite showed strike",
+      "update_count": 0
+    },
+    {
+      "key": "7dd88d17d4ca6f6a",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/diaz-canel-su-conversazione-con-putin-dalla-russia-sostegno-e-solidarieta-con_90f2e26e-4367-48d5-a55d-222f7cc55a32.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 18:00 CET",
+      "published_iso": "2026-12-29T18:00:00",
+      "title_orig": "Díaz-Canel su conversazione con Putin, 'dalla Russia sostegno e solidarietà con Cuba'",
+      "title_it": "Díaz-Canel su conversazione con Putin, 'dalla Russia sostegno e solidarietà con Cuba'",
+      "content_hash": "0a22435b9bce8352",
+      "title_tokens": "canel conversazione cuba díaz putin russia solidarietà sostegno",
+      "all_tokens": "aggressione arbitraria canel concordato conversazione cuba díaz illegale ingiustificata militare putin russia solidarietà sostegno usa",
+      "update_count": 0
+    },
+    {
+      "key": "f6457379be5a94fc",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 18:00 CET",
+      "published_iso": "2026-12-29T18:00:00",
+      "title_orig": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+      "title_it": "Gli scienziati scoprono una debolezza nascosta nel cancro al seno resistente ai farmaci",
+      "content_hash": "a89a12e0225d87cc",
+      "title_tokens": "breast cancer cancro debolezza discover drug farmaci hidden nascosta resistant resistente scientists scienziati scoprono seno weakness",
+      "all_tokens": "breast cancer cancers cancro crescita debolezza develop discover drug extended farmaci growth hidden hope mirare modelli models nascosta offering offrendo preclinical preclinici prolungato rallentato resistance resistant resistente resistenza scientists scienziati scoperto scoprono seno slowed sopravvivenza speranza standard strategia strategy survival sviluppano targeting trattamenti trattamento treatment treatments tumor tumore tumori uncovered vulnerability vulnerabilità weakness",
+      "update_count": 0
+    },
+    {
+      "key": "2f81adbe421a9a88",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-chiude-in-lieve-rialzo-ftse-mib-036_f3826523-4cd9-4a0e-980f-d3b4763df486.html",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29 18:00 CET",
+      "published_iso": "2026-12-29T18:00:00",
+      "title_orig": "Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36%",
+      "title_it": "Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36%",
+      "content_hash": "ff43c7c859ab795d",
+      "title_tokens": "borsa chiude ftse lieve mib milano rialzo",
+      "all_tokens": "582 affari borsa chiude ftse indice lieve mib milano piazza principali punti rialzo titoli",
       "update_count": 0
     }
   ]
