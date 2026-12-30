@@ -652,7 +652,11 @@
     "1ee6946855b3a2cd": "2026-12-30",
     "697115a832e83b82": "2026-12-30",
     "6b3cca78e2f0ef14": "2026-12-30",
-    "33b423f0965b737a": "2026-12-30"
+    "33b423f0965b737a": "2026-12-30",
+    "b67d901c9b4529f5": "2026-12-30",
+    "aaace27552587b74": "2026-12-30",
+    "448ec333cabc4be1": "2026-12-30",
+    "93cf33f5e8bacb5e": "2026-12-30"
   },
   "stories": [
     {
@@ -6898,15 +6902,15 @@
     {
       "key": "f0977b3e85dcc0ec",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/lavana-cuba-non-e-una-minaccia-ne-per-gli-usa-ne-per-altri_e6f896f7-6f80-49f8-a739-627593b650ed.html",
-      "date": "2026-12-28",
-      "published_at": "2026-12-28 12:00 CET",
-      "published_iso": "2026-12-28T12:00:00",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 02:00 CET",
+      "published_iso": "2026-12-30T02:00:00",
       "title_orig": "L'Avana, 'Cuba non è una minaccia né per gli Usa né per altri'",
-      "title_it": "L'Avana, 'Cuba non è una minaccia né per gli Usa né per altri'",
-      "content_hash": "428683b1036982d5",
-      "title_tokens": "avana cuba minaccia usa",
-      "all_tokens": "attacco avana cuba esteri giustificare minaccia ministero nazione nulla pacifica sovrana usa",
-      "update_count": 0
+      "title_it": "Cuba resta in calma apparente, i prezzi tengono dopo l'attacco Usa all'Avana",
+      "content_hash": "0bfcb971714d8dfc",
+      "title_tokens": "apparente attacco avana calma cuba minaccia prezzi resta tengono usa",
+      "all_tokens": "accumula aperto apparente attacco avana calma carburante cuba dollaro esteri fermo giustificare minaccia ministero nazione negozi nulla pacifica prezzi resta sovrana tengono usa",
+      "update_count": 1
     },
     {
       "key": "571e7152823245a7",
@@ -8817,6 +8821,45 @@
       "content_hash": "fc24d055985023de",
       "title_tokens": "analisi analysis assomiglia blog campi chiave claude collect collegare desktop device dispositivo doesn enclave fields finch finds key mac macs objective patrick potrebbe raccogliere resemble rileva secure spyware test tie umber wardle",
       "all_tokens": "analisi analysis anti antifrode assomiglia background blog campi chiave claude code codice collect collegare decodificazione desktop device dispositivo doesn durante enclave engineering esplosivo explosive fields finch finds fraud holidays iniziato key mac macos macs making objective patrick piuttosto post potrebbe pubblicare raccogliere rather resemble reverse rileva secure spyware started test tie umber vacanze wardle",
+      "update_count": 0
+    },
+    {
+      "key": "b67d901c9b4529f5",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/sheinbaum-non-andra-allinsediamento-di-lula-ma-lo-invitera-in-messico_05ce6659-0df4-459c-8f10-8e834088b209.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 02:00 CET",
+      "published_iso": "2026-12-30T02:00:00",
+      "title_orig": "Sheinbaum non andrà all'insediamento di Lula, ma lo inviterà in Messico",
+      "title_it": "Sheinbaum non andrà all'insediamento di Lula, ma lo inviterà in Messico",
+      "content_hash": "0dae51b551a614af",
+      "title_tokens": "andrà insediamento inviterà lula messico sheinbaum",
+      "all_tokens": "andrà brasilia delegati due gennaio impegni inizio insediamento inviterà lula messico presidente sheinbaum",
+      "update_count": 0
+    },
+    {
+      "key": "aaace27552587b74",
+      "url_norm": "https://www.ilpost.it/2026/12/29/archiviazione-indagine-pegaso-spagna",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 02:00 CET",
+      "published_iso": "2026-12-30T02:00:00",
+      "title_orig": "È stata archiviata l’indagine spagnola per truffa sull’università Pegaso",
+      "title_it": "È stata archiviata l’indagine spagnola per truffa sull’università Pegaso",
+      "content_hash": "aefda1062f7ca223",
+      "title_tokens": "archiviata indagine pegaso spagnola sull truffa università",
+      "all_tokens": "archiviata indagine pegaso spagnola sull truffa università",
+      "update_count": 0
+    },
+    {
+      "key": "93cf33f5e8bacb5e",
+      "url_norm": "https://www.techmeme.com/261229/p25",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 02:00 CET",
+      "published_iso": "2026-12-30T02:00:00",
+      "title_orig": "Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
+      "title_it": "I contrabbandieri dettagliano i piani per portare i chip Nvidia in Cina, inclusa la proposta di un venditore di dare fuoco a un data center sudcoreano e denunciare la distruzione dei chip (The Information)",
+      "content_hash": "7344f91b4c2bc550",
+      "title_tokens": "center china chip chips cina contrabbandieri dare data denunciare destroyed detail dettagliano distruzione fire fuoco including inclusa information korean nvidia piani pitch portare proposta schemes seller set smugglers south sudcoreano venditore",
+      "all_tokens": "affermato center china chip chips cina claimed contrabbandieri dare data denunciare destroyed detail dettagliano distruzione due estero fire fuoco got including inclusa information informazione insolita korean nvidia overseas piani pitch portare proposta ricevuto schemes scorso seller server servers set smugglers south sudcoreano unusual venditore",
       "update_count": 0
     }
   ]

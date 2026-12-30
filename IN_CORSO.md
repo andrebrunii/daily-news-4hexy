@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-30 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Sheinbaum non andrà all'insediamento di Lula, ma lo inviterà in Messico](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/sheinbaum-non-andra-allinsediamento-di-lula-ma-lo-invitera-in-messico_05ce6659-0df4-459c-8f10-8e834088b209.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La presidente ha impegni di inizio anno, il 5 gennaio a Brasilia ci saranno due delegati
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [È stata archiviata l’indagine spagnola per truffa sull’università Pegaso](https://www.ilpost.it/2026/12/29/archiviazione-indagine-pegaso-spagna/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Cuba resta in calma apparente, i prezzi tengono dopo l'attacco Usa all'Avana](https://www.ansa.it/sito/notizie/economia/2026/12/30/cuba-resta-in-calma-apparente-i-prezzi-tengono-dopo-lattacco-usa-allavana_0189de46-0c10-4368-98b4-729beab2fe95.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-28 12:00 CET).
+  - 📌 **Sintesi:** I negozi hanno aperto e il dollaro è fermo, ma c'è chi accumula carburante
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🤖 IA & Frontiera Tech` [I contrabbandieri dettagliano i piani per portare i chip Nvidia in Cina, inclusa la proposta di un venditore di dare fuoco a un data center sudcoreano e denunciare la distruzione dei chip (The Information)](https://www.techmeme.com/261229/p25#a261229p25)** — *(Techmeme)*
+  - 📌 **Sintesi:** L'informazione: i contrabbandieri dettagliano i piani per portare i chip Nvidia in Cina, inclusa la proposta di un venditore di dare fuoco a un data center sudcoreano e denunciare la distruzione dei chip - L'anno scorso, due contrabbandieri di chip in Cina hanno ricevuto una proposta insolita da un venditore estero. Il venditore ha affermato di avere server Nvidia...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-30 01:00 CET`_
