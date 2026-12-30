@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-30 11:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [L’Argentina metterà in vendita la cittadinanza](https://www.ilpost.it/2026/12/29/argentina-cittadinanza-investimenti/)** — *(Il Post)*
+  - 📌 **Sintesi:** In cambio di almeno 500mila dollari, in controtendenza con molti paesi che hanno annullato programmi simili
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `📈 Economia & Mercati` [I robot si allenano in una palestra di 600 metri quadri a Padova](https://www.ilsole24ore.com/art/i-robot-si-allenano-una-palestra-600-metri-quadri-padova-AJKvx4zC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Iniziativa di Human Robotics, startup milanese - Allenamenti mirati, dalla sicurezza sul lavoro all’assistenza domiciliare, dalla Gdo all’agricoltura
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Borsa: l'Europa si muove cauta, guarda a verbali Fed e a quadro geopolitico](https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-si-muove-cauta-guarda-a-verbali-fed-e-a-quadro-geopolitico_a61aae88-7db7-4726-aabc-e63149df72f8.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-30 00:00 CET).
+  - 📌 **Sintesi:** Giù il petrolio, in recupero il gas, debole l'euro. Lo spread a 108 punti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Dichiarazione: SK Hynix prevede di spendere circa 7 miliardi di dollari in due anni sulle apparecchiature di litografia DUV di ASML, pagando per macchina acquistata per aumentare la produzione di chip AI nel 2027 (Mark Anderson/Bloomberg)](https://www.techmeme.com/261230/p13#a261230p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Mark Anderson / Bloomberg: Documento: SK Hynix prevede di spendere circa 7 miliardi di dollari in due anni sulle apparecchiature di litografia DUV di ASML, pagando per macchina acquisita per aumentare la produzione di chip AI nel 2027 — SK Hynix Inc. spenderà circa 7 miliardi di dollari in apparecchiature di litografia ultravioletta profonda di ASML Holding NV, riflettendo un'espansione...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-30 10:00 CET`_

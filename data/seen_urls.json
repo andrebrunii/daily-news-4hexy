@@ -688,7 +688,11 @@
     "f329c4a995f125b2": "2026-12-30",
     "859ca71ad47be553": "2026-12-30",
     "43826c73b8eab3dd": "2026-12-30",
-    "f1df2b666d8fb345": "2026-12-30"
+    "f1df2b666d8fb345": "2026-12-30",
+    "043375d95ca7ee1a": "2026-12-30",
+    "0479a81379cab034": "2026-12-30",
+    "b54d35d29a1dff6f": "2026-12-30",
+    "2c27a3a4a448244e": "2026-12-30"
   },
   "stories": [
     {
@@ -8794,14 +8798,14 @@
       "key": "e3e0d5a6564a89e0",
       "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-tiene-con-leuropa-in-attesa-dei-verbali-della-fed_fd8d2b86-9b14-4d05-bc95-e4d81bb17914.html",
       "date": "2026-12-30",
-      "published_at": "2026-12-30 00:00 CET",
-      "published_iso": "2026-12-30T00:00:00",
+      "published_at": "2026-12-30 11:00 CET",
+      "published_iso": "2026-12-30T11:00:00",
       "title_orig": "Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed",
-      "title_it": "Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed",
-      "content_hash": "4e217318e4d256cf",
-      "title_tokens": "attesa borsa europa fed milano tiene verbali",
-      "all_tokens": "attesa borsa calo cucinelli debole eni europa fed forte gas giù milano petrolio saipem tiene unicredit verbali",
-      "update_count": 0
+      "title_it": "Borsa: l'Europa si muove cauta, guarda a verbali Fed e a quadro geopolitico",
+      "content_hash": "f0ab00d0599a7749",
+      "title_tokens": "attesa borsa cauta europa fed geopolitico guarda milano muove quadro tiene verbali",
+      "all_tokens": "108 attesa borsa calo cauta cucinelli debole eni euro europa fed forte gas geopolitico giù guarda milano muove petrolio punti quadro recupero saipem spread tiene unicredit verbali",
+      "update_count": 1
     },
     {
       "key": "1ee6946855b3a2cd",
@@ -9282,6 +9286,45 @@
       "content_hash": "b00f0e34224e41a7",
       "title_tokens": "2026 350 estremi eventi firenze italia legambiente meteo piegate roma",
       "all_tokens": "2026 350 aria aumento crollo estremi eventi firenze harry italia legambiente mareggiate meteo piegate ponte roma tromba uragano vento",
+      "update_count": 0
+    },
+    {
+      "key": "043375d95ca7ee1a",
+      "url_norm": "https://www.ilpost.it/2026/12/29/argentina-cittadinanza-investimenti",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 11:00 CET",
+      "published_iso": "2026-12-30T11:00:00",
+      "title_orig": "L’Argentina metterà in vendita la cittadinanza",
+      "title_it": "L’Argentina metterà in vendita la cittadinanza",
+      "content_hash": "dc2609779c8717dd",
+      "title_tokens": "argentina cittadinanza metterà vendita",
+      "all_tokens": "500mila almeno annullato argentina cambio cittadinanza controtendenza dollari metterà paesi programmi simili vendita",
+      "update_count": 0
+    },
+    {
+      "key": "0479a81379cab034",
+      "url_norm": "https://www.ilsole24ore.com/art/i-robot-si-allenano-una-palestra-600-metri-quadri-padova-ajkvx4zc",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 11:00 CET",
+      "published_iso": "2026-12-30T11:00:00",
+      "title_orig": "I robot si allenano in una palestra di 600 metri quadri a Padova",
+      "title_it": "I robot si allenano in una palestra di 600 metri quadri a Padova",
+      "content_hash": "81ca795ee7a25f92",
+      "title_tokens": "600 allenano metri padova palestra quadri robot",
+      "all_tokens": "600 agricoltura allenamenti allenano assistenza domiciliare gdo human iniziativa lavoro metri milanese mirati padova palestra quadri robot robotics sicurezza startup",
+      "update_count": 0
+    },
+    {
+      "key": "2c27a3a4a448244e",
+      "url_norm": "https://www.techmeme.com/261230/p13",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 11:00 CET",
+      "published_iso": "2026-12-30T11:00:00",
+      "title_orig": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
+      "title_it": "Dichiarazione: SK Hynix prevede di spendere circa 7 miliardi di dollari in due anni sulle apparecchiature di litografia DUV di ASML, pagando per macchina acquistata per aumentare la produzione di chip AI nel 2027 (Mark Anderson/Bloomberg)",
+      "content_hash": "587b5927b024929e",
+      "title_tokens": "2027 acquired acquistata anderson apparecchiature asml aumentare bloomberg boost chip circa dichiarazione dollari due duv equipment filing hynix lithography litografia macchina machine mark miliardi pagando paying plans prevede production produzione spend spendere",
+      "all_tokens": "2027 acquired acquisita acquistata anderson apparecchiature asml aumentare billion bloomberg boost chip circa deep dichiarazione documento dollari due duv equipment espansione expansion filing holding hynix inc lithography litografia macchina machine mark miliardi pagando paying plans prevede production produzione profonda reflecting riflettendo spend spendere spenderà ultraviolet ultravioletta",
       "update_count": 0
     }
   ]
