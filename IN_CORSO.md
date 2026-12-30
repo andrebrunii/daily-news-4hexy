@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-30 03:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [La reazione di Cuba allontana gli Stati Uniti e gli alleati europei](https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Tom Bateman della BBC spiega come la riunione d'emergenza delle Nazioni Unite sembra aver allontanato gli Stati Uniti dai loro alleati europei.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [In Giappone il crimine organizzato sta cambiando](https://www.ilpost.it/2026/12/29/crimine-organizzato-giappone-gruppi-anonimi/)** — *(Il Post)*
+  - 📌 **Sintesi:** Mentre la yakuza perde potere si stanno espandendo le gang “tokuryū”, che si coordinano sui social e non hanno gerarchie stabili
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Come i progressi nelle immagini computazionali e nei modelli di diffusione dell'intelligenza artificiale hanno innescato un collasso fondamentale della credibilità della fotografia come istituzione di 200 anni (Jason Farago/New York Times)](https://www.techmeme.com/261229/p26#a261229p26)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jason Farago / New York Times: Come i progressi nelle immagini computazionali e nei modelli di diffusione dell'intelligenza artificiale hanno innescato un collasso fondamentale della credibilità della fotografia come istituzione di 200 anni — Le immagini prodotte dall'intelligenza artificiale possono essere stupide, banali, dubbie. Non trattateli con leggerezza: stanno alimentando...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [Il fungo zombie che ha ispirato “The Last of Us” nasconde un nuovo inquietante segreto](https://www.sciencedaily.com/releases/2026/12/261229020627.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Gli scienziati hanno scoperto che il fungo zombie dietro The Last of Us può lasciare formiche morte aggrappate alle piante per almeno 10 mesi. Questi cadaveri straordinariamente persistenti spesso formano inquietanti “cimiteri” che potrebbero far sembrare le epidemie fungine più diffuse di quanto non siano in realtà.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-30 02:00 CET`_
