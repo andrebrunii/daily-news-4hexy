@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-30 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Putin augura buon anno a Trump, Xi, Castro, il Papa. E anche a Prodi](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa.-e-anche-a-prodi_1ba95df2-7f16-4d7a-ab03-8345ff9d6361.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'ex premier è l'unico italiano, Fico e Schroeder sono gli altri europei
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇮🇹 Italia & Esteri` [La Lituania ha arrestato cinque persone accusate di avere rifornito il settore militare russo, aggirando le sanzioni](https://www.ilpost.it/2026/12/29/lituania-arresto-cittadini-russia-beni-settore-militare/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `⚡ Futuro & Deep Tech` [Titoli professionali del futuro: formatore di impianti neurali](https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Una mattina dell’estate del 2023, Nicholas Card si è seduto per la prima di 84 sessioni di formazione con Casey Harrell, un attivista per il clima il cui linguaggio era gravemente compromesso dalla sclerosi laterale amiotrofica (SLA). Giorni prima, i chirurghi avevano impiantato quattro serie di microelettrodi nella corteccia motoria del linguaggio di Harrell, posizionati per registrare comandi che il suo corpo non poteva...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
+- **[4] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Lo spread tra Btp e Bund si allarga a 109 punti base](https://www.ansa.it/sito/notizie/economia/2026/12/30/lo-spread-tra-btp-e-bund-si-allarga-a-109-punti-base_2d278ce2-90c5-402c-921d-1a4d98e5b187.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-29 07:00 CET).
+  - 📌 **Sintesi:** Il rendimento del decennale italiano sale e si avvicina al 4,39%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-30 11:00 CET`_

@@ -692,7 +692,11 @@
     "043375d95ca7ee1a": "2026-12-30",
     "0479a81379cab034": "2026-12-30",
     "b54d35d29a1dff6f": "2026-12-30",
-    "2c27a3a4a448244e": "2026-12-30"
+    "2c27a3a4a448244e": "2026-12-30",
+    "72cc753657f28802": "2026-12-30",
+    "6b75b7e1adf15d5d": "2026-12-30",
+    "89f5af9d7c711d7a": "2026-12-30",
+    "dac34d0c9a34198e": "2026-12-30"
   },
   "stories": [
     {
@@ -7926,15 +7930,15 @@
     {
       "key": "ba486d7ff24d6def",
       "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lo-spread-tra-btp-e-bund-chiude-stabile-a-1058-punti-base_efac50a6-0fe8-478a-801a-885819d58750.html",
-      "date": "2026-12-29",
-      "published_at": "2026-12-29 07:00 CET",
-      "published_iso": "2026-12-29T07:00:00",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 12:00 CET",
+      "published_iso": "2026-12-30T12:00:00",
       "title_orig": "Lo spread tra Btp e Bund chiude stabile a 105,8 punti base",
-      "title_it": "Lo spread tra Btp e Bund chiude stabile a 105,8 punti base",
-      "content_hash": "65ee7d6356842899",
-      "title_tokens": "105 base btp bund chiude punti spread stabile",
-      "all_tokens": "105 base btp bund calo cento chiude decennale italiano punti rendimento spread stabile",
-      "update_count": 0
+      "title_it": "Lo spread tra Btp e Bund si allarga a 109 punti base",
+      "content_hash": "e622a31394c02210",
+      "title_tokens": "105 109 allarga base btp bund chiude punti spread stabile",
+      "all_tokens": "105 109 allarga avvicina base btp bund calo cento chiude decennale italiano punti rendimento sale spread stabile",
+      "update_count": 1
     },
     {
       "key": "7238c2990ec39fb4",
@@ -9325,6 +9329,58 @@
       "content_hash": "587b5927b024929e",
       "title_tokens": "2027 acquired acquistata anderson apparecchiature asml aumentare bloomberg boost chip circa dichiarazione dollari due duv equipment filing hynix lithography litografia macchina machine mark miliardi pagando paying plans prevede production produzione spend spendere",
       "all_tokens": "2027 acquired acquisita acquistata anderson apparecchiature asml aumentare billion bloomberg boost chip circa deep dichiarazione documento dollari due duv equipment espansione expansion filing holding hynix inc lithography litografia macchina machine mark miliardi pagando paying plans prevede production produzione profonda reflecting riflettendo spend spendere spenderà ultraviolet ultravioletta",
+      "update_count": 0
+    },
+    {
+      "key": "b54d35d29a1dff6f",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-si-muove-cauta-guarda-a-verbali-fed-e-a-quadro-geopolitico_a61aae88-7db7-4726-aabc-e63149df72f8.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 11:00 CET",
+      "published_iso": "2026-12-30T11:00:00",
+      "title_orig": "Borsa: l'Europa si muove cauta, guarda a verbali Fed e a quadro geopolitico",
+      "title_it": "Borsa: l'Europa si muove cauta, guarda a verbali Fed e a quadro geopolitico",
+      "content_hash": "f0ab00d0599a7749",
+      "title_tokens": "borsa cauta europa fed geopolitico guarda muove quadro verbali",
+      "all_tokens": "108 borsa cauta debole euro europa fed gas geopolitico giù guarda muove petrolio punti quadro recupero spread verbali",
+      "update_count": 0
+    },
+    {
+      "key": "72cc753657f28802",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa.-e-anche-a-prodi_1ba95df2-7f16-4d7a-ab03-8345ff9d6361.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 12:00 CET",
+      "published_iso": "2026-12-30T12:00:00",
+      "title_orig": "Putin augura buon anno a Trump, Xi, Castro, il Papa. E anche a Prodi",
+      "title_it": "Putin augura buon anno a Trump, Xi, Castro, il Papa. E anche a Prodi",
+      "content_hash": "688782a2554486ea",
+      "title_tokens": "augura buon castro papa prodi putin trump",
+      "all_tokens": "augura buon castro europei fico italiano papa premier prodi putin schroeder trump unico",
+      "update_count": 0
+    },
+    {
+      "key": "6b75b7e1adf15d5d",
+      "url_norm": "https://www.ilpost.it/2026/12/29/lituania-arresto-cittadini-russia-beni-settore-militare",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 12:00 CET",
+      "published_iso": "2026-12-30T12:00:00",
+      "title_orig": "La Lituania ha arrestato cinque persone accusate di avere rifornito il settore militare russo, aggirando le sanzioni",
+      "title_it": "La Lituania ha arrestato cinque persone accusate di avere rifornito il settore militare russo, aggirando le sanzioni",
+      "content_hash": "5d8bc89f081d8381",
+      "title_tokens": "accusate aggirando arrestato cinque lituania militare persone rifornito russo sanzioni settore",
+      "all_tokens": "accusate aggirando arrestato cinque lituania militare persone rifornito russo sanzioni settore",
+      "update_count": 0
+    },
+    {
+      "key": "89f5af9d7c711d7a",
+      "url_norm": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 12:00 CET",
+      "published_iso": "2026-12-30T12:00:00",
+      "title_orig": "Job titles of the future: Neural implant trainer",
+      "title_it": "Titoli professionali del futuro: formatore di impianti neurali",
+      "content_hash": "d5e74934b9143602",
+      "title_tokens": "formatore future futuro impianti implant job neural neurali professionali titles titoli trainer",
+      "all_tokens": "2023 activist als amiotrofica amyotrophic arrays attivista body card casey chirurghi clima climate comandi commands compromesso corpo corteccia cortex days dell down earlier estate formatore formazione four future futuro gravemente greatly harrell impaired impiantato impianti implant implanted job lateral laterale linguaggio mattina microelectrode microelettrodi morning motor motoria neural neurali nicholas positioned posizionati poteva professionali quattro record registrare sat sclerosi sclerosis seduto serie sessioni sessions sla speech summer surgeons titles titoli trainer training",
       "update_count": 0
     }
   ]
