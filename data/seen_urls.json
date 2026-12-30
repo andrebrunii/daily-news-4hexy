@@ -720,7 +720,11 @@
     "01d57a7b7e6e9d8e": "2026-12-30",
     "72f4580fbc8c0555": "2026-12-30",
     "0c6e9bb63abc5a8b": "2026-12-30",
-    "3e852777111d3018": "2026-12-30"
+    "3e852777111d3018": "2026-12-30",
+    "a107ceb95a512633": "2026-12-30",
+    "b20eaf8c78c91aa9": "2026-12-30",
+    "9531ecb608a6ac0b": "2026-12-30",
+    "360cea5857a4dafa": "2026-12-30"
   },
   "stories": [
     {
@@ -9730,6 +9734,58 @@
       "content_hash": "ca959d97258f39a3",
       "title_tokens": "self sottovalutando stai tuo underestimating your",
       "all_tokens": "1950 because bodies born buried burying causa continentale corpi cresciuto data date dead decomporsi decompose donne dove due either esempio fila flight fly grew impedisce incinte longyearbyen mainland minute minuti morti nasce nato nemmeno nessuno norvegia norway parto permafrost place posto practically praticamente pregnant prevista puoi self sepolti sepolto seppellire settimane smise sottoterra sottovalutando stai stopped straight tromsø tuo unable underestimating underground volano volo weeks women your",
+      "update_count": 0
+    },
+    {
+      "key": "a107ceb95a512633",
+      "url_norm": "https://www.ilsole24ore.com/art/in-arrivo-esercito-nuovi-frecciarossa-design-e-hi-tech-ajpgs20c",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 19:00 CET",
+      "published_iso": "2026-12-30T19:00:00",
+      "title_orig": "In arrivo un esercito di nuovi Frecciarossa, design e hi tech",
+      "title_it": "In arrivo un esercito di nuovi Frecciarossa, design e hi tech",
+      "content_hash": "a8193c63e9140ea7",
+      "title_tokens": "arrivo design esercito frecciarossa tech",
+      "all_tokens": "2026 arrivo brand consegnati design dieci esercito flotta frecciarossa generazione gruppo legge nota percorso prosegue rinnovo tech treni trenitalia",
+      "update_count": 0
+    },
+    {
+      "key": "b20eaf8c78c91aa9",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/quasi-tutta-kiev-e-quattro-distretti-della-regione-sono-senza-elettricita_fd55eca9-2fe4-4c3d-bbae-25dead714675.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 19:00 CET",
+      "published_iso": "2026-12-30T19:00:00",
+      "title_orig": "Quasi tutta Kiev e quattro distretti della regione sono senza elettricità",
+      "title_it": "Quasi tutta Kiev e quattro distretti della regione sono senza elettricità",
+      "content_hash": "f07ff85cd0003dc3",
+      "title_tokens": "distretti elettricità kiev quasi quattro regione tutta",
+      "all_tokens": "attacchi distretti effetto elettricità kiev quasi quattro regione russi tutta",
+      "update_count": 0
+    },
+    {
+      "key": "9531ecb608a6ac0b",
+      "url_norm": "https://www.techmeme.com/261230/p28",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 19:00 CET",
+      "published_iso": "2026-12-30T19:00:00",
+      "title_orig": "Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death (Cassandra Dumay/Politico)",
+      "title_it": "Trump firma il Death Bets Act, che vieta i contratti di mercato di previsione legati al terrorismo, all'assassinio, alla guerra, alle operazioni militari statunitensi o alla morte di un individuo (Cassandra Dumay/Politico)",
+      "content_hash": "4e60f2917ff78d81",
+      "title_tokens": "act assassination assassinio banning bets cassandra contracts contratti death dumay firma guerra individual individuo legati market mercato militari military morte operations operazioni politico prediction previsione signs statunitensi terrorism terrorismo tied trump vieta war",
+      "all_tokens": "act assassination assassinio banning bets bipartisan cassandra contracts contratti death donald dumay firma firmato guerra individual individuo law legate legati legislation legislazione market markets mercati mercato militari military morte offering offrire operations operazioni politico prediction president presidente previsione signed signs statunitensi terrorism terrorismo tied trading trump vieta war",
+      "update_count": 0
+    },
+    {
+      "key": "360cea5857a4dafa",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 19:00 CET",
+      "published_iso": "2026-12-30T19:00:00",
+      "title_orig": "Life on Mars could be hiding just millimeters beneath the surface",
+      "title_it": "La vita su Marte potrebbe nascondersi a pochi millimetri sotto la superficie",
+      "content_hash": "66331ed023784659",
+      "title_tokens": "beneath hiding life mars marte millimeters millimetri nascondersi potrebbe superficie surface vita",
+      "all_tokens": "acqua air aiutare aria attingendo beneath cinque dall delineato dormant dormiente drawing entire five guidare guide help hiding intero life living mars marte martian marziani marziano microbes microbi millimeters millimetri nascondersi nearly outlined potrebbe potrebbero quasi remaining remarkable ricerca rimanendo scientists scienziati search sopravvivenza straordinarie strategie strategies superficie surface survival vita viventi water",
       "update_count": 0
     }
   ]

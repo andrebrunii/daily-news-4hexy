@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026
 ### «Gli Stati Uniti difendono l’attacco a Cuba dopo le feroci critiche di Cina; StM, accordo con Chips-IT per rafforzare la filiera dei semiconduttori · Gate of the Era, che ha venduto circa 400 milioni di dollari»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-30 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [In arrivo un esercito di nuovi Frecciarossa, design e hi tech](https://www.ilsole24ore.com/art/in-arrivo-esercito-nuovi-frecciarossa-design-e-hi-tech-AJPGS20C)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Frecciarossa, brand di Trenitalia (Gruppo FS), prosegue il percorso di rinnovo della propria flotta - si legge in una nota - con dieci treni di nuova generazione consegnati nel 2026,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌍 Geopolitica & Mondo` [Quasi tutta Kiev e quattro distretti della regione sono senza elettricità](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/quasi-tutta-kiev-e-quattro-distretti-della-regione-sono-senza-elettricita_fd55eca9-2fe4-4c3d-bbae-25dead714675.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Per effetto degli attacchi russi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[3] `🤖 IA & Frontiera Tech` [Trump firma il Death Bets Act, che vieta i contratti di mercato di previsione legati al terrorismo, all'assassinio, alla guerra, alle operazioni militari statunitensi o alla morte di un individuo (Cassandra Dumay/Politico)](https://www.techmeme.com/261230/p28#a261230p28)** — *(Techmeme)*
+  - 📌 **Sintesi:** Cassandra Dumay / Politico: Trump firma il Death Bets Act, che vieta i contratti sui mercati di previsione legati al terrorismo, all'assassinio, alla guerra, alle operazioni militari statunitensi o alla morte di un individuo - Il presidente Donald Trump ha firmato una legislazione bipartisan che vieta ai mercati di previsione di offrire operazioni legate al terrorismo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🔭 Ricerca & Spazio` [La vita su Marte potrebbe nascondersi a pochi millimetri sotto la superficie](https://www.sciencedaily.com/releases/2026/12/261230080907.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** La vita su Marte potrebbe nascondersi a pochi millimetri sotto la superficie, attingendo acqua dall’aria e rimanendo dormiente per quasi l’intero anno marziano. Gli scienziati hanno delineato cinque straordinarie strategie di sopravvivenza che potrebbero aiutare a guidare la ricerca dei microbi marziani viventi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-30 18:00 CET`_
