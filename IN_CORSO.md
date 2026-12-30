@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2026-12-31 00:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Argentina, almeno 37 morti per il caldo estremo nel nord-ovest](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/argentina-almeno-37-morti-per-il-caldo-estremo-nel-nord-ovest_0c2d59c3-1c74-4c0c-8210-1466b8faf14a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Temperature fino a 55 gradi durante la settimana di Natale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [Pernottamenti in hotel, l’Italia consolida il sorpasso sulla Spagna](https://www.ilsole24ore.com/art/pernottamenti-hotel-l-italia-consolida-sorpasso-spagna-AJwpwu0C)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** L’Italia consolida il sorpasso sulla Spagna come principale destinazione alberghiera d’Europa per numero di pernottamenti, per il secondo anno consecutivo. Nei primi nove mesi del 2026 gli hotel italiani hanno...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🧬 Scienza & Scoperte` [Scarpe da ginnastica che cigolano e un grosso gatto di Schrödinger: i punti salienti del Nature Podcast del 2026](https://www.nature.com/articles/d41586-026-03924-0)** — *(Nature Research)*
+  - 📌 **Sintesi:** Il team seleziona alcune delle storie più importanti degli ultimi 12 mesi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `🤖 IA & Frontiera Tech` [La NSA identifica gli algoritmi crittografici vulnerabili alle scoperte assistite dall’intelligenza artificiale, compresi quelli basati su P-256 e Ed25519, e sollecita un passaggio più rapido agli standard PQC (Raphael Satter/Reuters)](https://www.techmeme.com/261230/p32#a261230p32)** — *(Techmeme)*
+  - 📌 **Sintesi:** Raphael Satter / Reuters: La NSA nomina gli algoritmi crittografici vulnerabili alle scoperte assistite dall'intelligenza artificiale, compresi quelli basati su P-256 e Ed25519, e sollecita un passaggio più rapido agli standard PQC — Mercoledì la National Security Agency degli Stati Uniti ha identificato pubblicamente l'insieme di algoritmi crittografici che considera vulnerabili...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-30 23:00 CET`_
