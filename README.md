@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026
 ### «Gli Stati Uniti difendono l’attacco a Cuba dopo le feroci critiche di Cina; In Brasile governo avvia procedura per contromisure commerciali · Fonti e documenti descrivono in dettaglio come Alice Huang abbia»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-30 06:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Deforestazione, le imprese alla prova del nuovo regolamento](https://www.ilsole24ore.com/art/deforestazione-imprese-prova-nuovo-regolamento-AJ3Ya5wC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Dal 30 dicembre l’Eudr si applica alle imprese medie e grandi. Da agosto le altre. Coinvolte circa 30mila aziende in Italia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Raid russi nella notte su Kiev, un morto e quattro feriti](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Stasera entrerà in vigore la tregua di Capodanno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Entrust accetta di acquisire PlainID, che sviluppa tecnologia di gestione delle autorizzazioni aziendali per agenti di intelligenza artificiale, dicono fonti per circa 250 milioni di dollari; PlainID ha raccolto circa 100 milioni di dollari (Meir Orbach/CTech)](https://www.techmeme.com/261229/p28#a261229p28)** — *(Techmeme)*
+  - 📌 **Sintesi:** Meir Orbach / CTech: Entrust accetta di acquisire PlainID, che sviluppa tecnologia di gestione delle autorizzazioni aziendali per agenti IA, dicono fonti per ~$ 250 milioni; PlainID ha raccolto circa 100 milioni di dollari: l'accordo porta circa 100 dipendenti in Entrust, dove guideranno una nuova unità aziendale focalizzata sulla protezione degli agenti IA autonomi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏦 Mercati Globali` [Il contraccolpo sulla privacy di Claude Desktop mette alla prova la campagna di sicurezza di Anthropic](https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il test Claude Desktop non divulgato di Anthropic ha raccolto dati del dispositivo, spingendo alcuni utenti a chiedersi a cos'altro potrebbe accedere l'app.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-30 05:00 CET`_

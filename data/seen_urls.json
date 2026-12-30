@@ -668,7 +668,11 @@
     "6d34480adf773068": "2026-12-30",
     "94793cb61c4435c3": "2026-12-30",
     "374e875780d85adb": "2026-12-30",
-    "010c5d362d5c63bb": "2026-12-30"
+    "010c5d362d5c63bb": "2026-12-30",
+    "780e3ce001f43000": "2026-12-30",
+    "f4bd45b94340170a": "2026-12-30",
+    "20daee5409cfbb90": "2026-12-30",
+    "76cd88c185c08c43": "2026-12-30"
   },
   "stories": [
     {
@@ -9028,6 +9032,58 @@
       "content_hash": "5f391e1130db0eaf",
       "title_tokens": "became blueprint diventata filosofo future futuro philosopher progetto silicon utopia utopica valley vision visione",
       "all_tokens": "2003 among apprezzato article articolo artificial artificiale astronomical astronomici became blueprint bostrom chiuso closed concentrano cost costo delayed dell director direttore diventata esistenziale existential filosofo focused future futuro highly humanity influenti influential institute intelligence intelligenza living nick noted noto opportunity opportunità oxford pensatori philosopher progetto recentemente recently regarded rifiuti rischio risk ritardo scholar silicon studioso thinkers transhumanist transumanista utopia utopica valley vision visione viventi waste",
+      "update_count": 0
+    },
+    {
+      "key": "780e3ce001f43000",
+      "url_norm": "https://www.ilsole24ore.com/art/deforestazione-imprese-prova-nuovo-regolamento-aj3ya5wc",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 06:00 CET",
+      "published_iso": "2026-12-30T06:00:00",
+      "title_orig": "Deforestazione, le imprese alla prova del nuovo regolamento",
+      "title_it": "Deforestazione, le imprese alla prova del nuovo regolamento",
+      "content_hash": "63603bb9e156dc5d",
+      "title_tokens": "deforestazione imprese prova regolamento",
+      "all_tokens": "30mila agosto applica aziende circa coinvolte deforestazione dicembre eudr grandi imprese italia medie prova regolamento",
+      "update_count": 0
+    },
+    {
+      "key": "f4bd45b94340170a",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 06:00 CET",
+      "published_iso": "2026-12-30T06:00:00",
+      "title_orig": "Raid russi nella notte su Kiev, un morto e quattro feriti",
+      "title_it": "Raid russi nella notte su Kiev, un morto e quattro feriti",
+      "content_hash": "ea9161bf1f68248a",
+      "title_tokens": "feriti kiev morto notte quattro raid russi",
+      "all_tokens": "capodanno entrerà feriti kiev morto notte quattro raid russi stasera tregua vigore",
+      "update_count": 0
+    },
+    {
+      "key": "20daee5409cfbb90",
+      "url_norm": "https://www.techmeme.com/261229/p28",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 06:00 CET",
+      "published_iso": "2026-12-30T06:00:00",
+      "title_orig": "Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech)",
+      "title_it": "Entrust accetta di acquisire PlainID, che sviluppa tecnologia di gestione delle autorizzazioni aziendali per agenti di intelligenza artificiale, dicono fonti per circa 250 milioni di dollari; PlainID ha raccolto circa 100 milioni di dollari (Meir Orbach/CTech)",
+      "content_hash": "34c00d368d87b3f7",
+      "title_tokens": "100 100m 250 250m accetta acquire acquisire agenti agents agrees artificiale authorization autorizzazioni aziendali circa ctech develops dollari enterprise entrust fonti gestione intelligenza management meir milioni orbach plainid raccolto raised sources sviluppa tech tecnologia",
+      "all_tokens": "100 100m 250 250m accetta accordo acquire acquisire agenti agents agrees approximately artificiale authorization autonomi autonomous autorizzazioni aziendale aziendali brings business circa ctech deal develops dipendenti dollari dove employees enterprise entrust focalizzata focused fonti gestione guideranno intelligenza lead management meir milioni orbach plainid porta protezione raccolto raised securing sources sviluppa tech tecnologia unit unità",
+      "update_count": 0
+    },
+    {
+      "key": "76cd88c185c08c43",
+      "url_norm": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 06:00 CET",
+      "published_iso": "2026-12-30T06:00:00",
+      "title_orig": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "title_it": "Il contraccolpo sulla privacy di Claude Desktop mette alla prova la campagna di sicurezza di Anthropic",
+      "content_hash": "37a8cbf5a59101e0",
+      "title_tokens": "anthropic backlash campagna claude contraccolpo desktop mette pitch privacy prova safety sicurezza tests",
+      "all_tokens": "accedere access alcuni anthropic app backlash campagna chiedersi claude collected contraccolpo cos data dati desktop device dispositivo divulgato else mette pitch potrebbe privacy prompting prova question raccolto safety sicurezza spingendo test tests undisclosed users utenti",
       "update_count": 0
     }
   ]
