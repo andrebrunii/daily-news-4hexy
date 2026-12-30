@@ -660,7 +660,11 @@
     "7801dadf23b276c6": "2026-12-30",
     "870a8ac24d8cc71d": "2026-12-30",
     "4b68b17e5e504878": "2026-12-30",
-    "187eb6d60776a4c5": "2026-12-30"
+    "187eb6d60776a4c5": "2026-12-30",
+    "0f696960425e2600": "2026-12-30",
+    "953293bdc1e1d889": "2026-12-30",
+    "d3a3abd3dc336538": "2026-12-30",
+    "aa9c9620caf95403": "2026-12-30"
   },
   "stories": [
     {
@@ -8929,6 +8933,58 @@
       "content_hash": "3d40093bfbe3070c",
       "title_tokens": "disturbing fungo fungus inquietante inspired ispirato nasconde secret segreto zombie",
       "all_tokens": "aggrappate almeno ants appear behind cadaveri cimiteri clinging corpses dead dietro diffuse discovered disturbing eerie epidemie far form formano formiche fungal fungine fungo fungus graveyards inquietante inquietanti inspired ispirato lasciare least leave mesi months morte nasconde often outbreaks persistent persistenti piante plants potrebbero really realtà remarkably scientists scienziati scoperto secret segreto sembrare siano spesso straordinariamente widespread zombie",
+      "update_count": 0
+    },
+    {
+      "key": "0f696960425e2600",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_a8832a39-650e-4827-b72c-1d7962fc6273.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 04:00 CET",
+      "published_iso": "2026-12-30T04:00:00",
+      "title_orig": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+      "title_it": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+      "content_hash": "c575654222dd2498",
+      "title_tokens": "bene cuba discussioni pronti raid rubio serve trump vanno",
+      "all_tokens": "bene cuba discussioni faremo necessario presidente pronti raid rubio serve trump usa vanno",
+      "update_count": 0
+    },
+    {
+      "key": "953293bdc1e1d889",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 04:00 CET",
+      "published_iso": "2026-12-30T04:00:00",
+      "title_orig": "Google says cutting-edge AI code stolen in Christmas hack",
+      "title_it": "Google afferma che il codice AI all'avanguardia è stato rubato durante l'hacking di Natale",
+      "content_hash": "9b66f1f20bdc24b1",
+      "title_tokens": "avanguardia christmas code codice cutting durante edge google hack hacking natale rubato stolen",
+      "all_tokens": "adds advanced aggiunge artificiale ascesa attacchi attacks avanguardia avanzati breach christmas code codice collegati cutting cyber durante edge google hack hacking informatici intelligenza linked natale ondata rise rubato sistemi stolen systems violazione wave",
+      "update_count": 0
+    },
+    {
+      "key": "d3a3abd3dc336538",
+      "url_norm": "https://www.techmeme.com/261229/p27",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 04:00 CET",
+      "published_iso": "2026-12-30T04:00:00",
+      "title_orig": "A federal judge rules Trump Media's Truth API, which sells \"real-time\" access to Trump's Truth Social posts, likely violates the First and Fifth amendments (Todd Spangler/Variety)",
+      "title_it": "Un giudice federale regola la Truth API di Trump Media, che vende accesso \"in tempo reale\" ai post Truth Social di Trump, probabilmente viola il Primo e il Quinto emendamento (Todd Spangler/Variety)",
+      "content_hash": "02218e820ef41c35",
+      "title_tokens": "access accesso amendments api emendamento federal federale fifth giudice judge likely media post posts primo probabilmente quinto real reale regola rules sells social spangler tempo todd trump truth variety vende viola violates",
+      "all_tokens": "access accesso amendments api compresi emendamento federal federale fifth giudice governa group including judge likely media messages messaggi post posts primo probabilmente quinto real reale regola rules selling sells service servizio social spangler technology tempo todd trump truth variety vende viola violates",
+      "update_count": 0
+    },
+    {
+      "key": "aa9c9620caf95403",
+      "url_norm": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 04:00 CET",
+      "published_iso": "2026-12-30T04:00:00",
+      "title_orig": "Four predictions for cybersecurity in 2027",
+      "title_it": "Quattro previsioni per la sicurezza informatica nel 2027",
+      "content_hash": "0cd2adfa9ecb1a59",
+      "title_tokens": "2027 cybersecurity four informatica predictions previsioni quattro sicurezza",
+      "all_tokens": "2026 2027 agencies agenzie aggiornamenti alcuni amazon artificiale attacco aziende biggest breach brought colpito companies correggere corso cyberattack cybersecurity dall difetti discovered every final fix flaws four governative government grandi hit immune immuni informatica informatico intelligenza interruzione interruzioni jpmorgan like microsoft mondo nell nemmeno notizie november novembre outage outages portasse precipitati predictions previsioni quattro related relative rushed scoperti seemed sembrava services settimana sicurezza single software sola stretch tratto ultimo updates violazione vulnerability vulnerabilità web world",
       "update_count": 0
     }
   ]

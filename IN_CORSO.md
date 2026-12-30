@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-30 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_a8832a39-650e-4827-b72c-1d7962fc6273.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente Usa: 'Faremo tutto quello che è necessario'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [Google afferma che il codice AI all'avanguardia è stato rubato durante l'hacking di Natale](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La violazione si aggiunge a un’ondata di attacchi informatici collegati all’ascesa di nuovi sistemi avanzati di intelligenza artificiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🤖 IA & Frontiera Tech` [Un giudice federale regola la Truth API di Trump Media, che vende accesso "in tempo reale" ai post Truth Social di Trump, probabilmente viola il Primo e il Quinto emendamento (Todd Spangler/Variety)](https://www.techmeme.com/261229/p27#a261229p27)** — *(Techmeme)*
+  - 📌 **Sintesi:** Todd Spangler / Variety: Un giudice federale governa la Truth API di Trump Media, che vende accesso “in tempo reale” ai post di Trump Truth Social, probabilmente viola il Primo e il Quinto emendamento – il servizio di Trump Media & Technology Group che vende accesso “in tempo reale” ai post su Truth Social – compresi i messaggi…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[4] `⚡ Futuro & Deep Tech` [Quattro previsioni per la sicurezza informatica nel 2027](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Nell’ultimo tratto del 2026, sembrava che ogni giorno portasse notizie di un’altra interruzione, violazione, vulnerabilità o attacco informatico. Nemmeno le più grandi aziende o agenzie governative del mondo sono state immuni. Nel corso di una sola settimana a novembre, le interruzioni relative agli aggiornamenti software, alcuni dei quali si sono precipitati a correggere i difetti scoperti dall'intelligenza artificiale, hanno colpito Microsoft, Amazon Web Services, JPMorgan...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-30 03:00 CET`_
