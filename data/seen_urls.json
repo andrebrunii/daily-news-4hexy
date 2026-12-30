@@ -696,7 +696,11 @@
     "72cc753657f28802": "2026-12-30",
     "6b75b7e1adf15d5d": "2026-12-30",
     "89f5af9d7c711d7a": "2026-12-30",
-    "dac34d0c9a34198e": "2026-12-30"
+    "dac34d0c9a34198e": "2026-12-30",
+    "a5fc7d02939a094a": "2026-12-30",
+    "1fbf344bacbf0e2b": "2026-12-30",
+    "5c612220ef628165": "2026-12-30",
+    "ea2dedc09c07995c": "2026-12-30"
   },
   "stories": [
     {
@@ -9381,6 +9385,71 @@
       "content_hash": "d5e74934b9143602",
       "title_tokens": "formatore future futuro impianti implant job neural neurali professionali titles titoli trainer",
       "all_tokens": "2023 activist als amiotrofica amyotrophic arrays attivista body card casey chirurghi clima climate comandi commands compromesso corpo corteccia cortex days dell down earlier estate formatore formazione four future futuro gravemente greatly harrell impaired impiantato impianti implant implanted job lateral laterale linguaggio mattina microelectrode microelettrodi morning motor motoria neural neurali nicholas positioned posizionati poteva professionali quattro record registrare sat sclerosi sclerosis seduto serie sessioni sessions sla speech summer surgeons titles titoli trainer training",
+      "update_count": 0
+    },
+    {
+      "key": "dac34d0c9a34198e",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/30/lo-spread-tra-btp-e-bund-si-allarga-a-109-punti-base_2d278ce2-90c5-402c-921d-1a4d98e5b187.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 12:00 CET",
+      "published_iso": "2026-12-30T12:00:00",
+      "title_orig": "Lo spread tra Btp e Bund si allarga a 109 punti base",
+      "title_it": "Lo spread tra Btp e Bund si allarga a 109 punti base",
+      "content_hash": "e622a31394c02210",
+      "title_tokens": "109 allarga base btp bund punti spread",
+      "all_tokens": "109 allarga avvicina base btp bund decennale italiano punti rendimento sale spread",
+      "update_count": 0
+    },
+    {
+      "key": "a5fc7d02939a094a",
+      "url_norm": "https://www.ilpost.it/2026/12/30/processo-copilota-flydubai-dirottamento-aereo",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 13:00 CET",
+      "published_iso": "2026-12-30T13:00:00",
+      "title_orig": "Il copilota che aveva cercato di dirottare il volo Flydubai sarà processato per tentato omicidio e incitamento al terrorismo",
+      "title_it": "Il copilota che aveva cercato di dirottare il volo Flydubai sarà processato per tentato omicidio e incitamento al terrorismo",
+      "content_hash": "641c26da4a287dd4",
+      "title_tokens": "cercato copilota dirottare flydubai incitamento omicidio processato tentato terrorismo volo",
+      "all_tokens": "cercato copilota dirottare flydubai incitamento omicidio processato tentato terrorismo volo",
+      "update_count": 0
+    },
+    {
+      "key": "1fbf344bacbf0e2b",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/hawaii-record-di-eruzioni-per-il-vulcano-kilauea_62521758-e110-4706-b4eb-52843e62f603.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 13:00 CET",
+      "published_iso": "2026-12-30T13:00:00",
+      "title_orig": "Hawaii, record di eruzioni per il vulcano Kilauea",
+      "title_it": "Hawaii, record di eruzioni per il vulcano Kilauea",
+      "content_hash": "316ed7b4d4c8a5e8",
+      "title_tokens": "eruzioni hawaii kilauea record vulcano",
+      "all_tokens": "600 effusione eruzioni hawaii kilauea metri record vulcano",
+      "update_count": 0
+    },
+    {
+      "key": "5c612220ef628165",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-milano-e-piatta-a-meta-giornata-saipem-resta-in-vetta_78fc130f-98c2-444e-b2c0-038db7abafff.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 13:00 CET",
+      "published_iso": "2026-12-30T13:00:00",
+      "title_orig": "Borsa: Milano è piatta a metà giornata, Saipem resta in vetta",
+      "title_it": "Borsa: Milano è piatta a metà giornata, Saipem resta in vetta",
+      "content_hash": "87ee0fad38d8b6bb",
+      "title_tokens": "borsa giornata metà milano piatta resta saipem vetta",
+      "all_tokens": "bene borsa giornata leonardo metà milano piatta resta saipem stellantis stm tim vendite vetta",
+      "update_count": 0
+    },
+    {
+      "key": "ea2dedc09c07995c",
+      "url_norm": "https://www.techmeme.com/261230/p17",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 13:00 CET",
+      "published_iso": "2026-12-30T13:00:00",
+      "title_orig": "Sources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her (New York Times)",
+      "title_it": "Fonti e documenti descrivono in dettaglio la fine della relazione tra Jensen Huang e Alice Huang, mentre gli Stati Uniti e Singapore indagavano su Megaspeed; Jensen ha lasciato il viaggio di Trump a Pechino per incontrarla (New York Times)",
+      "content_hash": "b9a01ce8d5b1244e",
+      "title_tokens": "affair alice beijing descrivono detail dettaglio docs documenti end fine fonti huang incontrarla indagavano jensen lasciato left meet megaspeed pechino probed relazione singapore sources times trip trump uniti viaggio york",
+      "all_tokens": "2025 affair affari air alice atrio beijing business caldo center central centrale centre climatizzato conditioned dell descrivono detail dettaglio district docs documenti end entrata financial fine fonti giugno heat huang incontrarla indagavano jensen june lasciato left lobby meet megaspeed nell ocean pechino probed quartiere relazione singapore sources stepped times trip trump uniti uscita viaggio york",
       "update_count": 0
     }
   ]

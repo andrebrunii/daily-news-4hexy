@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-30 13:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Il copilota che aveva cercato di dirottare il volo Flydubai sarà processato per tentato omicidio e incitamento al terrorismo](https://www.ilpost.it/2026/12/30/processo-copilota-flydubai-dirottamento-aereo/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Hawaii, record di eruzioni per il vulcano Kilauea](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/hawaii-record-di-eruzioni-per-il-vulcano-kilauea_62521758-e110-4706-b4eb-52843e62f603.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Effusione di 1.600 metri al secondo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Milano è piatta a metà giornata, Saipem resta in vetta](https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-milano-e-piatta-a-meta-giornata-saipem-resta-in-vetta_78fc130f-98c2-444e-b2c0-038db7abafff.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Bene anche Stm e Stellantis, vendite su Leonardo, Tim
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti e documenti descrivono in dettaglio la fine della relazione tra Jensen Huang e Alice Huang, mentre gli Stati Uniti e Singapore indagavano su Megaspeed; Jensen ha lasciato il viaggio di Trump a Pechino per incontrarla (New York Times)](https://www.techmeme.com/261230/p17#a261230p17)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: Fonti e documenti descrivono in dettaglio la fine della relazione tra Jensen Huang e Alice Huang, mentre gli Stati Uniti e Singapore indagavano su Megaspeed; Jensen ha lasciato il viaggio di Trump a Pechino per incontrarla: Alice Huang è uscita dal caldo ed è entrata nell'atrio climatizzato dell'Ocean Financial Center nel quartiere centrale degli affari di Singapore il 24 giugno 2025.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-30 12:00 CET`_
