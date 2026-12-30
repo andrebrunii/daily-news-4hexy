@@ -664,7 +664,11 @@
     "0f696960425e2600": "2026-12-30",
     "953293bdc1e1d889": "2026-12-30",
     "d3a3abd3dc336538": "2026-12-30",
-    "aa9c9620caf95403": "2026-12-30"
+    "aa9c9620caf95403": "2026-12-30",
+    "6d34480adf773068": "2026-12-30",
+    "94793cb61c4435c3": "2026-12-30",
+    "374e875780d85adb": "2026-12-30",
+    "010c5d362d5c63bb": "2026-12-30"
   },
   "stories": [
     {
@@ -8301,15 +8305,15 @@
     {
       "key": "d56a6dc4bc340e07",
       "url_norm": "https://www.ilpost.it/2026/12/29/cuba-rubio-trump-colloqui",
-      "date": "2026-12-29",
-      "published_at": "2026-12-29 15:00 CET",
-      "published_iso": "2026-12-29T15:00:00",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 05:00 CET",
+      "published_iso": "2026-12-30T05:00:00",
       "title_orig": "Trump dice che oggi Rubio parlerà con alcuni dirigenti cubani",
-      "title_it": "Trump dice che oggi Rubio parlerà con alcuni dirigenti cubani",
-      "content_hash": "14a5698212ac15e1",
-      "title_tokens": "alcuni cubani dirigenti parlerà rubio trump",
-      "all_tokens": "alcuni colloqui consiglio cubani cubano dell dirigenti governo nega onu parlerà però previsti riunisce rubio siano sicurezza trump",
-      "update_count": 0
+      "title_it": "L’attacco statunitense a Cuba è stato condannato da molti paesi",
+      "content_hash": "c1a46604907ff166",
+      "title_tokens": "alcuni attacco condannato cuba cubani dirigenti paesi parlerà rubio statunitense trump",
+      "all_tokens": "alcuni attacco cauti colloqui condannato consiglio cuba cubani cubano dell diretti dirigenti governo invece italiane nega onu paesi parlerà però previsti riunisce rubio siano sicurezza statunitense trump",
+      "update_count": 1
     },
     {
       "key": "66f7ede20233104b",
@@ -8985,6 +8989,45 @@
       "content_hash": "0cd2adfa9ecb1a59",
       "title_tokens": "2027 cybersecurity four informatica predictions previsioni quattro sicurezza",
       "all_tokens": "2026 2027 agencies agenzie aggiornamenti alcuni amazon artificiale attacco aziende biggest breach brought colpito companies correggere corso cyberattack cybersecurity dall difetti discovered every final fix flaws four governative government grandi hit immune immuni informatica informatico intelligenza interruzione interruzioni jpmorgan like microsoft mondo nell nemmeno notizie november novembre outage outages portasse precipitati predictions previsioni quattro related relative rushed scoperti seemed sembrava services settimana sicurezza single software sola stretch tratto ultimo updates violazione vulnerability vulnerabilità web world",
+      "update_count": 0
+    },
+    {
+      "key": "6d34480adf773068",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 05:00 CET",
+      "published_iso": "2026-12-30T05:00:00",
+      "title_orig": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "title_it": "Philomena Lee, attivista per i diritti di adozione, è morta all'età di 93 anni",
+      "content_hash": "504d8fbfdbfba70d",
+      "title_tokens": "adoption adozione aged attivista campaigner dies diritti età lee morta philomena rights",
+      "all_tokens": "adoption adozione aged attivista campaigner candidato costretta dies diritti età figlio film forced give inspired ispirato lee morta nominated oscar philomena ricerca rights rinunciare search son",
+      "update_count": 0
+    },
+    {
+      "key": "374e875780d85adb",
+      "url_norm": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 05:00 CET",
+      "published_iso": "2026-12-30T05:00:00",
+      "title_orig": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+      "title_it": "Trump dice che la pazienza con “la dittatura cubana non è illimitata” mentre l’ONU condanna gli attacchi americani",
+      "content_hash": "f38c8d5f059e51f1",
+      "title_tokens": "american americani attacchi condanna condemns cuban cubana dictatorship dittatura illimitata onu patience pazienza strikes trump unlimited",
+      "all_tokens": "accadrà american americani attacchi condanna condemns cuba cuban cubana detto dictatorship dittatura doesn free fretta going happen hopefully illimitata importa libera matter onu patience pazienza penso quickly spera strikes think trump unlimited vedere vogliamo want",
+      "update_count": 0
+    },
+    {
+      "key": "010c5d362d5c63bb",
+      "url_norm": "https://bigthink.com/books/nick-bostrom-accelerationism",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 05:00 CET",
+      "published_iso": "2026-12-30T05:00:00",
+      "title_orig": "One philosopher’s vision of utopia became Silicon Valley’s blueprint for the future",
+      "title_it": "La visione utopica di un filosofo è diventata il progetto futuro della Silicon Valley",
+      "content_hash": "5f391e1130db0eaf",
+      "title_tokens": "became blueprint diventata filosofo future futuro philosopher progetto silicon utopia utopica valley vision visione",
+      "all_tokens": "2003 among apprezzato article articolo artificial artificiale astronomical astronomici became blueprint bostrom chiuso closed concentrano cost costo delayed dell director direttore diventata esistenziale existential filosofo focused future futuro highly humanity influenti influential institute intelligence intelligenza living nick noted noto opportunity opportunità oxford pensatori philosopher progetto recentemente recently regarded rifiuti rischio risk ritardo scholar silicon studioso thinkers transhumanist transumanista utopia utopica valley vision visione viventi waste",
       "update_count": 0
     }
   ]

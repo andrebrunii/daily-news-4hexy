@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-30 05:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Philomena Lee, attivista per i diritti di adozione, è morta all'età di 93 anni](https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La sua ricerca del figlio a cui è stata costretta a rinunciare in adozione ha ispirato il film candidato all'Oscar Philomena.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[2] `🇮🇹 Italia & Esteri` `🔄 AGGIORNAMENTO` [L’attacco statunitense a Cuba è stato condannato da molti paesi](https://www.ilpost.it/2026/12/29/cuba-rubio-trump-colloqui/)** — *(Il Post)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-29 15:00 CET).
+  - 📌 **Sintesi:** Alcuni sono stati cauti, altri invece più diretti; alle 16 italiane si riunisce il Consiglio di Sicurezza dell’ONU
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🏦 Mercati Globali` [Trump dice che la pazienza con “la dittatura cubana non è illimitata” mentre l’ONU condanna gli attacchi americani](https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** "Vogliamo vedere una Cuba libera e penso che accadrà. Si spera, in fretta. Se non è in fretta, non importa. Accadrà", ha detto Trump.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [La visione utopica di un filosofo è diventata il progetto futuro della Silicon Valley](https://bigthink.com/books/nick-bostrom-accelerationism/)** — *(Big Think)*
+  - 📌 **Sintesi:** Nick Bostrom – un filosofo, un noto transumanista, direttore del Future of Humanity Institute di Oxford, recentemente chiuso, e uno studioso molto apprezzato del rischio esistenziale e dell’intelligenza artificiale – è tra i pensatori viventi più influenti che si concentrano sul futuro. Il suo articolo del 2003, “Rifiuti astronomici: il costo opportunità del ritardo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-30 04:00 CET`_

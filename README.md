@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026
 ### «Gli Stati Uniti difendono l’attacco a Cuba dopo le feroci critiche di Cina; In Brasile governo avvia procedura per contromisure commerciali · Fonti e documenti descrivono in dettaglio come Alice Huang abbia»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-30 05:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Philomena Lee, attivista per i diritti di adozione, è morta all'età di 93 anni](https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La sua ricerca del figlio a cui è stata costretta a rinunciare in adozione ha ispirato il film candidato all'Oscar Philomena.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[2] `🇮🇹 Italia & Esteri` `🔄 AGGIORNAMENTO` [L’attacco statunitense a Cuba è stato condannato da molti paesi](https://www.ilpost.it/2026/12/29/cuba-rubio-trump-colloqui/)** — *(Il Post)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-29 15:00 CET).
+  - 📌 **Sintesi:** Alcuni sono stati cauti, altri invece più diretti; alle 16 italiane si riunisce il Consiglio di Sicurezza dell’ONU
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🏦 Mercati Globali` [Trump dice che la pazienza con “la dittatura cubana non è illimitata” mentre l’ONU condanna gli attacchi americani](https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** "Vogliamo vedere una Cuba libera e penso che accadrà. Si spera, in fretta. Se non è in fretta, non importa. Accadrà", ha detto Trump.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [La visione utopica di un filosofo è diventata il progetto futuro della Silicon Valley](https://bigthink.com/books/nick-bostrom-accelerationism/)** — *(Big Think)*
+  - 📌 **Sintesi:** Nick Bostrom – un filosofo, un noto transumanista, direttore del Future of Humanity Institute di Oxford, recentemente chiuso, e uno studioso molto apprezzato del rischio esistenziale e dell’intelligenza artificiale – è tra i pensatori viventi più influenti che si concentrano sul futuro. Il suo articolo del 2003, “Rifiuti astronomici: il costo opportunità del ritardo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-30 04:00 CET`_
