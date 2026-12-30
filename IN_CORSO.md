@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-30 17:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Capodanno fa ricchi i Comuni con la tassa di soggiorno](https://www.ilsole24ore.com/art/capodanno-fa-ricchi-comuni-la-tassa-soggiorno-AJ5G1u0C)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Fine anno, tempo di primi bilanci e previsioni per il settore turistico. Saranno circa 700mila le presenze attese negli agriturismi italiani in occasione del Capodanno, tra chi sceglie di trascorrere...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Milei accusa Cuba di aver spiato e cercato di destabilizzare l'Argentina](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/milei-accusa-cuba-di-aver-spiato-e-cercato-di-destabilizzare-largentina_0197be35-65a1-4f2b-bc7e-e2f7b245f6b1.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Forniti servizi di spionaggio a varie fazioni del cosiddetto socialismo del XXI secolo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Ciò che 250 anni di volgarità rivelano sul carattere americano](https://bigthink.com/books/profanity-american-character/)** — *(Big Think)*
+  - 📌 **Sintesi:** George Washington notoriamente si astenne dal dire parolacce. In linea con il leggendario stoicismo del padre fondatore alto, marmoreo e adorato dell’America, mantenne un linguaggio civile e esortò gli altri a fare lo stesso, inclusi – inutilmente – gli ufficiali e i soldati del suo esercito continentale durante la guerra rivoluzionaria. Come racconta lo storico Steven H. Jaffe nel suo nuovo libro,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `🤖 IA & Frontiera Tech` [Fonti: SpaceX ha utilizzato di nascosto i modelli di Anthropic per addestrare Grok per oltre un anno; dopo che Anthropic si è lamentato a novembre, SpaceX ha interrotto i progetti e tagliato l'accesso (New York Times)](https://www.techmeme.com/261230/p26#a261230p26)** — *(Techmeme)*
+  - 📌 **Sintesi:** New York Times: Fonti: SpaceX ha utilizzato di nascosto i modelli di Anthropic per addestrare Grok per oltre un anno; dopo che Anthropic si è lamentato a novembre, SpaceX ha interrotto i progetti e tagliato l'accesso: gli ingegneri della SpaceX di Mr. Musk hanno utilizzato di nascosto i modelli di intelligenza artificiale di Anthropic per addestrare il suo chatbot Grok.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-30 16:00 CET`_

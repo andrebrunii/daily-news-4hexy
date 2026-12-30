@@ -712,7 +712,11 @@
     "46ac2a24b2a1a1aa": "2026-12-30",
     "08d3a4f0b70ead20": "2026-12-30",
     "192398c53436a335": "2026-12-30",
-    "eb71dbc498fcdf1e": "2026-12-30"
+    "eb71dbc498fcdf1e": "2026-12-30",
+    "05b3709eb8a81714": "2026-12-30",
+    "14caf62bebda8347": "2026-12-30",
+    "907353d6534d6a7b": "2026-12-30",
+    "49ee1a86aeae9b47": "2026-12-30"
   },
   "stories": [
     {
@@ -9618,6 +9622,58 @@
       "content_hash": "46d98d4962806ed2",
       "title_tokens": "2026 climate climatici ecco here highs lows massimi minimi",
       "all_tokens": "2026 advances any around arresto battute battuto bombardati bombarded breakthroughs cambiamento change climate climatici climatico constantly coprire costantemente covering dare dato ecco energia given here highs impacts impatti inciampi inducing lows making market massimi mercato minimi miscuglio mishmash mondo notizie particolarmente particularly peggioramento policy politici power progress progressi provocatorio record records renewable requires richiede rinnovabile scoperte sense senso setbacks siamo smashed stumbles support supporto technological tecnologiche whiplash world worsening",
+      "update_count": 0
+    },
+    {
+      "key": "05b3709eb8a81714",
+      "url_norm": "https://www.ilsole24ore.com/art/capodanno-fa-ricchi-comuni-la-tassa-soggiorno-aj5g1u0c",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 17:00 CET",
+      "published_iso": "2026-12-30T17:00:00",
+      "title_orig": "Capodanno fa ricchi i Comuni con la tassa di soggiorno",
+      "title_it": "Capodanno fa ricchi i Comuni con la tassa di soggiorno",
+      "content_hash": "1cda414613f478df",
+      "title_tokens": "capodanno comuni ricchi soggiorno tassa",
+      "all_tokens": "700mila agriturismi attese bilanci capodanno circa comuni fine italiani occasione presenze previsioni primi ricchi sceglie settore soggiorno tassa tempo trascorrere turistico",
+      "update_count": 0
+    },
+    {
+      "key": "14caf62bebda8347",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/milei-accusa-cuba-di-aver-spiato-e-cercato-di-destabilizzare-largentina_0197be35-65a1-4f2b-bc7e-e2f7b245f6b1.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 17:00 CET",
+      "published_iso": "2026-12-30T17:00:00",
+      "title_orig": "Milei accusa Cuba di aver spiato e cercato di destabilizzare l'Argentina",
+      "title_it": "Milei accusa Cuba di aver spiato e cercato di destabilizzare l'Argentina",
+      "content_hash": "ef11ad49d1c9afba",
+      "title_tokens": "accusa argentina aver cercato cuba destabilizzare milei spiato",
+      "all_tokens": "accusa argentina aver cercato cosiddetto cuba destabilizzare fazioni forniti milei secolo servizi socialismo spiato spionaggio varie xxi",
+      "update_count": 0
+    },
+    {
+      "key": "907353d6534d6a7b",
+      "url_norm": "https://bigthink.com/books/profanity-american-character",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 17:00 CET",
+      "published_iso": "2026-12-30T17:00:00",
+      "title_orig": "What 250 years of profanity reveals about the American character",
+      "title_it": "Ciò che 250 anni di volgarità rivelano sul carattere americano",
+      "content_hash": "de91c7a951937b47",
+      "title_tokens": "250 american americano carattere character ciò profanity reveals rivelano volgarità",
+      "all_tokens": "250 abstained adorato adored alto america american americano army astenne befitting book carattere character civil civile ciò continental continentale dell dire durante esercito esortò famously fare father fondatore founding futilely george guerra historian including inclusi inutilmente jaffe kept legendary leggendario libro linea linguaggio mantenne marbled marmoreo notoriamente officers others padre parolacce profanity racconta recounts reveals revolutionary rivelano rivoluzionaria same soldati soldiers steven stoicism stoicismo storico swearing tall tongue ufficiali urged volgarità war washington",
+      "update_count": 0
+    },
+    {
+      "key": "49ee1a86aeae9b47",
+      "url_norm": "https://www.techmeme.com/261230/p26",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 17:00 CET",
+      "published_iso": "2026-12-30T17:00:00",
+      "title_orig": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained in November, SpaceX ended the projects and cut access (New York Times)",
+      "title_it": "Fonti: SpaceX ha utilizzato di nascosto i modelli di Anthropic per addestrare Grok per oltre un anno; dopo che Anthropic si è lamentato a novembre, SpaceX ha interrotto i progetti e tagliato l'accesso (New York Times)",
+      "content_hash": "3c3c205694e11036",
+      "title_tokens": "access accesso addestrare anthropic complained covertly cut ended fonti grok interrotto lamentato modelli models nascosto november novembre progetti projects sources spacex tagliato times train used utilizzato york",
+      "all_tokens": "access accesso addestrare anthropic artificial artificiale chatbot complained covertly cut ended engineers fonti grok ingegneri intelligence intelligenza interrotto lamentato modelli models musk nascosto november novembre progetti projects sources spacex tagliato times train used utilizzato york",
       "update_count": 0
     }
   ]
