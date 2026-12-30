@@ -708,7 +708,11 @@
     "72eb9dc2d507763b": "2026-12-30",
     "d54bcf148b2ae22b": "2026-12-30",
     "eb7724b45a94075d": "2026-12-30",
-    "2865d8dc457862e4": "2026-12-30"
+    "2865d8dc457862e4": "2026-12-30",
+    "46ac2a24b2a1a1aa": "2026-12-30",
+    "08d3a4f0b70ead20": "2026-12-30",
+    "192398c53436a335": "2026-12-30",
+    "eb71dbc498fcdf1e": "2026-12-30"
   },
   "stories": [
     {
@@ -9562,6 +9566,58 @@
       "content_hash": "faf174258231ac05",
       "title_tokens": "2028 aumentano cuba gioco posta raise rubio scioperi stakes strikes trump",
       "all_tokens": "2028 aumentano causa cuba divisioni divisions donald election elezioni gioco gop guerra interno iran lead losses maga medio midterm movement movimento narrowed perdite polling posta presidential presidenziali raise ridotto rubio scioperi sondaggi stakes strikes termine trump vance vantaggio war within",
+      "update_count": 0
+    },
+    {
+      "key": "46ac2a24b2a1a1aa",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/esplosione-in-un-palazzo-a-kiev-si-temono-persone-sotto-le-macerie_4fb31b48-b8ac-40ee-b37f-4efb9fa8ae0a.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 16:00 CET",
+      "published_iso": "2026-12-30T16:00:00",
+      "title_orig": "Esplosione in un palazzo a Kiev, 'si temono persone sotto le macerie'",
+      "title_it": "Esplosione in un palazzo a Kiev, 'si temono persone sotto le macerie'",
+      "content_hash": "c4f606796f4f666b",
+      "title_tokens": "esplosione kiev macerie palazzo persone temono",
+      "all_tokens": "capitale esplosione kiev macerie palazzo persone riferito sindaco temono",
+      "update_count": 0
+    },
+    {
+      "key": "08d3a4f0b70ead20",
+      "url_norm": "https://www.ilpost.it/2026/12/30/esercito-cuba-debole",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 16:00 CET",
+      "published_iso": "2026-12-30T16:00:00",
+      "title_orig": "L’esercito di Cuba è rimasto ai tempi dell’Unione Sovietica",
+      "title_it": "L’esercito di Cuba è rimasto ai tempi dell’Unione Sovietica",
+      "content_hash": "ff9c63a82e0fae48",
+      "title_tokens": "cuba dell esercito rimasto sovietica tempi unione",
+      "all_tokens": "abbia ben cuba dell differenza esercito grossa meno mezzi obsoleti potenti rimasto ritiene soldi sovietica tempi unione uniti",
+      "update_count": 0
+    },
+    {
+      "key": "192398c53436a335",
+      "url_norm": "https://www.techmeme.com/261230/p24",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 16:00 CET",
+      "published_iso": "2026-12-30T16:00:00",
+      "title_orig": "Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more (Sara Fischer/Axios)",
+      "title_it": "Snap risolve una causa sulla sicurezza dei minori con 39 AG statali e locali per un massimo di 500 milioni di dollari e accetta di aggiungere protezioni più forti per gli account degli adolescenti, limiti di tempo e altro (Sara Fischer/Axios)",
+      "content_hash": "f7a6d07f80418eb5",
+      "title_tokens": "500 500m accetta account accounts add adolescenti aggiungere agrees ags axios causa child dollari fischer forti lawsuit limiti limits local locali massimo milioni minori protections protezioni risolve safety sara settles sicurezza snap statali stronger teen tempo",
+      "all_tokens": "500 500m accetta accordo account accounts add adolescenti aggiungere agrees ags attorneys aver axios bambini bipartisan causa child dichiarato dollari fischer forti general generali group gruppo inc lawsuit limiti limits local locali massimo mercoledì milioni minori procuratori protections protezioni raggiunto resolve risolve risolvere safety sara settlement settles sicurezza snap statali stronger struck teen tempo wednesday",
+      "update_count": 0
+    },
+    {
+      "key": "eb71dbc498fcdf1e",
+      "url_norm": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 16:00 CET",
+      "published_iso": "2026-12-30T16:00:00",
+      "title_orig": "Here are the climate highs and lows of 2026",
+      "title_it": "Ecco i massimi e i minimi climatici del 2026",
+      "content_hash": "46d98d4962806ed2",
+      "title_tokens": "2026 climate climatici ecco here highs lows massimi minimi",
+      "all_tokens": "2026 advances any around arresto battute battuto bombardati bombarded breakthroughs cambiamento change climate climatici climatico constantly coprire costantemente covering dare dato ecco energia given here highs impacts impatti inciampi inducing lows making market massimi mercato minimi miscuglio mishmash mondo notizie particolarmente particularly peggioramento policy politici power progress progressi provocatorio record records renewable requires richiede rinnovabile scoperte sense senso setbacks siamo smashed stumbles support supporto technological tecnologiche whiplash world worsening",
       "update_count": 0
     }
   ]

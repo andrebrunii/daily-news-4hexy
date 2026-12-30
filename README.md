@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026
 ### «Gli Stati Uniti difendono l’attacco a Cuba dopo le feroci critiche di Cina; StM, accordo con Chips-IT per rafforzare la filiera dei semiconduttori · Gate of the Era, che ha venduto circa 400 milioni di dollari»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-30 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Esplosione in un palazzo a Kiev, 'si temono persone sotto le macerie'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/esplosione-in-un-palazzo-a-kiev-si-temono-persone-sotto-le-macerie_4fb31b48-b8ac-40ee-b37f-4efb9fa8ae0a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo ha riferito il sindaco della capitale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [L’esercito di Cuba è rimasto ai tempi dell’Unione Sovietica](https://www.ilpost.it/2026/12/30/esercito-cuba-debole/)** — *(Il Post)*
+  - 📌 **Sintesi:** Si ritiene abbia mezzi obsoleti e sempre meno soldi: una grossa differenza con i ben più potenti Stati Uniti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🤖 IA & Frontiera Tech` [Snap risolve una causa sulla sicurezza dei minori con 39 AG statali e locali per un massimo di 500 milioni di dollari e accetta di aggiungere protezioni più forti per gli account degli adolescenti, limiti di tempo e altro (Sara Fischer/Axios)](https://www.techmeme.com/261230/p24#a261230p24)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sara Fischer / Axios: Snap risolve una causa sulla sicurezza dei bambini con 39 AG statali e locali per un massimo di 500 milioni di dollari e accetta di aggiungere protezioni più forti per gli account degli adolescenti, limiti di tempo e altro ancora. Snap Inc. mercoledì ha dichiarato di aver raggiunto un accordo con un gruppo bipartisan di 39 procuratori generali statali e locali per risolvere una causa sulla sicurezza dei bambini.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `⚡ Futuro & Deep Tech` [Ecco i massimi e i minimi climatici del 2026](https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Coprire il cambiamento climatico in un dato anno richiede di dare un senso a un miscuglio di progressi e battute d’arresto. Siamo costantemente bombardati da notizie di scoperte tecnologiche, inciampi del mercato, progressi politici e peggioramento degli impatti climatici. Ma il 2026 è stato un anno particolarmente provocatorio. L’energia rinnovabile ha battuto tutti i record in tutto il mondo e il supporto per...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-30 15:00 CET`_
