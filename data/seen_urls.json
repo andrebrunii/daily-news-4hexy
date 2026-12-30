@@ -724,7 +724,11 @@
     "a107ceb95a512633": "2026-12-30",
     "b20eaf8c78c91aa9": "2026-12-30",
     "9531ecb608a6ac0b": "2026-12-30",
-    "360cea5857a4dafa": "2026-12-30"
+    "360cea5857a4dafa": "2026-12-30",
+    "18b60c5056117695": "2026-12-30",
+    "d618fc3f63095558": "2026-12-30",
+    "1a22ab7aae090ec1": "2026-12-30",
+    "fe2f8f2842cb091f": "2026-12-30"
   },
   "stories": [
     {
@@ -9786,6 +9790,58 @@
       "content_hash": "66331ed023784659",
       "title_tokens": "beneath hiding life mars marte millimeters millimetri nascondersi potrebbe superficie surface vita",
       "all_tokens": "acqua air aiutare aria attingendo beneath cinque dall delineato dormant dormiente drawing entire five guidare guide help hiding intero life living mars marte martian marziani marziano microbes microbi millimeters millimetri nascondersi nearly outlined potrebbe potrebbero quasi remaining remarkable ricerca rimanendo scientists scienziati search sopravvivenza straordinarie strategie strategies superficie surface survival vita viventi water",
+      "update_count": 0
+    },
+    {
+      "key": "18b60c5056117695",
+      "url_norm": "https://it.euronews.com/2026/12/30/berlino-la-polizia-spara-e-uccide-italiano-di-32-anni",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 20:00 CET",
+      "published_iso": "2026-12-30T20:00:00",
+      "title_orig": "Berlino, la polizia spara e uccide italiano di 32 anni",
+      "title_it": "Berlino, la polizia spara e uccide italiano di 32 anni",
+      "content_hash": "b860f3716f60291e",
+      "title_tokens": "berlino italiano polizia spara uccide",
+      "all_tokens": "agenti ambasciata arma assiste avrebbe berlino colpito famiglia italiana italiano lichtenrade minacciati morto oggetto polizia quartiere ritenuto segue spara taglio uccide uomo",
+      "update_count": 0
+    },
+    {
+      "key": "d618fc3f63095558",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 20:00 CET",
+      "published_iso": "2026-12-30T20:00:00",
+      "title_orig": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "title_it": "Analisi: Vance e Rubio navigano sul filo del rasoio nelle elezioni del 2028 dopo l’attacco a Cuba",
+      "content_hash": "911ee64d375be012",
+      "title_tokens": "2028 analisi analysis attacco attack cuba election elezioni filo navigano navigate rasoio rubio tightrope vance",
+      "all_tokens": "2028 ambitions ambizioni analisi analysis attacco attack balance base bilanciare contendenti contenders cuba defining due election elezioni filo frustrata frustrated legacy navigano navigate potential potenziali presidential presidenziali rasoio repubblicana republican rubio tightrope trump vance",
+      "update_count": 0
+    },
+    {
+      "key": "1a22ab7aae090ec1",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/30/terzo-valico-accordo-tra-fs-e-webuild-ripresa-dei-lavori-dal-4-gennaio_e7aab704-2169-42bd-82e1-daf4b43bbd98.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 20:00 CET",
+      "published_iso": "2026-12-30T20:00:00",
+      "title_orig": "Terzo valico, accordo tra Fs e Webuild, ripresa dei lavori dal 4 gennaio",
+      "title_it": "Terzo valico, accordo tra Fs e Webuild, ripresa dei lavori dal 4 gennaio",
+      "content_hash": "1fc5fd1e97ee129c",
+      "title_tokens": "accordo gennaio lavori ripresa terzo valico webuild",
+      "all_tokens": "2027 2029 accordo collaudi concludere gallerie gennaio impegno lavori obiettivo ripresa scavi terzo valico webuild",
+      "update_count": 0
+    },
+    {
+      "key": "fe2f8f2842cb091f",
+      "url_norm": "https://www.techmeme.com/261230/p27",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 20:00 CET",
+      "published_iso": "2026-12-30T20:00:00",
+      "title_orig": "Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue (Jim Edwards/Fortune)",
+      "title_it": "Il CEO di Mozilla afferma che Firefox ha guadagnato oltre 8 milioni di utenti dalle schermate di scelta DMA dell'UE e ne ha perso 1 milione a causa del prompt di Windows 11 che spinge Edge; Mozilla punta a superare gli 800 milioni di dollari di fatturato nel 2027 (Jim Edwards/Fortune)",
+      "content_hash": "f7de273c454381c6",
+      "title_tokens": "2027 800 800m aims causa ceo choice dell dma dollari edge edwards fatturato firefox fortune gained guadagnato jim lost milione milioni mozilla perso prompt punta pushing revenue scelta schermate screens spinge superare users utenti windows",
+      "all_tokens": "2027 800 800m accepting accettare ago aims apple browser causa ceo choice consolidato default dell devices dispositivi dma dollari dominance dominio dramatic drammatiche edge edwards entrate fatturato firefox fortune gained google guadagnato guerre jim lost milione milioni mozilla nudging perso predefinito prompt punta pushing quando revenue scelta schermate screens smesso solidified spinge spingendo stopped superare users utenti wars windows",
       "update_count": 0
     }
   ]
