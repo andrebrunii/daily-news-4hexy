@@ -684,7 +684,11 @@
     "2a26c166239ccfde": "2026-12-30",
     "8ce5d75af31d47c3": "2026-12-30",
     "a9bb96a75bf86450": "2026-12-30",
-    "f105267b3ed0ee95": "2026-12-30"
+    "f105267b3ed0ee95": "2026-12-30",
+    "f329c4a995f125b2": "2026-12-30",
+    "859ca71ad47be553": "2026-12-30",
+    "43826c73b8eab3dd": "2026-12-30",
+    "f1df2b666d8fb345": "2026-12-30"
   },
   "stories": [
     {
@@ -9213,6 +9217,71 @@
       "content_hash": "baa371dba63052bf",
       "title_tokens": "davvero don esperti experts know really sanno scientific scientifici yes",
       "all_tokens": "accadere again argue argument autentica bona both competenza dall davvero discussione discutono don entrambe esperti ever expertise experts fide found gioco happen issue know maggioranza mai majority mezzo middle opinion opinione overwhelming particolare particular point punto questione really sanno scientific scientifica scientifici scientists scienziati seen sei side sides stake stragrande trovato view vista visto voracemente voraciously yes yourself",
+      "update_count": 0
+    },
+    {
+      "key": "f105267b3ed0ee95",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/30/prezzo-oro-in-rialzo-spot-scambiato-a-3.56366-dollari-loncia_344c7dba-8954-4fb3-a552-d18ae49cef55.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 09:00 CET",
+      "published_iso": "2026-12-30T09:00:00",
+      "title_orig": "Prezzo oro in rialzo, Spot scambiato a 3.563,66 dollari l'oncia",
+      "title_it": "Prezzo oro in rialzo, Spot scambiato a 3.563,66 dollari l'oncia",
+      "content_hash": "04299cdbfa3bb4f9",
+      "title_tokens": "563 dollari oncia oro prezzo rialzo scambiato spot",
+      "all_tokens": "563 dollari oncia oro prezzo quotazione rialzo sale scambiato spot",
+      "update_count": 0
+    },
+    {
+      "key": "f329c4a995f125b2",
+      "url_norm": "https://www.ilsole24ore.com/art/bando-quantum-20-milioni-imprese-domande-4-gennaio-ajhhud0c",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 10:00 CET",
+      "published_iso": "2026-12-30T10:00:00",
+      "title_orig": "Bando quantum, 20 milioni alle imprese: domande dal 4 gennaio",
+      "title_it": "Bando quantum, 20 milioni alle imprese: domande dal 4 gennaio",
+      "content_hash": "df8fd375cc732edf",
+      "title_tokens": "bando domande gennaio imprese milioni quantum",
+      "all_tokens": "appena azienda bando computer comunicazioni domande generazione gennaio imprese incentivo italy milioni ministero portare protette pubblicato quantistici quantum sensori",
+      "update_count": 0
+    },
+    {
+      "key": "859ca71ad47be553",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/media-messico-disposto-a-offrire-rifugio-ai-dirigenti-cubani_edc69b05-279b-4a1f-92ba-5a4fe748c059.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 10:00 CET",
+      "published_iso": "2026-12-30T10:00:00",
+      "title_orig": "Media, 'Messico disposto a offrire rifugio ai dirigenti cubani'",
+      "title_it": "Media, 'Messico disposto a offrire rifugio ai dirigenti cubani'",
+      "content_hash": "0bbf5145397192d7",
+      "title_tokens": "cubani dirigenti disposto media messico offrire rifugio",
+      "all_tokens": "alcuna cubani dirigenti disposto giunta media messico offrire reuters richiesta rifugio scrive senso tal",
+      "update_count": 0
+    },
+    {
+      "key": "43826c73b8eab3dd",
+      "url_norm": "https://www.techmeme.com/261230/p11",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 10:00 CET",
+      "published_iso": "2026-12-30T10:00:00",
+      "title_orig": "How gangs and hostile states use online forums and services like Telegram, Signal, TikTok, and Snapchat to recruit young people for one-off criminal jobs (Sune Engel Rasmussen/Wall Street Journal)",
+      "title_it": "Come bande e stati ostili utilizzano forum e servizi online come Telegram, Signal, TikTok e Snapchat per reclutare giovani per lavori criminali una tantum (Sune Engel Rasmussen/Wall Street Journal)",
+      "content_hash": "42e59c5ac6d78c4d",
+      "title_tokens": "bande criminal criminali engel forum forums gangs giovani hostile jobs journal lavori like online ostili people rasmussen reclutare recruit services servizi signal snapchat states street sune tantum telegram tiktok utilizzano wall young",
+      "all_tokens": "adolescenti bande criminal criminali droga drug engel forum forums freelancers gangs giovani hit hostile jobs journal lavori liberi like men network networks offenses online ostili people professionisti rasmussen reati reclutare reclutati recruit recruited services servizi sicari signal snapchat social states street sune tantum teenage telegram tiktok tramite utilizzano vengono violence violenza wall young",
+      "update_count": 0
+    },
+    {
+      "key": "f1df2b666d8fb345",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/30/legambiente-350-eventi-meteo-estremi-in-italia-nel-2026.-roma-e-firenze_3c6a0a4a-df8d-4057-a1a8-32416d4b6487.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 10:00 CET",
+      "published_iso": "2026-12-30T10:00:00",
+      "title_orig": "Legambiente, 350 eventi meteo estremi in Italia nel 2026. Roma e Firenze piegate",
+      "title_it": "Legambiente, 350 eventi meteo estremi in Italia nel 2026. Roma e Firenze piegate",
+      "content_hash": "b00f0e34224e41a7",
+      "title_tokens": "2026 350 estremi eventi firenze italia legambiente meteo piegate roma",
+      "all_tokens": "2026 350 aria aumento crollo estremi eventi firenze harry italia legambiente mareggiate meteo piegate ponte roma tromba uragano vento",
       "update_count": 0
     }
   ]

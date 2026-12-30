@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026
 ### «Gli Stati Uniti difendono l’attacco a Cuba dopo le feroci critiche di Cina; StM, accordo con Chips-IT per rafforzare la filiera dei semiconduttori · Gate of the Era, che ha venduto circa 400 milioni di dollari»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-30 10:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Bando quantum, 20 milioni alle imprese: domande dal 4 gennaio](https://www.ilsole24ore.com/art/bando-quantum-20-milioni-imprese-domande-4-gennaio-AJHHUd0C)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Un incentivo per portare in azienda i computer quantistici, le comunicazioni protette e i sensori di nuova generazione. Il ministero delle Imprese e del made in Italy ha appena pubblicato...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌍 Geopolitica & Mondo` [Media, 'Messico disposto a offrire rifugio ai dirigenti cubani'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/media-messico-disposto-a-offrire-rifugio-ai-dirigenti-cubani_edc69b05-279b-4a1f-92ba-5a4fe748c059.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Ma non è ancora giunta alcuna richiesta in tal senso', scrive Reuters
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Come bande e stati ostili utilizzano forum e servizi online come Telegram, Signal, TikTok e Snapchat per reclutare giovani per lavori criminali una tantum (Sune Engel Rasmussen/Wall Street Journal)](https://www.techmeme.com/261230/p11#a261230p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sune Engel Rasmussen / Wall Street Journal: Come bande e stati ostili utilizzano forum online e servizi come Telegram, Signal, TikTok e Snapchat per reclutare giovani per lavori criminali una tantum — Sicari adolescenti e liberi professionisti vengono reclutati tramite social network per violenza e reati di droga
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💶 Macro & Finanza UE` [Legambiente, 350 eventi meteo estremi in Italia nel 2026. Roma e Firenze piegate](https://www.ansa.it/sito/notizie/economia/2026/12/30/legambiente-350-eventi-meteo-estremi-in-italia-nel-2026.-roma-e-firenze_3c6a0a4a-df8d-4057-a1a8-32416d4b6487.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Tra uragano Harry, tromba d'aria e crollo di un ponte. In aumento vento e mareggiate
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-30 09:00 CET`_
