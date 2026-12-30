@@ -704,7 +704,11 @@
     "e07b22ab2d4bb337": "2026-12-30",
     "1e32f3de3bdd9d52": "2026-12-30",
     "55a95ecb321b9d29": "2026-12-30",
-    "cc2df13dbd557fa5": "2026-12-30"
+    "cc2df13dbd557fa5": "2026-12-30",
+    "72eb9dc2d507763b": "2026-12-30",
+    "d54bcf148b2ae22b": "2026-12-30",
+    "eb7724b45a94075d": "2026-12-30",
+    "2865d8dc457862e4": "2026-12-30"
   },
   "stories": [
     {
@@ -9506,6 +9510,58 @@
       "content_hash": "d54b49f597455a63",
       "title_tokens": "2016 ciclone famiglia fiducia gaffe gucci kering luglio meo minimi pinault",
       "all_tokens": "2016 bellettini calo cede ciclone contesto corriere estrapolati famiglia fiducia gaffe gucci kering lima luglio meo minimi pinault secondi sera titolo",
+      "update_count": 0
+    },
+    {
+      "key": "72eb9dc2d507763b",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 15:00 CET",
+      "published_iso": "2026-12-30T15:00:00",
+      "title_orig": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "title_it": "Russia e Ucraina effettuano attacchi mortali in vista del cessate il fuoco del nuovo anno",
+      "content_hash": "65801070ae4c58bd",
+      "title_tokens": "ahead attacchi carry ceasefire cessate deadly effettuano fuoco mortali russia strikes ucraina ukraine vista",
+      "all_tokens": "ahead attacchi attacks avvenuti carried carry ceasefire cessate deadly due effettuano exchange fuoco grande kiev kyiv large mortali mosca moscow place prigionieri prisoner russia scambio strikes svolgeva ucraina ukraine vista",
+      "update_count": 0
+    },
+    {
+      "key": "d54bcf148b2ae22b",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/30/dalla-corea-del-sud-nessuna-adozione-allestero-nel-2026-prima_12760ef1-e1a8-4af7-bea0-e22efc9c7607.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 15:00 CET",
+      "published_iso": "2026-12-30T15:00:00",
+      "title_orig": "Dalla Corea del Sud nessuna adozione all'estero nel 2026, prima volta in 70 anni",
+      "title_it": "Dalla Corea del Sud nessuna adozione all'estero nel 2026, prima volta in 70 anni",
+      "content_hash": "0b257bfdb2156a61",
+      "title_tokens": "2026 adozione corea estero nessuna sud",
+      "all_tokens": "2026 adozione corea estero nessuna sud",
+      "update_count": 0
+    },
+    {
+      "key": "eb7724b45a94075d",
+      "url_norm": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 15:00 CET",
+      "published_iso": "2026-12-30T15:00:00",
+      "title_orig": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "title_it": "I clienti hanno pagato il prezzo delle crescenti difficoltà delle aziende produttrici di gadget intelligenti nel 2026",
+      "content_hash": "fe07b40951ff6f7c",
+      "title_tokens": "2026 aziende clienti companies crescenti customers difficoltà gadget growing intelligenti pagato paid pains prezzo price produttrici smart",
+      "all_tokens": "2026 aziende cibo clienti cold companies crescenti customers difficoltà dovrebbe food freddo fridge frigorifero gadget growing intelligenti keep latest mantenere opinione pagato paid pains prezzo price produttrici recente smart software without",
+      "update_count": 0
+    },
+    {
+      "key": "2865d8dc457862e4",
+      "url_norm": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 15:00 CET",
+      "published_iso": "2026-12-30T15:00:00",
+      "title_orig": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "title_it": "Gli scioperi di Trump a Cuba aumentano la posta in gioco per Rubio nel 2028",
+      "content_hash": "faf174258231ac05",
+      "title_tokens": "2028 aumentano cuba gioco posta raise rubio scioperi stakes strikes trump",
+      "all_tokens": "2028 aumentano causa cuba divisioni divisions donald election elezioni gioco gop guerra interno iran lead losses maga medio midterm movement movimento narrowed perdite polling posta presidential presidenziali raise ridotto rubio scioperi sondaggi stakes strikes termine trump vance vantaggio war within",
       "update_count": 0
     }
   ]

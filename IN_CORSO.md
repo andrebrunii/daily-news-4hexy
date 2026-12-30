@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-30 15:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Russia e Ucraina effettuano attacchi mortali in vista del cessate il fuoco del nuovo anno](https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gli attacchi sono avvenuti mentre si svolgeva un grande scambio di prigionieri tra Mosca e Kiev.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌍 Geopolitica & Mondo` [Dalla Corea del Sud nessuna adozione all'estero nel 2026, prima volta in 70 anni](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/30/dalla-corea-del-sud-nessuna-adozione-allestero-nel-2026-prima_12760ef1-e1a8-4af7-bea0-e22efc9c7607.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `💻 Tecnologia & Cyber` [I clienti hanno pagato il prezzo delle crescenti difficoltà delle aziende produttrici di gadget intelligenti nel 2026](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Opinione: un frigorifero dovrebbe mantenere il cibo freddo, anche senza il software più recente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [Gli scioperi di Trump a Cuba aumentano la posta in gioco per Rubio nel 2028](https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il vantaggio di JD Vance nei sondaggi per le elezioni presidenziali del 2028 si è ridotto a causa della guerra in Iran, delle perdite di medio termine del GOP e delle divisioni all’interno del movimento MAGA di Donald Trump.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-30 14:00 CET`_
