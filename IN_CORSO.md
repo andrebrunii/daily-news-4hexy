@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-30 07:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Un esponente di spicco del crimine organizzato della Corsica è stato ucciso nel centro di Cannes](https://www.ilpost.it/2026/12/29/esponente-criminalita-corsica-ucciso-cannes/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇪🇺 Cronaca Europea` [Il senatore Chris Pappas entra nella commissione Esteri Usa: priorità al dossier sugli F-35 alla Turchia](https://it.euronews.com/2026/12/30/il-senatore-chris-pappas-entra-nella-commissione-esteri-usa-priorita-al-dossier-sugli-f-35)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** La novità assume particolare rilievo per Grecia e Cipro, poiché Washington deve gestire il dossier sul ritorno della Turchia nel programma degli F-35, con i componenti della commissione, rinnovata dopo le mid-term, che si sono detti contrari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [La OpenAI Foundation ha raggiunto il suo obiettivo di stanziare 1 miliardo di dollari a favore di oltre 200 organizzazioni a dicembre, con tre mesi di anticipo, e finora ha erogato circa un terzo dei fondi (Cristina Criddle/Financial Times)](https://www.techmeme.com/261230/p2#a261230p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Cristina Criddle / Financial Times: La OpenAI Foundation ha raggiunto il suo obiettivo di stanziare 1 miliardo di dollari a favore di oltre 200 organizzazioni a dicembre, con tre mesi di anticipo, e finora ha erogato circa un terzo dei fondi: l'organizzazione benefica più ricca degli Stati Uniti ha erogato un terzo del denaro promesso a cause quali sanità, sicurezza dell'intelligenza artificiale ed educazione digitale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🏦 Mercati Globali` [Gli attacchi informatici alle banche asiatiche hanno portato a trasferimenti non autorizzati di 20 milioni di dollari. I clienti potrebbero dover affrontare attese più lunghe](https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Quattro attacchi contro banche asiatiche hanno portato a trasferimenti non autorizzati di circa 20 milioni di dollari. I clienti potrebbero dover affrontare limiti più severi e attese più lunghe nel 2027.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-30 06:00 CET`_

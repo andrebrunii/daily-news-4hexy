@@ -672,7 +672,11 @@
     "780e3ce001f43000": "2026-12-30",
     "f4bd45b94340170a": "2026-12-30",
     "20daee5409cfbb90": "2026-12-30",
-    "76cd88c185c08c43": "2026-12-30"
+    "76cd88c185c08c43": "2026-12-30",
+    "7b9e6a7cae2509ae": "2026-12-30",
+    "914105261c74fc61": "2026-12-30",
+    "cc79797d1c08caaa": "2026-12-30",
+    "8f7e2b33b33a15ba": "2026-12-30"
   },
   "stories": [
     {
@@ -9084,6 +9088,58 @@
       "content_hash": "37a8cbf5a59101e0",
       "title_tokens": "anthropic backlash campagna claude contraccolpo desktop mette pitch privacy prova safety sicurezza tests",
       "all_tokens": "accedere access alcuni anthropic app backlash campagna chiedersi claude collected contraccolpo cos data dati desktop device dispositivo divulgato else mette pitch potrebbe privacy prompting prova question raccolto safety sicurezza spingendo test tests undisclosed users utenti",
+      "update_count": 0
+    },
+    {
+      "key": "7b9e6a7cae2509ae",
+      "url_norm": "https://www.ilpost.it/2026/12/29/esponente-criminalita-corsica-ucciso-cannes",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 07:00 CET",
+      "published_iso": "2026-12-30T07:00:00",
+      "title_orig": "Un esponente di spicco del crimine organizzato della Corsica è stato ucciso nel centro di Cannes",
+      "title_it": "Un esponente di spicco del crimine organizzato della Corsica è stato ucciso nel centro di Cannes",
+      "content_hash": "2efb2c3133a817e4",
+      "title_tokens": "cannes centro corsica crimine esponente organizzato spicco ucciso",
+      "all_tokens": "cannes centro corsica crimine esponente organizzato spicco ucciso",
+      "update_count": 0
+    },
+    {
+      "key": "914105261c74fc61",
+      "url_norm": "https://it.euronews.com/2026/12/30/il-senatore-chris-pappas-entra-nella-commissione-esteri-usa-priorita-al-dossier-sugli-f-35",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 07:00 CET",
+      "published_iso": "2026-12-30T07:00:00",
+      "title_orig": "Il senatore Chris Pappas entra nella commissione Esteri Usa: priorità al dossier sugli F-35 alla Turchia",
+      "title_it": "Il senatore Chris Pappas entra nella commissione Esteri Usa: priorità al dossier sugli F-35 alla Turchia",
+      "content_hash": "a111ea1e0cfb9c28",
+      "title_tokens": "chris commissione dossier entra esteri pappas priorità senatore turchia usa",
+      "all_tokens": "assume chris cipro commissione componenti contrari detti dossier entra esteri gestire grecia mid novità pappas particolare poiché priorità programma rilievo rinnovata ritorno senatore term turchia usa washington",
+      "update_count": 0
+    },
+    {
+      "key": "cc79797d1c08caaa",
+      "url_norm": "https://www.techmeme.com/261230/p2",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 07:00 CET",
+      "published_iso": "2026-12-30T07:00:00",
+      "title_orig": "The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far (Cristina Criddle/Financial Times)",
+      "title_it": "La OpenAI Foundation ha raggiunto il suo obiettivo di stanziare 1 miliardo di dollari a favore di oltre 200 organizzazioni a dicembre, con tre mesi di anticipo, e finora ha erogato circa un terzo dei fondi (Cristina Criddle/Financial Times)",
+      "content_hash": "ef60b1047a696bf8",
+      "title_tokens": "200 anticipo circa committing criddle cristina december dicembre disbursed dollari early erogato far favore financial finora fondi foundation funds goal mesi met miliardo months obiettivo openai organizations organizzazioni raggiunto stanziare terzo third three times tre",
+      "all_tokens": "200 anticipo artificiale benefica cause causes charity circa committing criddle cristina december dell denaro dicembre digital digitale disbursed dollari early education educazione erogato far favore financial finora fondi foundation funds goal healthcare including intelligenza mesi met miliardo money months obiettivo openai organizations organizzazione organizzazioni pledged promesso raggiunto ricca richest safety sanità sicurezza stanziare terzo third three times tre uniti",
+      "update_count": 0
+    },
+    {
+      "key": "8f7e2b33b33a15ba",
+      "url_norm": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 07:00 CET",
+      "published_iso": "2026-12-30T07:00:00",
+      "title_orig": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "title_it": "Gli attacchi informatici alle banche asiatiche hanno portato a trasferimenti non autorizzati di 20 milioni di dollari. I clienti potrebbero dover affrontare attese più lunghe",
+      "content_hash": "6f2fc8e66314f4a2",
+      "title_tokens": "affrontare asian asiatiche attacchi attese autorizzati banche bank clienti customers cyberattacks dollari dover face informatici led longer lunghe milioni million portato potrebbero transfers trasferimenti unauthorized waits",
+      "all_tokens": "2027 affrontare asian asiatiche attacchi attacks attese autorizzati banche bank banks circa clienti customers cyberattacks dollari dover face four informatici led limiti limits longer lunghe milioni million portato potrebbero quattro severi tighter transfers trasferimenti unauthorized waits",
       "update_count": 0
     }
   ]
