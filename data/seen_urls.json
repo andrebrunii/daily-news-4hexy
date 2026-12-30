@@ -736,7 +736,11 @@
     "973a055c172b6e51": "2026-12-30",
     "c59b96fcd4fd748d": "2026-12-30",
     "b0af651ad52399df": "2026-12-30",
-    "15c18e8d70d017ba": "2026-12-30"
+    "15c18e8d70d017ba": "2026-12-30",
+    "7248e388f61f51a3": "2026-12-30",
+    "9481429b3452c8cc": "2026-12-30",
+    "d97b2eca7fcb0f06": "2026-12-30",
+    "bf950d9b74b320a2": "2026-12-30"
   },
   "stories": [
     {
@@ -9544,14 +9548,14 @@
       "key": "72eb9dc2d507763b",
       "url_norm": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
       "date": "2026-12-30",
-      "published_at": "2026-12-30 15:00 CET",
-      "published_iso": "2026-12-30T15:00:00",
+      "published_at": "2026-12-30 23:00 CET",
+      "published_iso": "2026-12-30T23:00:00",
       "title_orig": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "title_it": "Russia e Ucraina effettuano attacchi mortali in vista del cessate il fuoco del nuovo anno",
-      "content_hash": "65801070ae4c58bd",
-      "title_tokens": "ahead attacchi carry ceasefire cessate deadly effettuano fuoco mortali russia strikes ucraina ukraine vista",
-      "all_tokens": "ahead attacchi attacks avvenuti carried carry ceasefire cessate deadly due effettuano exchange fuoco grande kiev kyiv large mortali mosca moscow place prigionieri prisoner russia scambio strikes svolgeva ucraina ukraine vista",
-      "update_count": 0
+      "title_it": "Entra in vigore il secondo cessate il fuoco di 48 ore tra Ucraina e Russia",
+      "content_hash": "3c732a57a37ac7fa",
+      "title_tokens": "ahead attacchi carry ceasefire cessate deadly effect effettuano entra fuoco hour mortali russia second strikes ucraina ukraine vigore vista",
+      "all_tokens": "ahead attacchi attacks avvenuti both capodanno carried carry ceasefire cessate deadly dovrebbe due effect effettuano entra entrambe evening exchange fino follows fuoco gennaio grande hour january kiev kyiv large mortali mosca moscow place prigionieri prisoner remain restare russia scambio second seguito sera sides strikes svolgeva tregua truce ucraina ukraine until vigore vista",
+      "update_count": 1
     },
     {
       "key": "d54bcf148b2ae22b",
@@ -9954,6 +9958,45 @@
       "content_hash": "97149c8be9a467fc",
       "title_tokens": "administration amministrazione doesn four policy politica quattro science scientifica trump",
       "all_tokens": "administration amministrazione approach approccio confused confuso dell doesn dovrebbe four needs policy politica quattro science scientifica scienza trump",
+      "update_count": 0
+    },
+    {
+      "key": "9481429b3452c8cc",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/rodrigo-paz-sosteniamo-tutto-cio-che-favorisce-la-liberta-a-cuba_adf2056d-ea12-438c-af7f-5980429b2395.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 23:00 CET",
+      "published_iso": "2026-12-30T23:00:00",
+      "title_orig": "Rodrigo Paz, 'sosteniamo tutto ciò che favorisce la libertà a Cuba'",
+      "title_it": "Rodrigo Paz, 'sosteniamo tutto ciò che favorisce la libertà a Cuba'",
+      "content_hash": "be920f97a8ac2821",
+      "title_tokens": "ciò cuba favorisce libertà paz rodrigo sosteniamo",
+      "all_tokens": "boliviano ciò crisi cuba cubana esperienza favorisce libertà paese paragona paz presidente rodrigo sosteniamo vissuta",
+      "update_count": 0
+    },
+    {
+      "key": "d97b2eca7fcb0f06",
+      "url_norm": "https://www.techmeme.com/261230/p30",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 23:00 CET",
+      "published_iso": "2026-12-30T23:00:00",
+      "title_orig": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 (Sangmi Cha/Bloomberg)",
+      "title_it": "Il produttore cinese di chip di memoria XTX aumenta del 114% e il designer di chip AI CVA Innovation del 110% al loro debutto a Hong Kong, coronando l'anno più importante per le IPO della città dal 2010 (Sangmi Cha/Bloomberg)",
+      "content_hash": "51647ca3ba8c839b",
+      "title_tokens": "110 114 2010 aumenta biggest bloomberg capping cha chinese chip chipmaker cinese città city coronando cva debuts debutto designer hong importante innovation ipo ipos kong memoria memory produttore sangmi since surges xtx",
+      "all_tokens": "110 114 2010 aumenta biggest blockbuster bloomberg capped capping cha chinese chip chipmaker cinese cinesi città city commerciali coronando coronato cva debuts debutti debutto designer due fornitori hong importante initial iniziali innovation ipo ipos kong memoria memory offerings offerte produttore progettista pubbliche public sale sangmi since successo suppliers surges termini trading xtx",
+      "update_count": 0
+    },
+    {
+      "key": "bf950d9b74b320a2",
+      "url_norm": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 23:00 CET",
+      "published_iso": "2026-12-30T23:00:00",
+      "title_orig": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "title_it": "I batteristi corrono un rischio di morte più elevato? Un'analisi della maledizione del prelievo spinale",
+      "content_hash": "01272ce48254f3ae",
+      "title_tokens": "analisi analysis batteristi corrono curse death drummers elevato face higher maledizione morte prelievo rischio risk spinal spinale tap",
+      "all_tokens": "ampiamente analisi analysis batteristi bruciano combust corrono curse death decine dozens drummers each elevato face higher maledizione morte people persone prelievo riportato rischio risk semplicemente spinal spinale spontaneamente spontaneously tap widely",
       "update_count": 0
     }
   ]

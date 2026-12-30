@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-30 23:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Entra in vigore il secondo cessate il fuoco di 48 ore tra Ucraina e Russia](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-30 15:00 CET).
+  - 📌 **Sintesi:** La tregua di Capodanno, che dovrebbe restare in vigore fino alla sera del 1° gennaio, fa seguito ad attacchi mortali da entrambe le parti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌍 Geopolitica & Mondo` [Rodrigo Paz, 'sosteniamo tutto ciò che favorisce la libertà a Cuba'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/rodrigo-paz-sosteniamo-tutto-cio-che-favorisce-la-liberta-a-cuba_adf2056d-ea12-438c-af7f-5980429b2395.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il presidente boliviano paragona la crisi cubana all'esperienza vissuta dal suo Paese
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Il produttore cinese di chip di memoria XTX aumenta del 114% e il designer di chip AI CVA Innovation del 110% al loro debutto a Hong Kong, coronando l'anno più importante per le IPO della città dal 2010 (Sangmi Cha/Bloomberg)](https://www.techmeme.com/261230/p30#a261230p30)** — *(Techmeme)*
+  - 📌 **Sintesi:** Sangmi Cha / Bloomberg: Il produttore cinese di chip di memoria XTX sale del 114% e il progettista di chip AI CVA Innovation del 110% al loro debutto a Hong Kong, coronando l'anno più importante per la città in termini di IPO dal 2010 — Due fornitori cinesi di chip hanno coronato l'anno più importante di Hong Kong per offerte pubbliche iniziali dal 2010 con debutti commerciali di successo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💻 Tecnologia & Cyber` [I batteristi corrono un rischio di morte più elevato? Un'analisi della maledizione del prelievo spinale](https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** "Decine di persone bruciano spontaneamente ogni anno; semplicemente non è ampiamente riportato."
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-30 22:00 CET`_
