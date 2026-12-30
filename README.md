@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026
 ### «Gli Stati Uniti difendono l’attacco a Cuba dopo le feroci critiche di Cina; In Brasile governo avvia procedura per contromisure commerciali · Fonti e documenti descrivono in dettaglio come Alice Huang abbia»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-30 01:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [I cubani raccontano di ansia e paura per ciò che potrebbe seguire agli attacchi statunitensi](https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L’attacco americano ad un cantiere navale dell’Avana ha lasciato i cubani incerti su ciò che accadrà dopo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `📈 Economia & Mercati` [Nuovo accordo per il Premio di Risultato alla Irinox](https://www.ilsole24ore.com/art/nuovo-accordo-il-premio-risultato-irinox-AJmgY5zC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Una intesa, valida da gennaio 2027 a dicembre 2029, che introduce un meccanismo innovativo: offre infatti la possibilità ai collaboratori di convertire fino al 100% del premio in welfare. È...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏦 Mercati Globali` [I futures azionari restano invariati mentre il rally di Babbo Natale vacilla, i trader si preparano ai verbali della Fed: aggiornamenti in tempo reale](https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Martedì il Nasdaq Composite ha ceduto i guadagni iniziali del rally di Santa, mentre il Dow Jones Industrial Average e l'S&P 500 rimangono in territorio positivo per il periodo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [Un'analisi del test Umber Finch di Claude Desktop rileva che potrebbe raccogliere 37 campi del dispositivo e collegare i Mac a una chiave Secure Enclave, ma non assomiglia a uno spyware (Blog di Patrick Wardle/Objective-See)](https://www.techmeme.com/261229/p23#a261229p23)** — *(Techmeme)*
+  - 📌 **Sintesi:** Patrick Wardle / Blog di Objective-See : Un'analisi del test Umber Finch di Claude Desktop rileva che potrebbe raccogliere 37 campi del dispositivo e collegare i Mac a una chiave Secure Enclave, ma non assomiglia a uno spyware: decodificazione del codice antifrode di Claude Desktop su macOS... Background: durante le vacanze, ha iniziato a pubblicare un post piuttosto esplosivo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-30 00:00 CET`_

@@ -648,7 +648,11 @@
     "83c7f8564f2833f9": "2026-12-30",
     "85a2680f3a7e98d4": "2026-12-30",
     "0a0c2d11ddb92957": "2026-12-30",
-    "e3e0d5a6564a89e0": "2026-12-30"
+    "e3e0d5a6564a89e0": "2026-12-30",
+    "1ee6946855b3a2cd": "2026-12-30",
+    "697115a832e83b82": "2026-12-30",
+    "6b3cca78e2f0ef14": "2026-12-30",
+    "33b423f0965b737a": "2026-12-30"
   },
   "stories": [
     {
@@ -8761,6 +8765,58 @@
       "content_hash": "4e217318e4d256cf",
       "title_tokens": "attesa borsa europa fed milano tiene verbali",
       "all_tokens": "attesa borsa calo cucinelli debole eni europa fed forte gas giù milano petrolio saipem tiene unicredit verbali",
+      "update_count": 0
+    },
+    {
+      "key": "1ee6946855b3a2cd",
+      "url_norm": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 01:00 CET",
+      "published_iso": "2026-12-30T01:00:00",
+      "title_orig": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "title_it": "I cubani raccontano di ansia e paura per ciò che potrebbe seguire agli attacchi statunitensi",
+      "content_hash": "ae6e3e695d54477c",
+      "title_tokens": "ansia anxiety attacchi ciò cubani cubans fears follow paura potrebbe raccontano seguire statunitensi strikes tell",
+      "all_tokens": "accadrà americano ansia anxiety attacchi attacco avana cantiere ciò cubani cubans dell fears feeling follow happen havana incerti lasciato left navale paura potrebbe raccontano seguire shipyard statunitensi strike strikes tell uncertain",
+      "update_count": 0
+    },
+    {
+      "key": "697115a832e83b82",
+      "url_norm": "https://www.ilsole24ore.com/art/nuovo-accordo-il-premio-risultato-irinox-ajmgy5zc",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 01:00 CET",
+      "published_iso": "2026-12-30T01:00:00",
+      "title_orig": "Nuovo accordo per il Premio di Risultato alla Irinox",
+      "title_it": "Nuovo accordo per il Premio di Risultato alla Irinox",
+      "content_hash": "5419c5ce008ee712",
+      "title_tokens": "accordo irinox premio risultato",
+      "all_tokens": "100 2027 2029 accordo collaboratori convertire dicembre fino gennaio infatti innovativo intesa introduce irinox meccanismo offre possibilità premio risultato valida welfare",
+      "update_count": 0
+    },
+    {
+      "key": "6b3cca78e2f0ef14",
+      "url_norm": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 01:00 CET",
+      "published_iso": "2026-12-30T01:00:00",
+      "title_orig": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "title_it": "I futures azionari restano invariati mentre il rally di Babbo Natale vacilla, i trader si preparano ai verbali della Fed: aggiornamenti in tempo reale",
+      "content_hash": "1ac2946fb89ee895",
+      "title_tokens": "aggiornamenti azionari babbo brace fed flat futures invariati live minutes natale preparano rally reale restano santa stock tempo trader traders updates vacilla verbali wavers",
+      "all_tokens": "500 aggiornamenti average azionari babbo brace ceduto composite dow early fed flat futures gains gave green guadagni industrial iniziali invariati jones live martedì minutes nasdaq natale period periodo positivo preparano rally reale remain restano rimangono santa stock tempo territorio trader traders tuesday updates vacilla verbali wavers",
+      "update_count": 0
+    },
+    {
+      "key": "33b423f0965b737a",
+      "url_norm": "https://www.techmeme.com/261229/p23",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 01:00 CET",
+      "published_iso": "2026-12-30T01:00:00",
+      "title_orig": "An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware (Patrick Wardle/Objective-See's Blog)",
+      "title_it": "Un'analisi del test Umber Finch di Claude Desktop rileva che potrebbe raccogliere 37 campi del dispositivo e collegare i Mac a una chiave Secure Enclave, ma non assomiglia a uno spyware (Blog di Patrick Wardle/Objective-See)",
+      "content_hash": "fc24d055985023de",
+      "title_tokens": "analisi analysis assomiglia blog campi chiave claude collect collegare desktop device dispositivo doesn enclave fields finch finds key mac macs objective patrick potrebbe raccogliere resemble rileva secure spyware test tie umber wardle",
+      "all_tokens": "analisi analysis anti antifrode assomiglia background blog campi chiave claude code codice collect collegare decodificazione desktop device dispositivo doesn durante enclave engineering esplosivo explosive fields finch finds fraud holidays iniziato key mac macos macs making objective patrick piuttosto post potrebbe pubblicare raccogliere rather resemble reverse rileva secure spyware started test tie umber vacanze wardle",
       "update_count": 0
     }
   ]
