@@ -676,7 +676,11 @@
     "7b9e6a7cae2509ae": "2026-12-30",
     "914105261c74fc61": "2026-12-30",
     "cc79797d1c08caaa": "2026-12-30",
-    "8f7e2b33b33a15ba": "2026-12-30"
+    "8f7e2b33b33a15ba": "2026-12-30",
+    "80a480be68c71b47": "2026-12-30",
+    "2a64ae286e1f121c": "2026-12-30",
+    "ab91d899e170f136": "2026-12-30",
+    "fa5705bb0c776376": "2026-12-30"
   },
   "stories": [
     {
@@ -8729,15 +8733,15 @@
     {
       "key": "dc44c72ba121f33e",
       "url_norm": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-      "date": "2026-12-29",
-      "published_at": "2026-12-29 23:00 CET",
-      "published_iso": "2026-12-29T23:00:00",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 08:00 CET",
+      "published_iso": "2026-12-30T08:00:00",
       "title_orig": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "title_it": "Gli Stati Uniti difendono l’attacco a Cuba dopo le feroci critiche di Cina e Russia alla riunione d’emergenza delle Nazioni Unite",
-      "content_hash": "89e61a6b988ba79d",
-      "title_tokens": "attacco attack china cina critiche criticism cuba defends difendono emergency emergenza feroci fierce meeting nazioni riunione russia unite uniti",
-      "all_tokens": "accusato accused antónio attacco attack aver breaching china cina critiche criticism cuba defends difendono diritto emergency emergenza feroci fierce general generale guterres international internazionale law meeting nazioni riunione russia secretary segretario strike unite uniti violato",
-      "update_count": 0
+      "title_it": "Trump suggerisce che l’Iran avrebbe potuto fornire armi a Cuba dopo che gli Stati Uniti hanno dovuto affrontare le critiche alle Nazioni Unite",
+      "content_hash": "c82dfa1d05878ead",
+      "title_tokens": "affrontare armi attacco attack avrebbe china cina critiche criticism cuba defends difendono dovuto emergency emergenza faces feroci fierce fornire iran meeting nazioni potuto riunione russia suggerisce suggests supplied trump unite uniti weaponry",
+      "all_tokens": "accusato accused affrontare antónio armi attacco attack aver avrebbe breaching capo cercato chief china cina critiche criticism cuba defends difendono diritto dovuto emergency emergenza faces feroci fierce fornire general generale giustificare guterres international internazionale iran justify law lunedì meeting monday nazioni potuto president presidente riunione russia secretary segretario sought strike suggerisce suggests supplied trump unite uniti violated violato weaponry",
+      "update_count": 1
     },
     {
       "key": "83c7f8564f2833f9",
@@ -9140,6 +9144,45 @@
       "content_hash": "6f2fc8e66314f4a2",
       "title_tokens": "affrontare asian asiatiche attacchi attese autorizzati banche bank clienti customers cyberattacks dollari dover face informatici led longer lunghe milioni million portato potrebbero transfers trasferimenti unauthorized waits",
       "all_tokens": "2027 affrontare asian asiatiche attacchi attacks attese autorizzati banche bank banks circa clienti customers cyberattacks dollari dover face four informatici led limiti limits longer lunghe milioni million portato potrebbero quattro severi tighter transfers trasferimenti unauthorized waits",
+      "update_count": 0
+    },
+    {
+      "key": "80a480be68c71b47",
+      "url_norm": "https://www.ilsole24ore.com/art/stm-accordo-chips-it-rafforzare-filiera-semiconduttori-ajnu2qzc",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 08:00 CET",
+      "published_iso": "2026-12-30T08:00:00",
+      "title_orig": "StM, accordo con Chips-IT per rafforzare la filiera dei semiconduttori",
+      "title_it": "StM, accordo con Chips-IT per rafforzare la filiera dei semiconduttori",
+      "content_hash": "a445bb70ddec8518",
+      "title_tokens": "accordo chips filiera rafforzare semiconduttori stm",
+      "all_tokens": "accelerare accordo chip chips dell destinati filiera industria mercato obiettivo passaggio ponte prodotti progettazione quadro rafforzare ricerca semiconduttori stm triennale",
+      "update_count": 0
+    },
+    {
+      "key": "ab91d899e170f136",
+      "url_norm": "https://www.techmeme.com/261230/p6",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 08:00 CET",
+      "published_iso": "2026-12-30T08:00:00",
+      "title_orig": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)",
+      "title_it": "Gate of the Era, che ha venduto circa 400 milioni di dollari in Nvidia B200 di contrabbando in Cina, sta utilizzando i suoi profitti e le risorse di calcolo per creare software di intelligenza artificiale e gestire un data center (Financial Times)",
+      "content_hash": "5b190d4808f38746",
+      "title_tokens": "400 400m artificiale b200 b200s build calcolo center china cina circa compute contrabbando creare data dollari financial gate gestire intelligenza milioni nvidia operate profits profitti resources risorse smuggled software sold sta times using utilizzando venduto",
+      "all_tokens": "400 400m artificiale attività aziendali aziende b200 b200s build building businesses calcolo center china chip chips cina circa companies compute contrabbando corporate costruendo creare data dollari financial gate gestire intelligenza legami legitimate legittime milioni nvidia operate profits profitti resources reveal risorse rivelano selling smuggled software sold sta stanno technology tecnologiche ties times using utilizzando vendono venduto",
+      "update_count": 0
+    },
+    {
+      "key": "fa5705bb0c776376",
+      "url_norm": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 08:00 CET",
+      "published_iso": "2026-12-30T08:00:00",
+      "title_orig": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+      "title_it": "Sono disponibili le previsioni più audaci sui bitcoin per il 2027: da $ 25.000 a $ 150.000",
+      "content_hash": "6f6961cd461d2196",
+      "title_tokens": "000 150 2027 audaci bitcoin boldest disponibili predictions previsioni",
+      "all_tokens": "000 150 2026 2027 audaci bitcoin boldest causa ciò commentatori commentators concerns concretizzato disponibili due factors fattori highs hitting macro market massimi materialize mercato pesano predictions preoccupazioni previsioni raggiungere saw security sicurezza visto weighing",
       "update_count": 0
     }
   ]

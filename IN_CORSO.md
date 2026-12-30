@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--30-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-30 08:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [StM, accordo con Chips-IT per rafforzare la filiera dei semiconduttori](https://www.ilsole24ore.com/art/stm-accordo-chips-it-rafforzare-filiera-semiconduttori-AJnu2qzC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Un ponte tra la ricerca e l’industria dei semiconduttori per accelerare il passaggio dalla progettazione dei chip ai prodotti destinati al mercato. È l’obiettivo dell’accordo quadro triennale che è stato...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Trump suggerisce che l’Iran avrebbe potuto fornire armi a Cuba dopo che gli Stati Uniti hanno dovuto affrontare le critiche alle Nazioni Unite](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-29 23:00 CET).
+  - 📌 **Sintesi:** Il presidente degli Stati Uniti ha cercato di giustificare l'attacco di lunedì contro Cuba, che secondo il capo delle Nazioni Unite ha violato il diritto internazionale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Gate of the Era, che ha venduto circa 400 milioni di dollari in Nvidia B200 di contrabbando in Cina, sta utilizzando i suoi profitti e le risorse di calcolo per creare software di intelligenza artificiale e gestire un data center (Financial Times)](https://www.techmeme.com/261230/p6#a261230p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Gate of the Era, che ha venduto circa 400 milioni di dollari in Nvidia B200 di contrabbando in Cina, sta utilizzando i suoi profitti e le sue risorse di calcolo per creare software di intelligenza artificiale e gestire un data center - I legami aziendali rivelano come le aziende che vendono chip Nvidia di contrabbando stanno costruendo attività tecnologiche legittime
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🏦 Mercati Globali` [Sono disponibili le previsioni più audaci sui bitcoin per il 2027: da $ 25.000 a $ 150.000](https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Molti commentatori hanno visto il bitcoin raggiungere nuovi massimi nel 2026, ma ciò non si è concretizzato a causa di preoccupazioni sulla sicurezza e fattori macro che pesano sul mercato.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-30 07:00 CET`_
