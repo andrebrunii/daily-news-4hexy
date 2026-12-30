@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-30 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Attacco ucraino nella regione di Kursk, il bilancio sale a 18 morti e 40 feriti](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_e7b8e870-9691-46bb-b14e-9fa5467f5744.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Attacchi hanno colpito il supermercato, una stazione degli autobus e sedi della polizia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[2] `🌐 Scacchiere Globale` [Il capo del proprietario di Gucci si scusa dopo aver detto che "mungono" i grandi spendaccioni come mucche](https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Kering ha dichiarato ai media che i commenti "non riflettono la sostanza o lo spirito della discussione".
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Fonte: Anthropic ha rilevato e sventato tentativi di violazione dei suoi sistemi simili a quelli divulgati da Google e non ha alcuna indicazione che sia stato rubato qualcosa (A.J. Vicens/Reuters)](https://www.techmeme.com/261230/p29#a261230p29)** — *(Techmeme)*
+  - 📌 **Sintesi:** A.J. Vicens / Reuters: Fonte: Anthropic ha rilevato e sventato tentativi di violazione dei suoi sistemi simili a quelli divulgati da Google e non ha alcuna indicazione che sia stato rubato qualcosa — Anthropic (ANT.O) ha rilevato e sventato tentativi di violazione dei suoi sistemi simili a quelli divulgati da Google martedì...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💻 Tecnologia & Cyber` [L’amministrazione Trump non ha una politica scientifica; ne ha quattro](https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** L'approccio dell'amministrazione alla scienza è ancora più confuso di quanto dovrebbe essere.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-30 21:00 CET`_

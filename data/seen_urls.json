@@ -732,7 +732,11 @@
     "1d1fdffe1b73e1f2": "2026-12-30",
     "c6979a9d5a20a954": "2026-12-30",
     "1b7adfa904c66cfe": "2026-12-30",
-    "b8b480678239f56e": "2026-12-30"
+    "b8b480678239f56e": "2026-12-30",
+    "973a055c172b6e51": "2026-12-30",
+    "c59b96fcd4fd748d": "2026-12-30",
+    "b0af651ad52399df": "2026-12-30",
+    "15c18e8d70d017ba": "2026-12-30"
   },
   "stories": [
     {
@@ -9898,6 +9902,58 @@
       "content_hash": "7f6588ae12fc1a6e",
       "title_tokens": "cambio change cuba oil petrolio push regime spingere sta trump usando venezuela wielding",
       "all_tokens": "according alcune avana cambio change cratered crollate crude cuba data dati dell eccezione entering entrate exception forniture greggio havana importazioni imports island isola kpler march marzo nation nell oil petrolio push quest regime russe russian spingere sta supplies trump usando venezuela wielding",
+      "update_count": 0
+    },
+    {
+      "key": "973a055c172b6e51",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_e7b8e870-9691-46bb-b14e-9fa5467f5744.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 22:00 CET",
+      "published_iso": "2026-12-30T22:00:00",
+      "title_orig": "Attacco ucraino nella regione di Kursk, il bilancio sale a 18 morti e 40 feriti",
+      "title_it": "Attacco ucraino nella regione di Kursk, il bilancio sale a 18 morti e 40 feriti",
+      "content_hash": "a36f45132b16086b",
+      "title_tokens": "attacco bilancio feriti kursk morti regione sale ucraino",
+      "all_tokens": "attacchi attacco autobus bilancio colpito feriti kursk morti polizia regione sale sedi stazione supermercato ucraino",
+      "update_count": 0
+    },
+    {
+      "key": "c59b96fcd4fd748d",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 22:00 CET",
+      "published_iso": "2026-12-30T22:00:00",
+      "title_orig": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "title_it": "Il capo del proprietario di Gucci si scusa dopo aver detto che \"mungono\" i grandi spendaccioni come mucche",
+      "content_hash": "6c4a35cd8eec5e03",
+      "title_tokens": "apologises aver big boss capo cows detto grandi gucci like milk mucche mungono owner proprietario saying scusa spendaccioni spenders",
+      "all_tokens": "apologises aver big boss capo commenti comments cows detto dichiarato discussion discussione grandi gucci kering like media milk mucche mungono outlets owner proprietario reflect riflettono saying scusa sostanza spendaccioni spenders spirit spirito substance",
+      "update_count": 0
+    },
+    {
+      "key": "b0af651ad52399df",
+      "url_norm": "https://www.techmeme.com/261230/p29",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 22:00 CET",
+      "published_iso": "2026-12-30T22:00:00",
+      "title_orig": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
+      "title_it": "Fonte: Anthropic ha rilevato e sventato tentativi di violazione dei suoi sistemi simili a quelli divulgati da Google e non ha alcuna indicazione che sia stato rubato qualcosa (A.J. Vicens/Reuters)",
+      "content_hash": "52cb46abccac6091",
+      "title_tokens": "alcuna anthropic anything attempts break detected disclosed divulgati foiled google indication indicazione qualcosa reuters rilevato rubato sia similar simili sistemi source stolen sventato systems tentativi vicens violazione",
+      "all_tokens": "alcuna ant anthropic anything attempts break detected disclosed divulgati foiled google indication indicazione martedì qualcosa reuters rilevato rubato sia similar simili sistemi source stolen sventato systems tentativi tuesday vicens violazione",
+      "update_count": 0
+    },
+    {
+      "key": "15c18e8d70d017ba",
+      "url_norm": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 22:00 CET",
+      "published_iso": "2026-12-30T22:00:00",
+      "title_orig": "The Trump Administration doesn't have a science policy; it has four",
+      "title_it": "L’amministrazione Trump non ha una politica scientifica; ne ha quattro",
+      "content_hash": "97149c8be9a467fc",
+      "title_tokens": "administration amministrazione doesn four policy politica quattro science scientifica trump",
+      "all_tokens": "administration amministrazione approach approccio confused confuso dell doesn dovrebbe four needs policy politica quattro science scientifica scienza trump",
       "update_count": 0
     }
   ]
