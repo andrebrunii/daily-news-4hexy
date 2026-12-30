@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026
 ### «Gli Stati Uniti difendono l’attacco a Cuba dopo le feroci critiche di Cina; StM, accordo con Chips-IT per rafforzare la filiera dei semiconduttori · Gate of the Era, che ha venduto circa 400 milioni di dollari»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-30 14:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Al via lo scambio di prigionieri Mosca-Kiev, atterrato in Bielorussia volo con ucraini](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/al-via-lo-scambio-di-prigionieri-mosca-kiev-atterrato-in-bielorussia-volo-con-ucraini_18e214d1-ce15-4757-908f-56f74240a03c.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇮🇹 Italia & Esteri` [Le regole europee contro la deforestazione sono infine entrate in vigore](https://www.ilpost.it/2026/12/30/entrata-in-vigore-norme-europee-contro-deforestazione/)** — *(Il Post)*
+  - 📌 **Sintesi:** Hanno conseguenze soprattutto sui paesi esportatori di prodotti come caffè e cacao, che infatti avevano protestato
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💻 Tecnologia & Cyber` [Mercati di previsione nel 2026: non offriamo giochi d'azzardo. Giudici: Sì, lo sai.](https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Un tribunale dopo l'altro respinge l'affermazione secondo cui i contratti di eventi sportivi non costituiscono gioco d'azzardo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `💶 Macro & Finanza UE` [Gucci nel ciclone dopo le gaffe, Kering ai minimi da luglio 2016. La famiglia Pinault: 'Fiducia in de Meo'](https://www.ansa.it/sito/notizie/economia/2026/12/30/gucci-nel-ciclone-dopo-le-gaffe-kering-ai-minimi-da-luglio-2016.-la-famiglia_699d0dde-2c4f-4a56-b163-1a1f80642695.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il titolo cede il 4%, poi lima il calo. Bellettini al Corriere della Sera: 'Pochi secondi estrapolati dal contesto'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-30 13:00 CET`_

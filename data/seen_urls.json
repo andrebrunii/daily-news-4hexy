@@ -700,7 +700,11 @@
     "a5fc7d02939a094a": "2026-12-30",
     "1fbf344bacbf0e2b": "2026-12-30",
     "5c612220ef628165": "2026-12-30",
-    "ea2dedc09c07995c": "2026-12-30"
+    "ea2dedc09c07995c": "2026-12-30",
+    "e07b22ab2d4bb337": "2026-12-30",
+    "1e32f3de3bdd9d52": "2026-12-30",
+    "55a95ecb321b9d29": "2026-12-30",
+    "cc2df13dbd557fa5": "2026-12-30"
   },
   "stories": [
     {
@@ -9450,6 +9454,58 @@
       "content_hash": "b9a01ce8d5b1244e",
       "title_tokens": "affair alice beijing descrivono detail dettaglio docs documenti end fine fonti huang incontrarla indagavano jensen lasciato left meet megaspeed pechino probed relazione singapore sources times trip trump uniti viaggio york",
       "all_tokens": "2025 affair affari air alice atrio beijing business caldo center central centrale centre climatizzato conditioned dell descrivono detail dettaglio district docs documenti end entrata financial fine fonti giugno heat huang incontrarla indagavano jensen june lasciato left lobby meet megaspeed nell ocean pechino probed quartiere relazione singapore sources stepped times trip trump uniti uscita viaggio york",
+      "update_count": 0
+    },
+    {
+      "key": "e07b22ab2d4bb337",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/al-via-lo-scambio-di-prigionieri-mosca-kiev-atterrato-in-bielorussia-volo-con-ucraini_18e214d1-ce15-4757-908f-56f74240a03c.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 14:00 CET",
+      "published_iso": "2026-12-30T14:00:00",
+      "title_orig": "Al via lo scambio di prigionieri Mosca-Kiev, atterrato in Bielorussia volo con ucraini",
+      "title_it": "Al via lo scambio di prigionieri Mosca-Kiev, atterrato in Bielorussia volo con ucraini",
+      "content_hash": "b3c20efe3377dd81",
+      "title_tokens": "atterrato bielorussia kiev mosca prigionieri scambio ucraini volo",
+      "all_tokens": "atterrato bielorussia kiev mosca prigionieri scambio ucraini volo",
+      "update_count": 0
+    },
+    {
+      "key": "1e32f3de3bdd9d52",
+      "url_norm": "https://www.ilpost.it/2026/12/30/entrata-in-vigore-norme-europee-contro-deforestazione",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 14:00 CET",
+      "published_iso": "2026-12-30T14:00:00",
+      "title_orig": "Le regole europee contro la deforestazione sono infine entrate in vigore",
+      "title_it": "Le regole europee contro la deforestazione sono infine entrate in vigore",
+      "content_hash": "98564003c8f091a8",
+      "title_tokens": "deforestazione entrate europee infine regole vigore",
+      "all_tokens": "cacao caffè conseguenze deforestazione entrate esportatori europee infatti infine paesi prodotti protestato regole soprattutto vigore",
+      "update_count": 0
+    },
+    {
+      "key": "55a95ecb321b9d29",
+      "url_norm": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 14:00 CET",
+      "published_iso": "2026-12-30T14:00:00",
+      "title_orig": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "title_it": "Mercati di previsione nel 2026: non offriamo giochi d'azzardo. Giudici: Sì, lo sai.",
+      "content_hash": "252aab53cbde6a7a",
+      "title_tokens": "2026 azzardo don gambling giochi giudici judges markets mercati offer offriamo prediction previsione sai yes",
+      "all_tokens": "2026 affermazione aren azzardo claim contracts contratti costituiscono court don event eventi gambling giochi gioco giudici judges markets mercati offer offriamo prediction previsione rejects respinge sai sportivi sports tribunale yes",
+      "update_count": 0
+    },
+    {
+      "key": "cc2df13dbd557fa5",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/30/gucci-nel-ciclone-dopo-le-gaffe-kering-ai-minimi-da-luglio-2016.-la-famiglia_699d0dde-2c4f-4a56-b163-1a1f80642695.html",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 14:00 CET",
+      "published_iso": "2026-12-30T14:00:00",
+      "title_orig": "Gucci nel ciclone dopo le gaffe, Kering ai minimi da luglio 2016. La famiglia Pinault: 'Fiducia in de Meo'",
+      "title_it": "Gucci nel ciclone dopo le gaffe, Kering ai minimi da luglio 2016. La famiglia Pinault: 'Fiducia in de Meo'",
+      "content_hash": "d54b49f597455a63",
+      "title_tokens": "2016 ciclone famiglia fiducia gaffe gucci kering luglio meo minimi pinault",
+      "all_tokens": "2016 bellettini calo cede ciclone contesto corriere estrapolati famiglia fiducia gaffe gucci kering lima luglio meo minimi pinault secondi sera titolo",
       "update_count": 0
     }
   ]
