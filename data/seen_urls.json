@@ -680,7 +680,11 @@
     "80a480be68c71b47": "2026-12-30",
     "2a64ae286e1f121c": "2026-12-30",
     "ab91d899e170f136": "2026-12-30",
-    "fa5705bb0c776376": "2026-12-30"
+    "fa5705bb0c776376": "2026-12-30",
+    "2a26c166239ccfde": "2026-12-30",
+    "8ce5d75af31d47c3": "2026-12-30",
+    "a9bb96a75bf86450": "2026-12-30",
+    "f105267b3ed0ee95": "2026-12-30"
   },
   "stories": [
     {
@@ -6770,15 +6774,15 @@
     {
       "key": "f500ca074f0a56d9",
       "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/28/prezzo-petrolio-poco-mosso-wti-scambiato-a-8113-dollari_2c686d67-7eed-47c2-ab9b-f62ffbc79bbf.html",
-      "date": "2026-12-28",
-      "published_at": "2026-12-28 09:00 CET",
-      "published_iso": "2026-12-28T09:00:00",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 09:00 CET",
+      "published_iso": "2026-12-30T09:00:00",
       "title_orig": "Prezzo petrolio poco mosso, Wti scambiato a 81,13 dollari",
-      "title_it": "Prezzo petrolio poco mosso, Wti scambiato a 81,13 dollari",
-      "content_hash": "2df698a0eff235d0",
-      "title_tokens": "dollari mosso petrolio prezzo scambiato wti",
-      "all_tokens": "brent dollari mano mosso passa petrolio prezzo scambiato wti",
-      "update_count": 0
+      "title_it": "Prezzo oro in rialzo, Spot scambiato a 3.563,66 dollari l'oncia",
+      "content_hash": "04299cdbfa3bb4f9",
+      "title_tokens": "563 dollari mosso oncia oro petrolio prezzo rialzo scambiato spot wti",
+      "all_tokens": "563 brent dollari mano mosso oncia oro passa petrolio prezzo quotazione rialzo sale scambiato spot wti",
+      "update_count": 1
     },
     {
       "key": "dad0790d6de34b04",
@@ -8734,14 +8738,14 @@
       "key": "dc44c72ba121f33e",
       "url_norm": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
       "date": "2026-12-30",
-      "published_at": "2026-12-30 08:00 CET",
-      "published_iso": "2026-12-30T08:00:00",
+      "published_at": "2026-12-30 09:00 CET",
+      "published_iso": "2026-12-30T09:00:00",
       "title_orig": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "title_it": "Trump suggerisce che l’Iran avrebbe potuto fornire armi a Cuba dopo che gli Stati Uniti hanno dovuto affrontare le critiche alle Nazioni Unite",
-      "content_hash": "c82dfa1d05878ead",
-      "title_tokens": "affrontare armi attacco attack avrebbe china cina critiche criticism cuba defends difendono dovuto emergency emergenza faces feroci fierce fornire iran meeting nazioni potuto riunione russia suggerisce suggests supplied trump unite uniti weaponry",
-      "all_tokens": "accusato accused affrontare antónio armi attacco attack aver avrebbe breaching capo cercato chief china cina critiche criticism cuba defends difendono diritto dovuto emergency emergenza faces feroci fierce fornire general generale giustificare guterres international internazionale iran justify law lunedì meeting monday nazioni potuto president presidente riunione russia secretary segretario sought strike suggerisce suggests supplied trump unite uniti violated violato weaponry",
-      "update_count": 1
+      "title_it": "Trump afferma che gli Stati Uniti dialogano con Cuba “su base quotidiana” dopo gli scioperi",
+      "content_hash": "4e813431e85eca66",
+      "title_tokens": "affrontare armi attacco attack avrebbe base basis china cina critiche criticism cuba daily defends dialogano difendono dovuto emergency emergenza faces feroci fierce fornire iran meeting nazioni potuto quotidiana riunione russia scioperi strikes suggerisce suggests supplied talking trump unite uniti weaponry",
+      "all_tokens": "accusato accused affrontare antónio armi attacco attack avendo aver avrebbe avverte base basis breaching buoni capo cercato chief china cina colloqui critiche criticism cuba cuban cubane daily defends dialogano difendono diritto dovuto emergency emergenza estremamente extremely faces feroci fierce figures fornire general generale giustificare good guterres having illimitata international internazionale iran justify law lunedì marco meeting monday nazioni patience pazienza personalità potuto president presidente quotidiana riunione rubio russia scioperi secretary segretario sought sta strike strikes suggerisce suggests supplied talking talks trump unite uniti unlimited violated violato warns washington weaponry",
+      "update_count": 2
     },
     {
       "key": "83c7f8564f2833f9",
@@ -9183,6 +9187,32 @@
       "content_hash": "6f6961cd461d2196",
       "title_tokens": "000 150 2027 audaci bitcoin boldest disponibili predictions previsioni",
       "all_tokens": "000 150 2026 2027 audaci bitcoin boldest causa ciò commentatori commentators concerns concretizzato disponibili due factors fattori highs hitting macro market massimi materialize mercato pesano predictions preoccupazioni previsioni raggiungere saw security sicurezza visto weighing",
+      "update_count": 0
+    },
+    {
+      "key": "2a26c166239ccfde",
+      "url_norm": "https://www.ilsole24ore.com/art/cosi-fantic-tornera-correre-ajumhqsc",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 09:00 CET",
+      "published_iso": "2026-12-30T09:00:00",
+      "title_orig": "«Così Fantic tornerà a correre»",
+      "title_it": "«Così Fantic tornerà a correre»",
+      "content_hash": "dbc063fd05642439",
+      "title_tokens": "correre fantic tornerà",
+      "all_tokens": "controparti correre evidenza fantic messo mette mettere nazionale operazione patrimonio percorso piacere produttivo qualcosa sicurezza sistema tornerà",
+      "update_count": 0
+    },
+    {
+      "key": "a9bb96a75bf86450",
+      "url_norm": "https://bigthink.com/starts-with-a-bang/scientific-experts-non-experts",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 09:00 CET",
+      "published_iso": "2026-12-30T09:00:00",
+      "title_orig": "Yes, scientific experts really do know what non-experts don’t",
+      "title_it": "Sì, gli esperti scientifici sanno davvero quello che i non esperti non sanno",
+      "content_hash": "baa371dba63052bf",
+      "title_tokens": "davvero don esperti experts know really sanno scientific scientifici yes",
+      "all_tokens": "accadere again argue argument autentica bona both competenza dall davvero discussione discutono don entrambe esperti ever expertise experts fide found gioco happen issue know maggioranza mai majority mezzo middle opinion opinione overwhelming particolare particular point punto questione really sanno scientific scientifica scientifici scientists scienziati seen sei side sides stake stragrande trovato view vista visto voracemente voraciously yes yourself",
       "update_count": 0
     }
   ]

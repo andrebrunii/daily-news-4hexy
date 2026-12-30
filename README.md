@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026
 ### «Gli Stati Uniti difendono l’attacco a Cuba dopo le feroci critiche di Cina; StM, accordo con Chips-IT per rafforzare la filiera dei semiconduttori · Gate of the Era, che ha venduto circa 400 milioni di dollari»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,29 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-30 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [«Così Fantic tornerà a correre»](https://www.ilsole24ore.com/art/cosi-fantic-tornera-correre-AJuMHQsC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** «E’ un’operazione di sistema che mette in sicurezza un patrimonio produttivo nazionale. E mi fa piacere mettere in evidenza che tutte le controparti in questo percorso hanno messo qualcosa: dallo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Trump afferma che gli Stati Uniti dialogano con Cuba “su base quotidiana” dopo gli scioperi](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-30 08:00 CET).
+  - 📌 **Sintesi:** Trump dice che Marco Rubio sta avendo “colloqui estremamente buoni” con personalità cubane, ma avverte che la pazienza di Washington non è illimitata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Sì, gli esperti scientifici sanno davvero quello che i non esperti non sanno](https://bigthink.com/starts-with-a-bang/scientific-experts-non-experts/)** — *(Big Think)*
+  - 📌 **Sintesi:** Ti sei mai trovato nel mezzo di una discussione in cui entrambe le parti discutono voracemente per la loro particolare opinione o punto di vista, mentre la stragrande maggioranza degli scienziati – e quelli con autentica competenza scientifica sulla particolare questione in gioco – sono tutti da una parte e non dall’altra? Lo abbiamo visto accadere più e più volte...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Prezzo oro in rialzo, Spot scambiato a 3.563,66 dollari l'oncia](https://www.ansa.it/sito/notizie/economia/2026/12/30/prezzo-oro-in-rialzo-spot-scambiato-a-3.56366-dollari-loncia_344c7dba-8954-4fb3-a552-d18ae49cef55.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-28 09:00 CET).
+  - 📌 **Sintesi:** La quotazione sale dello 0,58%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-30 08:00 CET`_
