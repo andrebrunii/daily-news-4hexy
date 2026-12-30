@@ -716,7 +716,11 @@
     "05b3709eb8a81714": "2026-12-30",
     "14caf62bebda8347": "2026-12-30",
     "907353d6534d6a7b": "2026-12-30",
-    "49ee1a86aeae9b47": "2026-12-30"
+    "49ee1a86aeae9b47": "2026-12-30",
+    "01d57a7b7e6e9d8e": "2026-12-30",
+    "72f4580fbc8c0555": "2026-12-30",
+    "0c6e9bb63abc5a8b": "2026-12-30",
+    "3e852777111d3018": "2026-12-30"
   },
   "stories": [
     {
@@ -9674,6 +9678,58 @@
       "content_hash": "3c3c205694e11036",
       "title_tokens": "access accesso addestrare anthropic complained covertly cut ended fonti grok interrotto lamentato modelli models nascosto november novembre progetti projects sources spacex tagliato times train used utilizzato york",
       "all_tokens": "access accesso addestrare anthropic artificial artificiale chatbot complained covertly cut ended engineers fonti grok ingegneri intelligence intelligenza interrotto lamentato modelli models musk nascosto november novembre progetti projects sources spacex tagliato times train used utilizzato york",
+      "update_count": 0
+    },
+    {
+      "key": "01d57a7b7e6e9d8e",
+      "url_norm": "https://www.ilsole24ore.com/art/accordo-lendlease-principia-si-riprende-112mila-mq-quartiere-mind-ajkia00c",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 18:00 CET",
+      "published_iso": "2026-12-30T18:00:00",
+      "title_orig": "Accordo con Lendlease, Principia si riprende 112mila mq nel quartiere Mind",
+      "title_it": "Accordo con Lendlease, Principia si riprende 112mila mq nel quartiere Mind",
+      "content_hash": "04b528825037297a",
+      "title_tokens": "112mila accordo lendlease mind principia quartiere riprende",
+      "all_tokens": "112mila accordo apre aree assume chiuso district fase grazie innovation lendlease milano mind piena principia proprietà quartiere riprende sviluppo",
+      "update_count": 0
+    },
+    {
+      "key": "72f4580fbc8c0555",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 18:00 CET",
+      "published_iso": "2026-12-30T18:00:00",
+      "title_orig": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "title_it": "Cuba “non si inginocchierà davanti all’impero”, dice il presidente Díaz-Canel",
+      "content_hash": "3e19c726cff0c4f3",
+      "title_tokens": "canel cuba davanti díaz empire impero inginocchierà kneel president presidente",
+      "all_tokens": "against attacco attack avana canel cantiere cuba cuban cubano dall davanti days defiant dell due díaz empire esercito havana impero inginocchierà kneel lancia lanciato launched military navale nota note president presidente sfida shipyard statunitense strikes",
+      "update_count": 0
+    },
+    {
+      "key": "0c6e9bb63abc5a8b",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 18:00 CET",
+      "published_iso": "2026-12-30T18:00:00",
+      "title_orig": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+      "title_it": "I propositi per il nuovo anno funzionano davvero? Gli scienziati hanno una risposta sorprendente",
+      "content_hash": "12f6ebce04b8535c",
+      "title_tokens": "answer davvero funzionano propositi really resolutions risposta scientists scienziati sorprendente surprising work",
+      "all_tokens": "advice answer approach approccio belief challenging considerazione considering consigli credenza davvero definizione dieci difference differenza durato erano fail fallisce fedeli flessibile flexible funzionano goal inevitabilmente inevitably little long lungo maggior nearly obiettivi pena people persone poca popolare popular potrebbe prendere propositi quasi really resolutions responded risposta risposto scientists scienziati sei setting sfidando six sorprendente sorprendentemente sticking studio study suggerendo suggesting surprising surprisingly ten term termine traditional tradizionali valere work worth yearlong",
+      "update_count": 0
+    },
+    {
+      "key": "3e852777111d3018",
+      "url_norm": "https://bigthink.com/mind-behavior/you-are-underestimating-your-self",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30 18:00 CET",
+      "published_iso": "2026-12-30T18:00:00",
+      "title_orig": "You are underestimating your “self”",
+      "title_it": "Stai sottovalutando il tuo “io”",
+      "content_hash": "ca959d97258f39a3",
+      "title_tokens": "self sottovalutando stai tuo underestimating your",
+      "all_tokens": "1950 because bodies born buried burying causa continentale corpi cresciuto data date dead decomporsi decompose donne dove due either esempio fila flight fly grew impedisce incinte longyearbyen mainland minute minuti morti nasce nato nemmeno nessuno norvegia norway parto permafrost place posto practically praticamente pregnant prevista puoi self sepolti sepolto seppellire settimane smise sottoterra sottovalutando stai stopped straight tromsø tuo unable underestimating underground volano volo weeks women your",
       "update_count": 0
     }
   ]

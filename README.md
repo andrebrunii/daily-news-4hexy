@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Mercoledì 30 Dicembre 2026
 ### «Gli Stati Uniti difendono l’attacco a Cuba dopo le feroci critiche di Cina; StM, accordo con Chips-IT per rafforzare la filiera dei semiconduttori · Gate of the Era, che ha venduto circa 400 milioni di dollari»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--30_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-30 18:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Accordo con Lendlease, Principia si riprende 112mila mq nel quartiere Mind](https://www.ilsole24ore.com/art/accordo-lendlease-principia-si-riprende-112mila-mq-quartiere-mind-AJKia00C)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Principia e Lendlease hanno chiuso un accordo che apre una nuova fase di sviluppo di Mind, Milano Innovation District, grazie al quale Principia assume la piena proprietà di aree per...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [Cuba “non si inginocchierà davanti all’impero”, dice il presidente Díaz-Canel](https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il presidente cubano lancia una nota di sfida due giorni dopo l'attacco lanciato dall'esercito statunitense contro un cantiere navale dell'Avana.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🔭 Ricerca & Spazio` [I propositi per il nuovo anno funzionano davvero? Gli scienziati hanno una risposta sorprendente](https://www.sciencedaily.com/releases/2026/12/261230080910.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Quasi sei persone su dieci che hanno risposto a uno studio durato un anno erano ancora fedeli ai propositi per il nuovo anno, sfidando la credenza popolare secondo cui la maggior parte inevitabilmente fallisce. Sorprendentemente, i tradizionali consigli sulla definizione degli obiettivi hanno fatto poca differenza, suggerendo che potrebbe valere la pena prendere in considerazione un approccio più flessibile e a lungo termine.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `🧠 Paradigmi & Lunghi Orizzonti` [Stai sottovalutando il tuo “io”](https://bigthink.com/mind-behavior/you-are-underestimating-your-self/)** — *(Big Think)*
+  - 📌 **Sintesi:** Sono cresciuto in un posto dove non puoi essere sepolto. Nel 1950, Longyearbyen smise di seppellire i suoi morti, a causa del permafrost, che impedisce ai corpi sepolti sottoterra di decomporsi. Praticamente non nasce nemmeno nessuno lì. Le donne incinte volano verso la Norvegia continentale settimane prima della data prevista per il parto. Io, per esempio, sono nato a Tromsø, a 90 minuti di volo di fila...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-30 17:00 CET`_
