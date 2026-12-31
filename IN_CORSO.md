@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2026-12-31 06:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Cameraman di Al Jazeera ucciso in un attacco con droni in un hotel in Sudan](https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Al-Tayeb Hassan è morto in un attacco a un hotel, dice Al Jazeera, tra le notizie di molteplici esplosioni nella città di Gedaref.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `📈 Economia & Mercati` [Termini Imerese, al via la vendita delle aree ex Asi](https://www.ilsole24ore.com/art/termini-imerese-via-vendita-aree-ex-asi-AJpuVqzC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Quindici anni dopo l’addio della Fiat, a Termini Imerese, nel palermitano, c’è un’industria che chiede spazio per crescere. E che potrebbe trovare una risposta nella liquidazione del patrimonio del Consorzio...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Hong Kong in lieve rialzo, ma chiude l'anno in calo di oltre l'11%](https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-hong-kong-in-lieve-rialzo-ma-chiude-lanno-in-calo-di-oltre-l11_72503dab-c46f-478d-9d41-bef25c857a8f.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Pesano le tensioni Cina-Usa e la crisi geopolitica
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🤖 IA & Frontiera Tech` [Il droghiere australiano Woolworths afferma di aver perso circa 1 miliardo di dollari australiani in vendite dopo due attacchi informatici di dicembre, tra cui 860 milioni di dollari australiani in cibo australiano e 90 milioni di dollari neozelandesi in cibo neozelandese (Achol Arok/The Guardian)](https://www.techmeme.com/261230/p38#a261230p38)** — *(Techmeme)*
+  - 📌 **Sintesi:** Achol Arok / The Guardian: Il droghiere australiano Woolworths afferma di aver perso circa 1 miliardo di dollari australiani di vendite dopo due attacchi informatici di dicembre, tra cui 860 milioni di dollari australiani in cibo australiano e 90 milioni di dollari neozelandesi - Il rivenditore in difficoltà David Jones sospende il riscatto di carte regalo e punti premio dopo "sospette attività fraudolente" alla vigilia di Capodanno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2026-12-31 05:00 CET`_

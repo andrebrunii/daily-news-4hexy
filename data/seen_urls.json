@@ -669,7 +669,11 @@
     "964670d851d0b9b2": "2026-12-31",
     "e10b6fda294d8ee2": "2026-12-31",
     "6c4ea274ae2926a4": "2026-12-31",
-    "7fd33b2611dbcacd": "2026-12-31"
+    "7fd33b2611dbcacd": "2026-12-31",
+    "9e0635e81fb13859": "2026-12-31",
+    "bfc06ce82d035809": "2026-12-31",
+    "05b4301ba7e1825b": "2026-12-31",
+    "e6a0a479a12c7409": "2026-12-31"
   },
   "stories": [
     {
@@ -9042,6 +9046,58 @@
       "content_hash": "8f403a7a978be32c",
       "title_tokens": "2026 attacchi billion complessivi criptovalute crypto dollari furti hack hacker high legate livello losses miliardi overall pari perdite raggiungendo record theft tripled triplicate",
       "all_tokens": "2026 accounted attacchi aumentate beyond biggest billion binance cifra complessivi criptovalute crypto dollari furti grandi hack hacker hacks high legate livello losses maggior miliardi overall pari perdite raggiungendo rappresentato record rose sebbene siano theft though total totale tripled triplicate",
+      "update_count": 0
+    },
+    {
+      "key": "9e0635e81fb13859",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 06:00 CET",
+      "published_iso": "2026-12-31T06:00:00",
+      "title_orig": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "title_it": "Cameraman di Al Jazeera ucciso in un attacco con droni in un hotel in Sudan",
+      "content_hash": "172fb762e48850e6",
+      "title_tokens": "attacco cameraman drone droni hotel jazeera killed strike sudan ucciso",
+      "all_tokens": "across attacco attack cameraman città city died drone droni esplosioni explosions gedaref hassan hotel jazeera killed molteplici morto multiple notizie strike sudan tayeb ucciso",
+      "update_count": 0
+    },
+    {
+      "key": "bfc06ce82d035809",
+      "url_norm": "https://www.ilsole24ore.com/art/termini-imerese-via-vendita-aree-ex-asi-ajpuvqzc",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 06:00 CET",
+      "published_iso": "2026-12-31T06:00:00",
+      "title_orig": "Termini Imerese, al via la vendita delle aree ex Asi",
+      "title_it": "Termini Imerese, al via la vendita delle aree ex Asi",
+      "content_hash": "db1249f7c615551e",
+      "title_tokens": "aree asi imerese termini vendita",
+      "all_tokens": "addio aree asi chiede consorzio crescere fiat imerese industria liquidazione palermitano patrimonio potrebbe quindici risposta spazio termini trovare vendita",
+      "update_count": 0
+    },
+    {
+      "key": "05b4301ba7e1825b",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-hong-kong-in-lieve-rialzo-ma-chiude-lanno-in-calo-di-oltre-l11_72503dab-c46f-478d-9d41-bef25c857a8f.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 06:00 CET",
+      "published_iso": "2026-12-31T06:00:00",
+      "title_orig": "Borsa: Hong Kong in lieve rialzo, ma chiude l'anno in calo di oltre l'11%",
+      "title_it": "Borsa: Hong Kong in lieve rialzo, ma chiude l'anno in calo di oltre l'11%",
+      "content_hash": "1319e071489929f7",
+      "title_tokens": "borsa calo chiude hong kong lieve rialzo",
+      "all_tokens": "borsa calo chiude cina crisi geopolitica hong kong lieve pesano rialzo tensioni usa",
+      "update_count": 0
+    },
+    {
+      "key": "e6a0a479a12c7409",
+      "url_norm": "https://www.techmeme.com/261230/p38",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 06:00 CET",
+      "published_iso": "2026-12-31T06:00:00",
+      "title_orig": "Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food (Achol Arok/The Guardian)",
+      "title_it": "Il droghiere australiano Woolworths afferma di aver perso circa 1 miliardo di dollari australiani in vendite dopo due attacchi informatici di dicembre, tra cui 860 milioni di dollari australiani in cibo australiano e 90 milioni di dollari neozelandesi in cibo neozelandese (Achol Arok/The Guardian)",
+      "content_hash": "2d4655e821d413a0",
+      "title_tokens": "860 860m 90m achol arok attacchi australian australiani australiano aver cibo circa cyberattacks december dicembre dollari droghiere due food grocer guardian including informatici lost miliardo milioni neozelandese neozelandesi perso sales vendite woolworths zealand",
+      "all_tokens": "860 860m 90m achol activity arok attacchi attività australian australiani australiano aver capodanno card carte cibo circa cyberattacks david december dicembre difficoltà dollari droghiere due embattled eve food fraudolente fraudulent gift grocer guardian including informatici jones lost miliardo milioni neozelandese neozelandesi pauses perso points premio punti redemption regalo retailer reward riscatto rivenditore sales sospende sospette suspected vendite vigilia woolworths zealand",
       "update_count": 0
     }
   ]
