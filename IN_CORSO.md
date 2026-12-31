@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2026-12-31 17:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [I progetti europei premiati al World Architecture Festival rinnovano l'architettura](https://it.euronews.com/2026/12/31/i-progetti-europei-premiati-al-world-architecture-festival-rinnovano-larchitettura)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il World Architecture Festival 2026 premia progetti che ripensano il rapporto tra edifici e persone. I riconoscimenti spaziano dal riuso creativo agli spazi civici, agli uffici e ai trasporti. Scopri i progetti europei vincitori.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [L'ambasciata Usa ai connazionali, 'valutate di lasciare Cuba'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lambasciata-usa-ai-connazionali-valutate-di-lasciare-cuba_481e16c5-6110-4209-9ac7-aeed5df98927.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Piattaforma pubblica segnala attività di velivoli militari a est dell'isola
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🤖 IA & Frontiera Tech` [Presentazione: l'utility statunitense Xcel Energy firma un accordo ventennale per alimentare il data center di un hyperscaler senza nome, con un investimento di circa 8 miliardi di dollari e circa 4,4 GW di nuova generazione pianificati (Katha Kalia/Reuters)](https://www.techmeme.com/261231/p10#a261231p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Katha Kalia / Reuters: Documento: l'utility statunitense Xcel Energy firma un accordo ventennale per alimentare il data center di un hyperscaler senza nome, con un investimento di ~8 miliardi di dollari e ~4,4GW di nuova generazione pianificati — L'utility statunitense Xcel Energy (XEL.O) ha dichiarato giovedì in un documento normativo di aver stipulato un contratto di servizio elettrico di 20 anni...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💶 Macro & Finanza UE` [Prosegue il balzo del greggio e del gas dopo gli incidenti di Hormuz](https://www.ansa.it/sito/notizie/economia/2026/12/31/prosegue-il-balzo-del-greggio-e-del-gas-dopo-gli-incidenti-di-hormuz_3e38defc-a071-4806-acc9-35bac0dfee46.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il Brent sopra quota 89 dollari mentre il metano supera i 66,5 euro
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2026-12-31 16:00 CET`_

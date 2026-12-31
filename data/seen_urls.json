@@ -713,7 +713,11 @@
     "f6157504ab681637": "2026-12-31",
     "3249bc4b5e39ce9b": "2026-12-31",
     "3be154c4fb468973": "2026-12-31",
-    "0ad23d51ab77d97e": "2026-12-31"
+    "0ad23d51ab77d97e": "2026-12-31",
+    "f3a2e5d7d59ca27c": "2026-12-31",
+    "7684bfa4a4defbe0": "2026-12-31",
+    "14e37e60bbb4f663": "2026-12-31",
+    "de4171851e51ca5f": "2026-12-31"
   },
   "stories": [
     {
@@ -9619,6 +9623,58 @@
       "content_hash": "90b163259a8f0d49",
       "title_tokens": "acquirenti agenti agents artificiale automobili aziende bots buyers car caredge christopher companies concessionari consuete dealers don funzionano increasingly intelligenza journal like negotiate negoziare otts rivolgono robot sales street tactics tattiche turning usual vendita wall work",
       "all_tokens": "acquirenti against agenti agents artificiale auto automobili aziende bots buyers car caredge christopher companies concessionari confrontarsi consuete dealers don down find funzionano implacabile increasingly intelligenza journal kelley like logorati marcus negotiate negotiator negoziare negoziatore otts pitted relentless rivolgono robot sales solite street tactics tattiche themselves trovano turning usual vendita wall work worn",
+      "update_count": 0
+    },
+    {
+      "key": "f3a2e5d7d59ca27c",
+      "url_norm": "https://it.euronews.com/2026/12/31/i-progetti-europei-premiati-al-world-architecture-festival-rinnovano-larchitettura",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 17:00 CET",
+      "published_iso": "2026-12-31T17:00:00",
+      "title_orig": "I progetti europei premiati al World Architecture Festival rinnovano l'architettura",
+      "title_it": "I progetti europei premiati al World Architecture Festival rinnovano l'architettura",
+      "content_hash": "f1de10fc961b3848",
+      "title_tokens": "architecture architettura europei festival premiati progetti rinnovano world",
+      "all_tokens": "2026 architecture architettura civici creativo edifici europei festival persone premia premiati progetti rapporto riconoscimenti rinnovano ripensano riuso scopri spazi spaziano trasporti uffici vincitori world",
+      "update_count": 0
+    },
+    {
+      "key": "7684bfa4a4defbe0",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lambasciata-usa-ai-connazionali-valutate-di-lasciare-cuba_481e16c5-6110-4209-9ac7-aeed5df98927.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 17:00 CET",
+      "published_iso": "2026-12-31T17:00:00",
+      "title_orig": "L'ambasciata Usa ai connazionali, 'valutate di lasciare Cuba'",
+      "title_it": "L'ambasciata Usa ai connazionali, 'valutate di lasciare Cuba'",
+      "content_hash": "3c575becdef2f5e0",
+      "title_tokens": "ambasciata connazionali cuba lasciare usa valutate",
+      "all_tokens": "ambasciata attività connazionali cuba dell est isola lasciare militari piattaforma pubblica segnala usa valutate velivoli",
+      "update_count": 0
+    },
+    {
+      "key": "14e37e60bbb4f663",
+      "url_norm": "https://www.techmeme.com/261231/p10",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 17:00 CET",
+      "published_iso": "2026-12-31T17:00:00",
+      "title_orig": "Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler's data center, with an ~$8B investment and ~4.4GW of new generation planned (Katha Kalia/Reuters)",
+      "title_it": "Presentazione: l'utility statunitense Xcel Energy firma un accordo ventennale per alimentare il data center di un hyperscaler senza nome, con un investimento di circa 8 miliardi di dollari e circa 4,4 GW di nuova generazione pianificati (Katha Kalia/Reuters)",
+      "content_hash": "ca7a7d0f5b555ffe",
+      "title_tokens": "4gw accordo alimentare center circa data deal dollari energy filing firma generation generazione hyperscaler investimento investment kalia katha miliardi nome pianificati planned power presentazione reuters signs statunitense unnamed utility ventennale xcel",
+      "all_tokens": "4gw accordo agreement alimentare aver center circa contratto data deal dichiarato documento dollari electric elettrico energy entered filing firma generation generazione giovedì hyperscaler investimento investment kalia katha miliardi nome normativo pianificati planned power presentazione regulatory reuters service servizio signs statunitense stipulato thursday unnamed utility ventennale xcel xel",
+      "update_count": 0
+    },
+    {
+      "key": "de4171851e51ca5f",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/31/prosegue-il-balzo-del-greggio-e-del-gas-dopo-gli-incidenti-di-hormuz_3e38defc-a071-4806-acc9-35bac0dfee46.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 17:00 CET",
+      "published_iso": "2026-12-31T17:00:00",
+      "title_orig": "Prosegue il balzo del greggio e del gas dopo gli incidenti di Hormuz",
+      "title_it": "Prosegue il balzo del greggio e del gas dopo gli incidenti di Hormuz",
+      "content_hash": "8a2aa3701af79edc",
+      "title_tokens": "balzo gas greggio hormuz incidenti prosegue",
+      "all_tokens": "balzo brent dollari euro gas greggio hormuz incidenti metano prosegue quota supera",
       "update_count": 0
     }
   ]
