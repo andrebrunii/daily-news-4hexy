@@ -725,7 +725,11 @@
     "8ba1298cf813b46e": "2026-12-31",
     "5a950e02d34a008f": "2026-12-31",
     "2a0d04dc61f00063": "2026-12-31",
-    "30ad34b8205f110b": "2026-12-31"
+    "30ad34b8205f110b": "2026-12-31",
+    "0c01432e336d796b": "2026-12-31",
+    "77575d182bf6b6a0": "2026-12-31",
+    "45a1f5cef3df4e1d": "2026-12-31",
+    "56891ce6770d074f": "2026-12-31"
   },
   "stories": [
     {
@@ -9787,6 +9791,58 @@
       "content_hash": "9096ef51043a9ee7",
       "title_tokens": "cancer cancro chip debolezza hidden kidney minuscolo nascosta rare raro rene reveals rivela tiny weakness",
       "all_tokens": "afflusso blood cancer cancers cancro chip debolezza dependency different dipendenza discovery diverse due exposes garantire genetically geneticamente hidden indicare kidney luce mette minuscolo modelli models nascosta opportunities opportunità piccoli point potrebbe rare raro rene revealed reveals rivela rivelato sangue scoperta secure similar simili sorprendentemente strategie strategies supply surprisingly tiny trattamento treatment tumor tumore tumori utilizzano weakness",
+      "update_count": 0
+    },
+    {
+      "key": "0c01432e336d796b",
+      "url_norm": "https://www.ilsole24ore.com/art/autostrade-mit-primo-gennaio-aumento-pedaggi-21percento-ajefos1c",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 20:00 CET",
+      "published_iso": "2026-12-31T20:00:00",
+      "title_orig": "Autostrade, il Mit: dal primo gennaio aumento dei pedaggi del 2,1%",
+      "title_it": "Autostrade, il Mit: dal primo gennaio aumento dei pedaggi del 2,1%",
+      "content_hash": "5a89537bb71963f7",
+      "title_tokens": "aumento autostrade gennaio mit pedaggi primo",
+      "all_tokens": "adeguamento aumento autostrade gennaio gestioni indice inflazione linea ministero mit nessun pedaggi primo programmata rincaro sette tronchi",
+      "update_count": 0
+    },
+    {
+      "key": "77575d182bf6b6a0",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/media-veicoli-militari-armati-e-soldati-allavana-dopo-il-raid-usa_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 20:00 CET",
+      "published_iso": "2026-12-31T20:00:00",
+      "title_orig": "Media, veicoli militari armati e soldati all'Avana dopo il raid Usa",
+      "title_it": "Media, veicoli militari armati e soldati all'Avana dopo il raid Usa",
+      "content_hash": "dcde8a132ffa51ce",
+      "title_tokens": "armati avana media militari raid soldati usa veicoli",
+      "all_tokens": "agenzia armati avana capitale cubana diversi media militari online punti raid reuters soldati strategici usa veicoli",
+      "update_count": 0
+    },
+    {
+      "key": "45a1f5cef3df4e1d",
+      "url_norm": "https://www.techmeme.com/261231/p14",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 20:00 CET",
+      "published_iso": "2026-12-31T20:00:00",
+      "title_orig": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+      "title_it": "River AI del co-fondatore di xAI, Igor Babuschkin, rilascia River-1-Base, un modello open-weight con 2,66 T totali e 52,8 miliardi di parametri attivi e una finestra di contesto token da 1 milione (River AI)",
+      "content_hash": "f26a1b464675b3e5",
+      "title_tokens": "66t active attivi babuschkin base contesto context finestra fondatore founder igor miliardi milione model modello open parameters parametri releases rilascia river token total totali weight window xai",
+      "all_tokens": "66t active attivi babuschkin base beyond contesto context efficiency finestra fondatore founder frontier igor miliardi milione model modello open parameter parameters parametri pretraining releases releasing rilascia rilasciamo river token total totali trillion weight window xai",
+      "update_count": 0
+    },
+    {
+      "key": "56891ce6770d074f",
+      "url_norm": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 20:00 CET",
+      "published_iso": "2026-12-31T20:00:00",
+      "title_orig": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+      "title_it": "Il Dow crolla di 500 punti durante la sessione finale, il guadagno dell'S&P 500 nel 2026 tagliato a meno del 6%: aggiornamenti in tempo reale",
+      "content_hash": "8212e835047e0145",
+      "title_tokens": "2026 500 aggiornamenti crolla cut dell dow durante final finale gain guadagno less live meno points punti reale session sessione tagliato tempo tumbles updates",
+      "all_tokens": "2026 500 abbia aggiornamenti appresta concludere consecutive crolla cut dell despite dow durante final finale four gain guadagno heading less live losing meno nell nonostante points punti quattro reale registrato sconfitte serie session sessione set settimana streak street tagliato tempo tumbles ultima updates vincente wall winning wrap",
       "update_count": 0
     }
   ]
