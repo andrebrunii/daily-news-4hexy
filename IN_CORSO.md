@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2026-12-31 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Sanguinetti vede una speranza in operazione Usa a Cuba, 'la caduta del totalitarismo'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/sanguinetti-vede-una-speranza-in-operazione-usa-a-cuba-la-caduta-del-totalitarismo_9f46827a-8fe9-4983-9f04-216427c97df9.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ex presidente uruguaiano non condanna né celebra l'intervento, 'dipenderà da conseguenze'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇮🇹 Italia & Esteri` [Anche la Costa d’Avorio ha inviato soldati ad Haiti per combattere le gang](https://www.ilpost.it/2026/12/30/costa-d-avorio-soldati-haiti-gang/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Un giudice federale degli Stati Uniti respinge la proposta di Google, Meta e TikTok di bloccare una legge della California che limita le funzionalità che creano dipendenza per i minori di 16 anni, che entrerà in vigore il 1° gennaio (Jonathan Stempel/Reuters)](https://www.techmeme.com/261230/p34#a261230p34)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jonathan Stempel / Reuters: Un giudice federale degli Stati Uniti respinge la proposta di Google, Meta e TikTok di bloccare una legge della California che limita le funzionalità che creano dipendenza per i minori di 16 anni, che entrerà in vigore il 1° gennaio — Mercoledì un giudice federale ha respinto le richieste di Google (GOOGL.O), Meta Platforms (META.O) e TikTok di bloccare la California...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [Questo piccolo paese asiatico è destinato a essere il primo a far volare i turisti in aerotaxi](https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Mercoledì la compagnia cinese di aerotaxi Ehang ha ricevuto un certificato di operatore aereo dallo Sri Lanka, il primo al di fuori della Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2026-12-31 00:00 CET`_

@@ -649,7 +649,11 @@
     "356cef528c667207": "2026-12-31",
     "78b788c0c13d0ecc": "2026-12-31",
     "01ac8c7296259286": "2026-12-31",
-    "22e3cffad880d984": "2026-12-31"
+    "22e3cffad880d984": "2026-12-31",
+    "657c1ede8d84ec88": "2026-12-31",
+    "9ab3aae112b010f6": "2026-12-31",
+    "3f4c0e8e31e9efa1": "2026-12-31",
+    "1c17bdf6de1925f5": "2026-12-31"
   },
   "stories": [
     {
@@ -8762,6 +8766,58 @@
       "content_hash": "eac843e281544c10",
       "title_tokens": "256 algorithms algoritmi artificiale assisted assistite basati based compresi crittografici cryptographic dall discoveries ed25519 faster identifica including intelligenza names nsa ones passaggio pqc raphael rapido reuters satter scoperte shift sollecita standard standards urges vulnerabili vulnerable",
       "all_tokens": "256 agency algorithms algoritmi artificiale assisted assistite basati based compresi considera crittografici cryptographic dall discoveries ed25519 faster identifica identificato identified including insieme intelligenza mercoledì names national nomina nsa ones passaggio pqc pubblicamente publicly raphael rapido reuters satter saw scoperte security set shift sollecita standard standards uniti urges vulnerabili vulnerable wednesday",
+      "update_count": 0
+    },
+    {
+      "key": "657c1ede8d84ec88",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/sanguinetti-vede-una-speranza-in-operazione-usa-a-cuba-la-caduta-del-totalitarismo_9f46827a-8fe9-4983-9f04-216427c97df9.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 01:00 CET",
+      "published_iso": "2026-12-31T01:00:00",
+      "title_orig": "Sanguinetti vede una speranza in operazione Usa a Cuba, 'la caduta del totalitarismo'",
+      "title_it": "Sanguinetti vede una speranza in operazione Usa a Cuba, 'la caduta del totalitarismo'",
+      "content_hash": "08adf8c8bda47cd8",
+      "title_tokens": "caduta cuba operazione sanguinetti speranza totalitarismo usa vede",
+      "all_tokens": "caduta celebra condanna conseguenze cuba dipenderà intervento operazione presidente sanguinetti speranza totalitarismo uruguaiano usa vede",
+      "update_count": 0
+    },
+    {
+      "key": "9ab3aae112b010f6",
+      "url_norm": "https://www.ilpost.it/2026/12/30/costa-d-avorio-soldati-haiti-gang",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 01:00 CET",
+      "published_iso": "2026-12-31T01:00:00",
+      "title_orig": "Anche la Costa d’Avorio ha inviato soldati ad Haiti per combattere le gang",
+      "title_it": "Anche la Costa d’Avorio ha inviato soldati ad Haiti per combattere le gang",
+      "content_hash": "2619bb32711e5af8",
+      "title_tokens": "avorio combattere costa gang haiti inviato soldati",
+      "all_tokens": "avorio combattere costa gang haiti inviato soldati",
+      "update_count": 0
+    },
+    {
+      "key": "3f4c0e8e31e9efa1",
+      "url_norm": "https://www.techmeme.com/261230/p34",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 01:00 CET",
+      "published_iso": "2026-12-31T01:00:00",
+      "title_orig": "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters)",
+      "title_it": "Un giudice federale degli Stati Uniti respinge la proposta di Google, Meta e TikTok di bloccare una legge della California che limita le funzionalità che creano dipendenza per i minori di 16 anni, che entrerà in vigore il 1° gennaio (Jonathan Stempel/Reuters)",
+      "content_hash": "ad785aabeac6324c",
+      "title_tokens": "16s addictive bid bloccare block california creano dipendenza effect entrerà features federal federale funzionalità gennaio giudice google january jonathan judge law legge limita limiting meta minori proposta rejects respinge reuters set stempel tiktok uniti vigore",
+      "all_tokens": "16s addictive bid bloccare block california creano dipendenza effect entrerà features federal federale funzionalità gennaio giudice googl google january jonathan judge law legge limita limiting mercoledì meta minori platforms proposta rejected rejects requests respinge respinto reuters richieste set stempel tiktok uniti vigore wednesday",
+      "update_count": 0
+    },
+    {
+      "key": "1c17bdf6de1925f5",
+      "url_norm": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 01:00 CET",
+      "published_iso": "2026-12-31T01:00:00",
+      "title_orig": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "title_it": "Questo piccolo paese asiatico è destinato a essere il primo a far volare i turisti in aerotaxi",
+      "content_hash": "078820b31c065b93",
+      "title_tokens": "aerotaxi air asian asiatico country destinato far fly paese piccolo primo set taxis tiny tourists turisti volare",
+      "all_tokens": "aereo aerotaxi air asian asiatico certificate certificato china chinese cina cinese compagnia company country destinato ehang far fly fuori lanka mercoledì operator operatore outside paese piccolo primo received ricevuto set sri taxi taxis tiny tourists turisti volare wednesday",
       "update_count": 0
     }
   ]
