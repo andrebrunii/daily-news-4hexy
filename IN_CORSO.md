@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2026-12-31 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Uomo fermato dopo aver gridato 'Allah akbar' nella cattedrale di Strasburgo](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/uomo-fermato-dopo-aver-gridato-allah-akbar-nella-cattedrale-di-strasburgo_25a2bb38-f218-4385-9273-0e84dea6670a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Evacuato l'edificio religioso e diverse vie del centro storico
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Russia e Ucraina si scambiano altre centinaia di prigionieri mentre è in corso il cessate il fuoco del nuovo anno](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-31 13:00 CET).
+  - 📌 **Sintesi:** Un adolescente è stato ucciso da un drone russo nella città ucraina di Kharkiv il primo giorno della tregua di 48 ore, ha detto il sindaco.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `💶 Macro & Finanza UE` [Borsa: Europa contrastata a fine anno, Parigi -0,32%, Londra +0,05%](https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-europa-contrastata-a-fine-anno-parigi-032-londra-005_0e24732e-825d-4647-920b-20d548aa42ad.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il balzo del greggio spinge i petroliferi e frena le compagnie aeree
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🤖 IA & Frontiera Tech` [Gli acquirenti di automobili si rivolgono sempre più agli agenti di intelligenza artificiale di aziende come CarEdge per negoziare con i concessionari di automobili, le cui consuete tattiche di vendita non funzionano con i robot (Christopher Otts/Wall Street Journal)](https://www.techmeme.com/261231/p9#a261231p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Christopher Otts / Wall Street Journal: Gli acquirenti di automobili si rivolgono sempre più agli agenti di intelligenza artificiale di aziende come CarEdge per negoziare con i concessionari di automobili, le cui consuete tattiche di vendita non funzionano sui robot — I concessionari di automobili si trovano a confrontarsi con robot di intelligenza artificiale che non possono essere logorati dalle solite tattiche — Marcus Kelley era un negoziatore implacabile.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2026-12-31 15:00 CET`_

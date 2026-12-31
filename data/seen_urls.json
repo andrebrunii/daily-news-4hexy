@@ -709,7 +709,11 @@
     "2a6fea10aa80b215": "2026-12-31",
     "b69d14331dbd3446": "2026-12-31",
     "31fc9138baf71c49": "2026-12-31",
-    "8acdef3810ae5692": "2026-12-31"
+    "8acdef3810ae5692": "2026-12-31",
+    "f6157504ab681637": "2026-12-31",
+    "3249bc4b5e39ce9b": "2026-12-31",
+    "3be154c4fb468973": "2026-12-31",
+    "0ad23d51ab77d97e": "2026-12-31"
   },
   "stories": [
     {
@@ -8763,14 +8767,14 @@
       "key": "7248e388f61f51a3",
       "url_norm": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
       "date": "2026-12-31",
-      "published_at": "2026-12-31 13:00 CET",
-      "published_iso": "2026-12-31T13:00:00",
+      "published_at": "2026-12-31 16:00 CET",
+      "published_iso": "2026-12-31T16:00:00",
       "title_orig": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "title_it": "Russia e Ucraina si scambiano altre centinaia di prigionieri mentre il cessate il fuoco del nuovo anno sembra reggere",
-      "content_hash": "5bfb64921be6cd72",
-      "title_tokens": "appears ceasefire centinaia cessate effect entra fuoco hold hour hundreds prigionieri prisoners reggere russia scambiano second sembra swap ucraina ukraine vigore",
-      "all_tokens": "appears attacchi both capodanno ceasefire centinaia cessate deadly dovrebbe due effect entra entrambe evening fino follows fuoco gennaio hold hour hundreds january mortali place prigionieri prisoners reggere remain restare russia scambiano second seguito sembra sera sides strikes swap tregua truce ucraina ukraine until vigore",
-      "update_count": 1
+      "title_it": "Russia e Ucraina si scambiano altre centinaia di prigionieri mentre è in corso il cessate il fuoco del nuovo anno",
+      "content_hash": "6e5b3674f4a78401",
+      "title_tokens": "appears ceasefire centinaia cessate corso effect entra fuoco hold hour hundreds prigionieri prisoners reggere russia scambiano second sembra swap ucraina ukraine vigore",
+      "all_tokens": "adolescente appears attacchi both capodanno ceasefire centinaia cessate città city corso deadly detto dovrebbe drone due effect entra entrambe evening fino follows fuoco gennaio hold hour hundreds january kharkiv killed mayor mortali place prigionieri primo prisoners reggere remain restare russia russian russo scambiano second seguito sembra sera sides sindaco strikes swap teenager tregua truce ucciso ucraina ukraine ukrainian until vigore",
+      "update_count": 2
     },
     {
       "key": "356cef528c667207",
@@ -9576,6 +9580,45 @@
       "content_hash": "54533672034228b6",
       "title_tokens": "actually amazon bread breads fungo fungus indigeno indigenous pane realtà ritenuto thought",
       "all_tokens": "actually amazon apparently bread breads conservati erroneamente esseri funghi fungo fungus humans identificati indigeno indigenous misidentified pane pare preparati prepared realtà ritenuto soil stored terreno thought umani",
+      "update_count": 0
+    },
+    {
+      "key": "f6157504ab681637",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/uomo-fermato-dopo-aver-gridato-allah-akbar-nella-cattedrale-di-strasburgo_25a2bb38-f218-4385-9273-0e84dea6670a.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 16:00 CET",
+      "published_iso": "2026-12-31T16:00:00",
+      "title_orig": "Uomo fermato dopo aver gridato 'Allah akbar' nella cattedrale di Strasburgo",
+      "title_it": "Uomo fermato dopo aver gridato 'Allah akbar' nella cattedrale di Strasburgo",
+      "content_hash": "5d18a554876088c3",
+      "title_tokens": "akbar allah aver cattedrale fermato gridato strasburgo uomo",
+      "all_tokens": "akbar allah aver cattedrale centro diverse edificio evacuato fermato gridato religioso storico strasburgo uomo vie",
+      "update_count": 0
+    },
+    {
+      "key": "3be154c4fb468973",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-europa-contrastata-a-fine-anno-parigi-032-londra-005_0e24732e-825d-4647-920b-20d548aa42ad.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 16:00 CET",
+      "published_iso": "2026-12-31T16:00:00",
+      "title_orig": "Borsa: Europa contrastata a fine anno, Parigi -0,32%, Londra +0,05%",
+      "title_it": "Borsa: Europa contrastata a fine anno, Parigi -0,32%, Londra +0,05%",
+      "content_hash": "d694202783876eae",
+      "title_tokens": "borsa contrastata europa fine londra parigi",
+      "all_tokens": "aeree balzo borsa compagnie contrastata europa fine frena greggio londra parigi petroliferi spinge",
+      "update_count": 0
+    },
+    {
+      "key": "0ad23d51ab77d97e",
+      "url_norm": "https://www.techmeme.com/261231/p9",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 16:00 CET",
+      "published_iso": "2026-12-31T16:00:00",
+      "title_orig": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
+      "title_it": "Gli acquirenti di automobili si rivolgono sempre più agli agenti di intelligenza artificiale di aziende come CarEdge per negoziare con i concessionari di automobili, le cui consuete tattiche di vendita non funzionano con i robot (Christopher Otts/Wall Street Journal)",
+      "content_hash": "90b163259a8f0d49",
+      "title_tokens": "acquirenti agenti agents artificiale automobili aziende bots buyers car caredge christopher companies concessionari consuete dealers don funzionano increasingly intelligenza journal like negotiate negoziare otts rivolgono robot sales street tactics tattiche turning usual vendita wall work",
+      "all_tokens": "acquirenti against agenti agents artificiale auto automobili aziende bots buyers car caredge christopher companies concessionari confrontarsi consuete dealers don down find funzionano implacabile increasingly intelligenza journal kelley like logorati marcus negotiate negotiator negoziare negoziatore otts pitted relentless rivolgono robot sales solite street tactics tattiche themselves trovano turning usual vendita wall work worn",
       "update_count": 0
     }
   ]
