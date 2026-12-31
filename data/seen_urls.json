@@ -681,7 +681,11 @@
     "bff56e52411ae348": "2026-12-31",
     "294ba050e23ee17c": "2026-12-31",
     "6e995a92e5987443": "2026-12-31",
-    "03b7c842183810bb": "2026-12-31"
+    "03b7c842183810bb": "2026-12-31",
+    "5ff3de89150a8376": "2026-12-31",
+    "a138f9259a54ec07": "2026-12-31",
+    "62caf20283ee7819": "2026-12-31",
+    "9690c5068374fdfa": "2026-12-31"
   },
   "stories": [
     {
@@ -9210,6 +9214,58 @@
       "content_hash": "1767b783e0a35e4b",
       "title_tokens": "ecco here penny",
       "all_tokens": "aeon age california coast costa ecco free greets guarda here improvised improvvisato libero nonagenarian novantenne penny persian persiane piano pianoforte poesie poetry saluta selvaggia spirited spirito vecchiaia video watch wild",
+      "update_count": 0
+    },
+    {
+      "key": "5ff3de89150a8376",
+      "url_norm": "https://www.ilsole24ore.com/art/risalita-oltreconfine-i-distretti-ajlyxazc",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 09:00 CET",
+      "published_iso": "2026-12-31T09:00:00",
+      "title_orig": "Risalita oltreconfine per i Distretti",
+      "title_it": "Risalita oltreconfine per i Distretti",
+      "content_hash": "c5d52c462af084d3",
+      "title_tokens": "distretti oltreconfine risalita",
+      "all_tokens": "2026 accelerazione bilancio distretti export grado italiani mezzo miliardo oltreconfine positivo riportare risalita terreno terzo trimestre vede",
+      "update_count": 0
+    },
+    {
+      "key": "a138f9259a54ec07",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/liran-afferma-che-13-navi-hanno-urtato-mine-vicino-a-hormuz-nelle_b681103d-75d2-4ad5-a9b9-ed8605dea193.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 09:00 CET",
+      "published_iso": "2026-12-31T09:00:00",
+      "title_orig": "L'Iran afferma che 13 navi hanno urtato mine vicino a Hormuz nelle ultime due notti",
+      "title_it": "L'Iran afferma che 13 navi hanno urtato mine vicino a Hormuz nelle ultime due notti",
+      "content_hash": "9b081bbf50ca0167",
+      "title_tokens": "due hormuz iran mine navi notti ultime urtato vicino",
+      "all_tokens": "almeno due hormuz iran mine navi notte notti scorsa ultime urtato vicino",
+      "update_count": 0
+    },
+    {
+      "key": "62caf20283ee7819",
+      "url_norm": "https://bigthink.com/starts-with-a-bang/humanity-yeast-cells",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 09:00 CET",
+      "published_iso": "2026-12-31T09:00:00",
+      "title_orig": "Humanity must learn to be smarter than yeast cells to survive",
+      "title_it": "L’umanità deve imparare a essere più intelligente delle cellule del lievito per sopravvivere",
+      "content_hash": "0d3da2b3c365d0c2",
+      "title_tokens": "cells cellule humanity imparare intelligente learn lievito smarter sopravvivere survive umanità yeast",
+      "all_tokens": "abbia allow ambienti animali animals any avoid bacteria batteri celled cells cellule chance complessi complex consentono differentiated differenziati environments evitare fashion gather humanity imparare intelligente learn lievito living modo offspring organism organismo piante plants possibilità predatori predators prole prosperare qualsiasi quindi raccogliere recipe reproduce resources ricetta riprodursi risorse semplice simple single smarter sopravvivere success successo survive tale though thrive tossici toxic umanità unicellulari vivente well yeast your",
+      "update_count": 0
+    },
+    {
+      "key": "9690c5068374fdfa",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/31/il-prezzo-del-rame-corre-8-dopo-nuove-tariffe-usa-e-crollo-produzione_4bcb77cc-7b96-4ed6-a233-00f1e89c39ec.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 09:00 CET",
+      "published_iso": "2026-12-31T09:00:00",
+      "title_orig": "Il prezzo del rame corre (+8%) dopo nuove tariffe Usa e crollo produzione in Cile",
+      "title_it": "Il prezzo del rame corre (+8%) dopo nuove tariffe Usa e crollo produzione in Cile",
+      "content_hash": "1268a25af2d00b6d",
+      "title_tokens": "cile corre crollo prezzo produzione rame tariffe usa",
+      "all_tokens": "aumenti cifre cile corre crollo due prezzo produzione rame tariffe uniti usa",
       "update_count": 0
     }
   ]

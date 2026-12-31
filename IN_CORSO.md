@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2026-12-31 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Risalita oltreconfine per i Distretti](https://www.ilsole24ore.com/art/risalita-oltreconfine-i-distretti-AJLYXAzC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Oltre mezzo miliardo in più, in grado di riportare in terreno positivo il bilancio del 2026. Per i distretti italiani il terzo trimestre vede un export in accelerazione, con una...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `🌍 Geopolitica & Mondo` [L'Iran afferma che 13 navi hanno urtato mine vicino a Hormuz nelle ultime due notti](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/liran-afferma-che-13-navi-hanno-urtato-mine-vicino-a-hormuz-nelle_b681103d-75d2-4ad5-a9b9-ed8605dea193.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Almeno 7 nella notte scorsa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [L’umanità deve imparare a essere più intelligente delle cellule del lievito per sopravvivere](https://bigthink.com/starts-with-a-bang/humanity-yeast-cells/)** — *(Big Think)*
+  - 📌 **Sintesi:** Per qualsiasi organismo vivente, la ricetta per il successo è semplice: raccogliere le risorse che consentono di sopravvivere e prosperare, evitare predatori e ambienti tossici, quindi riprodursi in modo tale che anche la prole abbia la possibilità di sopravvivere e riprodursi. Dai batteri unicellulari alle piante e agli animali complessi e differenziati, anche se la loro...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `💶 Macro & Finanza UE` [Il prezzo del rame corre (+8%) dopo nuove tariffe Usa e crollo produzione in Cile](https://www.ansa.it/sito/notizie/economia/2026/12/31/il-prezzo-del-rame-corre-8-dopo-nuove-tariffe-usa-e-crollo-produzione_4bcb77cc-7b96-4ed6-a233-00f1e89c39ec.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Negli Stati Uniti aumenti anche a due cifre
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2026-12-31 08:00 CET`_
