@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2026-12-31 03:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Raid Usa a Cuba, per Sheinbaum 'pochissimi Paesi hanno sostenuto l'attacco'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/raid-usa-a-cuba-per-sheinbaum-pochissimi-paesi-hanno-sostenuto-lattacco_cb15272b-c417-404a-888e-0edc44545221.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La presidente messicana boccia l'offensiva di Trump e cita l'appello del Papa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `📈 Economia & Mercati` [Marelli, ok dal Tribunale del Delaware al piano di riorganizzazione](https://www.ilsole24ore.com/art/marelli-ok-tribunale-delaware-piano-riorganizzazione-AJge8s0C)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Riduzione del debito, sostegno dei clienti e nuova proprietà: sono i cardini del piano di riorganizzazione di Marelli arrivato dal Tribunale fallimentare degli Stati Uniti per il distretto del Delaware. ...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🧬 Scienza & Scoperte` [Stabilizzante della funzione di lavoro basso mediante fenossidi basici per fotovoltaico organico](https://www.nature.com/articles/s41586-026-11569-2)** — *(Nature Research)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
+- **[4] `🏦 Mercati Globali` [L'attività delle fabbriche cinesi si contrae per il terzo mese consecutivo](https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il PMI non manifatturiero si è attestato a 50, rispetto a 49,7 di novembre, interrompendo due mesi consecutivi di contrazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2026-12-31 02:00 CET`_

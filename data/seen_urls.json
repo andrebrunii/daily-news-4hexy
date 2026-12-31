@@ -657,7 +657,11 @@
     "56089e1f2a94633f": "2026-12-31",
     "02084d5e468f25c3": "2026-12-31",
     "f583001efc3d51fc": "2026-12-31",
-    "a759b1e878c9fdd8": "2026-12-31"
+    "a759b1e878c9fdd8": "2026-12-31",
+    "ff47aa6028e2d485": "2026-12-31",
+    "d5bf9971c2ba8bb7": "2026-12-31",
+    "f6da32c8578123ca": "2026-12-31",
+    "38688572a545fa70": "2026-12-31"
   },
   "stories": [
     {
@@ -8874,6 +8878,58 @@
       "content_hash": "45f88743ec4be317",
       "title_tokens": "accoppiamento agencies agenzie artificiale basata based call crittografia cryptography david definiscono deprecated deprecati diffie dimolfetta dsa fcw findings groups gruppi hellman immediata immediate intelligenza laboratori labs mitigation mitigazione nextgov pairing scoperte sollecitano statunitensi sull urge vulnerabili vulnerable",
       "all_tokens": "accoppiamento agencies agenzie artificiale basata based call called certain chiesto crittografia cryptography david definiscono deprecated deprecati determinati diffie digital digitale dimolfetta dsa fcw findings firma funzionari groups gruppi hellman immediata immediate including incluso intelligenza laboratori labs methods metodi misure mitigation mitigazione nextgov officials older pairing safeguards salvaguardia scoperte signature sistemi sollecitano standard statunitensi sull systems urge utilizzano vecchio vulnerabili vulnerable",
+      "update_count": 0
+    },
+    {
+      "key": "ff47aa6028e2d485",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/raid-usa-a-cuba-per-sheinbaum-pochissimi-paesi-hanno-sostenuto-lattacco_cb15272b-c417-404a-888e-0edc44545221.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 03:00 CET",
+      "published_iso": "2026-12-31T03:00:00",
+      "title_orig": "Raid Usa a Cuba, per Sheinbaum 'pochissimi Paesi hanno sostenuto l'attacco'",
+      "title_it": "Raid Usa a Cuba, per Sheinbaum 'pochissimi Paesi hanno sostenuto l'attacco'",
+      "content_hash": "eef24a4f95c09c8f",
+      "title_tokens": "attacco cuba paesi pochissimi raid sheinbaum sostenuto usa",
+      "all_tokens": "appello attacco boccia cita cuba messicana offensiva paesi papa pochissimi presidente raid sheinbaum sostenuto trump usa",
+      "update_count": 0
+    },
+    {
+      "key": "d5bf9971c2ba8bb7",
+      "url_norm": "https://www.ilsole24ore.com/art/marelli-ok-tribunale-delaware-piano-riorganizzazione-ajge8s0c",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 03:00 CET",
+      "published_iso": "2026-12-31T03:00:00",
+      "title_orig": "Marelli, ok dal Tribunale del Delaware al piano di riorganizzazione",
+      "title_it": "Marelli, ok dal Tribunale del Delaware al piano di riorganizzazione",
+      "content_hash": "eddbf78299bb10ec",
+      "title_tokens": "delaware marelli piano riorganizzazione tribunale",
+      "all_tokens": "arrivato cardini clienti debito delaware distretto fallimentare marelli piano proprietà riduzione riorganizzazione sostegno tribunale uniti",
+      "update_count": 0
+    },
+    {
+      "key": "f6da32c8578123ca",
+      "url_norm": "https://www.nature.com/articles/s41586-026-11569-2",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 03:00 CET",
+      "published_iso": "2026-12-31T03:00:00",
+      "title_orig": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+      "title_it": "Stabilizzante della funzione di lavoro basso mediante fenossidi basici per fotovoltaico organico",
+      "content_hash": "e310754828e10dd0",
+      "title_tokens": "basic basici basso fenossidi fotovoltaico function funzione lavoro low mediante organic organico phenoxides photovoltaics stabilizing stabilizzante work",
+      "all_tokens": "basic basici basso fenossidi fotovoltaico function funzione lavoro low mediante organic organico phenoxides photovoltaics stabilizing stabilizzante work",
+      "update_count": 0
+    },
+    {
+      "key": "38688572a545fa70",
+      "url_norm": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 03:00 CET",
+      "published_iso": "2026-12-31T03:00:00",
+      "title_orig": "China's factory activity contracts for a third straight month",
+      "title_it": "L'attività delle fabbriche cinesi si contrae per il terzo mese consecutivo",
+      "content_hash": "1a77887d90ef5339",
+      "title_tokens": "activity attività china cinesi consecutivo contracts contrae fabbriche factory mese straight terzo third",
+      "all_tokens": "activity attestato attività came china cinesi compared consecutivi consecutivo contraction contracts contrae contrazione due fabbriche factory interrompendo manifatturiero manufacturing mese mesi months november novembre pmi rispetto snapping straight terzo third",
       "update_count": 0
     }
   ]
