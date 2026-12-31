@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2027-01-01 00:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Hong Kong accoglie il 2027 con il più grande spettacolo di Capodanno di fuochi d'artificio di sempre](https://it.euronews.com/video/2026/12/31/hong-kong-accoglie-il-2027-con-il-piu-grande-spettacolo-di-capodanno-di-fuochi-dartificio)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Hong Kong ha salutato il 2027 con oltre 50.000 fuochi d'artificio sopra il Victoria Harbour, in quello che gli organizzatori definiscono il più grande spettacolo di Capodanno mai realizzato in città.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Trump rialza al 35% i dazi su auto e componentistica dal Canada](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/31/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada_1a832072-c8d2-4ca2-a724-3f67de13de0e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Tariffe aumentate rispetto a quelle previste del 25%
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🏛️ Filosofia & Idee` [Gatorville](https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Mentre Lily entra nell'adolescenza, lei e il suo fratellino Bodhi riflettono sul loro legame mutevole e sulla vita oltre il deserto del Colorado - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Trump sceglie il capo dell’EPA Lee Zeldin per fungere da ambasciatore delle Nazioni Unite](https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-31 23:00 CET).
+  - 📌 **Sintesi:** Zeldin, ex membro del Congresso di New York che ha prestato servizio nella commissione per gli affari esteri della Camera, è amministratore dell’EPA dal gennaio 2025.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2026-12-31 23:00 CET`_
