@@ -665,7 +665,11 @@
     "064dc1adb7d8b557": "2026-12-31",
     "559df85d45891888": "2026-12-31",
     "0ce44d7a532f378a": "2026-12-31",
-    "c5f7c3fd04da7180": "2026-12-31"
+    "c5f7c3fd04da7180": "2026-12-31",
+    "964670d851d0b9b2": "2026-12-31",
+    "e10b6fda294d8ee2": "2026-12-31",
+    "6c4ea274ae2926a4": "2026-12-31",
+    "7fd33b2611dbcacd": "2026-12-31"
   },
   "stories": [
     {
@@ -8986,6 +8990,58 @@
       "content_hash": "1fec42fd47bc2c73",
       "title_tokens": "aiutare combattere discarded discover fight foglie fragole help leaves parkinson potrebbero scartate scientists scienziati scoprono strawberry",
       "all_tokens": "against aiutare antiossidanti antioxidant brain cell cells cellule cerebrali combattere contain contengono damage danni danno discarded discover disease estratto extract fight foglie found fragola fragole fruit frutto help improved itself leaf leaves legati like linked mice migliora morbo movement movimento nerve nervose parkinson polifenoli polyphenols potrebbero protect proteggere reduced researchers ricercatori riduce scartate scientists scienziati scoperto scoprono simili sintomi strawberry symptoms topi",
+      "update_count": 0
+    },
+    {
+      "key": "964670d851d0b9b2",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/xi-a-putin-cina-e-russia-mantengano-contatti-stretti-anche-nel-2027_33e9f57e-0790-4a7d-8617-13aaa3e6ced6.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 05:00 CET",
+      "published_iso": "2026-12-31T05:00:00",
+      "title_orig": "Xi a Putin: Cina e Russia 'mantengano contatti stretti' anche nel 2027",
+      "title_it": "Xi a Putin: Cina e Russia 'mantengano contatti stretti' anche nel 2027",
+      "content_hash": "983aaef6e477f2d1",
+      "title_tokens": "2027 cina contatti mantengano putin russia stretti",
+      "all_tokens": "2027 auguri cina contatti due mantengano presidenti putin russia scambio stretti",
+      "update_count": 0
+    },
+    {
+      "key": "e10b6fda294d8ee2",
+      "url_norm": "https://www.ilpost.it/2026/12/30/benjamin-netanyahu-non-lascia-residenza-primo-ministro",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 05:00 CET",
+      "published_iso": "2026-12-31T05:00:00",
+      "title_orig": "Netanyahu si sta rifiutando di lasciare la residenza del primo ministro",
+      "title_it": "Netanyahu si sta rifiutando di lasciare la residenza del primo ministro",
+      "content_hash": "3448ce554262ce7d",
+      "title_tokens": "lasciare ministro netanyahu primo residenza rifiutando sta",
+      "all_tokens": "albergo eisenkot gadi lasciare ministro netanyahu primo residenza rifiutando sta vive",
+      "update_count": 0
+    },
+    {
+      "key": "6c4ea274ae2926a4",
+      "url_norm": "https://www.techmeme.com/261230/p37",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 05:00 CET",
+      "published_iso": "2026-12-31T05:00:00",
+      "title_orig": "A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency's authority over prediction markets and on challenging US state regulations (Bloomberg)",
+      "title_it": "Un profilo del presidente della CFTC Michael Selig, che si è concentrato sull'affermazione dell'autorità dell'agenzia sui mercati delle previsioni e sulla sfida alle normative statali statunitensi (Bloomberg)",
+      "content_hash": "e402a837928296da",
+      "title_tokens": "affermazione agency agenzia asserting authority autorità bloomberg cftc chairman challenging concentrato dell focused markets mercati michael normative prediction presidente previsioni profile profilo regulations selig sfida statali statunitensi sull",
+      "all_tokens": "affermazione agency agenzia aiutare asserting authority autorità beat bloomberg cftc chairman challenging commercio concentrato dato dell esercita focused helping kalshi markets mercati michael modo mondiale normative potere power precedenti prediction presidente previsioni priority priorità profile profilo qualità regolamentazione regulation regulations reshape rimodellare selig sfida statale statali statunitensi sull superare trades unprecedented wields world",
+      "update_count": 0
+    },
+    {
+      "key": "7fd33b2611dbcacd",
+      "url_norm": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 05:00 CET",
+      "published_iso": "2026-12-31T05:00:00",
+      "title_orig": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "title_it": "Le perdite legate agli attacchi hacker alle criptovalute sono più che triplicate raggiungendo un livello record nel 2026, con furti complessivi pari a 10 miliardi di dollari",
+      "content_hash": "8f403a7a978be32c",
+      "title_tokens": "2026 attacchi billion complessivi criptovalute crypto dollari furti hack hacker high legate livello losses miliardi overall pari perdite raggiungendo record theft tripled triplicate",
+      "all_tokens": "2026 accounted attacchi aumentate beyond biggest billion binance cifra complessivi criptovalute crypto dollari furti grandi hack hacker hacks high legate livello losses maggior miliardi overall pari perdite raggiungendo rappresentato record rose sebbene siano theft though total totale tripled triplicate",
       "update_count": 0
     }
   ]

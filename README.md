@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026
 ### «Entra in vigore il secondo cessate il fuoco di 48 ore tra Ucraina e Russia; Pernottamenti in hotel, l’Italia consolida il sorpasso sulla Spagna · Dario Amodei afferma che Anthropic "farà della sicurezza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2026-12-31 05:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Xi a Putin: Cina e Russia 'mantengano contatti stretti' anche nel 2027](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/xi-a-putin-cina-e-russia-mantengano-contatti-stretti-anche-nel-2027_33e9f57e-0790-4a7d-8617-13aaa3e6ced6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Scambio di auguri per il nuovo anno tra i due presidenti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇮🇹 Italia & Esteri` [Netanyahu si sta rifiutando di lasciare la residenza del primo ministro](https://www.ilpost.it/2026/12/30/benjamin-netanyahu-non-lascia-residenza-primo-ministro/)** — *(Il Post)*
+  - 📌 **Sintesi:** Così il nuovo primo ministro Gadi Eisenkot ora vive in un albergo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Un profilo del presidente della CFTC Michael Selig, che si è concentrato sull'affermazione dell'autorità dell'agenzia sui mercati delle previsioni e sulla sfida alle normative statali statunitensi (Bloomberg)](https://www.techmeme.com/261230/p37#a261230p37)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Un profilo del presidente della CFTC Michael Selig, che si è concentrato sull'affermazione dell'autorità dell'agenzia sui mercati delle previsioni e sulla sfida alle normative statali statunitensi: Michael Selig esercita un potere senza precedenti per rimodellare il modo in cui il commercio mondiale. In qualità di presidente della CFTC, ha dato priorità ad aiutare Kalshi a superare la regolamentazione statale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto immediato sui mercati regolamentati europei (Piazza Affari, Francoforte, Parigi): la trasmissione della politica economica e fiscale costringe Roma e Bruxelles a ricalibrare le priorità di crescita.
+- **[4] `🏦 Mercati Globali` [Le perdite legate agli attacchi hacker alle criptovalute sono più che triplicate raggiungendo un livello record nel 2026, con furti complessivi pari a 10 miliardi di dollari](https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le perdite legate agli attacchi hacker alle criptovalute sono più che triplicate raggiungendo la cifra record di 9,1 miliardi di dollari nel 2026. Binance ha rappresentato la maggior parte del totale, sebbene le perdite siano aumentate anche oltre gli attacchi più grandi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2026-12-31 04:00 CET`_
