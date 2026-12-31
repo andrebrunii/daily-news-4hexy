@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-5-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2026-12-31 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Riprendono i voli charter da Miami a Cuba](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/riprendono-i-voli-charter-da-miami-a-cuba_f0b09d12-00fb-4f8e-8f78-d850cbafd91f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Quattro sono già decollati e altri sei sono programmati oggi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Il vescovo afferma che più di 30 cristiani sono stati decapitati in Mozambico](https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gli ultimi attacchi hanno attirato la condanna di paesi di tutto il mondo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💶 Macro & Finanza UE` [Anthropic annuncia di aver impedito un attacco hacker contro l'azienda](https://www.ansa.it/sito/notizie/economia/2026/12/31/anthropic-annuncia-di-aver-impedito-un-attacco-hacker-contro-lazienda_e745bdb7-73e1-4e88-94bf-697860a17db8.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il ceo Amodei: rafforzeremo ulteriormente la nostra sicurezza interna
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🤖 IA & Frontiera Tech` [Le agenzie statunitensi definiscono i DSA, i deprecati gruppi Diffie-Hellman e la crittografia basata sull'accoppiamento i più vulnerabili alle scoperte dei laboratori di intelligenza artificiale e sollecitano una mitigazione immediata (David DiMolfetta/Nextgov/FCW)](https://www.techmeme.com/261230/p35#a261230p35)** — *(Techmeme)*
+  - 📌 **Sintesi:** David DiMolfetta / Nextgov/FCW: Le agenzie statunitensi definiscono i DSA, i deprecati gruppi Diffie-Hellman e la crittografia basata sull'accoppiamento come i più vulnerabili alle scoperte dei laboratori di intelligenza artificiale e sollecitano una mitigazione immediata. I funzionari hanno chiesto misure di salvaguardia immediate sui sistemi che utilizzano determinati metodi, incluso un vecchio standard di firma digitale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2026-12-31 01:00 CET`_
