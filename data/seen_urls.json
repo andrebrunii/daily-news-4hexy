@@ -736,7 +736,11 @@
     "16370f905d4116e0": "2026-12-31",
     "2b76461f7920ec7e": "2026-12-31",
     "3c49ef160907c96f": "2026-12-31",
-    "74a5912b832f770c": "2026-12-31"
+    "74a5912b832f770c": "2026-12-31",
+    "65fb58eeff6123d7": "2026-12-31",
+    "70082e49c0081ffb": "2026-12-31",
+    "585811504d956a5d": "2026-12-31",
+    "f69c5626915d2a32": "2026-12-31"
   },
   "stories": [
     {
@@ -9941,6 +9945,58 @@
       "content_hash": "ffd6526bbb9eef6f",
       "title_tokens": "2027 acquisizioni attese spa terme",
       "all_tokens": "2027 acquisizioni attese europeo healthy longevity punto regno riferimento spa terme vogliamo wellness",
+      "update_count": 0
+    },
+    {
+      "key": "65fb58eeff6123d7",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/31/trump-lee-zeldin-nuovo-ambasciatore-usa-ad-interim-presso-lonu_ea83c501-82af-4b6c-93b9-2cb1a8f51d2a.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 23:00 CET",
+      "published_iso": "2026-12-31T23:00:00",
+      "title_orig": "Trump, 'Lee Zeldin nuovo ambasciatore Usa ad interim presso l'Onu'",
+      "title_it": "Trump, 'Lee Zeldin nuovo ambasciatore Usa ad interim presso l'Onu'",
+      "content_hash": "d67b108536d3e9b0",
+      "title_tokens": "ambasciatore interim lee onu presso trump usa zeldin",
+      "all_tokens": "agenzia ambasciatore ambientale capo dell incarico interim lee onu presso prestigioso trump tutela usa zeldin",
+      "update_count": 0
+    },
+    {
+      "key": "70082e49c0081ffb",
+      "url_norm": "https://www.ilpost.it/2026/12/30/elezioni-nigeria-motto",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 23:00 CET",
+      "published_iso": "2026-12-31T23:00:00",
+      "title_orig": "«Imbroglia e muori»",
+      "title_it": "«Imbroglia e muori»",
+      "content_hash": "5b1b514540515e59",
+      "title_tokens": "imbroglia muori",
+      "all_tokens": "alcuni brogli contestato denunciare governo imbroglia invito muori nigeria opposizione politici serve slogan usato violenza",
+      "update_count": 0
+    },
+    {
+      "key": "585811504d956a5d",
+      "url_norm": "https://www.techmeme.com/261231/p22",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 23:00 CET",
+      "published_iso": "2026-12-31T23:00:00",
+      "title_orig": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+      "title_it": "Artificial Analysis afferma che Grok 5 è al quarto posto nel suo indice di intelligenza, dietro Claude Opus 5.6, Fable 5.2 e GPT-6.3 Astra, e appena davanti a Gemini 4 Neon (Artificial Analysis)",
+      "content_hash": "f3769c8c555a64b6",
+      "title_tokens": "ahead analysis appena artificial astra behind claude davanti dietro fable fourth gemini gpt grok index indice intelligence intelligenza neon opus posto quarto ranks",
+      "all_tokens": "agenti agentic ahead analisi analysis appena artificial artificiale astra behind claude codifica coding conoscenza davanti dietro fable fourth gemini gpt grok index indice intelligence intelligenza knowledge lavoro moves nell neon opus ottime performance points posto prestazioni punti quarto ragionamento ranks reasoning rispetto sale scientific scientifico strong work",
+      "update_count": 0
+    },
+    {
+      "key": "f69c5626915d2a32",
+      "url_norm": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 23:00 CET",
+      "published_iso": "2026-12-31T23:00:00",
+      "title_orig": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "title_it": "Tavole rotonde: svelare le 10 tecnologie rivoluzionarie del 2027",
+      "content_hash": "1c80f231146bd568",
+      "title_tokens": "2027 breakthrough rivoluzionarie rotonde roundtables svelare tavole technologies tecnologie unveiling",
+      "all_tokens": "2027 amy annual annuale avranno breakthrough caporedattore chief corinne dieci director direttore each editor editorial editoriale elenco esecutivo executive future futuro gennaio greatest honan impact impatto innovative iozzio january join lavoreremo list live look maggiore martedì mat mit modo nordrum primo pubblica publishes review rivoluzionarie rotonde roundtables senior sguardo svelare tavole technologies technology tecnologie ten top tuesday unisciti unveiling vivremo work",
       "update_count": 0
     }
   ]

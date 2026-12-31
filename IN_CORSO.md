@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2026-12-31 23:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, 'Lee Zeldin nuovo ambasciatore Usa ad interim presso l'Onu'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/31/trump-lee-zeldin-nuovo-ambasciatore-usa-ad-interim-presso-lonu_ea83c501-82af-4b6c-93b9-2cb1a8f51d2a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Al capo dell'Agenzia per la tutela ambientale anche il prestigioso incarico
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🇮🇹 Italia & Esteri` [«Imbroglia e muori»](https://www.ilpost.it/2026/12/30/elezioni-nigeria-motto/)** — *(Il Post)*
+  - 📌 **Sintesi:** È il contestato slogan usato da alcuni politici di opposizione in Nigeria: serve a denunciare i brogli, per il governo è un invito alla violenza
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Artificial Analysis afferma che Grok 5 è al quarto posto nel suo indice di intelligenza, dietro Claude Opus 5.6, Fable 5.2 e GPT-6.3 Astra, e appena davanti a Gemini 4 Neon (Artificial Analysis)](https://www.techmeme.com/261231/p22#a261231p22)** — *(Techmeme)*
+  - 📌 **Sintesi:** Analisi artificiale: l'analisi artificiale afferma che Grok 5 è al quarto posto nel suo indice di intelligenza, dietro Claude Opus 5.6, Fable 5.2 e GPT-6.3 Astra, e appena davanti a Gemini 4 Neon. Grok 5 sale di 25 punti nell'indice di intelligenza rispetto a Grok 4.7, con ottime prestazioni nel lavoro di conoscenza degli agenti, nella codifica e nel ragionamento scientifico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `⚡ Futuro & Deep Tech` [Tavole rotonde: svelare le 10 tecnologie rivoluzionarie del 2027](https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** Martedì 12 gennaio 2027 Ogni anno, il MIT Technology Review pubblica un elenco annuale delle dieci tecnologie più innovative che avranno il maggiore impatto sul modo in cui vivremo e lavoreremo in futuro. Unisciti al caporedattore Mat Honan, al direttore esecutivo Amy Nordrum e al direttore editoriale senior Corinne Iozzio per un primo sguardo a...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2026-12-31 22:00 CET`_
