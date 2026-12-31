@@ -701,7 +701,11 @@
     "c5ef0c4b699b18e1": "2026-12-31",
     "4a12ec839d2e04da": "2026-12-31",
     "8705f16bfc27b4a8": "2026-12-31",
-    "87afb7f8959b17a9": "2026-12-31"
+    "87afb7f8959b17a9": "2026-12-31",
+    "c0c2ac8963afce0f": "2026-12-31",
+    "8980fa72b580ff0a": "2026-12-31",
+    "5e2ddd1428f789e8": "2026-12-31",
+    "77535ea8abeddae2": "2026-12-31"
   },
   "stories": [
     {
@@ -9464,6 +9468,58 @@
       "content_hash": "d766c8aebfdf7bf9",
       "title_tokens": "000 37signals 76k 9to5mac accedere access account accounts across basecamp chiave circa consentito data dati erroneamente fizzy hey interna internal key lasciata left marcus mendes mistakenly older precedenti prodotti products pubblica public qualcuno someone",
       "all_tokens": "000 37signals 76k 9to5mac accedere access accessed accesso account accounts across avuto basecamp chiave circa confermato confirmed consentito data dati details dettagli erroneamente fizzy hey interna internal key lasciata left marcus mendes mistakenly older precedenti prodotti products pubblica public qualcuno someone using utilizzando",
+      "update_count": 0
+    },
+    {
+      "key": "c0c2ac8963afce0f",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/putin-nel-messaggio-di-capodanno-ai-russi-insieme-vinceremo_3688a794-1178-4e50-8bb4-6d66e6337d1e.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 14:00 CET",
+      "published_iso": "2026-12-31T14:00:00",
+      "title_orig": "Putin nel messaggio di Capodanno ai russi, 'insieme vinceremo'",
+      "title_it": "Putin nel messaggio di Capodanno ai russi, 'insieme vinceremo'",
+      "content_hash": "05736d0930d2b1b1",
+      "title_tokens": "capodanno insieme messaggio putin russi vinceremo",
+      "all_tokens": "capodanno estremo insieme messaggio mezzanotte nell oriente paese putin russi scoccata vinceremo",
+      "update_count": 0
+    },
+    {
+      "key": "8980fa72b580ff0a",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 14:00 CET",
+      "published_iso": "2026-12-31T14:00:00",
+      "title_orig": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "title_it": "L’Iran avverte che è “bloccato e carico”, poiché Trump, secondo quanto riferito, soppesa i principali attacchi statunitensi",
+      "content_hash": "4d0897ddfb231ddf",
+      "title_tokens": "attacchi avverte bloccato carico iran loaded locked major poiché principali reportedly riferito soppesa statunitensi strikes trump warns weighs",
+      "all_tokens": "attacchi avverte bloccato carico combat combattimento discussed discusso durante iran jump loaded locked major meeting mercoledì notizie oil operations operazioni petrolio poiché president presidente prezzi prices principali reportedly resuming riferito ripresa riunione salgono seguito soppesa statunitensi strikes trump uniti warns wednesday weighs",
+      "update_count": 0
+    },
+    {
+      "key": "5e2ddd1428f789e8",
+      "url_norm": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 14:00 CET",
+      "published_iso": "2026-12-31T14:00:00",
+      "title_orig": "The best cars Ars Technica drove in 2026",
+      "title_it": "Le migliori auto guidate da Ars Technica nel 2026",
+      "content_hash": "07c4d2a563ccef44",
+      "title_tokens": "2026 ars auto best cars drove guidate migliori technica",
+      "all_tokens": "2026 ars auto best buttons cars drove ecco good guidate here migliori nostri positivo pulsanti pushed quest senso spinto technica vehicles veicoli",
+      "update_count": 0
+    },
+    {
+      "key": "77535ea8abeddae2",
+      "url_norm": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 14:00 CET",
+      "published_iso": "2026-12-31T14:00:00",
+      "title_orig": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "title_it": "I prezzi del rame aumentano mentre Trump impone dazi del 15% sui prodotti raffinati",
+      "content_hash": "d1d29a578d7a1e72",
+      "title_tokens": "aumentano copper dazi impone prezzi prices prodotti product puts raffinati rame refined surge tariff trump",
+      "all_tokens": "2028 aumentano copper dazi duty futures gennaio impone importazioni imports imposed imposto jan prezzi prices prodotti product puts raffinati raffinato rallied rame refined registrato rialzo rises salirà statunitense surge tariff tariffa trump",
       "update_count": 0
     }
   ]

@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2026-12-31 14:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Putin nel messaggio di Capodanno ai russi, 'insieme vinceremo'](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/putin-nel-messaggio-di-capodanno-ai-russi-insieme-vinceremo_3688a794-1178-4e50-8bb4-6d66e6337d1e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Nell'Estremo Oriente del Paese è scoccata la mezzanotte
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [L’Iran avverte che è “bloccato e carico”, poiché Trump, secondo quanto riferito, soppesa i principali attacchi statunitensi](https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** I prezzi del petrolio salgono di oltre il 6% in seguito alle notizie secondo cui il presidente degli Stati Uniti ha discusso la ripresa delle principali operazioni di combattimento durante una riunione di mercoledì.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `💻 Tecnologia & Cyber` [Le migliori auto guidate da Ars Technica nel 2026](https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Ecco i veicoli che hanno spinto i nostri pulsanti quest'anno, in senso positivo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🏦 Mercati Globali` [I prezzi del rame aumentano mentre Trump impone dazi del 15% sui prodotti raffinati](https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I futures sul rame hanno registrato un rialzo dopo che Trump ha imposto dal 1° gennaio una tariffa statunitense del 15% sulle importazioni di rame raffinato. La tariffa salirà al 30% nel 2028.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2026-12-31 13:00 CET`_
