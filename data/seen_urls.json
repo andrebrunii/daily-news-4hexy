@@ -729,7 +729,11 @@
     "0c01432e336d796b": "2026-12-31",
     "77575d182bf6b6a0": "2026-12-31",
     "45a1f5cef3df4e1d": "2026-12-31",
-    "56891ce6770d074f": "2026-12-31"
+    "56891ce6770d074f": "2026-12-31",
+    "532ddbe90ccd06cd": "2026-12-31",
+    "7c79b55a40c2aafa": "2026-12-31",
+    "160440ff1832b634": "2026-12-31",
+    "16370f905d4116e0": "2026-12-31"
   },
   "stories": [
     {
@@ -9843,6 +9847,58 @@
       "content_hash": "8212e835047e0145",
       "title_tokens": "2026 500 aggiornamenti crolla cut dell dow durante final finale gain guadagno less live meno points punti reale session sessione tagliato tempo tumbles updates",
       "all_tokens": "2026 500 abbia aggiornamenti appresta concludere consecutive crolla cut dell despite dow durante final finale four gain guadagno heading less live losing meno nell nonostante points punti quattro reale registrato sconfitte serie session sessione set settimana streak street tagliato tempo tumbles ultima updates vincente wall winning wrap",
+      "update_count": 0
+    },
+    {
+      "key": "532ddbe90ccd06cd",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 21:00 CET",
+      "published_iso": "2026-12-31T21:00:00",
+      "title_orig": "Trump: 'Lavoriamo all'evacuazione degli americani da Cuba'",
+      "title_it": "Trump: 'Lavoriamo all'evacuazione degli americani da Cuba'",
+      "content_hash": "a96adf66a251e1cc",
+      "title_tokens": "americani cuba evacuazione lavoriamo trump",
+      "all_tokens": "007 americani armati avana avvistati citati cuba evacuazione lavoriamo militari missili presenza riscontrato soldati trump usa veicoli",
+      "update_count": 0
+    },
+    {
+      "key": "7c79b55a40c2aafa",
+      "url_norm": "https://www.ilpost.it/2026/12/30/russia-bombardamento-ucraino-tregua-capodanno",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 21:00 CET",
+      "published_iso": "2026-12-31T21:00:00",
+      "title_orig": "È iniziata la nuova tregua in Ucraina",
+      "title_it": "È iniziata la nuova tregua in Ucraina",
+      "content_hash": "beb845dcb3645386",
+      "title_tokens": "iniziata tregua ucraina",
+      "all_tokens": "acqua almeno bombardamento dovrebbe durare elettricità fino gennaio iniziata lasciato otto persone regioni russo tregua ucciso ucraina varie",
+      "update_count": 0
+    },
+    {
+      "key": "160440ff1832b634",
+      "url_norm": "https://www.techmeme.com/261231/p18",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 21:00 CET",
+      "published_iso": "2026-12-31T21:00:00",
+      "title_orig": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
+      "title_it": "Fonti: Alexandr Wang si è scusato con lo staff di Meta, dicendo che non crede che gli esseri umani siano \"stupidi o sostituibili\" e che sarà \"più premuroso\" in futuro (Jyoti Mann/The Information)",
+      "content_hash": "0082eb600d11c4ef",
+      "title_tokens": "alexandr apologized believe crede dicendo doesn esseri fonti future futuro humans information jyoti mann meta premuroso replaceable saying scusato siano sostituibili sources staff stupid stupidi thoughtful umani wang",
+      "all_tokens": "alexandr apologized believe capo chief crede dell detto dicendo dipendenti doesn employees esseri fonti future futuro humans information informazione jyoti mann meta officer platforms premuroso replaceable saying scusato siano sostituibili sources staff stupid stupidi thoughtful umani wang",
+      "update_count": 0
+    },
+    {
+      "key": "16370f905d4116e0",
+      "url_norm": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 21:00 CET",
+      "published_iso": "2026-12-31T21:00:00",
+      "title_orig": "Mapping our dynamic minds",
+      "title_it": "Mappare le nostre menti dinamiche",
+      "content_hash": "e57ec126ebf77af4",
+      "title_tokens": "dinamiche dynamic mappare mapping menti minds nostre",
+      "all_tokens": "brain cartografia cartography cervello dell dinamiche dynamic efficient efficienti emotion emozioni intero mappare mapping menti minds modellazione modelli modelling nostre patterns pensiero possibili possible promette promises rendono thought turbolenti turbulent whole",
       "update_count": 0
     }
   ]
