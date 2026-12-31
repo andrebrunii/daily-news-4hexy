@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2026-12-31 10:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [India, 'valanga su villaggio nel Kashmir, 60 persone potrebbero essere morte'](https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/india-valanga-su-villaggio-nel-kashmir-60-persone-potrebbero-essere-morte_de176cdb-c05a-4e7a-8b3e-5e9c9d08d330.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo dice il governatore, citato da Pti. Fonti all'agenzia, '28 vittime e 63 dispersi'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [Cuba ha negato che ci siano negoziati in corso con gli Stati Uniti, smentendo quello che aveva detto Trump](https://www.ilpost.it/2026/12/30/cuba-governo-nega-dialogo-stati-uniti-trump/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `💶 Macro & Finanza UE` [Borsa: l'Europa apre incerta, Londra +0,1%](https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-leuropa-apre-incerta-londra-01_393bff1d-abe4-4017-a151-20e4f1b0a433.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Deboli Parigi, Amsterdam e Madrid. Chiuse Milano, Francoforte e i mercati dei bond
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
+- **[4] `🏦 Mercati Globali` [I prezzi del petrolio salgono in base al rapporto Trump sta valutando nuovi importanti attacchi contro l'Iran, diretti verso il più grande guadagno annuale degli ultimi 5 anni](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I futures del greggio Brent e WTI sono aumentati dopo che il New York Times ha riferito che il presidente Donald Trump stava prendendo in considerazione nuovi importanti attacchi contro l’Iran.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2026-12-31 09:00 CET`_

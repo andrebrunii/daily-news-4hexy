@@ -685,7 +685,11 @@
     "5ff3de89150a8376": "2026-12-31",
     "a138f9259a54ec07": "2026-12-31",
     "62caf20283ee7819": "2026-12-31",
-    "9690c5068374fdfa": "2026-12-31"
+    "9690c5068374fdfa": "2026-12-31",
+    "b3fae203ddff196f": "2026-12-31",
+    "aea94758166bf8fc": "2026-12-31",
+    "7d4dbd7715bce42f": "2026-12-31",
+    "61fd4d6d8fa5f4b6": "2026-12-31"
   },
   "stories": [
     {
@@ -9266,6 +9270,58 @@
       "content_hash": "1268a25af2d00b6d",
       "title_tokens": "cile corre crollo prezzo produzione rame tariffe usa",
       "all_tokens": "aumenti cifre cile corre crollo due prezzo produzione rame tariffe uniti usa",
+      "update_count": 0
+    },
+    {
+      "key": "b3fae203ddff196f",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/india-valanga-su-villaggio-nel-kashmir-60-persone-potrebbero-essere-morte_de176cdb-c05a-4e7a-8b3e-5e9c9d08d330.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 10:00 CET",
+      "published_iso": "2026-12-31T10:00:00",
+      "title_orig": "India, 'valanga su villaggio nel Kashmir, 60 persone potrebbero essere morte'",
+      "title_it": "India, 'valanga su villaggio nel Kashmir, 60 persone potrebbero essere morte'",
+      "content_hash": "9d06cbcc0b6c6c1a",
+      "title_tokens": "india kashmir morte persone potrebbero valanga villaggio",
+      "all_tokens": "agenzia citato dispersi fonti governatore india kashmir morte persone potrebbero pti valanga villaggio vittime",
+      "update_count": 0
+    },
+    {
+      "key": "aea94758166bf8fc",
+      "url_norm": "https://www.ilpost.it/2026/12/30/cuba-governo-nega-dialogo-stati-uniti-trump",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 10:00 CET",
+      "published_iso": "2026-12-31T10:00:00",
+      "title_orig": "Cuba ha negato che ci siano negoziati in corso con gli Stati Uniti, smentendo quello che aveva detto Trump",
+      "title_it": "Cuba ha negato che ci siano negoziati in corso con gli Stati Uniti, smentendo quello che aveva detto Trump",
+      "content_hash": "ba8b445de7a33a3d",
+      "title_tokens": "corso cuba detto negato negoziati siano smentendo trump uniti",
+      "all_tokens": "corso cuba detto negato negoziati siano smentendo trump uniti",
+      "update_count": 0
+    },
+    {
+      "key": "7d4dbd7715bce42f",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-leuropa-apre-incerta-londra-01_393bff1d-abe4-4017-a151-20e4f1b0a433.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 10:00 CET",
+      "published_iso": "2026-12-31T10:00:00",
+      "title_orig": "Borsa: l'Europa apre incerta, Londra +0,1%",
+      "title_it": "Borsa: l'Europa apre incerta, Londra +0,1%",
+      "content_hash": "708351853cbbf220",
+      "title_tokens": "apre borsa europa incerta londra",
+      "all_tokens": "amsterdam apre bond borsa chiuse deboli europa francoforte incerta londra madrid mercati milano parigi",
+      "update_count": 0
+    },
+    {
+      "key": "61fd4d6d8fa5f4b6",
+      "url_norm": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 10:00 CET",
+      "published_iso": "2026-12-31T10:00:00",
+      "title_orig": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "title_it": "I prezzi del petrolio salgono in base al rapporto Trump sta valutando nuovi importanti attacchi contro l'Iran, diretti verso il più grande guadagno annuale degli ultimi 5 anni",
+      "content_hash": "21fb8d238caa4d8f",
+      "title_tokens": "annual annuale attacchi base biggest diretti gain grande guadagno heads importanti iran jump major oil petrolio prezzi prices rapporto salgono sta strikes trump ultimi valutando weighing",
+      "all_tokens": "annual annuale attacchi aumentati base biggest brent considerazione considering crude diretti donald futures gain grande greggio guadagno heads importanti iran jump major oil petrolio prendendo president presidente prezzi prices rapporto riferito rose salgono sta stava strikes times trump ultimi valutando weighing wti york",
       "update_count": 0
     }
   ]
