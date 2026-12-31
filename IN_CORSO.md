@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2026-12-31 11:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Si temono decine di morti dopo che una valanga ha seppellito un villaggio nel Kashmir](https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Le squadre di soccorso stanno cercando di raggiungere la zona e il bilancio delle vittime non è stato ancora confermato.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `🌍 Geopolitica & Mondo` [Cuba, 'al momento nessun negoziato né dialogo con gli Usa'](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/cuba-al-momento-nessun-negoziato-ne-dialogo-con-gli-usa_1846689f-4ff6-4796-8c5f-03fd625bd38d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo afferma su X il viceministro degli Esteri cubano de Cossío
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `💶 Macro & Finanza UE` [Saldi al via il 2 gennaio, giro d'affari di 6 miliardi](https://www.ansa.it/sito/notizie/economia/2026/12/31/saldi-al-via-il-2-gennaio-giro-daffari-di-6-miliardi_b46b2fd2-0e20-499e-91f7-fc1d17124e3d.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** La Lombardia vale da sola oltre un quinto del mercato nazionale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [OpenAI, Apple e altri sono pronti a lanciare nuovi dispositivi basati sull'intelligenza artificiale nel 2027, con i gadget AI che dovrebbero avere un posto di rilievo al CES 2027 (Tim Bradshaw/Financial Times)](https://www.techmeme.com/261231/p6#a261231p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Tim Bradshaw / Financial Times: OpenAI, Apple e altri sono pronti a lanciare nuovi dispositivi basati sull'intelligenza artificiale nel 2027, con i gadget AI che dovrebbero avere un posto di rilievo al CES 2027 - OpenAI, Apple e una serie di start-up sono pronti a svelare dispositivi che portano gli assistenti AI nel mondo fisico - Un diluvio di nuovi dispositivi basati sull'intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2026-12-31 10:00 CET`_

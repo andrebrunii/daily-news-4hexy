@@ -689,7 +689,11 @@
     "b3fae203ddff196f": "2026-12-31",
     "aea94758166bf8fc": "2026-12-31",
     "7d4dbd7715bce42f": "2026-12-31",
-    "61fd4d6d8fa5f4b6": "2026-12-31"
+    "61fd4d6d8fa5f4b6": "2026-12-31",
+    "9726cf62179a556a": "2026-12-31",
+    "440ccfce64fea6fd": "2026-12-31",
+    "6334b158b286bc58": "2026-12-31",
+    "8073c8894d045661": "2026-12-31"
   },
   "stories": [
     {
@@ -9322,6 +9326,58 @@
       "content_hash": "21fb8d238caa4d8f",
       "title_tokens": "annual annuale attacchi base biggest diretti gain grande guadagno heads importanti iran jump major oil petrolio prezzi prices rapporto salgono sta strikes trump ultimi valutando weighing",
       "all_tokens": "annual annuale attacchi aumentati base biggest brent considerazione considering crude diretti donald futures gain grande greggio guadagno heads importanti iran jump major oil petrolio prendendo president presidente prezzi prices rapporto riferito rose salgono sta stava strikes times trump ultimi valutando weighing wti york",
+      "update_count": 0
+    },
+    {
+      "key": "9726cf62179a556a",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 11:00 CET",
+      "published_iso": "2026-12-31T11:00:00",
+      "title_orig": "Dozens feared dead after avalanche buries Kashmir village",
+      "title_it": "Si temono decine di morti dopo che una valanga ha seppellito un villaggio nel Kashmir",
+      "content_hash": "9414ce456135a46e",
+      "title_tokens": "avalanche buries dead decine dozens feared kashmir morti seppellito temono valanga village villaggio",
+      "all_tokens": "area avalanche bilancio buries cercando confermato confirmed dead death decine dozens feared kashmir morti raggiungere reach rescue seppellito soccorso squadre stanno teams temono toll trying valanga village villaggio vittime zona",
+      "update_count": 0
+    },
+    {
+      "key": "440ccfce64fea6fd",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/cuba-al-momento-nessun-negoziato-ne-dialogo-con-gli-usa_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 11:00 CET",
+      "published_iso": "2026-12-31T11:00:00",
+      "title_orig": "Cuba, 'al momento nessun negoziato né dialogo con gli Usa'",
+      "title_it": "Cuba, 'al momento nessun negoziato né dialogo con gli Usa'",
+      "content_hash": "0ab98971d1f902a3",
+      "title_tokens": "cuba dialogo momento negoziato nessun usa",
+      "all_tokens": "cossío cuba cubano dialogo esteri momento negoziato nessun usa viceministro",
+      "update_count": 0
+    },
+    {
+      "key": "6334b158b286bc58",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/31/saldi-al-via-il-2-gennaio-giro-daffari-di-6-miliardi_b46b2fd2-0e20-499e-91f7-fc1d17124e3d.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 11:00 CET",
+      "published_iso": "2026-12-31T11:00:00",
+      "title_orig": "Saldi al via il 2 gennaio, giro d'affari di 6 miliardi",
+      "title_it": "Saldi al via il 2 gennaio, giro d'affari di 6 miliardi",
+      "content_hash": "1f49a5be39aa83fc",
+      "title_tokens": "affari gennaio giro miliardi saldi",
+      "all_tokens": "affari gennaio giro lombardia mercato miliardi nazionale quinto saldi sola vale",
+      "update_count": 0
+    },
+    {
+      "key": "8073c8894d045661",
+      "url_norm": "https://www.techmeme.com/261231/p6",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 11:00 CET",
+      "published_iso": "2026-12-31T11:00:00",
+      "title_orig": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
+      "title_it": "OpenAI, Apple e altri sono pronti a lanciare nuovi dispositivi basati sull'intelligenza artificiale nel 2027, con i gadget AI che dovrebbero avere un posto di rilievo al CES 2027 (Tim Bradshaw/Financial Times)",
+      "content_hash": "28c34da2d43085a0",
+      "title_tokens": "2027 apple artificiale basati bradshaw ces devices dispositivi dovrebbero expected feature financial gadget gadgets intelligenza lanciare launch openai others posto powered prominently pronti rilievo set sull tim times",
+      "all_tokens": "2027 apple artificiale assistants assistenti basati bradshaw bring ces deluge devices diluvio dispositivi dovrebbero expected feature financial fisico gadget gadgets intelligenza lanciare launch mondo openai others physical portano posto powered prominently pronti range rilievo serie set start sull svelare tim times unveil ups world",
       "update_count": 0
     }
   ]
