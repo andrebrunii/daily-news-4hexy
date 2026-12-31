@@ -721,7 +721,11 @@
     "9ea9ce41b7c03e65": "2026-12-31",
     "a0a1119f5315bb94": "2026-12-31",
     "c9ac66bbdd2d885b": "2026-12-31",
-    "ba3f84252a4e578d": "2026-12-31"
+    "ba3f84252a4e578d": "2026-12-31",
+    "8ba1298cf813b46e": "2026-12-31",
+    "5a950e02d34a008f": "2026-12-31",
+    "2a0d04dc61f00063": "2026-12-31",
+    "30ad34b8205f110b": "2026-12-31"
   },
   "stories": [
     {
@@ -9731,6 +9735,58 @@
       "content_hash": "089b41642d3f45b8",
       "title_tokens": "email fismic lavoratori licenziati logitech melfi uilm",
       "all_tokens": "atto email fismic gravità inaudita irresponsabilità lavoratori licenziati logitech melfi sociale totale uilm",
+      "update_count": 0
+    },
+    {
+      "key": "8ba1298cf813b46e",
+      "url_norm": "https://www.ilpost.it/2026/12/30/israele-bombardamento-bus-libano",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 19:00 CET",
+      "published_iso": "2026-12-31T19:00:00",
+      "title_orig": "L’esercito israeliano ha bombardato un autobus a Tripoli, in Libano: dice che trasportava armi di Hezbollah",
+      "title_it": "L’esercito israeliano ha bombardato un autobus a Tripoli, in Libano: dice che trasportava armi di Hezbollah",
+      "content_hash": "0cf2e6a2ab7eb71f",
+      "title_tokens": "armi autobus bombardato esercito hezbollah israeliano libano trasportava tripoli",
+      "all_tokens": "armi autobus bombardato esercito hezbollah israeliano libano trasportava tripoli",
+      "update_count": 0
+    },
+    {
+      "key": "5a950e02d34a008f",
+      "url_norm": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 19:00 CET",
+      "published_iso": "2026-12-31T19:00:00",
+      "title_orig": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "title_it": "I cubani dicono alla BBC all’Avana che vogliono che la vita migliori, ma si chiedono se gli attacchi statunitensi saranno d’aiuto",
+      "content_hash": "fe664054a66d106f",
+      "title_tokens": "aiuto attacchi avana bbc chiedono cubani cubans havana help improve lives migliori question statunitensi strikes tell vita vogliono want whether",
+      "all_tokens": "abitanti aerei airstrikes aiuto attacchi avana bbc chiedono ciò cuba cubani cubans dell following havana help improve island isola lie lives migliori people potrebbe preoccupano question riservarli statunitensi store strikes tell vita vogliono want whether worry",
+      "update_count": 0
+    },
+    {
+      "key": "2a0d04dc61f00063",
+      "url_norm": "https://www.techmeme.com/261231/p13",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 19:00 CET",
+      "published_iso": "2026-12-31T19:00:00",
+      "title_orig": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)",
+      "title_it": "In un avviso di sicurezza inviato a un partner, Datadog afferma che gli hacker hanno violato un sistema Datadog all'inizio di questa settimana e hanno avuto accesso a informazioni sensibili, comprese le chiavi API (Stephanie Palazzolo/The Information)",
+      "content_hash": "45a06ab506af4cc6",
+      "title_tokens": "accessed accesso api avuto avviso breached chiavi comprese datadog earlier hacker hackers including information informazioni inizio inviato keys notice palazzolo partner security sensibili sensitive sent settimana sicurezza sistema stephanie system violato",
+      "all_tokens": "able access accessed accesso api autorizzata avuto avviso breached chiavi comprese datadog earlier gained grado hacker hackers including information informazione informazioni inizio inviato keys notice obtain ottenere ottenuto palazzolo partner party security sensibili sensitive sent settimana sicurezza sistema stephanie system unauthorized violato",
+      "update_count": 0
+    },
+    {
+      "key": "30ad34b8205f110b",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 19:00 CET",
+      "published_iso": "2026-12-31T19:00:00",
+      "title_orig": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+      "title_it": "Un minuscolo chip rivela una debolezza nascosta in un raro cancro al rene",
+      "content_hash": "9096ef51043a9ee7",
+      "title_tokens": "cancer cancro chip debolezza hidden kidney minuscolo nascosta rare raro rene reveals rivela tiny weakness",
+      "all_tokens": "afflusso blood cancer cancers cancro chip debolezza dependency different dipendenza discovery diverse due exposes garantire genetically geneticamente hidden indicare kidney luce mette minuscolo modelli models nascosta opportunities opportunità piccoli point potrebbe rare raro rene revealed reveals rivela rivelato sangue scoperta secure similar simili sorprendentemente strategie strategies supply surprisingly tiny trattamento treatment tumor tumore tumori utilizzano weakness",
       "update_count": 0
     }
   ]

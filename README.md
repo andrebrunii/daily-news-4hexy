@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026
 ### «L’Iran avverte che è “bloccato e carico”, poiché Trump, secondo quanto; Entra in vigore il secondo cessate il fuoco di 48 ore tra Ucraina · FDM CCS Insight: nel 2026 i produttori cinesi rappresentavano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_19%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-23%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-92-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (23/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2026-12-31 19:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [L’esercito israeliano ha bombardato un autobus a Tripoli, in Libano: dice che trasportava armi di Hezbollah](https://www.ilpost.it/2026/12/30/israele-bombardamento-bus-libano/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌐 Scacchiere Globale` [I cubani dicono alla BBC all’Avana che vogliono che la vita migliori, ma si chiedono se gli attacchi statunitensi saranno d’aiuto](https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Dopo gli attacchi aerei statunitensi su Cuba, gli abitanti dell’isola si preoccupano di ciò che potrebbe riservarli.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [In un avviso di sicurezza inviato a un partner, Datadog afferma che gli hacker hanno violato un sistema Datadog all'inizio di questa settimana e hanno avuto accesso a informazioni sensibili, comprese le chiavi API (Stephanie Palazzolo/The Information)](https://www.techmeme.com/261231/p13#a261231p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Stephanie Palazzolo / L'informazione: In un avviso di sicurezza inviato a un partner, Datadog afferma che gli hacker hanno violato un sistema Datadog all'inizio di questa settimana e hanno avuto accesso a informazioni sensibili, comprese le chiavi API - Una parte non autorizzata ha ottenuto l'accesso a un sistema Datadog all'inizio di questa settimana ed è stata in grado di ottenere informazioni sensibili...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🔭 Ricerca & Spazio` [Un minuscolo chip rivela una debolezza nascosta in un raro cancro al rene](https://www.sciencedaily.com/releases/2026/12/261230080903.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Piccoli modelli di tumore su chip hanno rivelato che due tumori geneticamente simili utilizzano strategie sorprendentemente diverse per garantire l’afflusso di sangue. La scoperta mette in luce una dipendenza nascosta in un raro cancro al rene che potrebbe indicare nuove opportunità di trattamento.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2026-12-31 18:00 CET`_
