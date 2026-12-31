@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026
 ### «Entra in vigore il secondo cessate il fuoco di 48 ore tra Ucraina e Russia; Trump firma la legislazione per bandire le auto cinesi dal mercato · FDM CCS Insight: nel 2026 i produttori cinesi rappresentavano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-31 08:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [La società che gestisce Snapchat pagherà almeno 350 milioni di dollari per chiudere una causa in cui era accusata di creare dipendenza](https://www.ilpost.it/2026/12/31/snapchat-accordo-500-milioni-di-dollari-dipendenza/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [La Rose Parade in California è stata rinviata per la prima volta a causa di una tempesta implacabile](https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** È la prima volta nei suoi 137 anni di storia che la popolare sfilata di Capodanno con carri ricoperti di fiori viene interrotta a causa del maltempo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Analisi: i 18 migliori artisti AI di Spotify hanno registrato un calo del 66% nel totale degli ascoltatori mensili da 14,3 milioni del 29 giugno a 4,9 milioni del 30 dicembre; Gli atti dei paesi dell'IA hanno resistito meglio (Senza anima)](https://www.techmeme.com/261231/p5#a261231p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Soulless: Analisi: i 18 migliori artisti AI di Spotify hanno registrato un calo del 66% nel totale degli ascoltatori mensili da 14,3 milioni del 29 giugno a 4,9 milioni del 30 dicembre; Gli spettacoli nazionali dell'IA hanno retto meglio: 14,3 milioni di ascoltatori mensili a giugno. 4,9 milioni a dicembre. Questo è il pubblico combinato di Spotify dei 18 più grandi artisti AI che monitoriamo, in calo del 66% in sei mesi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏛️ Filosofia & Idee` [Penny, ecco](https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Sulla costa selvaggia della California, un novantenne dallo spirito libero saluta la vecchiaia con poesie persiane e pianoforte improvvisato - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-31 07:00 CET`_

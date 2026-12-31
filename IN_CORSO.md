@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2026-12-31 08:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [La società che gestisce Snapchat pagherà almeno 350 milioni di dollari per chiudere una causa in cui era accusata di creare dipendenza](https://www.ilpost.it/2026/12/31/snapchat-accordo-500-milioni-di-dollari-dipendenza/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🌐 Scacchiere Globale` [La Rose Parade in California è stata rinviata per la prima volta a causa di una tempesta implacabile](https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** È la prima volta nei suoi 137 anni di storia che la popolare sfilata di Capodanno con carri ricoperti di fiori viene interrotta a causa del maltempo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Analisi: i 18 migliori artisti AI di Spotify hanno registrato un calo del 66% nel totale degli ascoltatori mensili da 14,3 milioni del 29 giugno a 4,9 milioni del 30 dicembre; Gli atti dei paesi dell'IA hanno resistito meglio (Senza anima)](https://www.techmeme.com/261231/p5#a261231p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Soulless: Analisi: i 18 migliori artisti AI di Spotify hanno registrato un calo del 66% nel totale degli ascoltatori mensili da 14,3 milioni del 29 giugno a 4,9 milioni del 30 dicembre; Gli spettacoli nazionali dell'IA hanno retto meglio: 14,3 milioni di ascoltatori mensili a giugno. 4,9 milioni a dicembre. Questo è il pubblico combinato di Spotify dei 18 più grandi artisti AI che monitoriamo, in calo del 66% in sei mesi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏛️ Filosofia & Idee` [Penny, ecco](https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Sulla costa selvaggia della California, un novantenne dallo spirito libero saluta la vecchiaia con poesie persiane e pianoforte improvvisato - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2026-12-31 07:00 CET`_

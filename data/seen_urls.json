@@ -677,7 +677,11 @@
     "e7897df89d0ca1d6": "2026-12-31",
     "7b23629cb70286aa": "2026-12-31",
     "97f7a00b13308d4c": "2026-12-31",
-    "4c241dc5f8d0011e": "2026-12-31"
+    "4c241dc5f8d0011e": "2026-12-31",
+    "bff56e52411ae348": "2026-12-31",
+    "294ba050e23ee17c": "2026-12-31",
+    "6e995a92e5987443": "2026-12-31",
+    "03b7c842183810bb": "2026-12-31"
   },
   "stories": [
     {
@@ -9154,6 +9158,58 @@
       "content_hash": "d60215b06ed44bd4",
       "title_tokens": "americane china cina conflict conflitto forces forze fuori keeping pentagon pentagono provato rehearsed taiwan tenere",
       "all_tokens": "according americane ampliando bloccare blockade china cina colpire conflict conflitto dell expanded forces forze fuori impadronirsi island isola keep keeping options opzioni pentagon pentagono provato rehearsed seize strike taiwan tenere ways",
+      "update_count": 0
+    },
+    {
+      "key": "bff56e52411ae348",
+      "url_norm": "https://www.ilpost.it/2026/12/31/snapchat-accordo-500-milioni-di-dollari-dipendenza",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 08:00 CET",
+      "published_iso": "2026-12-31T08:00:00",
+      "title_orig": "La società che gestisce Snapchat pagherà almeno 350 milioni di dollari per chiudere una causa in cui era accusata di creare dipendenza",
+      "title_it": "La società che gestisce Snapchat pagherà almeno 350 milioni di dollari per chiudere una causa in cui era accusata di creare dipendenza",
+      "content_hash": "58b86c0e753bf735",
+      "title_tokens": "350 accusata almeno causa chiudere creare dipendenza dollari gestisce milioni pagherà snapchat società",
+      "all_tokens": "350 accusata almeno causa chiudere creare dipendenza dollari gestisce milioni pagherà snapchat società",
+      "update_count": 0
+    },
+    {
+      "key": "294ba050e23ee17c",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 08:00 CET",
+      "published_iso": "2026-12-31T08:00:00",
+      "title_orig": "California's Rose Parade postponed for first time ever over relentless storm",
+      "title_it": "La Rose Parade in California è stata rinviata per la prima volta a causa di una tempesta implacabile",
+      "content_hash": "0c747c5b567b1db5",
+      "title_tokens": "california causa ever implacabile parade postponed relentless rinviata rose storm tempesta",
+      "all_tokens": "137 california capodanno carri causa covered due ever fiori floats flower halted history implacabile interrotta maltempo parade popolare popular postponed relentless ricoperti rinviata rose sfilata storia storm tempesta viene weather",
+      "update_count": 0
+    },
+    {
+      "key": "6e995a92e5987443",
+      "url_norm": "https://www.techmeme.com/261231/p5",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 08:00 CET",
+      "published_iso": "2026-12-31T08:00:00",
+      "title_orig": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)",
+      "title_it": "Analisi: i 18 migliori artisti AI di Spotify hanno registrato un calo del 66% nel totale degli ascoltatori mensili da 14,3 milioni del 29 giugno a 4,9 milioni del 30 dicembre; Gli atti dei paesi dell'IA hanno resistito meglio (Senza anima)",
+      "content_hash": "994e13652480ab1f",
+      "title_tokens": "acts analisi analysis anima artisti artists ascoltatori atti better calo country december dell dicembre fall giugno held june listeners meglio mensili migliori milioni monthly paesi registrato resistito soulless spotify top total totale",
+      "all_tokens": "acts analisi analysis anima artisti artists ascoltatori atti audience better biggest calo combinato combined country december dell dicembre down fall giugno grandi held june listeners meglio mensili mesi migliori milioni million monitoriamo monthly months nazionali paesi pubblico registrato resistito retto sei six soulless spettacoli spotify top total totale track",
+      "update_count": 0
+    },
+    {
+      "key": "03b7c842183810bb",
+      "url_norm": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 08:00 CET",
+      "published_iso": "2026-12-31T08:00:00",
+      "title_orig": "Penny, here",
+      "title_it": "Penny, ecco",
+      "content_hash": "1767b783e0a35e4b",
+      "title_tokens": "ecco here penny",
+      "all_tokens": "aeon age california coast costa ecco free greets guarda here improvised improvvisato libero nonagenarian novantenne penny persian persiane piano pianoforte poesie poetry saluta selvaggia spirited spirito vecchiaia video watch wild",
       "update_count": 0
     }
   ]
