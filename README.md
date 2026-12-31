@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026
 ### «L’Iran avverte che è “bloccato e carico”, poiché Trump, secondo quanto; Entra in vigore il secondo cessate il fuoco di 48 ore tra Ucraina · FDM CCS Insight: nel 2026 i produttori cinesi rappresentavano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2026-12-31 18:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Cinema, in Italia incassi al massimo da dieci anni](https://www.ilsole24ore.com/art/cinema-italia-incassi-massimo-dieci-anni-AJpIk60C)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Quest’anno a premiare, per il business dei cinema, sono stati gli straordinari fatti a luglio. Il 16 usciva “Odissea”, campione d’incassi dell’anno; il 29 toccava a “Spider-Man”. Da allora, in...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Lula svela i suoi 41 ministri, fuori la paladina ambientale Marina Silva](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lula-svela-i-suoi-41-ministri-fuori-la-paladina-ambientale-marina-silva_84485fa3-a91c-4c0a-8bef-4c7e5b557a54.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il quarto governo del presidente brasiliano risulta più spostato 'a destra'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Il Ministero dell'Interno francese afferma che i dati personali sembrano essere stati compromessi da una violazione della sua agenzia che gestisce passaporti e carte d'identità e sospende i suoi servizi online (William Horobin/Bloomberg)](https://www.techmeme.com/261231/p11#a261231p11)** — *(Techmeme)*
+  - 📌 **Sintesi:** William Horobin / Bloomberg: Il Ministero dell'Interno francese afferma che i dati personali sembrano essere stati compromessi in una violazione della sua agenzia che gestisce passaporti e carte d'identità e sospende i suoi servizi online — Giovedì il Ministero dell'Interno francese ha sospeso i servizi sul sito web dell'agenzia che gestisce i documenti di identificazione...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `💶 Macro & Finanza UE` [Uilm-Fismic, licenziati via email 40 lavoratori della Logitech di Melfi](https://www.ansa.it/sito/notizie/economia/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_a2168cd9-9e90-4d10-813c-098af87eca2f.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Un atto di inaudita gravità e di totale irresponsabilità sociale'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2026-12-31 17:00 CET`_

@@ -717,7 +717,11 @@
     "f3a2e5d7d59ca27c": "2026-12-31",
     "7684bfa4a4defbe0": "2026-12-31",
     "14e37e60bbb4f663": "2026-12-31",
-    "de4171851e51ca5f": "2026-12-31"
+    "de4171851e51ca5f": "2026-12-31",
+    "9ea9ce41b7c03e65": "2026-12-31",
+    "a0a1119f5315bb94": "2026-12-31",
+    "c9ac66bbdd2d885b": "2026-12-31",
+    "ba3f84252a4e578d": "2026-12-31"
   },
   "stories": [
     {
@@ -9675,6 +9679,58 @@
       "content_hash": "8a2aa3701af79edc",
       "title_tokens": "balzo gas greggio hormuz incidenti prosegue",
       "all_tokens": "balzo brent dollari euro gas greggio hormuz incidenti metano prosegue quota supera",
+      "update_count": 0
+    },
+    {
+      "key": "9ea9ce41b7c03e65",
+      "url_norm": "https://www.ilsole24ore.com/art/cinema-italia-incassi-massimo-dieci-anni-ajpik60c",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 18:00 CET",
+      "published_iso": "2026-12-31T18:00:00",
+      "title_orig": "Cinema, in Italia incassi al massimo da dieci anni",
+      "title_it": "Cinema, in Italia incassi al massimo da dieci anni",
+      "content_hash": "5286a0d8455bf781",
+      "title_tokens": "cinema dieci incassi italia massimo",
+      "all_tokens": "allora business campione cinema dell dieci fatti incassi italia luglio man massimo odissea premiare quest spider straordinari toccava usciva",
+      "update_count": 0
+    },
+    {
+      "key": "a0a1119f5315bb94",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lula-svela-i-suoi-41-ministri-fuori-la-paladina-ambientale-marina-silva_84485fa3-a91c-4c0a-8bef-4c7e5b557a54.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 18:00 CET",
+      "published_iso": "2026-12-31T18:00:00",
+      "title_orig": "Lula svela i suoi 41 ministri, fuori la paladina ambientale Marina Silva",
+      "title_it": "Lula svela i suoi 41 ministri, fuori la paladina ambientale Marina Silva",
+      "content_hash": "b5671faebb2b7c4a",
+      "title_tokens": "ambientale fuori lula marina ministri paladina silva svela",
+      "all_tokens": "ambientale brasiliano destra fuori governo lula marina ministri paladina presidente quarto risulta silva spostato svela",
+      "update_count": 0
+    },
+    {
+      "key": "c9ac66bbdd2d885b",
+      "url_norm": "https://www.techmeme.com/261231/p11",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 18:00 CET",
+      "published_iso": "2026-12-31T18:00:00",
+      "title_orig": "France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)",
+      "title_it": "Il Ministero dell'Interno francese afferma che i dati personali sembrano essere stati compromessi da una violazione della sua agenzia che gestisce passaporti e carte d'identità e sospende i suoi servizi online (William Horobin/Bloomberg)",
+      "content_hash": "c3deed8fa03f2a51",
+      "title_tokens": "agency agenzia appears bloomberg breach carte compromessi compromised data dati dell france francese gestisce horobin identità ids interior interno managing ministero ministry online passaporti passports personal personali sembrano services servizi sospende suspends violazione william",
+      "all_tokens": "agency agenzia appears bloomberg breach carte compromessi compromised data dati dell documenti documents france francese gestisce giovedì horobin identification identificazione identità ids interior interno manages managing ministero ministry online passaporti passports personal personali sembrano services servizi sito sospende sospeso suspended suspends thursday violazione web website william",
+      "update_count": 0
+    },
+    {
+      "key": "ba3f84252a4e578d",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_a2168cd9-9e90-4d10-813c-098af87eca2f.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 18:00 CET",
+      "published_iso": "2026-12-31T18:00:00",
+      "title_orig": "Uilm-Fismic, licenziati via email 40 lavoratori della Logitech di Melfi",
+      "title_it": "Uilm-Fismic, licenziati via email 40 lavoratori della Logitech di Melfi",
+      "content_hash": "089b41642d3f45b8",
+      "title_tokens": "email fismic lavoratori licenziati logitech melfi uilm",
+      "all_tokens": "atto email fismic gravità inaudita irresponsabilità lavoratori licenziati logitech melfi sociale totale uilm",
       "update_count": 0
     }
   ]
