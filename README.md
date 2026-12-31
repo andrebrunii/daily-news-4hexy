@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026
 ### «L’Iran avverte che è “bloccato e carico”, poiché Trump, secondo quanto; Entra in vigore il secondo cessate il fuoco di 48 ore tra Ucraina · FDM CCS Insight: nel 2026 i produttori cinesi rappresentavano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2026-12-31 15:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Liberato a Cuba l'oppositore Manuel Cuesta](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/liberato-a-cuba-loppositore-manuel-cuesta_e864df6f-4813-4b28-a87f-e1148b4924e6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Era stato arrestato subito dopo il raid Usa sull'Avana
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `📈 Economia & Mercati` [Rimadesio, conti in tenuta e nuovo Campus in arrivo](https://www.ilsole24ore.com/art/rimadesio-conti-tenuta-e-nuovo-campus-arrivo-AJnSw9yC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** L’azienda di Giussano si appresta a chiudere il 2026 a 90 milioni di euro. Nuovi spazi a Dubai, Tokyo e Shenzhen, tre milioni sugli impianti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Come Wikipedia è diventata una fonte di verità](https://bigthink.com/series/conversations/jimmy-wales-on-truth/)** — *(Big Think)*
+  - 📌 **Sintesi:** Qualcuno può essere veramente neutrale e ci si può fidare dell’intelligenza artificiale per dirci cosa è vero? Il fondatore di Wikipedia Jimmy Wales si unisce a Jonny Thomson per difendere la neutralità, la fiducia e le persone che fanno le cose per amore piuttosto che per denaro. Questo video su come Wikipedia è diventata una fonte di verità è presente su Big Think.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💻 Tecnologia & Cyber` [Il “pane indigeno” di Amazon, ritenuto un fungo, in realtà era pane](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Erroneamente identificati come funghi, a quanto pare gli esseri umani li hanno preparati e conservati nel terreno.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2026-12-31 14:00 CET`_

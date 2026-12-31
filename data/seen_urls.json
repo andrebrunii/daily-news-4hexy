@@ -705,7 +705,11 @@
     "c0c2ac8963afce0f": "2026-12-31",
     "8980fa72b580ff0a": "2026-12-31",
     "5e2ddd1428f789e8": "2026-12-31",
-    "77535ea8abeddae2": "2026-12-31"
+    "77535ea8abeddae2": "2026-12-31",
+    "2a6fea10aa80b215": "2026-12-31",
+    "b69d14331dbd3446": "2026-12-31",
+    "31fc9138baf71c49": "2026-12-31",
+    "8acdef3810ae5692": "2026-12-31"
   },
   "stories": [
     {
@@ -9520,6 +9524,58 @@
       "content_hash": "d1d29a578d7a1e72",
       "title_tokens": "aumentano copper dazi impone prezzi prices prodotti product puts raffinati rame refined surge tariff trump",
       "all_tokens": "2028 aumentano copper dazi duty futures gennaio impone importazioni imports imposed imposto jan prezzi prices prodotti product puts raffinati raffinato rallied rame refined registrato rialzo rises salirà statunitense surge tariff tariffa trump",
+      "update_count": 0
+    },
+    {
+      "key": "2a6fea10aa80b215",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/liberato-a-cuba-loppositore-manuel-cuesta_e864df6f-4813-4b28-a87f-e1148b4924e6.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 15:00 CET",
+      "published_iso": "2026-12-31T15:00:00",
+      "title_orig": "Liberato a Cuba l'oppositore Manuel Cuesta",
+      "title_it": "Liberato a Cuba l'oppositore Manuel Cuesta",
+      "content_hash": "03fd1d02963ff227",
+      "title_tokens": "cuba cuesta liberato manuel oppositore",
+      "all_tokens": "arrestato avana cuba cuesta liberato manuel oppositore raid subito sull usa",
+      "update_count": 0
+    },
+    {
+      "key": "b69d14331dbd3446",
+      "url_norm": "https://www.ilsole24ore.com/art/rimadesio-conti-tenuta-e-nuovo-campus-arrivo-ajnsw9yc",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 15:00 CET",
+      "published_iso": "2026-12-31T15:00:00",
+      "title_orig": "Rimadesio, conti in tenuta e nuovo Campus in arrivo",
+      "title_it": "Rimadesio, conti in tenuta e nuovo Campus in arrivo",
+      "content_hash": "8cc4e836790fe67e",
+      "title_tokens": "arrivo campus conti rimadesio tenuta",
+      "all_tokens": "2026 appresta arrivo azienda campus chiudere conti dubai euro giussano impianti milioni rimadesio shenzhen spazi tenuta tokyo tre",
+      "update_count": 0
+    },
+    {
+      "key": "31fc9138baf71c49",
+      "url_norm": "https://bigthink.com/series/conversations/jimmy-wales-on-truth",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 15:00 CET",
+      "published_iso": "2026-12-31T15:00:00",
+      "title_orig": "How Wikipedia became a source of truth",
+      "title_it": "Come Wikipedia è diventata una fonte di verità",
+      "content_hash": "e49fdf2903eaa1d0",
+      "title_tokens": "became diventata source truth verità wikipedia",
+      "all_tokens": "amore anyone artificiale became big case cosa cose dell denaro difendere dirci diventata fanno featured fidare fiducia fondatore founder intelligenza jimmy joins jonny love money neutral neutrale neutrality neutralità people persone piuttosto presente qualcuno rather source tell things think thomson true truly trust trusted truth unisce veramente verità vero video wales wikipedia",
+      "update_count": 0
+    },
+    {
+      "key": "8acdef3810ae5692",
+      "url_norm": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 15:00 CET",
+      "published_iso": "2026-12-31T15:00:00",
+      "title_orig": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "title_it": "Il “pane indigeno” di Amazon, ritenuto un fungo, in realtà era pane",
+      "content_hash": "54533672034228b6",
+      "title_tokens": "actually amazon bread breads fungo fungus indigeno indigenous pane realtà ritenuto thought",
+      "all_tokens": "actually amazon apparently bread breads conservati erroneamente esseri funghi fungo fungus humans identificati indigeno indigenous misidentified pane pare preparati prepared realtà ritenuto soil stored terreno thought umani",
       "update_count": 0
     }
   ]
