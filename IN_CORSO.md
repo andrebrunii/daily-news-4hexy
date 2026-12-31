@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2026-12-31 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Roger Waters a Brasilia per l'insediamento di Lula, polemica sul suo show](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/roger-waters-a-brasilia-per-linsediamento-di-lula-polemica-sul-suo-show_7c7f9e2b-cc5b-41f9-b153-5e3cc8301738.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ong ebraiche lo accusano di antisemitismo e criticano il governo brasiliano
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Russia e Ucraina si scambiano altre centinaia di prigionieri mentre il cessate il fuoco del nuovo anno sembra reggere](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-30 23:00 CET).
+  - 📌 **Sintesi:** La tregua, che dovrebbe restare in vigore fino alla sera del 1° gennaio, fa seguito ad attacchi mortali da entrambe le parti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `💶 Macro & Finanza UE` [Bankitalia celebra i 25 anni dell'euro, installazione su Palazzo Koch](https://www.ansa.it/sito/notizie/economia/2026/12/31/bankitalia-celebra-i-25-anni-delleuro-installazione-su-palazzo-koch_8070d2e7-519b-42c6-a342-92da4e8c4645.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Altre iniziative celebrative in programma per tutto il 2027
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🤖 IA & Frontiera Tech` [37signals afferma che una chiave interna lasciata erroneamente pubblica per oltre un anno ha consentito a qualcuno di accedere ai dati di circa 76.000 account su Basecamp, HEY, Fizzy e prodotti precedenti (Marcus Mendes/9to5Mac)](https://www.techmeme.com/261231/p8#a261231p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Marcus Mendes / 9to5Mac: 37signals afferma che una chiave interna lasciata erroneamente pubblica per oltre un anno ha consentito a qualcuno di accedere ai dati di circa 76.000 account su Basecamp, HEY, Fizzy e prodotti precedenti: 37signals oggi ha confermato che qualcuno ha avuto accesso ai dettagli di circa 76.000 account sui suoi prodotti utilizzando una chiave interna...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2026-12-31 12:00 CET`_
