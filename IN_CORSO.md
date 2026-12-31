@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2026-12-31 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Kiev, tre morti e 11 feriti in violazioni della tregua da parte dei russi](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Le forze armate ucraine riportano di diversi attacchi con droni e artiglieria
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Russia e Ucraina si scambiano altre centinaia di prigionieri mentre è in corso il cessate il fuoco del nuovo anno](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-31 16:00 CET).
+  - 📌 **Sintesi:** La tregua di 48 ore sembra essere in gran parte mantenuta nonostante le denunce di violazioni da entrambe le parti, poiché l’Ucraina afferma che tre persone sono state uccise nel primo giorno. Il sindaco della città ucraina di Kharkiv ha detto che un attacco di droni ha ucciso un ragazzo di 16 anni e ferito altre due persone. Funzionari militari ucraini hanno detto giovedì sera che tre persone erano state uccise...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `🤖 IA & Frontiera Tech` [La FCC autorizza Starcloud, supportata da Nvidia, a schierare fino a 88.000 satelliti per data center orbitali, dopo aver approvato fino a 1 milione di satelliti per SpaceX a novembre (Summer Maxwell/Bloomberg)](https://www.techmeme.com/261231/p19#a261231p19)** — *(Techmeme)*
+  - 📌 **Sintesi:** Estate Maxwell / Bloomberg: La FCC autorizza Starcloud, sostenuta da Nvidia, a schierare fino a 88.000 satelliti per data center orbitali, dopo aver approvato fino a 1 milione di satelliti per SpaceX a novembre — La Federal Communications Commission degli Stati Uniti ha rilasciato la sua seconda approvazione per una rete di data center orbitali, autorizzando un piano...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `💶 Macro & Finanza UE` [Terme&Spa, nel 2027 attese nuove acquisizioni](https://www.ansa.it/sito/notizie/economia/2026/12/31/termespa-nel-2027-attese-nuove-acquisizioni_9644b16a-8035-4331-a8f2-0cadd1afedd7.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Del Regno: 'Vogliamo essere punto di riferimento europeo di wellness e healthy longevity'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2026-12-31 21:00 CET`_
