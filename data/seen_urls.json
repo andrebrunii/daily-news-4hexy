@@ -673,7 +673,11 @@
     "9e0635e81fb13859": "2026-12-31",
     "bfc06ce82d035809": "2026-12-31",
     "05b4301ba7e1825b": "2026-12-31",
-    "e6a0a479a12c7409": "2026-12-31"
+    "e6a0a479a12c7409": "2026-12-31",
+    "e7897df89d0ca1d6": "2026-12-31",
+    "7b23629cb70286aa": "2026-12-31",
+    "97f7a00b13308d4c": "2026-12-31",
+    "4c241dc5f8d0011e": "2026-12-31"
   },
   "stories": [
     {
@@ -9098,6 +9102,58 @@
       "content_hash": "2d4655e821d413a0",
       "title_tokens": "860 860m 90m achol arok attacchi australian australiani australiano aver cibo circa cyberattacks december dicembre dollari droghiere due food grocer guardian including informatici lost miliardo milioni neozelandese neozelandesi perso sales vendite woolworths zealand",
       "all_tokens": "860 860m 90m achol activity arok attacchi attività australian australiani australiano aver capodanno card carte cibo circa cyberattacks david december dicembre difficoltà dollari droghiere due embattled eve food fraudolente fraudulent gift grocer guardian including informatici jones lost miliardo milioni neozelandese neozelandesi pauses perso points premio punti redemption regalo retailer reward riscatto rivenditore sales sospende sospette suspected vendite vigilia woolworths zealand",
+      "update_count": 0
+    },
+    {
+      "key": "e7897df89d0ca1d6",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 07:00 CET",
+      "published_iso": "2026-12-31T07:00:00",
+      "title_orig": "Trump signs legislation to ban Chinese cars from US market",
+      "title_it": "Trump firma la legislazione per bandire le auto cinesi dal mercato statunitense",
+      "content_hash": "b6aade66ec210d1f",
+      "title_tokens": "auto ban bandire cars chinese cinesi firma legislation legislazione market mercato signs statunitense trump",
+      "all_tokens": "actions auto automobilistico azioni ban bandire biggest cars chinese cinesi concerns decades decenni firma follows grandi industry intraprese jobs legislation legislazione market measure mercato misura motor national nazionale occupazione preoccupazioni security seguito settore sicurezza signs statunitense sull trump ultimi washington",
+      "update_count": 0
+    },
+    {
+      "key": "7b23629cb70286aa",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 07:00 CET",
+      "published_iso": "2026-12-31T07:00:00",
+      "title_orig": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus",
+      "title_it": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus",
+      "content_hash": "487573fe1716e8ad",
+      "title_tokens": "almeno autobus feriti incidente morti turchia",
+      "all_tokens": "almeno autobus caduto causa feriti georgia ghiaccio incidente mezzo morti scarpata turchia viaggio",
+      "update_count": 0
+    },
+    {
+      "key": "97f7a00b13308d4c",
+      "url_norm": "https://www.techmeme.com/261231/p2",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 07:00 CET",
+      "published_iso": "2026-12-31T07:00:00",
+      "title_orig": "FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025 (Kieran Smith/Financial Times)",
+      "title_it": "FDM CCS Insight: nel 2026 i produttori cinesi rappresentavano solo il 19% degli smartphone in Europa e il 12% nel Regno Unito, in calo rispetto al 25% e al 16% rispettivamente del 2025 (Kieran Smith/Financial Times)",
+      "content_hash": "5d938274fef37818",
+      "title_tokens": "2025 2026 accounted calo ccs chinese cinesi down europa europe fdm financial insight kieran manufacturers produttori rappresentavano regno respectively rispettivamente rispetto smartphone smartphones smith times unito",
+      "all_tokens": "2025 2026 accounted aumento basso calo ccs cellulari chinese chip cinesi colpisce cost costo down europa europe fdm financial ground handset hit insight kieran losing low makers manufacturers market memoria memory mercato perdendo prezzi prices produttori rappresentavano regno respectively rising rispettivamente rispetto smartphone smartphones smith stanno terreno times unito",
+      "update_count": 0
+    },
+    {
+      "key": "4c241dc5f8d0011e",
+      "url_norm": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 07:00 CET",
+      "published_iso": "2026-12-31T07:00:00",
+      "title_orig": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "title_it": "La Cina ha provato a tenere le forze americane fuori dal conflitto di Taiwan, dice il Pentagono",
+      "content_hash": "d60215b06ed44bd4",
+      "title_tokens": "americane china cina conflict conflitto forces forze fuori keeping pentagon pentagono provato rehearsed taiwan tenere",
+      "all_tokens": "according americane ampliando bloccare blockade china cina colpire conflict conflitto dell expanded forces forze fuori impadronirsi island isola keep keeping options opzioni pentagon pentagono provato rehearsed seize strike taiwan tenere ways",
       "update_count": 0
     }
   ]

@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026
-### «Entra in vigore il secondo cessate il fuoco di 48 ore tra Ucraina e Russia; Pernottamenti in hotel, l’Italia consolida il sorpasso sulla Spagna · Dario Amodei afferma che Anthropic "farà della sicurezza»
+### «Entra in vigore il secondo cessate il fuoco di 48 ore tra Ucraina e Russia; Trump firma la legislazione per bandire le auto cinesi dal mercato · FDM CCS Insight: nel 2026 i produttori cinesi rappresentavano»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_06%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-10%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-40-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (10/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2026-12-31 07:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Trump firma la legislazione per bandire le auto cinesi dal mercato statunitense](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La misura, una delle più grandi azioni intraprese da Washington nel settore automobilistico negli ultimi decenni, fa seguito alle preoccupazioni sulla sicurezza nazionale e sull’occupazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌍 Geopolitica & Mondo` [Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus](https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Il mezzo è caduto in una scarpata a causa del ghiaccio, era in viaggio verso la Georgia
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [FDM CCS Insight: nel 2026 i produttori cinesi rappresentavano solo il 19% degli smartphone in Europa e il 12% nel Regno Unito, in calo rispetto al 25% e al 16% rispettivamente del 2025 (Kieran Smith/Financial Times)](https://www.techmeme.com/261231/p2#a261231p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kieran Smith / Financial Times: FDM CCS Insight: i produttori cinesi rappresentavano solo il 19% degli smartphone in Europa e il 12% nel Regno Unito nel 2026, in calo rispetto al 25% e al 16%, rispettivamente, nel 2025 — L’aumento dei prezzi dei chip di memoria colpisce i produttori nel mercato dei cellulari a basso costo — I produttori cinesi di smartphone stanno perdendo terreno in Europa…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏦 Mercati Globali` [La Cina ha provato a tenere le forze americane fuori dal conflitto di Taiwan, dice il Pentagono](https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Secondo il Pentagono, la Cina ha provato a tenere le forze americane fuori dal conflitto di Taiwan ampliando le opzioni per colpire, bloccare o impadronirsi dell’isola.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2026-12-31 06:00 CET`_
