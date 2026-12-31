@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2026--12--31-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2026-12-31 12:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Almeno 28 morti e decine di dispersi dopo che una valanga ha seppellito un villaggio del Kashmir](https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-31 11:00 CET).
+  - 📌 **Sintesi:** Almeno 28 persone sono state uccise e più di 60 disperse dopo che una massiccia valanga ha colpito una remota valle del Kashmir.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Media, Eisenkot convoca gabinetto sicurezza dopo incontro Alon e Vance su Iran](https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-eisenkot-convoca-gabinetto-sicurezza-dopo-incontro-alon-e-vance-su-iran_d7bddec8-8505-4d57-b6ba-0e38a5e11b09.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Su tensioni regionali e su temi dei colloqui'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `⚡ Futuro & Deep Tech` [Come Copenaghen traccia un percorso verso una spedizione pulita](https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** La Danimarca si colloca tra i primi cinque paesi nel Climate Change Performance Index, che tiene traccia degli sforzi delle nazioni per mitigare il riscaldamento. Ma i trasporti internazionali, comprese le spedizioni, sono una delle industrie più grandi della nazione scandinava, ed è un settore notoriamente sporco, responsabile del 57% delle emissioni del paese. Le onde spruzzano i lati del...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Impatto strutturale sui target del Green Deal europeo: la sfida per Roma e Bruxelles è coniugare decarbonizzazione e sicurezza energetica senza sacrificare la base industriale continentale.
+- **[4] `💶 Macro & Finanza UE` [Battelli, risposta agli attacchi cyber non può essere solo difensiva](https://www.ansa.it/sito/notizie/economia/2026/12/31/battelli-risposta-agli-attacchi-cyber-non-puo-essere-solo-difensiva_453d9aea-3927-4552-98bf-1df7234b2e13.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Esperto Deloitte, 'siamo dentro tempesta perfetta, tema non riguarda solo la finanza'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2026-12-31 11:00 CET`_

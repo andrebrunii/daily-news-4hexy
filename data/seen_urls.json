@@ -693,7 +693,11 @@
     "9726cf62179a556a": "2026-12-31",
     "440ccfce64fea6fd": "2026-12-31",
     "6334b158b286bc58": "2026-12-31",
-    "8073c8894d045661": "2026-12-31"
+    "8073c8894d045661": "2026-12-31",
+    "841e4b0ed18350bd": "2026-12-31",
+    "499ab439f421dca3": "2026-12-31",
+    "97c1072be50efa08": "2026-12-31",
+    "e1a4c323fea8f421": "2026-12-31"
   },
   "stories": [
     {
@@ -9332,14 +9336,14 @@
       "key": "9726cf62179a556a",
       "url_norm": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
       "date": "2026-12-31",
-      "published_at": "2026-12-31 11:00 CET",
-      "published_iso": "2026-12-31T11:00:00",
+      "published_at": "2026-12-31 12:00 CET",
+      "published_iso": "2026-12-31T12:00:00",
       "title_orig": "Dozens feared dead after avalanche buries Kashmir village",
-      "title_it": "Si temono decine di morti dopo che una valanga ha seppellito un villaggio nel Kashmir",
-      "content_hash": "9414ce456135a46e",
-      "title_tokens": "avalanche buries dead decine dozens feared kashmir morti seppellito temono valanga village villaggio",
-      "all_tokens": "area avalanche bilancio buries cercando confermato confirmed dead death decine dozens feared kashmir morti raggiungere reach rescue seppellito soccorso squadre stanno teams temono toll trying valanga village villaggio vittime zona",
-      "update_count": 0
+      "title_it": "Almeno 28 morti e decine di dispersi dopo che una valanga ha seppellito un villaggio del Kashmir",
+      "content_hash": "05e0c428a7733304",
+      "title_tokens": "almeno avalanche buries dead decine dispersi dozens feared kashmir least missing morti seppellito temono valanga village villaggio",
+      "all_tokens": "almeno area avalanche bilancio buries cercando colpito confermato confirmed dead death decine disperse dispersi dozens feared kashmir killed least massiccia massive missing morti people persone raggiungere reach remota remote rescue seppellito soccorso squadre stanno struck teams temono toll trying uccise valanga valle valley village villaggio vittime zona",
+      "update_count": 1
     },
     {
       "key": "440ccfce64fea6fd",
@@ -9378,6 +9382,45 @@
       "content_hash": "28c34da2d43085a0",
       "title_tokens": "2027 apple artificiale basati bradshaw ces devices dispositivi dovrebbero expected feature financial gadget gadgets intelligenza lanciare launch openai others posto powered prominently pronti rilievo set sull tim times",
       "all_tokens": "2027 apple artificiale assistants assistenti basati bradshaw bring ces deluge devices diluvio dispositivi dovrebbero expected feature financial fisico gadget gadgets intelligenza lanciare launch mondo openai others physical portano posto powered prominently pronti range rilievo serie set start sull svelare tim times unveil ups world",
+      "update_count": 0
+    },
+    {
+      "key": "499ab439f421dca3",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-eisenkot-convoca-gabinetto-sicurezza-dopo-incontro-alon-e-vance-su-iran_d7bddec8-8505-4d57-b6ba-0e38a5e11b09.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 12:00 CET",
+      "published_iso": "2026-12-31T12:00:00",
+      "title_orig": "Media, Eisenkot convoca gabinetto sicurezza dopo incontro Alon e Vance su Iran",
+      "title_it": "Media, Eisenkot convoca gabinetto sicurezza dopo incontro Alon e Vance su Iran",
+      "content_hash": "0fcdfee1059257fe",
+      "title_tokens": "alon convoca eisenkot gabinetto incontro iran media sicurezza vance",
+      "all_tokens": "alon colloqui convoca eisenkot gabinetto incontro iran media regionali sicurezza temi tensioni vance",
+      "update_count": 0
+    },
+    {
+      "key": "97c1072be50efa08",
+      "url_norm": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 12:00 CET",
+      "published_iso": "2026-12-31T12:00:00",
+      "title_orig": "How Copenhagen charts a path forward for clean shipping",
+      "title_it": "Come Copenaghen traccia un percorso verso una spedizione pulita",
+      "content_hash": "9dc43b2f112abcf7",
+      "title_tokens": "charts clean copenaghen copenhagen forward path percorso pulita shipping spedizione traccia",
+      "all_tokens": "accounting among change charts cinque clean climate colloca comprese copenaghen copenhagen countries country danimarca denmark dirty efforts emissioni emissions five forward grandi including index industrie industries international internazionali largest lati mitigare mitigate nation nations nazione nazioni notoriamente notoriously onde paese paesi path percorso performance primi pulita ranks responsabile riscaldamento scandinava scandinavian sector settore sforzi shipping sides spedizione spedizioni sporco spray spruzzano tiene top traccia tracks transport trasporti warming waves",
+      "update_count": 0
+    },
+    {
+      "key": "e1a4c323fea8f421",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/31/battelli-risposta-agli-attacchi-cyber-non-puo-essere-solo-difensiva_453d9aea-3927-4552-98bf-1df7234b2e13.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 12:00 CET",
+      "published_iso": "2026-12-31T12:00:00",
+      "title_orig": "Battelli, risposta agli attacchi cyber non può essere solo difensiva",
+      "title_it": "Battelli, risposta agli attacchi cyber non può essere solo difensiva",
+      "content_hash": "6072e157f569445e",
+      "title_tokens": "attacchi battelli cyber difensiva risposta",
+      "all_tokens": "attacchi battelli cyber deloitte dentro difensiva esperto finanza perfetta riguarda risposta siamo tema tempesta",
       "update_count": 0
     }
   ]
