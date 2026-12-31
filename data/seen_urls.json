@@ -661,7 +661,11 @@
     "ff47aa6028e2d485": "2026-12-31",
     "d5bf9971c2ba8bb7": "2026-12-31",
     "f6da32c8578123ca": "2026-12-31",
-    "38688572a545fa70": "2026-12-31"
+    "38688572a545fa70": "2026-12-31",
+    "064dc1adb7d8b557": "2026-12-31",
+    "559df85d45891888": "2026-12-31",
+    "0ce44d7a532f378a": "2026-12-31",
+    "c5f7c3fd04da7180": "2026-12-31"
   },
   "stories": [
     {
@@ -8930,6 +8934,58 @@
       "content_hash": "1a77887d90ef5339",
       "title_tokens": "activity attività china cinesi consecutivo contracts contrae fabbriche factory mese straight terzo third",
       "all_tokens": "activity attestato attività came china cinesi compared consecutivi consecutivo contraction contracts contrae contrazione due fabbriche factory interrompendo manifatturiero manufacturing mese mesi months november novembre pmi rispetto snapping straight terzo third",
+      "update_count": 0
+    },
+    {
+      "key": "064dc1adb7d8b557",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 04:00 CET",
+      "published_iso": "2026-12-31T04:00:00",
+      "title_orig": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
+      "title_it": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
+      "content_hash": "f8676c773acc66b8",
+      "title_tokens": "condannato martinelli odebrecht panama presidente",
+      "all_tokens": "assolte colpevoli condannato grado martinelli odebrecht panama persone presidente primo riciclaggio undici verdetto",
+      "update_count": 0
+    },
+    {
+      "key": "559df85d45891888",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 04:00 CET",
+      "published_iso": "2026-12-31T04:00:00",
+      "title_orig": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "title_it": "Il gigante australiano dei supermercati Woolworths afferma che l’attacco informatico è costato 647 milioni di dollari",
+      "content_hash": "f335b61eb8bea087",
+      "title_tokens": "647 647m attacco attack australian australiano cost costato cyber dollari giant gigante informatico milioni supermarket supermercati woolworths",
+      "all_tokens": "647 647m access accesso attacco attack australian australiano avuto chiuso cost costato cyber dollari down earlier gained giant gigante hacker hackers informatico inizio mese milioni retailer rivenditore shut sistemi sito supermarket supermercati systems web website woolworths",
+      "update_count": 0
+    },
+    {
+      "key": "0ce44d7a532f378a",
+      "url_norm": "https://www.techmeme.com/261230/p36",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 04:00 CET",
+      "published_iso": "2026-12-31T04:00:00",
+      "title_orig": "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei)",
+      "title_it": "Dario Amodei afferma che Anthropic \"farà della sicurezza la sua massima priorità nel nuovo anno\" e sostiene la legislazione che lega il calcolo di ricerca e sviluppo dei laboratori di intelligenza artificiale ai traguardi della sicurezza (Dario Amodei/@darioamodei)",
+      "content_hash": "780f756974f3355c",
+      "title_tokens": "amodei anthropic artificiale calcolo compute dario darioamodei farà intelligenza laboratori labs lega legislation legislazione making massima milestones priority priorità ricerca security sicurezza sostiene supports sviluppo top traguardi tying",
+      "all_tokens": "amodei anthropic artificiale best calcolo capabilities capacità compute dario darioamodei facendo farà intelligenza laboratori labs lega legislation legislazione making massima migliori milestones miliari nostro personale pietre priority priorità reallocating riallocato ricerca security sicurezza sostiene sta staff supports sviluppo top traguardi tying",
+      "update_count": 0
+    },
+    {
+      "key": "c5f7c3fd04da7180",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31 04:00 CET",
+      "published_iso": "2026-12-31T04:00:00",
+      "title_orig": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "title_it": "Gli scienziati scoprono come le foglie scartate delle fragole potrebbero aiutare a combattere il Parkinson",
+      "content_hash": "1fec42fd47bc2c73",
+      "title_tokens": "aiutare combattere discarded discover fight foglie fragole help leaves parkinson potrebbero scartate scientists scienziati scoprono strawberry",
+      "all_tokens": "against aiutare antiossidanti antioxidant brain cell cells cellule cerebrali combattere contain contengono damage danni danno discarded discover disease estratto extract fight foglie found fragola fragole fruit frutto help improved itself leaf leaves legati like linked mice migliora morbo movement movimento nerve nervose parkinson polifenoli polyphenols potrebbero protect proteggere reduced researchers ricercatori riduce scartate scientists scienziati scoperto scoprono simili sintomi strawberry symptoms topi",
       "update_count": 0
     }
   ]

@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Giovedì 31 Dicembre 2026
-### «Entra in vigore il secondo cessate il fuoco di 48 ore tra Ucraina e Russia; Pernottamenti in hotel, l’Italia consolida il sorpasso sulla Spagna · La NSA identifica gli algoritmi crittografici vulnerabili»
+### «Entra in vigore il secondo cessate il fuoco di 48 ore tra Ucraina e Russia; Pernottamenti in hotel, l’Italia consolida il sorpasso sulla Spagna · Dario Amodei afferma che Anthropic "farà della sicurezza»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2026--12--31_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2026-12-31 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht](https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Verdetto di primo grado per riciclaggio, colpevoli undici persone e undici assolte
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Il gigante australiano dei supermercati Woolworths afferma che l’attacco informatico è costato 647 milioni di dollari](https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il rivenditore ha chiuso il suo sito web all'inizio di questo mese dopo che gli hacker hanno avuto accesso ai suoi sistemi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Dario Amodei afferma che Anthropic "farà della sicurezza la sua massima priorità nel nuovo anno" e sostiene la legislazione che lega il calcolo di ricerca e sviluppo dei laboratori di intelligenza artificiale ai traguardi della sicurezza (Dario Amodei/@darioamodei)](https://www.techmeme.com/261230/p36#a261230p36)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dario Amodei / @darioamodei : Dario Amodei afferma che Anthropic "farà della sicurezza la sua massima priorità nel nuovo anno" e sostiene la legislazione che lega il calcolo di ricerca e sviluppo dei laboratori di intelligenza artificiale alle pietre miliari della sicurezza — Anthropic sta facendo della sicurezza la sua massima priorità nel nuovo anno — abbiamo riallocato parte del nostro personale con le migliori capacità...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🔭 Ricerca & Spazio` [Gli scienziati scoprono come le foglie scartate delle fragole potrebbero aiutare a combattere il Parkinson](https://www.sciencedaily.com/releases/2026/12/261230080901.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Le foglie di fragola contengono più polifenoli antiossidanti del frutto stesso e possono aiutare a proteggere le cellule cerebrali dai danni legati al morbo di Parkinson. I ricercatori hanno scoperto che l’estratto di foglie di fragola migliora il movimento e riduce il danno alle cellule nervose nei topi con sintomi simili al Parkinson.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2026-12-31 03:00 CET`_
