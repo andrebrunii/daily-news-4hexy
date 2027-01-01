@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027
-### «Trump aumenta i dazi automobilistici statunitensi sul Canada; Russia e Ucraina si scambiano altre centinaia di prigionieri mentre · La FCC autorizza Starcloud, supportata da Nvidia, a schierare fino»
+### «Trump aumenta i dazi automobilistici statunitensi sul Canada; Russia e Ucraina si scambiano altre centinaia di prigionieri mentre · DNI Jay Clayton afferma che i firmatari dell'accordo sull'IA»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_03%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-7%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-28-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (7/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2027-01-01 03:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Cuba, Díaz-Canel chiude un anno "amaro" mentre L'Avana nega negoziati con Washington](https://it.euronews.com/2026/12/31/cuba-diaz-canel-chiude-un-anno-amaro-mentre-lavana-nega-negoziati-con-washington)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Il presidente cubano ha invocato l'unità nazionale nel messaggio di Capodanno, dopo l'attacco statunitense contro L'Avana. Il governo nega negoziati con Washington, ma ammette contatti tra le due parti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Trump afferma che gli Stati Uniti stanno lavorando per far uscire gli americani bloccati da Cuba](https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-31 21:00 CET).
+  - 📌 **Sintesi:** Il presidente degli Stati Uniti ha detto di essere stato informato dall'intelligence israeliana che Cuba potrebbe prendere di mira la sua tenuta in Florida, anche se l'ex primo ministro israeliano ha negato di esserne a conoscenza.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🤖 IA & Frontiera Tech` [DNI Jay Clayton afferma che i firmatari dell'accordo sull'IA della Casa Bianca hanno assunto società indipendenti e designato team di garanzia interni per monitorare la sicurezza dell'IA (Ashley Gold/Semafor)](https://www.techmeme.com/261231/p25#a261231p25)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ashley Gold / Semafor: DNI Jay Clayton afferma che i firmatari dell'accordo sull'IA della Casa Bianca hanno assunto aziende indipendenti e designato team di garanzia interni per monitorare la sicurezza dell'IA: OpenAI, Anthropic, Meta e altre importanti società tecnologiche hanno contattato aziende indipendenti per monitorare la loro sicurezza dell'IA come parte...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🧬 Scienza & Scoperte` [I denti antichi nel sud della Cina provengono da una stirpe di ominidi irrisolta](https://www.nature.com/articles/d41586-026-03609-8)** — *(Nature Research)*
+  - 📌 **Sintesi:** Sono stati trovati denti fossili di Denisova risalenti ad almeno 104.500-42.600 anni fa, e altri due denti provenienti dalla Cina meridionale subtropicale potrebbero provenire da un lignaggio di ominidi arcaici precedentemente irrisolto risalente a più di 100.800 anni fa. I risultati indicano che diverse popolazioni di ominidi vivevano nell’Asia orientale durante il Pleistocene medio e superiore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2027-01-01 02:00 CET`_

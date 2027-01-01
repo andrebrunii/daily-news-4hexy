@@ -657,7 +657,11 @@
     "d960f395fc70c3da": "2027-01-01",
     "f989710c2dbc899d": "2027-01-01",
     "092cedfe195d0d74": "2027-01-01",
-    "250ab943630a1b29": "2027-01-01"
+    "250ab943630a1b29": "2027-01-01",
+    "77a19020d884611b": "2027-01-01",
+    "26f4226c87d1a484": "2027-01-01",
+    "0979df44c055372b": "2027-01-01",
+    "d39236302dc7a2e8": "2027-01-01"
   },
   "stories": [
     {
@@ -8593,15 +8597,15 @@
     {
       "key": "532ddbe90ccd06cd",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
-      "date": "2026-12-31",
-      "published_at": "2026-12-31 21:00 CET",
-      "published_iso": "2026-12-31T21:00:00",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 03:00 CET",
+      "published_iso": "2027-01-01T03:00:00",
       "title_orig": "Trump: 'Lavoriamo all'evacuazione degli americani da Cuba'",
-      "title_it": "Trump: 'Lavoriamo all'evacuazione degli americani da Cuba'",
-      "content_hash": "a96adf66a251e1cc",
-      "title_tokens": "americani cuba evacuazione lavoriamo trump",
-      "all_tokens": "007 americani armati avana avvistati citati cuba evacuazione lavoriamo militari missili presenza riscontrato soldati trump usa veicoli",
-      "update_count": 0
+      "title_it": "Trump afferma che gli Stati Uniti stanno lavorando per far uscire gli americani bloccati da Cuba",
+      "content_hash": "d997764e7cb35c11",
+      "title_tokens": "americani americans bloccati cuba evacuazione far lavorando lavoriamo stanno stranded trump uniti uscire working",
+      "all_tokens": "007 americani americans armati avana avvistati bloccati briefed citati conoscenza cuba dall denied detto esserne estate evacuazione far florida former informato intelligence israel israeli israeliana israeliano knowledge lavorando lavoriamo militari minister ministro mira missili negato potrebbe prendere presenza president presidente prime primo riscontrato soldati stanno stranded target tenuta though trump uniti usa uscire veicoli working",
+      "update_count": 1
     },
     {
       "key": "7c79b55a40c2aafa",
@@ -8887,6 +8891,45 @@
       "content_hash": "d82892b57e6c2594",
       "title_tokens": "absence assenza defective difettosa genes geni hox human somitogenesi somitogenesis umana",
       "all_tokens": "absence assenza defective difettosa genes geni hox human somitogenesi somitogenesis umana",
+      "update_count": 0
+    },
+    {
+      "key": "77a19020d884611b",
+      "url_norm": "https://it.euronews.com/2026/12/31/cuba-diaz-canel-chiude-un-anno-amaro-mentre-lavana-nega-negoziati-con-washington",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 03:00 CET",
+      "published_iso": "2027-01-01T03:00:00",
+      "title_orig": "Cuba, Díaz-Canel chiude un anno \"amaro\" mentre L'Avana nega negoziati con Washington",
+      "title_it": "Cuba, Díaz-Canel chiude un anno \"amaro\" mentre L'Avana nega negoziati con Washington",
+      "content_hash": "04923c61dea374d5",
+      "title_tokens": "amaro avana canel chiude cuba díaz nega negoziati washington",
+      "all_tokens": "amaro ammette attacco avana canel capodanno chiude contatti cuba cubano due díaz governo invocato messaggio nazionale nega negoziati presidente statunitense unità washington",
+      "update_count": 0
+    },
+    {
+      "key": "0979df44c055372b",
+      "url_norm": "https://www.techmeme.com/261231/p25",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 03:00 CET",
+      "published_iso": "2027-01-01T03:00:00",
+      "title_orig": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+      "title_it": "DNI Jay Clayton afferma che i firmatari dell'accordo sull'IA della Casa Bianca hanno assunto società indipendenti e designato team di garanzia interni per monitorare la sicurezza dell'IA (Ashley Gold/Semafor)",
+      "content_hash": "814a12621d409748",
+      "title_tokens": "accord accordo ashley assunto assurance bianca casa clayton dell designated designato dni firmatari firms garanzia gold hired house independent indipendenti internal interni jay monitor monitorare safety semafor sicurezza signatories società sull team teams white",
+      "all_tokens": "accord accordo anthropic ashley assunto assurance aziende bianca casa clayton companies contattato dell designated designato dni firmatari firms garanzia gold hired house importanti independent indipendenti internal interni jay major meta monitor monitorare openai part safety semafor sicurezza signatories società sull tapped team teams tech tecnologiche white",
+      "update_count": 0
+    },
+    {
+      "key": "d39236302dc7a2e8",
+      "url_norm": "https://www.nature.com/articles/d41586-026-03609-8",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 03:00 CET",
+      "published_iso": "2027-01-01T03:00:00",
+      "title_orig": "Ancient teeth in southern China are from an unresolved hominin lineage",
+      "title_it": "I denti antichi nel sud della Cina provengono da una stirpe di ominidi irrisolta",
+      "content_hash": "eb8ccb5e63bdb940",
+      "title_tokens": "ancient antichi china cina denti hominin irrisolta lineage ominidi provengono southern stirpe sud teeth unresolved",
+      "all_tokens": "100 104 500 600 800 ago almeno ancient antichi arcaici archaic asia china cina dating denisova denisovan denti different diverse due durante east findings fossil fossili found hominin indicano indicate irrisolta irrisolto late least lignaggio lineage lived medio meridionale middle nell ominidi orientale pleistocene popolazioni populations potrebbero precedentemente previously provengono provenienti provenire risalente risalenti risultati southern stirpe subtropical subtropicale sud superiore teeth trovati unresolved vivevano",
       "update_count": 0
     }
   ]
