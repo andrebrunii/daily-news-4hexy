@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2027-01-01 12:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti](https://www.ansa.it/sito/notizie/mondo/africa/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_2d90bdab-6199-498e-aefa-a99cb9e5077e.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Sea Watch, 'gommone ha urtato una piattaforma dismessa, si teme un bilancio più grave'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `🇮🇹 Italia & Esteri` [I giornali statunitensi scrivono che Trump sta valutando nuovi bombardamenti sull’Iran](https://www.ilpost.it/2026/12/31/nuovi-bombardamenti-iran-giornali/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `⚡ Futuro & Deep Tech` [Fino a quando respirare non ti fa sentire bene](https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** "Potenziale omicidio in una fattoria", dice Huxley dallo schermo a muro. "Tre sospettati, tutti ancora sul posto. Andiamo, Cu. L'aria fresca ti farà bene." Lo firma simultaneamente, o per adularla o perché ha sua figlia questa settimana e le sue mani sono abituate. Di Cu si sono perse le tracce...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🤖 IA & Frontiera Tech` [Le app di appuntamenti si rivolgono a eventi di gruppo mentre la crescita rallenta in tutto il settore dopo il picco dell’era della pandemia; Bumble ha ospitato circa 100 eventi in 15 città degli Stati Uniti nel 2026 (Kieran Smith/Financial Times)](https://www.techmeme.com/270101/p5#a270101p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Kieran Smith / Financial Times : Le app di appuntamenti si rivolgono a eventi di gruppo mentre la crescita rallenta in tutto il settore dopo il picco dell'era della pandemia; Bumble ha ospitato circa 100 eventi in 15 città degli Stati Uniti nel 2026: Tinder, Bumble e Feeld stanno riunendo i single a concerti e eventi sociali invece di organizzare incontri individuali
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2027-01-01 11:00 CET`_

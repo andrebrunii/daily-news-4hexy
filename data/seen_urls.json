@@ -693,7 +693,11 @@
     "5501dfe863521d41": "2027-01-01",
     "56ed2d7d147d6634": "2027-01-01",
     "72f7655bd9699d1f": "2027-01-01",
-    "ab702b6a388c4f6f": "2027-01-01"
+    "ab702b6a388c4f6f": "2027-01-01",
+    "a29bf6c5e6b74236": "2027-01-01",
+    "f044f9c0fbf33bbf": "2027-01-01",
+    "a5146c4c899817f4": "2027-01-01",
+    "8d4fee5e15847e04": "2027-01-01"
   },
   "stories": [
     {
@@ -9378,6 +9382,71 @@
       "content_hash": "45885ad8bcca11ea",
       "title_tokens": "2027 end esperti experts finirà guerra iran prolonged prolungata situazione stallo standoff vedono war",
       "all_tokens": "2027 accordo analisti analysts blocco blockade ceasefire cessate deal differ disaccordo divergono end esperti experts finirà fuoco giugno guerra iran june naval navale odds prolonged prolungata prospects prospettive risolto sanctions sanzioni situazione stallo standoff uniti unraveled vedono war",
+      "update_count": 0
+    },
+    {
+      "key": "5501dfe863521d41",
+      "url_norm": "https://it.euronews.com/video/2027/01/01/russia-e-ucraina-si-scambiano-700-prigionieri-di-guerra-nel-cessate-il-fuoco-di-capodanno",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 11:00 CET",
+      "published_iso": "2027-01-01T11:00:00",
+      "title_orig": "Russia e Ucraina si scambiano 700 prigionieri di guerra nel cessate il fuoco di Capodanno",
+      "title_it": "Russia e Ucraina si scambiano 700 prigionieri di guerra nel cessate il fuoco di Capodanno",
+      "content_hash": "93656a6932db91be",
+      "title_tokens": "700 capodanno cessate fuoco guerra prigionieri russia scambiano ucraina",
+      "all_tokens": "700 accordo capodanno cessate commoventi entra fuoco grazie guerra liberati mediato prigionieri ritorno russia scambiano scambiato scene soldati ucraina uniti vigore",
+      "update_count": 0
+    },
+    {
+      "key": "a29bf6c5e6b74236",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_2d90bdab-6199-498e-aefa-a99cb9e5077e.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 12:00 CET",
+      "published_iso": "2027-01-01T12:00:00",
+      "title_orig": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti",
+      "title_it": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti",
+      "content_hash": "10000f12afa1a719",
+      "title_tokens": "bambini donne largo migranti morti strage tunisia",
+      "all_tokens": "bambini bilancio dismessa donne gommone grave largo migranti morti piattaforma sea strage teme tunisia urtato watch",
+      "update_count": 0
+    },
+    {
+      "key": "f044f9c0fbf33bbf",
+      "url_norm": "https://www.ilpost.it/2026/12/31/nuovi-bombardamenti-iran-giornali",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 12:00 CET",
+      "published_iso": "2027-01-01T12:00:00",
+      "title_orig": "I giornali statunitensi scrivono che Trump sta valutando nuovi bombardamenti sull’Iran",
+      "title_it": "I giornali statunitensi scrivono che Trump sta valutando nuovi bombardamenti sull’Iran",
+      "content_hash": "88b98a67fc9ca195",
+      "title_tokens": "bombardamenti giornali iran scrivono sta statunitensi sull trump valutando",
+      "all_tokens": "bombardamenti giornali iran scrivono sta statunitensi sull trump valutando",
+      "update_count": 0
+    },
+    {
+      "key": "a5146c4c899817f4",
+      "url_norm": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 12:00 CET",
+      "published_iso": "2027-01-01T12:00:00",
+      "title_orig": "Until breathing feels good",
+      "title_it": "Fino a quando respirare non ti fa sentire bene",
+      "content_hash": "e3c7fdf5b3fdd4a9",
+      "title_tokens": "bene breathing feels fino good quando respirare sentire until",
+      "all_tokens": "abituate adularla air andiamo aria because bene breathing butter daughter either farm farà fattoria feels figlia fino firma fresca fresh good habit hands homicide huxley lost mani muro omicidio perse posto potential potenziale quando respirare schermo sentire settimana signs simultaneamente simultaneously site sospettati suspects three tracce track tre until wallscreen",
+      "update_count": 0
+    },
+    {
+      "key": "8d4fee5e15847e04",
+      "url_norm": "https://www.techmeme.com/270101/p5",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 12:00 CET",
+      "published_iso": "2027-01-01T12:00:00",
+      "title_orig": "Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026 (Kieran Smith/Financial Times)",
+      "title_it": "Le app di appuntamenti si rivolgono a eventi di gruppo mentre la crescita rallenta in tutto il settore dopo il picco dell’era della pandemia; Bumble ha ospitato circa 100 eventi in 15 città degli Stati Uniti nel 2026 (Kieran Smith/Financial Times)",
+      "content_hash": "9dea9f4d8373261b",
+      "title_tokens": "100 2026 across app apps appuntamenti bumble circa cities città crescita dating dell eventi events financial group growth gruppo hosted industry kieran ospitato pandemia pandemic peak picco rallenta rivolgono settore slows smith times turn uniti",
+      "all_tokens": "100 2026 across app apps appuntamenti arranging bringing bumble circa cities città concerti crescita dating dell eventi events feeld financial gigs group growth gruppo hosted incontri individuali industry invece kieran meets organizzare ospitato pandemia pandemic peak picco rallenta rather riunendo rivolgono settore single singles slows smith sociali socials stanno times tinder together turn uniti",
       "update_count": 0
     }
   ]
