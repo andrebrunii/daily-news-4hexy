@@ -689,7 +689,11 @@
     "dca117a61ee57f2c": "2027-01-01",
     "0a7eeaf426dfeb35": "2027-01-01",
     "31266cf2647a3207": "2027-01-01",
-    "2408a5b5f238d2f2": "2027-01-01"
+    "2408a5b5f238d2f2": "2027-01-01",
+    "5501dfe863521d41": "2027-01-01",
+    "56ed2d7d147d6634": "2027-01-01",
+    "72f7655bd9699d1f": "2027-01-01",
+    "ab702b6a388c4f6f": "2027-01-01"
   },
   "stories": [
     {
@@ -7559,15 +7563,15 @@
     {
       "key": "7248e388f61f51a3",
       "url_norm": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-      "date": "2026-12-31",
-      "published_at": "2026-12-31 22:00 CET",
-      "published_iso": "2026-12-31T22:00:00",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 11:00 CET",
+      "published_iso": "2027-01-01T11:00:00",
       "title_orig": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "title_it": "Russia e Ucraina si scambiano altre centinaia di prigionieri mentre è in corso il cessate il fuoco del nuovo anno",
-      "content_hash": "47de9aa65694f37d",
-      "title_tokens": "appears ceasefire centinaia cessate corso effect entra fuoco hold hour hundreds prigionieri prisoners reggere russia scambiano second sembra swap ucraina ukraine vigore",
-      "all_tokens": "adolescente appears attacchi attacco attack both boy capodanno ceasefire centinaia cessate città city claims corso deadly denunce despite detto dovrebbe drone droni due effect entra entrambe erano evening ferito fino follows funzionari fuoco gennaio giovedì gran hold holding hour hundreds injured january kharkiv killed largely mantenuta mayor militari military mortali nonostante officials people persone place poiché prigionieri primo prisoners ragazzo reggere remain restare russia russian russo scambiano second seguito sembra sera sides sindaco strikes swap teenager three thursday tre tregua truce uccise ucciso ucraina ucraini ukraine ukrainian until vigore violations violazioni",
-      "update_count": 3
+      "title_it": "Russia e Ucraina si scambiano 700 prigionieri di guerra nel cessate il fuoco di Capodanno",
+      "content_hash": "93656a6932db91be",
+      "title_tokens": "700 appears capodanno ceasefire centinaia cessate corso effect entra fuoco guerra hold hour hundreds prigionieri prisoners reggere russia scambiano second sembra swap ucraina ukraine vigore",
+      "all_tokens": "700 accordo adolescente appears attacchi attacco attack both boy capodanno ceasefire centinaia cessate città city claims commoventi corso deadly denunce despite detto dovrebbe drone droni due effect entra entrambe erano evening ferito fino follows funzionari fuoco gennaio giovedì gran grazie guerra hold holding hour hundreds injured january kharkiv killed largely liberati mantenuta mayor mediato militari military mortali nonostante officials people persone place poiché prigionieri primo prisoners ragazzo reggere remain restare ritorno russia russian russo scambiano scambiato scene second seguito sembra sera sides sindaco soldati strikes swap teenager three thursday tre tregua truce uccise ucciso ucraina ucraini ukraine ukrainian uniti until vigore violations violazioni",
+      "update_count": 4
     },
     {
       "key": "356cef528c667207",
@@ -9335,6 +9339,45 @@
       "content_hash": "a2398e5be5c7ee18",
       "title_tokens": "2027 alimentari aumentare decades decenni destinato far food forte niño prezzi prices prodotti push set shipping spedizioni strongest ultimi",
       "all_tokens": "1950 2027 agricola alimentari aumentare clima complica complicates costi costs crop decades decenni destinato disrupts far food forte freight interrompe merci niño poiché potrebbe prezzi prices prodotti production produzione push raise rotte routes set shipping since spedizione spedizioni strongest ultimi weather",
+      "update_count": 0
+    },
+    {
+      "key": "56ed2d7d147d6634",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/indagine-su-epstein-nel-new-mexico-porto-ragazza-inglese-nel-ranch_eabd03e9-7726-4d31-9baf-f28f3f587484.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 11:00 CET",
+      "published_iso": "2027-01-01T11:00:00",
+      "title_orig": "Indagine su Epstein nel New Mexico, 'portò ragazza inglese nel ranch Zorro'",
+      "title_it": "Indagine su Epstein nel New Mexico, 'portò ragazza inglese nel ranch Zorro'",
+      "content_hash": "b0fb90fbdeabf62f",
+      "title_tokens": "epstein indagine inglese mexico portò ragazza ranch zorro",
+      "all_tokens": "andrea avrebbe epstein indagine inglese mexico passato portò principe ragazza ranch tenuta tre zorro",
+      "update_count": 0
+    },
+    {
+      "key": "72f7655bd9699d1f",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_b3ec901d-01f0-4c5c-b05e-a2d078f10718.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 11:00 CET",
+      "published_iso": "2027-01-01T11:00:00",
+      "title_orig": "Rincari in vista per le sigarette, nel 2027 doppio rialzo delle accise",
+      "title_it": "Rincari in vista per le sigarette, nel 2027 doppio rialzo delle accise",
+      "content_hash": "9c061cf80929a9d1",
+      "title_tokens": "2027 accise doppio rialzo rincari sigarette vista",
+      "all_tokens": "2027 accise doppio gennaio inizio luglio primo rialzo rincari scatta sigarette vista",
+      "update_count": 0
+    },
+    {
+      "key": "ab702b6a388c4f6f",
+      "url_norm": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 11:00 CET",
+      "published_iso": "2027-01-01T11:00:00",
+      "title_orig": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "title_it": "La guerra con l’Iran finirà nel 2027? Perché gli esperti vedono una situazione di stallo prolungata",
+      "content_hash": "45885ad8bcca11ea",
+      "title_tokens": "2027 end esperti experts finirà guerra iran prolonged prolungata situazione stallo standoff vedono war",
+      "all_tokens": "2027 accordo analisti analysts blocco blockade ceasefire cessate deal differ disaccordo divergono end esperti experts finirà fuoco giugno guerra iran june naval navale odds prolonged prolungata prospects prospettive risolto sanctions sanzioni situazione stallo standoff uniti unraveled vedono war",
       "update_count": 0
     }
   ]
