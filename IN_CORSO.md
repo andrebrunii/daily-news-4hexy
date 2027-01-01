@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2027-01-01 10:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Media: 'Almeno 13 morti in raid israeliani su Gaza'. Hamas: 'Pericolosa escalation'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-almeno-13-morti-in-raid-israeliani-su-gaza.-hamas-pericolosa-escalation_425b4970-450d-4d8d-9a56-2fc716c52ed6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Tra le vittime due bambini e due donne. L'Idf: 'Uccisi due membri del gruppo terroristico'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [I soldati ucraini combattevano anche con i paramilitari in Sudan](https://www.ilpost.it/2026/12/31/ucraina-sudan-al-fashir/)** — *(Il Post)*
+  - 📌 **Sintesi:** Secondo il Wall Street Journal hanno aiutato le Rapid Support Forces nell'assedio di Al Fashir, uno degli episodi più violenti della guerra civile
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` [Confcom, 16 milioni di famiglie a caccia di saldi, budget 137 euro](https://www.ansa.it/sito/notizie/economia/2027/01/01/confcom-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_916d0f90-0c35-469d-b3d1-41387090d6d7.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Attenzione al prezzo e al capo'. Felloni, spesa stabile
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` [Il El Niño più forte degli ultimi decenni è destinato a far aumentare i prezzi delle spedizioni e dei prodotti alimentari nel 2027](https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il più forte El Niño dal 1950 potrebbe aumentare i costi di spedizione e i prezzi dei prodotti alimentari nel 2027, poiché il clima interrompe la produzione agricola e complica le rotte merci.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2027-01-01 09:00 CET`_

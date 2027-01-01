@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027
 ### «Trump aumenta i dazi automobilistici statunitensi sul Canada; Russia e Ucraina si scambiano altre centinaia di prigionieri mentre · Trump firma un disegno di legge che vieta l’importazione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2027-01-01 10:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Media: 'Almeno 13 morti in raid israeliani su Gaza'. Hamas: 'Pericolosa escalation'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-almeno-13-morti-in-raid-israeliani-su-gaza.-hamas-pericolosa-escalation_425b4970-450d-4d8d-9a56-2fc716c52ed6.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Tra le vittime due bambini e due donne. L'Idf: 'Uccisi due membri del gruppo terroristico'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [I soldati ucraini combattevano anche con i paramilitari in Sudan](https://www.ilpost.it/2026/12/31/ucraina-sudan-al-fashir/)** — *(Il Post)*
+  - 📌 **Sintesi:** Secondo il Wall Street Journal hanno aiutato le Rapid Support Forces nell'assedio di Al Fashir, uno degli episodi più violenti della guerra civile
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` [Confcom, 16 milioni di famiglie a caccia di saldi, budget 137 euro](https://www.ansa.it/sito/notizie/economia/2027/01/01/confcom-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_916d0f90-0c35-469d-b3d1-41387090d6d7.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Attenzione al prezzo e al capo'. Felloni, spesa stabile
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` [Il El Niño più forte degli ultimi decenni è destinato a far aumentare i prezzi delle spedizioni e dei prodotti alimentari nel 2027](https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il più forte El Niño dal 1950 potrebbe aumentare i costi di spedizione e i prezzi dei prodotti alimentari nel 2027, poiché il clima interrompe la produzione agricola e complica le rotte merci.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2027-01-01 09:00 CET`_
