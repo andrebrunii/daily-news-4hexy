@@ -733,7 +733,11 @@
     "97cbcbf65a9d4860": "2027-01-01",
     "14cad5e9559e88ac": "2027-01-01",
     "dbd9889d27e785e2": "2027-01-01",
-    "7546fc8dd4750d82": "2027-01-01"
+    "7546fc8dd4750d82": "2027-01-01",
+    "589074c7260f3f2a": "2027-01-01",
+    "90b40280896ff90d": "2027-01-01",
+    "e923e45bef321c3b": "2027-01-01",
+    "ba6befe9a47b4b83": "2027-01-01"
   },
   "stories": [
     {
@@ -9938,6 +9942,58 @@
       "content_hash": "b89a07e6ce8d488b",
       "title_tokens": "bolle bubbles esotici exotic modeled modellati quantistici quantum sapone soap vortexes vortici",
       "all_tokens": "behavior bolle bubbles comportamento corrisponde describing descrive esotici exotic flowing matches matematica math modeled modellati obstacle ostacolo past quantistici quantistico quantum sapone scorre soap solution soluzione vortexes vortici",
+      "update_count": 0
+    },
+    {
+      "key": "589074c7260f3f2a",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/offensiva-contro-le-guerriglie-in-colombia-29-morti-in-un-bombardamento-dellesercito_5d73386d-faa4-4c27-ab0d-08cbd8fc8d6d.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 22:00 CET",
+      "published_iso": "2027-01-01T22:00:00",
+      "title_orig": "Offensiva contro le guerriglie in Colombia, 29 morti in un bombardamento dell'esercito",
+      "title_it": "Offensiva contro le guerriglie in Colombia, 29 morti in un bombardamento dell'esercito",
+      "content_hash": "e3737467f507a934",
+      "title_tokens": "bombardamento colombia dell esercito guerriglie morti offensiva",
+      "all_tokens": "autorità bombardamento capacità colombia dell esercito espriella forza guerriglie impiegherò morti offensiva pubblica tutta",
+      "update_count": 0
+    },
+    {
+      "key": "90b40280896ff90d",
+      "url_norm": "https://www.ilpost.it/2026/12/31/notizie-2026",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 22:00 CET",
+      "published_iso": "2027-01-01T22:00:00",
+      "title_orig": "Le notizie più grosse del 2026",
+      "title_it": "Le notizie più grosse del 2026",
+      "content_hash": "dae358dbd0d0747f",
+      "title_tokens": "2026 grosse notizie",
+      "all_tokens": "2026 carriere curling grosse hormuz imparato magistrati notizie nvidia pietre stretto",
+      "update_count": 0
+    },
+    {
+      "key": "e923e45bef321c3b",
+      "url_norm": "https://www.techmeme.com/270101/p13",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 22:00 CET",
+      "published_iso": "2027-01-01T22:00:00",
+      "title_orig": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+      "title_it": "Arcee, con sede negli Stati Uniti, rilascia modelli base open-weight, il Neo-Flash con parametro 426B, addestrato in circa 19 giorni, e il Neo-Lite con parametro 206B, addestrato su token 65T (Arcee AI)",
+      "content_hash": "a0318170aff09b5c",
+      "title_tokens": "206b 426b 65t addestrato arcee base based circa days flash lite modelli models neo open parameter parametro releases rilascia sede token tokens trained uniti weight",
+      "all_tokens": "206b 426b 65t addestrato arcee base based circa condividiamo dare days famiglia family flash formazione improved kick latest lite look migliorato modelli models neo nostra nostri open parameter parametro pipeline pre quando released releases results rilascia rilasciato risultati sede sguardo sharing since token tokens trained training trinity ultimi uniti weight",
+      "update_count": 0
+    },
+    {
+      "key": "ba6befe9a47b4b83",
+      "url_norm": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 22:00 CET",
+      "published_iso": "2027-01-01T22:00:00",
+      "title_orig": "The hominin in the mirror",
+      "title_it": "L'ominide allo specchio",
+      "content_hash": "05c3312e4c68fda6",
+      "title_tokens": "hominin mirror ominide specchio",
+      "all_tokens": "always buono cultura culture doppelganger figura figure good hominin lesser liminal liminale minore mirror natura nature neanderthal nostro ominide pensare specchio think",
       "update_count": 0
     }
   ]

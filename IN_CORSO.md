@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-1-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
+_Aggiornamento registrato il `2027-01-01 22:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Offensiva contro le guerriglie in Colombia, 29 morti in un bombardamento dell'esercito](https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/offensiva-contro-le-guerriglie-in-colombia-29-morti-in-un-bombardamento-dellesercito_5d73386d-faa4-4c27-ab0d-08cbd8fc8d6d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** De la Espriella, 'impiegherò tutta l'autorità e tutte le capacità della Forza pubblica'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[2] `🇮🇹 Italia & Esteri` [Le notizie più grosse del 2026](https://www.ilpost.it/2026/12/31/notizie-2026/)** — *(Il Post)*
+  - 📌 **Sintesi:** L'anno in cui abbiamo imparato tutto sullo stretto di Hormuz, su Nvidia, sulle carriere dei magistrati e sulle pietre del curling: e poi?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🤖 IA & Frontiera Tech` [Arcee, con sede negli Stati Uniti, rilascia modelli base open-weight, il Neo-Flash con parametro 426B, addestrato in circa 19 giorni, e il Neo-Lite con parametro 206B, addestrato su token 65T (Arcee AI)](https://www.techmeme.com/270101/p13#a270101p13)** — *(Techmeme)*
+  - 📌 **Sintesi:** Arcee AI: Arcee, con sede negli Stati Uniti, rilascia modelli base open-weight, il Neo-Flash con parametro 426B, addestrato in circa 19 giorni, e il Neo-Lite con parametro 206B, addestrato su token 65T — Per dare il via al nuovo anno, condividiamo i nostri ultimi risultati di pre-formazione e uno sguardo a come abbiamo migliorato la nostra pipeline di formazione da quando abbiamo rilasciato la famiglia Trinity.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🏛️ Filosofia & Idee` [L'ominide allo specchio](https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Il nostro doppelganger minore, una figura liminale tra natura e cultura, il Neanderthal è sempre stato “buono con cui pensare”
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `21:00 CET` — Ricerca Oraria (1/23)
 _Aggiornamento registrato il `2027-01-01 21:00 CET`_
