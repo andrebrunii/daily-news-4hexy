@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2027-01-01 05:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Francia, esplosione durante un falò causa una ventina di feriti](https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/francia-esplosione-durante-un-falo-causa-una-ventina-di-feriti_6f12d892-82fe-4899-8c62-deeb3a029a6f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** L'incidente vicino Parigi, 6 sono gravi. Sul posto polizia, pompieri e ambulanze
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [Un tornado colpisce Los Angeles mentre una potente tempesta sconvolge i festeggiamenti del Capodanno in California](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La California meridionale si sta preparando a continue piogge eccessive, forti venti e potenziali inondazioni.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Analisi: WhatsApp per Mac può compilare una cronologia delle relazioni di un utente con altri senza leggere i messaggi; un record di analisi ha 198 campi per chat (software simbolico)](https://www.techmeme.com/261231/p26#a261231p26)** — *(Techmeme)*
+  - 📌 **Sintesi:** Software simbolico: analisi: WhatsApp per Mac può compilare una cronologia delle relazioni di un utente con altri senza leggere i messaggi; un record di analisi ha 198 campi per chat: abbiamo effettuato il reverse engineering di WhatsApp per Mac (27.1.19) e abbiamo scoperto che può compilare una cronologia dettagliata della tua relazione con un'altra persona senza leggere un singolo messaggio.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🔭 Ricerca & Spazio` [Un semplice esame del sangue rileva 3 errori diagnostici su 4 dell’Alzheimer](https://www.sciencedaily.com/releases/2026/12/261229020635.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Un semplice esame del sangue ha rilevato con precisione un segno distintivo della malattia di Alzheimer e ha indicato la diagnosi corretta in circa tre casi su quattro in cui i medici inizialmente avevano sbagliato. Il test approvato dalla FDA potrebbe aiutare i pazienti a ottenere risposte più rapidamente, aprendo potenzialmente la porta ai trattamenti quando sono più efficaci.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2027-01-01 04:00 CET`_

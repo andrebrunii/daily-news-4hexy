@@ -665,7 +665,11 @@
     "0d77271e01beaabc": "2027-01-01",
     "cc7cb92e3fbca3b6": "2027-01-01",
     "b25d285a6fa385ea": "2027-01-01",
-    "dab8cd917b9e8efa": "2027-01-01"
+    "dab8cd917b9e8efa": "2027-01-01",
+    "1d4910b5324a96fe": "2027-01-01",
+    "f068e05dda761c38": "2027-01-01",
+    "febb3490f5570f98": "2027-01-01",
+    "81d46c6f61e74946": "2027-01-01"
   },
   "stories": [
     {
@@ -8999,6 +9003,58 @@
       "content_hash": "0aa17dd8ee1706bf",
       "title_tokens": "caregiver domande familiari gennaio inps lunedì riconoscimento",
       "all_tokens": "caregiver chiarisce circolare clic domande familiari fornire gennaio inps istituto lunedì riconoscimento spiegazioni",
+      "update_count": 0
+    },
+    {
+      "key": "1d4910b5324a96fe",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/francia-esplosione-durante-un-falo-causa-una-ventina-di-feriti_6f12d892-82fe-4899-8c62-deeb3a029a6f.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 05:00 CET",
+      "published_iso": "2027-01-01T05:00:00",
+      "title_orig": "Francia, esplosione durante un falò causa una ventina di feriti",
+      "title_it": "Francia, esplosione durante un falò causa una ventina di feriti",
+      "content_hash": "f05310a948e311d9",
+      "title_tokens": "causa durante esplosione falò feriti francia ventina",
+      "all_tokens": "ambulanze causa durante esplosione falò feriti francia gravi incidente parigi polizia pompieri posto ventina vicino",
+      "update_count": 0
+    },
+    {
+      "key": "f068e05dda761c38",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 05:00 CET",
+      "published_iso": "2027-01-01T05:00:00",
+      "title_orig": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "title_it": "Un tornado colpisce Los Angeles mentre una potente tempesta sconvolge i festeggiamenti del Capodanno in California",
+      "content_hash": "d7178c8a079332b2",
+      "title_tokens": "angeles california capodanno celebrations colpisce festeggiamenti hits los potente powerful sconvolge storm tempesta tornado upends",
+      "all_tokens": "angeles bracing california capodanno celebrations colpisce continue continued eccessive excessive festeggiamenti flooding forti high hits inondazioni los meridionale piogge potente potential potenziali powerful preparando rainfall sconvolge southern sta storm tempesta tornado upends venti winds",
+      "update_count": 0
+    },
+    {
+      "key": "febb3490f5570f98",
+      "url_norm": "https://www.techmeme.com/261231/p26",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 05:00 CET",
+      "published_iso": "2027-01-01T05:00:00",
+      "title_orig": "Analysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software)",
+      "title_it": "Analisi: WhatsApp per Mac può compilare una cronologia delle relazioni di un utente con altri senza leggere i messaggi; un record di analisi ha 198 campi per chat (software simbolico)",
+      "content_hash": "63a7395a1ed79435",
+      "title_tokens": "198 analisi analysis analytics campi chat compilare compile cronologia fields history leggere mac messages messaggi others reading record relationships relazioni simbolico software symbolic user utente whatsapp without",
+      "all_tokens": "198 analisi analysis analytics campi chat compilare compile cronologia detailed dettagliata effettuato engineered engineering fields found history leggere mac message messages messaggi messaggio others person persona reading record relationship relationships relazione relazioni reverse scoperto simbolico single singolo software symbolic tua user utente whatsapp without your",
+      "update_count": 0
+    },
+    {
+      "key": "81d46c6f61e74946",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 05:00 CET",
+      "published_iso": "2027-01-01T05:00:00",
+      "title_orig": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+      "title_it": "Un semplice esame del sangue rileva 3 errori diagnostici su 4 dell’Alzheimer",
+      "content_hash": "43acc09caf68a380",
+      "title_tokens": "alzheimer blood catches dell diagnostic diagnostici errori errors esame rileva sangue semplice simple test",
+      "all_tokens": "accurately aiutare alzheimer answers approvato aprendo blood cases catches circa cleared correct corretta dell detected diagnosi diagnosis diagnostic diagnostici disease distintivo doctors door effective efficaci errori errors esame fda four got hallmark help indicato initially inizialmente malattia medici opening ottenere patients pazienti pointed porta potentially potenzialmente potrebbe precisione quando quattro rapidamente rileva rilevato risposte roughly sangue sbagliato segno semplice simple sooner test three trattamenti tre treatments wrong",
       "update_count": 0
     }
   ]
