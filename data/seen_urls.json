@@ -705,7 +705,11 @@
     "1155cb310d5f1999": "2027-01-01",
     "d66c03eb5a6b8703": "2027-01-01",
     "77ac06397e3e725b": "2027-01-01",
-    "f0687f76180901f7": "2027-01-01"
+    "f0687f76180901f7": "2027-01-01",
+    "373e3f7d91fc8b83": "2027-01-01",
+    "81ba2fba12fa9201": "2027-01-01",
+    "438ae5459605ed1c": "2027-01-01",
+    "c83ab57f5cb69786": "2027-01-01"
   },
   "stories": [
     {
@@ -7576,14 +7580,14 @@
       "key": "7248e388f61f51a3",
       "url_norm": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
       "date": "2027-01-01",
-      "published_at": "2027-01-01 11:00 CET",
-      "published_iso": "2027-01-01T11:00:00",
+      "published_at": "2027-01-01 15:00 CET",
+      "published_iso": "2027-01-01T15:00:00",
       "title_orig": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "title_it": "Russia e Ucraina si scambiano 700 prigionieri di guerra nel cessate il fuoco di Capodanno",
-      "content_hash": "93656a6932db91be",
-      "title_tokens": "700 appears capodanno ceasefire centinaia cessate corso effect entra fuoco guerra hold hour hundreds prigionieri prisoners reggere russia scambiano second sembra swap ucraina ukraine vigore",
-      "all_tokens": "700 accordo adolescente appears attacchi attacco attack both boy capodanno ceasefire centinaia cessate città city claims commoventi corso deadly denunce despite detto dovrebbe drone droni due effect entra entrambe erano evening ferito fino follows funzionari fuoco gennaio giovedì gran grazie guerra hold holding hour hundreds injured january kharkiv killed largely liberati mantenuta mayor mediato militari military mortali nonostante officials people persone place poiché prigionieri primo prisoners ragazzo reggere remain restare ritorno russia russian russo scambiano scambiato scene second seguito sembra sera sides sindaco soldati strikes swap teenager three thursday tre tregua truce uccise ucciso ucraina ucraini ukraine ukrainian uniti until vigore violations violazioni",
-      "update_count": 4
+      "title_it": "La Russia ha già violato la tregua di Capodanno",
+      "content_hash": "13b76a44d9bbd645",
+      "title_tokens": "700 appears capodanno ceasefire centinaia cessate corso effect entra fuoco guerra hold hour hundreds prigionieri prisoners reggere russia scambiano second sembra swap tregua ucraina ukraine vigore violato",
+      "all_tokens": "700 accordo adolescente appears attacchi attacco attack bombardato both boy capodanno ceasefire centinaia cessate città city claims commoventi corso deadly denunce despite detto dovrebbe drone droni due effect entra entrambe erano evening ferito fino follows funzionari fuoco gennaio giovedì gran grazie guerra hold holding hour hundreds injured intanto january kharkiv killed largely liberate liberati mantenuta mayor mediato militari military mortali nonostante officials people persone place poiché prigionieri primo prisoners ragazzo reggere remain restare ritorno russia russian russo scambiano scambiato scambio scene second seguito sembra sera sides sindaco soldati strikes swap teenager three thursday tre tregua truce uccise ucciso ucraina ucraini ukraine ukrainian uniti until vigore violations violato violazioni",
+      "update_count": 5
     },
     {
       "key": "356cef528c667207",
@@ -9546,6 +9550,45 @@
       "content_hash": "830283cc004a37c6",
       "title_tokens": "cemento dell euro europea faro integrazione venticinque",
       "all_tokens": "cemento comune dell euro europea faro futuro integrazione nell pericoloso quarto secolo venticinque ventisette",
+      "update_count": 0
+    },
+    {
+      "key": "373e3f7d91fc8b83",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 15:00 CET",
+      "published_iso": "2027-01-01T15:00:00",
+      "title_orig": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "title_it": "La notizia della valanga nel Kashmir non ha raggiunto il mondo esterno per giorni, hanno riferito i locali alla BBC",
+      "content_hash": "40585dbddc1dbce7",
+      "title_tokens": "avalanche bbc days esterno kashmir locali locals mondo notizia outside raggiunto reach riferito tell valanga world",
+      "all_tokens": "abitanti affermano avalanche bbc bloccate blocked cercare days down erano esterno inattive kashmir lasciati left locali locals mobile mobili mondo networks notizia outside own poiché raggiunto reach reti riferito roads search soli sopravvissuti strade survivors tell valanga villagers villaggio world",
+      "update_count": 0
+    },
+    {
+      "key": "438ae5459605ed1c",
+      "url_norm": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 15:00 CET",
+      "published_iso": "2027-01-01T15:00:00",
+      "title_orig": "Strange prehistoric squid was the chunkiest of its kind",
+      "title_it": "Lo strano calamaro preistorico era il più grosso del suo genere",
+      "content_hash": "732bf977456ccefb",
+      "title_tokens": "calamaro chunkiest genere grosso kind prehistoric preistorico squid strange strano",
+      "all_tokens": "albero ambiente branch bulked calamari calamaro chunkiest dell environment family genealogico genere grosso kind prehistoric preistorico rafforzato ramo relict relitto squid strange strano tree",
+      "update_count": 0
+    },
+    {
+      "key": "c83ab57f5cb69786",
+      "url_norm": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 15:00 CET",
+      "published_iso": "2027-01-01T15:00:00",
+      "title_orig": "China's BYD posts weakest sales growth in six years as competition intensifies",
+      "title_it": "La BYD cinese registra la crescita delle vendite più debole degli ultimi sei anni a causa dell'intensificarsi della concorrenza",
+      "content_hash": "939a203016cb42ec",
+      "title_tokens": "byd causa china cinese competition concorrenza crescita debole dell growth intensificarsi intensifies posts registra sales sei six ultimi vendite weakest",
+      "all_tokens": "abroad ampia aumento automakers automobilistiche barriere barriers broader byd case causa chiave china chinese cinese cinesi commerciali competition concorrenza crescita debole dell estero growth intensificando intensificarsi intensifies intensifying international internazionali key markets mercati minaccia posts push registra rising sales sei six source spinta sta threaten trade ultimi vendite weakest",
       "update_count": 0
     }
   ]

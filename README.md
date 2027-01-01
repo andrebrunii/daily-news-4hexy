@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027
 ### «Trump aumenta i dazi automobilistici statunitensi sul Canada; Russia e Ucraina si scambiano altre centinaia di prigionieri mentre · Trump firma un disegno di legge che vieta l’importazione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2027-01-01 15:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [La notizia della valanga nel Kashmir non ha raggiunto il mondo esterno per giorni, hanno riferito i locali alla BBC](https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gli abitanti del villaggio affermano di essere stati lasciati a cercare i sopravvissuti da soli poiché le reti mobili erano inattive e le strade bloccate.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` `🔄 AGGIORNAMENTO` [La Russia ha già violato la tregua di Capodanno](https://www.ilpost.it/2026/12/31/seconda-tregua-russia-ucraina/)** — *(Il Post)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2027-01-01 11:00 CET).
+  - 📌 **Sintesi:** Ha bombardato la città ucraina di Kharkiv: intanto c’è stato un nuovo scambio di prigionieri, con 700 persone liberate
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `💻 Tecnologia & Cyber` [Lo strano calamaro preistorico era il più grosso del suo genere](https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Un "ramo relitto" dell'albero genealogico dei calamari si è rafforzato in un nuovo ambiente.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [La BYD cinese registra la crescita delle vendite più debole degli ultimi sei anni a causa dell'intensificarsi della concorrenza](https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Una più ampia spinta all’estero da parte delle case automobilistiche cinesi sta intensificando la concorrenza sui mercati internazionali, mentre l’aumento delle barriere commerciali minaccia una fonte chiave di crescita.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Per l'Italia e il tessuto produttivo europeo, ogni variazione negli equilibri monetari, bancari e fiscali ridefinisce la sostenibilità del debito e la capacità delle PMI di finanziare innovazione e lavoro.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2027-01-01 14:00 CET`_
