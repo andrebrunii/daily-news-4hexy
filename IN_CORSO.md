@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-2-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
+_Aggiornamento registrato il `2027-01-01 23:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [La fragile la tregua di Capodanno, sei morti tra le accuse incrociate](https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Kiev denuncia assalti russi nonostante lo stop ai missili, cessate il fuoco solo parziale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Il personale dell’ambasciata britannica in Iran è stato temporaneamente ritirato, afferma il Ministero degli Esteri](https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2027-01-01 20:00 CET).
+  - 📌 **Sintesi:** Il presidente degli Stati Uniti Donald Trump ha affermato che non c'era "nulla di imminente" pianificato contro l'Iran a seguito delle notizie che stava prendendo in considerazione nuovi attacchi contro il paese.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🏦 Mercati Globali` [Il Regno Unito ritira il personale dell’ambasciata iraniana mentre Trump valuta importanti attacchi militari](https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il presidente Donald Trump dovrebbe incontrare venerdì la sua squadra di sicurezza nazionale per discutere dell’Iran, ha detto ad Axios un funzionario americano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🤖 IA & Frontiera Tech` [La Virginia dichiara un’emergenza per “l’escalation delle minacce informatiche”, il quinto stato a dicembre a farlo per attacchi informatici o minacce all’intelligenza artificiale, e attiva la Guardia Nazionale (Daniel Arkin/NBC News)](https://www.techmeme.com/270101/p8#a270101p8)** — *(Techmeme)*
+  - 📌 **Sintesi:** Daniel Arkin / NBC News: La Virginia dichiara un’emergenza per “l’escalation delle minacce informatiche”, il quinto stato a dicembre a farlo per attacchi informatici o minacce all’intelligenza artificiale, e attiva la Guardia nazionale – La Virginia è il quinto stato questo mese a dichiarare uno stato di emergenza in risposta diretta agli attacchi informatici o alle minacce alla sicurezza informatica legate all’intelligenza artificiale.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
 ### 🕒 Ora `22:00 CET` — Ricerca Oraria (2/23)
 _Aggiornamento registrato il `2027-01-01 22:00 CET`_

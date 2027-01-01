@@ -737,7 +737,11 @@
     "589074c7260f3f2a": "2027-01-01",
     "90b40280896ff90d": "2027-01-01",
     "e923e45bef321c3b": "2027-01-01",
-    "ba6befe9a47b4b83": "2027-01-01"
+    "ba6befe9a47b4b83": "2027-01-01",
+    "7704d40b75f5a778": "2027-01-01",
+    "8b09b4173a1fa4a7": "2027-01-01",
+    "ca9ed9874145ca91": "2027-01-01",
+    "058306ebd8fe1cbd": "2027-01-01"
   },
   "stories": [
     {
@@ -9844,14 +9848,14 @@
       "key": "7d1685021550b081",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/gb-ritirato-il-personale-dellambasciata-in-iran-per-motivi-di-sicurezza_65e82283-0aa2-4316-bc91-f640bea9078e.html",
       "date": "2027-01-01",
-      "published_at": "2027-01-01 20:00 CET",
-      "published_iso": "2027-01-01T20:00:00",
+      "published_at": "2027-01-01 23:00 CET",
+      "published_iso": "2027-01-01T23:00:00",
       "title_orig": "Gb, 'ritirato il personale dell'ambasciata in Iran per motivi di sicurezza'",
-      "title_it": "Gb, 'ritirato il personale dell'ambasciata in Iran per motivi di sicurezza'",
-      "content_hash": "866e4d94f4637bb0",
-      "title_tokens": "ambasciata dell iran motivi personale ritirato sicurezza",
-      "all_tokens": "ambasciata continuerà dell diplomatica iran motivi operare personale remoto ritirato sede sicurezza",
-      "update_count": 0
+      "title_it": "Il personale dell’ambasciata britannica in Iran è stato temporaneamente ritirato, afferma il Ministero degli Esteri",
+      "content_hash": "da6b45e34ae91725",
+      "title_tokens": "ambasciata britannica dell embassy esteri foreign iran ministero motivi office personale pulled ritirato sicurezza staff temporaneamente temporarily",
+      "all_tokens": "affermato against ambasciata attacchi britannica considerazione considering continuerà country dell diplomatica donald embassy esteri following foreign imminent imminente iran ministero motivi nothing notizie nulla office operare paese personale pianificato planned prendendo president presidente pulled remoto renewed ritirato sede seguito sicurezza staff stava strikes temporaneamente temporarily trump uniti",
+      "update_count": 1
     },
     {
       "key": "e4d4b3ce6de88143",
@@ -9994,6 +9998,45 @@
       "content_hash": "05c3312e4c68fda6",
       "title_tokens": "hominin mirror ominide specchio",
       "all_tokens": "always buono cultura culture doppelganger figura figure good hominin lesser liminal liminale minore mirror natura nature neanderthal nostro ominide pensare specchio think",
+      "update_count": 0
+    },
+    {
+      "key": "7704d40b75f5a778",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 23:00 CET",
+      "published_iso": "2027-01-01T23:00:00",
+      "title_orig": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
+      "title_it": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
+      "content_hash": "e333e0e952bb4f24",
+      "title_tokens": "accuse capodanno fragile incrociate morti sei tregua",
+      "all_tokens": "accuse assalti capodanno cessate denuncia fragile fuoco incrociate kiev missili morti nonostante parziale russi sei stop tregua",
+      "update_count": 0
+    },
+    {
+      "key": "ca9ed9874145ca91",
+      "url_norm": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 23:00 CET",
+      "published_iso": "2027-01-01T23:00:00",
+      "title_orig": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "title_it": "Il Regno Unito ritira il personale dell’ambasciata iraniana mentre Trump valuta importanti attacchi militari",
+      "content_hash": "e4747681829d99fa",
+      "title_tokens": "ambasciata attacchi dell embassy importanti iran iraniana major militari military personale regno ritira staff strikes trump unito valuta weighs withdraws",
+      "all_tokens": "ambasciata americano attacchi axios dell detto discuss discutere donald dovrebbe embassy expected friday funzionario importanti incontrare iran iraniana major meet militari military national nazionale official personale president presidente regno ritira security sicurezza squadra staff strikes team trump unito valuta venerdì weighs withdraws",
+      "update_count": 0
+    },
+    {
+      "key": "058306ebd8fe1cbd",
+      "url_norm": "https://www.techmeme.com/270101/p8",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 23:00 CET",
+      "published_iso": "2027-01-01T23:00:00",
+      "title_orig": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
+      "title_it": "La Virginia dichiara un’emergenza per “l’escalation delle minacce informatiche”, il quinto stato a dicembre a farlo per attacchi informatici o minacce all’intelligenza artificiale, e attiva la Guardia Nazionale (Daniel Arkin/NBC News)",
+      "content_hash": "a5bbcbe6e2055a87",
+      "title_tokens": "activates arkin artificiale attacchi attiva cyber cyberattacks daniel dec declares dicembre dichiara emergency emergenza escalating escalation farlo fifth guard guardia informatiche informatici intelligenza minacce national nazionale nbc quinto threats virginia",
+      "all_tokens": "activates arkin artificiale attacchi attiva cyber cyberattacks cybersecurity daniel dec declare declares dicembre dichiara dichiarare direct diretta emergency emergenza escalating escalation farlo fifth guard guardia informatica informatiche informatici intelligenza legate mese minacce national nazionale nbc quinto related response risposta sicurezza threats virginia",
       "update_count": 0
     }
   ]
