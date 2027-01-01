@@ -697,7 +697,11 @@
     "a29bf6c5e6b74236": "2027-01-01",
     "f044f9c0fbf33bbf": "2027-01-01",
     "a5146c4c899817f4": "2027-01-01",
-    "8d4fee5e15847e04": "2027-01-01"
+    "8d4fee5e15847e04": "2027-01-01",
+    "b708a6583e24d155": "2027-01-01",
+    "240093d7b1cbc52a": "2027-01-01",
+    "84361bb4566b16b9": "2027-01-01",
+    "533f7133912a1273": "2027-01-01"
   },
   "stories": [
     {
@@ -8972,14 +8976,14 @@
       "key": "26f4226c87d1a484",
       "url_norm": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
       "date": "2027-01-01",
-      "published_at": "2027-01-01 03:00 CET",
-      "published_iso": "2027-01-01T03:00:00",
+      "published_at": "2027-01-01 13:00 CET",
+      "published_iso": "2027-01-01T13:00:00",
       "title_orig": "Trump says US working to get stranded Americans out of Cuba",
-      "title_it": "Trump afferma che gli Stati Uniti stanno lavorando per far uscire gli americani bloccati da Cuba",
-      "content_hash": "d997764e7cb35c11",
-      "title_tokens": "americani americans bloccati cuba far lavorando stanno stranded trump uniti uscire working",
-      "all_tokens": "americani americans bloccati briefed conoscenza cuba dall denied detto esserne estate far florida former informato intelligence israel israeli israeliana israeliano knowledge lavorando minister ministro mira negato potrebbe prendere president presidente prime primo stanno stranded target tenuta though trump uniti uscire working",
-      "update_count": 0
+      "title_it": "Raúl Castro afferma che Cuba “supererà gli ostacoli” mentre Trump afferma che Castros potrebbe lasciare il Paese",
+      "content_hash": "38cfa1febf28ace1",
+      "title_tokens": "americani americans bloccati castro castros country cuba far lasciare lavorando leave obstacles ostacoli overcome paese potrebbe raúl stanno stranded supererà trump uniti uscire working",
+      "all_tokens": "americani americans aspettarsi bloccati briefed castro castros conoscenza country cuba dall denied detto esserne estate expects famiglia family far florida former informato intelligence israel israeli israeliana israeliano knowledge lasci lasciare lavorando leave leaving minister ministro mira negato obstacles options opzioni ostacoli overcome paese potrebbe prendere president presidente prime primo raúl remain rimangano stanno stranded supererà table target tavolo tenuta though trump uniti uscire working",
+      "update_count": 1
     },
     {
       "key": "0d77271e01beaabc",
@@ -9447,6 +9451,45 @@
       "content_hash": "9dea9f4d8373261b",
       "title_tokens": "100 2026 across app apps appuntamenti bumble circa cities città crescita dating dell eventi events financial group growth gruppo hosted industry kieran ospitato pandemia pandemic peak picco rallenta rivolgono settore slows smith times turn uniti",
       "all_tokens": "100 2026 across app apps appuntamenti arranging bringing bumble circa cities città concerti crescita dating dell eventi events feeld financial gigs group growth gruppo hosted incontri individuali industry invece kieran meets organizzare ospitato pandemia pandemic peak picco rallenta rather riunendo rivolgono settore single singles slows smith sociali socials stanno times tinder together turn uniti",
+      "update_count": 0
+    },
+    {
+      "key": "b708a6583e24d155",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/stop-alla-vendita-di-sigarette-nel-regno-unito-ai-nati-dopo-il-2008_7fc233e3-31e5-4983-9423-d0afdfb94207.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 13:00 CET",
+      "published_iso": "2027-01-01T13:00:00",
+      "title_orig": "Stop alla vendita di sigarette nel Regno Unito ai nati dopo il 2008",
+      "title_it": "Stop alla vendita di sigarette nel Regno Unito ai nati dopo il 2008",
+      "content_hash": "3af2492d6c9bf40f",
+      "title_tokens": "2008 nati regno sigarette stop unito vendita",
+      "all_tokens": "2008 approvata aprile entra legge nati parlamento regno scorso sigarette stop unito vendita vigore",
+      "update_count": 0
+    },
+    {
+      "key": "84361bb4566b16b9",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2027/01/01/laeroporto-di-venezia-raggiunge-il-record-di-13-milioni-di-passeggeri_812356c1-ff4f-4ab2-9100-441da2b2c8fd.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 13:00 CET",
+      "published_iso": "2027-01-01T13:00:00",
+      "title_orig": "L'aeroporto di Venezia raggiunge il record di 13 milioni di passeggeri",
+      "title_it": "L'aeroporto di Venezia raggiunge il record di 13 milioni di passeggeri",
+      "content_hash": "91ad535cddcb88de",
+      "title_tokens": "aeroporto milioni passeggeri raggiunge record venezia",
+      "all_tokens": "2026 aeroporto concretizzati importanti marchi milioni passeggeri progetti raggiunge record venezia",
+      "update_count": 0
+    },
+    {
+      "key": "533f7133912a1273",
+      "url_norm": "https://www.techmeme.com/270101/p6",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 13:00 CET",
+      "published_iso": "2027-01-01T13:00:00",
+      "title_orig": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
+      "title_it": "Una bozza della nuova legge cinese sull’intelligenza artificiale afferma che l’“intelligenza artificiale critica”, ovvero i sistemi che svolgono un ruolo fondamentale in più settori, saranno controllati dal governo (Huizhong Wu/Associated Press)",
+      "content_hash": "6e010debba3f4387",
+      "title_tokens": "across artificiale associated bozza china cinese controllati controlled critica critical draft fondamentale foundational government governo huizhong industries intelligenza law legge multiple ovvero press role ruolo serve settori sistemi sull svolgono systems",
+      "all_tokens": "across addressing affronta artificial artificiale associated bozza china cina cinese comprehensive controllati controlled critica critical dell draft fondamentale foundational friday globale government governo huizhong industries intelligence intelligenza law legge multiple ovvero press proposal proposta pubblicato released role ruolo serve settori sistemi sull svolgono systems uso venerdì",
       "update_count": 0
     }
   ]

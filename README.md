@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027
 ### «Trump aumenta i dazi automobilistici statunitensi sul Canada; Russia e Ucraina si scambiano altre centinaia di prigionieri mentre · Trump firma un disegno di legge che vieta l’importazione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2027-01-01 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Stop alla vendita di sigarette nel Regno Unito ai nati dopo il 2008](https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/stop-alla-vendita-di-sigarette-nel-regno-unito-ai-nati-dopo-il-2008_7fc233e3-31e5-4983-9423-d0afdfb94207.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Entra in vigore la legge approvata dal Parlamento lo scorso aprile
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Raúl Castro afferma che Cuba “supererà gli ostacoli” mentre Trump afferma che Castros potrebbe lasciare il Paese](https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2027-01-01 03:00 CET).
+  - 📌 **Sintesi:** Il presidente Trump afferma di aspettarsi che la famiglia Castro “lasci” Cuba e che “tutte le opzioni” rimangano sul tavolo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `💶 Macro & Finanza UE` [L'aeroporto di Venezia raggiunge il record di 13 milioni di passeggeri](https://www.ansa.it/sito/notizie/economia/2027/01/01/laeroporto-di-venezia-raggiunge-il-record-di-13-milioni-di-passeggeri_812356c1-ff4f-4ab2-9100-441da2b2c8fd.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Marchi, nel 2026 si sono concretizzati progetti importanti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🤖 IA & Frontiera Tech` [Una bozza della nuova legge cinese sull’intelligenza artificiale afferma che l’“intelligenza artificiale critica”, ovvero i sistemi che svolgono un ruolo fondamentale in più settori, saranno controllati dal governo (Huizhong Wu/Associated Press)](https://www.techmeme.com/270101/p6#a270101p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Huizhong Wu / Associated Press: Una bozza per la nuova legge cinese sull'intelligenza artificiale afferma che l'"intelligenza artificiale critica", ovvero i sistemi che svolgono un ruolo fondamentale in più settori, saranno controllati dal governo - La Cina ha pubblicato venerdì una bozza di proposta per una nuova legge globale che affronta l'uso dell'intelligenza artificiale...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2027-01-01 12:00 CET`_
