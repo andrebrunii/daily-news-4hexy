@@ -729,7 +729,11 @@
     "7d1685021550b081": "2027-01-01",
     "e4d4b3ce6de88143": "2027-01-01",
     "25ef7b5f877cbbd4": "2027-01-01",
-    "1df6dc79f9740015": "2027-01-01"
+    "1df6dc79f9740015": "2027-01-01",
+    "97cbcbf65a9d4860": "2027-01-01",
+    "14cad5e9559e88ac": "2027-01-01",
+    "dbd9889d27e785e2": "2027-01-01",
+    "7546fc8dd4750d82": "2027-01-01"
   },
   "stories": [
     {
@@ -9882,6 +9886,58 @@
       "content_hash": "89085629401071ad",
       "title_tokens": "americana china cina cuba depending dipendono drone droni intelligence nicaragua sistemi systems",
       "all_tokens": "against americana attacchi avana called china cina cuba definito dell democratici democrats depending dipendono drone droni dubbio havana intelligence messo minaccia missile missili nicaragua offensive offensivo ordered ordinato posed posta program programma questioned settimana sistemi strikes systems threat trump",
+      "update_count": 0
+    },
+    {
+      "key": "97cbcbf65a9d4860",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/channel-12-israele-in-massima-allerta-per-un-possibile-attacco-usa-a-iran_88d92ed7-110a-4209-ae28-55b1fd4d895f.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 21:00 CET",
+      "published_iso": "2027-01-01T21:00:00",
+      "title_orig": "Channel 12, 'Israele in massima allerta per un possibile attacco Usa a Iran'",
+      "title_it": "Channel 12, 'Israele in massima allerta per un possibile attacco Usa a Iran'",
+      "content_hash": "d664833e03daf1b8",
+      "title_tokens": "allerta attacco channel iran israele massima possibile usa",
+      "all_tokens": "allerta attacco channel iran israele massima possibile usa",
+      "update_count": 0
+    },
+    {
+      "key": "14cad5e9559e88ac",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 21:00 CET",
+      "published_iso": "2027-01-01T21:00:00",
+      "title_orig": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title_it": "Cuba afferma che i droni presi di mira negli attacchi statunitensi erano per uso “difensivo”.",
+      "content_hash": "5e6b0504fcad76ab",
+      "title_tokens": "attacchi cuba defensive difensivo drones droni erano mira presi statunitensi strikes targeted uso",
+      "all_tokens": "aerei aerial affermato attacchi capo complesso complex cuba defensive destinato difensivo drones droni erano fino head housed intended militare military mira naval navali nessuno none offensive offensivo ospitava presi statunitensi strikes targeted uso",
+      "update_count": 0
+    },
+    {
+      "key": "dbd9889d27e785e2",
+      "url_norm": "https://www.techmeme.com/270101/p12",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 21:00 CET",
+      "published_iso": "2027-01-01T21:00:00",
+      "title_orig": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge)",
+      "title_it": "Uno sguardo alle leggi statali sulla tecnologia che entreranno in vigore a gennaio, compresi i data center e i controlli dell'età a livello di sistema operativo in California e sulla sicurezza dell'intelligenza artificiale e sui feed dei bambini a New York (The Verge)",
+      "content_hash": "96b6672577d0fd92",
+      "title_tokens": "age artificiale bambini california center centers checks compresi controlli data dell effect entreranno età feed feeds gennaio including intelligenza january kids laws leggi level livello look operativo safety sguardo sicurezza sistema statali taking tech tecnologia verge vigore york",
+      "all_tokens": "age artificiale bambini california center centers checks compresi controlli data dell effect entreranno età feed feeds gennaio hazards health including intelligenza intese january kids laws leggi level limit limitare livello living look meant media mental mentale online operativo regole rischi rules safety salute sguardo sicurezza sistema social statali states sull taking tech tecnologia users utenti verge vigore vivono york",
+      "update_count": 0
+    },
+    {
+      "key": "7546fc8dd4750d82",
+      "url_norm": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 21:00 CET",
+      "published_iso": "2027-01-01T21:00:00",
+      "title_orig": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "title_it": "Vortici quantistici esotici possono essere modellati con bolle di sapone",
+      "content_hash": "b89a07e6ce8d488b",
+      "title_tokens": "bolle bubbles esotici exotic modeled modellati quantistici quantum sapone soap vortexes vortici",
+      "all_tokens": "behavior bolle bubbles comportamento corrisponde describing descrive esotici exotic flowing matches matematica math modeled modellati obstacle ostacolo past quantistici quantistico quantum sapone scorre soap solution soluzione vortexes vortici",
       "update_count": 0
     }
   ]
