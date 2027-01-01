@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027
 ### «Trump aumenta i dazi automobilistici statunitensi sul Canada; Russia e Ucraina si scambiano altre centinaia di prigionieri mentre · Trump firma un disegno di legge che vieta l’importazione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_16%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-20%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-80-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (20/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2027-01-01 16:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Gli attacchi israeliani uccidono 13 palestinesi a Gaza, dicono i soccorritori](https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Ci sono stati attacchi quasi quotidiani da quando il primo ministro israeliano Gadi Eisenkot è entrato in carica promettendo di porre fine al governo di Hamas.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Oltre 40 morti e decine di dispersi nella valanga su un villaggio nel Kashmir](https://www.ansa.it/sito/notizie/mondo/asia/2027/01/01/oltre-40-morti-e-decine-di-dispersi-nella-valanga-su-un-villaggio-nel-kashmir_18b182d0-1432-4141-b22c-45a41bf9cbb3.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-31 10:00 CET).
+  - 📌 **Sintesi:** Riprendono le operazioni di soccorso. Il bilancio delle vittime potrebbe aumentare
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `💻 Tecnologia & Cyber` [La Disney inaugura il nuovo anno con il trailer completo di Ahsoka S2](https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** "Ho avuto una visione. Ho visto dei, guerre e il lato oscuro."
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🤖 IA & Frontiera Tech` [Alcuni sviluppatori di data center statunitensi stanno offrendo pagamenti in contanti e "sconti" ai residenti per sostenere i loro progetti, oltre ad assumere "relatori locali" per convincerli (Zehra Munir/Financial Times)](https://www.techmeme.com/270101/p7#a270101p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Zehra Munir / Financial Times: Alcuni sviluppatori di data center statunitensi stanno offrendo pagamenti in contanti e "sconti" ai residenti per sostenere i loro progetti, oltre ad assumere "rapporti locali" per convincerli. I gruppi offrono sempre più assegni alle famiglie o portano i residenti sul libro paga come sostenitori
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2027-01-01 15:00 CET`_

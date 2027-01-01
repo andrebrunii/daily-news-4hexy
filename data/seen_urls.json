@@ -709,7 +709,11 @@
     "373e3f7d91fc8b83": "2027-01-01",
     "81ba2fba12fa9201": "2027-01-01",
     "438ae5459605ed1c": "2027-01-01",
-    "c83ab57f5cb69786": "2027-01-01"
+    "c83ab57f5cb69786": "2027-01-01",
+    "40fae0a22fdbfe3e": "2027-01-01",
+    "84e743ed644f153a": "2027-01-01",
+    "ee673a49cda446bb": "2027-01-01",
+    "4d0f620986a847d6": "2027-01-01"
   },
   "stories": [
     {
@@ -8112,15 +8116,15 @@
     {
       "key": "b3fae203ddff196f",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/india-valanga-su-villaggio-nel-kashmir-60-persone-potrebbero-essere-morte_de176cdb-c05a-4e7a-8b3e-5e9c9d08d330.html",
-      "date": "2026-12-31",
-      "published_at": "2026-12-31 10:00 CET",
-      "published_iso": "2026-12-31T10:00:00",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 16:00 CET",
+      "published_iso": "2027-01-01T16:00:00",
       "title_orig": "India, 'valanga su villaggio nel Kashmir, 60 persone potrebbero essere morte'",
-      "title_it": "India, 'valanga su villaggio nel Kashmir, 60 persone potrebbero essere morte'",
-      "content_hash": "9d06cbcc0b6c6c1a",
-      "title_tokens": "india kashmir morte persone potrebbero valanga villaggio",
-      "all_tokens": "agenzia citato dispersi fonti governatore india kashmir morte persone potrebbero pti valanga villaggio vittime",
-      "update_count": 0
+      "title_it": "Oltre 40 morti e decine di dispersi nella valanga su un villaggio nel Kashmir",
+      "content_hash": "3c8aa590ef70691a",
+      "title_tokens": "decine dispersi india kashmir morte morti persone potrebbero valanga villaggio",
+      "all_tokens": "agenzia aumentare bilancio citato decine dispersi fonti governatore india kashmir morte morti operazioni persone potrebbe potrebbero pti riprendono soccorso valanga villaggio vittime",
+      "update_count": 1
     },
     {
       "key": "aea94758166bf8fc",
@@ -9589,6 +9593,58 @@
       "content_hash": "939a203016cb42ec",
       "title_tokens": "byd causa china cinese competition concorrenza crescita debole dell growth intensificarsi intensifies posts registra sales sei six ultimi vendite weakest",
       "all_tokens": "abroad ampia aumento automakers automobilistiche barriere barriers broader byd case causa chiave china chinese cinese cinesi commerciali competition concorrenza crescita debole dell estero growth intensificando intensificarsi intensifies intensifying international internazionali key markets mercati minaccia posts push registra rising sales sei six source spinta sta threaten trade ultimi vendite weakest",
+      "update_count": 0
+    },
+    {
+      "key": "81ba2fba12fa9201",
+      "url_norm": "https://www.ilpost.it/2026/12/31/seconda-tregua-russia-ucraina",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 15:00 CET",
+      "published_iso": "2027-01-01T15:00:00",
+      "title_orig": "La Russia ha già violato la tregua di Capodanno",
+      "title_it": "La Russia ha già violato la tregua di Capodanno",
+      "content_hash": "13b76a44d9bbd645",
+      "title_tokens": "capodanno russia tregua violato",
+      "all_tokens": "700 bombardato capodanno città intanto kharkiv liberate persone prigionieri russia scambio tregua ucraina violato",
+      "update_count": 0
+    },
+    {
+      "key": "40fae0a22fdbfe3e",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 16:00 CET",
+      "published_iso": "2027-01-01T16:00:00",
+      "title_orig": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "title_it": "Gli attacchi israeliani uccidono 13 palestinesi a Gaza, dicono i soccorritori",
+      "content_hash": "17ff189b93d59f85",
+      "title_tokens": "attacchi gaza israeli israeliani kill palestinesi palestinians rescuers soccorritori strikes uccidono",
+      "all_tokens": "attacchi attacks carica daily eisenkot end entrato fine gadi gaza governo hamas israeli israeliani israeliano kill minister ministro near office palestinesi palestinians porre prime primo promettendo quando quasi quotidiani rescuers rule since soccorritori strikes uccidono vowing",
+      "update_count": 0
+    },
+    {
+      "key": "ee673a49cda446bb",
+      "url_norm": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 16:00 CET",
+      "published_iso": "2027-01-01T16:00:00",
+      "title_orig": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "title_it": "La Disney inaugura il nuovo anno con il trailer completo di Ahsoka S2",
+      "content_hash": "9bd0d65329b18bb5",
+      "title_tokens": "ahsoka completo disney full inaugura rings trailer",
+      "all_tokens": "ahsoka avuto completo dark disney full gods guerre inaugura lato oscuro rings saw side trailer vision visione visto wars",
+      "update_count": 0
+    },
+    {
+      "key": "4d0f620986a847d6",
+      "url_norm": "https://www.techmeme.com/270101/p7",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 16:00 CET",
+      "published_iso": "2027-01-01T16:00:00",
+      "title_orig": "Some US data center developers are offering cash payments and \"rebates\" to residents to back their projects, as well as hiring \"local liaisons\" to persuade them (Zehra Munir/Financial Times)",
+      "title_it": "Alcuni sviluppatori di data center statunitensi stanno offrendo pagamenti in contanti e \"sconti\" ai residenti per sostenere i loro progetti, oltre ad assumere \"relatori locali\" per convincerli (Zehra Munir/Financial Times)",
+      "content_hash": "7cc88b6627487266",
+      "title_tokens": "alcuni assumere cash center contanti convincerli data developers financial hiring liaisons local locali munir offering offrendo pagamenti payments persuade progetti projects rebates relatori residenti residents sconti sostenere stanno statunitensi sviluppatori times well zehra",
+      "all_tokens": "advocates alcuni assegni assumere bringing cash center cheques contanti convincerli data developers famiglie financial groups gruppi hiring households increasingly liaisons libro local locali munir offering offrendo offrono paga pagamenti payments payroll persuade portano progetti projects rapporti rebates relatori residenti residents sconti sostenere sostenitori stanno statunitensi sviluppatori times well zehra",
       "update_count": 0
     }
   ]
