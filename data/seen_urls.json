@@ -653,7 +653,11 @@
     "9ba3e8dde6e7d5c0": "2027-01-01",
     "6a213ec9e78bb08a": "2027-01-01",
     "29e32b3ba4a998bb": "2027-01-01",
-    "ecc4595199c089d0": "2027-01-01"
+    "ecc4595199c089d0": "2027-01-01",
+    "d960f395fc70c3da": "2027-01-01",
+    "f989710c2dbc899d": "2027-01-01",
+    "092cedfe195d0d74": "2027-01-01",
+    "250ab943630a1b29": "2027-01-01"
   },
   "stories": [
     {
@@ -8818,6 +8822,71 @@
       "content_hash": "09deb567af6aee1a",
       "title_tokens": "cos foolish insensato rischio risk",
       "all_tokens": "banali better cambiano capire changing cos ecco essi everybody foolish here insensato life migliore modo radically radicalmente rischi rischio risk risks siano trivial understand valutano vita weighs whether",
+      "update_count": 0
+    },
+    {
+      "key": "9ba3e8dde6e7d5c0",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 01:00 CET",
+      "published_iso": "2027-01-01T01:00:00",
+      "title_orig": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "title_it": "Trump aumenta i dazi automobilistici statunitensi sul Canada nell’escalation della guerra commerciale",
+      "content_hash": "5fcf5a0a50951c7d",
+      "title_tokens": "aumenta auto automobilistici canada commerciale dazi escalation guerra nell raises statunitensi tariffs trade trump war",
+      "all_tokens": "affermano america aumenta auto automobilistici automobilistico automotive behind canada china cina commerciale dazi disrupt escalation esperti experts grande guerra imposte largest levies mondo nell nord north potrebbero raises sconvolgere second sector settore statunitensi tariffs trade trump war world",
+      "update_count": 0
+    },
+    {
+      "key": "d960f395fc70c3da",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 02:00 CET",
+      "published_iso": "2027-01-01T02:00:00",
+      "title_orig": "Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada'",
+      "title_it": "Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada'",
+      "content_hash": "56fb63027987919d",
+      "title_tokens": "auto canada carney componenti dazi ingiustificati usa",
+      "all_tokens": "applicati auto canada carney componenti danneggerebbero dazi ingiustificati intero nordamericano ottawa premier settore usa",
+      "update_count": 0
+    },
+    {
+      "key": "f989710c2dbc899d",
+      "url_norm": "https://it.euronews.com/2026/12/31/discorso-di-fine-anno-del-presidente-mattarella-un-monito-contro-guerre-nuovo-colonialismo",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 02:00 CET",
+      "published_iso": "2027-01-01T02:00:00",
+      "title_orig": "Discorso di fine anno del presidente Mattarella: un monito contro guerre, nuovo colonialismo e odio",
+      "title_it": "Discorso di fine anno del presidente Mattarella: un monito contro guerre, nuovo colonialismo e odio",
+      "content_hash": "91968c44146b6c45",
+      "title_tokens": "colonialismo discorso fine guerre mattarella monito odio presidente",
+      "all_tokens": "busti colonialismo denunciato detto dicembre discorso esiste fine galleria guerre mattarella monito odio pace parlando piedi politiche potenza presidente quirinale rischio rispetto ritorno sergio televisivo tradizionale vita",
+      "update_count": 0
+    },
+    {
+      "key": "092cedfe195d0d74",
+      "url_norm": "https://www.techmeme.com/261231/p23",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 02:00 CET",
+      "published_iso": "2027-01-01T02:00:00",
+      "title_orig": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
+      "title_it": "Tesla mostra video di robot umanoidi Optimus Gen 3 che giocano a calcio, spostano un divano e smistano la spesa, e afferma che correvano in modo autonomo, senza teleoperazione (John Koetsier/Forbes)",
+      "content_hash": "18cb637a22b0eda9",
+      "title_tokens": "autonomo autonomously calcio correvano divano forbes gen giocano groceries humanoid john koetsier modo mostra moving optimus playing ran robot robots shows smistano soccer sofa sorting spesa spostano teleoperation teleoperazione tesla umanoidi video videos without",
+      "all_tokens": "artificiale autonomo autonomously calcio correvano corrono dall divano esperienza experience finally finalmente forbes gen generata generated giocano groceries humanoid intelligenza john koetsier learn modo mondo mostra mostrato moving optimus playing ran robot robots saperne showed shows smistano soccer sofa sorting spesa spostano teleoperation teleoperazione tesla umanoidi video videos vocale voice without world",
+      "update_count": 0
+    },
+    {
+      "key": "250ab943630a1b29",
+      "url_norm": "https://www.nature.com/articles/s41586-026-11564-7",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 02:00 CET",
+      "published_iso": "2027-01-01T02:00:00",
+      "title_orig": "Defective human somitogenesis in the absence of HOX genes",
+      "title_it": "Somitogenesi umana difettosa in assenza di geni HOX",
+      "content_hash": "d82892b57e6c2594",
+      "title_tokens": "absence assenza defective difettosa genes geni hox human somitogenesi somitogenesis umana",
+      "all_tokens": "absence assenza defective difettosa genes geni hox human somitogenesi somitogenesis umana",
       "update_count": 0
     }
   ]

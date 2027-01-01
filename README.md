@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027
 ### «Trump aumenta i dazi automobilistici statunitensi sul Canada; Russia e Ucraina si scambiano altre centinaia di prigionieri mentre · La FCC autorizza Starcloud, supportata da Nvidia, a schierare fino»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2027-01-01 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada'](https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Premier di Ottawa: 'Se applicati danneggerebbero l'intero settore nordamericano'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇪🇺 Cronaca Europea` [Discorso di fine anno del presidente Mattarella: un monito contro guerre, nuovo colonialismo e odio](https://it.euronews.com/2026/12/31/discorso-di-fine-anno-del-presidente-mattarella-un-monito-contro-guerre-nuovo-colonialismo)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Nel tradizionale discorso televisivo del 31 dicembre Sergio Mattarella ha denunciato il ritorno delle politiche di potenza e il rischio di un nuovo colonialismo. "La pace non esiste senza rispetto della vita" ha detto parlando in piedi dalla Galleria dei Busti del Quirinale
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [Tesla mostra video di robot umanoidi Optimus Gen 3 che giocano a calcio, spostano un divano e smistano la spesa, e afferma che correvano in modo autonomo, senza teleoperazione (John Koetsier/Forbes)](https://www.techmeme.com/261231/p23#a261231p23)** — *(Techmeme)*
+  - 📌 **Sintesi:** John Koetsier / Forbes: Tesla mostra video di robot umanoidi Optimus Gen 3 che giocano a calcio, spostano un divano e smistano la spesa e afferma che corrono in modo autonomo, senza teleoperazione: questa esperienza vocale è generata dall'intelligenza artificiale. Saperne di più. … Tesla ha finalmente mostrato al mondo l’Optimus Gen 3 oggi…
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` [Somitogenesi umana difettosa in assenza di geni HOX](https://www.nature.com/articles/s41586-026-11564-7)** — *(Nature Research)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2027-01-01 01:00 CET`_
