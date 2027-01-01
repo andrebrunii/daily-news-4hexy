@@ -725,7 +725,11 @@
     "039322706de9d3fb": "2027-01-01",
     "eecd68615e2ad935": "2027-01-01",
     "0164d81471a84bdb": "2027-01-01",
-    "d510feb130f2eb03": "2027-01-01"
+    "d510feb130f2eb03": "2027-01-01",
+    "7d1685021550b081": "2027-01-01",
+    "e4d4b3ce6de88143": "2027-01-01",
+    "25ef7b5f877cbbd4": "2027-01-01",
+    "1df6dc79f9740015": "2027-01-01"
   },
   "stories": [
     {
@@ -9813,6 +9817,71 @@
       "content_hash": "b5241de37fa71e35",
       "title_tokens": "2024 2026 alcuni anthropic artefatti artifact aver cases chat claude condiviso data dati december dicembre erroneamente giugno june location mistakenly mobile plus posizione progetti project shared sift support supporto titles titoli",
       "all_tokens": "2024 2026 account accounts alcuni anthropic artefatti artifact aver cases chat claude condiviso data dati december detect dicembre discovered erroneamente fake falsi fornitore fraud frodi giugno inviato involontariamente june location mistakenly mobile plus posizione progetti project recentemente recently rilevare scoperto sent shared sift support supporto titles titoli unintentionally utilizziamo vendor",
+      "update_count": 0
+    },
+    {
+      "key": "039322706de9d3fb",
+      "url_norm": "https://www.ilsole24ore.com/art/rincari-2027-pedaggi-sigarette-ajmetk2c",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 19:00 CET",
+      "published_iso": "2027-01-01T19:00:00",
+      "title_orig": "Rincari 2027: aumenti dettagliati per pedaggi autostradali, accise sul tabacco e tariffe telefoniche",
+      "title_it": "Rincari 2027: aumenti dettagliati per pedaggi autostradali, accise sul tabacco e tariffe telefoniche",
+      "content_hash": "0cf1ce06e27009b9",
+      "title_tokens": "2027 accise aumenti autostradali dettagliati pedaggi rincari tabacco tariffe telefoniche",
+      "all_tokens": "2027 accise adeguamento aumenti autostradali dell dettagliati economia finanze gennaio infrastrutture intesa ministero pedaggi primo rincari rincaro scatta stabilito tabacco tariffe telefoniche trasporti",
+      "update_count": 0
+    },
+    {
+      "key": "7d1685021550b081",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/gb-ritirato-il-personale-dellambasciata-in-iran-per-motivi-di-sicurezza_65e82283-0aa2-4316-bc91-f640bea9078e.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 20:00 CET",
+      "published_iso": "2027-01-01T20:00:00",
+      "title_orig": "Gb, 'ritirato il personale dell'ambasciata in Iran per motivi di sicurezza'",
+      "title_it": "Gb, 'ritirato il personale dell'ambasciata in Iran per motivi di sicurezza'",
+      "content_hash": "866e4d94f4637bb0",
+      "title_tokens": "ambasciata dell iran motivi personale ritirato sicurezza",
+      "all_tokens": "ambasciata continuerà dell diplomatica iran motivi operare personale remoto ritirato sede sicurezza",
+      "update_count": 0
+    },
+    {
+      "key": "e4d4b3ce6de88143",
+      "url_norm": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 20:00 CET",
+      "published_iso": "2027-01-01T20:00:00",
+      "title_orig": "Inside Havana shipyard targeted by US strikes",
+      "title_it": "All'interno del cantiere navale dell'Avana preso di mira dagli attacchi statunitensi",
+      "content_hash": "d0d0523d454486c5",
+      "title_tokens": "attacchi avana cantiere dell havana inside interno mira navale preso shipyard statunitensi strikes targeted",
+      "all_tokens": "attacchi attacco avana bbc cantiere correspondent corrispondente cuban cubano days dell destroyed distrutti facility grant havana inside interno militare military mira naval navale preso sees shipyard statunitense statunitensi strike strikes struttura targeted vede",
+      "update_count": 0
+    },
+    {
+      "key": "25ef7b5f877cbbd4",
+      "url_norm": "https://www.techmeme.com/270101/p11",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 20:00 CET",
+      "published_iso": "2027-01-01T20:00:00",
+      "title_orig": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)",
+      "title_it": "Plaud, la startup di acquisizione di appunti con intelligenza artificiale, afferma che un attore non autorizzato ha avuto accesso alle registrazioni, alle trascrizioni e ai riepiloghi dell'intelligenza artificiale di alcuni clienti in una violazione scoperta il 15 dicembre (Cheyenne MacDonald/Engadget)",
+      "content_hash": "0e0cc124dd2801a8",
+      "title_tokens": "accessed accesso acquisizione actor alcuni appunti artificiale attore autorizzato avuto breach cheyenne clienti customers dec dell dicembre discovered engadget intelligenza macdonald notetaking plaud recordings registrazioni riepiloghi scoperta startup summaries transcriptions trascrizioni unauthorized violazione",
+      "all_tokens": "accessed accesso acquisizione actor affected affermato alcuni appunti artificiale attore autorizzato avuto avvisando breach cheyenne clienti company customers dec dell dicembre discovered email engadget intelligenza interessati keep macdonald mail notetaking notifying passo plaud recordings registrazioni resta riepiloghi scoperta società sta startup summaries tramite transcriptions trascrizioni unauthorized violazione",
+      "update_count": 0
+    },
+    {
+      "key": "1df6dc79f9740015",
+      "url_norm": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 20:00 CET",
+      "published_iso": "2027-01-01T20:00:00",
+      "title_orig": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "title_it": "Cuba e Nicaragua dipendono dalla Cina per i sistemi di droni, afferma l’intelligence americana",
+      "content_hash": "89085629401071ad",
+      "title_tokens": "americana china cina cuba depending dipendono drone droni intelligence nicaragua sistemi systems",
+      "all_tokens": "against americana attacchi avana called china cina cuba definito dell democratici democrats depending dipendono drone droni dubbio havana intelligence messo minaccia missile missili nicaragua offensive offensivo ordered ordinato posed posta program programma questioned settimana sistemi strikes systems threat trump",
       "update_count": 0
     }
   ]
