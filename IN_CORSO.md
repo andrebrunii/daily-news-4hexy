@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-23-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `19:00 CET` — Ricerca Oraria (23/23)
+_Aggiornamento registrato il `2027-01-01 19:00 CET`_
+
+- **[1] `📈 Economia & Mercati` `🔄 AGGIORNAMENTO` [Rincari 2027: aumenti dettagliati per pedaggi autostradali, accise sul tabacco e tariffe telefoniche](https://www.ilsole24ore.com/art/rincari-2027-pedaggi-sigarette-AJmEtK2C)** — *(Il Sole 24 Ore)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2027-01-01 11:00 CET).
+  - 📌 **Sintesi:** Scatta dal primo gennaio l’adeguamento dei pedaggi autostradali. Il rincaro stabilito dal ministero delle Infrastrutture e dei Trasporti, d’intesa con il ministero dell’Economia e delle Finanze è del 2,1%. Si...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Ex ambasciatore cubano, 'i Castro preferirebbero morire piuttosto che lasciare Cuba'](https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/ex-ambasciatore-cubano-i-castro-preferirebbero-morire-piuttosto-che-lasciare-cuba_30bad366-08fc-472b-9a07-d9cbc8cf385f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Carlos Alzugaray al Nyt , 'escludo la possibilità di un esilio negoziato con gli Usa'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `💻 Tecnologia & Cyber` [I detriti batterici possono resettare gli orologi interni delle cellule](https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Cellule diverse rispondono in modo diverso e non sappiamo cosa media l'effetto.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🤖 IA & Frontiera Tech` [Anthropic afferma di aver erroneamente condiviso i titoli della chat, dei progetti e degli artefatti di Claude con Sift da giugno 2024 a dicembre 2026, oltre ai dati sulla posizione mobile in alcuni casi (supporto Claude)](https://www.techmeme.com/270101/p10#a270101p10)** — *(Techmeme)*
+  - 📌 **Sintesi:** Supporto Claude: Anthropic afferma di aver erroneamente condiviso i titoli di chat, progetti e artefatti di Claude con Sift da giugno 2024 a dicembre 2026, oltre ai dati sulla posizione mobile in alcuni casi. Recentemente abbiamo scoperto di aver inviato involontariamente titoli di chat, progetti e artefatti a Sift, un fornitore che utilizziamo per rilevare account falsi e frodi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
 _Aggiornamento registrato il `2027-01-01 18:00 CET`_
