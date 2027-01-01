@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027
 ### «Trump aumenta i dazi automobilistici statunitensi sul Canada; Russia e Ucraina si scambiano altre centinaia di prigionieri mentre · Trump firma un disegno di legge che vieta l’importazione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2027-01-01 14:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Sedici Capodanni per gli astronauti a bordo dell'Iss](https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/sedici-capodanni-per-gli-astronauti-a-bordo-delliss_130b176f-0ad3-4abb-b5ed-e80ef725a6ee.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ma per l'equipaggio solo un brindisi ufficiale secondo l'ora di Greenwich
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🇮🇹 Italia & Esteri` [A Cuba non c’è un’altra Delcy Rodríguez](https://www.ilpost.it/2026/12/31/cambio-regime-cuba-delcy-rodriguez-stati-uniti/)** — *(Il Post)*
+  - 📌 **Sintesi:** Gli Stati Uniti vorrebbero replicare il "modello Venezuela", ma non trovano un leader disposto a fare i loro interessi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `💻 Tecnologia & Cyber` [Il grande anno dell’intelligenza artificiale fisica è arrivato con segnali di allarme di un possibile rallentamento](https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Le tendenze dell’intelligenza artificiale fisica da tenere d’occhio stanno rifacendo le catene di approvvigionamento del lavoro, della guerra e della robotica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `💶 Macro & Finanza UE` [Venticinque anni con l'euro, cemento dell'integrazione europea e faro per l'Ue](https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Un quarto di secolo nell'anno più pericoloso per il futuro comune dei Ventisette
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2027-01-01 13:00 CET`_

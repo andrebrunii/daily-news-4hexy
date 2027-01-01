@@ -701,7 +701,11 @@
     "b708a6583e24d155": "2027-01-01",
     "240093d7b1cbc52a": "2027-01-01",
     "84361bb4566b16b9": "2027-01-01",
-    "533f7133912a1273": "2027-01-01"
+    "533f7133912a1273": "2027-01-01",
+    "1155cb310d5f1999": "2027-01-01",
+    "d66c03eb5a6b8703": "2027-01-01",
+    "77ac06397e3e725b": "2027-01-01",
+    "f0687f76180901f7": "2027-01-01"
   },
   "stories": [
     {
@@ -9490,6 +9494,58 @@
       "content_hash": "6e010debba3f4387",
       "title_tokens": "across artificiale associated bozza china cinese controllati controlled critica critical draft fondamentale foundational government governo huizhong industries intelligenza law legge multiple ovvero press role ruolo serve settori sistemi sull svolgono systems",
       "all_tokens": "across addressing affronta artificial artificiale associated bozza china cina cinese comprehensive controllati controlled critica critical dell draft fondamentale foundational friday globale government governo huizhong industries intelligence intelligenza law legge multiple ovvero press proposal proposta pubblicato released role ruolo serve settori sistemi sull svolgono systems uso venerdì",
+      "update_count": 0
+    },
+    {
+      "key": "1155cb310d5f1999",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/sedici-capodanni-per-gli-astronauti-a-bordo-delliss_130b176f-0ad3-4abb-b5ed-e80ef725a6ee.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 14:00 CET",
+      "published_iso": "2027-01-01T14:00:00",
+      "title_orig": "Sedici Capodanni per gli astronauti a bordo dell'Iss",
+      "title_it": "Sedici Capodanni per gli astronauti a bordo dell'Iss",
+      "content_hash": "02688bbe91f3a45a",
+      "title_tokens": "astronauti bordo capodanni dell iss sedici",
+      "all_tokens": "astronauti bordo brindisi capodanni dell equipaggio greenwich iss sedici ufficiale",
+      "update_count": 0
+    },
+    {
+      "key": "d66c03eb5a6b8703",
+      "url_norm": "https://www.ilpost.it/2026/12/31/cambio-regime-cuba-delcy-rodriguez-stati-uniti",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 14:00 CET",
+      "published_iso": "2027-01-01T14:00:00",
+      "title_orig": "A Cuba non c’è un’altra Delcy Rodríguez",
+      "title_it": "A Cuba non c’è un’altra Delcy Rodríguez",
+      "content_hash": "e0d91f54dd8a8fdf",
+      "title_tokens": "cuba delcy rodríguez",
+      "all_tokens": "cuba delcy disposto fare interessi leader modello replicare rodríguez trovano uniti venezuela vorrebbero",
+      "update_count": 0
+    },
+    {
+      "key": "77ac06397e3e725b",
+      "url_norm": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 14:00 CET",
+      "published_iso": "2027-01-01T14:00:00",
+      "title_orig": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "title_it": "Il grande anno dell’intelligenza artificiale fisica è arrivato con segnali di allarme di un possibile rallentamento",
+      "content_hash": "b1a322254dae1920",
+      "title_tokens": "allarme arrivato artificiale big came dell fisica grande intelligenza physical possibile possible rallentamento segnali signs slowdown warning",
+      "all_tokens": "allarme approvvigionamento arrivato artificiale big came catene chains dell fisica grande guerra intelligenza lavoro occhio physical possibile possible rallentamento remaking rifacendo robotica robotics segnali signs slowdown stanno supply tendenze tenere trends war warning watch work",
+      "update_count": 0
+    },
+    {
+      "key": "f0687f76180901f7",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 14:00 CET",
+      "published_iso": "2027-01-01T14:00:00",
+      "title_orig": "Venticinque anni con l'euro, cemento dell'integrazione europea e faro per l'Ue",
+      "title_it": "Venticinque anni con l'euro, cemento dell'integrazione europea e faro per l'Ue",
+      "content_hash": "830283cc004a37c6",
+      "title_tokens": "cemento dell euro europea faro integrazione venticinque",
+      "all_tokens": "cemento comune dell euro europea faro futuro integrazione nell pericoloso quarto secolo venticinque ventisette",
       "update_count": 0
     }
   ]
