@@ -649,7 +649,11 @@
     "4ac5d6135146c570": "2027-01-01",
     "0ebcf61d5873bf06": "2027-01-01",
     "131cef11bab09f8a": "2027-01-01",
-    "0972489b14ba985e": "2027-01-01"
+    "0972489b14ba985e": "2027-01-01",
+    "9ba3e8dde6e7d5c0": "2027-01-01",
+    "6a213ec9e78bb08a": "2027-01-01",
+    "29e32b3ba4a998bb": "2027-01-01",
+    "ecc4595199c089d0": "2027-01-01"
   },
   "stories": [
     {
@@ -8742,14 +8746,14 @@
       "key": "0ebcf61d5873bf06",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/31/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada_1a832072-c8d2-4ca2-a724-3f67de13de0e.html",
       "date": "2027-01-01",
-      "published_at": "2027-01-01 00:00 CET",
-      "published_iso": "2027-01-01T00:00:00",
+      "published_at": "2027-01-01 01:00 CET",
+      "published_iso": "2027-01-01T01:00:00",
       "title_orig": "Trump rialza al 35% i dazi su auto e componentistica dal Canada",
-      "title_it": "Trump rialza al 35% i dazi su auto e componentistica dal Canada",
-      "content_hash": "f256720c21a3319f",
-      "title_tokens": "auto canada componentistica dazi rialza trump",
-      "all_tokens": "aumentate auto canada componentistica dazi previste rialza rispetto tariffe trump",
-      "update_count": 0
+      "title_it": "Trump aumenta i dazi automobilistici statunitensi sul Canada nell’escalation della guerra commerciale",
+      "content_hash": "5fcf5a0a50951c7d",
+      "title_tokens": "aumenta auto automobilistici canada commerciale componentistica dazi escalation guerra nell raises rialza statunitensi tariffs trade trump war",
+      "all_tokens": "affermano america aumenta aumentate auto automobilistici automobilistico automotive behind canada china cina commerciale componentistica dazi disrupt escalation esperti experts grande guerra imposte largest levies mondo nell nord north potrebbero previste raises rialza rispetto sconvolgere second sector settore statunitensi tariffe tariffs trade trump war world",
+      "update_count": 1
     },
     {
       "key": "131cef11bab09f8a",
@@ -8762,6 +8766,58 @@
       "content_hash": "2a92fe617da4edba",
       "title_tokens": "gatorville",
       "all_tokens": "adolescenza aeon beyond bodhi bond brother colorado desert deserto enters entra fratellino gatorville guarda high legame lei life lily little mutevole nell ponder riflettono shifting teens video vita watch",
+      "update_count": 0
+    },
+    {
+      "key": "0972489b14ba985e",
+      "url_norm": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 00:00 CET",
+      "published_iso": "2027-01-01T00:00:00",
+      "title_orig": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+      "title_it": "Trump sceglie il capo dell’EPA Lee Zeldin per fungere da ambasciatore delle Nazioni Unite",
+      "content_hash": "9b1d491423402855",
+      "title_tokens": "acting ambasciatore ambassador boss capo dell epa fungere lee nazioni sceglie taps trump unite zeldin",
+      "all_tokens": "2025 acting administrator affairs affari ambasciatore ambassador amministratore boss camera capo commissione committee congressman congresso dell epa esteri foreign former fungere gennaio house january lee membro nazioni prestato sceglie served servizio since taps trump unite york zeldin",
+      "update_count": 0
+    },
+    {
+      "key": "6a213ec9e78bb08a",
+      "url_norm": "https://www.ilpost.it/2026/12/30/cosa-centra-taiwan-con-cuba",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 01:00 CET",
+      "published_iso": "2027-01-01T01:00:00",
+      "title_orig": "Cosa c’entra Taiwan con Cuba",
+      "title_it": "Cosa c’entra Taiwan con Cuba",
+      "content_hash": "bc617f0a6fb781f3",
+      "title_tokens": "cosa cuba entra taiwan",
+      "all_tokens": "bombardamento cinese cosa cuba entra fare gioco jinping lunedì potrebbe presidente statunitense taiwan",
+      "update_count": 0
+    },
+    {
+      "key": "29e32b3ba4a998bb",
+      "url_norm": "https://www.techmeme.com/261231/p24",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 01:00 CET",
+      "published_iso": "2027-01-01T01:00:00",
+      "title_orig": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+      "title_it": "Come Google Labs, l'unità sperimentale dietro Gemini Notebook, Flow e l'agente CC per l'intelligenza artificiale domestica, utilizza piccoli team e rapidi spostamenti per cercare il suo prossimo successo di intelligenza artificiale (Bloomberg)",
+      "content_hash": "c59a531ecdddacb3",
+      "title_tokens": "agent agente artificiale behind bloomberg cercare dietro domestica experimental flow gemini google hit household intelligenza labs notebook piccoli pivots prossimo quick rapidi seek small sperimentale spostamenti successo team teams unit unità uses utilizza",
+      "all_tokens": "agent agente artificiale behind bloomberg cercare dietro domestica emails executive experimental flow gemini google himself hit household intelligenza inviarsi labs late mail night notebook notte pensieri piccoli pivots product promemoria prossimo quick rambling rapidi reminders sconclusionati seek send senior simon small solito sperimentale spostamenti successo tarda team teams thoughts tokumine unit unità used uses utilizza",
+      "update_count": 0
+    },
+    {
+      "key": "ecc4595199c089d0",
+      "url_norm": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 01:00 CET",
+      "published_iso": "2027-01-01T01:00:00",
+      "title_orig": "What is a non-foolish risk?",
+      "title_it": "Cos’è un rischio non insensato?",
+      "content_hash": "09deb567af6aee1a",
+      "title_tokens": "cos foolish insensato rischio risk",
+      "all_tokens": "banali better cambiano capire changing cos ecco essi everybody foolish here insensato life migliore modo radically radicalmente rischi rischio risk risks siano trivial understand valutano vita weighs whether",
       "update_count": 0
     }
   ]

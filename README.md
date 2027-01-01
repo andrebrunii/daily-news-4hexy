@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027
-### «Russia e Ucraina si scambiano altre centinaia di prigionieri mentre; Trump: 'Lavoriamo all'evacuazione degli americani da Cuba · La FCC autorizza Starcloud, supportata da Nvidia, a schierare fino»
+### «Trump aumenta i dazi automobilistici statunitensi sul Canada; Russia e Ucraina si scambiano altre centinaia di prigionieri mentre · La FCC autorizza Starcloud, supportata da Nvidia, a schierare fino»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2027-01-01 01:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Trump aumenta i dazi automobilistici statunitensi sul Canada nell’escalation della guerra commerciale](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2027-01-01 00:00 CET).
+  - 📌 **Sintesi:** Gli esperti affermano che le imposte potrebbero sconvolgere il settore automobilistico del Nord America, il secondo più grande al mondo dopo la Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🇮🇹 Italia & Esteri` [Cosa c’entra Taiwan con Cuba](https://www.ilpost.it/2026/12/30/cosa-centra-taiwan-con-cuba/)** — *(Il Post)*
+  - 📌 **Sintesi:** E perché il bombardamento statunitense di lunedì potrebbe fare il gioco del presidente cinese Xi Jinping
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Come Google Labs, l'unità sperimentale dietro Gemini Notebook, Flow e l'agente CC per l'intelligenza artificiale domestica, utilizza piccoli team e rapidi spostamenti per cercare il suo prossimo successo di intelligenza artificiale (Bloomberg)](https://www.techmeme.com/261231/p24#a261231p24)** — *(Techmeme)*
+  - 📌 **Sintesi:** Bloomberg: Come Google Labs, l'unità sperimentale dietro Gemini Notebook, Flow e l'agente CC per l'intelligenza artificiale domestica, utilizza piccoli team e rapidi spostamenti per cercare il suo prossimo successo di intelligenza artificiale: Simon Tokumine, un senior product executive di Google, era solito inviarsi e-mail a tarda notte con promemoria e pensieri sconclusionati.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🏛️ Filosofia & Idee` [Cos’è un rischio non insensato?](https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Tutti valutano i rischi, siano essi banali o quelli che cambiano la vita. Ecco un modo radicalmente migliore per capire cos’è il rischio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2027-01-01 00:00 CET`_
