@@ -677,7 +677,11 @@
     "e215bc6a1d98e1e4": "2027-01-01",
     "706e5751e7b30d58": "2027-01-01",
     "ea9447d498680176": "2027-01-01",
-    "251bf6d5869636cf": "2027-01-01"
+    "251bf6d5869636cf": "2027-01-01",
+    "ec9531eff7b58b20": "2027-01-01",
+    "c043a64c48f27b90": "2027-01-01",
+    "1785b9299440b15e": "2027-01-01",
+    "f6e10d4f459c97b9": "2027-01-01"
   },
   "stories": [
     {
@@ -9154,6 +9158,71 @@
       "content_hash": "5dc02bc0f0df5aeb",
       "title_tokens": "add aggiungere analisi analysis app asked built chiesto codifica coding creato curb distillation distillazione esecuzioni fictional fittizia frenare lesswrong monitoraggio nessuna none opus runs telemetria telemetry tracking user utenti zhong ziqian",
       "all_tokens": "add aggiungere aiutare analisi analysis app asked built chiesto codifica coding collection combat combattere configurazione creato curb distillation distillazione esecuzioni fictional fittizia frenare help impalcatura information informazioni lesswrong monitoraggio nessuna none opus raccolta runs scaffold setup sull telemetria telemetry tracciamento tracking user utente utenti zhong ziqian",
+      "update_count": 0
+    },
+    {
+      "key": "ea9447d498680176",
+      "url_norm": "https://bigthink.com/series/full-interview/longevity-science-steele",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 07:00 CET",
+      "published_iso": "2027-01-01T07:00:00",
+      "title_orig": "Your risk of death doubles every 8 years",
+      "title_it": "Il rischio di morte raddoppia ogni 8 anni",
+      "content_hash": "a1caabd934618c7e",
+      "title_tokens": "death doubles every morte raddoppia rischio risk your",
+      "all_tokens": "000 90s age ageless alcuni andrew author autore chance circa closer contrast contrasto death doubles drew dying età every fish fisica flat getting giant giganti longevity longevità morire morte older pesci physics portato possibilità quest raddoppia raggiunge reaches rimane rischio risk salamanders salamandre science scienza stabile stays steele tartarughe tortoises tuttavia vicino without your",
+      "update_count": 0
+    },
+    {
+      "key": "ec9531eff7b58b20",
+      "url_norm": "https://www.ilpost.it/2026/12/31/prime-foto-2027-capodanno",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 08:00 CET",
+      "published_iso": "2027-01-01T08:00:00",
+      "title_orig": "Le prime foto del 2027",
+      "title_it": "Le prime foto del 2027",
+      "content_hash": "e46ed14a50220820",
+      "title_tokens": "2027 foto prime",
+      "all_tokens": "2027 capodanno cioè festeggiato foto mondo paesi prime vari",
+      "update_count": 0
+    },
+    {
+      "key": "c043a64c48f27b90",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 08:00 CET",
+      "published_iso": "2027-01-01T08:00:00",
+      "title_orig": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "title_it": "L'attore Kiefer Sutherland è accusato di presunta aggressione all'autista di Uber",
+      "content_hash": "d3c408fda900db55",
+      "title_tokens": "accusato actor aggressione alleged assault attore autista charges driver facing kiefer presunta sutherland uber",
+      "all_tokens": "accusato accuse acting actor aggressione agito allegations alleged arguing assault attore autista charges defence denied difesa driver facing hollywood incident incidente kiefer legittima negato nell precedentemente presunta previously self sostenendo sutherland uber",
+      "update_count": 0
+    },
+    {
+      "key": "1785b9299440b15e",
+      "url_norm": "https://bigthink.com/starts-with-a-bang/er-epr",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 08:00 CET",
+      "published_iso": "2027-01-01T08:00:00",
+      "title_orig": "Ask Ethan: What would it mean if ER=EPR were true?",
+      "title_it": "Chiedi a Ethan: cosa significherebbe se ER=EPR fosse vero?",
+      "content_hash": "d5a13e2184075419",
+      "title_tokens": "ask chiedi cosa epr ethan fosse mean significherebbe true vero",
+      "all_tokens": "1915 1930s apparentemente articoli ask assalto author autore both chiedi complessiva correlate cosa curvatura curvature determina determines dove due einstein entrambi epr ethan fabric fact fisica forth fosse general generale gravity gravità lead legate linked mean mondo overall papers physics prendendo presentata principale reinterpreted reinterpretò relativity relatività revolutions rivoluzioni scientific scientifici seemingly significherebbe spacetime spatial spaziale spaziotempo stavano storm taking tessuto true unrelated vero world",
+      "update_count": 0
+    },
+    {
+      "key": "f6e10d4f459c97b9",
+      "url_norm": "https://www.techmeme.com/270101/p3",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 08:00 CET",
+      "published_iso": "2027-01-01T08:00:00",
+      "title_orig": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+      "title_it": "Trump firma un disegno di legge che vieta l’importazione, la produzione e la vendita di automobili e tecnologie automobilistiche come l’intelligenza artificiale legate a Cina, Russia, Iran o Corea del Nord, per almeno 15 anni (Collin Binkley/Associated Press)",
+      "content_hash": "44592caac77a9d9b",
+      "title_tokens": "almeno artificiale associated automobili automobilistiche automotive banning bill binkley cars china cina collin corea disegno firma importazione imports intelligenza iran korea least legate legge like nord north press production produzione russia sales signs tech tecnologie tied trump vendita vieta",
+      "all_tokens": "almeno artificiale associated automobili automobilistiche automotive ban banning bill binkley cars china chinese cina cinesi collin corea disegno donald firma firmato importazione importazioni imports intelligenza iran korea least legate legge like nord north president presidente press production produzione russia sales signed signs states tech tecnologie tied trump united uniti vehicles veicoli vendita vieta vieterà",
       "update_count": 0
     }
   ]

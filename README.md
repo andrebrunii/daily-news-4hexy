@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027
-### «Trump aumenta i dazi automobilistici statunitensi sul Canada; Russia e Ucraina si scambiano altre centinaia di prigionieri mentre · DNI Jay Clayton afferma che i firmatari dell'accordo sull'IA»
+### «Trump aumenta i dazi automobilistici statunitensi sul Canada; Russia e Ucraina si scambiano altre centinaia di prigionieri mentre · Trump firma un disegno di legge che vieta l’importazione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2027-01-01 08:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Le prime foto del 2027](https://www.ilpost.it/2026/12/31/prime-foto-2027-capodanno/)** — *(Il Post)*
+  - 📌 **Sintesi:** Cioè quelle di chi ha già festeggiato il Capodanno, da vari paesi del mondo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌐 Scacchiere Globale` [L'attore Kiefer Sutherland è accusato di presunta aggressione all'autista di Uber](https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Sutherland aveva precedentemente negato le accuse, sostenendo che aveva agito per legittima difesa nell'incidente di Hollywood.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [Chiedi a Ethan: cosa significherebbe se ER=EPR fosse vero?](https://bigthink.com/starts-with-a-bang/er-epr/)** — *(Big Think)*
+  - 📌 **Sintesi:** Negli anni ’30, due rivoluzioni apparentemente non correlate – legate solo dal fatto che Einstein era l’autore principale di entrambi gli articoli scientifici – stavano prendendo d’assalto il mondo della fisica. Presentata nel 1915, la relatività generale di Einstein reinterpretò la gravità come la curvatura del tessuto dello spaziotempo, dove la curvatura spaziale complessiva determina...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `🤖 IA & Frontiera Tech` [Trump firma un disegno di legge che vieta l’importazione, la produzione e la vendita di automobili e tecnologie automobilistiche come l’intelligenza artificiale legate a Cina, Russia, Iran o Corea del Nord, per almeno 15 anni (Collin Binkley/Associated Press)](https://www.techmeme.com/270101/p3#a270101p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** Collin Binkley / Associated Press: Trump firma un disegno di legge che vieta le importazioni, la produzione e la vendita di automobili e tecnologie automobilistiche come l'intelligenza artificiale legate a Cina, Russia, Iran o Corea del Nord, per almeno 15 anni - Il presidente Donald Trump ha firmato un disegno di legge che vieterà i veicoli cinesi dagli Stati Uniti per almeno 15 anni...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2027-01-01 07:00 CET`_
