@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027
 ### «Trump aumenta i dazi automobilistici statunitensi sul Canada; Russia e Ucraina si scambiano altre centinaia di prigionieri mentre · Trump firma un disegno di legge che vieta l’importazione»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--01_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2027-01-01 09:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Dall’aerospazio al biomedicale, il Giappone cerca tecnologie made in Italy](https://www.ilsole24ore.com/art/dall-aerospazio-biomedicale-giappone-cerca-tecnologie-made-italy-AJAVdOQC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Cambia la percezione del nostro Paese, non più solo produttore di moda e food, ma anche affidabile partner nei settori più innovativi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🌍 Geopolitica & Mondo` [Raul Castro rompe il silenzio, 'Cuba supererà ogni ostacolo'](https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_676de1b7-9539-44a8-a1ef-f31365d84918.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Messaggio al suo popolo per il nuovo anno, ma senza riferimenti diretti all'attacco Usa
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Molti scettici di lunga data ora affermano che l’intelligenza artificiale può creare nuove idee, come la “geometria tensore”, che gli agenti di OpenAI hanno utilizzato per risolvere l’ipotesi di Riemann e altri problemi (Cade Metz/New York Times)](https://www.techmeme.com/270101/p4#a270101p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Cade Metz / New York Times: Molti scettici di lunga data ora affermano che l'intelligenza artificiale può creare nuove idee, come la "geometria tensore", che gli agenti di OpenAI hanno utilizzato per risolvere l'ipotesi di Riemann e altri problemi — - - 1.2k — Questo autunno, i ricercatori di OpenAI hanno cambiato il modo in cui esploravano alcune delle più grandi domande della matematica e dell'informatica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🧬 Scienza & Scoperte` [Migliorare il nostro record storico](https://www.nature.com/articles/d41586-026-04093-w)** — *(Nature Research)*
+  - 📌 **Sintesi:** Relazioni causali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Anche senza un impatto normativo immediato, i salti scientifici ridisegnano le priorità di ricerca europee (Horizon Europe), la sanità pubblica e le filiere biotech e aerospaziali in cui l'Italia vanta eccellenze di primo piano.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2027-01-01 08:00 CET`_

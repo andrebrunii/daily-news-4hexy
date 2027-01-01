@@ -681,7 +681,11 @@
     "ec9531eff7b58b20": "2027-01-01",
     "c043a64c48f27b90": "2027-01-01",
     "1785b9299440b15e": "2027-01-01",
-    "f6e10d4f459c97b9": "2027-01-01"
+    "f6e10d4f459c97b9": "2027-01-01",
+    "eeca3d3cd9661b0d": "2027-01-01",
+    "8b19ac71fcd93985": "2027-01-01",
+    "6f4ab98d7c044836": "2027-01-01",
+    "07e8e1b48eab625f": "2027-01-01"
   },
   "stories": [
     {
@@ -9223,6 +9227,58 @@
       "content_hash": "44592caac77a9d9b",
       "title_tokens": "almeno artificiale associated automobili automobilistiche automotive banning bill binkley cars china cina collin corea disegno firma importazione imports intelligenza iran korea least legate legge like nord north press production produzione russia sales signs tech tecnologie tied trump vendita vieta",
       "all_tokens": "almeno artificiale associated automobili automobilistiche automotive ban banning bill binkley cars china chinese cina cinesi collin corea disegno donald firma firmato importazione importazioni imports intelligenza iran korea least legate legge like nord north president presidente press production produzione russia sales signed signs states tech tecnologie tied trump united uniti vehicles veicoli vendita vieta vieterà",
+      "update_count": 0
+    },
+    {
+      "key": "eeca3d3cd9661b0d",
+      "url_norm": "https://www.ilsole24ore.com/art/dall-aerospazio-biomedicale-giappone-cerca-tecnologie-made-italy-ajavdoqc",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 09:00 CET",
+      "published_iso": "2027-01-01T09:00:00",
+      "title_orig": "Dall’aerospazio al biomedicale, il Giappone cerca tecnologie made in Italy",
+      "title_it": "Dall’aerospazio al biomedicale, il Giappone cerca tecnologie made in Italy",
+      "content_hash": "49ade28b6b4a8f32",
+      "title_tokens": "aerospazio biomedicale cerca dall giappone italy tecnologie",
+      "all_tokens": "aerospazio affidabile biomedicale cambia cerca dall food giappone innovativi italy moda nostro paese partner percezione produttore settori tecnologie",
+      "update_count": 0
+    },
+    {
+      "key": "8b19ac71fcd93985",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_676de1b7-9539-44a8-a1ef-f31365d84918.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 09:00 CET",
+      "published_iso": "2027-01-01T09:00:00",
+      "title_orig": "Raul Castro rompe il silenzio, 'Cuba supererà ogni ostacolo'",
+      "title_it": "Raul Castro rompe il silenzio, 'Cuba supererà ogni ostacolo'",
+      "content_hash": "cc6a9afe93d28347",
+      "title_tokens": "castro cuba ostacolo raul rompe silenzio supererà",
+      "all_tokens": "attacco castro cuba diretti messaggio ostacolo popolo raul riferimenti rompe silenzio supererà usa",
+      "update_count": 0
+    },
+    {
+      "key": "6f4ab98d7c044836",
+      "url_norm": "https://www.techmeme.com/270101/p4",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 09:00 CET",
+      "published_iso": "2027-01-01T09:00:00",
+      "title_orig": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+      "title_it": "Molti scettici di lunga data ora affermano che l’intelligenza artificiale può creare nuove idee, come la “geometria tensore”, che gli agenti di OpenAI hanno utilizzato per risolvere l’ipotesi di Riemann e altri problemi (Cade Metz/New York Times)",
+      "content_hash": "3f6f9a5c26e2252e",
+      "title_tokens": "affermano agenti agents artificiale cade creare create data geometria geometry hypothesis ideas idee intelligenza ipotesi like longtime lunga metz openai problemi problems riemann risolvere scettici skeptics solve tensor tensore times used utilizzato york",
+      "all_tokens": "affermano agenti agents alcune artificiale autunno biggest cade cambiato changed computer creare create data dell domande esploravano explored fall geometria geometry grandi hypothesis ideas idee informatica inside intelligenza ipotesi like longtime lunga matematica math metz modo openai problemi problems questions researchers ricercatori riemann risolvere scettici science skeptics solve tensor tensore times used utilizzato york",
+      "update_count": 0
+    },
+    {
+      "key": "07e8e1b48eab625f",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04093-w",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 09:00 CET",
+      "published_iso": "2027-01-01T09:00:00",
+      "title_orig": "Improving our historical record",
+      "title_it": "Migliorare il nostro record storico",
+      "content_hash": "a144810bf25549b2",
+      "title_tokens": "historical improving migliorare nostro record storico",
+      "all_tokens": "causal causali historical improving migliorare nostro record relationships relazioni storico",
       "update_count": 0
     }
   ]
