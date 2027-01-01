@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2027-01-01 06:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, 'nulla di imminente sull'Iran, ma si stanno comportando male'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/trump-nulla-di-imminente-sulliran-ma-si-stanno-comportando-male_e1a4a00b-ccb8-4397-8272-77b5dd141ddf.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Dopo i rumor circolati nella notte su presunte esplosioni nel sud del Paese
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇪🇺 Cronaca Europea` [Roma, la cripta dei Cappuccini trasforma ossa umane in arte sacra](https://it.euronews.com/video/2026/12/31/roma-la-cripta-dei-cappuccini-trasforma-ossa-umane-in-arte-sacra)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Realizzata a partire dal 1626, l’arte ossea della cripta dei Cappuccini riflette le credenze francescane su morte e resurrezione, ma umidità e vibrazioni della metro la mettono in pericolo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Rahul Patil di Anthropic si scusa per "due incidenti legati alla privacy" ed elenca le misure sulla privacy, inclusi gli audit dei fornitori e le pratiche di raccolta dati di Anthropic (@anthropicai)](https://www.techmeme.com/261231/p27#a261231p27)** — *(Techmeme)*
+  - 📌 **Sintesi:** @anthropicai: Rahul Patil di Anthropic si scusa per "due incidenti relativi alla privacy" ed elenca le misure sulla privacy, inclusi gli audit dei fornitori e le pratiche di raccolta dati di Anthropic — Ciao, sono Rahul Patil e dirigo l'ingegneria qui ad Anthropic. Negli ultimi anni ho approfondito con il team tutte le domande relative alla privacy degli utenti e ai nostri sistemi antifrode...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `🏦 Mercati Globali` [Niente Babbo Natale e una croce della morte: il trading del 2027 prenderà il via la prossima settimana su un piano difficile](https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Gli investitori si stanno preparando per un inizio difficile del nuovo anno, finché non avranno fatto chiarezza su alcuni fronti.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2027-01-01 05:00 CET`_

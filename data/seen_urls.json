@@ -669,7 +669,11 @@
     "1d4910b5324a96fe": "2027-01-01",
     "f068e05dda761c38": "2027-01-01",
     "febb3490f5570f98": "2027-01-01",
-    "81d46c6f61e74946": "2027-01-01"
+    "81d46c6f61e74946": "2027-01-01",
+    "257a1cf9b5ab0c0d": "2027-01-01",
+    "e06bc1531bf5e82a": "2027-01-01",
+    "0e456055b651d575": "2027-01-01",
+    "abb7a95e5a63359b": "2027-01-01"
   },
   "stories": [
     {
@@ -9055,6 +9059,58 @@
       "content_hash": "43acc09caf68a380",
       "title_tokens": "alzheimer blood catches dell diagnostic diagnostici errori errors esame rileva sangue semplice simple test",
       "all_tokens": "accurately aiutare alzheimer answers approvato aprendo blood cases catches circa cleared correct corretta dell detected diagnosi diagnosis diagnostic diagnostici disease distintivo doctors door effective efficaci errori errors esame fda four got hallmark help indicato initially inizialmente malattia medici opening ottenere patients pazienti pointed porta potentially potenzialmente potrebbe precisione quando quattro rapidamente rileva rilevato risposte roughly sangue sbagliato segno semplice simple sooner test three trattamenti tre treatments wrong",
+      "update_count": 0
+    },
+    {
+      "key": "257a1cf9b5ab0c0d",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/trump-nulla-di-imminente-sulliran-ma-si-stanno-comportando-male_e1a4a00b-ccb8-4397-8272-77b5dd141ddf.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 06:00 CET",
+      "published_iso": "2027-01-01T06:00:00",
+      "title_orig": "Trump, 'nulla di imminente sull'Iran, ma si stanno comportando male'",
+      "title_it": "Trump, 'nulla di imminente sull'Iran, ma si stanno comportando male'",
+      "content_hash": "94db4d75b1193b55",
+      "title_tokens": "comportando imminente iran male nulla stanno sull trump",
+      "all_tokens": "circolati comportando esplosioni imminente iran male notte nulla paese presunte rumor stanno sud sull trump",
+      "update_count": 0
+    },
+    {
+      "key": "e06bc1531bf5e82a",
+      "url_norm": "https://it.euronews.com/video/2026/12/31/roma-la-cripta-dei-cappuccini-trasforma-ossa-umane-in-arte-sacra",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 06:00 CET",
+      "published_iso": "2027-01-01T06:00:00",
+      "title_orig": "Roma, la cripta dei Cappuccini trasforma ossa umane in arte sacra",
+      "title_it": "Roma, la cripta dei Cappuccini trasforma ossa umane in arte sacra",
+      "content_hash": "460475d0c0d5353b",
+      "title_tokens": "arte cappuccini cripta ossa roma sacra trasforma umane",
+      "all_tokens": "1626 arte cappuccini credenze cripta francescane metro mettono morte ossa ossea partire pericolo realizzata resurrezione riflette roma sacra trasforma umane umidità vibrazioni",
+      "update_count": 0
+    },
+    {
+      "key": "0e456055b651d575",
+      "url_norm": "https://www.techmeme.com/261231/p27",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 06:00 CET",
+      "published_iso": "2027-01-01T06:00:00",
+      "title_orig": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+      "title_it": "Rahul Patil di Anthropic si scusa per \"due incidenti legati alla privacy\" ed elenca le misure sulla privacy, inclusi gli audit dei fornitori e le pratiche di raccolta dati di Anthropic (@anthropicai)",
+      "content_hash": "66e760ea064c1b1f",
+      "title_tokens": "anthropic anthropicai apologizes audit audits collection data dati due elenca fornitori incidenti incidents including inclusi legati lists measures misure patil practices pratiche privacy raccolta rahul scusa vendors",
+      "all_tokens": "anthropic anthropicai anti antifrode apologizes approfondito around audit audits ciao collection data dati deep dirigo domande due elenca engineering few fornitori fraud going here incidenti incidents including inclusi ingegneria lead legati lists measures misure nostri past patil practices pratiche privacy questions qui raccolta rahul relative relativi scusa sistemi systems team ultimi user utenti vendors",
+      "update_count": 0
+    },
+    {
+      "key": "abb7a95e5a63359b",
+      "url_norm": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 06:00 CET",
+      "published_iso": "2027-01-01T06:00:00",
+      "title_orig": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+      "title_it": "Niente Babbo Natale e una croce della morte: il trading del 2027 prenderà il via la prossima settimana su un piano difficile",
+      "content_hash": "e2c9f048641f46e5",
+      "title_tokens": "2027 babbo croce cross death difficile footing kicks morte natale niente piano prenderà prossima santa settimana tough trading",
+      "all_tokens": "2027 alcuni avranno babbo bracing chiarezza clarity croce cross death difficile few finché footing fronti fronts inizio investitori investors kicks morte natale niente piano prenderà preparando prossima rough santa settimana stanno start themselves tough trading until",
       "update_count": 0
     }
   ]
