@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-22-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2027-01-01 18:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Axios, vertici 007 Usa avevano avvisato su crescenti capacità di Cuba nei droni](https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/axios-vertici-007-usa-avevano-avvisato-su-crescenti-capacita-di-cuba-nei_f3f75093-8233-4500-af6d-a9609b3de39d.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Declassificata lettera al Capitol, 'l'Avana rafforza legami con avversari Stati Uniti'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` [Nelle immagini: il mondo festeggia il nuovo anno con festeggiamenti spettacolari](https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Le persone di tutto il mondo hanno inaugurato il 2027 con un tripudio di colori: guarda alcune delle foto più belle.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `💻 Tecnologia & Cyber` [Incontra le figure nascoste top secret della NSA: le Regine del Codice](https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/)** — *(Ars Technica)*
+  - 📌 **Sintesi:** Il nuovo libro di Eileen Buckholtz racconta le storie delle donne informatiche della NSA degli anni '60, '70 e '80
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🤖 IA & Frontiera Tech` [Il presidente entrante della Camera Hakeem Jeffries chiede una pausa nello sviluppo di modelli avanzati di intelligenza artificiale "finché non riusciremo a centrare la sicurezza del popolo americano e dell'umanità" (Financial Times)](https://www.techmeme.com/270101/p9#a270101p9)** — *(Techmeme)*
+  - 📌 **Sintesi:** Financial Times: Il presidente entrante della Camera Hakeem Jeffries chiede una pausa nello sviluppo di modelli avanzati di intelligenza artificiale "finché non riusciremo a centrare la sicurezza del popolo americano e dell'umanità" - Il presidente entrante della Camera degli Stati Uniti dice al FT che la priorità dovrebbe essere la "sicurezza del popolo americano e dell'umanità"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2027-01-01 17:00 CET`_

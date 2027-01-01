@@ -717,7 +717,11 @@
     "f34c5a2ebca4cee1": "2027-01-01",
     "2144e769d4779a2b": "2027-01-01",
     "ec7392e55a878f14": "2027-01-01",
-    "069a644d71deef50": "2027-01-01"
+    "069a644d71deef50": "2027-01-01",
+    "e5a2e37070ad4395": "2027-01-01",
+    "4032febad1e3f294": "2027-01-01",
+    "2d14802c80bb120f": "2027-01-01",
+    "33926df4d75e1786": "2027-01-01"
   },
   "stories": [
     {
@@ -9714,6 +9718,58 @@
       "content_hash": "9e838e616d309696",
       "title_tokens": "2027 bonus casa cedolare condono novità",
       "all_tokens": "2027 agevolazioni bonus casa cedolare condono confermate detrazioni mobili novità ristrutturazioni",
+      "update_count": 0
+    },
+    {
+      "key": "e5a2e37070ad4395",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/axios-vertici-007-usa-avevano-avvisato-su-crescenti-capacita-di-cuba-nei_f3f75093-8233-4500-af6d-a9609b3de39d.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 18:00 CET",
+      "published_iso": "2027-01-01T18:00:00",
+      "title_orig": "Axios, vertici 007 Usa avevano avvisato su crescenti capacità di Cuba nei droni",
+      "title_it": "Axios, vertici 007 Usa avevano avvisato su crescenti capacità di Cuba nei droni",
+      "content_hash": "1b255725ee0d8d1f",
+      "title_tokens": "007 avvisato axios capacità crescenti cuba droni usa vertici",
+      "all_tokens": "007 avana avversari avvisato axios capacità capitol crescenti cuba declassificata droni legami lettera rafforza uniti usa vertici",
+      "update_count": 0
+    },
+    {
+      "key": "4032febad1e3f294",
+      "url_norm": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 18:00 CET",
+      "published_iso": "2027-01-01T18:00:00",
+      "title_orig": "In pictures: World rings in new year with spectacular celebrations",
+      "title_it": "Nelle immagini: il mondo festeggia il nuovo anno con festeggiamenti spettacolari",
+      "content_hash": "a13595cd516c10a7",
+      "title_tokens": "celebrations festeggia festeggiamenti immagini mondo pictures rings spectacular spettacolari world",
+      "all_tokens": "2027 alcune around belle best celebrations colori colour festeggia festeggiamenti foto guarda immagini inaugurato mondo people persone pictures rings riot spectacular spettacolari tripudio ushered world",
+      "update_count": 0
+    },
+    {
+      "key": "2d14802c80bb120f",
+      "url_norm": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 18:00 CET",
+      "published_iso": "2027-01-01T18:00:00",
+      "title_orig": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "title_it": "Incontra le figure nascoste top secret della NSA: le Regine del Codice",
+      "content_hash": "def266f3c3eafabe",
+      "title_tokens": "code codice figure figures hidden incontra meet nascoste nsa queens regine secret top",
+      "all_tokens": "60s 70s 80s book buckholtz code codice computing donne eileen figure figures hidden incontra informatiche libro meet nascoste nsa queens racconta regine secret storie stories top women",
+      "update_count": 0
+    },
+    {
+      "key": "33926df4d75e1786",
+      "url_norm": "https://www.techmeme.com/270101/p9",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 18:00 CET",
+      "published_iso": "2027-01-01T18:00:00",
+      "title_orig": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
+      "title_it": "Il presidente entrante della Camera Hakeem Jeffries chiede una pausa nello sviluppo di modelli avanzati di intelligenza artificiale \"finché non riusciremo a centrare la sicurezza del popolo americano e dell'umanità\" (Financial Times)",
+      "content_hash": "4f2be779c03b3fc5",
+      "title_tokens": "advanced american americano artificiale avanzati calls camera center centrare chiede dell development entrante financial finché hakeem house humanity incoming intelligenza jeffries model modelli pausa pause people popolo presidente riusciremo safety sicurezza speaker sviluppo times umanità until",
+      "all_tokens": "advanced american americano artificiale avanzati calls camera center centrare chiede dell development dovrebbe entrante financial finché hakeem house humanity incoming intelligenza jeffries model modelli pausa pause people popolo presidente priority priorità riusciremo safety sicurezza speaker sviluppo times umanità uniti until",
       "update_count": 0
     }
   ]
