@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-3-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-4-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
+_Aggiornamento registrato il `2027-01-02 00:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Oggi, dopo 48 anni, scade il mandato della missione UNIFIL in Libano: i peacekeeper si ritireranno nel 2027](https://www.ilpost.it/2026/12/31/scade-mandato-unifil-libano-ritiro/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Musk l'uomo più ricco del mondo nel 2026, ha un patrimonio di 953 miliardi](https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/musk-luomo-piu-ricco-del-mondo-nel-2026-ha-un-patrimonio-di-953_96d6550a-8210-4d96-adbf-38872ecac1dc.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Forbes, 'cifra supera il valore di mercato di Samsung e il Pil dell'Argentina'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[3] `🤖 IA & Frontiera Tech` [PitchBook: le startup statunitensi hanno raccolto la cifra record di 618,5 miliardi di dollari nel 2026, oltre il 40% nel primo trimestre e quasi il doppio del totale del 2025, con le startup IA che rappresentano l'80% dei finanziamenti (Todd Bishop/GeekWire)](https://www.techmeme.com/270101/p14#a270101p14)** — *(Techmeme)*
+  - 📌 **Sintesi:** Todd Bishop / GeekWire: PitchBook: le startup statunitensi hanno raccolto la cifra record di 618,5 miliardi di dollari nel 2026, oltre il 40% nel primo trimestre e quasi il doppio del totale del 2025, con startup AI che rappresentano l'80% dei finanziamenti: il round di finanziamento da 10 miliardi di dollari di Blue Origin è stato il più grande accordo di venture capital al mondo nel quarto trimestre...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🧬 Scienza & Scoperte` [La telechirurgia robotica porta competenze chirurgiche in tutti i continenti](https://www.nature.com/articles/d41586-026-03946-8)** — *(Nature Research)*
+  - 📌 **Sintesi:** In uno studio clinico prospettico supervisionato dalla Food and Drug Administration statunitense, dieci interventi chirurgici alla prostata sono stati eseguiti in Angola da robot controllati a distanza dagli Stati Uniti, senza che siano state segnalate complicazioni durante o dopo la procedura. Queste operazioni dimostrano la fattibilità della telechirurgia transcontinentale e il suo potenziale per espandere l’accesso a...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `23:00 CET` — Ricerca Oraria (3/23)
 _Aggiornamento registrato il `2027-01-01 23:00 CET`_
