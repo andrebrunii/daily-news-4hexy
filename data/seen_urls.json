@@ -661,7 +661,11 @@
     "77a19020d884611b": "2027-01-01",
     "26f4226c87d1a484": "2027-01-01",
     "0979df44c055372b": "2027-01-01",
-    "d39236302dc7a2e8": "2027-01-01"
+    "d39236302dc7a2e8": "2027-01-01",
+    "0d77271e01beaabc": "2027-01-01",
+    "cc7cb92e3fbca3b6": "2027-01-01",
+    "b25d285a6fa385ea": "2027-01-01",
+    "dab8cd917b9e8efa": "2027-01-01"
   },
   "stories": [
     {
@@ -8930,6 +8934,71 @@
       "content_hash": "eb8ccb5e63bdb940",
       "title_tokens": "ancient antichi china cina denti hominin irrisolta lineage ominidi provengono southern stirpe sud teeth unresolved",
       "all_tokens": "100 104 500 600 800 ago almeno ancient antichi arcaici archaic asia china cina dating denisova denisovan denti different diverse due durante east findings fossil fossili found hominin indicano indicate irrisolta irrisolto late least lignaggio lineage lived medio meridionale middle nell ominidi orientale pleistocene popolazioni populations potrebbero precedentemente previously provengono provenienti provenire risalente risalenti risultati southern stirpe subtropical subtropicale sud superiore teeth trovati unresolved vivevano",
+      "update_count": 0
+    },
+    {
+      "key": "26f4226c87d1a484",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 03:00 CET",
+      "published_iso": "2027-01-01T03:00:00",
+      "title_orig": "Trump says US working to get stranded Americans out of Cuba",
+      "title_it": "Trump afferma che gli Stati Uniti stanno lavorando per far uscire gli americani bloccati da Cuba",
+      "content_hash": "d997764e7cb35c11",
+      "title_tokens": "americani americans bloccati cuba far lavorando stanno stranded trump uniti uscire working",
+      "all_tokens": "americani americans bloccati briefed conoscenza cuba dall denied detto esserne estate far florida former informato intelligence israel israeli israeliana israeliano knowledge lavorando minister ministro mira negato potrebbe prendere president presidente prime primo stanno stranded target tenuta though trump uniti uscire working",
+      "update_count": 0
+    },
+    {
+      "key": "0d77271e01beaabc",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/trump-la-famiglia-castro-immagino-che-lascera-cuba_20494711-32b2-47e4-8b69-94e1dcbf0c95.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 04:00 CET",
+      "published_iso": "2027-01-01T04:00:00",
+      "title_orig": "Trump, 'la famiglia Castro? Immagino che lascerà Cuba'",
+      "title_it": "Trump, 'la famiglia Castro? Immagino che lascerà Cuba'",
+      "content_hash": "e9be6efdab3c51e5",
+      "title_tokens": "castro cuba famiglia immagino lascerà trump",
+      "all_tokens": "armi castro cuba famiglia immagino isola lascerà liberata opzioni tavolo trump",
+      "update_count": 0
+    },
+    {
+      "key": "cc7cb92e3fbca3b6",
+      "url_norm": "https://it.euronews.com/2026/12/31/crescono-i-casi-di-covid-in-italia-sono-piu-di-quelli-dipesi-dallinfluenza-stagionale",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 04:00 CET",
+      "published_iso": "2027-01-01T04:00:00",
+      "title_orig": "Crescono i casi di Covid in Italia, sono più di quelli dell'influenza stagionale: cos'è la variante Perijove",
+      "title_it": "Crescono i casi di Covid in Italia, sono più di quelli dell'influenza stagionale: cos'è la variante Perijove",
+      "content_hash": "f0fac171df5356f1",
+      "title_tokens": "cos covid crescono dell influenza italia perijove stagionale variante",
+      "all_tokens": "bollettino cos covid crescono dati dell influenza istituto italia normale perijove relativi sanità stagionale superano superiore variante",
+      "update_count": 0
+    },
+    {
+      "key": "b25d285a6fa385ea",
+      "url_norm": "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 04:00 CET",
+      "published_iso": "2027-01-01T04:00:00",
+      "title_orig": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+      "title_it": "La commissione di pianificazione approva il progetto del campo da golf di Trump a Washington nonostante la schiacciante opposizione dell'opinione pubblica",
+      "content_hash": "b350f3f8bd574c7e",
+      "title_tokens": "approva approves campo commission commissione course dell despite golf nonostante opinione opposition opposizione overwhelming pianificazione planning progetto project pubblica public schiacciante trump washington",
+      "all_tokens": "allows andare approva approves avanti campo capodanno commission commissione congress congresso consente course dell democratic democratico despite eve forward giuramento golf move nonostante opinione opposition opposizione overwhelming pianificazione planning progetto project proposal proposta pubblica public schiacciante sworn trump vote voto washington",
+      "update_count": 0
+    },
+    {
+      "key": "dab8cd917b9e8efa",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2026/12/31/caregiver-familiari-da-lunedi-4-gennaio-al-via-le-domande-di-riconoscimento-allinps_e99d2767-fc82-49a6-b03c-911e501ed515.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 04:00 CET",
+      "published_iso": "2027-01-01T04:00:00",
+      "title_orig": "Caregiver familiari, da lunedì 4 gennaio al via le domande di riconoscimento all'Inps",
+      "title_it": "Caregiver familiari, da lunedì 4 gennaio al via le domande di riconoscimento all'Inps",
+      "content_hash": "0aa17dd8ee1706bf",
+      "title_tokens": "caregiver domande familiari gennaio inps lunedì riconoscimento",
+      "all_tokens": "caregiver chiarisce circolare clic domande familiari fornire gennaio inps istituto lunedì riconoscimento spiegazioni",
       "update_count": 0
     }
   ]

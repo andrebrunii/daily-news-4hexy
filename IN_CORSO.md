@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2027-01-01 04:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, 'la famiglia Castro? Immagino che lascerà Cuba'](https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/trump-la-famiglia-castro-immagino-che-lascera-cuba_20494711-32b2-47e4-8b69-94e1dcbf0c95.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Tutte le opzioni sono sul tavolo', anche l'isola liberata senza armi
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🇪🇺 Cronaca Europea` [Crescono i casi di Covid in Italia, sono più di quelli dell'influenza stagionale: cos'è la variante Perijove](https://it.euronews.com/2026/12/31/crescono-i-casi-di-covid-in-italia-sono-piu-di-quelli-dipesi-dallinfluenza-stagionale)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** I dati relativi ai casi di Covid, per la variante Perijove, superano quelli della normale influenza stagionale, secondo il bollettino dell'Istituto superiore di sanità
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [La commissione di pianificazione approva il progetto del campo da golf di Trump a Washington nonostante la schiacciante opposizione dell'opinione pubblica](https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Il voto di Capodanno consente alla proposta di Trump di andare avanti poco prima del giuramento del nuovo Congresso democratico
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `💶 Macro & Finanza UE` [Caregiver familiari, da lunedì 4 gennaio al via le domande di riconoscimento all'Inps](https://www.ansa.it/sito/notizie/economia/2026/12/31/caregiver-familiari-da-lunedi-4-gennaio-al-via-le-domande-di-riconoscimento-allinps_e99d2767-fc82-49a6-b03c-911e501ed515.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Non è un clic day', chiarisce l'Istituto nel fornire spiegazioni in una circolare
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2027-01-01 03:00 CET`_
