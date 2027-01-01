@@ -713,7 +713,11 @@
     "40fae0a22fdbfe3e": "2027-01-01",
     "84e743ed644f153a": "2027-01-01",
     "ee673a49cda446bb": "2027-01-01",
-    "4d0f620986a847d6": "2027-01-01"
+    "4d0f620986a847d6": "2027-01-01",
+    "f34c5a2ebca4cee1": "2027-01-01",
+    "2144e769d4779a2b": "2027-01-01",
+    "ec7392e55a878f14": "2027-01-01",
+    "069a644d71deef50": "2027-01-01"
   },
   "stories": [
     {
@@ -9645,6 +9649,71 @@
       "content_hash": "7cc88b6627487266",
       "title_tokens": "alcuni assumere cash center contanti convincerli data developers financial hiring liaisons local locali munir offering offrendo pagamenti payments persuade progetti projects rebates relatori residenti residents sconti sostenere stanno statunitensi sviluppatori times well zehra",
       "all_tokens": "advocates alcuni assegni assumere bringing cash center cheques contanti convincerli data developers famiglie financial groups gruppi hiring households increasingly liaisons libro local locali munir offering offrendo offrono paga pagamenti payments payroll persuade portano progetti projects rapporti rebates relatori residenti residents sconti sostenere sostenitori stanno statunitensi sviluppatori times well zehra",
+      "update_count": 0
+    },
+    {
+      "key": "84e743ed644f153a",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/asia/2027/01/01/oltre-40-morti-e-decine-di-dispersi-nella-valanga-su-un-villaggio-nel-kashmir_18b182d0-1432-4141-b22c-45a41bf9cbb3.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 16:00 CET",
+      "published_iso": "2027-01-01T16:00:00",
+      "title_orig": "Oltre 40 morti e decine di dispersi nella valanga su un villaggio nel Kashmir",
+      "title_it": "Oltre 40 morti e decine di dispersi nella valanga su un villaggio nel Kashmir",
+      "content_hash": "3c8aa590ef70691a",
+      "title_tokens": "decine dispersi kashmir morti valanga villaggio",
+      "all_tokens": "aumentare bilancio decine dispersi kashmir morti operazioni potrebbe riprendono soccorso valanga villaggio vittime",
+      "update_count": 0
+    },
+    {
+      "key": "f34c5a2ebca4cee1",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/oggi-cuba-celebra-il-68mo-anniversario-della-rivoluzione_69f6a57e-df5c-4d3f-a46d-3ce795d6bc8a.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 17:00 CET",
+      "published_iso": "2027-01-01T17:00:00",
+      "title_orig": "Oggi Cuba celebra il 68mo anniversario della rivoluzione",
+      "title_it": "Oggi Cuba celebra il 68mo anniversario della rivoluzione",
+      "content_hash": "69c3867451d18906",
+      "title_tokens": "68mo anniversario celebra cuba rivoluzione",
+      "all_tokens": "68mo anniversario avana celebra colpi cuba dell fortezza mezzanotte porto rivoluzione salva",
+      "update_count": 0
+    },
+    {
+      "key": "2144e769d4779a2b",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 17:00 CET",
+      "published_iso": "2027-01-01T17:00:00",
+      "title_orig": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "title_it": "\"Ogni passo che facciamo è una vittoria\": un anno dopo il mortale incendio di una stazione sciistica svizzera",
+      "content_hash": "31c5f2f1712e24c9",
+      "title_tokens": "deadly every facciamo fire incendio mortale passo resort sciistica ski stazione step svizzera swiss victory vittoria",
+      "all_tokens": "cambiato changing coloro crans deadly every facciamo ferite fire incendio injuries killed left life lives montana mortale passo people persone rebuilding remembers resort ricorda ricostruendo riportato sciistica ski stanno stazione step svizzera swiss uccise victory vita vite vittoria",
+      "update_count": 0
+    },
+    {
+      "key": "ec7392e55a878f14",
+      "url_norm": "https://bigthink.com/books/favorite-books-2026",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 17:00 CET",
+      "published_iso": "2027-01-01T17:00:00",
+      "title_orig": "10 of Big Think’s favorite books in 2026",
+      "title_it": "10 dei libri preferiti di Big Think nel 2026",
+      "content_hash": "4ce5c97880dd4810",
+      "title_tokens": "2026 big books favorite libri preferiti think",
+      "all_tokens": "000 2025 2026 650 according big books bowker came circa continuano continue data dati disponibili each favorite fuori gobsmacked indie indipendenti isn leggere libri milioni millions nemmeno nessuno preferiti pubblicati published quest read release rimango sbalordito seeing tempo tendenze think titles titoli traditionally tradizionalmente trends uscita usciti vengono verranno vuole want",
+      "update_count": 0
+    },
+    {
+      "key": "069a644d71deef50",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2027/01/01/condono-cedolare-e-bonus-tutte-le-novita-per-la-casa-del-2027_21848348-d0e3-45f3-bf79-c743976a0ae3.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 17:00 CET",
+      "published_iso": "2027-01-01T17:00:00",
+      "title_orig": "Condono, cedolare e bonus, tutte le novità per la casa del 2027",
+      "title_it": "Condono, cedolare e bonus, tutte le novità per la casa del 2027",
+      "content_hash": "9e838e616d309696",
+      "title_tokens": "2027 bonus casa cedolare condono novità",
+      "all_tokens": "2027 agevolazioni bonus casa cedolare condono confermate detrazioni mobili novità ristrutturazioni",
       "update_count": 0
     }
   ]

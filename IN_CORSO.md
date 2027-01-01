@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2027-01-01 17:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Oggi Cuba celebra il 68mo anniversario della rivoluzione](https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/oggi-cuba-celebra-il-68mo-anniversario-della-rivoluzione_69f6a57e-df5c-4d3f-a46d-3ce795d6bc8a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** A mezzanotte una salva di 21 colpi dalla fortezza del porto dell'Avana
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` ["Ogni passo che facciamo è una vittoria": un anno dopo il mortale incendio di una stazione sciistica svizzera](https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Mentre Crans-Montana ricorda le 41 persone uccise, coloro che hanno riportato ferite che gli hanno cambiato la vita stanno ancora ricostruendo le loro vite.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` [10 dei libri preferiti di Big Think nel 2026](https://bigthink.com/books/favorite-books-2026/)** — *(Big Think)*
+  - 📌 **Sintesi:** Ogni anno rimango sbalordito da quanti libri vengono pubblicati. Secondo i dati di Bowker, nel 2025 sono usciti circa 650.000 libri pubblicati tradizionalmente, con milioni di titoli indipendenti in uscita. I dati non sono disponibili per il 2026, ma se le tendenze continuano, quest’anno ne verranno fuori ancora di più. Nessuno ha il tempo di leggere tutti i nuovi libri che vuole, nemmeno...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[4] `💶 Macro & Finanza UE` [Condono, cedolare e bonus, tutte le novità per la casa del 2027](https://www.ansa.it/sito/notizie/economia/2027/01/01/condono-cedolare-e-bonus-tutte-le-novita-per-la-casa-del-2027_21848348-d0e3-45f3-bf79-c743976a0ae3.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Confermate le detrazioni per le ristrutturazioni e le agevolazioni sui mobili
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2027-01-01 16:00 CET`_
