@@ -673,7 +673,11 @@
     "257a1cf9b5ab0c0d": "2027-01-01",
     "e06bc1531bf5e82a": "2027-01-01",
     "0e456055b651d575": "2027-01-01",
-    "abb7a95e5a63359b": "2027-01-01"
+    "abb7a95e5a63359b": "2027-01-01",
+    "e215bc6a1d98e1e4": "2027-01-01",
+    "706e5751e7b30d58": "2027-01-01",
+    "ea9447d498680176": "2027-01-01",
+    "251bf6d5869636cf": "2027-01-01"
   },
   "stories": [
     {
@@ -7530,15 +7534,15 @@
     {
       "key": "bf950d9b74b320a2",
       "url_norm": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse",
-      "date": "2026-12-30",
-      "published_at": "2026-12-30 23:00 CET",
-      "published_iso": "2026-12-30T23:00:00",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 07:00 CET",
+      "published_iso": "2027-01-01T07:00:00",
       "title_orig": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "title_it": "I batteristi corrono un rischio di morte più elevato? Un'analisi della maledizione del prelievo spinale",
-      "content_hash": "01272ce48254f3ae",
-      "title_tokens": "analisi analysis batteristi corrono curse death drummers elevato face higher maledizione morte prelievo rischio risk spinal spinale tap",
-      "all_tokens": "ampiamente analisi analysis batteristi bruciano combust corrono curse death decine dozens drummers each elevato face higher maledizione morte people persone prelievo riportato rischio risk semplicemente spinal spinale spontaneamente spontaneously tap widely",
-      "update_count": 0
+      "title_it": "Il rischio di morte raddoppia ogni 8 anni",
+      "content_hash": "a1caabd934618c7e",
+      "title_tokens": "analisi analysis batteristi corrono curse death doubles drummers elevato every face higher maledizione morte prelievo raddoppia rischio risk spinal spinale tap your",
+      "all_tokens": "000 90s age ageless alcuni ampiamente analisi analysis andrew author autore batteristi bruciano chance circa closer combust contrast contrasto corrono curse death decine doubles dozens drew drummers dying each elevato età every face fish fisica flat getting giant giganti higher longevity longevità maledizione morire morte older people persone pesci physics portato possibilità prelievo quest raddoppia raggiunge reaches rimane riportato rischio risk salamanders salamandre science scienza semplicemente spinal spinale spontaneamente spontaneously stabile stays steele tap tartarughe tortoises tuttavia vicino widely without your",
+      "update_count": 1
     },
     {
       "key": "7248e388f61f51a3",
@@ -9111,6 +9115,45 @@
       "content_hash": "e2c9f048641f46e5",
       "title_tokens": "2027 babbo croce cross death difficile footing kicks morte natale niente piano prenderà prossima santa settimana tough trading",
       "all_tokens": "2027 alcuni avranno babbo bracing chiarezza clarity croce cross death difficile few finché footing fronti fronts inizio investitori investors kicks morte natale niente piano prenderà preparando prossima rough santa settimana stanno start themselves tough trading until",
+      "update_count": 0
+    },
+    {
+      "key": "e215bc6a1d98e1e4",
+      "url_norm": "https://it.euronews.com/2027/01/01/investitori-e-obbligazioni-il-2027-sara-lanno-del-ritorno-al-reddito-fisso",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 07:00 CET",
+      "published_iso": "2027-01-01T07:00:00",
+      "title_orig": "Investitori e obbligazioni: il 2027 sarà l'anno del ritorno al reddito fisso?",
+      "title_it": "Investitori e obbligazioni: il 2027 sarà l'anno del ritorno al reddito fisso?",
+      "content_hash": "c98065647beef6c2",
+      "title_tokens": "2027 fisso investitori obbligazioni reddito ritorno",
+      "all_tokens": "2027 analizza business euronews fisso inflazionistici investitori mercati obbligazionari obbligazioni perdurare portafoglio potrebbe reddito rendimenti rialzo rischi ritorno segnare situazione svolta tradizionale",
+      "update_count": 0
+    },
+    {
+      "key": "706e5751e7b30d58",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/teheran-droni-iran-a-cuba-una-menzogna-bella-e-buona_5d789b44-4e04-490d-99f9-a016cd9122aa.html",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 07:00 CET",
+      "published_iso": "2027-01-01T07:00:00",
+      "title_orig": "Teheran, 'droni Iran a Cuba? Una menzogna bella e buona'",
+      "title_it": "Teheran, 'droni Iran a Cuba? Una menzogna bella e buona'",
+      "content_hash": "38ffec8548c319f9",
+      "title_tokens": "bella buona cuba droni iran menzogna teheran",
+      "all_tokens": "baghaei bella bugia buona cuba droni iran israeliani menzogna pretesto teheran usa washington",
+      "update_count": 0
+    },
+    {
+      "key": "251bf6d5869636cf",
+      "url_norm": "https://www.techmeme.com/270101/p2",
+      "date": "2027-01-01",
+      "published_at": "2027-01-01 07:00 CET",
+      "published_iso": "2027-01-01T07:00:00",
+      "title_orig": "Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none (Ziqian Zhong/LessWrong)",
+      "title_it": "Analisi: è stato chiesto di aggiungere la telemetria a un'app di codifica fittizia per frenare la distillazione, Opus 5.6 ha creato il monitoraggio degli utenti in tutte le 25 esecuzioni, Opus 5.5 in 15 e Opus 5 in nessuna (Ziqian Zhong/LessWrong)",
+      "content_hash": "5dc02bc0f0df5aeb",
+      "title_tokens": "add aggiungere analisi analysis app asked built chiesto codifica coding creato curb distillation distillazione esecuzioni fictional fittizia frenare lesswrong monitoraggio nessuna none opus runs telemetria telemetry tracking user utenti zhong ziqian",
+      "all_tokens": "add aggiungere aiutare analisi analysis app asked built chiesto codifica coding collection combat combattere configurazione creato curb distillation distillazione esecuzioni fictional fittizia frenare help impalcatura information informazioni lesswrong monitoraggio nessuna none opus raccolta runs scaffold setup sull telemetria telemetry tracciamento tracking user utente utenti zhong ziqian",
       "update_count": 0
     }
   ]

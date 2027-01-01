@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Venerdì 1 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--01-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2027-01-01 07:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Investitori e obbligazioni: il 2027 sarà l'anno del ritorno al reddito fisso?](https://it.euronews.com/2027/01/01/investitori-e-obbligazioni-il-2027-sara-lanno-del-ritorno-al-reddito-fisso)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Con il rialzo dei rendimenti obbligazionari e il perdurare dei rischi inflazionistici, il 2027 potrebbe segnare una svolta per i mercati obbligazionari e il tradizionale portafoglio 60/40? Euronews Business analizza la situazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflesso diretto sul costo del credito nell'Eurozona e sui margini di manovra della finanza pubblica italiana, con effetti a catena su mutui, investimenti industriali e tenuta del potere d'acquisto domestico.
+- **[2] `🌍 Geopolitica & Mondo` [Teheran, 'droni Iran a Cuba? Una menzogna bella e buona'](https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/teheran-droni-iran-a-cuba-una-menzogna-bella-e-buona_5d789b44-4e04-490d-99f9-a016cd9122aa.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Baghaei, 'bugia degli israeliani a Washington, che la usa come pretesto'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🧠 Paradigmi & Lunghi Orizzonti` `🔄 AGGIORNAMENTO` [Il rischio di morte raddoppia ogni 8 anni](https://bigthink.com/series/full-interview/longevity-science-steele/)** — *(Big Think)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2026-12-30 23:00 CET).
+  - 📌 **Sintesi:** A 39 anni, Andrew Steele ha circa 1 possibilità su 1.000 di morire quest'anno. Se raggiunge i 90 anni, sarà più vicino a 1 su 6. Tuttavia, per le tartarughe giganti e alcuni pesci e salamandre, il rischio di morte rimane stabile con l’età. Questo contrasto ha portato Steele, autore di Ageless: The New Science of Getting Older Without Getting Old, dalla fisica alla scienza della longevità. Questo...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
+- **[4] `🤖 IA & Frontiera Tech` [Analisi: è stato chiesto di aggiungere la telemetria a un'app di codifica fittizia per frenare la distillazione, Opus 5.6 ha creato il monitoraggio degli utenti in tutte le 25 esecuzioni, Opus 5.5 in 15 e Opus 5 in nessuna (Ziqian Zhong/LessWrong)](https://www.techmeme.com/270101/p2#a270101p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Ziqian Zhong / LessWrong : Analisi: è stato chiesto di aggiungere la telemetria a un'app di codifica fittizia per frenare la distillazione, Opus 5.6 ha creato il tracciamento degli utenti in tutte le 25 esecuzioni, Opus 5.5 in 15 e Opus 5 in nessuna — In una configurazione fittizia, abbiamo chiesto a Opus 5, Opus 5.5 e Opus 5.6 di aggiungere la raccolta di informazioni sull'utente in un'impalcatura di codifica per aiutare a combattere la distillazione.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2027-01-01 06:00 CET`_
