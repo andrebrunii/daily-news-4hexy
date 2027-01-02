@@ -1,9 +1,9 @@
 <div align="center">
 
 # 🧭 MERIDIANO 20:00 · Sabato 2 Gennaio 2027
-### «Il personale dell’ambasciata britannica in Iran è stato temporaneamente; Musk l'uomo più ricco del mondo nel 2026, ha un patrimonio di 953 · La Virginia dichiara un’emergenza per “l’escalation delle minacce»
+### «Il personale dell’ambasciata britannica in Iran è stato temporaneamente; Lula attacca Putin e Trump, 'falsi pretesti per le guerre · Il progetto di legge cinese sull’intelligenza artificiale include»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_00%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-4%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-16-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (4/23 ricerche orarie):**
-`🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
+_Aggiornamento registrato il `2027-01-02 01:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Lula attacca Putin e Trump, 'falsi pretesti per le guerre'](https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/lula-attacca-putin-e-trump-falsi-pretesti-per-le-guerre_d1177b94-b5f6-45c6-8344-2d06b3b4ca55.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Parallelo tra Ucraina e attacchi a Cuba e Iran, citato anche l'Iraq
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Burnham ha sollecitato un’alternativa agli attacchi contro l’Iran nell’appello di Trump, dice il numero 10](https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2027-01-01 23:00 CET).
+  - 📌 **Sintesi:** Alla BBC News è stato detto che le basi britanniche non sono state utilizzate negli attacchi statunitensi di venerdì sera.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🏦 Mercati Globali` [Trump afferma che gli Stati Uniti hanno lanciato attacchi aerei contro l’Iran](https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🤖 IA & Frontiera Tech` [Il progetto di legge cinese sull’intelligenza artificiale include misure per prevenire rischi estremi, compresi modelli di intelligenza artificiale che sfuggono al controllo umano e lanciano attacchi informatici autonomi (The Guardian)](https://www.techmeme.com/270101/p15#a270101p15)** — *(Techmeme)*
+  - 📌 **Sintesi:** The Guardian: Il progetto di legge cinese sull'intelligenza artificiale include misure per prevenire rischi estremi, compresi modelli di intelligenza artificiale che sfuggono al controllo umano e lanciano attacchi informatici autonomi. Il progetto di legge darebbe a Pechino il potere di chiudere i sistemi di intelligenza artificiale, ma si fermerebbe prima dei test di sicurezza indipendenti obbligatori
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `00:00 CET` — Ricerca Oraria (4/23)
 _Aggiornamento registrato il `2027-01-02 00:00 CET`_

@@ -650,7 +650,11 @@
     "c0bb757e44f82dce": "2027-01-02",
     "bb9bc106eba10c1e": "2027-01-02",
     "21cfc64f2214bc76": "2027-01-02",
-    "224568a950b444a0": "2027-01-02"
+    "224568a950b444a0": "2027-01-02",
+    "393a930a1da36358": "2027-01-02",
+    "45a6926208347181": "2027-01-02",
+    "edde79daf69eae75": "2027-01-02",
+    "cf8fd354e0e7de24": "2027-01-02"
   },
   "stories": [
     {
@@ -8781,15 +8785,15 @@
     {
       "key": "8b09b4173a1fa4a7",
       "url_norm": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
-      "date": "2027-01-01",
-      "published_at": "2027-01-01 23:00 CET",
-      "published_iso": "2027-01-01T23:00:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 01:00 CET",
+      "published_iso": "2027-01-02T01:00:00",
       "title_orig": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "title_it": "Il personale dell’ambasciata britannica in Iran è stato temporaneamente ritirato, afferma il Ministero degli Esteri",
-      "content_hash": "da6b45e34ae91725",
-      "title_tokens": "ambasciata britannica dell embassy esteri foreign iran ministero office personale pulled ritirato staff temporaneamente temporarily",
-      "all_tokens": "affermato against ambasciata attacchi britannica considerazione considering country dell donald embassy esteri following foreign imminent imminente iran ministero nothing notizie nulla office paese personale pianificato planned prendendo president presidente pulled renewed ritirato seguito staff stava strikes temporaneamente temporarily trump uniti",
-      "update_count": 0
+      "title_it": "Burnham ha sollecitato un’alternativa agli attacchi contro l’Iran nell’appello di Trump, dice il numero 10",
+      "content_hash": "51bca345fa9bbf47",
+      "title_tokens": "alternativa alternative ambasciata appello attacchi britannica burnham call dell embassy esteri foreign iran ministero nell numero office personale pulled ritirato sollecitato staff strikes temporaneamente temporarily trump urged",
+      "all_tokens": "affermato against alternativa alternative ambasciata appello attacchi bases basi bbc britannica britanniche british burnham call considerazione considering country dell detto donald embassy esteri evening following foreign friday imminent imminente iran ministero nell nothing notizie nulla numero office paese personale pianificato planned prendendo president presidente pulled renewed ritirato seguito sera sollecitato staff statunitensi stava strikes temporaneamente temporarily trump uniti urged used utilizzate venerdì",
+      "update_count": 1
     },
     {
       "key": "c0bb757e44f82dce",
@@ -8841,6 +8845,45 @@
       "content_hash": "4dc9a26b2e5a36df",
       "title_tokens": "across brings chirurgiche competenze continenti continents expertise porta robotic robotica surgical telechirurgia telesurgery",
       "all_tokens": "access accesso across administration angola brings chirurgiche chirurgici clinical clinico competenze complications complicazioni continenti continents controllati controlled demonstrate dieci dimostrano distanza done drug durante eseguiti espandere expand expertise fattibilità feasibility food interventi operations operazioni overseen porta potential potenziale procedura procedure prospective prospettico prostata prostate remotely robot robotic robotica robots segnalate siano states statunitense studio supervisionato surgeries surgical telechirurgia telesurgery ten transcontinental transcontinentale trial united uniti",
+      "update_count": 0
+    },
+    {
+      "key": "393a930a1da36358",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/lula-attacca-putin-e-trump-falsi-pretesti-per-le-guerre_d1177b94-b5f6-45c6-8344-2d06b3b4ca55.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 01:00 CET",
+      "published_iso": "2027-01-02T01:00:00",
+      "title_orig": "Lula attacca Putin e Trump, 'falsi pretesti per le guerre'",
+      "title_it": "Lula attacca Putin e Trump, 'falsi pretesti per le guerre'",
+      "content_hash": "f373494e9f33be7b",
+      "title_tokens": "attacca falsi guerre lula pretesti putin trump",
+      "all_tokens": "attacca attacchi citato cuba falsi guerre iran iraq lula parallelo pretesti putin trump ucraina",
+      "update_count": 0
+    },
+    {
+      "key": "edde79daf69eae75",
+      "url_norm": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 01:00 CET",
+      "published_iso": "2027-01-02T01:00:00",
+      "title_orig": "Trump says the U.S. has launched airstrikes against Iran",
+      "title_it": "Trump afferma che gli Stati Uniti hanno lanciato attacchi aerei contro l’Iran",
+      "content_hash": "1cbf3aa3c61a670d",
+      "title_tokens": "aerei against airstrikes attacchi iran lanciato launched trump uniti",
+      "all_tokens": "aerei against airstrikes attacchi iran lanciato launched trump uniti",
+      "update_count": 0
+    },
+    {
+      "key": "cf8fd354e0e7de24",
+      "url_norm": "https://www.techmeme.com/270101/p15",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 01:00 CET",
+      "published_iso": "2027-01-02T01:00:00",
+      "title_orig": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+      "title_it": "Il progetto di legge cinese sull’intelligenza artificiale include misure per prevenire rischi estremi, compresi modelli di intelligenza artificiale che sfuggono al controllo umano e lanciano attacchi informatici autonomi (The Guardian)",
+      "content_hash": "af781f2f99d40b32",
+      "title_tokens": "artificiale attacchi attacks autonomi autonomous bill china cinese compresi control controllo cyber draft escaping estremi extreme guardian human include includes including informatici intelligenza lanciano launching legge measures misure modelli models prevenire prevent progetto rischi risks sfuggono sull umano",
+      "all_tokens": "artificiale attacchi attacks autonomi autonomous beijing bill china chiudere cinese compresi control controllo cyber darebbe down draft escaping estremi extreme fermerebbe give guardian human include includes including independent indipendenti informatici intelligenza lanciano launching legge legislation mandatory measures misure modelli models obbligatori pechino potere powers prevenire prevent progetto rischi risks safety sfuggono short shut sicurezza sistemi stops sull systems test testing umano",
       "update_count": 0
     }
   ]
