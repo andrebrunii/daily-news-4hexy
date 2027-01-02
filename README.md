@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 2 Gennaio 2027
 ### «Il personale dell’ambasciata britannica in Iran è stato temporaneamente; Cipro, Grecia invia la nuova fregata 'Nearchos' per rafforzare · Il progetto di legge cinese sull’intelligenza artificiale include»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_12%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-16%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-64-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_13%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-17%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-68-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (16/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (17/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
+_Aggiornamento registrato il `2027-01-02 13:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` `🔄 AGGIORNAMENTO` [Teheran, '97 morti e 389 feriti, anche donne e bambini'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/teheran-97-morti-e-389-feriti-anche-donne-e-bambini_9be11091-3c0e-4a45-a738-5546f5b4267d.html)** — *(ANSA Mondo)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2027-01-01 12:00 CET).
+  - 📌 **Sintesi:** Lo ha dichiarato il portavoce del ministero della Salute
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌐 Scacchiere Globale` [Analisi: Trump riaccende la guerra con l’Iran e si prepara allo scontro con il Congresso](https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Il presidente ha lanciato importanti azioni militari a Cuba e in Iran pochi giorni prima che i democratici prendano il controllo del Congresso, scrive Anthony Zurcher.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[3] `🤖 IA & Frontiera Tech` [Uno sguardo alle 183 startup statunitensi che sono diventate unicorni nel 2026, principalmente focalizzate sull'intelligenza artificiale, inclusa Discovery Loop di Jeff Dean, valutata ~ $ 10 miliardi dopo un seed di $ 1,2 miliardi (Jagmeet Singh/TechCrunch)](https://www.techmeme.com/270102/p5#a270102p5)** — *(Techmeme)*
+  - 📌 **Sintesi:** Jagmeet Singh / TechCrunch: Uno sguardo alle 183 startup statunitensi che sono diventate unicorni nel 2026, principalmente focalizzate sull'intelligenza artificiale, inclusa Discovery Loop di Jeff Dean, valutata ~ 10 miliardi di dollari dopo un seed di 1,2 miliardi di dollari. Da gennaio a dicembre, l'intelligenza artificiale ha acceso la frenesia degli investitori, con sempre più startup che ottengono lo status di unicorno ogni mese.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💶 Macro & Finanza UE` [Dal 9 gennaio le nuove regole sui bonifici istantanei, occhio alle truffe](https://www.ansa.it/sito/notizie/economia/2027/01/02/dal-9-gennaio-le-nuove-regole-sui-bonifici-istantanei-occhio-alle-truffe_a6a4e417-d873-4cc8-897c-e95399759c58.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Adusbef: 'L'incidenza delle frodi è 14 volte superiore ai sistemi ordinari'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
 _Aggiornamento registrato il `2027-01-02 12:00 CET`_

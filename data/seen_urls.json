@@ -697,7 +697,11 @@
     "e7f6e9f7a170ea2f": "2027-01-02",
     "2c57139dc66eab1e": "2027-01-02",
     "c92b9e404dbaa520": "2027-01-02",
-    "37c1ea91a866704a": "2027-01-02"
+    "37c1ea91a866704a": "2027-01-02",
+    "f4092c13797b7a84": "2027-01-02",
+    "146bbdd53a42b75b": "2027-01-02",
+    "fe7c5aa051fc55e2": "2027-01-02",
+    "ce8d0e55cfb89b88": "2027-01-02"
   },
   "stories": [
     {
@@ -8230,15 +8234,15 @@
     {
       "key": "a29bf6c5e6b74236",
       "url_norm": "https://www.ansa.it/sito/notizie/mondo/africa/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_2d90bdab-6199-498e-aefa-a99cb9e5077e.html",
-      "date": "2027-01-01",
-      "published_at": "2027-01-01 12:00 CET",
-      "published_iso": "2027-01-01T12:00:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 13:00 CET",
+      "published_iso": "2027-01-02T13:00:00",
       "title_orig": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti",
-      "title_it": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti",
-      "content_hash": "10000f12afa1a719",
-      "title_tokens": "bambini donne largo migranti morti strage tunisia",
-      "all_tokens": "bambini bilancio dismessa donne gommone grave largo migranti morti piattaforma sea strage teme tunisia urtato watch",
-      "update_count": 0
+      "title_it": "Teheran, '97 morti e 389 feriti, anche donne e bambini'",
+      "content_hash": "f156fabcb21b86d8",
+      "title_tokens": "389 bambini donne feriti largo migranti morti strage teheran tunisia",
+      "all_tokens": "389 bambini bilancio dichiarato dismessa donne feriti gommone grave largo migranti ministero morti piattaforma portavoce salute sea strage teheran teme tunisia urtato watch",
+      "update_count": 1
     },
     {
       "key": "f044f9c0fbf33bbf",
@@ -9460,6 +9464,45 @@
       "content_hash": "5be1cd8c088acecc",
       "title_tokens": "100 again analisti analysts attacchi dollari fresh iran mezzo nuovamente oil petrolio potrebbero prezzi prices statunitensi strikes superare top",
       "all_tokens": "100 again analisti analysts attacchi aumentati considerazione considering dollari donald fresh giovedì importanti iran jumped major mezzo nuovamente oil ondata petrolio potrebbero prendendo president presidente prezzi prices riferito statunitensi stava strikes superare thursday times top trump wave york",
+      "update_count": 0
+    },
+    {
+      "key": "146bbdd53a42b75b",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 13:00 CET",
+      "published_iso": "2027-01-02T13:00:00",
+      "title_orig": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "title_it": "Analisi: Trump riaccende la guerra con l’Iran e si prepara allo scontro con il Congresso",
+      "content_hash": "a54625a9787bddba",
+      "title_tokens": "analisi analysis congress congresso fight guerra iran prepara readies reignites riaccende scontro trump war",
+      "all_tokens": "actions analisi analysis anthony azioni congress congresso control controllo cuba days democratici democrats fight guerra importanti iran lanciato launched major militari military prendano prepara president presidente readies reignites riaccende scontro scrive trump war writes zurcher",
+      "update_count": 0
+    },
+    {
+      "key": "fe7c5aa051fc55e2",
+      "url_norm": "https://www.techmeme.com/270102/p5",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 13:00 CET",
+      "published_iso": "2027-01-02T13:00:00",
+      "title_orig": "A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed (Jagmeet Singh/TechCrunch)",
+      "title_it": "Uno sguardo alle 183 startup statunitensi che sono diventate unicorni nel 2026, principalmente focalizzate sull'intelligenza artificiale, inclusa Discovery Loop di Jeff Dean, valutata ~ $ 10 miliardi dopo un seed di $ 1,2 miliardi (Jagmeet Singh/TechCrunch)",
+      "content_hash": "fa2b8ddd8a62c091",
+      "title_tokens": "10b 183 2026 artificiale became dean discovery diventate focalizzate focused including inclusa intelligenza jagmeet jeff look loop miliardi mostly principalmente seed sguardo singh startup startups statunitensi sull techcrunch unicorni unicorns valued valutata",
+      "all_tokens": "10b 183 2026 acceso achieving artificiale became dean december dicembre discovery diventate dollari every focalizzate focused frenesia frenzy gennaio ignited including inclusa intelligenza investitori investor jagmeet january jeff look loop mese miliardi mostly ottengono principalmente seed sguardo singh startup startups statunitensi status sull techcrunch unicorn unicorni unicorno unicorns valued valutata",
+      "update_count": 0
+    },
+    {
+      "key": "ce8d0e55cfb89b88",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2027/01/02/dal-9-gennaio-le-nuove-regole-sui-bonifici-istantanei-occhio-alle-truffe_a6a4e417-d873-4cc8-897c-e95399759c58.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 13:00 CET",
+      "published_iso": "2027-01-02T13:00:00",
+      "title_orig": "Dal 9 gennaio le nuove regole sui bonifici istantanei, occhio alle truffe",
+      "title_it": "Dal 9 gennaio le nuove regole sui bonifici istantanei, occhio alle truffe",
+      "content_hash": "b5b7b51a01f54f63",
+      "title_tokens": "bonifici gennaio istantanei occhio regole truffe",
+      "all_tokens": "adusbef bonifici frodi gennaio incidenza istantanei occhio ordinari regole sistemi superiore truffe",
       "update_count": 0
     }
   ]
