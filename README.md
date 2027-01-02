@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 2 Gennaio 2027
 ### «Il personale dell’ambasciata britannica in Iran è stato temporaneamente; Lula attacca Putin e Trump, 'falsi pretesti per le guerre · Il progetto di legge cinese sull’intelligenza artificiale include»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_04%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-8%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-32-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_05%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-9%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-36-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (8/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (9/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
+_Aggiornamento registrato il `2027-01-02 05:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Axios, 'per Israele Khamenei è stato ucciso, ma non è ancora confermato'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/axios-per-israele-khamenei-e-stato-ucciso-ma-non-e-ancora-confermato_84921189-4ec6-49a9-ab89-9389d0e1cb68.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Obiettivo meeting con capo pasdaran. Per Trump possibilità morte sono '50-50 o 70-30'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[2] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Il Rose Bowl si è fermato per la prima volta in assoluto mentre un tornado e una forte pioggia colpivano Los Angeles](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2027-01-01 05:00 CET).
+  - 📌 **Sintesi:** Inondazioni, evacuazioni e la minaccia di un tornado hanno costretto il primo rinvio della partita di Capodanno nella sua storia più che centenaria.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🤖 IA & Frontiera Tech` [L'analista tecnologico Dan Wang riflette sul diventare "illeggibile" per l'intelligenza artificiale, sulla resistenza al passaggio del potere all'intelligenza artificiale, sul boom tecnologico cinese in un contesto economico debole, sul dinamismo degli Stati Uniti e altro ancora (Dan Wang)](https://www.techmeme.com/270101/p17#a270101p17)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dan Wang: L'analista tecnologico Dan Wang riflette sul diventare "illeggibile" per l'intelligenza artificiale, sulla resistenza al passaggio del potere all'intelligenza artificiale, sul boom tecnologico della Cina in un'economia debole, sul dinamismo degli Stati Uniti e altro ancora. Ho iniziato a chiedere ai miei amici cosa pensano che l'intelligenza artificiale sappia di loro. I modelli ne sanno quanto un funzionario governativo, un collega o forse un coniuge?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[4] `🔭 Ricerca & Spazio` [Piccoli vortici magnetici rivelano difetti nascosti nei dispositivi quantistici](https://www.sciencedaily.com/releases/2026/12/261229020619.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** I fisici hanno scoperto che minuscoli vortici magnetici possono rivelare imperfezioni nascoste all’interno dei dispositivi quantistici senza smontarli. La scoperta inaspettata potrebbe portare a una migliore memoria del computer e a sensori più potenti a una frazione del costo dei metodi di ispezione tradizionali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
 _Aggiornamento registrato il `2027-01-02 04:00 CET`_

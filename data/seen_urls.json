@@ -665,7 +665,11 @@
     "747a9740818bb289": "2027-01-02",
     "1185a6bf7df7a9ae": "2027-01-02",
     "2936ced981470351": "2027-01-02",
-    "b4409116d6c54942": "2027-01-02"
+    "b4409116d6c54942": "2027-01-02",
+    "ca8b9b552636a3c1": "2027-01-02",
+    "417e0c62f06696de": "2027-01-02",
+    "f76ca96af3b21f1b": "2027-01-02",
+    "e2c63ca952d7171b": "2027-01-02"
   },
   "stories": [
     {
@@ -7847,15 +7851,15 @@
     {
       "key": "f068e05dda761c38",
       "url_norm": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-      "date": "2027-01-01",
-      "published_at": "2027-01-01 05:00 CET",
-      "published_iso": "2027-01-01T05:00:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 05:00 CET",
+      "published_iso": "2027-01-02T05:00:00",
       "title_orig": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "title_it": "Un tornado colpisce Los Angeles mentre una potente tempesta sconvolge i festeggiamenti del Capodanno in California",
-      "content_hash": "d7178c8a079332b2",
-      "title_tokens": "angeles california capodanno celebrations colpisce festeggiamenti hits los potente powerful sconvolge storm tempesta tornado upends",
-      "all_tokens": "angeles bracing california capodanno celebrations colpisce continue continued eccessive excessive festeggiamenti flooding forti high hits inondazioni los meridionale piogge potente potential potenziali powerful preparando rainfall sconvolge southern sta storm tempesta tornado upends venti winds",
-      "update_count": 0
+      "title_it": "Il Rose Bowl si è fermato per la prima volta in assoluto mentre un tornado e una forte pioggia colpivano Los Angeles",
+      "content_hash": "a68a9d08a5c829da",
+      "title_tokens": "angeles assoluto bowl california capodanno celebrations colpisce colpivano ever fermato festeggiamenti forte halted heavy hits los pioggia potente powerful rain rose sconvolge slam storm tempesta tornado upends",
+      "all_tokens": "100 angeles assoluto bowl bracing california capodanno celebrations centenaria colpisce colpivano continue continued costretto eccessive evacuations evacuazioni ever excessive fermato festeggiamenti flooding forced forte forti game halted heavy high history hits inondazioni los meridionale minaccia partita piogge pioggia postponement potente potential potenziali powerful preparando primo rain rainfall rinvio rose sconvolge slam southern sta storia storm tempesta threat tornado upends venti winds",
+      "update_count": 1
     },
     {
       "key": "febb3490f5570f98",
@@ -9025,6 +9029,45 @@
       "content_hash": "45c79cbc6cb8db6f",
       "title_tokens": "artificiale become cambiando capo changing chief diventare everybody google intelligenza investigatore potrebbero privato research ricerca science scienza spiega sta",
       "all_tokens": "academic accademici accelerando accelerating adapt adattarsi artificial artificiale become cambiando capo changing chief discovery diventare dovranno everybody google intelligence intelligenza investigatore matias modo need potrebbero privato research ricerca science scienza scoperta sistemi sostiene spiega sta systems ways yossi",
+      "update_count": 0
+    },
+    {
+      "key": "ca8b9b552636a3c1",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/axios-per-israele-khamenei-e-stato-ucciso-ma-non-e-ancora-confermato_84921189-4ec6-49a9-ab89-9389d0e1cb68.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 05:00 CET",
+      "published_iso": "2027-01-02T05:00:00",
+      "title_orig": "Axios, 'per Israele Khamenei è stato ucciso, ma non è ancora confermato'",
+      "title_it": "Axios, 'per Israele Khamenei è stato ucciso, ma non è ancora confermato'",
+      "content_hash": "21f41f555aff1232",
+      "title_tokens": "axios confermato israele khamenei ucciso",
+      "all_tokens": "axios capo confermato israele khamenei meeting morte obiettivo pasdaran possibilità trump ucciso",
+      "update_count": 0
+    },
+    {
+      "key": "f76ca96af3b21f1b",
+      "url_norm": "https://www.techmeme.com/270101/p17",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 05:00 CET",
+      "published_iso": "2027-01-02T05:00:00",
+      "title_orig": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+      "title_it": "L'analista tecnologico Dan Wang riflette sul diventare \"illeggibile\" per l'intelligenza artificiale, sulla resistenza al passaggio del potere all'intelligenza artificiale, sul boom tecnologico cinese in un contesto economico debole, sul dinamismo degli Stati Uniti e altro ancora (Dan Wang)",
+      "content_hash": "427794d23b7b2ae2",
+      "title_tokens": "analista analyst artificiale becoming boom china cinese contesto dan debole dinamismo diventare dynamism economico economy handover illeggibile illegible intelligenza passaggio potere power reflects resistenza resisting riflette tech tecnologico uniti wang weak",
+      "all_tokens": "amici analista analyst artificiale ask becoming begun boom chiedere china cina cinese collega coniuge contesto cosa coworker dan debole dinamismo diventare dynamism economia economico economy forse friends funzionario governativo government handover illeggibile illegible iniziato intelligenza know knows miei modelli models official passaggio pensano perhaps potere power reflects resistenza resisting riflette sanno sappia spouse tech tecnologico think uniti wang weak",
+      "update_count": 0
+    },
+    {
+      "key": "e2c63ca952d7171b",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 05:00 CET",
+      "published_iso": "2027-01-02T05:00:00",
+      "title_orig": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+      "title_it": "Piccoli vortici magnetici rivelano difetti nascosti nei dispositivi quantistici",
+      "content_hash": "5f5baee69b40eba2",
+      "title_tokens": "devices difetti dispositivi flaws hidden magnetic magnetici nascosti piccoli quantistici quantum reveal rivelano tiny vortici whirlwinds",
+      "all_tokens": "apart better computer cost costo devices difetti discovered discovery dispositivi expose fisici flaws fraction frazione hidden imperfections imperfezioni inaspettata inside inspection interno ispezione lead magnetic magnetici memoria memory methods metodi migliore minuscoli nascoste nascosti physicists piccoli portare potenti potrebbe powerful quantistici quantum reveal rivelano rivelare scoperta scoperto sensori sensors smontarli taking tiny traditional tradizionali unexpected vortici whirlwinds without",
       "update_count": 0
     }
   ]
