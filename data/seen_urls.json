@@ -685,7 +685,11 @@
     "673b6594ef5dd017": "2027-01-02",
     "e70bdb5b3e6408bb": "2027-01-02",
     "5acbe994674749b0": "2027-01-02",
-    "18f5de0a7a095257": "2027-01-02"
+    "18f5de0a7a095257": "2027-01-02",
+    "de4263eb5cd5af3a": "2027-01-02",
+    "ccca25513debcb6a": "2027-01-02",
+    "5264ba0b3c8cb6c3": "2027-01-02",
+    "41460a70bf2acec8": "2027-01-02"
   },
   "stories": [
     {
@@ -9194,14 +9198,14 @@
       "key": "95a30988d1f9fec1",
       "url_norm": "https://www.ilpost.it/2027/01/01/esplosioni-citta-iran",
       "date": "2027-01-02",
-      "published_at": "2027-01-02 09:00 CET",
-      "published_iso": "2027-01-02T09:00:00",
+      "published_at": "2027-01-02 10:00 CET",
+      "published_iso": "2027-01-02T10:00:00",
       "title_orig": "Stati Uniti e Israele hanno ricominciato a bombardare l’Iran",
-      "title_it": "Quello che sappiamo degli ultimi attacchi di Stati Uniti e Israele contro l'Iran",
-      "content_hash": "fdf8c1231bfb1ebe",
-      "title_tokens": "attacchi bombardare iran israel israele know latest ricominciato sappiamo strikes ultimi uniti",
-      "all_tokens": "affermano attaccato attacchi aver bombardare bombe bombs città considerata diverse donald dropped iran israel israele know latest madre minacce mother munition munizione nuclear nucleare potente powerful ricominciato sappiamo sganciato strikes sull trump ultimi uniti",
-      "update_count": 1
+      "title_it": "I voli in tutto il Medio Oriente sono stati interrotti dopo che Stati Uniti e Israele hanno ripreso gli attacchi contro l’Iran",
+      "content_hash": "8dbe04621e1f026f",
+      "title_tokens": "across attacchi bombardare disrupted east flights interrotti iran israel israele know latest medio middle oriente resume ricominciato ripreso sappiamo strikes ultimi uniti voli",
+      "all_tokens": "across aerea affermano airline arabi attaccato attacchi atterrano aver bombardare bombe bombs bound check città compagnia considerata departing diretti disrupted diverse diversi donald dropped dubai east emirates emirati flights interrotti iran israel israele know landing latest madre medio middle minacce mother munition munizione muscat neighboring nuclear nucleare oman oriente partenza potente powerful resume ricominciato ripreso sappiamo several sganciato sospeso strikes sull suspended temporaneamente temporarily trump uae ultimi uniti vicina voli",
+      "update_count": 2
     },
     {
       "key": "496d5b141d70e030",
@@ -9279,6 +9283,58 @@
       "content_hash": "15c5128e96fe505d",
       "title_tokens": "aiutarti artificiale domain dominio dream esperienza esperti experience experts help industry intelligenza job land lavoro nell ottenere settore sogni tuoi your",
       "all_tokens": "aiutarti artificiale assumendo competenze domain dominio dream engineering esperienza esperti experience experts help hiring industry ingegneristiche intelligenza job know land lavoro nell ottenere settore skills sogni stanno startup startups tuoi your",
+      "update_count": 0
+    },
+    {
+      "key": "673b6594ef5dd017",
+      "url_norm": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 09:00 CET",
+      "published_iso": "2027-01-02T09:00:00",
+      "title_orig": "What we know about US and Israel's latest strikes on Iran",
+      "title_it": "Quello che sappiamo degli ultimi attacchi di Stati Uniti e Israele contro l'Iran",
+      "content_hash": "fdf8c1231bfb1ebe",
+      "title_tokens": "attacchi iran israel israele know latest sappiamo strikes ultimi uniti",
+      "all_tokens": "affermano attacchi aver bombe bombs considerata dropped iran israel israele know latest madre mother munition munizione nuclear nucleare potente powerful sappiamo sganciato strikes sull ultimi uniti",
+      "update_count": 0
+    },
+    {
+      "key": "de4263eb5cd5af3a",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/eisenkot-operazione-congiunta-intensa-e-mirata-contro-capacita-nucleari-iran_11c80f25-ee37-4ebf-9181-290d52f96d71.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 10:00 CET",
+      "published_iso": "2027-01-02T10:00:00",
+      "title_orig": "Eisenkot, 'operazione congiunta, intensa e mirata contro capacità nucleari Iran'",
+      "title_it": "Eisenkot, 'operazione congiunta, intensa e mirata contro capacità nucleari Iran'",
+      "content_hash": "5204224b847b268c",
+      "title_tokens": "capacità congiunta eisenkot intensa iran mirata nucleari operazione",
+      "all_tokens": "canale capacità congiunta diplomatico eisenkot esaurito intensa iran iraniano mirata nucleari operazione regime",
+      "update_count": 0
+    },
+    {
+      "key": "ccca25513debcb6a",
+      "url_norm": "https://www.ilpost.it/2027/01/01/in-colombia-un-attacco-aereo-contro-un-gruppo-paramilitare-ha-ucciso-almeno-29-persone",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 10:00 CET",
+      "published_iso": "2027-01-02T10:00:00",
+      "title_orig": "In Colombia un attacco aereo contro un gruppo paramilitare ha ucciso almeno 29 persone",
+      "title_it": "In Colombia un attacco aereo contro un gruppo paramilitare ha ucciso almeno 29 persone",
+      "content_hash": "9f905876a6970b68",
+      "title_tokens": "aereo almeno attacco colombia gruppo paramilitare persone ucciso",
+      "all_tokens": "aereo almeno attacco colombia gruppo paramilitare persone ucciso",
+      "update_count": 0
+    },
+    {
+      "key": "41460a70bf2acec8",
+      "url_norm": "https://www.techmeme.com/270102/p2",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 10:00 CET",
+      "published_iso": "2027-01-02T10:00:00",
+      "title_orig": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+      "title_it": "Funzionari dell’UE affermano che stanno cercando modi per adattare le leggi sul copyright per rafforzare il potere contrattuale dei titolari dei diritti nelle trattative con i laboratori di intelligenza artificiale sui dati di addestramento (Barbara Moens/Financial Times)",
+      "content_hash": "b1feccc761982da3",
+      "title_tokens": "adapt adattare addestramento affermano artificiale barbara bargaining cercando contrattuale copyright data dati dell diritti financial funzionari holders intelligenza laboratori labs laws leggi modi moens negotiations officials potere power rafforzare rights seeking stanno strengthen times titolari training trattative ways",
+      "all_tokens": "adapt adattare addestramento affermano artificiale barbara bargaining bloc blocco cercando commission commissione contrattuale copyright data dati deal dell diritti editori ensure equo europea european fair financial formazione funzionari garantire holders intelligenza laboratori labs laws leggi legislation legislazione modi moens musicians musicisti negotiations negoziazioni officials ottengano pianificando planning potere power publishers rafforzare review revisione rights seeking sta stanno strengthen times titolari training trattamento trattative ways",
       "update_count": 0
     }
   ]

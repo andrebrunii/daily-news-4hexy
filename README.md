@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 2 Gennaio 2027
 ### «Il personale dell’ambasciata britannica in Iran è stato temporaneamente; Lula attacca Putin e Trump, 'falsi pretesti per le guerre · Il progetto di legge cinese sull’intelligenza artificiale include»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_09%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-13%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-52-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_10%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-14%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-56-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (13/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (14/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
+_Aggiornamento registrato il `2027-01-02 10:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Eisenkot, 'operazione congiunta, intensa e mirata contro capacità nucleari Iran'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/eisenkot-operazione-congiunta-intensa-e-mirata-contro-capacita-nucleari-iran_11c80f25-ee37-4ebf-9181-290d52f96d71.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Canale diplomatico con il regime iraniano si era esaurito'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🇮🇹 Italia & Esteri` [In Colombia un attacco aereo contro un gruppo paramilitare ha ucciso almeno 29 persone](https://www.ilpost.it/2027/01/01/in-colombia-un-attacco-aereo-contro-un-gruppo-paramilitare-ha-ucciso-almeno-29-persone/)** — *(Il Post)*
+  - 📌 **Sintesi:** Approfondimento disponibile nella fonte originale collegata.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[3] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [I voli in tutto il Medio Oriente sono stati interrotti dopo che Stati Uniti e Israele hanno ripreso gli attacchi contro l’Iran](https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2027-01-02 09:00 CET).
+  - 📌 **Sintesi:** La compagnia aerea Emirates ha temporaneamente sospeso il check-in per i voli in partenza da Dubai, con diversi voli diretti negli Emirati Arabi Uniti che atterrano nella vicina Muscat in Oman.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[4] `🤖 IA & Frontiera Tech` [Funzionari dell’UE affermano che stanno cercando modi per adattare le leggi sul copyright per rafforzare il potere contrattuale dei titolari dei diritti nelle trattative con i laboratori di intelligenza artificiale sui dati di addestramento (Barbara Moens/Financial Times)](https://www.techmeme.com/270102/p2#a270102p2)** — *(Techmeme)*
+  - 📌 **Sintesi:** Barbara Moens / Financial Times: I funzionari dell'UE affermano che stanno cercando modi per adattare le leggi sul copyright per rafforzare il potere contrattuale dei titolari dei diritti nelle negoziazioni con i laboratori di intelligenza artificiale sui dati di formazione - La Commissione europea sta pianificando una revisione della legislazione del blocco per garantire che editori, musicisti e altri titolari dei diritti ottengano un trattamento equo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
 _Aggiornamento registrato il `2027-01-02 09:00 CET`_
