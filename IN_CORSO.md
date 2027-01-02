@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-12-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-13-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `09:00 CET` — Ricerca Oraria (13/23)
+_Aggiornamento registrato il `2027-01-02 09:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` `🔄 AGGIORNAMENTO` [Quello che sappiamo degli ultimi attacchi di Stati Uniti e Israele contro l'Iran](https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2027-01-02 08:00 CET).
+  - 📌 **Sintesi:** Gli Stati Uniti affermano di aver sganciato la "madre di tutte le bombe" sull'Iran, considerata la loro più potente munizione non nucleare.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Il differenziale del costo dell'energia resta il tallone d'Achille della competitività italiana ed europea: ogni scossa sugli approvvigionamenti o sulle tecnologie energetiche incide direttamente sulle bollette e sulla tenuta delle imprese energivore.
+- **[2] `📈 Economia & Mercati` [Assolombarda, Ferraris nuovo Direttore Generale](https://www.ilsole24ore.com/art/assolombarda-ferraris-nuovo-direttore-generale-AJkn8H2C)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Innovazione, trasformazione digitale, internazionalizzazione. Sono i pilastri centrali della nuova direzione di Assolombarda, assegnata a Cristian Ferraris. Nomina deliberata dal Consiglio di Presidenza del 14 dicembre scorso con decorrenza dal...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Sondaggi, reclutatori e dirigenti della sicurezza affermano che la retribuzione dei migliori CISO è aumentata fino al 50% negli ultimi tre anni mentre le aziende cercano aiuto per combattere le minacce informatiche legate all'intelligenza artificiale (Joshua Franklin/Financial Times)](https://www.techmeme.com/270102/p4#a270102p4)** — *(Techmeme)*
+  - 📌 **Sintesi:** Joshua Franklin / Financial Times: Sondaggi, reclutatori e dirigenti della sicurezza affermano che le retribuzioni per i migliori CISO sono aumentate fino al 50% negli ultimi tre anni mentre le aziende cercano aiuto per combattere le minacce informatiche legate all'intelligenza artificiale. Gli stipendi raggiungono milioni di dollari mentre la domanda di protezione contro gli attacchi aumenta vertiginosamente. Paga per informazioni di livello superiore...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[4] `🏦 Mercati Globali` [Esperti di dominio: come l'esperienza nel settore può aiutarti a ottenere il lavoro dei tuoi sogni nell'intelligenza artificiale](https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le startup di intelligenza artificiale stanno assumendo competenze nel settore, non solo competenze ingegneristiche.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
 _Aggiornamento registrato il `2027-01-02 08:00 CET`_

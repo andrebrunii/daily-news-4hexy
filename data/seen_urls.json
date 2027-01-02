@@ -681,7 +681,11 @@
     "95a30988d1f9fec1": "2027-01-02",
     "496d5b141d70e030": "2027-01-02",
     "229c9f48c021a849": "2027-01-02",
-    "a0d948a58be34a66": "2027-01-02"
+    "a0d948a58be34a66": "2027-01-02",
+    "673b6594ef5dd017": "2027-01-02",
+    "e70bdb5b3e6408bb": "2027-01-02",
+    "5acbe994674749b0": "2027-01-02",
+    "18f5de0a7a095257": "2027-01-02"
   },
   "stories": [
     {
@@ -9190,14 +9194,14 @@
       "key": "95a30988d1f9fec1",
       "url_norm": "https://www.ilpost.it/2027/01/01/esplosioni-citta-iran",
       "date": "2027-01-02",
-      "published_at": "2027-01-02 08:00 CET",
-      "published_iso": "2027-01-02T08:00:00",
+      "published_at": "2027-01-02 09:00 CET",
+      "published_iso": "2027-01-02T09:00:00",
       "title_orig": "Stati Uniti e Israele hanno ricominciato a bombardare l’Iran",
-      "title_it": "Stati Uniti e Israele hanno ricominciato a bombardare l’Iran",
-      "content_hash": "45069254aaa9c802",
-      "title_tokens": "bombardare iran israele ricominciato uniti",
-      "all_tokens": "attaccato bombardare città diverse donald iran israele minacce ricominciato trump uniti",
-      "update_count": 0
+      "title_it": "Quello che sappiamo degli ultimi attacchi di Stati Uniti e Israele contro l'Iran",
+      "content_hash": "fdf8c1231bfb1ebe",
+      "title_tokens": "attacchi bombardare iran israel israele know latest ricominciato sappiamo strikes ultimi uniti",
+      "all_tokens": "affermano attaccato attacchi aver bombardare bombe bombs città considerata diverse donald dropped iran israel israele know latest madre minacce mother munition munizione nuclear nucleare potente powerful ricominciato sappiamo sganciato strikes sull trump ultimi uniti",
+      "update_count": 1
     },
     {
       "key": "496d5b141d70e030",
@@ -9236,6 +9240,45 @@
       "content_hash": "cf710403a2f84770",
       "title_tokens": "artificiale cambiato changed intelligenza mente minds minutes minuti nearly people persona quasi",
       "all_tokens": "abandon abbandonare artificiale basato belief cambiato changed chatbot cinque conversation conversazione convinced convinto credenza esperto expert falsa false five human intelligenza mente minds minute minutes minuti nearly parlare partecipante participants pensavano people persona persone persuasive persuasivo quando quasi risultato sorprendentemente speaking sull surprisingly thought three tre umano",
+      "update_count": 0
+    },
+    {
+      "key": "e70bdb5b3e6408bb",
+      "url_norm": "https://www.ilsole24ore.com/art/assolombarda-ferraris-nuovo-direttore-generale-ajkn8h2c",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 09:00 CET",
+      "published_iso": "2027-01-02T09:00:00",
+      "title_orig": "Assolombarda, Ferraris nuovo Direttore Generale",
+      "title_it": "Assolombarda, Ferraris nuovo Direttore Generale",
+      "content_hash": "e24d69490de286b1",
+      "title_tokens": "assolombarda direttore ferraris generale",
+      "all_tokens": "assegnata assolombarda centrali consiglio cristian decorrenza deliberata dicembre digitale direttore direzione ferraris generale innovazione internazionalizzazione nomina pilastri presidenza scorso trasformazione",
+      "update_count": 0
+    },
+    {
+      "key": "5acbe994674749b0",
+      "url_norm": "https://www.techmeme.com/270102/p4",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 09:00 CET",
+      "published_iso": "2027-01-02T09:00:00",
+      "title_orig": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+      "title_it": "Sondaggi, reclutatori e dirigenti della sicurezza affermano che la retribuzione dei migliori CISO è aumentata fino al 50% negli ultimi tre anni mentre le aziende cercano aiuto per combattere le minacce informatiche legate all'intelligenza artificiale (Joshua Franklin/Financial Times)",
+      "content_hash": "2da9861c0c11cd30",
+      "title_tokens": "affermano aiuto artificiale aumentata aziende cercano ciso cisos combattere cyber dirigenti execs fighting financial fino firms franklin help informatiche intelligenza joshua legate migliori minacce past pay reclutatori recruiters related retribuzione risen security seek sicurezza sondaggi surveys threats three times top tre ultimi",
+      "all_tokens": "affermano against aiuto artificiale attacchi attacks aumenta aumentata aumentate aziende cercano chief ciso cisos combattere cyber demand dirigenti dollari dollars domanda execs fighting financial fino firms franklin help informatiche information informazioni intelligenza joshua legate livello migliori milioni millions minacce paga past pay protection protezione raggiungono reclutatori recruiters related retribuzione retribuzioni risen salaries security seek sicurezza soars sondaggi stipendi stretch superiore surveys threats three times top tre ultimi vertiginosamente",
+      "update_count": 0
+    },
+    {
+      "key": "18f5de0a7a095257",
+      "url_norm": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 09:00 CET",
+      "published_iso": "2027-01-02T09:00:00",
+      "title_orig": "Domain experts: How industry experience can help you land your dream AI job",
+      "title_it": "Esperti di dominio: come l'esperienza nel settore può aiutarti a ottenere il lavoro dei tuoi sogni nell'intelligenza artificiale",
+      "content_hash": "15c5128e96fe505d",
+      "title_tokens": "aiutarti artificiale domain dominio dream esperienza esperti experience experts help industry intelligenza job land lavoro nell ottenere settore sogni tuoi your",
+      "all_tokens": "aiutarti artificiale assumendo competenze domain dominio dream engineering esperienza esperti experience experts help hiring industry ingegneristiche intelligenza job know land lavoro nell ottenere settore skills sogni stanno startup startups tuoi your",
       "update_count": 0
     }
   ]
