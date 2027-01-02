@@ -689,7 +689,11 @@
     "de4263eb5cd5af3a": "2027-01-02",
     "ccca25513debcb6a": "2027-01-02",
     "5264ba0b3c8cb6c3": "2027-01-02",
-    "41460a70bf2acec8": "2027-01-02"
+    "41460a70bf2acec8": "2027-01-02",
+    "20897efb0f2163da": "2027-01-02",
+    "294ee5892638a9c1": "2027-01-02",
+    "1475fb32eadfec63": "2027-01-02",
+    "b67c8a17cf4dfc96": "2027-01-02"
   },
   "stories": [
     {
@@ -9335,6 +9339,71 @@
       "content_hash": "b1feccc761982da3",
       "title_tokens": "adapt adattare addestramento affermano artificiale barbara bargaining cercando contrattuale copyright data dati dell diritti financial funzionari holders intelligenza laboratori labs laws leggi modi moens negotiations officials potere power rafforzare rights seeking stanno strengthen times titolari training trattative ways",
       "all_tokens": "adapt adattare addestramento affermano artificiale barbara bargaining bloc blocco cercando commission commissione contrattuale copyright data dati deal dell diritti editori ensure equo europea european fair financial formazione funzionari garantire holders intelligenza laboratori labs laws leggi legislation legislazione modi moens musicians musicisti negotiations negoziazioni officials ottengano pianificando planning potere power publishers rafforzare review revisione rights seeking sta stanno strengthen times titolari training trattamento trattative ways",
+      "update_count": 0
+    },
+    {
+      "key": "5264ba0b3c8cb6c3",
+      "url_norm": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 10:00 CET",
+      "published_iso": "2027-01-02T10:00:00",
+      "title_orig": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+      "title_it": "I voli in tutto il Medio Oriente sono stati interrotti dopo che Stati Uniti e Israele hanno ripreso gli attacchi contro l’Iran",
+      "content_hash": "8dbe04621e1f026f",
+      "title_tokens": "across attacchi disrupted east flights interrotti iran israel israele medio middle oriente resume ripreso strikes uniti voli",
+      "all_tokens": "across aerea airline arabi attacchi atterrano bound check compagnia departing diretti disrupted diversi dubai east emirates emirati flights interrotti iran israel israele landing medio middle muscat neighboring oman oriente partenza resume ripreso several sospeso strikes suspended temporaneamente temporarily uae uniti vicina voli",
+      "update_count": 0
+    },
+    {
+      "key": "20897efb0f2163da",
+      "url_norm": "https://it.euronews.com/2027/01/02/cipro-grecia-invia-la-nuova-fregata-nearchos-per-rafforzare-la-difesa-aerea",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 11:00 CET",
+      "published_iso": "2027-01-02T11:00:00",
+      "title_orig": "Cipro, Grecia invia la nuova fregata 'Nearchos' per rafforzare la difesa aerea",
+      "title_it": "Cipro, Grecia invia la nuova fregata 'Nearchos' per rafforzare la difesa aerea",
+      "content_hash": "3927b17950f35047",
+      "title_tokens": "aerea cipro difesa fregata grecia invia nearchos rafforzare",
+      "all_tokens": "aerea alba alert allerta attacco attivato cipro dall difesa fregata grecia invia iran minacce nearchos rafforzare sabato seguite sistema usa",
+      "update_count": 0
+    },
+    {
+      "key": "294ee5892638a9c1",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/cnn-lattacco-usa-durera-giorni-non-ore_a6f2881b-a0a7-4427-9495-b4c6a4b0d548.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 11:00 CET",
+      "published_iso": "2027-01-02T11:00:00",
+      "title_orig": "Cnn, l'attacco Usa durerà giorni non ore",
+      "title_it": "Cnn, l'attacco Usa durerà giorni non ore",
+      "content_hash": "906f02cdabcea4e9",
+      "title_tokens": "attacco cnn durerà usa",
+      "all_tokens": "attacco capodanno cnn deciso durerà notte trump usa",
+      "update_count": 0
+    },
+    {
+      "key": "1475fb32eadfec63",
+      "url_norm": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 11:00 CET",
+      "published_iso": "2027-01-02T11:00:00",
+      "title_orig": "Plato’s ship of state",
+      "title_it": "La nave dello stato di Platone",
+      "content_hash": "9d0398d578ff6445",
+      "title_tokens": "nave plato platone ship",
+      "all_tokens": "aeon art arte dall familiar familiare governata guarda nave navigation navigazione persuasion persuasione piuttosto plato platone potere power rather ruled ship sound suona video watch",
+      "update_count": 0
+    },
+    {
+      "key": "b67c8a17cf4dfc96",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04105-9",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 11:00 CET",
+      "published_iso": "2027-01-02T11:00:00",
+      "title_orig": "PubPeer to pay moderators as numbers of comments climb",
+      "title_it": "PubPeer paga i moderatori man mano che il numero di commenti aumenta",
+      "content_hash": "ce69147dbaab2298",
+      "title_tokens": "aumenta climb commenti comments man mano moderatori moderators numbers numero paga pay pubpeer",
+      "all_tokens": "addition aggiunta aumenta climb commenti comments frequent frequenti including inclusa man mano moderatori moderators notifica notification numbers numero paga pay peer profiles profili pubpeer revamp review rinnovamento sistema site sito sottoposto system undergone users utenti",
       "update_count": 0
     }
   ]

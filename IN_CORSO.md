@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-14-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
+_Aggiornamento registrato il `2027-01-02 11:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Cipro, Grecia invia la nuova fregata 'Nearchos' per rafforzare la difesa aerea](https://it.euronews.com/2027/01/02/cipro-grecia-invia-la-nuova-fregata-nearchos-per-rafforzare-la-difesa-aerea)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Cipro è in stato di allerta dall'alba di sabato. È stato attivato il sistema CY-Alert dopo le minacce seguite al nuovo attacco degli USA in Iran
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌍 Geopolitica & Mondo` [Cnn, l'attacco Usa durerà giorni non ore](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/cnn-lattacco-usa-durera-giorni-non-ore_a6f2881b-a0a7-4427-9495-b4c6a4b0d548.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Trump ha deciso nella notte di Capodanno
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🏛️ Filosofia & Idee` [La nave dello stato di Platone](https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Per Platone, lo stato era una nave governata dal potere della persuasione piuttosto che dall’arte della navigazione – ti suona familiare? - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[4] `🧬 Scienza & Scoperte` [PubPeer paga i moderatori man mano che il numero di commenti aumenta](https://www.nature.com/articles/d41586-026-04105-9)** — *(Nature Research)*
+  - 📌 **Sintesi:** Il sito di peer-review è stato sottoposto a un rinnovamento, inclusa l'aggiunta di profili per gli utenti frequenti e un nuovo sistema di notifica.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `10:00 CET` — Ricerca Oraria (14/23)
 _Aggiornamento registrato il `2027-01-02 10:00 CET`_
