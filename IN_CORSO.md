@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-15-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-16-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `12:00 CET` — Ricerca Oraria (16/23)
+_Aggiornamento registrato il `2027-01-02 12:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [Saldi al via, affari fino a 6 miliardi](https://www.ilsole24ore.com/art/saldi-via-affari-fino-6-miliardi-cenone-piu-caro-10-cento-AJ1FJK2C)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Scatta martedì 5 gennaio la stagione dei saldi invernali, primo banco di prova per i consumi delle famiglie italiane nel 2027. Ad anticipare di tre giorni l’appuntamento sarà la Valle...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Media, 'Iran ha assicurato a leader regionali che Mojtaba Khamenei è vivo'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/media-iran-ha-assicurato-a-leader-regionali-che-mojtaba-khamenei-e-vivo_31afa79c-73e1-4cb2-9436-08c8ab63cf33.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo scrive il Guardian, 'non è rimasto ucciso'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` [Cgia, nel 2026 Enna, Ragusa e Lecce hanno trainato la crescita del Paese](https://www.ansa.it/sito/notizie/economia/2027/01/02/cgia-nel-2026-enna-ragusa-e-lecce-hanno-trainato-la-crescita-del_56e8d6d3-31cb-41cb-a81e-df8b9ee9b96d.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Nel 2027 saranno Trieste, Reggio Emilia e Milano
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🏦 Mercati Globali` [I prezzi del petrolio potrebbero superare nuovamente i 100 dollari, dicono gli analisti, in mezzo ai nuovi attacchi statunitensi contro l’Iran](https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** I prezzi del petrolio sono aumentati giovedì, dopo che il New York Times ha riferito che il presidente Donald Trump stava prendendo in considerazione una nuova ondata di importanti attacchi contro l’Iran.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
 
 ### 🕒 Ora `11:00 CET` — Ricerca Oraria (15/23)
 _Aggiornamento registrato il `2027-01-02 11:00 CET`_

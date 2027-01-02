@@ -693,7 +693,11 @@
     "20897efb0f2163da": "2027-01-02",
     "294ee5892638a9c1": "2027-01-02",
     "1475fb32eadfec63": "2027-01-02",
-    "b67c8a17cf4dfc96": "2027-01-02"
+    "b67c8a17cf4dfc96": "2027-01-02",
+    "e7f6e9f7a170ea2f": "2027-01-02",
+    "2c57139dc66eab1e": "2027-01-02",
+    "c92b9e404dbaa520": "2027-01-02",
+    "37c1ea91a866704a": "2027-01-02"
   },
   "stories": [
     {
@@ -9404,6 +9408,58 @@
       "content_hash": "ce69147dbaab2298",
       "title_tokens": "aumenta climb commenti comments man mano moderatori moderators numbers numero paga pay pubpeer",
       "all_tokens": "addition aggiunta aumenta climb commenti comments frequent frequenti including inclusa man mano moderatori moderators notifica notification numbers numero paga pay peer profiles profili pubpeer revamp review rinnovamento sistema site sito sottoposto system undergone users utenti",
+      "update_count": 0
+    },
+    {
+      "key": "e7f6e9f7a170ea2f",
+      "url_norm": "https://www.ilsole24ore.com/art/saldi-via-affari-fino-6-miliardi-cenone-piu-caro-10-cento-aj1fjk2c",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 12:00 CET",
+      "published_iso": "2027-01-02T12:00:00",
+      "title_orig": "Saldi al via, affari fino a 6 miliardi",
+      "title_it": "Saldi al via, affari fino a 6 miliardi",
+      "content_hash": "710904d06478f53b",
+      "title_tokens": "affari fino miliardi saldi",
+      "all_tokens": "2027 affari anticipare appuntamento banco consumi famiglie fino gennaio invernali italiane martedì miliardi primo prova saldi scatta stagione tre valle",
+      "update_count": 0
+    },
+    {
+      "key": "2c57139dc66eab1e",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/media-iran-ha-assicurato-a-leader-regionali-che-mojtaba-khamenei-e-vivo_31afa79c-73e1-4cb2-9436-08c8ab63cf33.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 12:00 CET",
+      "published_iso": "2027-01-02T12:00:00",
+      "title_orig": "Media, 'Iran ha assicurato a leader regionali che Mojtaba Khamenei è vivo'",
+      "title_it": "Media, 'Iran ha assicurato a leader regionali che Mojtaba Khamenei è vivo'",
+      "content_hash": "46e565c85c952054",
+      "title_tokens": "assicurato iran khamenei leader media mojtaba regionali vivo",
+      "all_tokens": "assicurato guardian iran khamenei leader media mojtaba regionali rimasto scrive ucciso vivo",
+      "update_count": 0
+    },
+    {
+      "key": "c92b9e404dbaa520",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2027/01/02/cgia-nel-2026-enna-ragusa-e-lecce-hanno-trainato-la-crescita-del_56e8d6d3-31cb-41cb-a81e-df8b9ee9b96d.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 12:00 CET",
+      "published_iso": "2027-01-02T12:00:00",
+      "title_orig": "Cgia, nel 2026 Enna, Ragusa e Lecce hanno trainato la crescita del Paese",
+      "title_it": "Cgia, nel 2026 Enna, Ragusa e Lecce hanno trainato la crescita del Paese",
+      "content_hash": "c7ee45c580f3f006",
+      "title_tokens": "2026 cgia crescita enna lecce paese ragusa trainato",
+      "all_tokens": "2026 2027 cgia crescita emilia enna lecce milano paese ragusa reggio trainato trieste",
+      "update_count": 0
+    },
+    {
+      "key": "37c1ea91a866704a",
+      "url_norm": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 12:00 CET",
+      "published_iso": "2027-01-02T12:00:00",
+      "title_orig": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+      "title_it": "I prezzi del petrolio potrebbero superare nuovamente i 100 dollari, dicono gli analisti, in mezzo ai nuovi attacchi statunitensi contro l’Iran",
+      "content_hash": "5be1cd8c088acecc",
+      "title_tokens": "100 again analisti analysts attacchi dollari fresh iran mezzo nuovamente oil petrolio potrebbero prezzi prices statunitensi strikes superare top",
+      "all_tokens": "100 again analisti analysts attacchi aumentati considerazione considering dollari donald fresh giovedì importanti iran jumped major mezzo nuovamente oil ondata petrolio potrebbero prendendo president presidente prezzi prices riferito statunitensi stava strikes superare thursday times top trump wave york",
       "update_count": 0
     }
   ]
