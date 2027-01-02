@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 2 Gennaio 2027
 ### «Il personale dell’ambasciata britannica in Iran è stato temporaneamente; Cipro, Grecia invia la nuova fregata 'Nearchos' per rafforzare · Il progetto di legge cinese sull’intelligenza artificiale include»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_14%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-18%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-72-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_15%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-19%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-76-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (18/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (19/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
+_Aggiornamento registrato il `2027-01-02 15:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [USA e Israele attaccano l'Iran, estesa al Medio Oriente: oltre 90 morti, colpiti impianti nucleari](https://it.euronews.com/2027/01/02/usa-e-israele-attaccano-liran-estesa-al-medio-oriente-oltre-90-morti-colpiti-impianti-nucl)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** La guerra con l'Iran si estende dopo nuovi attacchi di USA e Israele contro la leadership iraniana. Il destino dell'ayatollah Khamenei è incerto. Washington ha usato la "madre di tutte le bombe"
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `🌐 Scacchiere Globale` [Jeremy Bowen: Le guerre di successo hanno obiettivi strategici chiari, questa no](https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** Gli Stati Uniti e Israele hanno riacceso la loro guerra contro l’Iran. Ma qual è l’obiettivo di questo conflitto?
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ogni instabilità lungo l'arco di crisi euro-mediterraneo si riflette immediatamente sui flussi energetici, commerciali e diplomatici gestiti in prima battuta dall'Italia come frontiera meridionale d'Europa.
+- **[3] `🏦 Mercati Globali` [Berkshire batte l’S&P 500 nel 2026 con il margine più ampio degli ultimi quattro anni](https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Nel primo anno di Greg Abel come CEO, le azioni di Classe A di Berkshire Hathaway hanno sovraperformato l'indice S&P 500, dividendi inclusi, di 9,1 punti percentuali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `💶 Macro & Finanza UE` [Assolombarda, 'Ferraris dg nel segno di innovazione e apertura internazionale'](https://www.ansa.it/sito/notizie/economia/2027/01/02/assolombarda-ferraris-dg-nel-segno-di-innovazione-e-apertura-internazionale_2c235e7a-73f0-4356-981a-bb507d776987.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Biffi: obiettivo competitività e accrescere l'attrattività del territorio
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
 
 ### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
 _Aggiornamento registrato il `2027-01-02 14:00 CET`_

@@ -705,7 +705,11 @@
     "61f3261cc475a972": "2027-01-02",
     "cfc43f82152acfc1": "2027-01-02",
     "036151148a0a80c9": "2027-01-02",
-    "a91ab4cc2bbd1b67": "2027-01-02"
+    "a91ab4cc2bbd1b67": "2027-01-02",
+    "6c7fcf8bf63abeca": "2027-01-02",
+    "c8f0abba972dbf5e": "2027-01-02",
+    "f75212eebd762215": "2027-01-02",
+    "2b8065a7aafd5d65": "2027-01-02"
   },
   "stories": [
     {
@@ -9572,6 +9576,58 @@
       "content_hash": "d256b910d33427b2",
       "title_tokens": "000 adulti adults clues giovani indizi iniziando late nearly offers offre quasi starting statine statins stiamo studio study tardi troppo young",
       "all_tokens": "000 abbassare adulti adults alto arco cardiovascolari cardiovascular cholesterol cinque clues colesterolo collegato cuore earlier eventi events findings five giovani heart high indizi iniziando iniziare late life linked lower lowering maggiori major meaningful minor nearly nell offer offers offre offrire potrebbe precocemente protection protezione quasi regolare regular rischio risk risultati significativa starting statin statine statins stiamo studio study suggeriscono suggest tardi trattamento treatment troppo uso vita young",
+      "update_count": 0
+    },
+    {
+      "key": "6c7fcf8bf63abeca",
+      "url_norm": "https://it.euronews.com/2027/01/02/usa-e-israele-attaccano-liran-estesa-al-medio-oriente-oltre-90-morti-colpiti-impianti-nucl",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 15:00 CET",
+      "published_iso": "2027-01-02T15:00:00",
+      "title_orig": "USA e Israele attaccano l'Iran, estesa al Medio Oriente: oltre 90 morti, colpiti impianti nucleari",
+      "title_it": "USA e Israele attaccano l'Iran, estesa al Medio Oriente: oltre 90 morti, colpiti impianti nucleari",
+      "content_hash": "6ed6d59aebec6ce5",
+      "title_tokens": "attaccano colpiti estesa impianti iran israele medio morti nucleari oriente usa",
+      "all_tokens": "attaccano attacchi ayatollah bombe colpiti dell destino estende estesa guerra impianti incerto iran iraniana israele khamenei leadership madre medio morti nucleari oriente usa usato washington",
+      "update_count": 0
+    },
+    {
+      "key": "c8f0abba972dbf5e",
+      "url_norm": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 15:00 CET",
+      "published_iso": "2027-01-02T15:00:00",
+      "title_orig": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "title_it": "Jeremy Bowen: Le guerre di successo hanno obiettivi strategici chiari, questa no",
+      "content_hash": "a9337d8a6c272cec",
+      "title_tokens": "bowen chiari clear guerre hasn jeremy obiettivi objectives strategic strategici successful successo wars",
+      "all_tokens": "against bowen chiari clear conflict conflitto guerra guerre hasn iran israel israele jeremy obiettivi obiettivo objective objectives qual reignited riacceso states strategic strategici successful successo united uniti war wars",
+      "update_count": 0
+    },
+    {
+      "key": "f75212eebd762215",
+      "url_norm": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 15:00 CET",
+      "published_iso": "2027-01-02T15:00:00",
+      "title_orig": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+      "title_it": "Berkshire batte l’S&P 500 nel 2026 con il margine più ampio degli ultimi quattro anni",
+      "content_hash": "d6583677a6abe4d7",
+      "title_tokens": "2026 500 ampio batte beats berkshire biggest four margin margine quattro ultimi",
+      "all_tokens": "2026 500 abel ampio azioni batte beats berkshire biggest ceo class classe dividendi dividends four greg hathaway included inclusi index indice margin margine outperformed percentage percentuali points primo punti quattro shares sovraperformato ultimi",
+      "update_count": 0
+    },
+    {
+      "key": "2b8065a7aafd5d65",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2027/01/02/assolombarda-ferraris-dg-nel-segno-di-innovazione-e-apertura-internazionale_2c235e7a-73f0-4356-981a-bb507d776987.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 15:00 CET",
+      "published_iso": "2027-01-02T15:00:00",
+      "title_orig": "Assolombarda, 'Ferraris dg nel segno di innovazione e apertura internazionale'",
+      "title_it": "Assolombarda, 'Ferraris dg nel segno di innovazione e apertura internazionale'",
+      "content_hash": "cecd53ab301a266c",
+      "title_tokens": "apertura assolombarda ferraris innovazione internazionale segno",
+      "all_tokens": "accrescere apertura assolombarda attrattività biffi competitività ferraris innovazione internazionale obiettivo segno territorio",
       "update_count": 0
     }
   ]
