@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 2 Gennaio 2027
 ### «Allerta dopo attacchi contro l'Iran, Italia e Francia inviano navi; Il personale dell’ambasciata britannica in Iran è stato · Il progetto di legge cinese sull’intelligenza artificiale include»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_17%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-21%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-84-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_18%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-22%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-88-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (21/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (22/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `18:00 CET` — Ricerca Oraria (22/23)
+_Aggiornamento registrato il `2027-01-02 18:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Gadi Eisenkot riporta Israele in guerra con l'Iran: le ragioni della scelta](https://it.euronews.com/2027/01/02/gadi-eisenkot-riporta-israele-in-guerra-con-liran-le-ragioni-della-scelta)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Quando era primo ministro da meno di un mese, Gadi Eisenkot si unì a Donald Trump nel rilancio delle operazioni militari contro l'Iran. Questa decisione mette in discussione l'idea che Benjamin Netanyahu fosse la forza trainante del coinvolgimento di Washington nella guerra.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌍 Geopolitica & Mondo` [Mosca, Russia e Cina chiedono una riunione del CdS dell'Onu sull'Iran per domani](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/mosca-russia-e-cina-chiedono-una-riunione-del-cds-dellonu-sulliran_cae5c777-0383-49ea-b340-ed7992a8d5d4.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Lo ha reso noto la missione permanente russa presso le Nazioni Unite
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[3] `🏦 Mercati Globali` [La guerra con l’Iran continuerà finché gli Stati Uniti non avranno la “vittoria totale”, afferma Trump](https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** "Andremo avanti finché tutti gli obiettivi militari non saranno completati", ha detto Trump in una conferenza stampa nella sua casa in Florida, Mar-a-Lago.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🤖 IA & Frontiera Tech` [Asha Sharma di Xbox afferma che gli strumenti di intelligenza artificiale stanno abbassando le barriere nella creazione di giochi, che i videogiochi "continuano a far avanzare la superintelligenza" e che l'hardware potrebbe diventare più economico (Dean Takahashi/GamesBeat)](https://www.techmeme.com/270102/p7#a270102p7)** — *(Techmeme)*
+  - 📌 **Sintesi:** Dean Takahashi / GamesBeat: Asha Sharma di Xbox afferma che gli strumenti di intelligenza artificiale stanno abbassando le barriere nella creazione di giochi, i giochi "continua a far avanzare la superintelligenza" e l'hardware potrebbe diventare più economico — In un tweet di Capodanno, il CEO di Xbox Asha Sharma ha elogiato gli strumenti di gioco di intelligenza artificiale per aver abbassato la barriera alla creazione di nuovi giochi.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
 _Aggiornamento registrato il `2027-01-02 17:00 CET`_

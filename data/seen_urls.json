@@ -717,7 +717,11 @@
     "6c74130e028b4bc8": "2027-01-02",
     "e48ad4c486c3ac78": "2027-01-02",
     "86d453f276130b57": "2027-01-02",
-    "03c884db27687857": "2027-01-02"
+    "03c884db27687857": "2027-01-02",
+    "27f2a38fb03e9a90": "2027-01-02",
+    "5fc46f1d56c29a5e": "2027-01-02",
+    "2f0f74fc5f4f3fc2": "2027-01-02",
+    "f09d00beb9da5ccd": "2027-01-02"
   },
   "stories": [
     {
@@ -9740,6 +9744,58 @@
       "content_hash": "6063f3f63d8cef28",
       "title_tokens": "100 brent dollari hyperliquid petrolio piattaforma sale sfonda",
       "all_tokens": "100 americano brent dollari hyperliquid petrolio piattaforma sale sfonda wti",
+      "update_count": 0
+    },
+    {
+      "key": "27f2a38fb03e9a90",
+      "url_norm": "https://it.euronews.com/2027/01/02/gadi-eisenkot-riporta-israele-in-guerra-con-liran-le-ragioni-della-scelta",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 18:00 CET",
+      "published_iso": "2027-01-02T18:00:00",
+      "title_orig": "Gadi Eisenkot riporta Israele in guerra con l'Iran: le ragioni della scelta",
+      "title_it": "Gadi Eisenkot riporta Israele in guerra con l'Iran: le ragioni della scelta",
+      "content_hash": "1bb3c90b513ffb99",
+      "title_tokens": "eisenkot gadi guerra iran israele ragioni riporta scelta",
+      "all_tokens": "benjamin coinvolgimento decisione discussione donald eisenkot forza fosse gadi guerra idea iran israele meno mese mette militari ministro netanyahu operazioni primo quando ragioni rilancio riporta scelta trainante trump unì washington",
+      "update_count": 0
+    },
+    {
+      "key": "5fc46f1d56c29a5e",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/mosca-russia-e-cina-chiedono-una-riunione-del-cds-dellonu-sulliran_cae5c777-0383-49ea-b340-ed7992a8d5d4.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 18:00 CET",
+      "published_iso": "2027-01-02T18:00:00",
+      "title_orig": "Mosca, Russia e Cina chiedono una riunione del CdS dell'Onu sull'Iran per domani",
+      "title_it": "Mosca, Russia e Cina chiedono una riunione del CdS dell'Onu sull'Iran per domani",
+      "content_hash": "fab913f86e415c4d",
+      "title_tokens": "cds chiedono cina dell iran mosca onu riunione russia sull",
+      "all_tokens": "cds chiedono cina dell iran missione mosca nazioni noto onu permanente presso reso riunione russa russia sull unite",
+      "update_count": 0
+    },
+    {
+      "key": "2f0f74fc5f4f3fc2",
+      "url_norm": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 18:00 CET",
+      "published_iso": "2027-01-02T18:00:00",
+      "title_orig": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+      "title_it": "La guerra con l’Iran continuerà finché gli Stati Uniti non avranno la “vittoria totale”, afferma Trump",
+      "content_hash": "247e372a22fe1343",
+      "title_tokens": "avranno continue continuerà finché guerra iran total totale trump uniti until victory vittoria war",
+      "all_tokens": "andremo avanti avranno casa completati completed conference conferenza continue continuerà detto finché florida going guerra home iran keep lago mar militari military obiettivi objectives press stampa total totale trump uniti until victory vittoria war",
+      "update_count": 0
+    },
+    {
+      "key": "f09d00beb9da5ccd",
+      "url_norm": "https://www.techmeme.com/270102/p7",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 18:00 CET",
+      "published_iso": "2027-01-02T18:00:00",
+      "title_orig": "Xbox's Asha Sharma says AI tools are lowering barriers to making games, gaming \"continues to advance superintelligence,\" and hardware could get cheaper (Dean Takahashi/GamesBeat)",
+      "title_it": "Asha Sharma di Xbox afferma che gli strumenti di intelligenza artificiale stanno abbassando le barriere nella creazione di giochi, che i videogiochi \"continuano a far avanzare la superintelligenza\" e che l'hardware potrebbe diventare più economico (Dean Takahashi/GamesBeat)",
+      "content_hash": "a221fe2da8d30a2e",
+      "title_tokens": "abbassando advance artificiale asha avanzare barriere barriers cheaper continuano continues creazione dean diventare economico far games gamesbeat gaming giochi hardware intelligenza lowering making potrebbe sharma stanno strumenti superintelligence superintelligenza takahashi tools videogiochi xbox",
+      "all_tokens": "abbassando abbassato advance artificiale asha avanzare aver barrier barriera barriere barriers capodanno ceo cheaper continua continuano continues creation creazione dean diventare economico elogiato far game games gamesbeat gaming giochi gioco hardware intelligenza lowering making potrebbe praised sharma stanno strumenti superintelligence superintelligenza takahashi tools tweet videogiochi xbox",
       "update_count": 0
     }
   ]
