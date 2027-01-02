@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-17-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-18-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `14:00 CET` — Ricerca Oraria (18/23)
+_Aggiornamento registrato il `2027-01-02 14:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Uno dei capi dell’intelligence italiana è bloccato nell’oceano Indiano a causa della guerra](https://www.ilpost.it/2027/01/02/direttore-cybersicurezza-italiana-bloccato-guerra/)** — *(Il Post)*
+  - 📌 **Sintesi:** Andrea Qaucivi, direttore dell’Agenzia per la cybersicurezza nazionale, non può tornare al momento in Italia per i problemi agli aeroporti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌍 Geopolitica & Mondo` [Mosca, 'contro l'Iran un'aggressione non provocata da nulla'](https://www.ansa.it/sito/notizie/mondo/europa/2027/01/02/mosca-contro-liran-unaggressione-non-provocata-da-nulla_a052730a-6453-4470-8692-2a29d9402bea.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'Solidarietà al popolo e alla leadership di Teheran'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[3] `💶 Macro & Finanza UE` [Bankitalia, l'eredità aiuta i più giovani ma pesa più dell'istruzione](https://www.ansa.it/sito/notizie/economia/2027/01/02/bankitalia-leredita-aiuta-i-piu-giovani-ma-pesa-piu-dellistruzione_b7a54a74-144b-4274-a231-ed040e6a9be9.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** 'Patrimonio trasferito può preservare i vantaggi familiari anche a parità di studi'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[4] `🔭 Ricerca & Spazio` [Stiamo iniziando le statine troppo tardi? Uno studio su quasi 20.000 giovani adulti offre indizi](https://www.sciencedaily.com/releases/2026/12/261223070714.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Uno studio su quasi 20.000 adulti ad alto rischio sotto i 40 anni ha collegato l’uso regolare di statine a un minor rischio di eventi cardiovascolari maggiori nell’arco di cinque anni. I risultati suggeriscono che iniziare il trattamento per abbassare il colesterolo precocemente nella vita potrebbe offrire una protezione significativa del cuore.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
 
 ### 🕒 Ora `13:00 CET` — Ricerca Oraria (17/23)
 _Aggiornamento registrato il `2027-01-02 13:00 CET`_
