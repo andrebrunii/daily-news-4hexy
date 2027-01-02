@@ -709,7 +709,11 @@
     "6c7fcf8bf63abeca": "2027-01-02",
     "c8f0abba972dbf5e": "2027-01-02",
     "f75212eebd762215": "2027-01-02",
-    "2b8065a7aafd5d65": "2027-01-02"
+    "2b8065a7aafd5d65": "2027-01-02",
+    "9066fb28515e5159": "2027-01-02",
+    "f6753d8caf840023": "2027-01-02",
+    "0519453668a51e24": "2027-01-02",
+    "b41f5156bbad23b6": "2027-01-02"
   },
   "stories": [
     {
@@ -9628,6 +9632,58 @@
       "content_hash": "cecd53ab301a266c",
       "title_tokens": "apertura assolombarda ferraris innovazione internazionale segno",
       "all_tokens": "accrescere apertura assolombarda attrattività biffi competitività ferraris innovazione internazionale obiettivo segno territorio",
+      "update_count": 0
+    },
+    {
+      "key": "9066fb28515e5159",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/02/trump-avanti-in-iran-fino-alla-distruzione-della-loro-macchina-da-guerra_3f082bd3-3c30-4c0b-bc0c-201292b162e0.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 16:00 CET",
+      "published_iso": "2027-01-02T16:00:00",
+      "title_orig": "Trump, avanti in Iran fino alla distruzione della loro macchina da guerra",
+      "title_it": "Trump, avanti in Iran fino alla distruzione della loro macchina da guerra",
+      "content_hash": "e26867ff3c08a4c7",
+      "title_tokens": "avanti distruzione fino guerra iran macchina trump",
+      "all_tokens": "arma avanti distruzione fino guerra iran macchina nucleare trump vittoria",
+      "update_count": 0
+    },
+    {
+      "key": "f6753d8caf840023",
+      "url_norm": "https://www.ilsole24ore.com/art/costa-edutainment-tavolo-50-milioni-acquisire-parchi-divertimenti-ajg9o5tc",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 16:00 CET",
+      "published_iso": "2027-01-02T16:00:00",
+      "title_orig": "Costa Edutainment, sul tavolo 50 milioni per acquisire parchi divertimenti",
+      "title_it": "Costa Edutainment, sul tavolo 50 milioni per acquisire parchi divertimenti",
+      "content_hash": "4b07c3d1c77c4ca1",
+      "title_tokens": "acquisire costa divertimenti edutainment milioni parchi tavolo",
+      "all_tokens": "2028 acquisire acquisteremo beppe cinque costa culturale divertimenti edutainment gimignano invece milioni opera parchi polo quattro san strutture tavolo",
+      "update_count": 0
+    },
+    {
+      "key": "0519453668a51e24",
+      "url_norm": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 16:00 CET",
+      "published_iso": "2027-01-02T16:00:00",
+      "title_orig": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+      "title_it": "Tesla riporta consegne di 511.000 nel quarto trimestre e 1,84 milioni nel 2026",
+      "content_hash": "35d5711ac900db5e",
+      "title_tokens": "000 2026 511 consegne deliveries fourth milioni million quarter quarto riporta tesla trimestre",
+      "all_tokens": "000 2022 2026 511 annual annuale azioni calo china cina coming competition concorrenza consegne continua continues deliveries drop elettrici fourth intensificarsi intensify milioni million particolare particularly primo quarter quarto riporta since stanno stock tesla trimestre uscendo veicoli",
+      "update_count": 0
+    },
+    {
+      "key": "b41f5156bbad23b6",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2027/01/02/ita-airways-sospende-voli-per-israele-fino-al-4-gennaio_3faab8f3-fcfb-45ab-ab12-b6bc49178801.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 16:00 CET",
+      "published_iso": "2027-01-02T16:00:00",
+      "title_orig": "Ita Airways sospende voli per Israele fino al 4 gennaio",
+      "title_it": "Ita Airways sospende voli per Israele fino al 4 gennaio",
+      "content_hash": "2a5ff68746e79491",
+      "title_tokens": "airways fino gennaio israele ita sospende voli",
+      "all_tokens": "airways aviv dubai fermano fermi fino gennaio israele ita riad rimangono sospende tel voli",
       "update_count": 0
     }
   ]

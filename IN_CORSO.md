@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-19-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
+_Aggiornamento registrato il `2027-01-02 16:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Trump, avanti in Iran fino alla distruzione della loro macchina da guerra](https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/02/trump-avanti-in-iran-fino-alla-distruzione-della-loro-macchina-da-guerra_3f082bd3-3c30-4c0b-bc0c-201292b162e0.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'La vittoria è un Iran senza arma nucleare'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riconfigurazione delle catene del valore euro-mediterranee: ciò che appare come uno scontro geoeconomico lontano si traduce in costi di approvvigionamento e nuove barriere normative per gli esportatori italiani.
+- **[2] `📈 Economia & Mercati` [Costa Edutainment, sul tavolo 50 milioni per acquisire parchi divertimenti](https://www.ilsole24ore.com/art/costa-edutainment-tavolo-50-milioni-acquisire-parchi-divertimenti-AJg9o5tC)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Beppe Costa: «Acquisteremo quattro o cinque strutture entro il 2028. Con Opera, invece, 30 milioni per polo culturale a San Gimignano»
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` [Tesla riporta consegne di 511.000 nel quarto trimestre e 1,84 milioni nel 2026](https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html)** — *(CNBC Global Economy)*
+  - 📌 **Sintesi:** Le azioni di Tesla stanno uscendo dal primo calo annuale dal 2022 mentre la concorrenza dei veicoli elettrici continua a intensificarsi, in particolare in Cina.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `💶 Macro & Finanza UE` [Ita Airways sospende voli per Israele fino al 4 gennaio](https://www.ansa.it/sito/notizie/economia/2027/01/02/ita-airways-sospende-voli-per-israele-fino-al-4-gennaio_3faab8f3-fcfb-45ab-ab12-b6bc49178801.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Si fermano anche i voli da Tel Aviv del 5 gennaio. Rimangono fermi per Riad e Dubai
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `15:00 CET` — Ricerca Oraria (19/23)
 _Aggiornamento registrato il `2027-01-02 15:00 CET`_
