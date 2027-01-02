@@ -677,7 +677,11 @@
     "c2d45608d46d574c": "2027-01-02",
     "1e6ff3f400f2fc2f": "2027-01-02",
     "897fe60f63e11430": "2027-01-02",
-    "49780d0ceba33206": "2027-01-02"
+    "49780d0ceba33206": "2027-01-02",
+    "95a30988d1f9fec1": "2027-01-02",
+    "496d5b141d70e030": "2027-01-02",
+    "229c9f48c021a849": "2027-01-02",
+    "a0d948a58be34a66": "2027-01-02"
   },
   "stories": [
     {
@@ -9180,6 +9184,58 @@
       "content_hash": "a2d6cb54c708cf16",
       "title_tokens": "insects insetti lives piccoli stanno svelando tiny tracker trackers unlocking vita",
       "all_tokens": "again app atlanta blu blue butterfly central centrale cominciarono daniels dell diretta dots eastern entomologist entomologo est farfalla finally florida gainesville heading infine insects insetti jaret line linea lives migrare migrate monarca monarch near nord north ohio orientale osservando phone piccoli popped poteva punti single singola small southeastern spuntarono stanno started stava sud svelando telefono tennessee tiny tracker trackers university università unlocking vedere vicino vita watching",
+      "update_count": 0
+    },
+    {
+      "key": "95a30988d1f9fec1",
+      "url_norm": "https://www.ilpost.it/2027/01/01/esplosioni-citta-iran",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 08:00 CET",
+      "published_iso": "2027-01-02T08:00:00",
+      "title_orig": "Stati Uniti e Israele hanno ricominciato a bombardare l’Iran",
+      "title_it": "Stati Uniti e Israele hanno ricominciato a bombardare l’Iran",
+      "content_hash": "45069254aaa9c802",
+      "title_tokens": "bombardare iran israele ricominciato uniti",
+      "all_tokens": "attaccato bombardare città diverse donald iran israele minacce ricominciato trump uniti",
+      "update_count": 0
+    },
+    {
+      "key": "496d5b141d70e030",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/pasdaran-bersaglio-legittimo-ogni-petroliera-che-si-rifornisce-nel-golfo_9805a4ae-1a69-4cdd-bb50-937c20d9416f.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 08:00 CET",
+      "published_iso": "2027-01-02T08:00:00",
+      "title_orig": "Pasdaran, 'bersaglio legittimo ogni petroliera che si rifornisce nel Golfo'",
+      "title_it": "Pasdaran, 'bersaglio legittimo ogni petroliera che si rifornisce nel Golfo'",
+      "content_hash": "1cc332bdf4e009d4",
+      "title_tokens": "bersaglio golfo legittimo pasdaran petroliera rifornisce",
+      "all_tokens": "bersaglio golfo legittimo mare misura oman partire pasdaran petroliera pomeriggio rifornisce vale",
+      "update_count": 0
+    },
+    {
+      "key": "229c9f48c021a849",
+      "url_norm": "https://www.techmeme.com/270102/p3",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 08:00 CET",
+      "published_iso": "2027-01-02T08:00:00",
+      "title_orig": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+      "title_it": "Uno sguardo alla silenziosa spinta dell'intelligenza artificiale di RedNote, mentre il produttore cinese di app lifestyle consolida i suoi team interni di intelligenza artificiale, rilascia modelli open-weight come dots3-note e altro ancora (South China Morning Post)",
+      "content_hash": "f9ef60338dd4b73b",
+      "title_tokens": "app artificiale china chinese cinese consolida consolidates dell dots3 intelligenza internal interni lifestyle like look maker modelli models morning note open post produttore push quiet rednote releases rilascia sguardo silenziosa south spinta team teams weight",
+      "all_tokens": "app artificiale best china chinese cinese conosciuta consigli consolida consolidates dell dots3 health inspiration intelligenza internal interni ispirazione itinerari itineraries known lifestyle like look maker meglio modelli models morning note open post produttore push quiet rednote releases rilascia salute sguardo shopping silenziosa south spinta stile team teams tips travel viaggio vita weight",
+      "update_count": 0
+    },
+    {
+      "key": "a0d948a58be34a66",
+      "url_norm": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 08:00 CET",
+      "published_iso": "2027-01-02T08:00:00",
+      "title_orig": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "title_it": "Solo 5 minuti con l’intelligenza artificiale hanno cambiato la mente di quasi 1 persona su 3",
+      "content_hash": "cf710403a2f84770",
+      "title_tokens": "artificiale cambiato changed intelligenza mente minds minutes minuti nearly people persona quasi",
+      "all_tokens": "abandon abbandonare artificiale basato belief cambiato changed chatbot cinque conversation conversazione convinced convinto credenza esperto expert falsa false five human intelligenza mente minds minute minutes minuti nearly parlare partecipante participants pensavano people persona persone persuasive persuasivo quando quasi risultato sorprendentemente speaking sull surprisingly thought three tre umano",
       "update_count": 0
     }
   ]

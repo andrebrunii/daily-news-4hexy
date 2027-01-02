@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 2 Gennaio 2027
 ### «Il personale dell’ambasciata britannica in Iran è stato temporaneamente; Lula attacca Putin e Trump, 'falsi pretesti per le guerre · Il progetto di legge cinese sull’intelligenza artificiale include»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_07%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-11%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-44-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_08%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-12%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-48-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,27 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (11/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (12/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `08:00 CET` — Ricerca Oraria (12/23)
+_Aggiornamento registrato il `2027-01-02 08:00 CET`_
+
+- **[1] `🇮🇹 Italia & Esteri` [Stati Uniti e Israele hanno ricominciato a bombardare l’Iran](https://www.ilpost.it/2027/01/01/esplosioni-citta-iran/)** — *(Il Post)*
+  - 📌 **Sintesi:** Hanno attaccato diverse città, dopo giorni di minacce da parte di Donald Trump
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[2] `🌍 Geopolitica & Mondo` [Pasdaran, 'bersaglio legittimo ogni petroliera che si rifornisce nel Golfo'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/pasdaran-bersaglio-legittimo-ogni-petroliera-che-si-rifornisce-nel-golfo_9805a4ae-1a69-4cdd-bb50-937c20d9416f.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'La misura a partire da questo pomeriggio, vale anche per il Mare d'Oman'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Uno sguardo alla silenziosa spinta dell'intelligenza artificiale di RedNote, mentre il produttore cinese di app lifestyle consolida i suoi team interni di intelligenza artificiale, rilascia modelli open-weight come dots3-note e altro ancora (South China Morning Post)](https://www.techmeme.com/270102/p3#a270102p3)** — *(Techmeme)*
+  - 📌 **Sintesi:** South China Morning Post: Uno sguardo alla silenziosa spinta dell'intelligenza artificiale di RedNote, mentre il produttore cinese di app per lo stile di vita consolida i suoi team interni di intelligenza artificiale, rilascia modelli open-weight come dots3-note e altro ancora: Rednote è meglio conosciuta come un'app per lo stile di vita cinese per itinerari di viaggio, consigli sulla salute e ispirazione per lo shopping.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
+- **[4] `🔭 Ricerca & Spazio` [Solo 5 minuti con l’intelligenza artificiale hanno cambiato la mente di quasi 1 persona su 3](https://www.sciencedaily.com/releases/2026/12/261223070758.htm)** — *(ScienceDaily)*
+  - 📌 **Sintesi:** Una conversazione di cinque minuti con un chatbot basato sull’intelligenza artificiale ha convinto quasi un partecipante su tre ad abbandonare una falsa credenza. Sorprendentemente, il chatbot è risultato più persuasivo quando le persone pensavano di parlare con un esperto umano.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
 
 ### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
 _Aggiornamento registrato il `2027-01-02 07:00 CET`_
