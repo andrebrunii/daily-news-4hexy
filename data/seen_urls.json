@@ -673,7 +673,11 @@
     "b1a81b16bf0f52c3": "2027-01-02",
     "a6535138f22cb459": "2027-01-02",
     "80e7bb9a95895a9a": "2027-01-02",
-    "9d1f6e4c2367924e": "2027-01-02"
+    "9d1f6e4c2367924e": "2027-01-02",
+    "c2d45608d46d574c": "2027-01-02",
+    "1e6ff3f400f2fc2f": "2027-01-02",
+    "897fe60f63e11430": "2027-01-02",
+    "49780d0ceba33206": "2027-01-02"
   },
   "stories": [
     {
@@ -9124,6 +9128,58 @@
       "content_hash": "0ee620be2ea66c36",
       "title_tokens": "attacco collaboratore iran jalili khamenei media nell ucciso",
       "all_tokens": "attacco casa collaboratore colpito insieme iran iraniana jalili khamenei media moglie nell ucciso",
+      "update_count": 0
+    },
+    {
+      "key": "c2d45608d46d574c",
+      "url_norm": "https://www.ilsole24ore.com/art/caro-vita-e-incertezza-frenano-l-arredo-ma-tiene-mercato-grandi-progetti-ajhbpc0c",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 07:00 CET",
+      "published_iso": "2027-01-02T07:00:00",
+      "title_orig": "«Caro vita e incertezza frenano l’arredo. Ma tiene il mercato dei grandi progetti»",
+      "title_it": "«Caro vita e incertezza frenano l’arredo. Ma tiene il mercato dei grandi progetti»",
+      "content_hash": "6d5407f3a406d26d",
+      "title_tokens": "arredo caro frenano grandi incertezza mercato progetti tiene vita",
+      "all_tokens": "arredo attorno calo caro contract elia federlegno fine focus formazione frenano grandi incertezza mercato parla presidente prevede progetti tiene vismara vita",
+      "update_count": 0
+    },
+    {
+      "key": "1e6ff3f400f2fc2f",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/trump-e-piu-facile-sconfiggere-liran-che-fare-un-accordo_e7cd0515-1f30-4a37-932a-eb828de6693a.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 07:00 CET",
+      "published_iso": "2027-01-02T07:00:00",
+      "title_orig": "Trump, 'è più facile sconfiggere l'Iran che fare un accordo'",
+      "title_it": "Trump, 'è più facile sconfiggere l'Iran che fare un accordo'",
+      "content_hash": "e098600c1c0a92c9",
+      "title_tokens": "accordo facile fare iran sconfiggere trump",
+      "all_tokens": "accordo conclusa durerà facile fare iran lungo operazione sconfiggere trump tutt",
+      "update_count": 0
+    },
+    {
+      "key": "897fe60f63e11430",
+      "url_norm": "https://www.techmeme.com/270102/p1",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 07:00 CET",
+      "published_iso": "2027-01-02T07:00:00",
+      "title_orig": "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (Pragya Singha Roy/Livemint)",
+      "title_it": "Il governo indiano concede licenze di comunicazione satellitare a SpaceX Starlink, Reliance Jio e Eutelsat OneWeb, che sono ora in attesa di assegnazione dello spettro (Pragya Singha Roy/Livemint)",
+      "content_hash": "2394bd81e2027a97",
+      "title_tokens": "allocation assegnazione attesa awaiting communication comunicazione concede eutelsat government governo grants indian indiano jio licenses licenze livemint oneweb pragya reliance roy satellitare satellite singha spacex spectrum spettro starlink",
+      "all_tokens": "allocation assegnazione attesa awaiting banda broadband clearing communication comunicazione concede concesso eutelsat government governo granted grants hurdle importante indian indiano jio larga licences licenses licenze livemint major normativo oneweb ostacolo pragya regulatory reliance roy satellitare satellite singha spacex spectrum spettro starlink superando",
+      "update_count": 0
+    },
+    {
+      "key": "49780d0ceba33206",
+      "url_norm": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 07:00 CET",
+      "published_iso": "2027-01-02T07:00:00",
+      "title_orig": "Tiny trackers are unlocking the lives of insects",
+      "title_it": "Piccoli tracker stanno svelando la vita degli insetti",
+      "content_hash": "a2d6cb54c708cf16",
+      "title_tokens": "insects insetti lives piccoli stanno svelando tiny tracker trackers unlocking vita",
+      "all_tokens": "again app atlanta blu blue butterfly central centrale cominciarono daniels dell diretta dots eastern entomologist entomologo est farfalla finally florida gainesville heading infine insects insetti jaret line linea lives migrare migrate monarca monarch near nord north ohio orientale osservando phone piccoli popped poteva punti single singola small southeastern spuntarono stanno started stava sud svelando telefono tennessee tiny tracker trackers university università unlocking vedere vicino vita watching",
       "update_count": 0
     }
   ]

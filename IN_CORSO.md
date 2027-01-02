@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-11-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `07:00 CET` — Ricerca Oraria (11/23)
+_Aggiornamento registrato il `2027-01-02 07:00 CET`_
+
+- **[1] `📈 Economia & Mercati` [«Caro vita e incertezza frenano l’arredo. Ma tiene il mercato dei grandi progetti»](https://www.ilsole24ore.com/art/caro-vita-e-incertezza-frenano-l-arredo-ma-tiene-mercato-grandi-progetti-AJHBpC0C)** — *(Il Sole 24 Ore)*
+  - 📌 **Sintesi:** Parla Elia Vismara, presidente di Federlegno arredo: per fine anno si prevede un calo attorno al 3%. Focus su formazione e contract
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[2] `🌍 Geopolitica & Mondo` [Trump, 'è più facile sconfiggere l'Iran che fare un accordo'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/trump-e-piu-facile-sconfiggere-liran-che-fare-un-accordo_e7cd0515-1f30-4a37-932a-eb828de6693a.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** 'L'operazione è tutt'altro che conclusa, durerà a lungo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🤖 IA & Frontiera Tech` [Il governo indiano concede licenze di comunicazione satellitare a SpaceX Starlink, Reliance Jio e Eutelsat OneWeb, che sono ora in attesa di assegnazione dello spettro (Pragya Singha Roy/Livemint)](https://www.techmeme.com/270102/p1#a270102p1)** — *(Techmeme)*
+  - 📌 **Sintesi:** Pragya Singha Roy / Livemint: Il governo indiano concede licenze di comunicazione satellitare a SpaceX Starlink, Reliance Jio e Eutelsat OneWeb, che sono ora in attesa di assegnazione dello spettro — Il governo indiano ha concesso licenze di comunicazione satellitare a Starlink, Reliance Jio e OneWeb, superando un importante ostacolo normativo per la banda larga satellitare...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `⚡ Futuro & Deep Tech` [Piccoli tracker stanno svelando la vita degli insetti](https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/)** — *(MIT Technology Review)*
+  - 📌 **Sintesi:** In un'app sul suo telefono, Jaret Daniels poteva vedere la linea di piccoli punti blu diretta a nord dalla Florida centrale. Cominciarono vicino a Gainesville e spuntarono di nuovo vicino ad Atlanta, nel Tennessee orientale, e infine nel sud-est dell'Ohio. Daniels, un entomologo dell'Università della Florida, stava osservando una singola farfalla monarca migrare verso nord,...
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
 
 ### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
 _Aggiornamento registrato il `2027-01-02 06:00 CET`_
