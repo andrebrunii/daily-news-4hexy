@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-9-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-10-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `06:00 CET` — Ricerca Oraria (10/23)
+_Aggiornamento registrato il `2027-01-02 06:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Teheran, 'l'Iran è unito, ci difenderemo fino all'ultimo respiro'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/teheran-liran-e-unito-ci-difenderemo-fino-allultimo-respiro_b52101c9-b461-4e43-b2b3-f55dfb397808.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Ghalibaf, 'colpi devastanti contro i nemici e i loro alleati'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🤖 IA & Frontiera Tech` [Stewart Brand, creatore del Whole Earth Catalog, co-fondatore della comunità online WELL e uno dei primi sostenitori dei PC e di Internet, è morto all'età di 88 anni (Robert D. McFadden/New York Times)](https://www.techmeme.com/270101/p18#a270101p18)** — *(Techmeme)*
+  - 📌 **Sintesi:** Robert D. McFadden / New York Times: Stewart Brand, creatore del Whole Earth Catalog, co-fondatore della comunità online WELL e uno dei primi sostenitori dei PC e di Internet, è morto all'età di 88 anni — Un guru della controcultura il cui compendio per gli hippy vinse un National Book Award, divenne uno dei primi sostenitori dei personal computer e di Internet.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[3] `🧬 Scienza & Scoperte` [L’intelligenza artificiale può utilizzare i segnali dello smartwatch per rilevare la pressione alta](https://www.nature.com/articles/d41586-026-03871-w)** — *(Nature Research)*
+  - 📌 **Sintesi:** È stato sviluppato un sistema di intelligenza artificiale in grado di rilevare la pressione alta utilizzando sensori di luce e accelerometro in uno smartwatch di consumo durante l’uso quotidiano. Il sistema era altrettanto preciso nel rilevare l’ipertensione quanto lo erano le misurazioni della pressione sanguigna effettuate con il bracciale nello studio del medico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Accelerazione nell'automazione dei servizi e della manifattura avanzata in Europa: in un Paese ad alto invecchiamento demografico come l'Italia, l'innovazione digitale può diventare un moltiplicatore vitale se accompagnata da formazione reale.
+- **[4] `🌍 Geopolitica & Mondo` [Media Iran, 'nell'attacco ucciso Jalili, collaboratore di Khamenei'](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/media-iran-nellattacco-ucciso-jalili-collaboratore-di-khamenei_532b00cd-0ed2-4adb-a46f-13f3898ff733.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** La tv iraniana, colpito in casa insieme alla moglie
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
 
 ### 🕒 Ora `05:00 CET` — Ricerca Oraria (9/23)
 _Aggiornamento registrato il `2027-01-02 05:00 CET`_

@@ -669,7 +669,11 @@
     "ca8b9b552636a3c1": "2027-01-02",
     "417e0c62f06696de": "2027-01-02",
     "f76ca96af3b21f1b": "2027-01-02",
-    "e2c63ca952d7171b": "2027-01-02"
+    "e2c63ca952d7171b": "2027-01-02",
+    "b1a81b16bf0f52c3": "2027-01-02",
+    "a6535138f22cb459": "2027-01-02",
+    "80e7bb9a95895a9a": "2027-01-02",
+    "9d1f6e4c2367924e": "2027-01-02"
   },
   "stories": [
     {
@@ -9068,6 +9072,58 @@
       "content_hash": "5f5baee69b40eba2",
       "title_tokens": "devices difetti dispositivi flaws hidden magnetic magnetici nascosti piccoli quantistici quantum reveal rivelano tiny vortici whirlwinds",
       "all_tokens": "apart better computer cost costo devices difetti discovered discovery dispositivi expose fisici flaws fraction frazione hidden imperfections imperfezioni inaspettata inside inspection interno ispezione lead magnetic magnetici memoria memory methods metodi migliore minuscoli nascoste nascosti physicists piccoli portare potenti potrebbe powerful quantistici quantum reveal rivelano rivelare scoperta scoperto sensori sensors smontarli taking tiny traditional tradizionali unexpected vortici whirlwinds without",
+      "update_count": 0
+    },
+    {
+      "key": "b1a81b16bf0f52c3",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/teheran-liran-e-unito-ci-difenderemo-fino-allultimo-respiro_b52101c9-b461-4e43-b2b3-f55dfb397808.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 06:00 CET",
+      "published_iso": "2027-01-02T06:00:00",
+      "title_orig": "Teheran, 'l'Iran è unito, ci difenderemo fino all'ultimo respiro'",
+      "title_it": "Teheran, 'l'Iran è unito, ci difenderemo fino all'ultimo respiro'",
+      "content_hash": "9db4da15f57bb0ed",
+      "title_tokens": "difenderemo fino iran respiro teheran ultimo unito",
+      "all_tokens": "alleati colpi devastanti difenderemo fino ghalibaf iran nemici respiro teheran ultimo unito",
+      "update_count": 0
+    },
+    {
+      "key": "a6535138f22cb459",
+      "url_norm": "https://www.techmeme.com/270101/p18",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 06:00 CET",
+      "published_iso": "2027-01-02T06:00:00",
+      "title_orig": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden/New York Times)",
+      "title_it": "Stewart Brand, creatore del Whole Earth Catalog, co-fondatore della comunità online WELL e uno dei primi sostenitori dei PC e di Internet, è morto all'età di 88 anni (Robert D. McFadden/New York Times)",
+      "content_hash": "f1cc29189613e838",
+      "title_tokens": "age brand catalog champion community comunità creator creatore died early earth età fondatore founder internet mcfadden morto online pcs primi robert sostenitori stewart times well whole york",
+      "all_tokens": "age award became book brand catalog champion community compendio compendium computer computers comunità controcultura counterculture creator creatore died divenne early earth età fondatore founder guru hippies hippy internet mcfadden morto national online pcs personal primi robert sostenitori stewart times vinse well whole won york",
+      "update_count": 0
+    },
+    {
+      "key": "80e7bb9a95895a9a",
+      "url_norm": "https://www.nature.com/articles/d41586-026-03871-w",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 06:00 CET",
+      "published_iso": "2027-01-02T06:00:00",
+      "title_orig": "AI can use smartwatch signals to detect high blood pressure",
+      "title_it": "L’intelligenza artificiale può utilizzare i segnali dello smartwatch per rilevare la pressione alta",
+      "content_hash": "bad4bac6b103a849",
+      "title_tokens": "alta artificiale blood detect high intelligenza pressione pressure rilevare segnali signals smartwatch utilizzare",
+      "all_tokens": "accelerometer accelerometro accurate alta altrettanto artificial artificiale based blood bracciale consumer consumo cuff detect detecting developed doctor durante effettuate erano everyday grado high hypertension intelligence intelligenza ipertensione light luce measurements medico misurazioni office preciso pressione pressure quotidiano rilevare sanguigna segnali sensori sensors signals sistema smartwatch studio sviluppato system using uso utilizzando utilizzare",
+      "update_count": 0
+    },
+    {
+      "key": "9d1f6e4c2367924e",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/media-iran-nellattacco-ucciso-jalili-collaboratore-di-khamenei_532b00cd-0ed2-4adb-a46f-13f3898ff733.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 06:00 CET",
+      "published_iso": "2027-01-02T06:00:00",
+      "title_orig": "Media Iran, 'nell'attacco ucciso Jalili, collaboratore di Khamenei'",
+      "title_it": "Media Iran, 'nell'attacco ucciso Jalili, collaboratore di Khamenei'",
+      "content_hash": "0ee620be2ea66c36",
+      "title_tokens": "attacco collaboratore iran jalili khamenei media nell ucciso",
+      "all_tokens": "attacco casa collaboratore colpito insieme iran iraniana jalili khamenei media moglie nell ucciso",
       "update_count": 0
     }
   ]
