@@ -661,7 +661,11 @@
     "394a139968038fdc": "2027-01-02",
     "391d6ebff97adae2": "2027-01-02",
     "0ebfda8bdd682443": "2027-01-02",
-    "33e5ae6b69f0c4b4": "2027-01-02"
+    "33e5ae6b69f0c4b4": "2027-01-02",
+    "747a9740818bb289": "2027-01-02",
+    "1185a6bf7df7a9ae": "2027-01-02",
+    "2936ced981470351": "2027-01-02",
+    "b4409116d6c54942": "2027-01-02"
   },
   "stories": [
     {
@@ -8969,6 +8973,58 @@
       "content_hash": "6ead50699fec9ff1",
       "title_tokens": "agencies agenzie aiutato associated cambodian cambogiane chatgpt chinese cinese complesso compound contact contattare erika escape fuggire guidandolo guiding helped including international internazionali kinetz man media occidentali press safely scam sicurezza truffe uomo western",
       "all_tokens": "agencies agenzie aiutato associated avvertito azienda cambodia cambodian cambogia cambogiane chatgpt chinese cinese colleague collega company complesso compound contact contattare erika escape finendo fraudolento fuggire guidandolo guiding helped including international internazionali intrappolato kinetz man media occidentali press running safely scam sell sicurezza stava tempo trapped truffe uomo venderlo voleva wanted warned western",
+      "update_count": 0
+    },
+    {
+      "key": "747a9740818bb289",
+      "url_norm": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 04:00 CET",
+      "published_iso": "2027-01-02T04:00:00",
+      "title_orig": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "title_it": "Gli spari celebrativi durante le celebrazioni del capodanno in Texas provocano un morto e otto feriti",
+      "content_hash": "f039fb0ac6b6793c",
+      "title_tokens": "capodanno celebrations celebrativi celebratory celebrazioni dead durante eight feriti gunfire hurt leaves morto otto provocano spari texas",
+      "all_tokens": "across arma bambini caduti capodanno celebrations celebrativi celebratory celebrazioni children cielo colpi dead diversi durante eight fell feriti fuoco gunfire hurt included includeva leaves morto otto provocano serie series several shootings sky sparatorie spari texas",
+      "update_count": 0
+    },
+    {
+      "key": "1185a6bf7df7a9ae",
+      "url_norm": "https://www.ilpost.it/2026/12/31/guerre-operazioni-militari-trump",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 04:00 CET",
+      "published_iso": "2027-01-02T04:00:00",
+      "title_orig": "Le molte operazioni militari di Trump",
+      "title_it": "Le molte operazioni militari di Trump",
+      "content_hash": "724692ac177fe2e8",
+      "title_tokens": "militari molte operazioni trump",
+      "all_tokens": "2024 contrario corso guerre iniziare interrompere militari molte operazioni presidente prometteva statunitense trump",
+      "update_count": 0
+    },
+    {
+      "key": "2936ced981470351",
+      "url_norm": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 04:00 CET",
+      "published_iso": "2027-01-02T04:00:00",
+      "title_orig": "The search for dark matter",
+      "title_it": "La ricerca della materia oscura",
+      "content_hash": "ecda5d31e700a550",
+      "title_tokens": "dark materia matter oscura ricerca search",
+      "all_tokens": "actually aeon awful cosa dark don galassie galaxies guarda holding insieme know lot materia matter moltissimo oscura qualcosa realtà ricerca sappiamo search something tiene together tratta video watch",
+      "update_count": 0
+    },
+    {
+      "key": "b4409116d6c54942",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04157-x",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 04:00 CET",
+      "published_iso": "2027-01-02T04:00:00",
+      "title_orig": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "title_it": "\"Tutti potrebbero diventare un investigatore privato\": il capo della ricerca di Google spiega come l'intelligenza artificiale sta cambiando la scienza",
+      "content_hash": "45c79cbc6cb8db6f",
+      "title_tokens": "artificiale become cambiando capo changing chief diventare everybody google intelligenza investigatore potrebbero privato research ricerca science scienza spiega sta",
+      "all_tokens": "academic accademici accelerando accelerating adapt adattarsi artificial artificiale become cambiando capo changing chief discovery diventare dovranno everybody google intelligence intelligenza investigatore matias modo need potrebbero privato research ricerca science scienza scoperta sistemi sostiene spiega sta systems ways yossi",
       "update_count": 0
     }
   ]

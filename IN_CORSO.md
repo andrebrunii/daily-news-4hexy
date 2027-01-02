@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-8-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `04:00 CET` — Ricerca Oraria (8/23)
+_Aggiornamento registrato il `2027-01-02 04:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [Gli spari celebrativi durante le celebrazioni del capodanno in Texas provocano un morto e otto feriti](https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** La serie di sparatorie in tutto il Texas includeva diversi bambini feriti da colpi di arma da fuoco caduti dal cielo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇮🇹 Italia & Esteri` [Le molte operazioni militari di Trump](https://www.ilpost.it/2026/12/31/guerre-operazioni-militari-trump/)** — *(Il Post)*
+  - 📌 **Sintesi:** Nel 2024 il presidente statunitense prometteva di non iniziare nuove guerre e di interrompere quelle in corso: ha fatto il contrario
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** L'Italia, seconda manifattura d'Europa e fortemente orientata all'export, è esposta in prima linea a ogni attrito commerciale tra blocchi: dazi o colli di bottiglia logistici toccano direttamente meccanica, moda, agroalimentare e componentistica.
+- **[3] `🏛️ Filosofia & Idee` [La ricerca della materia oscura](https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter)** — *(Aeon Philosophy & Ideas)*
+  - 📌 **Sintesi:** Qualcosa tiene insieme le galassie e ne sappiamo moltissimo, ma non sappiamo ancora di cosa si tratta in realtà - di Aeon Video Guarda su Aeon
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Offre nuovi strumenti conoscitivi per affrontare sfide sistemiche europee — dalla longevità demografica alla resilienza sanitaria e climatica del bacino mediterraneo.
+- **[4] `🧬 Scienza & Scoperte` ["Tutti potrebbero diventare un investigatore privato": il capo della ricerca di Google spiega come l'intelligenza artificiale sta cambiando la scienza](https://www.nature.com/articles/d41586-026-04157-x)** — *(Nature Research)*
+  - 📌 **Sintesi:** Yossi Matias sostiene che i sistemi accademici dovranno adattarsi al modo in cui l’intelligenza artificiale sta accelerando la scoperta.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Mentre USA e Cina guidano la corsa alle infrastrutture di calcolo, l'Europa (con l'AI Act e il GDPR) gioca la partita della governance e dell'adozione industriale: per le aziende italiane la sfida è integrare questi strumenti per colmare il divario di produttività.
 
 ### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
 _Aggiornamento registrato il `2027-01-02 03:00 CET`_
