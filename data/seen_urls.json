@@ -654,7 +654,10 @@
     "393a930a1da36358": "2027-01-02",
     "45a6926208347181": "2027-01-02",
     "edde79daf69eae75": "2027-01-02",
-    "cf8fd354e0e7de24": "2027-01-02"
+    "cf8fd354e0e7de24": "2027-01-02",
+    "a266ef94b91f6319": "2027-01-02",
+    "18cea93cd72dde26": "2027-01-02",
+    "add2ec4c0a6342cd": "2027-01-02"
   },
   "stories": [
     {
@@ -8864,14 +8867,14 @@
       "key": "edde79daf69eae75",
       "url_norm": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "date": "2027-01-02",
-      "published_at": "2027-01-02 01:00 CET",
-      "published_iso": "2027-01-02T01:00:00",
+      "published_at": "2027-01-02 02:00 CET",
+      "published_iso": "2027-01-02T02:00:00",
       "title_orig": "Trump says the U.S. has launched airstrikes against Iran",
       "title_it": "Trump afferma che gli Stati Uniti hanno lanciato attacchi aerei contro l’Iran",
-      "content_hash": "1cbf3aa3c61a670d",
+      "content_hash": "9489e0ce309fde5c",
       "title_tokens": "aerei against airstrikes attacchi iran lanciato launched trump uniti",
-      "all_tokens": "aerei against airstrikes attacchi iran lanciato launched trump uniti",
-      "update_count": 0
+      "all_tokens": "aerei against airstrikes assets attacchi avvertito distruggeranno donald energetiche energy infrastructure infrastrutture iran lanciato launched mira obliterate prendendo president presidente reagirà regime regional regionali retaliates risorse targeting teheran tehran trump uniti warned",
+      "update_count": 1
     },
     {
       "key": "cf8fd354e0e7de24",
@@ -8884,6 +8887,45 @@
       "content_hash": "af781f2f99d40b32",
       "title_tokens": "artificiale attacchi attacks autonomi autonomous bill china cinese compresi control controllo cyber draft escaping estremi extreme guardian human include includes including informatici intelligenza lanciano launching legge measures misure modelli models prevenire prevent progetto rischi risks sfuggono sull umano",
       "all_tokens": "artificiale attacchi attacks autonomi autonomous beijing bill china chiudere cinese compresi control controllo cyber darebbe down draft escaping estremi extreme fermerebbe give guardian human include includes including independent indipendenti informatici intelligenza lanciano launching legge legislation mandatory measures misure modelli models obbligatori pechino potere powers prevenire prevent progetto rischi risks safety sfuggono short shut sicurezza sistemi stops sull systems test testing umano",
+      "update_count": 0
+    },
+    {
+      "key": "a266ef94b91f6319",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/messico-la-settimana-lavorativa-scende-da-48-a-46-ore_bb10ef5a-490e-48ff-afb2-7041583bb2fd.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 02:00 CET",
+      "published_iso": "2027-01-02T02:00:00",
+      "title_orig": "Messico, la settimana lavorativa scende da 48 a 46 ore",
+      "title_it": "Messico, la settimana lavorativa scende da 48 a 46 ore",
+      "content_hash": "5f54c841f70edf43",
+      "title_tokens": "lavorativa messico scende settimana",
+      "all_tokens": "2030 fino graduale lavorativa messico minimo salario sale scende settimana taglio",
+      "update_count": 0
+    },
+    {
+      "key": "18cea93cd72dde26",
+      "url_norm": "https://it.euronews.com/2027/01/01/nuova-teoria-sul-segnale-lux-zeplin-possibile-quinta-forza-della-natura",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 02:00 CET",
+      "published_iso": "2027-01-02T02:00:00",
+      "title_orig": "Nuova teoria sul segnale LUX-ZEPLIN: possibile quinta forza della natura",
+      "title_it": "Nuova teoria sul segnale LUX-ZEPLIN: possibile quinta forza della natura",
+      "content_hash": "382e1237f07be6b9",
+      "title_tokens": "forza lux natura possibile quinta segnale teoria zeplin",
+      "all_tokens": "esistenza finora fisico forza inspiegato ipotizzare italiano lux natura possibile profondità quinta rilevato sconosciuta segnale sottosuolo spinto teoria uniti zeplin",
+      "update_count": 0
+    },
+    {
+      "key": "add2ec4c0a6342cd",
+      "url_norm": "https://www.nature.com/articles/d41586-026-04180-y",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 02:00 CET",
+      "published_iso": "2027-01-02T02:00:00",
+      "title_orig": "Climate change is causing more clouds to form at night — amplifying global warming",
+      "title_it": "Il cambiamento climatico sta causando la formazione di più nuvole durante la notte, amplificando il riscaldamento globale",
+      "content_hash": "f030d2aff7b963c4",
+      "title_tokens": "amplificando amplifying cambiamento causando causing change climate climatico clouds durante form formazione global globale night notte nuvole riscaldamento sta warming",
+      "all_tokens": "alta altitude amplificando amplifying aumento cambiamento causando causing change climate climatico clouds durante feedback form formazione global globale high meccanismo mechanism night notte nuvole potrebbe quota rappresentare represent riscaldamento sta tendenza trend tropici tropics warming",
       "update_count": 0
     }
   ]

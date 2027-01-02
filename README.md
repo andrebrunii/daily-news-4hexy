@@ -3,7 +3,7 @@
 # 🧭 MERIDIANO 20:00 · Sabato 2 Gennaio 2027
 ### «Il personale dell’ambasciata britannica in Iran è stato temporaneamente; Lula attacca Putin e Trump, 'falsi pretesti per le guerre · Il progetto di legge cinese sull’intelligenza artificiale include»
 
-![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_01%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-5%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-20-8957e5?style=for-the-badge)
+![Diretta Oggi](https://img.shields.io/badge/Diretta_Oggi-2027--01--02_02%3A00_CET-e5534b?style=for-the-badge) ![Ricerche Orarie](https://img.shields.io/badge/Ricerche_Oggi-6%2F23_verso_le_20%3A00-2ea043?style=for-the-badge) ![Notizie Analizzate](https://img.shields.io/badge/Notizie_Oggi-24-8957e5?style=for-the-badge)
 
 </div>
 
@@ -19,11 +19,28 @@
 
 ---
 
-**Progresso verso la Top 10 di oggi alle 20:00 CET (5/23 ricerche orarie):**
-`🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
+**Progresso verso la Top 10 di oggi alle 20:00 CET (6/23 ricerche orarie):**
+`🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜`
 
 ## 📡 NOTIZIE DI OGGI FINO A QUESTO MOMENTO (Dalla più recente)
 _Aggiornato automaticamente ogni ora fino alle 20:00 CET. Le notizie non vengono mai ripetute, salvo aggiornamenti reali sulla situazione (`🔄 AGGIORNAMENTO`)._
+
+### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
+_Aggiornamento registrato il `2027-01-02 02:00 CET`_
+
+- **[1] `🌍 Geopolitica & Mondo` [Messico, la settimana lavorativa scende da 48 a 46 ore](https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/messico-la-settimana-lavorativa-scende-da-48-a-46-ore_bb10ef5a-490e-48ff-afb2-7041583bb2fd.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Taglio graduale fino a 40 nel 2030, sale il salario minimo
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Riflette tensioni civili, sociali e culturali che, per osmosi storica ed economica, raggiungono rapidamente il dibattito pubblico italiano ed europeo.
+- **[2] `🇪🇺 Cronaca Europea` [Nuova teoria sul segnale LUX-ZEPLIN: possibile quinta forza della natura](https://it.euronews.com/2027/01/01/nuova-teoria-sul-segnale-lux-zeplin-possibile-quinta-forza-della-natura)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** Un segnale inspiegato rilevato nelle profondità del sottosuolo negli Stati Uniti ha spinto un fisico italiano a ipotizzare l’esistenza di una forza della natura finora sconosciuta.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🏦 Mercati Globali` `🔄 AGGIORNAMENTO` [Trump afferma che gli Stati Uniti hanno lanciato attacchi aerei contro l’Iran](https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html)** — *(CNBC Global Economy)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2027-01-02 01:00 CET).
+  - 📌 **Sintesi:** Il presidente Donald Trump ha avvertito Teheran che gli Stati Uniti distruggeranno le sue infrastrutture se il regime reagirà prendendo di mira le risorse energetiche regionali.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Bruxelles si trova stretta tra assertività americana e sovracapacità asiatica; per il sistema industriale del Nord e Centro Italia significa dover accorciare le filiere e cercare nuovi sbocchi ad alto valore aggiunto.
+- **[4] `🧬 Scienza & Scoperte` [Il cambiamento climatico sta causando la formazione di più nuvole durante la notte, amplificando il riscaldamento globale](https://www.nature.com/articles/d41586-026-04180-y)** — *(Nature Research)*
+  - 📌 **Sintesi:** Una tendenza ad un aumento delle nuvole ad alta quota durante la notte ai tropici potrebbe rappresentare un nuovo meccanismo di feedback sul riscaldamento climatico.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Sposta la frontiera tecnologica su cui si misurerà la competitività europea nei prossimi dieci anni, chiamando università, centri di ricerca e poli industriali italiani a non restare semplici utilizzatori finali.
 
 ### 🕒 Ora `01:00 CET` — Ricerca Oraria (5/23)
 _Aggiornamento registrato il `2027-01-02 01:00 CET`_
