@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-20-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-21-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,22 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `17:00 CET` — Ricerca Oraria (21/23)
+_Aggiornamento registrato il `2027-01-02 17:00 CET`_
+
+- **[1] `🇪🇺 Cronaca Europea` [Allerta dopo attacchi contro l'Iran, Italia e Francia inviano navi militari al largo di Cipro](https://it.euronews.com/2027/01/02/allerta-dopo-attacchi-contro-liran-italia-e-francia-inviano-navi-militari-al-largo-di-cipr)** — *(Euronews Italia)*
+  - 📌 **Sintesi:** A seguito dell'escalation nella regione, le autorità italiane e francesi hanno disposto l'invio di navi militari al largo di Cipro per garantire la sicurezza dell'isola e di tutta l'Europa. Tre missili sono stati intercettati sabato mattina nei pressi della base RAF di Akrotiri
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Aumenta la pressione politica sulle capitali europee affinché passino da una dipendenza strategica a una reale capacità di deterrenza e diplomazia autonoma, con ricadute dirette sugli impegni internazionali di Roma.
+- **[2] `🌍 Geopolitica & Mondo` [Chi era Saeed Jalili, il più intransigente dei 'falchi' di Teheran](https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/chi-era-saeed-jalili-il-piu-intransigente-dei-falchi-di-teheran_9a3015a5-e148-463f-af17-aa84d506c3e8.html)** — *(ANSA Mondo)*
+  - 📌 **Sintesi:** Eral'uomo forte della guida suprema Mojtaba Khamenei
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pur non avendo un impatto normativo istantaneo su Roma o Bruxelles, agisce come indicatore anticipatore dei mutamenti culturali, sociali e istituzionali che attraversano le democrazie occidentali ed europee.
+- **[3] `🤖 IA & Frontiera Tech` [Nonostante i timori di interruzione, l’intelligenza artificiale ha creato un boom inaspettato nel settore legale, guidato da controversie sul copyright, finanziamenti di data center, accordi di fusione e acquisizione e altro ancora (Erin Mulvaney/Wall Street Journal)](https://www.techmeme.com/270102/p6#a270102p6)** — *(Techmeme)*
+  - 📌 **Sintesi:** Erin Mulvaney / Wall Street Journal: Nonostante i timori di interruzione, l'intelligenza artificiale ha creato un boom inaspettato nel settore legale, guidato da controversie sul copyright, finanziamenti di data center, accordi di M&A e altro ancora. Dalle controversie sul copyright ai nuovi data center, un avvocato ha descritto il lavoro dell'intelligenza artificiale come un "buffet a volontà", anche se alcuni segnali di allarme sono ancora lampeggianti
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Pone una questione cruciale di sovranità digitale europea: dipendere da piattaforme, chip e modelli extra-UE trasforma una novità tecnologica in un fattore geopolitico che tocca pubblica amministrazione, lavoro cognitivo e sicurezza nazionale.
+- **[4] `💶 Macro & Finanza UE` [Il petrolio sale ancora, Brent sfonda 100 dollari su piattaforma Hyperliquid](https://www.ansa.it/sito/notizie/economia/2027/01/02/il-petrolio-sale-ancora-brent-sfonda-100-dollari-su-piattaforma-hyperliquid_0c7b2409-b6c0-4a06-b134-d9d16fa483b6.html)** — *(ANSA Economia)*
+  - 📌 **Sintesi:** Il Wti americano è a 91,20 dollari
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Rafforza la centralità strategica dell'Italia come hub energetico del Mediterraneo (Piano Mattei e interconnessioni Sud-Nord verso il cuore dell'Europa), accelerando il dibattito sul mix tra rinnovabili, stoccaggi e nuovo nucleare.
 
 ### 🕒 Ora `16:00 CET` — Ricerca Oraria (20/23)
 _Aggiornamento registrato il `2027-01-02 16:00 CET`_

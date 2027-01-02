@@ -713,7 +713,11 @@
     "9066fb28515e5159": "2027-01-02",
     "f6753d8caf840023": "2027-01-02",
     "0519453668a51e24": "2027-01-02",
-    "b41f5156bbad23b6": "2027-01-02"
+    "b41f5156bbad23b6": "2027-01-02",
+    "6c74130e028b4bc8": "2027-01-02",
+    "e48ad4c486c3ac78": "2027-01-02",
+    "86d453f276130b57": "2027-01-02",
+    "03c884db27687857": "2027-01-02"
   },
   "stories": [
     {
@@ -9684,6 +9688,58 @@
       "content_hash": "2a5ff68746e79491",
       "title_tokens": "airways fino gennaio israele ita sospende voli",
       "all_tokens": "airways aviv dubai fermano fermi fino gennaio israele ita riad rimangono sospende tel voli",
+      "update_count": 0
+    },
+    {
+      "key": "6c74130e028b4bc8",
+      "url_norm": "https://it.euronews.com/2027/01/02/allerta-dopo-attacchi-contro-liran-italia-e-francia-inviano-navi-militari-al-largo-di-cipr",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 17:00 CET",
+      "published_iso": "2027-01-02T17:00:00",
+      "title_orig": "Allerta dopo attacchi contro l'Iran, Italia e Francia inviano navi militari al largo di Cipro",
+      "title_it": "Allerta dopo attacchi contro l'Iran, Italia e Francia inviano navi militari al largo di Cipro",
+      "content_hash": "53cf4a2fce56c17f",
+      "title_tokens": "allerta attacchi cipro francia inviano iran italia largo militari navi",
+      "all_tokens": "akrotiri allerta attacchi autorità base cipro dell disposto escalation europa francesi francia garantire intercettati inviano invio iran isola italia italiane largo mattina militari missili navi pressi raf regione sabato seguito sicurezza tre tutta",
+      "update_count": 0
+    },
+    {
+      "key": "e48ad4c486c3ac78",
+      "url_norm": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/chi-era-saeed-jalili-il-piu-intransigente-dei-falchi-di-teheran_9a3015a5-e148-463f-af17-aa84d506c3e8.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 17:00 CET",
+      "published_iso": "2027-01-02T17:00:00",
+      "title_orig": "Chi era Saeed Jalili, il più intransigente dei 'falchi' di Teheran",
+      "title_it": "Chi era Saeed Jalili, il più intransigente dei 'falchi' di Teheran",
+      "content_hash": "86f8d6c1b442b39f",
+      "title_tokens": "falchi intransigente jalili saeed teheran",
+      "all_tokens": "eral falchi forte guida intransigente jalili khamenei mojtaba saeed suprema teheran uomo",
+      "update_count": 0
+    },
+    {
+      "key": "86d453f276130b57",
+      "url_norm": "https://www.techmeme.com/270102/p6",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 17:00 CET",
+      "published_iso": "2027-01-02T17:00:00",
+      "title_orig": "Despite disruption fears, AI has created an unexpected boom in the legal industry, driven by copyright disputes, data center financing, M&A deals, and more (Erin Mulvaney/Wall Street Journal)",
+      "title_it": "Nonostante i timori di interruzione, l’intelligenza artificiale ha creato un boom inaspettato nel settore legale, guidato da controversie sul copyright, finanziamenti di data center, accordi di fusione e acquisizione e altro ancora (Erin Mulvaney/Wall Street Journal)",
+      "content_hash": "69ea39261ab31958",
+      "title_tokens": "accordi acquisizione artificiale boom center controversie copyright created creato data deals despite disputes disruption driven erin fears financing finanziamenti fusione guidato inaspettato industry intelligenza interruzione journal legal legale mulvaney nonostante settore street timori unexpected wall",
+      "all_tokens": "accordi acquisizione alcuni allarme artificiale avvocato boom buffet center centers controversie copyright created creato data deals dell described descritto despite disputes disruption driven eat erin fears financing finanziamenti flashing fusione guidato inaspettato industry intelligenza interruzione journal lampeggianti lavoro lawyer legal legale mulvaney nonostante segnali settore signs street timori unexpected volontà wall warning work",
+      "update_count": 0
+    },
+    {
+      "key": "03c884db27687857",
+      "url_norm": "https://www.ansa.it/sito/notizie/economia/2027/01/02/il-petrolio-sale-ancora-brent-sfonda-100-dollari-su-piattaforma-hyperliquid_0c7b2409-b6c0-4a06-b134-d9d16fa483b6.html",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 17:00 CET",
+      "published_iso": "2027-01-02T17:00:00",
+      "title_orig": "Il petrolio sale ancora, Brent sfonda 100 dollari su piattaforma Hyperliquid",
+      "title_it": "Il petrolio sale ancora, Brent sfonda 100 dollari su piattaforma Hyperliquid",
+      "content_hash": "6063f3f63d8cef28",
+      "title_tokens": "100 brent dollari hyperliquid petrolio piattaforma sale sfonda",
+      "all_tokens": "100 americano brent dollari hyperliquid petrolio piattaforma sale sfonda wti",
       "update_count": 0
     }
   ]
