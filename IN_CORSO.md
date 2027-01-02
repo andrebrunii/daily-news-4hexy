@@ -3,7 +3,7 @@
 # 🔴 MERIDIANO 20:00 · Sabato 2 Gennaio 2027 (DIRETTA LIVE)
 ### Le notizie della giornata odierna sono ora pubblicate direttamente nella pagina principale (`README.md`)
 
-![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-6-2ea043?style=for-the-badge)
+![Diretta](https://img.shields.io/badge/Diretta_Oggi-2027--01--02-e5534b?style=for-the-badge) ![Ricerche](https://img.shields.io/badge/Ricerche_Oggi-7-2ea043?style=for-the-badge)
 
 </div>
 
@@ -14,6 +14,23 @@
 ---
 
 ## 📡 Cronologia Live delle Ricerche di Oggi (Dalla più recente)
+
+### 🕒 Ora `03:00 CET` — Ricerca Oraria (7/23)
+_Aggiornamento registrato il `2027-01-02 03:00 CET`_
+
+- **[1] `🌐 Scacchiere Globale` [L'esplosione di un camion a New York ferisce otto persone](https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss)** — *(BBC World News)*
+  - 📌 **Sintesi:** L'esplosione, che secondo le autorità sembra accidentale, è avvenuta intorno a mezzogiorno nel quartiere dell'East Village.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[2] `🇮🇹 Italia & Esteri` [Un meme molto macabro che racconta l’umore dei russi](https://www.ilpost.it/2026/12/31/meme-fucilazione-russia/)** — *(Il Post)*
+  - 📌 **Sintesi:** Parla di una finta esecuzione di massa prevista il 1° gennaio: ha riscosso grande successo, e il creatore di un sito collegato ha ricevuto minacce
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
+- **[3] `🤖 IA & Frontiera Tech` [Come ChatGPT ha aiutato un uomo cinese a fuggire da un complesso di truffe cambogiane, anche guidandolo a contattare in sicurezza agenzie internazionali e media occidentali (Erika Kinetz/Associated Press)](https://www.techmeme.com/270101/p16#a270101p16)** — *(Techmeme)*
+  - 📌 **Sintesi:** Erika Kinetz / Associated Press: Come ChatGPT ha aiutato un uomo cinese a fuggire da un complesso fraudolento in Cambogia, guidandolo anche a contattare in sicurezza agenzie internazionali e media occidentali — Intrappolato in un complesso fraudolento in Cambogia, l'uomo stava finendo il tempo. Un collega lo aveva avvertito che l'azienda voleva venderlo.
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Ridefinisce l'architettura di sicurezza del fianco Est e del Mediterraneo Allargato: per l'Italia e l'UE comporta scelte inevitabili su spesa per la difesa comune, tutela delle rotte marittime (Mar Rosso/Suez) e stabilità dei confini esterni.
+- **[4] `💶 Macro & Finanza UE` `🔄 AGGIORNAMENTO` [Saldi al via, 16 milioni di famiglie a caccia di affari, budget 137 euro](https://www.ansa.it/sito/notizie/economia/2027/01/01/confcom-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_916d0f90-0c35-469d-b3d1-41387090d6d7.html)** — *(ANSA Economia)*
+  - 🔄 **Aggiornamento:** Nuovi sviluppi sulla situazione rispetto alla prima segnalazione (2027-01-01 10:00 CET).
+  - 📌 **Sintesi:** Dal 5 gennaio in tutta Italia. Confcom: 'Attenzione al prezzo e al capo'
+  - 🇮🇹🇪🇺 **Riflesso UE/Italia:** Costringe l'opinione pubblica e i decisori europei a guardare oltre l'emergenza quotidiana, interrogandosi sulla tenuta del modello sociale europeo di fronte a trasformazioni globali silenziose ma profonde.
 
 ### 🕒 Ora `02:00 CET` — Ricerca Oraria (6/23)
 _Aggiornamento registrato il `2027-01-02 02:00 CET`_

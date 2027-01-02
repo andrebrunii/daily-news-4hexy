@@ -657,7 +657,11 @@
     "cf8fd354e0e7de24": "2027-01-02",
     "a266ef94b91f6319": "2027-01-02",
     "18cea93cd72dde26": "2027-01-02",
-    "add2ec4c0a6342cd": "2027-01-02"
+    "add2ec4c0a6342cd": "2027-01-02",
+    "394a139968038fdc": "2027-01-02",
+    "391d6ebff97adae2": "2027-01-02",
+    "0ebfda8bdd682443": "2027-01-02",
+    "33e5ae6b69f0c4b4": "2027-01-02"
   },
   "stories": [
     {
@@ -8112,15 +8116,15 @@
     {
       "key": "31266cf2647a3207",
       "url_norm": "https://www.ansa.it/sito/notizie/economia/2027/01/01/confcom-16-milioni-di-famiglie-a-caccia-di-saldi-budget-137-euro_916d0f90-0c35-469d-b3d1-41387090d6d7.html",
-      "date": "2027-01-01",
-      "published_at": "2027-01-01 10:00 CET",
-      "published_iso": "2027-01-01T10:00:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 03:00 CET",
+      "published_iso": "2027-01-02T03:00:00",
       "title_orig": "Confcom, 16 milioni di famiglie a caccia di saldi, budget 137 euro",
-      "title_it": "Confcom, 16 milioni di famiglie a caccia di saldi, budget 137 euro",
-      "content_hash": "63c9beb9e748e489",
-      "title_tokens": "137 budget caccia confcom euro famiglie milioni saldi",
-      "all_tokens": "137 attenzione budget caccia capo confcom euro famiglie felloni milioni prezzo saldi spesa stabile",
-      "update_count": 0
+      "title_it": "Saldi al via, 16 milioni di famiglie a caccia di affari, budget 137 euro",
+      "content_hash": "55bf5ab0c0c5e512",
+      "title_tokens": "137 affari budget caccia confcom euro famiglie milioni saldi",
+      "all_tokens": "137 affari attenzione budget caccia capo confcom euro famiglie felloni gennaio italia milioni prezzo saldi spesa stabile tutta",
+      "update_count": 1
     },
     {
       "key": "2408a5b5f238d2f2",
@@ -8926,6 +8930,45 @@
       "content_hash": "f030d2aff7b963c4",
       "title_tokens": "amplificando amplifying cambiamento causando causing change climate climatico clouds durante form formazione global globale night notte nuvole riscaldamento sta warming",
       "all_tokens": "alta altitude amplificando amplifying aumento cambiamento causando causing change climate climatico clouds durante feedback form formazione global globale high meccanismo mechanism night notte nuvole potrebbe quota rappresentare represent riscaldamento sta tendenza trend tropici tropics warming",
+      "update_count": 0
+    },
+    {
+      "key": "394a139968038fdc",
+      "url_norm": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 03:00 CET",
+      "published_iso": "2027-01-02T03:00:00",
+      "title_orig": "Truck explosion in New York City injures eight people",
+      "title_it": "L'esplosione di un camion a New York ferisce otto persone",
+      "content_hash": "cd8483037d4ebc21",
+      "title_tokens": "camion city eight esplosione explosion ferisce injures otto people persone truck york",
+      "all_tokens": "accidental accidentale according appears authorities autorità avvenuta blast camion city dell east eight esplosione explosion ferisce happened injures intorno mezzogiorno midday neighbourhood otto people persone quartiere sembra truck village york",
+      "update_count": 0
+    },
+    {
+      "key": "391d6ebff97adae2",
+      "url_norm": "https://www.ilpost.it/2026/12/31/meme-fucilazione-russia",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 03:00 CET",
+      "published_iso": "2027-01-02T03:00:00",
+      "title_orig": "Un meme molto macabro che racconta l’umore dei russi",
+      "title_it": "Un meme molto macabro che racconta l’umore dei russi",
+      "content_hash": "fb4f575abd39b511",
+      "title_tokens": "macabro meme racconta russi umore",
+      "all_tokens": "collegato creatore esecuzione finta gennaio grande macabro massa meme minacce parla prevista racconta ricevuto riscosso russi sito successo umore",
+      "update_count": 0
+    },
+    {
+      "key": "0ebfda8bdd682443",
+      "url_norm": "https://www.techmeme.com/270101/p16",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02 03:00 CET",
+      "published_iso": "2027-01-02T03:00:00",
+      "title_orig": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)",
+      "title_it": "Come ChatGPT ha aiutato un uomo cinese a fuggire da un complesso di truffe cambogiane, anche guidandolo a contattare in sicurezza agenzie internazionali e media occidentali (Erika Kinetz/Associated Press)",
+      "content_hash": "6ead50699fec9ff1",
+      "title_tokens": "agencies agenzie aiutato associated cambodian cambogiane chatgpt chinese cinese complesso compound contact contattare erika escape fuggire guidandolo guiding helped including international internazionali kinetz man media occidentali press safely scam sicurezza truffe uomo western",
+      "all_tokens": "agencies agenzie aiutato associated avvertito azienda cambodia cambodian cambogia cambogiane chatgpt chinese cinese colleague collega company complesso compound contact contattare erika escape finendo fraudolento fuggire guidandolo guiding helped including international internazionali intrappolato kinetz man media occidentali press running safely scam sell sicurezza stava tempo trapped truffe uomo venderlo voleva wanted warned western",
       "update_count": 0
     }
   ]
